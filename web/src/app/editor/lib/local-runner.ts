@@ -20,8 +20,10 @@ export type LocalRunResult = {
 };
 
 // Modules Pyodide does not ship (tkinter is removed from the Pyodide
-// standard library; turtle needs it). Code importing these needs the PC.
-const UNSUPPORTED_MODULES = ["tkinter", "turtle", "_tkinter"];
+// standard library; turtle needs it; pygame is compiled C with no
+// pure-Python wheel). Code importing these needs the PC — and opens a
+// window on the desktop when it runs there.
+const UNSUPPORTED_MODULES = ["tkinter", "turtle", "_tkinter", "pygame"];
 
 // The module a snippet needs real Python for, or null. Matches real
 // import statements at line start; a mention inside a comment or string

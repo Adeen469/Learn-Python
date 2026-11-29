@@ -9,7 +9,7 @@ const runnerPath = join(webRoot, "local-runner", "runner.py");
 
 // Inline mirror of needsLocalRunner in
 // web/src/app/editor/lib/local-runner.ts (no TS imports in tests).
-const UNSUPPORTED_MODULES = ["tkinter", "turtle", "_tkinter"];
+const UNSUPPORTED_MODULES = ["tkinter", "turtle", "_tkinter", "pygame"];
 function needsLocalRunner(code) {
   for (const line of code.split("\n")) {
     const m = line.match(/^\s*(?:import\s+([\w.]+)|from\s+([\w.]+)\s+import)\b/);
@@ -24,6 +24,7 @@ test("needsLocalRunner: tkinter / turtle imports need the PC", () => {
   assert.equal(needsLocalRunner("from tkinter import Button\n"), "tkinter");
   assert.equal(needsLocalRunner("import turtle\n"), "turtle");
   assert.equal(needsLocalRunner("import tkinter.ttk\n"), "tkinter");
+  assert.equal(needsLocalRunner("import pygame\n"), "pygame");
 });
 
 test("needsLocalRunner: plain code and mentions do not need the PC", () => {

@@ -16,6 +16,12 @@ import {
 } from "../lib/local-runner";
 import type { WorkspaceItem } from "../lib/editor-types";
 
+// Live run-progress: the "Running… Ns" line is rewritten in place
+// once a second while a run is alive, then stripped when the run ends
+// so the finish line takes its place with the elapsed time.
+const RUNNING_LINE_RE = /^Running… \d+s$/m;
+const RUNNING_LINE_STRIP_RE = /^Running… \d+s\n?/m;
+
 // Pyodide virtual filesystem root (shared with the editor page,
 // which uses it for the tab "copy path" action).
 export const PY_WORKSPACE_ROOT = "/home/pyodide";
@@ -45,6 +51,29 @@ export function usePyodideEngine(opts: {
   const [terminalInput, setTerminalInput] = useState<string>("");
   const [terminalBusy, setTerminalBusy] = useState(false);
   const [pyodideError, setPyodideError] = useState<string | null>(null);
+
+  // Run-progress ticker: start time of the live run. A 1s interval
+  // (while isRunning) rewrites the "Running… Ns" line in place — the
+  // number ticking up proves a long silent run (e.g. a tkinter
+  // mainloop, which prints nothing) is alive, not stuck. Program
+  // output only lands when the run ends, so the Running line is the
+  // only line the ticker ever rewrites.
+  const runStartedAtRef = useRef(0);
+  useEffect(() => {
+    if (!isRunning) return;
+    const timer = window.setInterval(() => {
+      const n = Math.max(0, Math.floor((Date.now() - runStartedAtRef.current) / 1000));
+      setOutput((prev) => prev.replace(RUNNING_LINE_RE, `Running… ${n}s`));
+    }, 1000);
+    return () => window.clearInterval(timer);
+  }, [isRunning]);
+
+  function runElapsedSeconds() {
+    return Math.max(0, Math.floor((Date.now() - runStartedAtRef.current) / 1000));
+  }
+  function stripRunningLine(prev: string) {
+    return prev.replace(RUNNING_LINE_STRIP_RE, "");
+  }
 
   // "Run on my PC": run with the real Python on the user's PC via the
   // local runner instead of Pyodide. Browser stays the default; the
@@ -343,32 +372,41 @@ export function usePyodideEngine(opts: {
     setRunDiagnostics(null);
     setOutput(`=== Executing ${targetFile.path} on your PC ===\n`);
     try {
+      setOutput((prev) => prev + "Connecting to runner…\n");
       if (!(await pingLocalRunner())) {
         setOutput((prev) => prev + LOCAL_RUNNER_NOT_RUNNING + "\n");
         return;
       }
+      // A GUI window may open on the desktop and mainloop blocks
+      // until it closes — say so, or the silent terminal reads stuck.
+      if (needsLocalRunner(targetFile.content ?? "")) {
+        setOutput((prev) => prev + "A window may have opened on your desktop — close it to finish the run.\n");
+      }
+      runStartedAtRef.current = Date.now();
+      setOutput((prev) => prev + "Running… 0s\n");
       const payload = files
         .filter((f) => f.type === "file")
         .map((f) => ({ path: f.path, content: f.content ?? "" }));
       const result = await runOnLocalRunner(payload, targetFile.path);
+      const elapsed = runElapsedSeconds();
       const err = parsePythonError(result.stderr);
       if (err) {
         setRunDiagnostics({ path: targetFile.path, items: [{ ...err, severity: "error" as const }] });
       }
       setOutput(
         (prev) =>
-          prev +
+          stripRunningLine(prev) +
           (result.stdout ? result.stdout + (result.stdout.endsWith("\n") ? "" : "\n") : "") +
           (result.stderr ? result.stderr + (result.stderr.endsWith("\n") ? "" : "\n") : "") +
           (result.timedOut
-            ? "=== Timed out (2 min limit) — close any open window and run again ===\n"
+            ? `=== Timed out after ${elapsed}s (2 min limit) — close any open window and run again ===\n`
             : result.exitCode === 0
-              ? "=== Finished (Exit 0) ===\n"
-              : `=== Finished (Exit ${result.exitCode}) ===\n`)
+              ? `=== Finished (Exit 0) in ${elapsed}s ===\n`
+              : `=== Finished (Exit ${result.exitCode}) in ${elapsed}s ===\n`)
       );
     } catch (e) {
       const msg = e instanceof Error ? e.message : String(e);
-      setOutput((prev) => prev + `Local runner error: ${msg}\n` + LOCAL_RUNNER_NOT_RUNNING + "\n");
+      setOutput((prev) => stripRunningLine(prev) + `Local runner error: ${msg}\n` + LOCAL_RUNNER_NOT_RUNNING + "\n");
     } finally {
       setIsRunning(false);
     }
@@ -399,7 +437,7 @@ export function usePyodideEngine(opts: {
     }
 
     if (!pyodideRef.current) {
-      setOutput((prev) => prev + "Python runtime is loading, please wait...\n");
+      setOutput((prev) => prev + "Loading Python…\n");
       const py = await initPyodide();
       if (!py) return;
     }
@@ -450,10 +488,14 @@ sys.stderr = sys.stdout
 sys.stdin = io.StringIO("")
 `);
 
+      runStartedAtRef.current = Date.now();
+      setOutput((prev) => prev + "Running… 0s\n");
+
       await py.runPythonAsync(code);
 
       const captured = py.runPython("sys.stdout.getvalue()");
-      setOutput((prev) => prev + (captured || "(Execution completed with no output)\n") + "\n=== Finished (Exit 0) ===\n");
+      const elapsed = runElapsedSeconds();
+      setOutput((prev) => stripRunningLine(prev) + (captured || "(Execution completed with no output)\n") + `\n=== Finished (Exit 0) in ${elapsed}s ===\n`);
       // A clean run can still warn (warnings.warn) — mark those lines.
       const runWarnings = parsePythonWarnings(typeof captured === "string" ? captured : "");
       if (runWarnings.length > 0) {
@@ -485,9 +527,9 @@ sys.stdin = io.StringIO("")
       }
       setOutput(
         (prev) =>
-          prev +
+          stripRunningLine(prev) +
           (captured ? captured + "\n" : "") +
-          `Traceback (most recent call last):\n${msg}\n=== Execution Failed ===\n`
+          `Traceback (most recent call last):\n${msg}\n=== Execution Failed in ${runElapsedSeconds()}s ===\n`
       );
     } finally {
       try {
