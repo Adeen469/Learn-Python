@@ -32,6 +32,10 @@ import {
 } from "@/lib/theme";
 import TwoFactorSettings from "@/components/TwoFactorSettings";
 import {
+  LOCAL_RUNNER_DOWNLOAD_URL,
+  pingLocalRunner,
+} from "@/app/editor/lib/local-runner";
+import {
   WARM_EVENT,
   clearAllSavedLessons,
   downloadLessonsAgain,
@@ -66,6 +70,58 @@ function CountdownUnit({ value, label }: { value: number; label: string }) {
         {label}
       </span>
     </span>
+  );
+}
+
+// Local runner, at the top of Settings: the runner is what lets the
+// editor run code with the real Python on the user's PC. Pings the
+// runner once on mount; plain English, not i18n keys.
+function LocalRunnerSettings() {
+  const [status, setStatus] = useState<"checking" | "connected" | "missing">("checking");
+  useEffect(() => {
+    let alive = true;
+    pingLocalRunner().then((ok) => {
+      if (alive) setStatus(ok ? "connected" : "missing");
+    });
+    return () => {
+      alive = false;
+    };
+  }, []);
+  return (
+    <>
+      <h2 className="mb-3 text-xs font-semibold uppercase tracking-wider text-neutral-500">
+        Local runner
+      </h2>
+      <div className="rounded-xl border border-neutral-800 bg-neutral-950 px-4 py-3">
+        {status === "checking" && <p className="text-sm text-neutral-400">Checking runner…</p>}
+        {status === "connected" && (
+          <p className="flex items-center gap-2 text-sm text-neutral-200">
+            <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-400" />
+            Runner connected — your PC is ready to run code.
+          </p>
+        )}
+        {status === "missing" && (
+          <>
+            <p className="text-sm text-neutral-300">
+              The local runner runs your code with the real Python on your PC.
+            </p>
+            <a
+              href={LOCAL_RUNNER_DOWNLOAD_URL}
+              download="runner.py"
+              className="mt-2 inline-flex items-center gap-1.5 rounded-lg bg-white px-3 py-1.5 text-sm font-medium text-black transition hover:bg-neutral-200"
+            >
+              <Download className="h-4 w-4" />
+              Download runner.py
+            </a>
+            <p className="mt-2 text-sm text-neutral-400">
+              1. Run it on your PC: python runner.py
+              <br />
+              2. Turn on &apos;Run on PC&apos; in the editor, then run the project from the browser.
+            </p>
+          </>
+        )}
+      </div>
+    </>
   );
 }
 
@@ -307,7 +363,9 @@ export default function SettingsPage() {
           </p>
         </div>
 
-        <h2 className="mb-3 text-xs font-semibold uppercase tracking-wider text-neutral-500">
+        <LocalRunnerSettings />
+
+        <h2 className="mb-3 mt-8 text-xs font-semibold uppercase tracking-wider text-neutral-500">
           {t.settingsPage.todaySection}
         </h2>
         <div className="rounded-xl border border-neutral-800 bg-neutral-950 px-4 py-3">

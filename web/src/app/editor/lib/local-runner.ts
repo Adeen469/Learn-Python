@@ -6,8 +6,25 @@
 
 export const LOCAL_RUNNER_PORT = 8765;
 export const LOCAL_RUNNER_URL = `http://127.0.0.1:${LOCAL_RUNNER_PORT}`;
-export const LOCAL_RUNNER_DOWNLOAD_URL =
-  "https://raw.githubusercontent.com/Adeen469/Learn-Python/main/web/local-runner/runner.py";
+// One-click download of the runner, served by the site itself
+// (/api/local-runner streams web/local-runner/runner.py) — no
+// raw-GitHub dance, which users kept tripping over.
+export const LOCAL_RUNNER_DOWNLOAD_URL = "/api/local-runner";
+// The user answered the download card once ("Download runner.py" or
+// "Already downloaded") — never ask again after that.
+export const RUNNER_DOWNLOADED_KEY = "lp_runner_downloaded";
+export function hasRunnerDownloadAnswer(): boolean {
+  try {
+    return window.localStorage.getItem(RUNNER_DOWNLOADED_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+export function markRunnerDownloaded(): void {
+  try {
+    window.localStorage.setItem(RUNNER_DOWNLOADED_KEY, "1");
+  } catch {}
+}
 // The runner kills runs at this limit; close GUI windows to see output.
 export const LOCAL_RUNNER_TIMEOUT_MS = 120_000;
 
@@ -93,10 +110,9 @@ export async function runOnLocalRunner(
 // when browser-mode code imports a module only real Python has.
 export const LOCAL_RUNNER_NOT_RUNNING = [
   "Local runner is not running — this code needs the real Python on your PC.",
-  "1. Download runner.py:",
-  `   ${LOCAL_RUNNER_DOWNLOAD_URL}`,
+  "1. Download runner.py — switch to 'Run on PC' and the card offers it, or get it from Settings.",
   "2. Run it on your PC: python runner.py",
-  "3. Turn on 'Run on my PC' in the editor and run again.",
+  "3. Run again in the editor.",
   "The full local terminal is a desktop-app feature — the desktop app is",
   "coming 12 Jan 2027. The runner is the way to get it now.",
 ].join("\n");

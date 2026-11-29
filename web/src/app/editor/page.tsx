@@ -26,8 +26,10 @@ import { loadPyodideRuntime, withTimeout } from "@/lib/pyodide-install";
 import {
   AlertCircle,
   Check,
+  Download,
   FileCode,
   Folder,
+  Globe,
   History,
   Loader2,
   Monitor,
@@ -56,6 +58,12 @@ import {
   writeLocalJson,
 } from "@/app/editor/lib/editor-utils";
 import { setEditorScope } from "@/app/editor/lib/editor-extensions";
+import {
+  LOCAL_RUNNER_DOWNLOAD_URL,
+  hasRunnerDownloadAnswer,
+  markRunnerDownloaded,
+  pingLocalRunner,
+} from "@/app/editor/lib/local-runner";
 import { usePyodideEngine } from "@/app/editor/hooks/usePyodideEngine";
 import { useEditorAi } from "@/app/editor/hooks/useEditorAi";
 import { useWorkspaceRepo } from "@/app/editor/hooks/useWorkspaceRepo";
@@ -499,6 +507,16 @@ export default function CodeEditorPage() {
   // box falls back to the default at confirm time.
   const [pushDialogOpen, setPushDialogOpen] = useState(false);
   const [pushDialogFiles, setPushDialogFiles] = useState<{ ready: string[]; skipped: string[] }>({ ready: [], skipped: [] });
+  // Runner download card: offered once when the user switches to PC
+  // mode and the runner is not up yet. Answering it ("Download" or
+  // "Already downloaded") hides it forever; dismissing with the X
+  // asks again on the next switch.
+  const [showRunnerCard, setShowRunnerCard] = useState(false);
+  async function switchToPcMode() {
+    engine.setRunMode("pc");
+    if (hasRunnerDownloadAnswer()) return;
+    if (!(await pingLocalRunner())) setShowRunnerCard(true);
+  }
   const [commitMessage, setCommitMessage] = useState("");
   const [generatingMessage, setGeneratingMessage] = useState(false);
   const messageEditedRef = useRef(false);
@@ -1364,21 +1382,40 @@ export default function CodeEditorPage() {
           }
           right={
             <>
-              {/* Run on my PC: real Python on the user's PC via the local
-                  runner (tkinter, real terminal). Browser Python stays
-                  the default; plain English, not an i18n key. */}
-              <button
-                type="button"
-                onClick={() => engine.setRunMode(engine.runMode === "pc" ? "browser" : "pc")}
-                title="Run on my PC — runs code with the real Python on your computer (needs the local runner)"
-                aria-pressed={engine.runMode === "pc"}
-                className={`flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium transition ${
-                  engine.runMode === "pc" ? "bg-neutral-800 text-white" : "text-neutral-300 hover:bg-neutral-800 hover:text-white"
-                }`}
+              {/* Run mode: where code runs — the PC's real Python via
+                  the local runner, or the browser Python (Pyodide).
+                  Both options stay visible so the active mode is
+                  obvious at a glance; plain English, not i18n keys. */}
+              <div
+                role="group"
+                aria-label="Run mode"
+                className="flex items-center rounded-md border border-neutral-800 bg-neutral-950 p-0.5"
               >
-                <Monitor className="h-3.5 w-3.5" />
-                {engine.runMode === "pc" ? "On my PC" : "Run on my PC"}
-              </button>
+                <button
+                  type="button"
+                  onClick={switchToPcMode}
+                  title="Run on PC — runs code with the real Python on your computer (needs the local runner)"
+                  aria-pressed={engine.runMode === "pc"}
+                  className={`flex items-center gap-1.5 rounded px-2 py-1 text-xs font-medium transition ${
+                    engine.runMode === "pc" ? "bg-neutral-800 text-white" : "text-neutral-400 hover:text-white"
+                  }`}
+                >
+                  <Monitor className="h-3.5 w-3.5" />
+                  Run on PC
+                </button>
+                <button
+                  type="button"
+                  onClick={() => engine.setRunMode("browser")}
+                  title="Run on browser — runs code with the browser Python (Pyodide)"
+                  aria-pressed={engine.runMode === "browser"}
+                  className={`flex items-center gap-1.5 rounded px-2 py-1 text-xs font-medium transition ${
+                    engine.runMode === "browser" ? "bg-neutral-800 text-white" : "text-neutral-400 hover:text-white"
+                  }`}
+                >
+                  <Globe className="h-3.5 w-3.5" />
+                  Run on browser
+                </button>
+              </div>
               <button
                 type="button"
                 onClick={() => setShowAi((v) => !v)}
@@ -1739,6 +1776,70 @@ export default function CodeEditorPage() {
           it within 5s (or the default stays). Clearing the box falls
           back to the default — a commit always has a message. */}
       {pushDialogOpen && openRepoState && (<PushDialog t={t} openRepoState={openRepoState} setPushDialogOpen={setPushDialogOpen} pushDialogFiles={pushDialogFiles} commitMessage={commitMessage} setCommitMessage={setCommitMessage} messageEditedRef={messageEditedRef} generatingMessage={generatingMessage} confirmPush={confirmPush} pushing={pushing} />)}
+
+      {/* Runner download card: shown when the user switches to "Run
+          on PC" and the runner is not up yet. Either answer hides it
+          forever; the X only dismisses it for now. Plain English,
+          not i18n keys. */}
+      {showRunnerCard && (
+        <div
+          role="dialog"
+          aria-label="Download the local runner"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 px-4"
+          onClick={() => setShowRunnerCard(false)}
+        >
+          <div
+            className="w-full max-w-sm rounded-xl border border-neutral-800 bg-neutral-950 px-5 py-4 shadow-2xl shadow-black/60"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-start justify-between gap-2">
+              <p className="text-sm font-semibold text-white">Run code on your PC</p>
+              <button
+                type="button"
+                onClick={() => setShowRunnerCard(false)}
+                aria-label="Dismiss"
+                className="shrink-0 rounded-md p-1 text-neutral-400 transition hover:bg-neutral-800 hover:text-white"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
+            <p className="mt-2 text-sm text-neutral-400">
+              Run on PC needs the local runner — a small program that runs your code with the real Python on your computer.
+            </p>
+            <p className="mt-2 text-sm text-neutral-400">
+              1. Download runner.py
+              <br />
+              2. Run it on your PC: python runner.py
+              <br />
+              3. Then run the project from the browser.
+            </p>
+            <div className="mt-4 flex flex-col gap-2">
+              <a
+                href={LOCAL_RUNNER_DOWNLOAD_URL}
+                download="runner.py"
+                onClick={() => {
+                  markRunnerDownloaded();
+                  setShowRunnerCard(false);
+                }}
+                className="flex items-center justify-center gap-1.5 rounded-lg bg-white px-4 py-2 text-sm font-medium text-black transition hover:bg-neutral-200"
+              >
+                <Download className="h-4 w-4" />
+                Download runner.py
+              </a>
+              <button
+                type="button"
+                onClick={() => {
+                  markRunnerDownloaded();
+                  setShowRunnerCard(false);
+                }}
+                className="rounded-lg border border-neutral-800 px-4 py-2 text-sm font-medium text-neutral-200 transition hover:bg-neutral-800 hover:text-white"
+              >
+                Already downloaded
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Repo-loaded toast: fires when the repo tree loads (file
           contents load lazily on open, so the toast is about the

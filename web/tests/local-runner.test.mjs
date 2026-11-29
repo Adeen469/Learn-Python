@@ -136,3 +136,68 @@ test("runner: --self-test passes", { skip: !hasPython }, async () => {
   assert.equal(r.status, 0, r.stderr);
   assert.match(r.stdout, /self-test OK/);
 });
+
+test("download route: streams runner.py; guidance points at the card / Settings", async () => {
+  const { readFileSync } = await import("node:fs");
+  // The download lives in the runner card (and in Settings), not in a
+  // header button — the button was removed on Maalik's order. The card
+  // link must still point at the site's own download route, not at
+  // raw GitHub (users kept tripping over the raw page, which shows
+  // code instead of downloading).
+  const page = readFileSync(join(webRoot, "src/app/editor/page.tsx"), "utf8");
+  assert.match(page, /href=\{LOCAL_RUNNER_DOWNLOAD_URL\}/);
+  assert.match(page, /Download runner\.py/);
+  assert.doesNotMatch(page, /Download runner\.py — runs the editor's code/);
+  const lib = readFileSync(join(webRoot, "src/app/editor/lib/local-runner.ts"), "utf8");
+  assert.match(lib, /LOCAL_RUNNER_DOWNLOAD_URL = "\/api\/local-runner"/);
+  assert.doesNotMatch(lib, /raw\.githubusercontent\.com/);
+  // The not-running guidance must point at the card / Settings, not
+  // at a header button that no longer exists.
+  assert.match(lib, /switch to 'Run on PC' and the card offers it/);
+  assert.match(lib, /get it from Settings/);
+  assert.doesNotMatch(lib, /in the editor header/);
+  // The route streams the repo file with an attachment disposition.
+  const route = readFileSync(join(webRoot, "src/app/api/local-runner/route.ts"), "utf8");
+  assert.match(route, /local-runner\/runner\.py/);
+  assert.match(route, /Content-Disposition/);
+  assert.match(route, /attachment; filename="runner\.py"/);
+  // The file is never imported, so the tracer would not ship it —
+  // the route would 404 on the deployment without this include.
+  const config = readFileSync(join(webRoot, "next.config.ts"), "utf8");
+  assert.match(config, /outputFileTracingIncludes/);
+  assert.match(config, /\/api\/local-runner/);
+  assert.match(config, /local-runner\/runner\.py/);
+});
+
+// Live check: the route serves the exact repo file bytes with the
+// right headers. Needs a production build (skipped otherwise — the
+// Playwright sandbox check covers the button click itself).
+test("download route: serves the exact repo runner.py as an attachment", async (t) => {
+  const { readFileSync, existsSync } = await import("node:fs");
+  if (!existsSync(join(webRoot, ".next", "BUILD_ID"))) {
+    t.skip("no production build present");
+    return;
+  }
+  const port = 18976;
+  const server = spawn(join(webRoot, "node_modules", ".bin", "next"), ["start", "-p", String(port)], {
+    cwd: webRoot,
+    stdio: "ignore",
+  });
+  try {
+    let res;
+    for (let i = 0; i < 60; i++) {
+      try {
+        res = await fetch(`http://127.0.0.1:${port}/api/local-runner`);
+        if (res.status === 200) break;
+      } catch {}
+      await new Promise((r) => setTimeout(r, 500));
+    }
+    assert.ok(res, "prod server did not come up");
+    assert.equal(res.status, 200);
+    assert.equal(res.headers.get("content-disposition"), 'attachment; filename="runner.py"');
+    const body = await res.text();
+    assert.equal(body, readFileSync(runnerPath, "utf8"));
+  } finally {
+    server.kill();
+  }
+});
