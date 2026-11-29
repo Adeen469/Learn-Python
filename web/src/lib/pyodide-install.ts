@@ -111,13 +111,22 @@ export async function installPackageInto(
         // R2-L24: the CDN wheel is fetched and its sha256 verified
         // against the self-hosted lockfile BEFORE micropip sees
         // it — a poisoned CDN file (or a MITM with a valid cert)
-        // must never reach the browser's Python. The verified
-        // bytes are installed from a blob URL, never from the CDN
-        // URL directly.
-        let blobUrl: string;
+        // must never reach the browser's Python.
+        //
+        // The verified bytes are installed from the Pyodide
+        // filesystem, NOT from a blob URL: micropip 0.8.0 only
+        // treats a string as a wheel URL when its parsed path ends
+        // in ".whl" — anything else is parsed as a Requirement,
+        // and a blob: URL is not a valid requirement, so
+        // micropip.install(blobUrl) threw InvalidRequirement
+        // (2026-11-28: 'pygame-ce' failed live with exactly that).
+        // An emfs: path ends in the real wheel file name, so
+        // micropip reads the verified bytes straight out of the
+        // virtual filesystem.
+        let wheelBytes: ArrayBuffer;
         try {
-          blobUrl = await withTimeout(
-            fetchVerifiedCdnWheel(wheel),
+          wheelBytes = await withTimeout(
+            fetchVerifiedCdnWheelBytes(wheel),
             CDN_WHEEL_INSTALL_TIMEOUT_MS,
             `Downloading '${name}' from the Pyodide CDN timed out after 5 minutes — check your connection and retry.`
           );
@@ -130,17 +139,24 @@ export async function installPackageInto(
               `could not be verified: ${msg}`,
           };
         }
+        const wheelPath = `/tmp/${wheel.fileName}`;
+        const wheelUrl = `emfs:${wheelPath}`;
         try {
+          pyodide.FS.writeFile(wheelPath, new Uint8Array(wheelBytes));
           await withTimeout(
             pyodide.runPythonAsync(
               "import micropip\n" +
-                `await micropip.install(${JSON.stringify(blobUrl)})`
+                `await micropip.install(${JSON.stringify(wheelUrl)})`
             ),
             CDN_WHEEL_INSTALL_TIMEOUT_MS,
             `Installing '${name}' from the Pyodide CDN timed out after 5 minutes — check your connection and retry.`
           );
         } finally {
-          URL.revokeObjectURL(blobUrl);
+          try {
+            pyodide.FS.unlink(wheelPath);
+          } catch {
+            // Already gone (or never written) — nothing to clean up.
+          }
         }
       }
     } else {
@@ -156,11 +172,44 @@ export async function installPackageInto(
   } catch (err: unknown) {
     const msg = err instanceof Error ? err.message : String(err);
     if (viaPyodide) {
+      // A wheel whose native code needs eval() to load (pygame-ce:
+      // its pygame_static.so runs EM_ASM/EM_JS at dynlib load, and
+      // the production CSP deliberately omits 'unsafe-eval') can
+      // never finish installing in the browser — proven 2026-11-28:
+      // the same wheel imports fine on the dev server (where the
+      // CSP allows eval) and fails here. Say so plainly instead of
+      // dumping the CSP EvalError traceback.
+      if (
+        msg.includes("unsafe-eval") &&
+        msg.includes("Content Security Policy")
+      ) {
+        return {
+          ok: false,
+          error:
+            `'${name}' needs native code the browser's security policy ` +
+            `blocks from loading here. Turn on 'Run on my PC' in the ` +
+            `editor to install and run it with real Python on your ` +
+            `computer instead.`,
+        };
+      }
       return {
         ok: false,
         error:
           `Could not load '${name}' — tried the wheel hosted on this site ` +
           `and the Pyodide CDN: ${msg}`,
+      };
+    }
+    // No pure-Python wheel exists (e.g. 'pygame' — compiled C that
+    // can never run in Pyodide). The raw failure is a multi-line
+    // traceback; the user only needs the verdict plus where the
+    // package CAN run: real Python via "Run on my PC".
+    if (msg.includes("Can't find a pure Python 3 wheel")) {
+      return {
+        ok: false,
+        error:
+          `'${name}' needs compiled code and cannot run in the browser. ` +
+          `Turn on 'Run on my PC' in the editor to install and run it ` +
+          `with real Python on your computer instead.`,
       };
     }
     return {
@@ -262,11 +311,14 @@ let lockfileCache: Promise<Record<string, { file_name?: string; sha256?: string 
   null;
 
 /** A CDN wheel: its URL plus the sha256 the self-hosted lockfile
-    pins for it. Both come from the lockfile — the URL is always
-    the exact wheel loadPackage would have fetched. */
+    pins for it, plus the real wheel file name (needed to install
+    the verified bytes from the Pyodide filesystem — see below).
+    Both come from the lockfile — the URL is always the exact wheel
+    loadPackage would have fetched. */
 export interface CdnWheel {
   url: string;
   sha256: string;
+  fileName: string;
 }
 
 /**
@@ -298,18 +350,22 @@ export async function cdnWheelFor(packageName: string): Promise<CdnWheel | null>
   const fileName = entry?.file_name;
   const sha256 = entry?.sha256;
   if (!fileName || !sha256) return null;
-  return { url: `${PYODIDE_CDN_WHEEL_BASE}${fileName}`, sha256 };
+  return { url: `${PYODIDE_CDN_WHEEL_BASE}${fileName}`, sha256, fileName };
 }
 
 /**
  * Fetch a CDN wheel and verify its sha256 against the lockfile
- * before it is installed. Returns a blob URL for the verified
- * bytes (micropip installs from that, never from the CDN URL).
- * Throws — never returns an unverified URL — on a fetch failure,
- * a hash mismatch, or a browser without Web Crypto (secure
- * contexts only: localhost + https).
+ * before it is installed. Returns the verified bytes — the caller
+ * writes them into the Pyodide filesystem and installs from an
+ * emfs: path (a blob URL must never reach micropip: see the
+ * fallback in installPackageInto). Throws — never returns
+ * unverified bytes — on a fetch failure, a hash mismatch, or a
+ * browser without Web Crypto (secure contexts only: localhost +
+ * https).
  */
-export async function fetchVerifiedCdnWheel(wheel: CdnWheel): Promise<string> {
+export async function fetchVerifiedCdnWheelBytes(
+  wheel: CdnWheel
+): Promise<ArrayBuffer> {
   if (typeof crypto === "undefined" || !crypto.subtle) {
     throw new Error(
       "this browser cannot verify the wheel's integrity (Web Crypto is unavailable)"
@@ -325,7 +381,7 @@ export async function fetchVerifiedCdnWheel(wheel: CdnWheel): Promise<string> {
   if (hex !== wheel.sha256.toLowerCase()) {
     throw new Error("its sha256 does not match the lockfile — refusing to install it");
   }
-  return URL.createObjectURL(new Blob([bytes], { type: "application/octet-stream" }));
+  return bytes;
 }
 
 /**

@@ -642,13 +642,15 @@ test("numpy install — installPackageInto detects loadPackage's silent failure 
   assert.ok(src.includes("loadedPackages"), "the check must use pyodide.loadedPackages");
   // The fallback installs the exact CDN wheel via micropip — but
   // only after verifying its sha256 against the self-hosted
-  // lockfile (R2-L24): the bytes are installed from a blob URL,
-  // never from the CDN URL directly.
+  // lockfile (R2-L24): the verified bytes are written to the
+  // Pyodide filesystem and installed from an emfs: path, never
+  // from the CDN URL directly — and never from a blob URL.
   assert.ok(src.includes("cdnWheelFor(name)"), "the fallback must resolve the CDN wheel for the package");
-  assert.ok(src.includes("fetchVerifiedCdnWheel(wheel)"), "the fallback must verify the CDN wheel before installing it");
+  assert.ok(src.includes("fetchVerifiedCdnWheelBytes(wheel)"), "the fallback must verify the CDN wheel before installing it");
   assert.ok(src.includes("crypto.subtle.digest(\"SHA-256\""), "verification must be a sha256 digest");
-  assert.ok(src.includes("URL.createObjectURL"), "verified bytes must be installed from a blob URL");
-  assert.ok(src.includes("URL.revokeObjectURL(blobUrl)"), "the blob URL must be revoked after install");
+  assert.ok(src.includes("pyodide.FS.writeFile(wheelPath"), "verified bytes must be written to the Pyodide filesystem");
+  assert.ok(src.includes("emfs:${wheelPath}"), "the wheel must be installed from an emfs: path ending in the real wheel file name");
+  assert.ok(src.includes("pyodide.FS.unlink(wheelPath)"), "the temp wheel file must be removed after install");
   assert.ok(src.includes("micropip.install"), "the fallback must install the CDN wheel via micropip");
   assert.ok(src.includes("PYODIDE_CDN_WHEEL_BASE"), "the CDN wheel base must be a named constant");
   assert.ok(src.includes("cdn.jsdelivr.net/pyodide/v0.27.2/full/"), "the CDN wheel base must be the jsDelivr full/ directory");
@@ -660,6 +662,110 @@ test("numpy install — installPackageInto detects loadPackage's silent failure 
   // The old misleading error is gone: a failed load must say both paths were tried.
   assert.ok(!src.includes("Could not load '${name}' from Pyodide:"), "the old 'Could not load from Pyodide' message must be replaced");
   assert.ok(src.includes("tried the wheel hosted on this site"), "the error must say both the self-hosted wheel and the CDN were tried");
+});
+
+// --- 2026-11-28: pygame-ce blob-URL regression (manifest-135) ---
+
+// Mirror of micropip 0.8.0 transaction.add_requirement: a string is
+// treated as a wheel URL only when its parsed path ends in ".whl";
+// anything else is parsed as a Requirement — and a blob: URL is not
+// a valid requirement name, so packaging raised InvalidRequirement
+// (Maalik's live log: installing 'pygame-ce' passed the blob URL
+// straight to micropip.install and died there).
+function micropipRoute(req) {
+  const path = new URL(req, "file:///").pathname;
+  if (path.endsWith(".whl")) return "wheel";
+  // A bare package name parses as a Requirement; anything else
+  // (a URL without a .whl path) does not.
+  if (/^[A-Za-z0-9._-]+(\[[^\]]*\])?\s*(===?|!==?|~=|>=?|<=?|==)?.*$/.test(req) && !req.includes("://")) {
+    return "requirement";
+  }
+  return "invalid-requirement";
+}
+
+test("regression: a blob: URL must never reach micropip as a requirement", () => {
+  // The exact input from Maalik's live failure.
+  assert.equal(
+    micropipRoute("blob:https://learnpythonprogram.vercel.app/b8275282-2822-477c-8ec5-1a824f798cc9"),
+    "invalid-requirement",
+    "micropip parses a blob: URL as a Requirement and throws InvalidRequirement — the installer must never hand it one"
+  );
+  // The fixed path: verified bytes live in the Pyodide FS and are
+  // installed from an emfs: path ending in the real wheel name.
+  assert.equal(
+    micropipRoute("emfs:/tmp/pygame_ce-2.5.5-cp312-cp312-emscripten_3_1_58_wasm32.whl"),
+    "wheel",
+    "an emfs: path ending in .whl is a wheel URL micropip accepts"
+  );
+  assert.equal(micropipRoute("pygame"), "requirement", "a plain name still routes to PyPI");
+  assert.equal(
+    micropipRoute("https://cdn.jsdelivr.net/pyodide/v0.27.2/full/numpy-2.2.6-cp312-cp312-emscripten_3_1_58_wasm32.whl"),
+    "wheel",
+    "an https: wheel URL still routes to the wheel path"
+  );
+  // Source-level guard: no blob URL is ever passed to micropip.
+  const src = read("src/lib/pyodide-install.ts");
+  assert.ok(!src.includes("micropip.install(${JSON.stringify(blobUrl)})"), "a blob URL must never be passed to micropip.install");
+  assert.ok(!src.includes("fetchVerifiedCdnWheel(wheel)"), "the old blob-URL fetcher must be gone");
+  assert.ok(src.includes("fetchVerifiedCdnWheelBytes"), "the verified wheel must be fetched as bytes");
+  assert.ok(src.includes("fileName: string"), "the CDN wheel must carry its real file name for the FS path");
+});
+
+// Mirror of the compiled-package short error in installPackageInto:
+// a "no pure wheel" micropip failure returns a one-line verdict
+// pointing at "Run on my PC" instead of the full traceback.
+function compiledPackageError(packageName, rawError) {
+  if (rawError.includes("Can't find a pure Python 3 wheel")) {
+    return (
+      `'${packageName}' needs compiled code and cannot run in the browser. ` +
+      `Turn on 'Run on my PC' in the editor to install and run it ` +
+      `with real Python on your computer instead.`
+    );
+  }
+  return null;
+}
+
+test("compiled package failure is short and points at 'Run on my PC'", () => {
+  const pygameTraceback =
+    "ValueError: Can't find a pure Python 3 wheel for 'pygame'.\n" +
+    "See: https://pyodide.org/en/stable/usage/faq.html#why-can-t-micropip-find-a-pure-python-wheel-for-a-package\n" +
+    "You can use `await micropip.install(..., keep_going=True)` to get a list of all packages with missing wheels.";
+  const short = compiledPackageError("pygame", pygameTraceback);
+  assert.ok(short, "a no-pure-wheel failure must map to the short error");
+  assert.ok(!short.includes("Traceback"), "the short error must not dump the traceback");
+  assert.ok(!short.includes("pyodide.org"), "the short error must not link the FAQ");
+  assert.ok(short.includes("Run on my PC"), "the short error must point at the local runner");
+  assert.ok(short.includes("compiled code"), "the short error must say why it cannot run in the browser");
+  assert.equal(compiledPackageError("flask", "Connection timed out"), null, "other failures keep their existing error");
+  const src = read("src/lib/pyodide-install.ts");
+  assert.ok(src.includes("Can't find a pure Python 3 wheel"), "the install must detect the no-pure-wheel failure");
+  assert.ok(src.includes("Turn on 'Run on my PC'"), "the short error must name the 'Run on my PC' toggle");
+});
+
+test("CSP-blocked native code fails honestly and points at 'Run on my PC'", () => {
+  // pygame-ce's pygame_static.so runs EM_ASM/EM_JS at dynlib load,
+  // which Emscripten eval()s — the production CSP deliberately
+  // omits 'unsafe-eval', so the load dies with a CSP EvalError.
+  // Proven 2026-11-28: the same wheel imports fine on the dev
+  // server (whose CSP allows eval) and fails here.
+  const cspTraceback =
+    "pyodide.ffi.JsException: EvalError: Evaluating a string as JavaScript violates " +
+    "the following Content Security Policy directive because 'unsafe-eval' is not " +
+    "an allowed source of script: script-src 'self' 'nonce-x' 'wasm-unsafe-eval' https://cdn.jsdelivr.net.";
+  const src = read("src/lib/pyodide-install.ts");
+  assert.ok(src.includes("unsafe-eval"), "the install must detect the CSP eval failure");
+  assert.ok(src.includes("Content Security Policy"), "the detection must name the CSP");
+  assert.ok(src.includes("needs native code the browser's security policy"), "the short error must say the browser policy blocks it");
+  assert.ok(src.includes("blocks from loading here"), "the short error must say it cannot load here");
+  assert.ok(
+    src.includes("Turn on 'Run on my PC' in the") &&
+      src.includes("editor to install and run it with real Python"),
+    "the CSP short error must point at the local runner"
+  );
+  assert.ok(
+    src.indexOf("unsafe-eval") < src.indexOf("Could not load '${name}' — tried the wheel hosted on this site"),
+    "the CSP branch must return before the long traceback error"
+  );
 });
 
 // --- L12/L15 mirrors: PyPI response guard + home_page validation ---
