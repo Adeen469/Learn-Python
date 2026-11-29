@@ -8,6 +8,10 @@ import {
   PYODIDE_DESCRIPTIONS,
 } from "@/lib/external-packages";
 import { installPackageInto } from "@/lib/pyodide-install";
+import {
+  LOCAL_RUNNER_DOWNLOAD_URL,
+  runnerNoteForPackage,
+} from "@/app/editor/lib/local-runner";
 import { useLanguage } from "@/lib/i18n";
 import {
   getStoredInstalledPackages,
@@ -82,6 +86,51 @@ interface ModulesPanelProps {
    * `onStage` reports each init step (which CDN is being tried,
    * timeouts, success) so the progress bar shows real progress. */
   ensurePyodide: (onStage?: (stage: string) => void) => Promise<boolean>;
+}
+
+// Runner note: shown next to a Modules search result for a package
+// the browser Python can never run. Names the package, says why, and
+// gives the five steps (install Python, get the runner, install the
+// package, switch on Run on PC, run from the browser). tkinter and
+// turtle ship with Python — they get no pip step ("included with
+// Python"), because `pip install tkinter` fails. The download link is
+// the same one the editor header button uses
+// (LOCAL_RUNNER_DOWNLOAD_URL) — never a second mechanism. Plain
+// English, like the other runner strings — not an i18n key.
+function RunnerNote({ pkg }: { pkg: string }) {
+  // tkinter and turtle ship with Python — no pip install for them.
+  const bundledWithPython = pkg === "tkinter" || pkg === "turtle";
+  return (
+    <div className="rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-xs leading-relaxed text-amber-100">
+      <p className="font-semibold text-amber-50">
+        You can&rsquo;t run &lsquo;{pkg}&rsquo; in the browser — it uses compiled code or a display the browser Python can&rsquo;t run.
+      </p>
+      <ol className="mt-1.5 list-decimal space-y-0.5 pl-4">
+        <li>Install Python on your PC.</li>
+        <li>
+          <a
+            href={LOCAL_RUNNER_DOWNLOAD_URL}
+            download="runner.py"
+            className="font-semibold text-white underline"
+          >
+            Download runner.py
+          </a>{" "}
+          and run it on your PC:{" "}
+          <code className="rounded bg-black/50 px-1 py-0.5 font-mono">python runner.py</code>
+        </li>
+        {bundledWithPython ? (
+          <li>&lsquo;{pkg}&rsquo; is included with Python — nothing to install.</li>
+        ) : (
+          <li>
+            Install this package on your PC:{" "}
+            <code className="rounded bg-black/50 px-1 py-0.5 font-mono">pip install {pkg}</code>
+          </li>
+        )}
+        <li>Turn on &lsquo;Run on PC&rsquo; in the editor.</li>
+        <li>Run your project from the browser.</li>
+      </ol>
+    </div>
+  );
 }
 
 export function ModulesPanel({ pyodideRef, ensurePyodide }: ModulesPanelProps) {
@@ -321,6 +370,14 @@ if '${pkgName}' in sys.modules:
     });
   }, [externalQuery, sourceFilter]);
 
+  // Runner note for the searches: when the query (external tab) or
+  // the found package (PyPI tab) names something the browser Python
+  // can never run (e.g. "pygame"), the note shows next to the
+  // result — even when the catalog has no match for it (e.g.
+  // "kivy"). A supported package (e.g. "numpy") gets no note.
+  const externalRunnerNote = runnerNoteForPackage(externalQuery);
+  const pypiRunnerNote = pypiResult ? runnerNoteForPackage(pypiResult.name) : null;
+
   return (
     // The panel scrolls inside the centre column (its own scrollbar):
     // a long package list must never push the editor page taller than
@@ -511,6 +568,8 @@ if '${pkgName}' in sys.modules:
             {filteredExternal.length === 0 && <> {t.modulesPage.noMatch}</>}
           </p>
 
+          {externalRunnerNote && <RunnerNote pkg={externalRunnerNote} />}
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
             {filteredExternal.map((pkg) => {
               const isInstalled = installedList.includes(pkg.name);
@@ -656,6 +715,12 @@ if '${pkgName}' in sys.modules:
                     </a>
                   ) : null}
                 </div>
+              </div>
+            )}
+
+            {pypiRunnerNote && (
+              <div className="mt-4">
+                <RunnerNote pkg={pypiRunnerNote} />
               </div>
             )}
           </div>

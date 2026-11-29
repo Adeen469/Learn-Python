@@ -54,6 +54,32 @@ export function needsLocalRunner(code: string): string | null {
   return null;
 }
 
+// Packages the browser Python can never run, by the name a user
+// searches for (lowercase; "-" and "_" are the same package). The
+// Modules search shows the runner note for these — kept small and
+// honest: only names that genuinely need compiled code or a display.
+// A name NOT here gets no note, even if it is not in the browser
+// catalog: it may still install fine as pure Python. Same idea as
+// UNSUPPORTED_MODULES above, but matched against a searched package
+// name instead of an import statement.
+export const RUNNER_ONLY_PACKAGES = [
+  "kivy",
+  "pygame",
+  "pygame-ce",
+  "pyqt5",
+  "pyside6",
+  "tkinter",
+  "turtle",
+  "wxpython",
+];
+
+// The searched package name, normalized, when it needs the local
+// runner — or null. The Modules note names this package.
+export function runnerNoteForPackage(name: string): string | null {
+  const norm = name.trim().toLowerCase().replace(/_/g, "-");
+  return RUNNER_ONLY_PACKAGES.includes(norm) ? norm : null;
+}
+
 // Is the runner up? Fast (1.5s) so a missing runner never stalls a run.
 export async function pingLocalRunner(): Promise<boolean> {
   try {
