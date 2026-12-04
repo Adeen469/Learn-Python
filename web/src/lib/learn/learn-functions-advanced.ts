@@ -1369,27 +1369,166 @@ print(list(Countdown(3)))`,
     ],
   },
   {
-    slug: "python-challenges-iterators",
-    title: "Code Challenge",
-    intro: "Time to practise iterators. This challenge asks you to build an iterator class that yields the square numbers 1, 4, 9, 16, and 25, one at a time.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      { type: "para", text: "Write a class called Squares that is its own iterator. It takes a number n when you create it, and then yields the squares of 1 up to n, one at a time. Use it to print the squares up to 5 as a list. The class must define __iter__ and __next__, and it must raise StopIteration when the squares are done." },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Store the target n and a counter i that starts at 1.",
-          "__iter__ should simply return self.",
-          "In __next__, raise StopIteration when i is greater than n.",
-          "The value to return is i * i, and then i grows by one.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "code",
-        title: "An iterator of square numbers",
-        code: `class Squares:
+    slug: "python-test-iterators",
+    title: "Take a Test",
+    intro:
+      "Test what you learned about iterators. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is an iterator, and what does it mean for something to be iterable?",
+          answer:
+            "An iterator is an object that hands out values one at a time. Lists, strings, and ranges are all iterable, which means you can get an iterator from them and pull their values one by one. The iter function takes an iterable and returns an iterator for it, and the next function then asks the iterator for its next value.",
+        },
+        {
+          question: "What happens when you call next on an iterator that has run out of values?",
+          answer:
+            "Each call to next moves one step forward, and when the values run out, next raises a StopIteration error. The iterator remembers its position, so nothing is ever given twice. To start again, call iter again on the original list to get a fresh iterator.",
+        },
+        {
+          question: "How does a for loop use iterators?",
+          answer:
+            "A for loop does exactly this work for you: it calls iter on the thing you loop over, then calls next again and again until StopIteration tells it to stop. That is why a for loop works the same way on lists, strings, dictionaries, files, and generators.",
+        },
+        {
+          question: "What two methods must a class define to be its own iterator?",
+          answer:
+            "A class can be its own iterator if it defines two methods. The __iter__ method returns the iterator itself, and the __next__ method returns the next value, or raises StopIteration when the values are done. For example, a countdown iterator counts down from its starting number and raises StopIteration when it reaches zero.",
+        },
+        {
+          question: "What happens to values you have already taken from an iterator?",
+          answer:
+            "An iterator is used up as you go: once you have taken every value, it is empty, and nothing is ever given twice. For example, after two next calls take Asha and Ravi from a list iterator, list() on what is left gives only Meera. Call iter again on the original list to get a fresh iterator.",
+        },
+        {
+          question: "When should you write an iterator class, and when is a generator better?",
+          answer:
+            "You rarely need to write your own iterator class. A generator function with yield does the same job in far fewer lines, so prefer a generator when you can. Write an iterator class only when you need the extra control that a class gives you, like keeping several pieces of state between values.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does iter do?",
+          options: [
+            "It turns an iterable into an iterator",
+            "It returns the last value of a list",
+            "It sorts the items of a list",
+            "It stops a loop at once",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "iter and next on a list",
+            code: `names = ["Asha", "Ravi", "Meera"]
+it = iter(names)
+print(next(it))
+print(next(it))
+print(list(it))`,
+            output: "Asha\nRavi\n['Meera']",
+          },
+          options: [
+            "Asha, Ravi, ['Meera']",
+            "Asha, Ravi, ['Asha', 'Ravi', 'Meera']",
+            "Meera, Ravi, ['Asha']",
+            "Asha, Ravi, []",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What happens when next is called after the values run out?",
+          options: [
+            "It returns None",
+            "It starts again from the first value",
+            "It raises StopIteration",
+            "It returns an empty string",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A loop is just iter and next",
+            code: `for letter in "abc":
+    print(letter)
+
+it = iter("abc")
+print(next(it))
+print(next(it))
+print(next(it))`,
+            output: "a\nb\nc\na\nb\nc",
+          },
+          options: [
+            "a, b, c, a, b, c",
+            "a, b, c only",
+            "abc, abc",
+            "a, b, c, then StopIteration is printed",
+          ],
+          correct: 0,
+        },
+        {
+          question: "How does a for loop know when to stop?",
+          options: [
+            "It counts the items first with len",
+            "It calls next until StopIteration tells it to stop",
+            "It checks for None after every item",
+            "It stops after 1000 items",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A countdown iterator class",
+            code: `class Countdown:
+    def __init__(self, start):
+        self.current = start
+    def __iter__(self):
+        return self
+    def __next__(self):
+        if self.current <= 0:
+            raise StopIteration
+        value = self.current
+        self.current -= 1
+        return value
+
+print(list(Countdown(3)))`,
+            output: "[3, 2, 1]",
+          },
+          options: ["[3, 2, 1]", "[1, 2, 3]", "[3, 2, 1, 0]", "[0, 1, 2, 3]"],
+          correct: 0,
+        },
+        {
+          question: "What must __iter__ return in a class that is its own iterator?",
+          options: [
+            "A new list of the values",
+            "The iterator itself, that is, self",
+            "The first value",
+            "None",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What must __next__ do when the values are done?",
+          options: [
+            "Return None",
+            "Return an empty list",
+            "Raise StopIteration",
+            "Return False",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "An iterator of square numbers",
+            code: `class Squares:
     def __init__(self, n):
         self.n = n
         self.i = 1
@@ -1403,31 +1542,80 @@ print(list(Countdown(3)))`,
         return value
 
 print(list(Squares(5)))`,
-        output: "[1, 4, 9, 16, 25]",
-      },
-      { type: "para", text: "The list call drives the iterator for you: it calls next again and again until StopIteration, collecting each square into a list. The squares are 1, 4, 9, 16, and 25, which are 1 squared, 2 squared, and so on up to 5 squared." },
-      {
-        type: "code",
-        title: "Taking values one at a time with next",
-        code: `squares = Squares(5)
+            output: "[1, 4, 9, 16, 25]",
+          },
+          options: [
+            "[1, 4, 9, 16, 25]",
+            "[1, 2, 3, 4, 5]",
+            "[1, 4, 9, 16, 25, 36]",
+            "[0, 1, 4, 9, 16]",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Taking values one at a time with next",
+            code: `class Squares:
+    def __init__(self, n):
+        self.n = n
+        self.i = 1
+    def __iter__(self):
+        return self
+    def __next__(self):
+        if self.i > self.n:
+            raise StopIteration
+        value = self.i * self.i
+        self.i += 1
+        return value
+
+squares = Squares(5)
 print(next(squares))
 print(next(squares))
 print(list(squares))`,
-        output: "1\n4\n[9, 16, 25]",
-      },
-      { type: "para", text: "The first two next calls take 1 and 4 out of the iterator, and the list call collects what is left: 9, 16, and 25. The iterator remembers its place, so no square is ever given twice." },
-      { type: "tip", text: "When you test an iterator, use list() to drive it and see all its values at once. Then try next() by hand to watch it hand out one value at a time." },
-    ],
+            output: "1\n4\n[9, 16, 25]",
+          },
+          options: [
+            "1, 4, [9, 16, 25]",
+            "1, 4, [1, 4, 9, 16, 25]",
+            "1, 4, [16, 25]",
+            "1, 4, []",
+          ],
+          correct: 0,
+        },
+        {
+          question: "How do you get a fresh iterator after one is used up?",
+          options: [
+            "Call next one more time",
+            "Call iter again on the original list",
+            "Call list on the old iterator",
+            "You cannot — the list is empty too",
+          ],
+          correct: 1,
+        },
+        {
+          question: "Which is the shorter way to make an iterator, instead of writing an iterator class?",
+          options: [
+            "A generator function with yield",
+            "A while loop with a counter",
+            "A list comprehension",
+            "A recursive function",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Change the Squares iterator to yield cubes instead of squares, and print the cubes up to 4.",
-      "Write an iterator that yields the even numbers from 2 up to 10.",
-      "Use next by hand to take the first two values from Squares(5), then print the rest with list.",
+      "Retake the test after re-reading the Iterators lesson.",
+      "Get an iterator from the string Python and print its first two letters with next.",
+      "Write an iterator class that counts up from 1 to 5, then use it in a for loop.",
     ],
     summary: [
-      "An iterator class needs __iter__ returning self and __next__ returning values.",
-      "__next__ raises StopIteration when the values are done.",
-      "list() drives an iterator to the end and collects its values.",
-      "The same class can be reused with a different n for a different run.",
+      "iter turns an iterable into an iterator; next pulls one value at a time.",
+      "When the values run out, next raises StopIteration.",
+      "A for loop is iter and next done for you, stopping at StopIteration.",
+      "A custom iterator needs __iter__ and __next__ methods.",
     ],
   },
   {
@@ -1485,55 +1673,205 @@ print(ceil(4.1))`,
     ],
   },
   {
-    slug: "python-challenges-modules",
-    title: "Code Challenge",
-    intro: "Time to practise modules by writing your own. This challenge asks you to put two helper functions in a module file and use them from a main program.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      { type: "para", text: "Create a file called mytools.py with two functions: add(a, b) that returns the sum, and multiply(a, b) that returns the product. Then create a second file called main.py in the same folder that imports mytools and prints add(3, 4) and multiply(3, 4). Run main.py and check the output." },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Both files must be in the same folder, or Python will not find the module.",
-          "In main.py, write import mytools at the top.",
-          "Call the functions with a dot: mytools.add(3, 4).",
-          "Run the program with python main.py from your terminal, not by running mytools.py.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "code",
-        title: "mytools.py - your own module",
-        code: `def add(a, b):
-    return a + b
+    slug: "python-test-modules",
+    title: "Take a Test",
+    intro:
+      "Test what you learned about modules. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a module, and how do you use one?",
+          answer:
+            "A module is a single file of Python code that holds useful functions and values. Python ships with many built-in modules, such as math for numbers and random for random values. The import statement loads a module into your program, and after that you use its tools with a dot, like math.pi for the value of pi.",
+        },
+        {
+          question: "What happens when you import a module twice?",
+          answer:
+            "When you import a module, Python finds the file, runs it once, and stores the result. Importing the same module again later does not run the file again, it reuses the stored copy. That is why a module file should only define functions and values, and not run a whole program when it is imported.",
+        },
+        {
+          question: "What is the difference between import math and from math import sqrt?",
+          answer:
+            "The line import math loads the whole module, and you call its tools with a dot, like math.sqrt(25). The line from math import sqrt imports just one tool by name, so you can call it directly as sqrt(25), which keeps your code shorter. You can also import several names at once, like from math import floor, ceil.",
+        },
+        {
+          question: "What does import math as m do, and why is it used?",
+          answer:
+            "You can give a module a shorter name with as, which is common for long module names. After import math as m, you write m.sqrt(81) and m.pi instead of math.sqrt(81) and math.pi. It saves typing and keeps the code short while still showing where each tool comes from.",
+        },
+        {
+          question: "Why should you avoid importing everything with a star?",
+          answer:
+            "You can import every name from a module with a star, but that is best avoided: it is hard to tell where each name came from, and names can clash with names from other modules or your own code. Import at the top of the file, one module per line, so a reader can see what the program depends on before reading any of its logic.",
+        },
+        {
+          question: "How do you write your own module and use it from another file?",
+          answer:
+            "A module you write yourself is just a .py file in the same folder as your program. If the file is called mytools.py, you import it with import mytools and call its functions as mytools.add(2, 3). Running mytools.py itself prints nothing, because it only defines functions, and the module file should only define things, not run code on import.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What is a module?",
+          options: [
+            "A single file of Python code that holds useful functions and values",
+            "A built-in function like print",
+            "A folder of Python files",
+            "A kind of variable",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Using the math module",
+            code: `import math
+print(math.pi)
+print(math.floor(3.7))
+print(math.ceil(3.2))`,
+            output: "3.141592653589793\n3\n4",
+          },
+          options: [
+            "3.141592653589793, 3, 4",
+            "3.14, 4, 3",
+            "3.141592653589793, 4, 3",
+            "pi, 3.7, 3.2",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Importing one tool by name",
+            code: `from math import sqrt
+print(sqrt(25))
+print(sqrt(2))`,
+            output: "5.0\n1.4142135623730951",
+          },
+          options: [
+            "5 then 1.4142135623730951",
+            "5.0 then 1.4142135623730951",
+            "25 then 2",
+            "5.0 then 1.41",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What happens when you import the same module a second time?",
+          options: [
+            "Python runs the module file again from the start",
+            "Python reuses the stored copy and does not run the file again",
+            "Python raises an ImportError",
+            "The module's functions are deleted",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "An alias for a module",
+            code: `import math as m
+print(m.sqrt(81))
+print(m.pi)
 
-def multiply(a, b):
-    return a * b`,
-        output: "(no output: mytools.py only defines functions, so running it prints nothing)",
-      },
-      {
-        type: "code",
-        title: "main.py - using your module",
-        code: `import mytools
+from math import floor, ceil
+print(floor(4.9))
+print(ceil(4.1))`,
+            output: "9.0\n3.141592653589793\n4\n5",
+          },
+          options: [
+            "9.0, 3.141592653589793, 4, 5",
+            "81, 3.14, 4, 5",
+            "9, 3.141592653589793, 5, 4",
+            "9.0, 3.14, 4, 4",
+          ],
+          correct: 0,
+        },
+        {
+          question: "How do you call sqrt after writing import math?",
+          options: [
+            "sqrt(25)",
+            "math.sqrt(25)",
+            "math->sqrt(25)",
+            "import.sqrt(25)",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "main.py - using your module",
+            code: `import mytools
 
 print(mytools.add(3, 4))
 print(mytools.multiply(3, 4))`,
-        output: "7\n12",
-      },
-      { type: "para", text: "Running main.py prints 7 and 12. The module file itself prints nothing when it is imported, because it only defines functions. If mytools.py also had print calls at the top level, they would run on import too, which is why module files should only define things." },
-      { type: "tip", text: "Give your module a clear name that says what it holds, like mytools or geometry. Avoid naming it the same as a built-in module, like math.py, because your file would hide the real one." },
-    ],
+            output: "7\n12",
+          },
+          options: ["7 then 12", "12 then 7", "34 then 34", "7 then 7"],
+          correct: 0,
+        },
+        {
+          question: "If mytools.py only defines functions, what happens when you run it on its own?",
+          options: [
+            "It prints the function names",
+            "It prints nothing",
+            "It raises an error",
+            "It runs main.py instead",
+          ],
+          correct: 1,
+        },
+        {
+          question: "Why should you avoid from math import *?",
+          options: [
+            "It is slower than import math",
+            "It is hard to tell where each name came from, and names can clash",
+            "It only works for the math module",
+            "It imports nothing at all",
+          ],
+          correct: 1,
+        },
+        {
+          question: "How do you import a module you wrote yourself, called mytools.py, in the same folder?",
+          options: [
+            "import mytools.py",
+            "import mytools",
+            "from mytools.py import all",
+            "load mytools",
+          ],
+          correct: 1,
+        },
+        {
+          question: "Where should import statements go in a file?",
+          options: [
+            "At the top of the file, one module per line",
+            "At the bottom of the file",
+            "Inside every function that needs them",
+            "Only in the main file, never in a module",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which of these is a built-in module named in the lesson?",
+          options: ["random", "pandas", "requests", "flask"],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Add a function subtract(a, b) to mytools.py and call it from main.py.",
-      "Add a variable called VERSION = 1.0 to mytools.py and print it from main.py.",
-      "Create a second module called greetings.py with a function hello(name), and import it in main.py.",
+      "Retake the test after re-reading the Modules lesson.",
+      "Import the random module and print a random integer between 1 and 10 with random.randint.",
+      "Import the math module as m and print m.sqrt(144) and m.factorial(4).",
     ],
     summary: [
-      "Your own module is just a .py file with functions and values in it.",
-      "Import it by its file name without the .py ending.",
-      "Call its functions with a dot: mytools.add(3, 4).",
-      "Module files should only define things, not run code on import.",
+      "A module is a file of reusable Python code, such as math or random.",
+      "Use import to load a module, then call its tools with a dot.",
+      "from math import sqrt imports one tool by name.",
+      "as gives a module a shorter nickname; star imports are best avoided.",
     ],
   },
   {
