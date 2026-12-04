@@ -838,61 +838,199 @@ for i in range(len(names)):
     ],
   },
   {
-    slug: "python-challenges-range",
-    title: "Code Challenge",
-    intro: "Time to practise range. This challenge asks you to add up the even numbers from 2 to 20 and to print a multiplication table, both with range and a step.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      { type: "para", text: "First, use range with a step of 2 to add up all the even numbers from 2 to 20, and print the total. Second, use range to print the multiplication table of 7, from 7 x 1 up to 7 x 5. Both parts need only a loop and range, nothing else." },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "range(2, 21, 2) gives the even numbers 2, 4, 6, all the way to 20.",
-          "Start the total at 0 and add each number to it inside the loop.",
-          "For the table, loop over range(1, 6) and print 7 times the loop number.",
-          "An f-string like f\"7 x {n} = {7 * n}\" prints one row of the table.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "code",
-        title: "Even total and the table of 7",
-        code: `total = 0
+    slug: "python-test-range",
+    title: "Take a Test",
+    intro:
+      "Test what you learned about range. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What does range give you, and how is it different from a list?",
+          answer:
+            "The range function makes a lazy sequence that produces numbers one at a time, not a list. Because it does not build all the numbers at once, it uses almost no memory even for a range of a million. You can turn it into a list to see its numbers, or use it straight in a for loop.",
+        },
+        {
+          question: "What do the one, two, and three number forms of range do?",
+          answer:
+            "With one number, range stops before that number, so range(5) gives 0 to 4. With two numbers, the first is the start and the second is the stop, which is never included. With three numbers, the third is the step, and a negative step counts downwards.",
+        },
+        {
+          question: "Why is the stop value of range never included, and what mistake does that cause?",
+          answer:
+            "Range never includes its stop value: range(1, 5) gives 1, 2, 3, 4, never 5. This off-by-one is the most common range mistake, so you should check your stop value twice. If you want the numbers 1 to 10, you must write range(1, 11), not range(1, 10).",
+        },
+        {
+          question: "How do you use range in a for loop, and when is range(len(...)) useful?",
+          answer:
+            "The most common use of range is a for loop that runs a fixed number of times, with the loop variable taking each value in the range in turn. Using range(len(names)) gives you both the index and the item, which is useful when you need the position as well as the value. If you only need the values, loop over the list directly, and if you need both, enumerate is often clearer than range(len(...)).",
+        },
+        {
+          question: "How does a step change what range gives you?",
+          answer:
+            "A step sets the gap between numbers: range(0, 10, 2) gives the even numbers 0, 2, 4, 6, 8, and a step of -1 with a high start counts down, like range(5, 0, -1) giving 5, 4, 3, 2, 1. Putting the pattern in range with a step is shorter and faster than testing every number inside the loop.",
+        },
+        {
+          question: "How would you add up the even numbers from 2 to 20 using range?",
+          answer:
+            "Use range with a step of 2, like range(2, 21, 2), which gives the even numbers 2, 4, 6, all the way to 20. Start a total at 0 and add each number to it inside the loop, which gives 110. The step is what makes the loop visit only the even numbers, so no if check is needed inside the loop.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does range(5) give you?",
+          options: [
+            "The numbers 1, 2, 3, 4, 5",
+            "The numbers 0, 1, 2, 3, 4",
+            "A list of five copies of 5",
+            "The single number 5",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "The three forms of range",
+            code: `print(list(range(5)))
+print(list(range(2, 8)))
+print(list(range(0, 10, 2)))
+print(list(range(5, 0, -1)))`,
+            output: "[0, 1, 2, 3, 4]\n[2, 3, 4, 5, 6, 7]\n[0, 2, 4, 6, 8]\n[5, 4, 3, 2, 1]",
+          },
+          options: [
+            "[0, 1, 2, 3, 4], [2, 3, 4, 5, 6, 7], [0, 2, 4, 6, 8], [5, 4, 3, 2, 1]",
+            "[1, 2, 3, 4, 5], [2, 3, 4, 5, 6, 7, 8], [0, 2, 4, 6, 8, 10], [5, 4, 3, 2, 1, 0]",
+            "[0, 1, 2, 3, 4], [2, 3, 4, 5, 6, 7], [2, 4, 6, 8, 10], [5, 4, 3, 2, 1]",
+            "[0, 1, 2, 3, 4, 5], [2, 3, 4, 5, 6, 7], [0, 2, 4, 6, 8], [5, 4, 3, 2, 1, 0]",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Is the stop value ever included in a range?",
+          options: [
+            "Yes, always",
+            "Yes, when the step is 1",
+            "No, never",
+            "Only when the start is 0",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What does list(range(1, 5)) give?",
+          options: ["[1, 2, 3, 4]", "[1, 2, 3, 4, 5]", "[0, 1, 2, 3, 4]", "[1, 2, 3]"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Repeating work with range",
+            code: `for i in range(3):
+    print("Step", i)`,
+            output: "Step 0\nStep 1\nStep 2",
+          },
+          options: [
+            "Step 1, Step 2, Step 3",
+            "Step 0, Step 1, Step 2",
+            "Step 0, Step 1, Step 2, Step 3",
+            "Step 3 three times",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Indexes with range",
+            code: `names = ["Asha", "Ravi", "Meera"]
+for i in range(len(names)):
+    print(i, names[i])`,
+            output: "0 Asha\n1 Ravi\n2 Meera",
+          },
+          options: [
+            "Asha, Ravi, Meera",
+            "0 Asha, 1 Ravi, 2 Meera",
+            "1 Asha, 2 Ravi, 3 Meera",
+            "0 Asha, 1 Ravi, 2 Meera, 3 Meera",
+          ],
+          correct: 1,
+        },
+        {
+          question: "Which range gives the even numbers from 2 to 20?",
+          options: [
+            "range(2, 20, 2)",
+            "range(2, 21, 2)",
+            "range(1, 20, 2)",
+            "range(0, 20, 2)",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Even total",
+            code: `total = 0
 for n in range(2, 21, 2):
     total = total + n
-print(total)
-
-for n in range(1, 6):
-    print("7 x", n, "=", 7 * n)`,
-        output: "110\n7 x 1 = 7\n7 x 2 = 14\n7 x 3 = 21\n7 x 4 = 28\n7 x 5 = 35",
-      },
-      { type: "para", text: "The total is 110, which you can check by hand: 2 + 4 + 6 + 8 + 10 + 12 + 14 + 16 + 18 + 20. The step of 2 in range is what makes the loop visit only the even numbers, so no if check is needed inside the loop." },
-      {
-        type: "code",
-        title: "Odd total and the table of 9",
-        code: `total = 0
+print(total)`,
+            output: "110",
+          },
+          options: ["100", "110", "90", "210"],
+          correct: 1,
+        },
+        {
+          question: "What does list(range(0, 10, 3)) give?",
+          options: ["[0, 3, 6, 9]", "[0, 3, 6, 9, 12]", "[3, 6, 9]", "[0, 2, 4, 6, 8]"],
+          correct: 0,
+        },
+        {
+          question: "What does list(range(5, 0, -1)) give?",
+          options: [
+            "[5, 4, 3, 2, 1]",
+            "[5, 4, 3, 2, 1, 0]",
+            "[4, 3, 2, 1, 0]",
+            "An empty list",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Odd total",
+            code: `total = 0
 for n in range(1, 20, 2):
     total = total + n
-print(total)
-
-for n in range(1, 6):
-    print("9 x", n, "=", 9 * n)`,
-        output: "100\n9 x 1 = 9\n9 x 2 = 18\n9 x 3 = 27\n9 x 4 = 36\n9 x 5 = 45",
-      },
-      { type: "para", text: "The odd numbers from 1 to 19 add up to 100, and the same loop shape prints the table of 9. Only the start, the step, and the number in the print changed." },
-      { type: "tip", text: "When a loop needs a pattern like every second number, put the pattern in range with a step instead of testing every number inside the loop. It is shorter and faster." },
-    ],
+print(total)`,
+            output: "100",
+          },
+          options: ["99", "100", "110", "90"],
+          correct: 1,
+        },
+        {
+          question: "Why does range use almost no memory even for a range of a million?",
+          options: [
+            "Because it stores the numbers as text",
+            "Because it is a lazy sequence that produces numbers one at a time",
+            "Because it only works up to 1000",
+            "Because it deletes each number after printing it",
+          ],
+          correct: 1,
+        },
+      ],
+    },
     practice: [
-      "Use range to add up the odd numbers from 1 to 19 and print the total.",
-      "Print the multiplication table of 9 from 9 x 1 to 9 x 10.",
+      "Retake the test after re-reading the Range lesson.",
+      "Print the numbers from 1 to 10 using range, then print them again in reverse using a negative step.",
       "Use range with a step of 5 to print 0, 5, 10, 15, 20, and 25.",
     ],
     summary: [
-      "range with a step visits only the numbers in the pattern you want.",
-      "Adding inside a loop builds a total one step at a time.",
-      "range(1, 6) gives 1 to 5, because the stop value is never included.",
-      "Put the pattern in range instead of testing inside the loop.",
+      "range makes a lazy sequence of numbers; it is not a list.",
+      "range(stop) starts at 0; range(start, stop) sets both ends; range(start, stop, step) sets the step.",
+      "The stop value is never included in the sequence.",
+      "Use range in a for loop to repeat work a fixed number of times.",
     ],
   },
   {
@@ -946,62 +1084,222 @@ print(sum(scores))`,
     ],
   },
   {
-    slug: "python-challenges-arrays",
-    title: "Code Challenge",
-    intro: "Time to practise arrays. This challenge asks you to work out the highest, lowest, and average score in an array, and then to reverse the array.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      { type: "para", text: "Create an integer array with the scores [88, 92, 75, 92, 90]. Print the highest score, the lowest score, and the average. Then reverse the array in place with its reverse method and print the result as a list." },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "The built-in max and min work on arrays just as they work on lists.",
-          "The average is sum(scores) / len(scores).",
-          "The reverse method changes the array itself and returns None, so do not assign its result.",
-          "Wrap the array in list() to print it as a plain list.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "code",
-        title: "Scores in an array",
-        code: `from array import array
+    slug: "python-test-arrays",
+    title: "Take a Test",
+    intro:
+      "Test what you learned about arrays. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "How is an array different from a list?",
+          answer:
+            "A Python list can hold numbers, strings, and other values mixed together, but an array cannot: every item in an array has the same type, fixed by a typecode letter when you create it. The typecode i means signed integers, f means floating point numbers, and d means double precision floats.",
+        },
+        {
+          question: "Why would you use an array instead of a list?",
+          answer:
+            "Arrays store numbers more compactly than lists, because each item takes only the space its type needs. For everyday programs a list is the right choice. Arrays matter when you work with large amounts of numbers, or when you exchange data with code written in C.",
+        },
+        {
+          question: "How do you create an array, and what does its typecode mean?",
+          answer:
+            "You import array from the array module and write array(\"i\", [10, 20, 30]), where \"i\" is the typecode for signed integers. The typecode is stored on the array itself, and you can read it with the typecode attribute. Other typecodes are f for floating point numbers and d for double precision floats.",
+        },
+        {
+          question: "What can you do with an array, just like with a list?",
+          answer:
+            "Arrays support indexing, negative indexes, len, and append, just like lists. You can change an item by its index, insert and remove items, and convert an array to a list with list(). Built-in functions like max, min, sum, and len also work on arrays, because an array behaves like a sequence.",
+        },
+        {
+          question: "What happens if you put a value of the wrong type into an array?",
+          answer:
+            "Trying to put a value of the wrong type into an array, like a string into an integer array, raises a TypeError. The array only accepts values that fit its typecode, which is what keeps its storage compact.",
+        },
+        {
+          question: "Is the array module the same as a numpy array?",
+          answer:
+            "No. The array module is built in and needs no install, but it is a simple container for numbers of one type. Numpy arrays are far more powerful, but they need numpy installed. Reach for a list first, and use the array module only when you need many numbers of one type stored compactly, or when another library asks for an array.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What must be true of every item in an array?",
+          options: [
+            "Every item must be the same type",
+            "Every item must be a number",
+            "Every item must be a string",
+            "Items can be mixed, just like in a list",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Creating and using an array",
+            code: `from array import array
+
+nums = array("i", [10, 20, 30])
+nums.append(40)
+print(nums)
+print(nums[0], nums[-1], len(nums))
+print(nums.typecode)`,
+            output: "array('i', [10, 20, 30, 40])\n10 40 4\ni",
+          },
+          options: [
+            "array('i', [10, 20, 30, 40]), 10 40 4, i",
+            "[10, 20, 30, 40], 10 40 4, i",
+            "array('i', [10, 20, 30]), 10 30 3, i",
+            "array('i', [10, 20, 30, 40]), 10 30 4, int",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does the typecode \"i\" mean?",
+          options: [
+            "Signed integers",
+            "Floating point numbers",
+            "Double precision floats",
+            "Strings",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Changing items and converting to a list",
+            code: `from array import array
+
+scores = array("i", [88, 92, 75])
+scores[1] = 95
+print(scores)
+print(list(scores))
+print(sum(scores))`,
+            output: "array('i', [88, 95, 75])\n[88, 95, 75]\n258",
+          },
+          options: [
+            "array('i', [88, 92, 75]), [88, 92, 75], 255",
+            "array('i', [88, 95, 75]), [88, 95, 75], 258",
+            "array('i', [88, 95, 75]), [88, 95, 75], 255",
+            "[88, 95, 75], [88, 95, 75], 258",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What happens if you put a string into an integer array?",
+          options: [
+            "The string is converted to a number",
+            "It raises a TypeError",
+            "The array becomes a list",
+            "The string is stored as 0",
+          ],
+          correct: 1,
+        },
+        {
+          question: "How do you convert an array to a list?",
+          options: [
+            "array.to_list()",
+            "list(array)",
+            "array.as_list()",
+            "str(array)",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Scores in an array",
+            code: `from array import array
 
 scores = array("i", [88, 92, 75, 92, 90])
 print(max(scores))
 print(min(scores))
-print(sum(scores) / len(scores))
+print(sum(scores) / len(scores))`,
+            output: "92\n75\n87.4",
+          },
+          options: ["92, 75, 87.4", "90, 75, 87.4", "92, 88, 85.0", "92, 75, 85.0"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Reversing an array",
+            code: `from array import array
+
+scores = array("i", [88, 92, 75, 92, 90])
 scores.reverse()
 print(list(scores))`,
-        output: "92\n75\n87.4\n[90, 92, 75, 92, 88]",
-      },
-      { type: "para", text: "The average is 87.4, because the five scores add up to 437 and 437 divided by 5 is 87.4. The reversed list starts with 90, which was the last item, and ends with 88, which was the first." },
-      {
-        type: "code",
-        title: "Temperatures in an array",
-        code: `from array import array
+            output: "[90, 92, 75, 92, 88]",
+          },
+          options: [
+            "[90, 92, 75, 92, 88]",
+            "[88, 92, 75, 92, 90]",
+            "[88, 92, 75, 92]",
+            "None",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does the reverse method return?",
+          options: [
+            "The reversed array",
+            "A new reversed list",
+            "None — it changes the array in place",
+            "True when the array is reversed",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Temperatures in an array",
+            code: `from array import array
 
 temps = array("i", [21, 25, 19, 28, 23])
 print(max(temps) - min(temps))
-print(sum(temps) / len(temps))
-temps.reverse()
-print(list(temps))`,
-        output: "9\n23.2\n[23, 28, 19, 25, 21]",
-      },
-      { type: "para", text: "The same max, min, and sum calls work on a second array. The temperatures range over 9 degrees, their average is 23.2, and reversing the array puts 23 first and 21 last." },
-      { type: "tip", text: "Built-in functions like max, min, sum, and len work on arrays, because an array behaves like a sequence. You only need array-specific methods for things lists do differently." },
-    ],
+print(sum(temps) / len(temps))`,
+            output: "9\n23.2",
+          },
+          options: ["9 then 23.2", "9 then 23.0", "7 then 23.2", "28 then 19"],
+          correct: 0,
+        },
+        {
+          question: "Which of these works on an array?",
+          options: [
+            "Only append — indexing and len do not work",
+            "Indexing, negative indexes, len, and append, just like a list",
+            "Only reading, never changing items",
+            "Only max and min, nothing else",
+          ],
+          correct: 1,
+        },
+        {
+          question: "For everyday programs, which container should you reach for first?",
+          options: [
+            "An array, because it is always faster",
+            "A list — use the array module only when you need many numbers of one type stored compactly",
+            "A numpy array, because the array module is too slow",
+            "A tuple, because arrays cannot be changed",
+          ],
+          correct: 1,
+        },
+      ],
+    },
     practice: [
+      "Retake the test after re-reading the Arrays lesson.",
+      "Create an integer array of the numbers 5, 10, 15, and 20, then append 25 and print it.",
       "Create an array of five temperatures and print the difference between the highest and the lowest.",
-      "Add two more scores to the array, then print the new average.",
-      "Sort the scores by converting the array to a list, sorting it, and printing the result.",
     ],
     summary: [
-      "max, min, sum, and len work on arrays just like on lists.",
-      "The average of numbers is their sum divided by how many there are.",
-      "The reverse method changes the array in place and returns None.",
-      "Convert an array to a list with list() when you want list behaviour.",
+      "An array holds items of one type only, fixed by a typecode like i or f.",
+      "Arrays support indexing, len, append, and item assignment like lists.",
+      "Arrays store numbers more compactly than lists.",
+      "For everyday programs, a list is usually the right choice.",
     ],
   },
   {
