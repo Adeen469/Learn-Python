@@ -985,31 +985,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "match case likho jo Saturday aur Sunday ke liye 'Weekend' aur baaki dinon ke liye 'Weekday' print kare.",
     ],
   },
-  "python-challenges-match": {
-    title: "Code Challenge",
-    intro: "match case ke baare mein tumne jo seekha hai, use test karne ka ek chhota challenge hai. Solution padhne se pehle khud try karo.",
-    blocks: {
-      0: { text: "Challenge" },
-      1: { text: "Ek program likho jo 1 se 12 tak month number le aur season print kare: December, January, aur February ke liye Winter; March, April, aur May ke liye Spring; June, July, aur August ke liye Summer; aur September, October, aur November ke liye Autumn. Har season ke liye ek case wala match statement use karo, aur invalid month number ke liye underscore case use karo." },
-      2: { text: "Hints" },
-      3: { items: ["Ek case vertical bar se kai values match kar sakta hai: case 12 | 1 | 2.", "Underscore case har month number ko catch karta hai jo 1 se 12 tak nahi hai.", "Har season ke liye ek case likho, isliye program mein chaar cases aur default honge."] },
-      4: { text: "Solution" },
-      5: { text: "Ye ek sahi solution hai, jo output mein dikhaya gaya sample month use karta hai." },
-      7: { text: "Month 11 aakhri season case se match karta hai, isliye program Autumn print karta hai. Har case teen months ko vertical bars se group karta hai, jo har season ke liye teen alag cases likhne se bahut chhota hai." },
-      9: { text: "Jab kai values ko ek hi kaam karna ho, to unhe vertical bars ke saath ek case mein group karo, bajaye same block ko teen baar likhne ke." },
-    },
-    summary: [
-      "match ek value ko kai cases se compare karta hai aur pehla match chalata hai.",
-      "Vertical bar kai values ko ek case mein group karta hai.",
-      "Underscore case har value ko catch karta hai jo kisi se match nahi hui.",
-      "Jo values ek hi outcome share karti hain unhe group karo, bajaye same block repeat karne ke.",
-    ],
-    practice: [
-      "Challenge month 7 ke saath solve karo aur season check karo.",
-      "match case likho jo month ke number se usme kitne din hain ye print kare.",
-      "match case likho jo 6 aur 7 ke liye 'Weekend' aur 1 se 5 ke liye 'Weekday' print kare.",
-    ],
-  },
   "python-while-loops": {
     title: "While Loops",
     intro: "while loop ek block ko tab tak repeat karta hai jab tak condition true rehti hai. Use tab karo jab tumhe pehle se nahi pata ki loop kitni baar chalna chahiye.",
@@ -1031,31 +1006,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "while loop use karke 10 se 1 tak ke numbers print karo.",
       "while loop use karke 1, 2, 3, aur aise hi numbers add karo jab tak total 50 se zyada na ho jaye, phir total print karo.",
       "Loop likho jo user se baar-baar number maangta rahe jab tak woh 0 type na kare.",
-    ],
-  },
-  "python-challenges-while-loops": {
-    title: "Code Challenge",
-    intro: "while loops ke baare mein tumne jo seekha hai, use test karne ka ek chhota challenge hai. Solution padhne se pehle khud try karo.",
-    blocks: {
-      0: { text: "Challenge" },
-      1: { text: "Ek program likho jo guessing game khele. Secret number 7 hai. Player se guess maangte raho jab tak woh sahi guess na kare. Har galat guess ke baad print karo ki secret number guess se higher hai ya lower hai. Jab woh sahi guess kare, to print karo ki kitne guesses lage." },
-      2: { text: "Hints" },
-      3: { items: ["while True loop tab tak poochta rehta hai jab tak break use roke na.", "Har guess ko counter se gino jo 0 se shuru hota hai aur har round mein 1 add karta hai.", "Higher ya Lower print karne ke liye guess ko secret number se compare karo.", "Jab guess sahi ho to loop se break karo."] },
-      4: { text: "Solution" },
-      5: { text: "Ye ek sahi solution hai. Neeche wala sample run real input ki jagah guesses ki fixed list use karta hai, isliye output har baar same rehta hai: player pehle 3, phir 9, phir 7 guess karta hai." },
-      7: { text: "Loop teen baar chalta hai. Pehla guess bahut kam hai, doosra bahut zyada hai, aur teesra sahi hai, isliye break loop ko khatam karta hai. Real game mein, fixed list ki jagah input use karo, jaise guess = int(input('Guess a number: '))." },
-      9: { text: "break wala while True loop us game ka standard pattern hai jo tab tak chalta rehta hai jab tak player jeet na jaye. Make sure karo ki loop ke har path se break tak pahuncha ja sake." },
-    },
-    summary: [
-      "while True loop tab tak repeat karta hai jab tak break use roke na.",
-      "Hint dene ke liye har guess ko secret number se compare karo.",
-      "Guesses ko counter se gino jo har round mein 1 add karta hai.",
-      "while True loop ke har path se break tak pahuncha ja sakna chahiye.",
-    ],
-    practice: [
-      "Challenge real input aur apne secret number ke saath solve karo.",
-      "Game ko aisa badlo ki player ko sirf 5 guesses milen, while condition mein counter use karke.",
-      "while loop likho jo number ko tab tak double karta rahe jab tak woh 1000 se bada na ho jaye.",
     ],
   },
   "python-for-loops": {

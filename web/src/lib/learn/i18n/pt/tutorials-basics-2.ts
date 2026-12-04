@@ -985,31 +985,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Escreva um match case que imprime \"Weekend\" para sábado e domingo e \"Weekday\" para os outros dias.",
     ],
   },
-  "python-challenges-match": {
-    title: "Desafio de código",
-    intro: "Um pequeno desafio para testar o que você aprendeu sobre match case. Tente resolver sozinho antes de ler a solução.",
-    blocks: {
-      0: { text: "O desafio" },
-      1: { text: "Escreva um programa que recebe um número de mês de 1 a 12 e imprime a estação: Winter para dezembro, janeiro e fevereiro; Spring para março, abril e maio; Summer para junho, julho e agosto; e Autumn para setembro, outubro e novembro. Use uma instrução match com um case por estação e um case com sublinhado para um número de mês inválido." },
-      2: { text: "Dicas" },
-      3: { items: ["Um case pode corresponder a vários valores com uma barra vertical: case 12 | 1 | 2.", "O case com sublinhado pega todos os números de mês que não são de 1 a 12.", "Escreva um case por estação, para que o programa tenha quatro cases mais o padrão."] },
-      4: { text: "A solução" },
-      5: { text: "Aqui está uma solução correta, usando o mês de exemplo mostrado na saída." },
-      7: { text: "O mês 11 corresponde ao último case de estação, então o programa imprime Autumn. Cada case agrupa três meses com barras verticais, o que é muito mais curto do que escrever três cases separados por estação." },
-      9: { text: "Quando vários valores devem fazer a mesma coisa, agrupe-os em um só case com barras verticais em vez de escrever o mesmo bloco três vezes." },
-    },
-    summary: [
-      "match compara um valor com vários cases e executa a primeira correspondência.",
-      "Uma barra vertical agrupa vários valores em um só case.",
-      "O case com sublinhado pega todos os valores que não corresponderam a nada.",
-      "Agrupe valores que compartilham um resultado em vez de repetir o mesmo bloco.",
-    ],
-    practice: [
-      "Resolva o desafio com um mês 7 e verifique a estação.",
-      "Escreva um match case que imprime o número de dias de um mês a partir do número dele.",
-      "Escreva um match case que imprime \"Weekend\" para 6 e 7 e \"Weekday\" para 1 a 5.",
-    ],
-  },
   "python-while-loops": {
     title: "Loops while",
     intro: "Um loop while repete um bloco enquanto uma condição continua verdadeira. Use-o quando você não sabe de antemão quantas vezes o loop deve ser executado.",
@@ -1031,31 +1006,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Use um loop while para imprimir os números de 10 até 1.",
       "Use um loop while para somar os números 1, 2, 3 e assim por diante até o total ser maior que 50 e depois imprima o total.",
       "Escreva um loop que continua pedindo um número ao usuário até ele digitar 0.",
-    ],
-  },
-  "python-challenges-while-loops": {
-    title: "Desafio de código",
-    intro: "Um pequeno desafio para testar o que você aprendeu sobre loops while. Tente resolver sozinho antes de ler a solução.",
-    blocks: {
-      0: { text: "O desafio" },
-      1: { text: "Escreva um programa que joga um jogo de adivinhação. O número secreto é 7. Continue pedindo um palpite ao jogador até ele acertar. Após cada palpite errado, imprima se o número secreto é maior ou menor que o palpite. Quando ele acertar, imprima quantos palpites foram necessários." },
-      2: { text: "Dicas" },
-      3: { items: ["Um loop while True continua pedindo até que um break o pare.", "Conte cada palpite com um contador que começa em 0 e soma 1 a cada volta.", "Compare o palpite com o número secreto para imprimir Higher ou Lower.", "Saia do loop com break quando o palpite estiver correto."] },
-      4: { text: "A solução" },
-      5: { text: "Aqui está uma solução correta. A execução de exemplo abaixo usa uma lista fixa de palpites em vez de entrada real, para que a saída seja a mesma sempre: o jogador adivinha 3, depois 9 e depois 7." },
-      7: { text: "O loop é executado três vezes. O primeiro palpite é baixo demais, o segundo é alto demais e o terceiro está correto, então o break termina o loop. No jogo real, substitua a lista fixa por input, como guess = int(input(\"Guess a number: \"))." },
-      9: { text: "Um loop while True com um break é o padrão para um jogo que continua até o jogador vencer. Certifique-se de que todos os caminhos pelo loop consigam alcançar um break." },
-    },
-    summary: [
-      "Um loop while True repete até que um break o pare.",
-      "Compare cada palpite com o número secreto para dar uma dica.",
-      "Conte os palpites com um contador que soma 1 a cada volta.",
-      "Todos os caminhos por um loop while True devem conseguir alcançar um break.",
-    ],
-    practice: [
-      "Resolva o desafio com entrada real e um número secreto de sua escolha.",
-      "Altere o jogo para dar ao jogador apenas 5 palpites, usando um contador na condição do while.",
-      "Escreva um loop while que continua dobrando um número até ele ser maior que 1000.",
     ],
   },
   "python-for-loops": {

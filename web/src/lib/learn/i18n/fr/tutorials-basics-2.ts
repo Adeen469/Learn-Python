@@ -1000,35 +1000,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Écrivez un match case qui affiche \"Weekend\" pour samedi et dimanche et \"Weekday\" pour les autres jours.",
     ],
   },
-  "python-challenges-match": {
-    title: "Défi de code",
-    intro: "Un petit défi pour tester ce que vous avez appris sur match case. Essayez-le vous-même avant de lire la solution.",
-    blocks: {
-      0: { text: "Le défi" },
-      1: { text: "Écrivez un programme qui prend un numéro de mois de 1 à 12 et affiche la saison : Winter pour décembre, janvier et février ; Spring pour mars, avril et mai ; Summer pour juin, juillet et août ; et Autumn pour septembre, octobre et novembre. Utilisez une instruction match avec un cas par saison, et un cas tiret bas pour un numéro de mois invalide." },
-      2: { text: "Indices" },
-      3: { items: [
-        "Un cas peut correspondre à plusieurs valeurs avec une barre verticale : case 12 | 1 | 2.",
-        "Le cas tiret bas attrape chaque numéro de mois qui n’est pas de 1 à 12.",
-        "Écrivez un cas par saison, pour que le programme ait quatre cas plus le cas par défaut.",
-      ] },
-      4: { text: "La solution" },
-      5: { text: "Voici une solution correcte, utilisant l’exemple de mois montré dans la sortie." },
-      7: { text: "Le mois 11 correspond au dernier cas de saison, donc le programme affiche Autumn. Chaque cas regroupe trois mois avec des barres verticales, ce qui est beaucoup plus court que d’écrire trois cas distincts par saison." },
-      9: { text: "Quand plusieurs valeurs doivent faire la même chose, regroupez-les dans un seul cas avec des barres verticales au lieu d’écrire trois fois le même bloc." },
-    },
-    summary: [
-      "match compare une valeur à plusieurs cas et exécute le premier qui correspond.",
-      "Une barre verticale regroupe plusieurs valeurs dans un seul cas.",
-      "Le cas tiret bas attrape chaque valeur qui n’a correspondu à rien.",
-      "Regroupez les valeurs qui partagent un résultat au lieu de répéter le même bloc.",
-    ],
-    practice: [
-      "Résolvez le défi avec un mois de 7 et vérifiez la saison.",
-      "Écrivez un match case qui affiche le nombre de jours d’un mois à partir de son numéro.",
-      "Écrivez un match case qui affiche \"Weekend\" pour 6 et 7 et \"Weekday\" pour 1 à 5.",
-    ],
-  },
   "python-while-loops": {
     title: "Les boucles while",
     intro: "Une boucle while répète un bloc tant qu’une condition reste vraie. Utilisez-la quand vous ne savez pas à l’avance combien de fois la boucle doit s’exécuter.",
@@ -1050,36 +1021,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Utilisez une boucle while pour afficher les nombres de 10 à 1 dans l’ordre décroissant.",
       "Utilisez une boucle while pour additionner les nombres 1, 2, 3, et ainsi de suite jusqu’à ce que le total dépasse 50, puis affichez le total.",
       "Écrivez une boucle qui continue de demander un nombre à l’utilisateur jusqu’à ce qu’il tape 0.",
-    ],
-  },
-  "python-challenges-while-loops": {
-    title: "Défi de code",
-    intro: "Un petit défi pour tester ce que vous avez appris sur les boucles while. Essayez-le vous-même avant de lire la solution.",
-    blocks: {
-      0: { text: "Le défi" },
-      1: { text: "Écrivez un programme qui joue à un jeu de devinettes. Le nombre secret est 7. Continuez de demander au joueur une proposition jusqu’à ce qu’il devine correctement. Après chaque mauvaise proposition, affichez si le nombre secret est supérieur ou inférieur à la proposition. Quand il devine correctement, affichez combien de propositions il a fallu." },
-      2: { text: "Indices" },
-      3: { items: [
-        "Une boucle while True continue de demander jusqu’à ce qu’un break l’arrête.",
-        "Comptez chaque proposition avec un compteur qui commence à 0 et ajoute 1 à chaque tour.",
-        "Comparez la proposition avec le nombre secret pour afficher Higher ou Lower.",
-        "Sortez de la boucle avec break quand la proposition est correcte.",
-      ] },
-      4: { text: "La solution" },
-      5: { text: "Voici une solution correcte. L’exemple d’exécution ci-dessous utilise une liste fixe de propositions au lieu d’une vraie saisie, pour que la sortie soit la même à chaque fois : le joueur propose 3, puis 9, puis 7." },
-      7: { text: "La boucle tourne trois fois. La première proposition est trop basse, la seconde est trop haute, et la troisième est correcte, donc le break termine la boucle. Dans le vrai jeu, remplacez la liste fixe par input, comme guess = int(input(\"Guess a number: \"))." },
-      9: { text: "Une boucle while True avec un break est le modèle standard pour un jeu qui continue jusqu’à ce que le joueur gagne. Assurez-vous que chaque chemin dans la boucle peut atteindre un break." },
-    },
-    summary: [
-      "Une boucle while True se répète jusqu’à ce qu’un break l’arrête.",
-      "Comparez chaque proposition avec le nombre secret pour donner un indice.",
-      "Comptez les propositions avec un compteur qui ajoute 1 à chaque tour.",
-      "Chaque chemin dans une boucle while True doit pouvoir atteindre un break.",
-    ],
-    practice: [
-      "Résolvez le défi avec une vraie saisie et un nombre secret de votre choix.",
-      "Modifiez le jeu pour ne donner au joueur que 5 propositions, en utilisant un compteur dans la condition du while.",
-      "Écrivez une boucle while qui continue de doubler un nombre jusqu’à ce qu’il dépasse 1000.",
     ],
   },
   "python-for-loops": {

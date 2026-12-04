@@ -9016,34 +9016,164 @@ match op:
     ],
   },
   {
-    slug: "python-challenges-match",
-    title: "Code Challenge",
+    slug: "python-test-match",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about match case. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that takes a month number from 1 to 12 and prints the season: Winter for December, January, and February; Spring for March, April, and May; Summer for June, July, and August; and Autumn for September, October, and November. Use a match statement with one case per season, and an underscore case for an invalid month number.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "A case can match several values with a vertical bar: case 12 | 1 | 2.",
-          "The underscore case catches every month number that is not 1 to 12.",
-          "Write one case per season, so the program has four cases plus the default.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample month shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `month = 11
+      "Test what you learned about match case. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a match statement, and how does it choose which block to run?",
+          answer:
+            "The match statement compares one value against several patterns, called cases, and Python runs the block of the first case that matches the value. It is like a switch in other languages, and it is a clean way to choose between many values. Each case has its own indented block, just like an if statement.",
+        },
+        {
+          question:
+            "What does the underscore case do, and what happens if you leave it out?",
+          answer:
+            "The last case uses an underscore, which matches anything, so it works like the else in an if statement and catches every value that did not match an earlier case. Without it, a value with no matching case would simply do nothing, which is usually a mistake, so a match should normally end with an underscore case.",
+        },
+        {
+          question: "How do you match several values in one case?",
+          answer:
+            "A vertical bar in a case means or, so one case can match several values, like case 12 | 1 | 2 for the winter months. This groups values that should do the same thing, which is much shorter than writing the same block three times. The underscore case is still needed at the end to catch every value that matched nothing.",
+        },
+        {
+          question: "Why is match a good fit for a calculator?",
+          answer:
+            "Each operation is one case, so the plus, minus, multiply, and divide cases each hold one short line, and the underscore case handles unknown operations. The match version is much shorter and clearer than the same program written with if and elif. A match compares one value, the operation, against several cases, which is exactly what a calculator needs.",
+        },
+        {
+          question:
+            "What version of Python do you need for match case, and what should you use on older versions?",
+          answer:
+            "Match case was added in Python 3.10, so it needs a modern version of Python to run. On an older version, the same code fails with a syntax error, so use if and elif when you are not sure which version will run your program.",
+        },
+        {
+          question:
+            "What happens when two cases could both match a value?",
+          answer:
+            "Python runs the block of the first case that matches the value, and the rest are skipped, just like an if-elif chain. So if one case matches 1 or 2 and a later case matches only 1, a value of 1 runs the first case and never reaches the second one. Put the most specific cases first when two cases could overlap.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Matching a day number to a name",
+            code: `day = 3
+match day:
+    case 1:
+        print("Monday")
+    case 2:
+        print("Tuesday")
+    case 3:
+        print("Wednesday")
+    case _:
+        print("Invalid day")`,
+            output: "Wednesday",
+          },
+          options: ["Wednesday", "Tuesday", "Monday", "Invalid day"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "The underscore case catches everything else",
+            code: `day = 9
+match day:
+    case 1:
+        print("Monday")
+    case 2:
+        print("Tuesday")
+    case _:
+        print("Invalid day")`,
+            output: "Invalid day",
+          },
+          options: ["Invalid day", "Monday", "Tuesday", "Nothing"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Calculator with match case",
+            code: `op = "*"
+a = 6
+b = 7
+match op:
+    case "+":
+        print(a + b)
+    case "-":
+        print(a - b)
+    case "*":
+        print(a * b)
+    case "/":
+        print(a / b)
+    case _:
+        print("Unknown operation")`,
+            output: "42",
+          },
+          options: ["42", "13", "-1", "Unknown operation"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Subtracting with match case",
+            code: `op = "-"
+a = 6
+b = 7
+match op:
+    case "+":
+        print(a + b)
+    case "-":
+        print(a - b)
+    case "*":
+        print(a * b)
+    case "/":
+        print(a / b)
+    case _:
+        print("Unknown operation")`,
+            output: "-1",
+          },
+          options: ["-1", "1", "13", "Unknown operation"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Dividing with match case",
+            code: `op = "/"
+a = 8
+b = 2
+match op:
+    case "+":
+        print(a + b)
+    case "-":
+        print(a - b)
+    case "*":
+        print(a * b)
+    case "/":
+        print(a / b)
+    case _:
+        print("Unknown operation")`,
+            output: "4.0",
+          },
+          options: ["4.0", "4", "6", "Unknown operation"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A season for each month",
+            code: `month = 11
 match month:
     case 12 | 1 | 2:
         print("Winter")
@@ -9055,44 +9185,111 @@ match month:
         print("Autumn")
     case _:
         print("Invalid month")`,
-        output: "Autumn",
-      },
-      {
-        type: "para",
-        text: "Month 11 matches the last season case, so the program prints Autumn. Each case groups three months with vertical bars, which is much shorter than writing three separate cases per season.",
-      },
-      {
-        type: "code",
-        title: "Check: a winter month and an invalid month",
-        code: `for month in [1, 15]:
-    match month:
-        case 12 | 1 | 2:
-            print("Winter")
-        case 3 | 4 | 5:
-            print("Spring")
-        case 6 | 7 | 8:
-            print("Summer")
-        case 9 | 10 | 11:
-            print("Autumn")
-        case _:
-            print("Invalid month")`,
-        output: "Winter\nInvalid month",
-      },
-      {
-        type: "tip",
-        text: "When several values should do the same thing, group them in one case with vertical bars instead of writing the same block three times.",
-      },
-    ],
+            output: "Autumn",
+          },
+          options: ["Autumn", "Winter", "Summer", "Invalid month"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A winter month",
+            code: `month = 1
+match month:
+    case 12 | 1 | 2:
+        print("Winter")
+    case 3 | 4 | 5:
+        print("Spring")
+    case 6 | 7 | 8:
+        print("Summer")
+    case 9 | 10 | 11:
+        print("Autumn")
+    case _:
+        print("Invalid month")`,
+            output: "Winter",
+          },
+          options: ["Winter", "Spring", "Autumn", "Invalid month"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "An invalid month",
+            code: `month = 15
+match month:
+    case 12 | 1 | 2:
+        print("Winter")
+    case 3 | 4 | 5:
+        print("Spring")
+    case 6 | 7 | 8:
+        print("Summer")
+    case 9 | 10 | 11:
+        print("Autumn")
+    case _:
+        print("Invalid month")`,
+            output: "Invalid month",
+          },
+          options: ["Invalid month", "Winter", "Autumn", "Nothing"],
+          correct: 0,
+        },
+        {
+          question: "What does case _ match in a match statement?",
+          options: [
+            "Only numbers",
+            "Anything",
+            "Only strings",
+            "Nothing",
+          ],
+          correct: 1,
+        },
+        {
+          question: "Which Python version added match case?",
+          options: ["Python 3.8", "Python 3.9", "Python 3.10", "Python 3.11"],
+          correct: 2,
+        },
+        {
+          question:
+            "What happens when no case matches and there is no underscore case?",
+          options: [
+            "It gives an error",
+            "Nothing happens",
+            "The first case runs",
+            "The last case runs",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "The first matching case wins",
+            code: `day = 1
+match day:
+    case 1 | 2:
+        print("One or two")
+    case 1:
+        print("One")
+    case _:
+        print("Other")`,
+            output: "One or two",
+          },
+          options: ["One or two", "One", "Other", "One or two, then One"],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with a month of 7 and check the season.",
-      "Write a match case that prints the number of days in a month from its number.",
-      "Write a match case that prints \"Weekend\" for 6 and 7 and \"Weekday\" for 1 to 5.",
+      "Retake the test after re-reading the Match lesson.",
+      "Write a match program that prints the name of a month from its number, 1 to 12.",
+      "Rewrite the calculator exercise using match case instead of if and elif, then try an unknown operation.",
     ],
     summary: [
       "match compares one value against several cases and runs the first match.",
-      "A vertical bar groups several values into one case.",
-      "The underscore case catches every value that matched nothing.",
-      "Group values that share an outcome instead of repeating the same block.",
+      "The underscore case matches anything, like else in an if statement.",
+      "A vertical bar in a case means or, so one case can match several values.",
+      "Match case needs Python 3.10 or newer.",
     ],
   },
   {
@@ -9160,88 +9357,238 @@ print("Total:", total)`,
     ],
   },
   {
-    slug: "python-challenges-while-loops",
-    title: "Code Challenge",
+    slug: "python-test-while-loops",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about while loops. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that plays a guessing game. The secret number is 7. Keep asking the player for a guess until they guess correctly. After each wrong guess, print whether the secret number is higher or lower than the guess. When they guess correctly, print how many guesses it took.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "A while True loop keeps asking until a break stops it.",
-          "Count each guess with a counter that starts at 0 and adds 1 each round.",
-          "Compare the guess with the secret number to print Higher or Lower.",
-          "Break out of the loop when the guess is correct.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution. The sample run below uses a fixed list of guesses instead of real input, so the output is the same every time: the player guesses 3, then 9, then 7.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `secret = 7
-guesses = [3, 9, 7]
-tries = 0
-i = 0
-while True:
-    guess = guesses[i]
-    i = i + 1
-    tries = tries + 1
-    print("Guess:", guess)
-    if guess < secret:
-        print("Higher")
-    elif guess > secret:
-        print("Lower")
-    else:
-        print("Correct! You guessed it in", tries, "tries")
-        break`,
-        output: "Guess: 3\nHigher\nGuess: 9\nLower\nGuess: 7\nCorrect! You guessed it in 3 tries",
-      },
-      {
-        type: "para",
-        text: "The loop runs three times. The first guess is too low, the second is too high, and the third is correct, so the break ends the loop. In the real game, replace the fixed list with input, like guess = int(input(\"Guess a number: \")).",
-      },
-      {
-        type: "code",
-        title: "The same game with real input",
-        code: `secret = 7
-tries = 0
-while True:
-    guess = int(input("Guess a number: "))
-    tries = tries + 1
-    if guess < secret:
-        print("Higher")
-    elif guess > secret:
-        print("Lower")
-    else:
-        print("Correct! You guessed it in", tries, "tries")
-        break`,
-        output: "Guess a number: 3\nHigher\nGuess a number: 9\nLower\nGuess a number: 7\nCorrect! You guessed it in 3 tries",
-      },
-      {
-        type: "tip",
-        text: "A while True loop with a break is the standard pattern for a game that keeps going until the player wins. Make sure every path through the loop can reach a break.",
-      },
-    ],
+      "Test what you learned about while loops. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "How does a while loop decide whether to run its block again?",
+          answer:
+            "A while loop checks a condition before each round. If the condition is True, it runs the block, then checks again, and if the condition is False, it stops and the program moves on. Unlike a for loop, a while loop does not walk through a list; it simply repeats until something changes.",
+        },
+        {
+          question: "What is an infinite loop, and how does it happen?",
+          answer:
+            "An infinite loop is a loop that never stops, because its condition is always True. It happens when nothing inside the loop changes the value the condition tests, like a counter that stays at 1 forever, so the program prints 1 forever. The counter line inside the loop is the most important part, because it is what lets the loop eventually stop.",
+        },
+        {
+          question: "How do you stop a loop that runs forever?",
+          answer:
+            "Press Ctrl and C to stop a loop that runs forever. The loop keeps running until you interrupt it, because nothing inside it changes the condition. When you write a while loop, always check that something inside the loop moves the condition towards False, or it will never stop on its own.",
+        },
+        {
+          question: "When should you use a while loop instead of a for loop?",
+          answer:
+            "Use a for loop when you know the items in advance, like the numbers 1 to 10 or the fruits in a list. Use a while loop when the number of rounds depends on something that happens during the loop, like a user typing the right password or a total reaching a target. Nobody knows in advance how many rounds that takes, which is exactly what while is for.",
+        },
+        {
+          question: "What is the job of the counter line inside a while loop?",
+          answer:
+            "The counter line changes the value the condition tests, so the loop can eventually stop. In a counting loop, count = count + 1 moves the counter one step closer to the limit on every round. Without that line, the counter would stay the same forever, the condition would always be True, and the loop would never end.",
+        },
+        {
+          question:
+            "In the lesson's adding example, the loop adds 1, 2, 3, and so on until the total passes 20. Why does it stop at 21 and not at 20?",
+          answer:
+            "The loop checks total < 20 before each round, and the total grows by 1, then 2, then 3, and so on. After adding 5 the total is 15, which is still less than 20, so the loop runs once more and adds 6, making 21. The check then sees that 21 is not less than 20, so the loop stops, and the program prints Total: 21.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Counting with a while loop",
+            code: `count = 1
+while count <= 5:
+    print(count)
+    count = count + 1`,
+            output: "1\n2\n3\n4\n5",
+          },
+          options: [
+            "\"1\", \"2\", \"3\", \"4\", \"5\"",
+            "\"1\", \"2\", \"3\", \"4\", \"5\", \"6\"",
+            "\"0\", \"1\", \"2\", \"3\", \"4\"",
+            "\"5\", \"4\", \"3\", \"2\", \"1\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Counting down",
+            code: `count = 5
+while count >= 1:
+    print(count)
+    count = count - 1
+print("Blast off!")`,
+            output: "5\n4\n3\n2\n1\nBlast off!",
+          },
+          options: [
+            "\"5\", \"4\", \"3\", \"2\", \"1\", \"Blast off!\"",
+            "\"5\", \"4\", \"3\", \"2\", \"1\", \"0\", \"Blast off!\"",
+            "\"1\", \"2\", \"3\", \"4\", \"5\", \"Blast off!\"",
+            "\"5\", \"4\", \"3\", \"2\", \"1\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Adding until a target is reached",
+            code: `total = 0
+num = 1
+while total < 20:
+    total = total + num
+    num = num + 1
+print("Total:", total)`,
+            output: "Total: 21",
+          },
+          options: ["Total: 21", "Total: 20", "Total: 15", "Total: 28"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Adding until a smaller target",
+            code: `total = 0
+num = 1
+while total < 10:
+    total = total + num
+    num = num + 1
+print(total)`,
+            output: "10",
+          },
+          options: ["10", "9", "6", "15"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Counting from zero",
+            code: `count = 0
+while count < 3:
+    print(count)
+    count = count + 1`,
+            output: "0\n1\n2",
+          },
+          options: ["\"0\", \"1\", \"2\"", "\"0\", \"1\", \"2\", \"3\"", "\"1\", \"2\", \"3\"", "\"0\", \"1\", \"2\", \"3\", \"4\""],
+          correct: 0,
+        },
+        {
+          question:
+            "What happens if the counter line inside a while loop is missing?",
+          options: [
+            "The loop runs only once",
+            "The loop never runs",
+            "The loop runs forever",
+            "It gives an error at once",
+          ],
+          correct: 2,
+        },
+        {
+          question: "When is a while loop the better choice than a for loop?",
+          options: [
+            "When you know the items in advance",
+            "When the number of rounds depends on what happens during the loop",
+            "When you loop over a list",
+            "Never, a for loop is always better",
+          ],
+          correct: 1,
+        },
+        {
+          question: "How do you stop a loop that runs forever?",
+          options: [
+            "Press Ctrl and C",
+            "Press Ctrl and S",
+            "Press Enter",
+            "Close the file",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A condition that is False at the start",
+            code: `count = 10
+while count <= 5:
+    print(count)
+    count = count + 1
+print("Done")`,
+            output: "Done",
+          },
+          options: ["Done", "10", "10, then Done", "Nothing at all"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Counting by twos",
+            code: `n = 0
+while n < 10:
+    print(n)
+    n = n + 2`,
+            output: "0\n2\n4\n6\n8",
+          },
+          options: [
+            "\"0\", \"2\", \"4\", \"6\", \"8\"",
+            "\"0\", \"2\", \"4\", \"6\", \"8\", \"10\"",
+            "\"2\", \"4\", \"6\", \"8\", \"10\"",
+            "\"0\", \"1\", \"2\", \"3\", \"4\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Adding 1 to 5 with a while loop",
+            code: `total = 0
+n = 1
+while n <= 5:
+    total = total + n
+    n = n + 1
+print(total)`,
+            output: "15",
+          },
+          options: ["15", "10", "5", "21"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A loop that runs only once",
+            code: `count = 5
+while count <= 5:
+    print(count)
+    count = count + 1`,
+            output: "5",
+          },
+          options: ["5", "5, then 6", "Nothing", "1, 2, 3, 4, 5"],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with real input and a secret number of your own.",
-      "Change the game so it gives the player only 5 guesses, using a counter in the while condition.",
-      "Write a while loop that keeps doubling a number until it is greater than 1000.",
+      "Retake the test after re-reading the While Loops lesson.",
+      "Use a while loop to print the numbers from 10 down to 1.",
+      "Use a while loop to add 1, 2, 3, and so on until the total is more than 50, then print the total.",
     ],
     summary: [
-      "A while True loop repeats until a break stops it.",
-      "Compare each guess with the secret number to give a hint.",
-      "Count the guesses with a counter that adds 1 each round.",
-      "Every path through a while True loop must be able to reach a break.",
+      "A while loop repeats its block as long as its condition is True.",
+      "Something inside the loop must change the condition, or it never stops.",
+      "Use for when you know the items, and while when the rounds depend on what happens.",
+      "Press Ctrl and C to stop a loop that runs forever.",
     ],
   },
   {
