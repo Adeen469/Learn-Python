@@ -301,21 +301,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["None signifie aucune valeur ; ce n’est pas zéro, pas une chaîne vide, et pas False.", "Une fonction sans return renvoie None.", "Une fonction de recherche renvoie None quand elle ne trouve rien.", "Vérifiez None avec is None, jamais avec ==."],
     practice: ["Écrivez une fonction qui renvoie le premier nombre supérieur à 10 dans une liste, ou None quand il n’y en a pas, et testez les deux cas.", "Écrivez une fonction avec un argument par défaut de None qui affiche un message différent quand aucune valeur n’est donnée.", "Vérifiez si None est égal à False avec == et avec is, et affichez les deux résultats."],
   },
-  "python-challenges-none": {
-    title: "Défi de code",
-    intro: "Il est temps de vous entraîner avec None. Ce défi vous demande d’écrire une fonction de recherche qui renvoie une valeur quand elle en trouve une et None quand elle n’en trouve pas, et d’utiliser ce résultat en sécurité.",
-    blocks: {
-      0: { text: "Le défi" },
-      1: { text: "Écrivez une fonction appelée find_even(numbers) qui renvoie le premier nombre pair d’une liste, ou None quand la liste n’a pas de nombre pair. Appelez-la ensuite avec [1, 3, 5] et avec [1, 4, 5], affichez les deux résultats, et affichez si le premier résultat est None." },
-      2: { text: "Indices" },
-      3: { items: ["Parcourez les nombres en boucle et renvoyez n dès que n % 2 == 0.", "Mettez return None après la boucle, pour qu’il ne s’exécute que quand aucun nombre pair n’a été trouvé.", "Affichez le résultat de chaque appel directement pour voir la valeur ou None.", "Vérifiez le premier résultat avec is None, et non avec == None."] },
-      4: { text: "La solution" },
-      6: { text: "La première liste n’a pas de nombre pair, la boucle se termine donc sans renvoyer et la fonction renvoie None. La deuxième liste a 4 comme premier nombre pair, la fonction renvoie donc 4 immédiatement. La vérification avec is None est True pour le premier résultat." },
-      8: { text: "Quand une fonction peut renvoyer None, vérifiez toujours le résultat avant de faire des maths avec. Ajouter 1 à None lève une TypeError, la vérification n’est donc pas facultative." },
-    },
-    summary: ["Une fonction de recherche renvoie la valeur quand elle est trouvée et None quand elle ne l’est pas.", "return None après la boucle ne s’exécute que quand la boucle n’a rien trouvé.", "Vérifiez le résultat avec is None avant de l’utiliser.", "Faire des maths avec None lève une TypeError, la vérification compte donc."],
-    practice: ["Écrivez une fonction find_long_word(words) qui renvoie le premier mot de plus de 5 lettres, ou None quand il n’y en a pas.", "Écrivez une fonction qui cherche un nom dans un dictionnaire et renvoie None quand le nom est manquant.", "Appelez votre fonction avec une liste qui n’a pas de correspondance, et affichez un message amical en utilisant une vérification is None."],
-  },
   "python-user-input": {
     title: "Entrée utilisateur Python",
     intro: "La fonction input lit le texte tapé par l’utilisateur. Avec input, vos programmes cessent d’être des scripts fixes et commencent à répondre à la personne qui les utilise.",

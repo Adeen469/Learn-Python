@@ -301,21 +301,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["None significa que no hay valor; no es cero, ni una cadena vacía, ni False.", "Una función sin return devuelve None.", "Una función de búsqueda devuelve None cuando no encuentra nada.", "Comprueba None con is None, nunca con ==."],
     practice: ["Escribe una función que devuelva el primer número mayor que 10 de una lista, o None cuando no haya ninguno, y prueba ambos casos.", "Escribe una función con un argumento predeterminado de None que imprima un mensaje distinto cuando no se dé ningún valor.", "Comprueba si None es igual a False con == y con is, e imprime ambos resultados."],
   },
-  "python-challenges-none": {
-    title: "Reto de código",
-    intro: "Es hora de practicar None. Este reto te pide escribir una función de búsqueda que devuelva un valor cuando encuentre uno y None cuando no, y usar ese resultado con seguridad.",
-    blocks: {
-      0: { text: "El reto" },
-      1: { text: "Escribe una función llamada find_even(numbers) que devuelva el primer número par de una lista, o None cuando la lista no tenga ningún número par. Luego llámala con [1, 3, 5] y con [1, 4, 5], imprime ambos resultados e imprime si el primer resultado es None." },
-      2: { text: "Pistas" },
-      3: { items: ["Recorre los números y devuelve n en cuanto n % 2 == 0.", "Pon return None después del bucle, para que solo se ejecute cuando no se encontró ningún número par.", "Imprime el resultado de cada llamada directamente para ver el valor o None.", "Comprueba el primer resultado con is None, no con == None."] },
-      4: { text: "Solución" },
-      6: { text: "La primera lista no tiene ningún número par, así que el bucle termina sin devolver nada y la función devuelve None. La segunda lista tiene el 4 como primer número par, así que la función devuelve 4 de inmediato. La comprobación con is None es True para el primer resultado." },
-      8: { text: "Cuando una función puede devolver None, comprueba siempre el resultado antes de hacer matemáticas con él. Sumar 1 a None lanza un TypeError, así que la comprobación no es opcional." },
-    },
-    summary: ["Una función de búsqueda devuelve el valor cuando lo encuentra y None cuando no.", "return None después del bucle solo se ejecuta cuando el bucle no encontró nada.", "Comprueba el resultado con is None antes de usarlo.", "Hacer matemáticas con None lanza un TypeError, así que la comprobación importa."],
-    practice: ["Escribe una función find_long_word(words) que devuelva la primera palabra de más de 5 letras, o None cuando no haya ninguna.", "Escribe una función que busque un nombre en un diccionario y devuelva None cuando falte el nombre.", "Llama a tu función con una lista que no tenga ninguna coincidencia, e imprime un mensaje amable usando una comprobación is None."],
-  },
   "python-user-input": {
     title: "Entrada del usuario en Python",
     intro: "La función input lee el texto que escribe el usuario. Con input, tus programas dejan de ser guiones fijos y empiezan a responder a la persona que los usa.",

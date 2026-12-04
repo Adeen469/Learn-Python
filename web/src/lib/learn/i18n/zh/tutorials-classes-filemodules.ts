@@ -32,22 +32,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["属性把数据存储在对象内部。", "方法通过 self 访问这些数据。", "每个对象都保存自己的一份数据。", "点号既用于读取属性，也用于调用方法。"],
     practice: ["创建一个名为 Book 的类，包含 title 和 pages 两个属性，然后创建一个对象，设置这两个属性并打印它们。", "创建一个名为 Rectangle 的类，包含 length 和 width 两个属性，以及一个 area 方法，打印 length 乘以 width 的结果。", "用你的 Rectangle 类创建两个不同尺寸的对象，分别打印它们的面积。"],
   },
-  "python-challenges-classes": {
-    title: "代码挑战",
-    intro: "是时候练习类和对象了。创建一个 Book 类，存储一本书的详细信息并能自我介绍，然后创建两本书并打印它们的介绍。",
-    blocks: {
-      0: { text: "挑战" },
-      1: { text: "创建一个名为 Book 的类。它应为每本书存储三项数据：title、author 和 pages。再给它一个名为 describe 的方法，打印一行类似这样的内容：Python Basics by A. Writer, 320 pages。然后创建两个细节不同的 Book 对象，并在两个对象上调用 describe。" },
-      2: { text: "提示" },
-      3: { items: ["在 __init__ 中使用 self、title、author 和 pages，在创建对象时存储数据。", "在 describe 内部，用 self.title、self.author 和 self.pages 访问对象自己的数据。", "像 f\"{self.title} by {self.author}, {self.pages} pages\" 这样的 f 字符串可以一步拼出这一行。"] },
-      4: { text: "答案" },
-      5: { text: "构造函数存储这三个值，describe 把它们打印成一行整齐的文字。每个图书对象都保存自己的书名、作者和页数，因此两次调用会打印出两行不同的内容。" },
-      7: { text: "同一个类适用于任意数量的图书。把对象放进一个列表并循环遍历，就可以介绍全部图书，len 会告诉你一共有多少本书。" },
-      9: { text: "如果 describe 打印了错误的图书信息，请检查每个属性是否都在 __init__ 中用 self 设置。忘记 self 会把值存进一个普通的局部变量，构造函数结束时它就会消失。" },
-    },
-    summary: ["类把一个事物的相关数据和用到这些数据的方法组织在一起。", "__init__ 在创建对象时存储数据。", "方法用 self 访问对象自己的属性。", "一个类可以创建许多对象，每个对象都有自己的数据。"],
-    practice: ["给 Book 类添加一个名为 is_long 的方法，当页数超过 300 时返回 True，并在两本书上测试它。", "创建第三个 Book 对象，把三本书都放进一个列表，然后打印页数最多的那本书的书名。", "创建一个名为 Movie 的类，包含 title、director 和 year，以及一个 describe 方法，再创建两个电影对象。"],
-  },
   "python-class-init": {
     title: "__init__ 方法",
     intro: "__init__ 方法就是构造函数：创建对象时运行的特殊方法。它在一个地方设置好对象的数据，这样对象永远不会处于只建好一半的状态。",

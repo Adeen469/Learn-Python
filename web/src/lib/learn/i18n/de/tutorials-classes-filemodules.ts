@@ -32,22 +32,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Attribute speichern Daten in einem Objekt.", "Methoden greifen über self auf diese Daten zu.", "Jedes Objekt behält seine eigene Kopie der Daten.", "Der Punkt wird benutzt, um Attribute zu lesen und Methoden aufzurufen."],
     practice: ["Erstelle eine Klasse namens Book mit den Attributen title und pages, erstelle dann ein Objekt, setze beide Attribute und gib sie aus.", "Erstelle eine Klasse namens Rectangle mit den Attributen length und width und einer Methode area, die length mal width ausgibt.", "Erstelle zwei Objekte deiner Klasse Rectangle mit unterschiedlichen Größen und gib die Fläche jedes Objekts aus."],
   },
-  "python-challenges-classes": {
-    title: "Code-Challenge",
-    intro: "Zeit, Klassen und Objekte zu üben. Baue eine Klasse Book, die die Details eines Buchs speichert und sich selbst beschreiben kann, erstelle dann zwei Bücher und gib ihre Beschreibungen aus.",
-    blocks: {
-      0: { text: "Die Aufgabe" },
-      1: { text: "Erstelle eine Klasse namens Book. Sie soll drei Daten für jedes Buch speichern: title, author und pages. Gib ihr eine Methode namens describe, die eine Zeile wie diese ausgibt: Python Basics by A. Writer, 320 pages. Erstelle dann zwei Book-Objekte mit unterschiedlichen Details und rufe describe bei beiden auf." },
-      2: { text: "Hinweise" },
-      3: { items: ["Benutze __init__ mit self, title, author und pages, um die Daten zu speichern, wenn das Objekt erstellt wird.", "Benutze in describe self.title, self.author und self.pages, um auf die eigenen Daten des Objekts zuzugreifen.", "Ein f-String wie f\"{self.title} by {self.author}, {self.pages} pages\" baut die Zeile in einem Schritt."] },
-      4: { text: "Lösung" },
-      5: { text: "Der Konstruktor speichert die drei Werte, und describe gibt sie in einer sauberen Zeile aus. Jedes Buch-Objekt behält seinen eigenen Titel, Autor und seine eigene Seitenzahl, sodass die beiden Aufrufe zwei verschiedene Zeilen ausgeben." },
-      7: { text: "Dieselbe Klasse funktioniert für beliebig viele Bücher. Lege die Objekte in eine Liste und gehe mit einer Schleife darüber, um sie alle zu beschreiben, und len sagt dir, wie viele Bücher du hast." },
-      9: { text: "Wenn describe die Details des falschen Buchs ausgibt, prüfe, ob jedes Attribut in __init__ mit self gesetzt wird. Vergisst du self, wird der Wert in einer einfachen lokalen Variable gespeichert, die verschwindet, wenn der Konstruktor endet." },
-    },
-    summary: ["Eine Klasse fasst die Daten eines Dings mit den Methoden zusammen, die sie benutzen.", "__init__ speichert die Daten, wenn das Objekt erstellt wird.", "Methoden benutzen self, um auf die eigenen Attribute des Objekts zuzugreifen.", "Eine Klasse kann viele Objekte erstellen, jedes mit eigenen Daten."],
-    practice: ["Füge der Klasse Book eine Methode namens is_long hinzu, die True zurückgibt, wenn das Buch mehr als 300 Seiten hat, und teste sie bei beiden Büchern.", "Erstelle ein drittes Book-Objekt und lege alle drei Bücher in eine Liste, gib dann den Titel des Buchs mit den meisten Seiten aus.", "Erstelle eine Klasse namens Movie mit title, director und year sowie einer Methode describe und erstelle zwei Film-Objekte."],
-  },
   "python-class-init": {
     title: "__init__-Methode",
     intro: "Die Methode __init__ ist der Konstruktor: die spezielle Methode, die läuft, wenn ein Objekt erstellt wird. Sie richtet die Daten des Objekts an einer Stelle ein, sodass kein Objekt je halb fertig bleibt.",

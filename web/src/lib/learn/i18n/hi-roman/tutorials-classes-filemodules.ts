@@ -32,22 +32,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Attributes object ke andar data store karte hain.", "Methods self ke zariye us data tak pahunchte hain.", "Har object data ki apni copy rakhta hai.", "Dot se attributes bhi padhe jate hain aur methods bhi call kiye jate hain."],
     practice: ["Book naam ki ek class banao jisme title aur pages attributes hon, phir ek object banao, dono attributes set karo, aur unhe print karo.", "Rectangle naam ki ek class banao jisme length aur width attributes hon aur area naam ka method ho jo length times width print kare.", "Apni Rectangle class ke do objects alag-alag sizes ke saath banao aur har ek ka area print karo."],
   },
-  "python-challenges-classes": {
-    title: "Code Challenge",
-    intro: "Classes aur objects ki practice ka waqt hai. Ek Book class banao jo ek kitaab ki details store kare aur khud ko describe kar sake, phir do kitaabein banao aur unki descriptions print karo.",
-    blocks: {
-      0: { text: "Challenge" },
-      1: { text: "Book naam ki ek class banao. Usme har kitaab ke liye teen cheezein store honi chahiye: title, author, aur pages. Usme describe naam ka method do jo ek line print kare, jaise: Python Basics by A. Writer, 320 pages. Phir alag details wale do Book objects banao aur dono par describe call karo." },
-      2: { text: "Hints" },
-      3: { items: ["Data object banate waqt store karne ke liye __init__ mein self, title, author, aur pages use karo.", "describe ke andar object ka apna data pane ke liye self.title, self.author, aur self.pages use karo.", "Ek f-string jaise f\"{self.title} by {self.author}, {self.pages} pages\" line ko ek hi step mein bana deti hai."] },
-      4: { text: "Solution" },
-      5: { text: "Constructor teeno values ko store karta hai, aur describe unhe ek saaf line mein print karta hai. Har book object apna title, author, aur page count khud rakhta hai, isliye dono calls do alag lines print karte hain." },
-      7: { text: "Yahi class kitni bhi kitaabon ke liye kaam karti hai. Objects ko ek list mein daalo aur un sab ko describe karne ke liye loop chalao, aur len batata hai ke tumhare paas kitni kitaabein hain." },
-      9: { text: "Agar describe galat kitaab ki details print kare, to check karo ke har attribute __init__ ke andar self ke saath set hai. self bhoolne se value ek plain local variable mein store hoti hai jo constructor khatam hote hi gayab ho jati hai." },
-    },
-    summary: ["Class ek cheez ka data aur use karne wale methods ko ek saath rakhti hai.", "__init__ object bante waqt data store karta hai.", "Methods self ke zariye object ke apne attributes tak pahunchte hain.", "Ek class kai objects bana sakti hai, har ek ka apna data."],
-    practice: ["Book class mein is_long naam ka method add karo jo True return kare jab kitaab mein 300 se zyada pages hon, aur dono kitaabon par test karo.", "Teesra Book object banao aur teeno kitaabon ko ek list mein daalo, phir sabse zyada pages wali kitaab ka title print karo.", "Movie naam ki ek class banao jisme title, director, aur year hon, aur describe method bhi ho, aur do movie objects banao."],
-  },
   "python-class-init": {
     title: "__init__ Method",
     intro: "__init__ method constructor hai: wo khaas method jo object bante waqt chalta hai. Ye object ka data ek jagah par set kar deta hai, isliye koi object kabhi aadha bana hua nahi rehta.",

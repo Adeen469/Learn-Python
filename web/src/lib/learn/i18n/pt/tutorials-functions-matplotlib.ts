@@ -301,21 +301,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["None significa nenhum valor; não é zero, não é uma string vazia e não é False.", "Uma função sem return devolve None.", "Uma função de busca devolve None quando não encontra nada.", "Verifique None com is None, nunca com ==."],
     practice: ["Escreva uma função que devolva o primeiro número maior que 10 em uma lista, ou None quando não houver nenhum, e teste os dois casos.", "Escreva uma função com um argumento padrão de None que imprima uma mensagem diferente quando nenhum valor for dado.", "Verifique se None é igual a False com == e com is, e imprima os dois resultados."],
   },
-  "python-challenges-none": {
-    title: "Desafio de código",
-    intro: "Hora de praticar None. Este desafio pede que você escreva uma função de busca que devolva um valor quando encontrar um e None quando não encontrar, e use esse resultado com segurança.",
-    blocks: {
-      0: { text: "O desafio" },
-      1: { text: "Escreva uma função chamada find_even(numbers) que devolva o primeiro número par de uma lista, ou None quando a lista não tiver número par. Depois chame-a com [1, 3, 5] e com [1, 4, 5], imprima os dois resultados e imprima se o primeiro resultado é None." },
-      2: { text: "Dicas" },
-      3: { items: ["Percorra os números e devolva n assim que n % 2 == 0.", "Coloque return None depois do loop, para que ele execute só quando nenhum número par foi encontrado.", "Imprima o resultado de cada chamada diretamente para ver o valor ou None.", "Verifique o primeiro resultado com is None, não com == None."] },
-      4: { text: "Solução" },
-      6: { text: "A primeira lista não tem número par, então o loop termina sem devolver nada e a função devolve None. A segunda lista tem 4 como seu primeiro número par, então a função devolve 4 de uma vez. A verificação com is None é True para o primeiro resultado." },
-      8: { text: "Quando uma função pode devolver None, sempre verifique o resultado antes de fazer matemática com ele. Somar 1 a None gera um TypeError, então a verificação não é opcional." },
-    },
-    summary: ["Uma função de busca devolve o valor quando encontra e None quando não encontra.", "return None depois do loop executa só quando o loop não encontrou nada.", "Verifique o resultado com is None antes de usá-lo.", "Fazer matemática com None gera um TypeError, então a verificação importa."],
-    practice: ["Escreva uma função find_long_word(words) que devolva a primeira palavra com mais de 5 letras, ou None quando não houver nenhuma.", "Escreva uma função que procure um nome em um dicionário e devolva None quando o nome estiver faltando.", "Chame sua função com uma lista que não tenha correspondência, e imprima uma mensagem amigável usando uma verificação is None."],
-  },
   "python-user-input": {
     title: "Entrada do Usuário em Python",
     intro: "A função input lê texto digitado pelo usuário. Com input, seus programas deixam de ser scripts fixos e passam a responder à pessoa que os usa.",

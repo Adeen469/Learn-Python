@@ -164,88 +164,233 @@ s2.show()`,
     ],
   },
   {
-    slug: "python-challenges-classes",
-    title: "Code Challenge",
+    slug: "python-test-classes",
+    title: "Take a Test",
     intro:
-      "Time to practise classes and objects. Build a Book class that stores a book's details and can describe itself, then make two books and print their descriptions.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Create a class called Book. It should store three pieces of data for each book: title, author, and pages. Give it a method called describe that prints one line like this: Python Basics by A. Writer, 320 pages. Then create two Book objects with different details and call describe on both of them.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Use __init__ with self, title, author, and pages to store the data when the object is created.",
-          "Inside describe, use self.title, self.author, and self.pages to reach the object's own data.",
-          "An f-string like f\"{self.title} by {self.author}, {self.pages} pages\" builds the line in one step.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "para",
-        text: "The constructor stores the three values, and describe prints them in one neat line. Each book object keeps its own title, author, and page count, so the two calls print two different lines.",
-      },
-      {
-        type: "code",
-        title: "Solution: the Book class",
-        code: `class Book:
-    def __init__(self, title, author, pages):
-        self.title = title
-        self.author = author
-        self.pages = pages
+      "Test what you learned about classes and objects. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is the difference between a class and an object?",
+          answer:
+            "A class is a blueprint that describes what kind of data and behaviour a thing has, and an object is one thing built from that blueprint. You can make many objects from the same class, and each one is a separate thing with its own data.",
+        },
+        {
+          question: "What is an attribute, and how do you read or set one?",
+          answer:
+            "An attribute is a variable that belongs to one object, like a student's name or age. You read it and set it with a dot, like s1.name, and the value lives inside that object until you change it.",
+        },
+        {
+          question: "Why do two objects made from the same class keep their data separate?",
+          answer:
+            "Each object stores its own copy of the attributes, so changing one object's attribute leaves the other untouched. This independence is one of the main strengths of OOP: a change in one place cannot quietly break another object.",
+        },
+        {
+          question: "How does a method reach the object's own data?",
+          answer:
+            "A method uses self, which is the object the method was called on. When you call s1.show(), Python passes s1 in as self automatically, so the method reads and changes exactly that object's attributes.",
+        },
+        {
+          question: "What does type(object) do, and when is it useful?",
+          answer:
+            "type(object) returns the class the object was made from. It is handy while debugging, when you are unsure what kind of object a variable holds.",
+        },
+        {
+          question: "Why is setting attributes one by one after creating an object not ideal?",
+          answer:
+            "It works, but it is easy to forget one attribute, leaving the object half-built. The next tutorial shows constructors, which set the data at the moment the object is created so no object is ever left half-built.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What is a class?",
+          options: [
+            "A blueprint for making objects",
+            "A single object with its own data",
+            "A function that prints text",
+            "A list of numbers",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A Student class with attributes",
+            code: `class Student:
+    def show(self):
+        print("Name:", self.name)
+        print("Age:", self.age)
 
-    def describe(self):
-        print(f"{self.title} by {self.author}, {self.pages} pages")
+s1 = Student()
+s1.name = "Learner One"
+s1.age = 20
+s1.show()`,
+            output: "Name: Learner One\nAge: 20",
+          },
+          options: [
+            "\"Name: Learner One\" then \"Age: 20\"",
+            "Only \"Name: Learner One\"",
+            "Only \"Age: 20\"",
+            "Nothing — s1 has no name yet",
+          ],
+          correct: 0,
+        },
+        {
+          question: "How do you set the name attribute of an object called s1?",
+          options: [
+            "s1.name = \"Learner One\"",
+            "name.s1 = \"Learner One\"",
+            "s1(\"Learner One\")",
+            "Student.name = \"Learner One\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Two students with different data",
+            code: `class Student:
+    def show(self):
+        print(self.name, "is", self.age, "years old")
 
-b1 = Book("Python Basics", "A. Writer", 320)
-b2 = Book("Data Science 101", "B. Writer", 210)
-b1.describe()
-b2.describe()`,
-        output:
-          "Python Basics by A. Writer, 320 pages\nData Science 101 by B. Writer, 210 pages",
-      },
-      {
-        type: "para",
-        text: "The same class works for any number of books. Put the objects in a list and loop over it to describe them all, and len tells you how many books you have.",
-      },
-      {
-        type: "code",
-        title: "Describing a list of books",
-        code: `class Book:
-    def __init__(self, title, author, pages):
-        self.title = title
-        self.author = author
-        self.pages = pages
+s1 = Student()
+s1.name = "Learner One"
+s1.age = 20
 
-    def describe(self):
-        print(f"{self.title} by {self.author}, {self.pages} pages")
+s2 = Student()
+s2.name = "Learner Two"
+s2.age = 22
 
-books = [Book("Python Basics", "A. Writer", 320),
-         Book("Web Design", "C. Writer", 150)]
-for book in books:
-    book.describe()
-print("Total books:", len(books))`,
-        output:
-          "Python Basics by A. Writer, 320 pages\nWeb Design by C. Writer, 150 pages\nTotal books: 2",
-      },
-      {
-        type: "note",
-        text: "If describe prints the wrong book's details, check that every attribute is set with self inside __init__. Forgetting self stores the value in a plain local variable that disappears when the constructor ends.",
-      },
-    ],
+s1.show()
+s2.show()
+s1.age = 21
+s1.show()
+s2.show()`,
+            output:
+              "Learner One is 20 years old\nLearner Two is 22 years old\nLearner One is 21 years old\nLearner Two is 22 years old",
+          },
+          options: [
+            "\"Learner One is 20 years old\", \"Learner Two is 22 years old\", \"Learner One is 21 years old\", \"Learner Two is 22 years old\"",
+            "\"Learner One is 21 years old\" then \"Learner Two is 21 years old\"",
+            "Only \"Learner One is 20 years old\" and \"Learner Two is 22 years old\"",
+            "\"Learner Two is 21 years old\" then \"Learner One is 21 years old\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What is self inside a method?",
+          options: [
+            "The object the method was called on",
+            "The class itself",
+            "The first attribute of the object",
+            "A keyword that creates a new object",
+          ],
+          correct: 0,
+        },
+        {
+          question: "You change s1.age to 21. What happens to s2.age?",
+          options: [
+            "It stays 22",
+            "It also becomes 21",
+            "It becomes 0",
+            "s2 is deleted",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A Rectangle class with an area method",
+            code: `class Rectangle:
+    def area(self):
+        print(self.length * self.width)
+
+r1 = Rectangle()
+r1.length = 5
+r1.width = 3
+r2 = Rectangle()
+r2.length = 2
+r2.width = 4
+r1.area()
+r2.area()`,
+            output: "15\n8",
+          },
+          options: ["15 then 8", "8 then 15", "15 then 15", "8 then 8"],
+          correct: 0,
+        },
+        {
+          question: "What does type(s1) tell you?",
+          options: [
+            "The class s1 was made from",
+            "The value of s1.name",
+            "How many attributes s1 has",
+            "The name of the file s1 is in",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Reading an attribute without self",
+            code: `class Student:
+    def show(self):
+        print(name)
+
+s1 = Student()
+s1.name = "Learner One"
+s1.show()`,
+            output: "NameError: name 'name' is not defined",
+          },
+          options: [
+            "NameError: name 'name' is not defined",
+            "\"Learner One\"",
+            "\"Name: Learner One\"",
+            "Nothing — the method prints nothing",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What is an attribute?",
+          options: [
+            "A variable that belongs to one object",
+            "A method that returns a value",
+            "A class with no methods",
+            "A loop inside a class",
+          ],
+          correct: 0,
+        },
+        {
+          question: "When you call s1.show(), what does Python pass to the method automatically?",
+          options: [
+            "s1, as self",
+            "The class Student",
+            "Nothing at all",
+            "The string \"show\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which line reads the age attribute of an object called s1?",
+          options: ["s1.age", "s1(age)", "age.s1", "Student.age"],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Add a method called is_long to the Book class that returns True when the book has more than 300 pages, and test it on both books.",
-      "Create a third Book object and add all three books to a list, then print the title of the book with the most pages.",
-      "Create a class called Movie with title, director, and year, plus a describe method, and make two movie objects.",
+      "Retake the test after re-reading the Classes/Objects lesson.",
+      "Create a class called Book with attributes title and pages, make two book objects with different details, and print both.",
+      "Change one attribute on one of your book objects and check that the other book is unchanged.",
     ],
     summary: [
-      "A class groups the data of one thing with the methods that use it.",
-      "__init__ stores the data when the object is created.",
+      "A class is a blueprint; an object is one thing built from it.",
+      "Attributes store data inside an object and are reached with a dot.",
       "Methods use self to reach the object's own attributes.",
-      "One class can make many objects, each with its own data.",
+      "Each object keeps its own data, separate from every other object.",
     ],
   },
   {

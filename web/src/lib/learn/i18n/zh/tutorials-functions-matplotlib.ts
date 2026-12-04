@@ -301,21 +301,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["None 表示没有值；它不是零，不是空字符串，也不是 False。", "没有 return 的函数会返回 None。", "搜索函数在找不到东西时返回 None。", "用 is None 检查 None，永远不要用 ==。"],
     practice: ["写一个函数，返回列表里第一个大于 10 的数，找不到时返回 None，并测试两种情况。", "写一个默认参数为 None 的函数，没有传值时打印不同的消息。", "用 == 和 is 检查 None 是否等于 False，并打印两个结果。"],
   },
-  "python-challenges-none": {
-    title: "代码挑战",
-    intro: "是时候练习 None 了。本挑战要求你写一个搜索函数，找到值时返回值，找不到时返回 None，并安全地使用这个结果。",
-    blocks: {
-      0: { text: "挑战任务" },
-      1: { text: "写一个名为 find_even(numbers) 的函数，返回列表里的第一个偶数，列表里没有偶数时返回 None。然后分别用 [1, 3, 5] 和 [1, 4, 5] 调用它，打印两个结果，并打印第一个结果是否为 None。" },
-      2: { text: "提示" },
-      3: { items: ["遍历这些数字，一旦 n % 2 == 0 就马上返回 n。", "把 return None 放在循环之后，这样它只在没有找到偶数时才会运行。", "直接打印每次调用的结果，看到值或 None。", "用 is None 检查第一个结果，不要用 == None。"] },
-      4: { text: "解答" },
-      6: { text: "第一个列表里没有偶数，所以循环结束时没有返回，函数返回了 None。第二个列表的第一个偶数是 4，所以函数马上返回了 4。用 is None 检查第一个结果时是 True。" },
-      8: { text: "当函数可能返回 None 时，用它做数学运算之前一定要先检查结果。给 None 加 1 会引发 TypeError，所以这个检查不是可有可无的。" },
-    },
-    summary: ["搜索函数找到值时返回值，找不到时返回 None。", "循环之后的 return None 只在循环什么都没找到时运行。", "使用结果之前用 is None 检查它。", "用 None 做数学运算会引发 TypeError，所以这个检查很重要。"],
-    practice: ["写一个函数 find_long_word(words)，返回第一个超过 5 个字母的单词，找不到时返回 None。", "写一个函数，在字典里查找一个名字，名字缺失时返回 None。", "用一个没有匹配项的列表调用你的函数，并用 is None 检查打印一条友好的消息。"],
-  },
   "python-user-input": {
     title: "用户输入",
     intro: "input 函数读取用户输入的文本。有了 input，你的程序不再是固定不变的脚本，而是开始回应使用它的人。",

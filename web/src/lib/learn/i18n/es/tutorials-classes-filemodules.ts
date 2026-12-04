@@ -32,22 +32,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Los atributos guardan datos dentro de un objeto.", "Los métodos llegan a esos datos a través de self.", "Cada objeto guarda su propia copia de los datos.", "El punto se usa tanto para leer atributos como para llamar a métodos."],
     practice: ["Crea una clase llamada Book con los atributos title y pages, luego crea un objeto, asigna ambos atributos e imprímelos.", "Crea una clase llamada Rectangle con los atributos length y width y un método area que imprima length por width.", "Crea dos objetos de tu clase Rectangle con tamaños diferentes e imprime el área de cada uno."],
   },
-  "python-challenges-classes": {
-    title: "Reto de código",
-    intro: "Es hora de practicar las clases y los objetos. Crea una clase Book que guarde los datos de un libro y pueda describirse a sí misma, luego crea dos libros e imprime sus descripciones.",
-    blocks: {
-      0: { text: "El reto" },
-      1: { text: "Crea una clase llamada Book. Debe guardar tres datos de cada libro: title, author y pages. Dale un método llamado describe que imprima una línea como esta: Python Basics by A. Writer, 320 pages. Luego crea dos objetos Book con datos diferentes y llama a describe en ambos." },
-      2: { text: "Pistas" },
-      3: { items: ["Usa __init__ con self, title, author y pages para guardar los datos cuando se crea el objeto.", "Dentro de describe, usa self.title, self.author y self.pages para llegar a los datos del propio objeto.", "Una f-string como f\"{self.title} by {self.author}, {self.pages} pages\" construye la línea en un solo paso."] },
-      4: { text: "Solución" },
-      5: { text: "El constructor guarda los tres valores, y describe los imprime en una línea ordenada. Cada objeto libro guarda su propio título, autor y número de páginas, así que las dos llamadas imprimen dos líneas diferentes." },
-      7: { text: "La misma clase sirve para cualquier número de libros. Pon los objetos en una lista y recórrela para describirlos todos, y len te dice cuántos libros tienes." },
-      9: { text: "Si describe imprime los datos del libro equivocado, comprueba que cada atributo se asigne con self dentro de __init__. Olvidar self guarda el valor en una variable local normal que desaparece cuando termina el constructor." },
-    },
-    summary: ["Una clase agrupa los datos de una cosa con los métodos que los usan.", "__init__ guarda los datos cuando se crea el objeto.", "Los métodos usan self para llegar a los atributos del propio objeto.", "Una clase puede crear muchos objetos, cada uno con sus propios datos."],
-    practice: ["Añade un método llamado is_long a la clase Book que devuelva True cuando el libro tenga más de 300 páginas, y pruébalo en ambos libros.", "Crea un tercer objeto Book y añade los tres libros a una lista, luego imprime el título del libro con más páginas.", "Crea una clase llamada Movie con title, director y year, además de un método describe, y crea dos objetos película."],
-  },
   "python-class-init": {
     title: "Método __init__",
     intro: "El método __init__ es el constructor: el método especial que se ejecuta cuando se crea un objeto. Configura los datos del objeto en un solo lugar, así ningún objeto queda nunca a medio construir.",

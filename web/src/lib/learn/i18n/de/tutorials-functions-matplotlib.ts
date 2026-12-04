@@ -301,21 +301,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["None bedeutet keinen Wert; es ist nicht null, kein leerer String und nicht False.", "Eine Funktion ohne return gibt None zurück.", "Eine Suchfunktion gibt None zurück, wenn sie nichts findet.", "Prüfe auf None mit is None, niemals mit ==."],
     practice: ["Schreibe eine Funktion, die die erste Zahl größer als 10 in einer Liste zurückgibt oder None, wenn es keine gibt, und teste beide Fälle.", "Schreibe eine Funktion mit einem Standardargument von None, die eine andere Nachricht ausgibt, wenn kein Wert gegeben wurde.", "Prüfe, ob None mit == und mit is gleich False ist, und gib beide Ergebnisse aus."],
   },
-  "python-challenges-none": {
-    title: "Code-Challenge",
-    intro: "Zeit, None zu üben. Diese Challenge lässt dich eine Suchfunktion schreiben, die einen Wert zurückgibt, wenn sie einen findet, und None, wenn sie keinen findet – und dieses Ergebnis sicher benutzen.",
-    blocks: {
-      0: { text: "Die Challenge" },
-      1: { text: "Schreibe eine Funktion namens find_even(numbers), die die erste gerade Zahl in einer Liste zurückgibt oder None, wenn die Liste keine gerade Zahl hat. Rufe sie dann mit [1, 3, 5] und mit [1, 4, 5] auf, gib beide Ergebnisse aus und gib aus, ob das erste Ergebnis None ist." },
-      2: { text: "Hinweise" },
-      3: { items: ["Laufe über die Zahlen und gib n zurück, sobald n % 2 == 0 ist.", "Setze return None nach der Schleife, damit es nur läuft, wenn keine gerade Zahl gefunden wurde.", "Gib das Ergebnis jedes Aufrufs direkt aus, um den Wert oder None zu sehen.", "Prüfe das erste Ergebnis mit is None, nicht mit == None."] },
-      4: { text: "Lösung" },
-      6: { text: "Die erste Liste hat keine gerade Zahl, also endet die Schleife, ohne etwas zurückzugeben, und die Funktion gibt None zurück. Die zweite Liste hat 4 als erste gerade Zahl, also gibt die Funktion 4 sofort zurück. Die Prüfung mit is None ist für das erste Ergebnis True." },
-      8: { text: "Wenn eine Funktion None zurückgeben kann, prüfe das Ergebnis immer, bevor du damit rechnest. 1 zu None zu addieren, löst einen TypeError aus, also ist die Prüfung nicht optional." },
-    },
-    summary: ["Eine Suchfunktion gibt den Wert zurück, wenn sie ihn findet, und None, wenn sie ihn nicht findet.", "return None nach der Schleife läuft nur, wenn die Schleife nichts gefunden hat.", "Prüfe das Ergebnis mit is None, bevor du es benutzt.", "Mit None zu rechnen, löst einen TypeError aus, also zählt die Prüfung."],
-    practice: ["Schreibe eine Funktion find_long_word(words), die das erste Wort zurückgibt, das länger als 5 Buchstaben ist, oder None, wenn es keines gibt.", "Schreibe eine Funktion, die einen Namen in einem Dictionary nachschlägt und None zurückgibt, wenn der Name fehlt.", "Rufe deine Funktion mit einer Liste auf, die keinen Treffer hat, und gib eine freundliche Nachricht mit einer is None-Prüfung aus."],
-  },
   "python-user-input": {
     title: "Python-Benutzereingaben",
     intro: "Die Funktion input liest Text, den der Benutzer tippt. Mit input hören deine Programme auf, feste Skripte zu sein, und fangen an, auf die Person zu reagieren, die sie benutzt.",

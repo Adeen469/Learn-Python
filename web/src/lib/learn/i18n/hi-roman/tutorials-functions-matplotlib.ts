@@ -301,21 +301,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["None ka matlab koi value nahi hai; ye zero nahi hai, empty string nahi hai, aur False nahi hai.", "Bina return wala function None wapas deta hai.", "Search function kuch na milne par None return karta hai.", "None ko is None se check karo, kabhi == se nahi."],
     practice: ["Ek function likho jo list mein 10 se bada pehla number return kare, ya None jab aisa koi na ho, aur dono cases test karo.", "Ek function likho jiska default argument None ho jo koi value na dene par alag message print kare.", "Check karo ki None == aur is se False ke barabar hai ya nahi, aur dono results print karo."],
   },
-  "python-challenges-none": {
-    title: "Code Challenge",
-    intro: "Ab waqt hai None practise karne ka. Is challenge mein tumhe ek search function likhna hai jo value milne par value return kare aur na milne par None return kare, aur us result ko safely use karna hai.",
-    blocks: {
-      0: { text: "Challenge" },
-      1: { text: "find_even(numbers) naam ka function likho jo list mein pehla even number return kare, ya None jab list mein koi even number na ho. Phir use [1, 3, 5] aur [1, 4, 5] ke saath call karo, dono results print karo, aur print karo ki pehla result None hai ya nahi." },
-      2: { text: "Hints" },
-      3: { items: ["Numbers par loop karo aur n return karo jaise hi n % 2 == 0 ho.", "return None ko loop ke baad daalo, taaki woh sirf tab chale jab koi even number na mila ho.", "Har call ka result seedha print karo taaki value ya None dikhe.", "Pehla result is None se check karo, == None se nahi."] },
-      4: { text: "Solution" },
-      6: { text: "Pehli list mein koi even number nahi hai, to loop bina return kiye khatam hota hai aur function None return karta hai. Dusri list mein 4 pehla even number hai, to function use turant return karta hai. is None se check pehle result ke liye True hai." },
-      8: { text: "Jab function None return kar sakta hai, to usse maths karne se pehle hamesha result check karo. None mein 1 add karne se TypeError raise hota hai, isliye check optional nahi hai." },
-    },
-    summary: ["Search function milne par value return karta hai aur na milne par None return karta hai.", "Loop ke baad wala return None sirf tab chalta hai jab loop ko kuch nahi mila.", "Use karne se pehle result ko is None se check karo.", "None se maths karne par TypeError raise hota hai, isliye check matter karta hai."],
-    practice: ["Ek function find_long_word(words) likho jo 5 letters se lamba pehla word return kare, ya None jab aisa koi na ho.", "Ek function likho jo dictionary mein naam dhoondhe aur naam missing hone par None return kare.", "Apne function ko aisi list ke saath call karo jisme koi match na ho, aur is None check se friendly message print karo."],
-  },
   "python-user-input": {
     title: "Python User Input",
     intro: "input function user ke type kiye hue text ko padhta hai. input se, tumhare programs fixed scripts nahi rehte aur use karne wale person ko respond karne lagte hain.",

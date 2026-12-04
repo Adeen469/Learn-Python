@@ -3594,27 +3594,118 @@ print(find_even([1, 3, 5]) is None)`,
     ],
   },
   {
-    slug: "python-challenges-none",
-    title: "Code Challenge",
-    intro: "Time to practise None. This challenge asks you to write a search function that returns a value when it finds one and None when it does not, and to use that result safely.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      { type: "para", text: "Write a function called find_even(numbers) that returns the first even number in a list, or None when the list has no even number. Then call it with [1, 3, 5] and with [1, 4, 5], print both results, and print whether the first result is None." },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Loop over the numbers and return n as soon as n % 2 == 0.",
-          "Put return None after the loop, so it runs only when no even number was found.",
-          "Print the result of each call directly to see the value or None.",
-          "Check the first result with is None, not with == None.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "code",
-        title: "Finding the first even number",
-        code: `def find_even(numbers):
+    slug: "python-test-none",
+    title: "Take a Test",
+    intro:
+      "Test what you learned about None. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is None, and what is it not?",
+          answer:
+            "None is a special value of its own type, NoneType, and it means the absence of a value, like an empty box. It is not zero, it is not an empty string, and it is not False. Printing None shows the word None, and comparing None with 0 or with an empty string is False, because None is its own thing and is equal to nothing else.",
+        },
+        {
+          question: "What does a function return when it has no return statement?",
+          answer:
+            "A function that only prints, and has no return statement, returns None automatically. That is why print(square(5)) would show 25, but print(greet()) shows None after the greeting: greet returns nothing, so Python fills in None. So a function that returns nothing still gives back a value, and that value is None.",
+        },
+        {
+          question: "How is None used as a signal from a search function?",
+          answer:
+            "A common pattern is a search function that returns a value when it finds one, and None when it does not. The caller then checks the result with is None before using it. For example, find_even returns the first even number in a list, or None when the list has no even number, so the caller knows the search failed.",
+        },
+        {
+          question: "Why should you check for None with is, not with ==?",
+          answer:
+            "Always check None with is, not with ==. The is operator checks identity, which is the right test for a single special value like None. Writing x == None works, but is None is the style every Python programmer expects, and it makes it clear you are testing for the absence of a value, not comparing two values.",
+        },
+        {
+          question: "How is None used as a default for an optional argument?",
+          answer:
+            "None is also a good default for an optional argument, like def greet(name=None). Inside the function you can test if name is None and print a generic greeting instead of a personal one. That way the caller can leave the argument out, and the function still knows no name was given.",
+        },
+        {
+          question: "What goes wrong if you use a result that might be None without checking it first?",
+          answer:
+            "When a function can return None, always check the result before doing maths with it. Adding 1 to None raises a TypeError, so the check is not optional. The safe pattern is to store the result, test it with is None, print a friendly message when it is None, and only use the value when it is not None.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "None is not zero or empty",
+            code: `x = None
+print(x)
+print(x is None)
+print(x == 0)
+print(x == "")
+print(type(x))`,
+            output: "None\nTrue\nFalse\nFalse\n<class 'NoneType'>",
+          },
+          options: [
+            "None, True, False, False, <class 'NoneType'>",
+            "None, True, True, True, <class 'NoneType'>",
+            "0, False, True, True, <class 'int'>",
+            "None, False, False, False, <class 'NoneType'>",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which of these is None equal to?",
+          options: [
+            "0",
+            "An empty string \"\"",
+            "False",
+            "Nothing — None is equal to nothing else",
+          ],
+          correct: 3,
+        },
+        {
+          question: "What type is None?",
+          options: ["NoneType", "int", "bool", "str"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A function with no return gives None",
+            code: `def greet(name):
+    print("Hello,", name)
+
+result = greet("Asha")
+print(result)
+print(result is None)`,
+            output: "Hello, Asha\nNone\nTrue",
+          },
+          options: [
+            "\"Hello, Asha\", None, True",
+            "\"Hello, Asha\", \"Hello, Asha\", False",
+            "\"Hello, Asha\", None, False",
+            "\"Hello, Asha\" only",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does a function return when it has no return statement?",
+          options: [
+            "0",
+            "An empty string",
+            "False",
+            "None",
+          ],
+          correct: 3,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Returning None when nothing is found",
+            code: `def find_even(numbers):
     for n in numbers:
         if n % 2 == 0:
             return n
@@ -3623,31 +3714,99 @@ print(find_even([1, 3, 5]) is None)`,
 print(find_even([1, 3, 5]))
 print(find_even([1, 4, 5]))
 print(find_even([1, 3, 5]) is None)`,
-        output: "None\n4\nTrue",
-      },
-      { type: "para", text: "The first list has no even number, so the loop finishes without returning and the function returns None. The second list has 4 as its first even number, so the function returns 4 at once. The check with is None is True for the first result." },
-      {
-        type: "code",
-        title: "Using the result safely",
-        code: `result = find_even([1, 3, 5])
+            output: "None\n4\nTrue",
+          },
+          options: ["None, 4, True", "None, 4, False", "0, 4, True", "None, 1, True"],
+          correct: 0,
+        },
+        {
+          question: "In find_even, when does the line return None run?",
+          options: [
+            "After the first odd number",
+            "Only when the loop finishes without finding an even number",
+            "Before the loop starts",
+            "Every time the function is called",
+          ],
+          correct: 1,
+        },
+        {
+          question: "How should you check whether a variable is None?",
+          options: [
+            "With x is None",
+            "With x == None",
+            "With x = None",
+            "With x is False",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Using the result safely",
+            code: `def find_even(numbers):
+    for n in numbers:
+        if n % 2 == 0:
+            return n
+    return None
+
+result = find_even([1, 3, 5])
 if result is None:
     print("No even number found")
 else:
     print("Found:", result)`,
-        output: "No even number found",
-      },
-      { type: "tip", text: "When a function can return None, always check the result before doing maths with it. Adding 1 to None raises a TypeError, so the check is not optional." },
-    ],
+            output: "No even number found",
+          },
+          options: [
+            "No even number found",
+            "Found: None",
+            "Found: 1",
+            "None",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What happens if you add 1 to None without checking it first?",
+          options: [
+            "You get 1",
+            "You get None",
+            "It raises a TypeError",
+            "You get 0",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What is None a good default for?",
+          options: [
+            "An optional argument, like def greet(name=None)",
+            "A loop counter that must start at 1",
+            "A list that will hold numbers",
+            "A variable that must always be a string",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What do print(None == False) and print(None is False) give?",
+          options: [
+            "True and True",
+            "False and False",
+            "False and True",
+            "True and False",
+          ],
+          correct: 1,
+        },
+      ],
+    },
     practice: [
-      "Write a function find_long_word(words) that returns the first word longer than 5 letters, or None when there is none.",
-      "Write a function that looks up a name in a dictionary and returns None when the name is missing.",
-      "Call your function with a list that has no match, and print a friendly message using an is None check.",
+      "Retake the test after re-reading the None lesson.",
+      "Write a function that returns the first number greater than 10 in a list, or None when there is none, and test both cases.",
+      "Write a function with a default argument of None that prints a different message when no value is given.",
     ],
     summary: [
-      "A search function returns the value when found and None when not found.",
-      "return None after the loop runs only when the loop found nothing.",
-      "Check the result with is None before using it.",
-      "Doing maths with None raises a TypeError, so the check matters.",
+      "None means no value; it is not zero, not an empty string, and not False.",
+      "A function without return gives back None.",
+      "A search function returns None when it finds nothing.",
+      "Check for None with is None, never with ==.",
     ],
   },
   {

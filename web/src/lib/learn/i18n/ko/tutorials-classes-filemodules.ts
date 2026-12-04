@@ -32,22 +32,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["속성은 객체 안에 데이터를 저장합니다.", "메서드는 self를 통해 그 데이터에 접근합니다.", "각 객체는 데이터의 복사본을 따로 유지합니다.", "점은 속성을 읽을 때도, 메서드를 호출할 때도 사용됩니다."],
     practice: ["title과 pages 속성을 가진 Book이라는 클래스를 만들고, 객체를 만든 뒤 두 속성을 모두 설정하고 출력해 보세요.", "length와 width 속성을 가지고, length 곱하기 width를 출력하는 area 메서드를 가진 Rectangle이라는 클래스를 만드세요.", "Rectangle 클래스의 객체를 크기가 다르게 두 개 만들고, 각각의 넓이를 출력해 보세요."],
   },
-  "python-challenges-classes": {
-    title: "코드 챌린지",
-    intro: "클래스와 객체를 연습할 시간입니다. 책의 세부 정보를 저장하고 스스로를 설명할 수 있는 Book 클래스를 만들고, 책 두 권을 만든 뒤 설명을 출력해 보세요.",
-    blocks: {
-      0: { text: "챌린지" },
-      1: { text: "Book이라는 클래스를 만드세요. 각 책마다 title, author, pages 세 가지 데이터를 저장해야 합니다. 다음과 같은 한 줄을 출력하는 describe라는 메서드를 만드세요: Python Basics by A. Writer, 320 pages. 그런 다음 세부 정보가 다른 Book 객체 두 개를 만들고, 두 객체 모두에서 describe를 호출하세요." },
-      2: { text: "힌트" },
-      3: { items: ["객체가 만들어질 때 데이터를 저장하려면 self, title, author, pages를 받는 __init__을 사용하세요.", "describe 안에서는 self.title, self.author, self.pages를 사용해 객체 자신의 데이터에 접근하세요.", "f\"{self.title} by {self.author}, {self.pages} pages\" 같은 f-string을 사용하면 한 번에 줄을 만들 수 있습니다."] },
-      4: { text: "해답" },
-      5: { text: "생성자는 세 값을 저장하고, describe는 깔끔한 한 줄로 출력합니다. 각 책 객체는 자신만의 제목, 저자, 페이지 수를 유지하므로, 두 번의 호출은 서로 다른 두 줄을 출력합니다." },
-      7: { text: "같은 클래스는 어떤 수의 책에도 적용됩니다. 객체들을 리스트에 넣고 반복문으로 모두 설명하면 되며, len은 책이 몇 권인지 알려줍니다." },
-      9: { text: "describe가 잘못된 책의 세부 정보를 출력한다면, __init__ 안에서 모든 속성이 self와 함께 설정되었는지 확인하세요. self를 빠뜨리면 값이 일반 지역 변수에 저장되어 생성자가 끝나면 사라집니다." },
-    },
-    summary: ["클래스는 하나의 사물의 데이터와 그 데이터를 사용하는 메서드를 함께 묶습니다.", "__init__은 객체가 만들어질 때 데이터를 저장합니다.", "메서드는 self를 사용해 객체 자신의 속성에 접근합니다.", "하나의 클래스로 여러 객체를 만들 수 있으며, 각 객체는 자신만의 데이터를 가집니다."],
-    practice: ["Book 클래스에 책이 300페이지를 초과하면 True를 반환하는 is_long 메서드를 추가하고, 두 책 모두에서 테스트해 보세요.", "세 번째 Book 객체를 만들고 세 책 모두를 리스트에 추가한 뒤, 페이지 수가 가장 많은 책의 제목을 출력해 보세요.", "title, director, year와 describe 메서드를 가진 Movie 클래스를 만들고, 영화 객체 두 개를 만드세요."],
-  },
   "python-class-init": {
     title: "__init__ 메서드",
     intro: "__init__ 메서드는 생성자입니다. 객체가 만들어질 때 실행되는 특별한 메서드로, 객체의 데이터를 한곳에서 설정하므로 객체가 반쯤 만들어진 상태로 남지 않습니다.",

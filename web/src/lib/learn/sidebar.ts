@@ -44,7 +44,7 @@ export const LEARN_SECTIONS: LearnSection[] = [
       { title: "Python PIP", topics: [{ slug: "python-pip", title: "Python PIP" }] },
       { title: "Python Try...Except", topics: [{ slug: "python-try-except", title: "Try...Except" }, { slug: "python-test-try-except", title: "Take a Test" }] },
       { title: "Python String Formatting", topics: [{ slug: "python-string-formatting", title: "String Formatting" }, { slug: "python-test-string-formatting", title: "Take a Test" }] },
-      { title: "Python None", topics: [{ slug: "python-none", title: "None" }, { slug: "python-challenges-none", title: "Code Challenge" }] },
+      { title: "Python None", topics: [{ slug: "python-none", title: "None" }, { slug: "python-test-none", title: "Take a Test" }] },
       { title: "Python User Input", topics: [{ slug: "python-user-input", title: "Python User Input" }] },
       { title: "Python VirtualEnv", topics: [{ slug: "python-virtualenv", title: "Python VirtualEnv" }] },
     ],
@@ -54,7 +54,7 @@ export const LEARN_SECTIONS: LearnSection[] = [
     title: "Python Classes",
     groups: [
       { title: "Python OOP", topics: [{ slug: "python-oop", title: "Python OOP" }] },
-      { title: "Python Classes/Objects", topics: [{ slug: "python-classes", title: "Classes/Objects" }, { slug: "python-challenges-classes", title: "Code Challenge" }] },
+      { title: "Python Classes/Objects", topics: [{ slug: "python-classes", title: "Classes/Objects" }, { slug: "python-test-classes", title: "Take a Test" }] },
       { title: "Python __init__ Method", topics: [{ slug: "python-class-init", title: "__init__ Method" }, { slug: "python-challenges-classes-basics", title: "Code Challenge" }] },
       { title: "Python self Parameter", topics: [{ slug: "python-class-self", title: "self Parameter" }, { slug: "python-challenges-class-self", title: "Code Challenge" }] },
       { title: "Python Class Properties", topics: [{ slug: "python-class-properties", title: "Class Properties" }, { slug: "python-challenges-class-properties", title: "Code Challenge" }] },
