@@ -479,34 +479,141 @@ e2.show()`,
     ],
   },
   {
-    slug: "python-challenges-classes-basics",
-    title: "Code Challenge",
+    slug: "python-test-classes-basics",
+    title: "Take a Test",
     intro:
-      "Time to practise the __init__ method. Build a BankAccount class whose constructor sets up the owner and an opening balance, with a deposit method that updates it.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Create a class called BankAccount. Its constructor should take the owner's name and a balance that defaults to 0, so an account can be opened with or without money. Add a method called deposit that adds an amount to the balance and prints a line like this: Sam balance: 500. Then create one account without an opening balance and deposit 500, and create a second account with 100 and deposit 50.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Give the balance parameter a default value of 0 in the __init__ signature.",
-          "Store both values with self inside __init__, so they belong to the object.",
-          "Inside deposit, change self.balance first, then print the new balance.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "para",
-        text: "The default value of 0 means BankAccount(\"Sam\") opens an empty account, while BankAccount(\"Alex\", 100) opens one with 100 already in it. The deposit method updates the balance through self, so each account keeps its own money.",
-      },
-      {
-        type: "code",
-        title: "Solution: the BankAccount class",
-        code: `class BankAccount:
+      "Test what you learned about the __init__ method. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is the __init__ method, and when does it run?",
+          answer:
+            "The __init__ method is the constructor, a special method that Python calls automatically when an object is created. Its job is to set up the object's starting data, so you pass the values in when you create the object instead of setting each attribute by hand afterwards.",
+        },
+        {
+          question: "Why does __init__ always take self as its first parameter?",
+          answer:
+            "self is the new object being created, and __init__ stores the starting values on it with lines like self.name = name. Without self, the values would be plain local variables that disappear when the constructor ends.",
+        },
+        {
+          question: "How do default values work in a constructor?",
+          answer:
+            "A constructor parameter can have a default value, just like a normal function. The caller may skip that argument and the default is used, which is handy when most objects share the same starting value but a few need something different.",
+        },
+        {
+          question: "Why must __init__ not return a value?",
+          answer:
+            "__init__ has only one job: to set up the object. If you try to return something from it, Python raises a TypeError.",
+        },
+        {
+          question: "What are dunder methods?",
+          answer:
+            "Dunder methods are special methods whose names start and end with double underscores, like __init__. Python calls them automatically at the right moment, so you define them but never call them yourself.",
+        },
+        {
+          question: "Why should every attribute the object needs live inside __init__?",
+          answer:
+            "Putting every attribute in __init__ means no object is ever left half-built, and anyone reading the class can see at a glance what data an object of that class always has.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "When does __init__ run?",
+          options: [
+            "Automatically, when an object is created",
+            "Only when you call it by name",
+            "When the program ends",
+            "Once per class, when the class is defined",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A constructor that sets name and age",
+            code: `class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def show(self):
+        print(self.name, "is", self.age, "years old")
+
+s1 = Student("Learner One", 20)
+s2 = Student("Learner Two", 22)
+s1.show()
+s2.show()`,
+            output:
+              "Learner One is 20 years old\nLearner Two is 22 years old",
+          },
+          options: [
+            "\"Learner One is 20 years old\" then \"Learner Two is 22 years old\"",
+            "\"Learner Two is 22 years old\" then \"Learner One is 20 years old\"",
+            "Only \"Learner One is 20 years old\"",
+            "Nothing — the constructor does not run",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What is always the first parameter of __init__?",
+          options: ["self", "name", "age", "cls"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A default value for one parameter",
+            code: `class Employee:
+    def __init__(self, name, role="Trainee"):
+        self.name = name
+        self.role = role
+
+    def show(self):
+        print(self.name, "-", self.role)
+
+e1 = Employee("Worker One")
+e2 = Employee("Worker Two", "Manager")
+e1.show()
+e2.show()`,
+            output: "Worker One - Trainee\nWorker Two - Manager",
+          },
+          options: [
+            "\"Worker One - Trainee\" then \"Worker Two - Manager\"",
+            "\"Worker One - Manager\" then \"Worker Two - Trainee\"",
+            "\"Worker One - Trainee\" then \"Worker Two - Trainee\"",
+            "\"Worker One - Manager\" then \"Worker Two - Manager\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What happens if __init__ tries to return a value?",
+          options: [
+            "Python raises a TypeError",
+            "The value becomes the new object",
+            "The value is stored as an attribute",
+            "Nothing — the return is ignored",
+          ],
+          correct: 0,
+        },
+        {
+          question: "How do you pass values to the constructor?",
+          options: [
+            "In brackets when creating the object, like Student(\"Learner One\", 20)",
+            "By calling __init__ after creating the object",
+            "By setting them on the class itself",
+            "Values cannot be passed to a constructor",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A BankAccount with a default balance",
+            code: `class BankAccount:
     def __init__(self, owner, balance=0):
         self.owner = owner
         self.balance = balance
@@ -519,16 +626,32 @@ a = BankAccount("Sam")
 a.deposit(500)
 b = BankAccount("Alex", 100)
 b.deposit(50)`,
-        output: "Sam balance: 500\nAlex balance: 150",
-      },
-      {
-        type: "para",
-        text: "The same class handles repeated deposits too. Each call to deposit adds to the same balance, and an account created with money keeps its opening balance until a deposit changes it.",
-      },
-      {
-        type: "code",
-        title: "Repeated deposits on one account",
-        code: `class BankAccount:
+            output: "Sam balance: 500\nAlex balance: 150",
+          },
+          options: [
+            "\"Sam balance: 500\" then \"Alex balance: 150\"",
+            "\"Sam balance: 500\" then \"Alex balance: 50\"",
+            "\"Sam balance: 0\" then \"Alex balance: 100\"",
+            "\"Sam balance: 500\" then \"Alex balance: 100\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does the double underscore in __init__ mark?",
+          options: [
+            "A special (dunder) method",
+            "A private variable",
+            "A method that takes no arguments",
+            "A method that returns a value",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Repeated deposits on one account",
+            code: `class BankAccount:
     def __init__(self, owner, balance=0):
         self.owner = owner
         self.balance = balance
@@ -542,23 +665,65 @@ a.deposit(300)
 print(a.owner, "has", a.balance)
 b = BankAccount("Raj", 1000)
 print(b.owner, "has", b.balance)`,
-        output: "Mia has 500\nRaj has 1000",
-      },
-      {
-        type: "note",
-        text: "A default value is used only when the caller skips that argument. Passing a value always replaces the default, so BankAccount(\"Raj\", 1000) starts at 1000, not 0.",
-      },
-    ],
+            output: "Mia has 500\nRaj has 1000",
+          },
+          options: [
+            "\"Mia has 500\" then \"Raj has 1000\"",
+            "\"Mia has 300\" then \"Raj has 1000\"",
+            "\"Mia has 500\" then \"Raj has 0\"",
+            "\"Mia has 200\" then \"Raj has 1000\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which of these is a correct constructor header?",
+          options: [
+            "def __init__(self, name, age):",
+            "def __init__(name, age):",
+            "def init(self, name, age):",
+            "def __init__(self): name, age",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What role does Employee(\"Worker One\") get?",
+          options: ["Trainee, the default value", "Manager", "No role at all", "An error, because role was not given"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Passing a value replaces the default",
+            code: `class BankAccount:
+    def __init__(self, owner, balance=0):
+        self.owner = owner
+        self.balance = balance
+
+b = BankAccount("Raj", 1000)
+print(b.owner, "has", b.balance)`,
+            output: "Raj has 1000",
+          },
+          options: [
+            "\"Raj has 1000\"",
+            "\"Raj has 0\"",
+            "\"Raj has 500\"",
+            "Nothing — it is an error",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Add a withdraw method to BankAccount that subtracts an amount only if there is enough balance, and prints a message when there is not.",
-      "Create a class called Product with a constructor that takes name and a price that defaults to 0, and a method that prints both.",
-      "Create three BankAccount objects, deposit a different amount into each, and print the owner and balance of each one.",
+      "Retake the test after re-reading the __init__ Method lesson.",
+      "Create a class called Book with a constructor that takes title and author, and a method that prints both.",
+      "Add a default value to a constructor of your own and test it with and without an argument.",
     ],
     summary: [
-      "__init__ runs when the object is created and stores its starting data.",
-      "A constructor parameter with a default value can be skipped by the caller.",
-      "Methods change the object's data through self.",
-      "Each object keeps its own balance, separate from every other account.",
+      "__init__ is the constructor and runs when an object is created.",
+      "It always takes self first, then the values the object needs.",
+      "Constructor parameters can have default values.",
+      "A constructor must not return a value.",
     ],
   },
   {
@@ -645,34 +810,133 @@ Greeter.greet(g, "Alex")`,
     ],
   },
   {
-    slug: "python-challenges-class-self",
-    title: "Code Challenge",
+    slug: "python-test-class-self",
+    title: "Take a Test",
     intro:
-      "Time to practise self. Build a Rectangle class whose methods use self to reach the rectangle's own length and width, and use them to work out the area and the perimeter.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Create a class called Rectangle. Its constructor should store length and width. Add a method called area that returns length times width, and a method called perimeter that returns 2 times (length plus width). Then create a rectangle of 5 by 3 and print both results, which should be Area: 15 and Perimeter: 16.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Store the values as self.length and self.width inside __init__.",
-          "Inside area and perimeter, read the values back through self, not as plain variables.",
-          "area and perimeter should return the numbers, so the caller prints them.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "para",
-        text: "Both methods read the rectangle's own data through self. Because the values live on the object, the same methods give the right answer for any rectangle, no matter its size.",
-      },
-      {
-        type: "code",
-        title: "Solution: the Rectangle class",
-        code: `class Rectangle:
+      "Test what you learned about the self parameter. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is self?",
+          answer:
+            "self is a reference to the object the method was called on. When you write c1.show(), Python calls show with c1 as the first argument, so self becomes c1 inside the method.",
+        },
+        {
+          question: "Why do you never pass self yourself when you call a method?",
+          answer:
+            "Python passes it automatically. Writing g.greet(\"Alex\") passes g as self and \"Alex\" as the other argument, so you only write the arguments after self.",
+        },
+        {
+          question: "How does self keep two objects' data separate?",
+          answer:
+            "Each method receives its own object as self, so a method that changes self.count changes the count of the object it was called on, and no other object is affected.",
+        },
+        {
+          question: "What happens if you forget self in a method definition?",
+          answer:
+            "Calling the method gives a TypeError, because Python still passes the object and the method has nowhere to put it.",
+        },
+        {
+          question: "What does calling Greeter.greet(g, \"Alex\") show?",
+          answer:
+            "It shows what Python does behind the scenes: calling a method on the class and passing the object by hand prints the same line as calling it on the object, because both pass g as self.",
+        },
+        {
+          question: "Is self a keyword, and why does its name still matter?",
+          answer:
+            "self is only a convention, not a keyword, so Python would accept another name. But every Python programmer uses self, so always use that name to keep your code readable to others.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does self refer to inside a method?",
+          options: [
+            "The object the method was called on",
+            "The class itself",
+            "The first attribute of the object",
+            "The method's return value",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "self keeps each object's data separate",
+            code: `class Counter:
+    def __init__(self):
+        self.count = 0
+
+    def add(self):
+        self.count += 1
+
+    def show(self):
+        print("Count is", self.count)
+
+c1 = Counter()
+c2 = Counter()
+c1.add()
+c1.add()
+c2.add()
+c1.show()
+c2.show()`,
+            output: "Count is 2\nCount is 1",
+          },
+          options: [
+            "\"Count is 2\" then \"Count is 1\"",
+            "\"Count is 1\" then \"Count is 2\"",
+            "\"Count is 3\" then \"Count is 3\"",
+            "\"Count is 2\" then \"Count is 2\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "When you call g.greet(\"Alex\"), what is passed as self?",
+          options: ["g", "\"Alex\"", "The Greeter class", "Nothing"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Calling a method on the object and on the class",
+            code: `class Greeter:
+    def __init__(self, name):
+        self.name = name
+
+    def greet(self, other):
+        print("Hello", other, "I am", self.name)
+
+g = Greeter("Sam")
+g.greet("Alex")
+Greeter.greet(g, "Alex")`,
+            output: "Hello Alex I am Sam\nHello Alex I am Sam",
+          },
+          options: [
+            "\"Hello Alex I am Sam\" twice",
+            "\"Hello Sam I am Alex\" twice",
+            "\"Hello Alex I am Sam\" once, then an error",
+            "\"Hello Alex I am Sam\" then \"Hello Sam I am Alex\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What error do you get if a method is defined as def show(): with no self, and you call object.show()?",
+          options: [
+            "TypeError",
+            "NameError",
+            "AttributeError",
+            "No error — it works fine",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A Rectangle class using self",
+            code: `class Rectangle:
     def __init__(self, length, width):
         self.length = length
         self.width = width
@@ -686,16 +950,37 @@ Greeter.greet(g, "Alex")`,
 r = Rectangle(5, 3)
 print("Area:", r.area())
 print("Perimeter:", r.perimeter())`,
-        output: "Area: 15\nPerimeter: 16",
-      },
-      {
-        type: "para",
-        text: "The same two methods work for a square and for a long thin rectangle. The object remembers its own size, so each call uses the right numbers.",
-      },
-      {
-        type: "code",
-        title: "Two more rectangles, same methods",
-        code: `class Rectangle:
+            output: "Area: 15\nPerimeter: 16",
+          },
+          options: [
+            "\"Area: 15\" then \"Perimeter: 16\"",
+            "\"Area: 16\" then \"Perimeter: 15\"",
+            "\"Area: 15\" then \"Perimeter: 8\"",
+            "\"Area: 8\" then \"Perimeter: 16\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Inside a method, how do you read the object's length?",
+          options: ["self.length", "length", "Rectangle.length", "self(length)"],
+          correct: 0,
+        },
+        {
+          question: "What happens if a method reads plain length instead of self.length?",
+          options: [
+            "Python raises a NameError, because there is no local variable called length",
+            "It reads the length of the first object ever created",
+            "It reads the length of the class itself",
+            "It works the same as self.length",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Two more rectangles, same methods",
+            code: `class Rectangle:
     def __init__(self, length, width):
         self.length = length
         self.width = width
@@ -709,23 +994,66 @@ print("Perimeter:", r.perimeter())`,
 for size in [(4, 4), (10, 2)]:
     r = Rectangle(size[0], size[1])
     print(r.area(), r.perimeter())`,
-        output: "16 16\n20 24",
-      },
-      {
-        type: "note",
-        text: "If a method prints the wrong numbers, check that it reads self.length and self.width. Reading plain length inside a method looks for a local variable that does not exist, and Python raises a NameError.",
-      },
-    ],
+            output: "16 16\n20 24",
+          },
+          options: ["\"16 16\" then \"20 24\"", "\"16 16\" then \"24 20\"", "\"20 24\" then \"16 16\"", "\"16 24\" then \"20 16\""],
+          correct: 0,
+        },
+        {
+          question: "Can you call a method on the class itself, instead of on an object?",
+          options: [
+            "Yes, by passing the object by hand, like Greeter.greet(g, \"Alex\")",
+            "No, methods can only be called on objects",
+            "Yes, but only methods with no arguments",
+            "No, the class has no methods of its own",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does self.count += 1 change?",
+          options: [
+            "Only the count of the object the method was called on",
+            "The count of every object of the class",
+            "The count stored on the class itself",
+            "Nothing — self.count cannot be changed",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Two counters, different calls",
+            code: `class Counter:
+    def __init__(self):
+        self.count = 0
+
+    def add(self):
+        self.count += 1
+
+c1 = Counter()
+c2 = Counter()
+c1.add()
+c2.add()
+c2.add()
+print(c1.count, c2.count)`,
+            output: "1 2",
+          },
+          options: ["1 2", "2 1", "3 3", "2 2"],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Add a method called is_square to the Rectangle class that returns True when length and width are equal.",
-      "Create a class called Circle with a radius attribute and methods that return the area and the circumference using 3.14.",
-      "Create two Rectangle objects, change the length of one of them, and check that the other's area is unchanged.",
+      "Retake the test after re-reading the self Parameter lesson.",
+      "Create a class called Light with methods that set self.is_on to True and False, and test them on two objects.",
+      "Write a method that takes self plus two numbers, call it on an object, and check you did not pass self yourself.",
     ],
     summary: [
-      "self gives a method access to the object's own data.",
-      "Store values as self.length and self.width in the constructor.",
-      "Methods read those values back through self.",
-      "Each object keeps its own data, so the same method works for every rectangle.",
+      "self refers to the object the method was called on.",
+      "Python passes self automatically when you call a method on an object.",
+      "Through self, a method reads and changes that object's own data.",
+      "Every method definition must list self as its first parameter.",
     ],
   },
   {

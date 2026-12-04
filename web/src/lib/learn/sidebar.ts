@@ -55,8 +55,8 @@ export const LEARN_SECTIONS: LearnSection[] = [
     groups: [
       { title: "Python OOP", topics: [{ slug: "python-oop", title: "Python OOP" }] },
       { title: "Python Classes/Objects", topics: [{ slug: "python-classes", title: "Classes/Objects" }, { slug: "python-test-classes", title: "Take a Test" }] },
-      { title: "Python __init__ Method", topics: [{ slug: "python-class-init", title: "__init__ Method" }, { slug: "python-challenges-classes-basics", title: "Code Challenge" }] },
-      { title: "Python self Parameter", topics: [{ slug: "python-class-self", title: "self Parameter" }, { slug: "python-challenges-class-self", title: "Code Challenge" }] },
+      { title: "Python __init__ Method", topics: [{ slug: "python-class-init", title: "__init__ Method" }, { slug: "python-test-classes-basics", title: "Take a Test" }] },
+      { title: "Python self Parameter", topics: [{ slug: "python-class-self", title: "self Parameter" }, { slug: "python-test-class-self", title: "Take a Test" }] },
       { title: "Python Class Properties", topics: [{ slug: "python-class-properties", title: "Class Properties" }, { slug: "python-challenges-class-properties", title: "Code Challenge" }] },
       { title: "Python Class Methods", topics: [{ slug: "python-class-methods", title: "Class Methods" }, { slug: "python-challenges-class-methods", title: "Code Challenge" }] },
       { title: "Python Magic Methods", topics: [{ slug: "python-magic-methods", title: "Magic Methods" }, { slug: "python-magic-str", title: "__str__" }, { slug: "python-magic-repr", title: "__repr__" }, { slug: "python-magic-eq", title: "__eq__" }, { slug: "python-magic-add", title: "__add__" }, { slug: "python-magic-len", title: "__len__" }, { slug: "python-magic-lt", title: "__lt__" }, { slug: "python-magic-contains", title: "__contains__" }, { slug: "python-magic-call", title: "__call__" }, { slug: "python-challenges-magic-methods", title: "Code Challenge" }] },
