@@ -1,0 +1,388 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.030 align:start position:0%
+ 
+This <00:00:00.265><c>exercise </c><00:00:00.530><c>is </c><00:00:00.795><c>going </c><00:00:01.060><c>to </c><00:00:01.325><c>be </c><00:00:01.590><c>quite </c><00:00:01.855><c>amazing</c>
+
+00:00:02.030 --> 00:00:02.040 align:start position:0%
+This exercise is going to be quite amazing
+ 
+
+00:00:02.040 --> 00:00:04.070 align:start position:0%
+This exercise is going to be quite amazing
+because <00:00:02.265><c>today </c><00:00:02.490><c>we </c><00:00:02.715><c>are </c><00:00:02.940><c>going </c><00:00:03.165><c>to </c><00:00:03.390><c>make </c><00:00:03.615><c>Kaun </c><00:00:03.840><c>Banega</c>
+
+00:00:04.070 --> 00:00:04.080 align:start position:0%
+because today we are going to make Kaun Banega
+ 
+
+00:00:04.080 --> 00:00:06.230 align:start position:0%
+because today we are going to make Kaun Banega
+Crorepati. <00:00:04.700><c>If </c><00:00:05.320><c>you </c><00:00:05.940><c>have</c>
+
+00:00:06.230 --> 00:00:06.240 align:start position:0%
+Crorepati. If you have
+ 
+
+00:00:06.240 --> 00:00:07.849 align:start position:0%
+Crorepati. If you have
+seen <00:00:06.445><c>Kaun </c><00:00:06.650><c>Banega </c><00:00:06.855><c>Crorepati, </c><00:00:07.060><c>then </c><00:00:07.265><c>you </c><00:00:07.470><c>will </c><00:00:07.675><c>know</c>
+
+00:00:07.849 --> 00:00:07.859 align:start position:0%
+seen Kaun Banega Crorepati, then you will know
+ 
+
+00:00:07.859 --> 00:00:09.530 align:start position:0%
+seen Kaun Banega Crorepati, then you will know
+what <00:00:08.099><c>I </c><00:00:08.339><c>am </c><00:00:08.579><c>talking </c><00:00:08.819><c>about.</c>
+
+00:00:09.530 --> 00:00:11.209 align:start position:0%
+what I am talking about.
+ 
+
+00:00:11.209 --> 00:00:11.219 align:start position:0%
+ 
+ 
+
+00:00:11.219 --> 00:00:13.009 align:start position:0%
+ 
+We <00:00:11.348><c>are </c><00:00:11.477><c>going </c><00:00:11.606><c>to </c><00:00:11.735><c>see </c><00:00:11.864><c>how </c><00:00:11.993><c>to </c><00:00:12.122><c>make </c><00:00:12.251><c>Kaun </c><00:00:12.380><c>Banega </c><00:00:12.509><c>Crorepati </c><00:00:12.638><c>using </c><00:00:12.767><c>Python </c><00:00:12.896><c>programming</c>
+
+00:00:13.009 --> 00:00:13.019 align:start position:0%
+We are going to see how to make Kaun Banega Crorepati using Python programming
+ 
+
+00:00:13.019 --> 00:00:14.330 align:start position:0%
+We are going to see how to make Kaun Banega Crorepati using Python programming
+in <00:00:13.229><c>this </c><00:00:13.439><c>video. </c><00:00:13.649><c>Let's </c><00:00:13.859><c>go </c><00:00:14.069><c>to </c><00:00:14.279><c>the</c>
+
+00:00:14.330 --> 00:00:14.340 align:start position:0%
+in this video. Let's go to the
+ 
+
+00:00:14.340 --> 00:00:17.500 align:start position:0%
+in this video. Let's go to the
+computer <00:00:15.839><c>screen.</c>
+
+00:00:17.500 --> 00:00:17.510 align:start position:0%
+computer screen.
+ 
+
+00:00:17.510 --> 00:00:25.609 align:start position:0%
+computer screen.
+[Music]
+
+00:00:25.609 --> 00:00:25.619 align:start position:0%
+[Music]
+ 
+
+00:00:25.619 --> 00:00:27.470 align:start position:0%
+[Music]
+So <00:00:25.899><c>today's </c><00:00:26.179><c>exercise </c><00:00:26.459><c>is </c><00:00:26.739><c>to </c><00:00:27.019><c>create </c><00:00:27.299><c>a</c>
+
+00:00:27.470 --> 00:00:27.480 align:start position:0%
+So today's exercise is to create a
+ 
+
+00:00:27.480 --> 00:00:29.810 align:start position:0%
+So today's exercise is to create a
+program <00:00:27.800><c>capable </c><00:00:28.120><c>of </c><00:00:28.440><c>displaying </c><00:00:28.760><c>questions </c><00:00:29.080><c>to </c><00:00:29.400><c>the</c>
+
+00:00:29.810 --> 00:00:29.820 align:start position:0%
+program capable of displaying questions to the
+ 
+
+00:00:29.820 --> 00:00:32.749 align:start position:0%
+program capable of displaying questions to the
+user <00:00:30.760><c>like </c><00:00:31.700><c>KBC. </c><00:00:32.640><c>So,</c>
+
+00:00:32.749 --> 00:00:32.759 align:start position:0%
+user like KBC. So,
+ 
+
+00:00:32.759 --> 00:00:34.970 align:start position:0%
+user like KBC. So,
+like <00:00:32.874><c>Kaun </c><00:00:32.989><c>Banega </c><00:00:33.104><c>Crorepati, </c><00:00:33.219><c>you </c><00:00:33.334><c>have </c><00:00:33.449><c>to </c><00:00:33.564><c>make </c><00:00:33.679><c>it </c><00:00:33.794><c>and </c><00:00:33.909><c>put </c><00:00:34.024><c>the </c><00:00:34.139><c>questions </c><00:00:34.254><c>in</c>
+
+00:00:34.970 --> 00:00:34.980 align:start position:0%
+like Kaun Banega Crorepati, you have to make it and put the questions in
+ 
+
+00:00:34.980 --> 00:00:37.310 align:start position:0%
+like Kaun Banega Crorepati, you have to make it and put the questions in
+front <00:00:35.660><c>of </c><00:00:36.340><c>the </c><00:00:37.020><c>user</c>
+
+00:00:37.310 --> 00:00:37.320 align:start position:0%
+front of the user
+ 
+
+00:00:37.320 --> 00:00:40.010 align:start position:0%
+front of the user
+and <00:00:37.572><c>the </c><00:00:37.824><c>user </c><00:00:38.076><c>will </c><00:00:38.328><c>answer </c><00:00:38.580><c>them </c><00:00:38.832><c>and </c><00:00:39.084><c>finally </c><00:00:39.336><c>you </c><00:00:39.588><c>have </c><00:00:39.840><c>to</c>
+
+00:00:40.010 --> 00:00:40.020 align:start position:0%
+and the user will answer them and finally you have to
+ 
+
+00:00:40.020 --> 00:00:42.590 align:start position:0%
+and the user will answer them and finally you have to
+play <00:00:40.430><c>KBC </c><00:00:40.840><c>and </c><00:00:41.250><c>write </c><00:00:41.660><c>the </c><00:00:42.070><c>logic </c><00:00:42.480><c>of</c>
+
+00:00:42.590 --> 00:00:42.600 align:start position:0%
+play KBC and write the logic of
+ 
+
+00:00:42.600 --> 00:00:44.510 align:start position:0%
+play KBC and write the logic of
+how <00:00:42.728><c>much </c><00:00:42.856><c>money </c><00:00:42.984><c>they </c><00:00:43.112><c>have </c><00:00:43.240><c>won </c><00:00:43.368><c>and </c><00:00:43.496><c>how </c><00:00:43.624><c>much </c><00:00:43.752><c>they </c><00:00:43.880><c>have </c><00:00:44.008><c>not </c><00:00:44.136><c>won. </c><00:00:44.264><c>So </c><00:00:44.392><c>what</c>
+
+00:00:44.510 --> 00:00:44.520 align:start position:0%
+how much money they have won and how much they have not won. So what
+ 
+
+00:00:44.520 --> 00:00:46.430 align:start position:0%
+how much money they have won and how much they have not won. So what
+you <00:00:44.688><c>have </c><00:00:44.856><c>to </c><00:00:45.024><c>do </c><00:00:45.192><c>is </c><00:00:45.360><c>answer </c><00:00:45.528><c>the </c><00:00:45.696><c>answers. </c><00:00:45.864><c>Okay, </c><00:00:46.032><c>it </c><00:00:46.200><c>is</c>
+
+00:00:46.430 --> 00:00:56.650 align:start position:0%
+you have to do is answer the answers. Okay, it is
+ 
+
+00:00:56.650 --> 00:01:03.070 align:start position:0%
+ 
+ 
+
+00:01:03.070 --> 00:01:03.080 align:start position:0%
+ 
+ 
+
+00:01:03.080 --> 00:01:11.750 align:start position:0%
+ 
+completely <00:01:03.356><c>up </c><00:01:03.632><c>to </c><00:01:03.908><c>you. </c><00:01:04.184><c>Okay, </c><00:01:04.460><c>display </c><00:01:04.736><c>the</c>
+
+00:01:11.750 --> 00:01:11.760 align:start position:0%
+ 
+ 
+
+00:01:11.760 --> 00:01:14.170 align:start position:0%
+ 
+final <00:01:12.100><c>amount </c><00:01:12.440><c>and </c><00:01:12.780><c>the</c>
+
+00:01:14.170 --> 00:01:14.180 align:start position:0%
+final amount and the
+ 
+
+00:01:14.180 --> 00:01:18.429 align:start position:0%
+final amount and the
+person <00:01:15.113><c>taking </c><00:01:16.046><c>it </c><00:01:16.979><c>home</c>
+
+00:01:18.429 --> 00:01:18.439 align:start position:0%
+person taking it home
+ 
+
+00:01:18.439 --> 00:01:22.850 align:start position:0%
+person taking it home
+after <00:01:18.954><c>playing </c><00:01:19.469><c>the </c><00:01:19.984><c>game. </c><00:01:20.499><c>Okay, </c><00:01:21.014><c>so </c><00:01:21.529><c>you </c><00:01:22.044><c>will </c><00:01:22.559><c>enjoy</c>
+
+00:01:22.850 --> 00:01:22.860 align:start position:0%
+after playing the game. Okay, so you will enjoy
+ 
+
+00:01:22.860 --> 00:01:24.469 align:start position:0%
+after playing the game. Okay, so you will enjoy
+making <00:01:23.016><c>Kaun </c><00:01:23.172><c>Banega </c><00:01:23.328><c>Crorepati </c><00:01:23.484><c>in </c><00:01:23.640><c>Python. </c><00:01:23.796><c>You </c><00:01:23.952><c>will </c><00:01:24.108><c>enjoy </c><00:01:24.264><c>it </c><00:01:24.420><c>a</c>
+
+00:01:24.469 --> 00:01:24.479 align:start position:0%
+making Kaun Banega Crorepati in Python. You will enjoy it a
+ 
+
+00:01:24.479 --> 00:01:27.109 align:start position:0%
+making Kaun Banega Crorepati in Python. You will enjoy it a
+lot, <00:01:24.699><c>I </c><00:01:24.919><c>am </c><00:01:25.139><c>telling </c><00:01:25.359><c>you </c><00:01:25.579><c>the </c><00:01:25.799><c>truth, </c><00:01:26.019><c>you </c><00:01:26.239><c>will </c><00:01:26.459><c>enjoy </c><00:01:26.679><c>it </c><00:01:26.899><c>a </c><00:01:27.119><c>lot.</c>
+
+00:01:27.109 --> 00:01:27.119 align:start position:0%
+lot, I am telling you the truth, you will enjoy it a lot.
+ 
+
+00:01:27.119 --> 00:01:29.690 align:start position:0%
+lot, I am telling you the truth, you will enjoy it a lot.
+So <00:01:27.587><c>you </c><00:01:28.055><c>can </c><00:01:28.523><c>definitely </c><00:01:28.991><c>try </c><00:01:29.459><c>it.</c>
+
+00:01:29.690 --> 00:01:29.700 align:start position:0%
+So you can definitely try it.
+ 
+
+00:01:29.700 --> 00:01:31.969 align:start position:0%
+So you can definitely try it.
+Okay, <00:01:30.279><c>you </c><00:01:30.858><c>have </c><00:01:31.437><c>creative</c>
+
+00:01:31.969 --> 00:01:31.979 align:start position:0%
+Okay, you have creative
+ 
+
+00:01:31.979 --> 00:01:33.770 align:start position:0%
+Okay, you have creative
+freedom <00:01:32.459><c>in </c><00:01:32.939><c>the </c><00:01:33.419><c>program.</c>
+
+00:01:33.770 --> 00:01:33.780 align:start position:0%
+freedom in the program.
+ 
+
+00:01:33.780 --> 00:01:36.289 align:start position:0%
+freedom in the program.
+Make <00:01:34.139><c>the </c><00:01:34.498><c>program </c><00:01:34.857><c>as </c><00:01:35.216><c>per </c><00:01:35.575><c>your </c><00:01:35.934><c>wish, </c><00:01:36.293><c>okay,</c>
+
+00:01:36.289 --> 00:01:36.299 align:start position:0%
+Make the program as per your wish, okay,
+ 
+
+00:01:36.299 --> 00:01:38.330 align:start position:0%
+Make the program as per your wish, okay,
+write <00:01:36.609><c>the </c><00:01:36.919><c>program </c><00:01:37.229><c>as </c><00:01:37.539><c>per </c><00:01:37.849><c>your </c><00:01:38.159><c>wish,</c>
+
+00:01:38.330 --> 00:01:38.340 align:start position:0%
+write the program as per your wish,
+ 
+
+00:01:38.340 --> 00:01:40.910 align:start position:0%
+write the program as per your wish,
+friend, <00:01:38.595><c>okay, </c><00:01:38.850><c>if </c><00:01:39.105><c>you </c><00:01:39.360><c>feel </c><00:01:39.615><c>that </c><00:01:39.870><c>I </c><00:01:40.125><c>have </c><00:01:40.380><c>to</c>
+
+00:01:40.910 --> 00:01:40.920 align:start position:0%
+friend, okay, if you feel that I have to
+ 
+
+00:01:40.920 --> 00:01:43.069 align:start position:0%
+friend, okay, if you feel that I have to
+write <00:01:41.175><c>the </c><00:01:41.430><c>index </c><00:01:41.685><c>of </c><00:01:41.940><c>correct </c><00:01:42.195><c>answers, </c><00:01:42.450><c>write </c><00:01:42.705><c>that, </c><00:01:42.960><c>if</c>
+
+00:01:43.069 --> 00:01:43.079 align:start position:0%
+write the index of correct answers, write that, if
+ 
+
+00:01:43.079 --> 00:01:45.109 align:start position:0%
+write the index of correct answers, write that, if
+you <00:01:43.277><c>feel </c><00:01:43.475><c>that </c><00:01:43.673><c>I </c><00:01:43.871><c>have </c><00:01:44.069><c>to </c><00:01:44.267><c>make </c><00:01:44.465><c>a </c><00:01:44.663><c>list </c><00:01:44.861><c>of </c><00:01:45.059><c>lists,</c>
+
+00:01:45.109 --> 00:01:45.119 align:start position:0%
+you feel that I have to make a list of lists,
+ 
+
+00:01:45.119 --> 00:01:48.410 align:start position:0%
+you feel that I have to make a list of lists,
+make <00:01:45.464><c>that, </c><00:01:45.809><c>if </c><00:01:46.154><c>you </c><00:01:46.499><c>feel </c><00:01:46.844><c>that </c><00:01:47.189><c>you </c><00:01:47.534><c>have </c><00:01:47.879><c>to</c>
+
+00:01:48.410 --> 00:01:48.420 align:start position:0%
+make that, if you feel that you have to
+ 
+
+00:01:48.420 --> 00:01:50.450 align:start position:0%
+make that, if you feel that you have to
+run <00:01:48.690><c>a </c><00:01:48.960><c>loop </c><00:01:49.230><c>and </c><00:01:49.500><c>run </c><00:01:49.770><c>all </c><00:01:50.040><c>the</c>
+
+00:01:50.450 --> 00:01:50.460 align:start position:0%
+run a loop and run all the
+ 
+
+00:01:50.460 --> 00:01:52.850 align:start position:0%
+run a loop and run all the
+questions <00:01:50.646><c>one </c><00:01:50.832><c>by </c><00:01:51.018><c>one, </c><00:01:51.204><c>that </c><00:01:51.390><c>is </c><00:01:51.576><c>also </c><00:01:51.762><c>fine, </c><00:01:51.948><c>if </c><00:01:52.134><c>you</c>
+
+00:01:52.850 --> 00:01:52.860 align:start position:0%
+questions one by one, that is also fine, if you
+ 
+
+00:01:52.860 --> 00:01:54.710 align:start position:0%
+questions one by one, that is also fine, if you
+feel <00:01:52.962><c>that </c><00:01:53.064><c>you </c><00:01:53.166><c>have </c><00:01:53.268><c>to </c><00:01:53.370><c>pick </c><00:01:53.472><c>out </c><00:01:53.574><c>questions </c><00:01:53.676><c>from </c><00:01:53.778><c>a </c><00:01:53.880><c>random </c><00:01:53.982><c>list, </c><00:01:54.084><c>that </c><00:01:54.186><c>is </c><00:01:54.288><c>also </c><00:01:54.390><c>fine, </c><00:01:54.492><c>I </c><00:01:54.594><c>am</c>
+
+00:01:54.710 --> 00:01:54.720 align:start position:0%
+feel that you have to pick out questions from a random list, that is also fine, I am
+ 
+
+00:01:54.720 --> 00:01:57.410 align:start position:0%
+feel that you have to pick out questions from a random list, that is also fine, I am
+totally <00:01:57.060><c>fine</c>
+
+00:01:57.410 --> 00:01:57.420 align:start position:0%
+totally fine
+ 
+
+00:01:57.420 --> 00:01:59.649 align:start position:0%
+totally fine
+with <00:01:57.586><c>anything, </c><00:01:57.752><c>I </c><00:01:57.918><c>am</c>
+
+00:01:59.649 --> 00:01:59.659 align:start position:0%
+with anything, I am
+ 
+
+00:01:59.659 --> 00:02:02.210 align:start position:0%
+with anything, I am
+not <00:02:00.007><c>imposing </c><00:02:00.355><c>any </c><00:02:00.703><c>hard </c><00:02:01.051><c>and </c><00:02:01.399><c>fast </c><00:02:01.747><c>rule </c><00:02:02.095><c>here</c>
+
+00:02:02.210 --> 00:02:02.220 align:start position:0%
+not imposing any hard and fast rule here
+ 
+
+00:02:02.220 --> 00:02:03.950 align:start position:0%
+not imposing any hard and fast rule here
+that <00:02:02.376><c>you </c><00:02:02.532><c>have </c><00:02:02.688><c>to </c><00:02:02.844><c>do </c><00:02:03.000><c>this, </c><00:02:03.156><c>you </c><00:02:03.312><c>have </c><00:02:03.468><c>to </c><00:02:03.624><c>do </c><00:02:03.780><c>this</c>
+
+00:02:03.950 --> 00:02:03.960 align:start position:0%
+that you have to do this, you have to do this
+ 
+
+00:02:03.960 --> 00:02:05.990 align:start position:0%
+that you have to do this, you have to do this
+as <00:02:04.200><c>per </c><00:02:04.440><c>your </c><00:02:04.680><c>mind, </c><00:02:04.920><c>it </c><00:02:05.160><c>is </c><00:02:05.400><c>up </c><00:02:05.640><c>to </c><00:02:05.880><c>you,</c>
+
+00:02:05.990 --> 00:02:06.000 align:start position:0%
+as per your mind, it is up to you,
+ 
+
+00:02:06.000 --> 00:02:08.270 align:start position:0%
+as per your mind, it is up to you,
+you <00:02:06.216><c>make </c><00:02:06.432><c>it </c><00:02:06.648><c>but </c><00:02:06.864><c>it </c><00:02:07.080><c>will </c><00:02:07.296><c>be </c><00:02:07.512><c>a </c><00:02:07.728><c>lot </c><00:02:07.944><c>of </c><00:02:08.160><c>fun</c>
+
+00:02:08.270 --> 00:02:08.280 align:start position:0%
+you make it but it will be a lot of fun
+ 
+
+00:02:08.280 --> 00:02:10.790 align:start position:0%
+you make it but it will be a lot of fun
+because <00:02:08.526><c>when </c><00:02:08.772><c>Kaun </c><00:02:09.018><c>Banega </c><00:02:09.264><c>Crorepati </c><00:02:09.510><c>will </c><00:02:09.756><c>run, </c><00:02:10.002><c>there </c><00:02:10.248><c>will </c><00:02:10.494><c>be</c>
+
+00:02:10.790 --> 00:02:10.800 align:start position:0%
+because when Kaun Banega Crorepati will run, there will be
+ 
+
+00:02:10.800 --> 00:02:24.430 align:start position:0%
+because when Kaun Banega Crorepati will run, there will be
+a <00:02:10.931><c>different </c><00:02:11.062><c>one, </c><00:02:11.193><c>I </c><00:02:11.324><c>will </c><00:02:11.455><c>see</c>
+
+00:02:24.430 --> 00:02:24.440 align:start position:0%
+ 
+ 
+
+00:02:24.440 --> 00:02:27.850 align:start position:0%
+ 
+next
+
+00:02:27.850 --> 00:02:27.860 align:start position:0%
+next
+ 
+
+00:02:27.860 --> 00:02:28.460 align:start position:0%
+next
+[Prashad]
+
+00:02:28.460 --> 00:02:28.470 align:start position:0%
+[Prashad]
+ 
+
+00:02:28.470 --> 00:02:47.939 align:start position:0%
+[Prashad]
+[Music]
+

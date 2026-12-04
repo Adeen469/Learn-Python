@@ -1,0 +1,2040 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.330 align:start position:0%
+ 
+It's <00:00:00.300><c>fun, </c><00:00:00.600><c>friend. </c><00:00:00.900><c>In </c><00:00:01.200><c>this </c><00:00:01.500><c>100 </c><00:00:01.800><c>Days </c><00:00:02.100><c>of</c>
+
+00:00:02.330 --> 00:00:02.340 align:start position:0%
+It's fun, friend. In this 100 Days of
+ 
+
+00:00:02.340 --> 00:00:04.249 align:start position:0%
+It's fun, friend. In this 100 Days of
+Code <00:00:02.580><c>series, </c><00:00:02.820><c>in </c><00:00:03.060><c>today's </c><00:00:03.300><c>video, </c><00:00:03.540><c>I'll </c><00:00:03.780><c>tell </c><00:00:04.020><c>you</c>
+
+00:00:04.249 --> 00:00:06.470 align:start position:0%
+Code series, in today's video, I'll tell you
+ 
+
+00:00:06.470 --> 00:00:06.480 align:start position:0%
+ 
+ 
+
+00:00:06.480 --> 00:00:08.629 align:start position:0%
+ 
+when <00:00:06.686><c>and </c><00:00:06.892><c>why </c><00:00:07.098><c>to </c><00:00:07.304><c>use </c><00:00:07.510><c>the </c><00:00:07.716><c>break </c><00:00:07.922><c>and </c><00:00:08.128><c>continue </c><00:00:08.334><c>statements.</c>
+
+00:00:08.629 --> 00:00:08.639 align:start position:0%
+when and why to use the break and continue statements.
+ 
+
+00:00:08.639 --> 00:00:10.669 align:start position:0%
+when and why to use the break and continue statements.
+Whenever <00:00:08.929><c>we </c><00:00:09.219><c>use </c><00:00:09.509><c>any </c><00:00:09.799><c>loop </c><00:00:10.089><c>in </c><00:00:10.379><c>Python,</c>
+
+00:00:10.669 --> 00:00:10.679 align:start position:0%
+Whenever we use any loop in Python,
+ 
+
+00:00:10.679 --> 00:00:12.230 align:start position:0%
+Whenever we use any loop in Python,
+sometimes <00:00:11.079><c>we </c><00:00:11.479><c>want </c><00:00:11.879><c>the</c>
+
+00:00:12.230 --> 00:00:12.240 align:start position:0%
+sometimes we want the
+ 
+
+00:00:12.240 --> 00:00:14.870 align:start position:0%
+sometimes we want the
+loop <00:00:12.825><c>to </c><00:00:13.410><c>end </c><00:00:13.995><c>and </c><00:00:14.580><c>exit,</c>
+
+00:00:14.870 --> 00:00:14.880 align:start position:0%
+loop to end and exit,
+ 
+
+00:00:14.880 --> 00:00:16.310 align:start position:0%
+loop to end and exit,
+so <00:00:15.143><c>we </c><00:00:15.406><c>use </c><00:00:15.669><c>break. </c><00:00:15.932><c>Sometimes </c><00:00:16.195><c>we</c>
+
+00:00:16.310 --> 00:00:18.349 align:start position:0%
+so we use break. Sometimes we
+ 
+
+00:00:18.349 --> 00:00:18.359 align:start position:0%
+ 
+ 
+
+00:00:18.359 --> 00:00:20.330 align:start position:0%
+ 
+want <00:00:18.576><c>to </c><00:00:18.793><c>skip </c><00:00:19.010><c>a </c><00:00:19.227><c>particular </c><00:00:19.444><c>iteration </c><00:00:19.661><c>of </c><00:00:19.878><c>a </c><00:00:20.095><c>loop,</c>
+
+00:00:20.330 --> 00:00:20.340 align:start position:0%
+want to skip a particular iteration of a loop,
+ 
+
+00:00:20.340 --> 00:00:22.250 align:start position:0%
+want to skip a particular iteration of a loop,
+then <00:00:20.980><c>we </c><00:00:21.620><c>use </c><00:00:22.260><c>continue,</c>
+
+00:00:22.250 --> 00:00:22.260 align:start position:0%
+then we use continue,
+ 
+
+00:00:22.260 --> 00:00:23.990 align:start position:0%
+then we use continue,
+but <00:00:22.462><c>it </c><00:00:22.664><c>won't </c><00:00:22.866><c>be </c><00:00:23.068><c>easy </c><00:00:23.270><c>to </c><00:00:23.472><c>understand </c><00:00:23.674><c>this </c><00:00:23.876><c>way,</c>
+
+00:00:23.990 --> 00:00:24.000 align:start position:0%
+but it won't be easy to understand this way,
+ 
+
+00:00:24.000 --> 00:00:25.730 align:start position:0%
+but it won't be easy to understand this way,
+so <00:00:24.250><c>let's </c><00:00:24.500><c>go </c><00:00:24.750><c>to </c><00:00:25.000><c>the </c><00:00:25.250><c>computer </c><00:00:25.500><c>screen.</c>
+
+00:00:25.730 --> 00:00:25.740 align:start position:0%
+so let's go to the computer screen.
+ 
+
+00:00:25.740 --> 00:00:28.250 align:start position:0%
+so let's go to the computer screen.
+Let's <00:00:26.120><c>get </c><00:00:26.500><c>started, </c><00:00:26.880><c>friend.</c>
+
+00:00:28.250 --> 00:00:28.260 align:start position:0%
+Let's get started, friend.
+ 
+
+00:00:28.260 --> 00:00:37.569 align:start position:0%
+Let's get started, friend.
+[Music] I
+
+00:00:37.569 --> 00:00:37.579 align:start position:0%
+ 
+ 
+
+00:00:37.579 --> 00:00:40.549 align:start position:0%
+ 
+told <00:00:37.870><c>you </c><00:00:38.161><c>that </c><00:00:38.452><c>I'll </c><00:00:38.743><c>tell </c><00:00:39.034><c>you </c><00:00:39.325><c>about </c><00:00:39.616><c>break </c><00:00:39.907><c>and </c><00:00:40.198><c>continue.</c>
+
+00:00:40.549 --> 00:00:40.559 align:start position:0%
+told you that I'll tell you about break and continue.
+ 
+
+00:00:40.559 --> 00:00:42.229 align:start position:0%
+told you that I'll tell you about break and continue.
+Look, <00:00:41.369><c>in </c><00:00:42.179><c>loops,</c>
+
+00:00:42.229 --> 00:00:42.239 align:start position:0%
+Look, in loops,
+ 
+
+00:00:42.239 --> 00:00:44.350 align:start position:0%
+Look, in loops,
+
+
+00:00:44.350 --> 00:00:44.360 align:start position:0%
+ 
+ 
+
+00:00:44.360 --> 00:00:46.910 align:start position:0%
+ 
+you'll <00:00:44.766><c>see </c><00:00:45.172><c>an </c><00:00:45.578><c>address </c><00:00:45.984><c>being </c><00:00:46.390><c>executed </c><00:00:46.796><c>first,</c>
+
+00:00:46.910 --> 00:00:46.920 align:start position:0%
+you'll see an address being executed first,
+ 
+
+00:00:46.920 --> 00:00:49.150 align:start position:0%
+you'll see an address being executed first,
+then <00:00:47.700><c>the</c>
+
+00:00:49.150 --> 00:00:49.160 align:start position:0%
+then the
+ 
+
+00:00:49.160 --> 00:00:52.610 align:start position:0%
+then the
+next <00:00:49.585><c>iteration </c><00:00:50.010><c>will </c><00:00:50.435><c>come. </c><00:00:50.860><c>Sometimes </c><00:00:51.285><c>you </c><00:00:51.710><c>want </c><00:00:52.135><c>to</c>
+
+00:00:52.610 --> 00:00:52.620 align:start position:0%
+next iteration will come. Sometimes you want to
+ 
+
+00:00:52.620 --> 00:00:55.430 align:start position:0%
+next iteration will come. Sometimes you want to
+listen <00:00:53.160><c>carefully </c><00:00:53.700><c>to </c><00:00:54.240><c>a </c><00:00:54.780><c>particular </c><00:00:55.320><c>iteration.</c>
+
+00:00:55.430 --> 00:00:55.440 align:start position:0%
+listen carefully to a particular iteration.
+ 
+
+00:00:55.440 --> 00:00:58.250 align:start position:0%
+listen carefully to a particular iteration.
+You <00:00:55.769><c>can </c><00:00:56.098><c>exit </c><00:00:56.427><c>the </c><00:00:56.756><c>loop </c><00:00:57.085><c>on </c><00:00:57.414><c>a </c><00:00:57.743><c>particular </c><00:00:58.072><c>iteration,</c>
+
+00:00:58.250 --> 00:00:58.260 align:start position:0%
+You can exit the loop on a particular iteration,
+ 
+
+00:00:58.260 --> 00:01:01.729 align:start position:0%
+You can exit the loop on a particular iteration,
+and <00:00:58.950><c>sometimes </c><00:00:59.640><c>you </c><00:01:00.330><c>want </c><00:01:01.020><c>to</c>
+
+00:01:01.729 --> 00:01:04.729 align:start position:0%
+and sometimes you want to
+ 
+
+00:01:04.729 --> 00:01:04.739 align:start position:0%
+ 
+ 
+
+00:01:04.739 --> 00:01:08.270 align:start position:0%
+ 
+skip <00:01:05.099><c>the </c><00:01:05.459><c>loop </c><00:01:05.819><c>on </c><00:01:06.179><c>a </c><00:01:06.539><c>particular </c><00:01:06.899><c>iteration. </c><00:01:07.259><c>Just </c><00:01:07.619><c>for </c><00:01:07.979><c>that</c>
+
+00:01:08.270 --> 00:01:08.280 align:start position:0%
+skip the loop on a particular iteration. Just for that
+ 
+
+00:01:08.280 --> 00:01:11.210 align:start position:0%
+skip the loop on a particular iteration. Just for that
+iteration, <00:01:08.539><c>which </c><00:01:08.798><c>is </c><00:01:09.057><c>part </c><00:01:09.316><c>of </c><00:01:09.575><c>the </c><00:01:09.834><c>code </c><00:01:10.093><c>body.  </c><00:01:10.352><c>Skip </c><00:01:10.611><c>it</c>
+
+00:01:11.210 --> 00:01:11.220 align:start position:0%
+iteration, which is part of the code body.  Skip it
+ 
+
+00:01:11.220 --> 00:01:13.550 align:start position:0%
+iteration, which is part of the code body.  Skip it
+and <00:01:11.528><c>continue </c><00:01:11.836><c>again </c><00:01:12.144><c>from </c><00:01:12.452><c>the </c><00:01:12.760><c>next </c><00:01:13.068><c>iteration. </c><00:01:13.376><c>So</c>
+
+00:01:13.550 --> 00:01:13.560 align:start position:0%
+and continue again from the next iteration. So
+ 
+
+00:01:13.560 --> 00:01:15.890 align:start position:0%
+and continue again from the next iteration. So
+this <00:01:13.992><c>kind </c><00:01:14.424><c>of </c><00:01:14.856><c>reduction </c><00:01:15.288><c>is </c><00:01:15.720><c>done</c>
+
+00:01:15.890 --> 00:01:18.830 align:start position:0%
+this kind of reduction is done
+ 
+
+00:01:18.830 --> 00:01:18.840 align:start position:0%
+ 
+ 
+
+00:01:18.840 --> 00:01:20.870 align:start position:0%
+ 
+by <00:01:19.003><c>our </c><00:01:19.166><c>break </c><00:01:19.329><c>and </c><00:01:19.492><c>continue </c><00:01:19.655><c>statement. </c><00:01:19.818><c>Let's </c><00:01:19.981><c>see </c><00:01:20.144><c>how </c><00:01:20.307><c>to </c><00:01:20.470><c>reduce </c><00:01:20.633><c>this.</c>
+
+00:01:20.870 --> 00:01:20.880 align:start position:0%
+by our break and continue statement. Let's see how to reduce this.
+ 
+
+00:01:20.880 --> 00:01:23.149 align:start position:0%
+by our break and continue statement. Let's see how to reduce this.
+So <00:01:21.113><c>first </c><00:01:21.346><c>of </c><00:01:21.579><c>all, </c><00:01:21.812><c>friend, </c><00:01:22.045><c>what </c><00:01:22.278><c>will </c><00:01:22.511><c>I </c><00:01:22.744><c>do </c><00:01:22.977><c>here,</c>
+
+00:01:23.149 --> 00:01:23.159 align:start position:0%
+So first of all, friend, what will I do here,
+ 
+
+00:01:23.159 --> 00:01:26.230 align:start position:0%
+So first of all, friend, what will I do here,
+I <00:01:23.412><c>have </c><00:01:23.665><c>a </c><00:01:23.918><c>dot </c><00:01:24.171><c>file, </c><00:01:24.424><c>I </c><00:01:24.677><c>will </c><00:01:24.930><c>open </c><00:01:25.183><c>it, </c><00:01:25.436><c>so</c>
+
+00:01:26.230 --> 00:01:26.240 align:start position:0%
+I have a dot file, I will open it, so
+ 
+
+00:01:26.240 --> 00:01:28.370 align:start position:0%
+I have a dot file, I will open it, so
+tell <00:01:26.418><c>me </c><00:01:26.596><c>one </c><00:01:26.774><c>of </c><00:01:26.952><c>the </c><00:01:27.130><c>best </c><00:01:27.308><c>things </c><00:01:27.486><c>about </c><00:01:27.664><c>Rapid, </c><00:01:27.842><c>what </c><00:01:28.020><c>does </c><00:01:28.198><c>it</c>
+
+00:01:28.370 --> 00:01:28.380 align:start position:0%
+tell me one of the best things about Rapid, what does it
+ 
+
+00:01:28.380 --> 00:01:29.990 align:start position:0%
+tell me one of the best things about Rapid, what does it
+look <00:01:28.521><c>like, </c><00:01:28.662><c>like </c><00:01:28.803><c>the </c><00:01:28.944><c>console, </c><00:01:29.085><c>I </c><00:01:29.226><c>can </c><00:01:29.367><c>take </c><00:01:29.508><c>it </c><00:01:29.649><c>here, </c><00:01:29.790><c>there </c><00:01:29.931><c>is</c>
+
+00:01:29.990 --> 00:01:30.000 align:start position:0%
+look like, like the console, I can take it here, there is
+ 
+
+00:01:30.000 --> 00:01:32.450 align:start position:0%
+look like, like the console, I can take it here, there is
+such <00:01:30.380><c>smooth </c><00:01:30.760><c>navigation, </c><00:01:31.140><c>I </c><00:01:31.520><c>will </c><00:01:31.900><c>close </c><00:01:32.280><c>it</c>
+
+00:01:32.450 --> 00:01:32.460 align:start position:0%
+such smooth navigation, I will close it
+ 
+
+00:01:32.460 --> 00:01:35.090 align:start position:0%
+such smooth navigation, I will close it
+and <00:01:32.733><c>all </c><00:01:33.006><c>these </c><00:01:33.279><c>three </c><00:01:33.552><c>things </c><00:01:33.825><c>are </c><00:01:34.098><c>open </c><00:01:34.371><c>side </c><00:01:34.644><c>by </c><00:01:34.917><c>side,</c>
+
+00:01:35.090 --> 00:01:35.100 align:start position:0%
+and all these three things are open side by side,
+ 
+
+00:01:35.100 --> 00:01:37.069 align:start position:0%
+and all these three things are open side by side,
+okay, <00:01:35.565><c>very </c><00:01:36.030><c>good. </c><00:01:36.495><c>Now </c><00:01:36.960><c>you</c>
+
+00:01:37.069 --> 00:01:37.079 align:start position:0%
+okay, very good. Now you
+ 
+
+00:01:37.079 --> 00:02:02.710 align:start position:0%
+okay, very good. Now you
+guys <00:01:37.389><c>see </c><00:01:37.699><c>here, </c><00:01:38.009><c>the </c><00:01:38.319><c>break </c><00:01:38.629><c>statement </c><00:01:38.939><c>is</c>
+
+00:02:02.710 --> 00:02:02.720 align:start position:0%
+ 
+ 
+
+00:02:02.720 --> 00:02:05.810 align:start position:0%
+ 
+five <00:02:03.145><c>multiplied </c><00:02:03.570><c>by, </c><00:02:03.995><c>and </c><00:02:04.420><c>after </c><00:02:04.845><c>this </c><00:02:05.270><c>I </c><00:02:05.695><c>will</c>
+
+00:02:05.810 --> 00:02:05.820 align:start position:0%
+five multiplied by, and after this I will
+ 
+
+00:02:05.820 --> 00:02:09.050 align:start position:0%
+five multiplied by, and after this I will
+write <00:02:06.075><c>'ay' </c><00:02:06.330><c>and </c><00:02:06.585><c>in </c><00:02:06.840><c>these </c><00:02:07.095><c>fact </c><00:02:07.350><c>I </c><00:02:07.605><c>will </c><00:02:07.860><c>do </c><00:02:08.115><c>something </c><00:02:08.370><c>like </c><00:02:08.625><c>this, </c><00:02:08.880><c>'</c>
+
+00:02:09.050 --> 00:02:09.060 align:start position:0%
+write 'ay' and in these fact I will do something like this, '
+ 
+
+00:02:09.060 --> 00:02:11.270 align:start position:0%
+write 'ay' and in these fact I will do something like this, '
+ay' <00:02:09.334><c>and </c><00:02:09.608><c>then </c><00:02:09.882><c>after </c><00:02:10.156><c>this </c><00:02:10.430><c>I </c><00:02:10.704><c>will </c><00:02:10.978><c>write</c>
+
+00:02:11.270 --> 00:02:11.280 align:start position:0%
+ay' and then after this I will write
+ 
+
+00:02:11.280 --> 00:02:13.790 align:start position:0%
+ay' and then after this I will write
+it <00:02:11.475><c>equal </c><00:02:11.670><c>to </c><00:02:11.865><c>two, </c><00:02:12.060><c>that</c>
+
+00:02:13.790 --> 00:02:13.800 align:start position:0%
+it equal to two, that
+ 
+
+00:02:13.800 --> 00:02:15.830 align:start position:0%
+it equal to two, that
+means <00:02:14.055><c>basically </c><00:02:14.310><c>what </c><00:02:14.565><c>I </c><00:02:14.820><c>am </c><00:02:15.075><c>doing </c><00:02:15.330><c>is </c><00:02:15.585><c>I </c><00:02:15.840><c>am</c>
+
+00:02:15.830 --> 00:02:17.710 align:start position:0%
+means basically what I am doing is I am
+ 
+
+00:02:17.710 --> 00:02:17.720 align:start position:0%
+ 
+ 
+
+00:02:17.720 --> 00:02:20.210 align:start position:0%
+ 
+trying <00:02:17.984><c>to </c><00:02:18.248><c>generate </c><00:02:18.512><c>a </c><00:02:18.776><c>table </c><00:02:19.040><c>of </c><00:02:19.304><c>five, </c><00:02:19.568><c>and </c><00:02:19.832><c>I </c><00:02:20.096><c>will</c>
+
+00:02:20.210 --> 00:02:20.220 align:start position:0%
+trying to generate a table of five, and I will
+ 
+
+00:02:20.220 --> 00:02:23.330 align:start position:0%
+trying to generate a table of five, and I will
+write <00:02:20.539><c>here </c><00:02:20.858><c>5 </c><00:02:21.177><c>* </c><00:02:21.496><c>5 </c><00:02:21.815><c>'ay' </c><00:02:22.134><c>+ </c><00:02:22.453><c>1 </c><00:02:22.772><c>infinity </c><00:02:23.091><c>+</c>
+
+00:02:23.330 --> 00:02:23.340 align:start position:0%
+write here 5 * 5 'ay' + 1 infinity +
+ 
+
+00:02:23.340 --> 00:02:24.770 align:start position:0%
+write here 5 * 5 'ay' + 1 infinity +
+1, <00:02:23.497><c>let's </c><00:02:23.654><c>do </c><00:02:23.811><c>it, </c><00:02:23.968><c>it </c><00:02:24.125><c>will </c><00:02:24.282><c>start </c><00:02:24.439><c>from </c><00:02:24.596><c>zero</c>
+
+00:02:24.770 --> 00:02:24.780 align:start position:0%
+1, let's do it, it will start from zero
+ 
+
+00:02:24.780 --> 00:02:27.110 align:start position:0%
+1, let's do it, it will start from zero
+or <00:02:25.128><c>even </c><00:02:25.476><c>from </c><00:02:25.824><c>zero, </c><00:02:26.172><c>if </c><00:02:26.520><c>you</c>
+
+00:02:27.110 --> 00:02:27.120 align:start position:0%
+or even from zero, if you
+ 
+
+00:02:27.120 --> 00:02:29.690 align:start position:0%
+or even from zero, if you
+want <00:02:27.284><c>to </c><00:02:27.448><c>take </c><00:02:27.612><c>the </c><00:02:27.776><c>multiplication </c><00:02:27.940><c>table, </c><00:02:28.104><c>you </c><00:02:28.268><c>can </c><00:02:28.432><c>take </c><00:02:28.596><c>it, </c><00:02:28.760><c>it </c><00:02:28.924><c>is </c><00:02:29.088><c>something</c>
+
+00:02:29.690 --> 00:02:29.700 align:start position:0%
+want to take the multiplication table, you can take it, it is something
+ 
+
+00:02:29.700 --> 00:02:30.530 align:start position:0%
+want to take the multiplication table, you can take it, it is something
+big. <00:02:29.940><c>Now </c><00:02:30.180><c>look, </c><00:02:30.420><c>here</c>
+
+00:02:30.530 --> 00:02:30.540 align:start position:0%
+big. Now look, here
+ 
+
+00:02:30.540 --> 00:02:31.910 align:start position:0%
+big. Now look, here
+I <00:02:30.779><c>have </c><00:02:31.018><c>printed </c><00:02:31.257><c>the </c><00:02:31.496><c>multiplication </c><00:02:31.735><c>table,</c>
+
+00:02:31.910 --> 00:02:31.920 align:start position:0%
+I have printed the multiplication table,
+ 
+
+00:02:31.920 --> 00:02:33.949 align:start position:0%
+I have printed the multiplication table,
+I <00:02:32.292><c>should </c><00:02:32.664><c>remove </c><00:02:33.036><c>the </c><00:02:33.408><c>space.  </c><00:02:33.780><c>It</c>
+
+00:02:33.949 --> 00:02:33.959 align:start position:0%
+I should remove the space.  It
+ 
+
+00:02:33.959 --> 00:02:37.309 align:start position:0%
+I should remove the space.  It
+was <00:02:34.296><c>and </c><00:02:34.633><c>you </c><00:02:34.970><c>should </c><00:02:35.307><c>do </c><00:02:35.644><c>it </c><00:02:35.981><c>friend, </c><00:02:36.318><c>what</c>
+
+00:02:37.309 --> 00:02:37.319 align:start position:0%
+was and you should do it friend, what
+ 
+
+00:02:37.319 --> 00:02:38.690 align:start position:0%
+was and you should do it friend, what
+remains <00:02:37.499><c>in </c><00:02:37.679><c>the </c><00:02:37.859><c>heart, </c><00:02:38.039><c>otherwise </c><00:02:38.219><c>it </c><00:02:38.399><c>does </c><00:02:38.579><c>not</c>
+
+00:02:38.690 --> 00:02:38.700 align:start position:0%
+remains in the heart, otherwise it does not
+ 
+
+00:02:38.700 --> 00:02:41.089 align:start position:0%
+remains in the heart, otherwise it does not
+feel <00:02:39.156><c>good, </c><00:02:39.612><c>now </c><00:02:40.068><c>let </c><00:02:40.524><c>me </c><00:02:40.980><c>go</c>
+
+00:02:41.089 --> 00:02:41.099 align:start position:0%
+feel good, now let me go
+ 
+
+00:02:41.099 --> 00:02:42.790 align:start position:0%
+feel good, now let me go
+and <00:02:41.309><c>for </c><00:02:41.519><c>the </c><00:02:41.729><c>same </c><00:02:41.939><c>reason</c>
+
+00:02:42.790 --> 00:02:42.800 align:start position:0%
+and for the same reason
+ 
+
+00:02:42.800 --> 00:02:47.869 align:start position:0%
+and for the same reason
+equal <00:02:43.536><c>to </c><00:02:44.272><c>you, </c><00:02:45.008><c>this </c><00:02:45.744><c>is </c><00:02:46.480><c>for </c><00:02:47.216><c>you,</c>
+
+00:02:47.869 --> 00:02:47.879 align:start position:0%
+equal to you, this is for you,
+ 
+
+00:02:47.879 --> 00:02:49.430 align:start position:0%
+equal to you, this is for you,
+after <00:02:48.067><c>10 </c><00:02:48.255><c>I </c><00:02:48.443><c>break </c><00:02:48.631><c>it, </c><00:02:48.819><c>because </c><00:02:49.007><c>I </c><00:02:49.195><c>just</c>
+
+00:02:49.430 --> 00:02:49.440 align:start position:0%
+after 10 I break it, because I just
+ 
+
+00:02:49.440 --> 00:02:51.710 align:start position:0%
+after 10 I break it, because I just
+want <00:02:49.740><c>to </c><00:02:50.040><c>see </c><00:02:50.340><c>it </c><00:02:50.640><c>till </c><00:02:50.940><c>here, </c><00:02:51.240><c>so </c><00:02:51.540><c>I</c>
+
+00:02:51.710 --> 00:02:51.720 align:start position:0%
+want to see it till here, so I
+ 
+
+00:02:51.720 --> 00:02:56.110 align:start position:0%
+want to see it till here, so I
+can <00:02:52.079><c>put </c><00:02:52.438><c>a </c><00:02:52.797><c>condition </c><00:02:53.156><c>here, </c><00:02:53.515><c>if </c><00:02:53.874><c>i </c><00:02:54.233><c>=</c>
+
+00:02:56.110 --> 00:02:56.120 align:start position:0%
+can put a condition here, if i =
+ 
+
+00:02:56.120 --> 00:02:59.990 align:start position:0%
+can put a condition here, if i =
+10 <00:02:56.485><c>then </c><00:02:56.850><c>what </c><00:02:57.215><c>should </c><00:02:57.580><c>I </c><00:02:57.945><c>do, </c><00:02:58.310><c>break </c><00:02:58.675><c>it,</c>
+
+00:02:59.990 --> 00:03:00.000 align:start position:0%
+10 then what should I do, break it,
+ 
+
+00:03:00.000 --> 00:03:02.050 align:start position:0%
+10 then what should I do, break it,
+now <00:03:00.140><c>it </c><00:03:00.280><c>will </c><00:03:00.420><c>say </c><00:03:00.560><c>break </c><00:03:00.700><c>statement, </c><00:03:00.840><c>I</c>
+
+00:03:02.050 --> 00:03:02.060 align:start position:0%
+now it will say break statement, I
+ 
+
+00:03:02.060 --> 00:03:05.089 align:start position:0%
+now it will say break statement, I
+mean <00:03:02.460><c>I </c><00:03:02.860><c>am </c><00:03:03.260><c>explaining </c><00:03:03.660><c>in </c><00:03:04.060><c>very </c><00:03:04.460><c>basic </c><00:03:04.860><c>language,</c>
+
+00:03:05.089 --> 00:03:05.099 align:start position:0%
+mean I am explaining in very basic language,
+ 
+
+00:03:05.099 --> 00:03:08.030 align:start position:0%
+mean I am explaining in very basic language,
+break <00:03:05.759><c>statement </c><00:03:06.419><c>will </c><00:03:07.079><c>say</c>
+
+00:03:08.030 --> 00:03:08.040 align:start position:0%
+break statement will say
+ 
+
+00:03:08.040 --> 00:03:10.550 align:start position:0%
+break statement will say
+leave <00:03:08.280><c>this </c><00:03:08.520><c>loop </c><00:03:08.760><c>and </c><00:03:09.000><c>come </c><00:03:09.240><c>out, </c><00:03:09.480><c>what </c><00:03:09.720><c>will </c><00:03:09.960><c>it </c><00:03:10.200><c>say, </c><00:03:10.440><c>everyone</c>
+
+00:03:10.550 --> 00:03:10.560 align:start position:0%
+leave this loop and come out, what will it say, everyone
+ 
+
+00:03:10.560 --> 00:03:12.170 align:start position:0%
+leave this loop and come out, what will it say, everyone
+write <00:03:10.713><c>in </c><00:03:10.866><c>the </c><00:03:11.019><c>comment </c><00:03:11.172><c>below, </c><00:03:11.325><c>break </c><00:03:11.478><c>statement </c><00:03:11.631><c>will </c><00:03:11.784><c>say </c><00:03:11.937><c>leave</c>
+
+00:03:12.170 --> 00:03:12.180 align:start position:0%
+write in the comment below, break statement will say leave
+ 
+
+00:03:12.180 --> 00:03:15.830 align:start position:0%
+write in the comment below, break statement will say leave
+this <00:03:12.677><c>loop </c><00:03:13.174><c>and </c><00:03:13.671><c>come </c><00:03:14.168><c>out, </c><00:03:14.665><c>leave </c><00:03:15.162><c>this </c><00:03:15.659><c>loop</c>
+
+00:03:15.830 --> 00:03:15.840 align:start position:0%
+this loop and come out, leave this loop
+ 
+
+00:03:15.840 --> 00:03:19.670 align:start position:0%
+this loop and come out, leave this loop
+and <00:03:16.755><c>here </c><00:03:17.670><c>I </c><00:03:18.585><c>will </c><00:03:19.500><c>print,</c>
+
+00:03:19.670 --> 00:03:19.680 align:start position:0%
+and here I will print,
+ 
+
+00:03:19.680 --> 00:03:21.250 align:start position:0%
+and here I will print,
+here <00:03:19.920><c>I </c><00:03:20.160><c>will </c><00:03:20.400><c>write</c>
+
+00:03:21.250 --> 00:03:21.260 align:start position:0%
+here I will write
+ 
+
+00:03:21.260 --> 00:03:26.809 align:start position:0%
+here I will write
+leave <00:03:22.028><c>the </c><00:03:22.796><c>loop </c><00:03:23.564><c>and </c><00:03:24.332><c>come </c><00:03:25.100><c>out, </c><00:03:25.868><c>okay, </c><00:03:26.636><c>I</c>
+
+00:03:26.809 --> 00:03:26.819 align:start position:0%
+leave the loop and come out, okay, I
+ 
+
+00:03:26.819 --> 00:03:29.210 align:start position:0%
+leave the loop and come out, okay, I
+wrote <00:03:27.579><c>very </c><00:03:28.339><c>basic </c><00:03:29.099><c>Hindi,</c>
+
+00:03:29.210 --> 00:03:29.220 align:start position:0%
+wrote very basic Hindi,
+ 
+
+00:03:29.220 --> 00:03:32.270 align:start position:0%
+wrote very basic Hindi,
+you <00:03:29.502><c>must </c><00:03:29.784><c>have </c><00:03:30.066><c>understood, </c><00:03:30.348><c>okay, </c><00:03:30.630><c>leave </c><00:03:30.912><c>the </c><00:03:31.194><c>loop </c><00:03:31.476><c>and </c><00:03:31.758><c>come </c><00:03:32.040><c>out,</c>
+
+00:03:32.270 --> 00:03:32.280 align:start position:0%
+you must have understood, okay, leave the loop and come out,
+ 
+
+00:03:32.280 --> 00:03:36.470 align:start position:0%
+you must have understood, okay, leave the loop and come out,
+and <00:03:32.722><c>here </c><00:03:33.164><c>we </c><00:03:33.606><c>break </c><00:03:34.048><c>at </c><00:03:34.490><c>this </c><00:03:34.932><c>equal </c><00:03:35.374><c>to </c><00:03:35.816><c>10,</c>
+
+00:03:36.470 --> 00:03:36.480 align:start position:0%
+and here we break at this equal to 10,
+ 
+
+00:03:36.480 --> 00:03:39.170 align:start position:0%
+and here we break at this equal to 10,
+okay, <00:03:39.000><c>but</c>
+
+00:03:39.170 --> 00:03:39.180 align:start position:0%
+okay, but
+ 
+
+00:03:39.180 --> 00:03:41.390 align:start position:0%
+okay, but
+we <00:03:39.427><c>executed </c><00:03:39.674><c>this </c><00:03:39.921><c>equal </c><00:03:40.168><c>to </c><00:03:40.415><c>10, </c><00:03:40.662><c>for </c><00:03:40.909><c>10 </c><00:03:41.156><c>it</c>
+
+00:03:41.390 --> 00:03:41.400 align:start position:0%
+we executed this equal to 10, for 10 it
+ 
+
+00:03:41.400 --> 00:03:44.030 align:start position:0%
+we executed this equal to 10, for 10 it
+was <00:03:41.570><c>in </c><00:03:41.740><c>11, </c><00:03:41.910><c>but </c><00:03:42.080><c>if </c><00:03:42.250><c>I </c><00:03:42.420><c>put </c><00:03:42.590><c>the </c><00:03:42.760><c>same </c><00:03:42.930><c>thing </c><00:03:43.100><c>above </c><00:03:43.270><c>here, </c><00:03:43.440><c>then</c>
+
+00:03:44.030 --> 00:03:44.040 align:start position:0%
+was in 11, but if I put the same thing above here, then
+ 
+
+00:03:44.040 --> 00:03:48.589 align:start position:0%
+was in 11, but if I put the same thing above here, then
+what <00:03:44.405><c>will </c><00:03:44.770><c>happen </c><00:03:45.135><c>that </c><00:03:45.500><c>i </c><00:03:45.865><c>= </c><00:03:46.230><c>0 </c><00:03:46.595><c>for </c><00:03:46.960><c>this </c><00:03:47.325><c>equal </c><00:03:47.690><c>to </c><00:03:48.055><c>you, </c><00:03:48.420><c>then</c>
+
+00:03:48.589 --> 00:03:48.599 align:start position:0%
+what will happen that i = 0 for this equal to you, then
+ 
+
+00:03:48.599 --> 00:03:52.690 align:start position:0%
+what will happen that i = 0 for this equal to you, then
+So <00:03:48.759><c>the </c><00:03:48.919><c>execution </c><00:03:49.079><c>will</c>
+
+00:03:52.690 --> 00:03:52.700 align:start position:0%
+ 
+ 
+
+00:03:52.700 --> 00:03:56.690 align:start position:0%
+ 
+come <00:03:53.008><c>here </c><00:03:53.316><c>5 </c><00:03:53.624><c>* </c><00:03:53.932><c>4 </c><00:03:54.240><c>= </c><00:03:54.548><c>5 </c><00:03:54.856><c>* </c><00:03:55.164><c>4 </c><00:03:55.472><c>because </c><00:03:55.780><c>it </c><00:03:56.088><c>is </c><00:03:56.396><c>20.</c>
+
+00:03:56.690 --> 00:03:56.700 align:start position:0%
+come here 5 * 4 = 5 * 4 because it is 20.
+ 
+
+00:03:56.700 --> 00:04:00.289 align:start position:0%
+come here 5 * 4 = 5 * 4 because it is 20.
+Now <00:03:57.159><c>I </c><00:03:57.618><c>made </c><00:03:58.077><c>a </c><00:03:58.536><c>mistake </c><00:03:58.995><c>here, </c><00:03:59.454><c>the</c>
+
+00:04:00.289 --> 00:04:00.299 align:start position:0%
+Now I made a mistake here, the
+ 
+
+00:04:00.299 --> 00:04:02.509 align:start position:0%
+Now I made a mistake here, the
+table <00:04:00.809><c>is </c><00:04:01.319><c>wrong. </c><00:04:01.829><c>I </c><00:04:02.339><c>did</c>
+
+00:04:02.509 --> 00:04:02.519 align:start position:0%
+table is wrong. I did
+ 
+
+00:04:02.519 --> 00:04:03.949 align:start position:0%
+table is wrong. I did
+not <00:04:02.679><c>use </c><00:04:02.839><c>the </c><00:04:02.999><c>brackets </c><00:04:03.159><c>properly. </c><00:04:03.319><c>So </c><00:04:03.479><c>what </c><00:04:03.639><c>am </c><00:04:03.799><c>I </c><00:04:03.959><c>doing,</c>
+
+00:04:03.949 --> 00:04:03.959 align:start position:0%
+not use the brackets properly. So what am I doing,
+ 
+
+00:04:03.959 --> 00:04:05.750 align:start position:0%
+not use the brackets properly. So what am I doing,
+first <00:04:04.139><c>I </c><00:04:04.319><c>am </c><00:04:04.499><c>multiplying </c><00:04:04.679><c>5 </c><00:04:04.859><c>by </c><00:04:05.039><c>8 </c><00:04:05.219><c>with </c><00:04:05.399><c>i</c>
+
+00:04:05.750 --> 00:04:05.760 align:start position:0%
+first I am multiplying 5 by 8 with i
+ 
+
+00:04:05.760 --> 00:04:08.270 align:start position:0%
+first I am multiplying 5 by 8 with i
+and <00:04:06.149><c>then </c><00:04:06.538><c>adding </c><00:04:06.927><c>one </c><00:04:07.316><c>to </c><00:04:07.705><c>it </c><00:04:08.094><c>which</c>
+
+00:04:08.270 --> 00:04:08.280 align:start position:0%
+and then adding one to it which
+ 
+
+00:04:08.280 --> 00:04:09.830 align:start position:0%
+and then adding one to it which
+is <00:04:08.417><c>wrong. </c><00:04:08.554><c>Okay, </c><00:04:08.691><c>you </c><00:04:08.828><c>see, </c><00:04:08.965><c>now </c><00:04:09.102><c>it </c><00:04:09.239><c>will </c><00:04:09.376><c>be </c><00:04:09.513><c>correct. </c><00:04:09.650><c>This</c>
+
+00:04:09.830 --> 00:04:09.840 align:start position:0%
+is wrong. Okay, you see, now it will be correct. This
+ 
+
+00:04:09.840 --> 00:04:10.929 align:start position:0%
+is wrong. Okay, you see, now it will be correct. This
+five
+
+00:04:10.929 --> 00:04:10.939 align:start position:0%
+five
+ 
+
+00:04:10.939 --> 00:04:12.949 align:start position:0%
+five
+ups, <00:04:11.245><c>I </c><00:04:11.551><c>made </c><00:04:11.857><c>a </c><00:04:12.163><c>mistake </c><00:04:12.469><c>again, </c><00:04:12.775><c>friend,</c>
+
+00:04:12.949 --> 00:04:12.959 align:start position:0%
+ups, I made a mistake again, friend,
+ 
+
+00:04:12.959 --> 00:04:14.809 align:start position:0%
+ups, I made a mistake again, friend,
+I <00:04:13.161><c>have </c><00:04:13.363><c>put </c><00:04:13.565><c>the </c><00:04:13.767><c>bracket </c><00:04:13.969><c>c </c><00:04:14.171><c>wrong. </c><00:04:14.373><c>What </c><00:04:14.575><c>am</c>
+
+00:04:14.809 --> 00:04:14.819 align:start position:0%
+I have put the bracket c wrong. What am
+ 
+
+00:04:14.819 --> 00:04:17.210 align:start position:0%
+I have put the bracket c wrong. What am
+I <00:04:14.969><c>doing, </c><00:04:15.119><c>what </c><00:04:15.269><c>happened </c><00:04:15.419><c>to </c><00:04:15.569><c>me </c><00:04:15.719><c>today?</c>
+
+00:04:17.210 --> 00:04:17.220 align:start position:0%
+I doing, what happened to me today?
+ 
+
+00:04:17.220 --> 00:04:20.689 align:start position:0%
+I doing, what happened to me today?
+Okay, <00:04:17.555><c>see, </c><00:04:17.890><c>now </c><00:04:18.225><c>the </c><00:04:18.560><c>correct </c><00:04:18.895><c>table </c><00:04:19.230><c>will </c><00:04:19.565><c>come. </c><00:04:19.900><c>I </c><00:04:20.235><c>get </c><00:04:20.570><c>the</c>
+
+00:04:20.689 --> 00:04:20.699 align:start position:0%
+Okay, see, now the correct table will come. I get the
+ 
+
+00:04:20.699 --> 00:04:23.210 align:start position:0%
+Okay, see, now the correct table will come. I get the
+table <00:04:21.095><c>of </c><00:04:21.491><c>five, </c><00:04:21.887><c>trust </c><00:04:22.283><c>me. </c><00:04:22.679><c>Okay,</c>
+
+00:04:23.210 --> 00:04:23.220 align:start position:0%
+table of five, trust me. Okay,
+ 
+
+00:04:23.220 --> 00:04:26.990 align:start position:0%
+table of five, trust me. Okay,
+5 <00:04:23.525><c>* </c><00:04:23.830><c>5 </c><00:04:24.135><c>= </c><00:04:24.440><c>5 </c><00:04:24.745><c>10 </c><00:04:25.050><c>15. </c><00:04:25.355><c>Friend, </c><00:04:25.660><c>I </c><00:04:25.965><c>went </c><00:04:26.270><c>up </c><00:04:26.575><c>to </c><00:04:26.880><c>10,</c>
+
+00:04:26.990 --> 00:04:27.000 align:start position:0%
+5 * 5 = 5 10 15. Friend, I went up to 10,
+ 
+
+00:04:27.000 --> 00:04:28.790 align:start position:0%
+5 * 5 = 5 10 15. Friend, I went up to 10,
+then <00:04:27.222><c>I </c><00:04:27.444><c>left </c><00:04:27.666><c>the </c><00:04:27.888><c>loop </c><00:04:28.110><c>and </c><00:04:28.332><c>wrote </c><00:04:28.554><c>this.</c>
+
+00:04:28.790 --> 00:04:28.800 align:start position:0%
+then I left the loop and wrote this.
+ 
+
+00:04:28.800 --> 00:04:32.210 align:start position:0%
+then I left the loop and wrote this.
+Okay, <00:04:29.100><c>so </c><00:04:29.400><c>what </c><00:04:29.700><c>is </c><00:04:30.000><c>happening, </c><00:04:30.300><c>as </c><00:04:30.600><c>soon </c><00:04:30.900><c>as </c><00:04:31.200><c>i </c><00:04:31.500><c>= </c><00:04:31.800><c>10 </c><00:04:32.100><c>happens,</c>
+
+00:04:32.210 --> 00:04:32.220 align:start position:0%
+Okay, so what is happening, as soon as i = 10 happens,
+ 
+
+00:04:32.220 --> 00:04:35.570 align:start position:0%
+Okay, so what is happening, as soon as i = 10 happens,
+see, <00:04:32.544><c>when </c><00:04:32.868><c>i </c><00:04:33.192><c>= </c><00:04:33.516><c>9 </c><00:04:33.840><c>happens, </c><00:04:34.164><c>then </c><00:04:34.488><c>this </c><00:04:34.812><c>thing </c><00:04:35.136><c>will </c><00:04:35.460><c>be</c>
+
+00:04:35.570 --> 00:04:35.580 align:start position:0%
+see, when i = 9 happens, then this thing will be
+ 
+
+00:04:35.580 --> 00:04:37.129 align:start position:0%
+see, when i = 9 happens, then this thing will be
+printed. <00:04:35.820><c>Do </c><00:04:36.060><c>you </c><00:04:36.300><c>believe </c><00:04:36.540><c>this </c><00:04:36.780><c>or </c><00:04:37.020><c>not</c>
+
+00:04:37.129 --> 00:04:37.139 align:start position:0%
+printed. Do you believe this or not
+ 
+
+00:04:37.139 --> 00:04:38.510 align:start position:0%
+printed. Do you believe this or not
+because <00:04:37.310><c>when </c><00:04:37.481><c>this </c><00:04:37.652><c>equals </c><00:04:37.823><c>9, </c><00:04:37.994><c>only </c><00:04:38.165><c>then </c><00:04:38.336><c>will</c>
+
+00:04:38.510 --> 00:04:38.520 align:start position:0%
+because when this equals 9, only then will
+ 
+
+00:04:38.520 --> 00:04:40.249 align:start position:0%
+because when this equals 9, only then will
+5 <00:04:38.759><c>* </c><00:04:38.998><c>10 </c><00:04:39.237><c>be </c><00:04:39.476><c>displayed </c><00:04:39.715><c>here </c><00:04:39.954><c>or </c><00:04:40.193><c>not.</c>
+
+00:04:40.249 --> 00:04:40.259 align:start position:0%
+5 * 10 be displayed here or not.
+ 
+
+00:04:40.259 --> 00:04:44.570 align:start position:0%
+5 * 10 be displayed here or not.
+Now <00:04:40.816><c>as </c><00:04:41.373><c>soon </c><00:04:41.930><c>as </c><00:04:42.487><c>the </c><00:04:43.044><c>value </c><00:04:43.601><c>of </c><00:04:44.158><c>i</c>
+
+00:04:44.570 --> 00:04:44.580 align:start position:0%
+Now as soon as the value of i
+ 
+
+00:04:44.580 --> 00:04:46.909 align:start position:0%
+Now as soon as the value of i
+becomes <00:04:44.862><c>10, </c><00:04:45.144><c>it </c><00:04:45.426><c>will </c><00:04:45.708><c>get </c><00:04:45.990><c>a </c><00:04:46.272><c>break </c><00:04:46.554><c>statement.</c>
+
+00:04:46.909 --> 00:04:46.919 align:start position:0%
+becomes 10, it will get a break statement.
+ 
+
+00:04:46.919 --> 00:04:49.070 align:start position:0%
+becomes 10, it will get a break statement.
+Break <00:04:47.069><c>means </c><00:04:47.219><c>loop.  </c><00:04:47.369><c>skip </c><00:04:47.519><c>and </c><00:04:47.669><c>exit </c><00:04:47.819><c>skip </c><00:04:47.969><c>and </c><00:04:48.119><c>exit </c><00:04:48.269><c>skip </c><00:04:48.419><c>and </c><00:04:48.569><c>exit </c><00:04:48.719><c>the</c>
+
+00:04:49.070 --> 00:04:49.080 align:start position:0%
+Break means loop.  skip and exit skip and exit skip and exit the
+ 
+
+00:04:49.080 --> 00:04:52.969 align:start position:0%
+Break means loop.  skip and exit skip and exit skip and exit the
+loop <00:04:49.620><c>oh </c><00:04:50.160><c>it </c><00:04:50.700><c>will </c><00:04:51.240><c>exit </c><00:04:51.780><c>the </c><00:04:52.320><c>loop </c><00:04:52.860><c>so</c>
+
+00:04:52.969 --> 00:04:52.979 align:start position:0%
+loop oh it will exit the loop so
+ 
+
+00:04:52.979 --> 00:04:56.710 align:start position:0%
+loop oh it will exit the loop so
+this <00:04:53.539><c>is </c><00:04:54.099><c>what </c><00:04:54.659><c>happened,</c>
+
+00:04:56.710 --> 00:04:56.720 align:start position:0%
+this is what happened,
+ 
+
+00:04:56.720 --> 00:04:59.510 align:start position:0%
+this is what happened,
+you <00:04:57.111><c>guys </c><00:04:57.502><c>can </c><00:04:57.893><c>do </c><00:04:58.284><c>it </c><00:04:58.675><c>with </c><00:04:59.066><c>this, </c><00:04:59.457><c>the</c>
+
+00:04:59.510 --> 00:04:59.520 align:start position:0%
+you guys can do it with this, the
+ 
+
+00:04:59.520 --> 00:05:10.689 align:start position:0%
+you guys can do it with this, the
+thing <00:04:59.736><c>will </c><00:04:59.952><c>be </c><00:05:00.168><c>that, </c><00:05:00.384><c>it </c><00:05:00.600><c>will</c>
+
+00:05:10.689 --> 00:05:13.249 align:start position:0%
+ 
+ 
+
+00:05:13.249 --> 00:05:13.259 align:start position:0%
+ 
+ 
+
+00:05:13.259 --> 00:05:15.710 align:start position:0%
+ 
+tell <00:05:13.485><c>you </c><00:05:13.711><c>break </c><00:05:13.937><c>and </c><00:05:14.163><c>continue </c><00:05:14.389><c>statement, </c><00:05:14.615><c>break </c><00:05:14.841><c>means </c><00:05:15.067><c>skip </c><00:05:15.293><c>and</c>
+
+00:05:15.710 --> 00:05:15.720 align:start position:0%
+tell you break and continue statement, break means skip and
+ 
+
+00:05:15.720 --> 00:05:18.950 align:start position:0%
+tell you break and continue statement, break means skip and
+exit <00:05:16.284><c>the </c><00:05:16.848><c>loop </c><00:05:17.412><c>and </c><00:05:17.976><c>summer </c><00:05:18.540><c>means</c>
+
+00:05:18.950 --> 00:05:18.960 align:start position:0%
+exit the loop and summer means
+ 
+
+00:05:18.960 --> 00:05:21.950 align:start position:0%
+exit the loop and summer means
+skip <00:05:19.185><c>and </c><00:05:19.410><c>exit </c><00:05:19.635><c>the </c><00:05:19.860><c>alteration, </c><00:05:20.085><c>now </c><00:05:20.310><c>skip </c><00:05:20.535><c>and </c><00:05:20.760><c>exit </c><00:05:20.985><c>the </c><00:05:21.210><c>loop </c><00:05:21.435><c>skip </c><00:05:21.660><c>and</c>
+
+00:05:21.950 --> 00:05:21.960 align:start position:0%
+skip and exit the alteration, now skip and exit the loop skip and
+ 
+
+00:05:21.960 --> 00:05:23.870 align:start position:0%
+skip and exit the alteration, now skip and exit the loop skip and
+exit <00:05:22.829><c>the </c><00:05:23.698><c>hydration,</c>
+
+00:05:23.870 --> 00:05:23.880 align:start position:0%
+exit the hydration,
+ 
+
+00:05:23.880 --> 00:05:27.590 align:start position:0%
+exit the hydration,
+what <00:05:24.380><c>is </c><00:05:24.880><c>the </c><00:05:25.380><c>difference, </c><00:05:25.880><c>let's </c><00:05:26.380><c>see, </c><00:05:26.880><c>now</c>
+
+00:05:27.590 --> 00:05:27.600 align:start position:0%
+what is the difference, let's see, now
+ 
+
+00:05:27.600 --> 00:05:30.469 align:start position:0%
+what is the difference, let's see, now
+if <00:05:27.908><c>I </c><00:05:28.216><c>remove </c><00:05:28.524><c>this </c><00:05:28.832><c>here, </c><00:05:29.140><c>done, </c><00:05:29.448><c>okay, </c><00:05:29.756><c>and</c>
+
+00:05:30.469 --> 00:05:30.479 align:start position:0%
+if I remove this here, done, okay, and
+ 
+
+00:05:30.479 --> 00:05:33.529 align:start position:0%
+if I remove this here, done, okay, and
+write <00:05:30.929><c>continue </c><00:05:31.379><c>here,</c>
+
+00:05:33.529 --> 00:05:33.539 align:start position:0%
+write continue here,
+ 
+
+00:05:33.539 --> 00:05:36.050 align:start position:0%
+write continue here,
+okay, <00:05:33.864><c>and </c><00:05:34.189><c>here </c><00:05:34.514><c>I </c><00:05:34.839><c>write </c><00:05:35.164><c>in </c><00:05:35.489><c>fact, </c><00:05:35.814><c>this</c>
+
+00:05:36.050 --> 00:05:36.060 align:start position:0%
+okay, and here I write in fact, this
+ 
+
+00:05:36.060 --> 00:05:41.029 align:start position:0%
+okay, and here I write in fact, this
+thing <00:05:36.510><c>which </c><00:05:36.960><c>I </c><00:05:37.410><c>have </c><00:05:37.860><c>written,</c>
+
+00:05:41.029 --> 00:05:41.039 align:start position:0%
+ 
+ 
+
+00:05:41.039 --> 00:05:43.610 align:start position:0%
+ 
+okay, <00:05:41.759><c>friend,</c>
+
+00:05:43.610 --> 00:05:43.620 align:start position:0%
+okay, friend,
+ 
+
+00:05:43.620 --> 00:05:47.629 align:start position:0%
+okay, friend,
+control <00:05:44.107><c>by </c><00:05:44.594><c>control </c><00:05:45.081><c>by, </c><00:05:45.568><c>okay, </c><00:05:46.055><c>now </c><00:05:46.542><c>I </c><00:05:47.029><c>reduce </c><00:05:47.516><c>it,</c>
+
+00:05:47.629 --> 00:05:47.639 align:start position:0%
+control by control by, okay, now I reduce it,
+ 
+
+00:05:47.639 --> 00:05:50.450 align:start position:0%
+control by control by, okay, now I reduce it,
+write <00:05:47.999><c>continue </c><00:05:48.359><c>here,</c>
+
+00:05:50.450 --> 00:05:50.460 align:start position:0%
+write continue here,
+ 
+
+00:05:50.460 --> 00:05:52.249 align:start position:0%
+write continue here,
+and <00:05:50.708><c>here </c><00:05:50.956><c>I </c><00:05:51.204><c>write </c><00:05:51.452><c>a </c><00:05:51.700><c>little </c><00:05:51.948><c>in </c><00:05:52.196><c>English,</c>
+
+00:05:52.249 --> 00:05:52.259 align:start position:0%
+and here I write a little in English,
+ 
+
+00:05:52.259 --> 00:05:53.629 align:start position:0%
+and here I write a little in English,
+I <00:05:52.439><c>become </c><00:05:52.619><c>a </c><00:05:52.799><c>little </c><00:05:52.979><c>professional, </c><00:05:53.159><c>it </c><00:05:53.339><c>will </c><00:05:53.519><c>happen</c>
+
+00:05:53.629 --> 00:05:53.639 align:start position:0%
+I become a little professional, it will happen
+ 
+
+00:05:53.639 --> 00:06:00.909 align:start position:0%
+I become a little professional, it will happen
+here
+
+00:06:00.909 --> 00:06:00.919 align:start position:0%
+ 
+ 
+
+00:06:00.919 --> 00:06:03.590 align:start position:0%
+ 
+because <00:06:01.431><c>this </c><00:06:01.943><c>is </c><00:06:02.455><c>a </c><00:06:02.967><c>continuous </c><00:06:03.479><c>treatment</c>
+
+00:06:03.590 --> 00:06:03.600 align:start position:0%
+because this is a continuous treatment
+ 
+
+00:06:03.600 --> 00:06:05.990 align:start position:0%
+because this is a continuous treatment
+here, <00:06:04.299><c>continue </c><00:06:04.998><c>means </c><00:06:05.697><c>that</c>
+
+00:06:05.990 --> 00:06:06.000 align:start position:0%
+here, continue means that
+ 
+
+00:06:06.000 --> 00:06:07.550 align:start position:0%
+here, continue means that
+whatever <00:06:06.144><c>has </c><00:06:06.288><c>been </c><00:06:06.432><c>executed </c><00:06:06.576><c>till </c><00:06:06.720><c>here, </c><00:06:06.864><c>it </c><00:06:07.008><c>will </c><00:06:07.152><c>be </c><00:06:07.296><c>executed, </c><00:06:07.440><c>nothing</c>
+
+00:06:07.550 --> 00:06:07.560 align:start position:0%
+whatever has been executed till here, it will be executed, nothing
+ 
+
+00:06:07.560 --> 00:06:09.770 align:start position:0%
+whatever has been executed till here, it will be executed, nothing
+below <00:06:07.980><c>this </c><00:06:08.400><c>will </c><00:06:08.820><c>be </c><00:06:09.240><c>executed, </c><00:06:09.660><c>okay</c>
+
+00:06:09.770 --> 00:06:09.780 align:start position:0%
+below this will be executed, okay
+ 
+
+00:06:09.780 --> 00:06:13.010 align:start position:0%
+below this will be executed, okay
+for <00:06:10.004><c>i </c><00:06:10.228><c>= </c><00:06:10.452><c>10, </c><00:06:10.676><c>okay, </c><00:06:10.900><c>and </c><00:06:11.124><c>it </c><00:06:11.348><c>will </c><00:06:11.572><c>go </c><00:06:11.796><c>back </c><00:06:12.020><c>to </c><00:06:12.244><c>the </c><00:06:12.468><c>next</c>
+
+00:06:13.010 --> 00:06:13.020 align:start position:0%
+for i = 10, okay, and it will go back to the next
+ 
+
+00:06:13.020 --> 00:06:14.450 align:start position:0%
+for i = 10, okay, and it will go back to the next
+value, <00:06:13.440><c>so </c><00:06:13.860><c>see </c><00:06:14.280><c>what</c>
+
+00:06:14.450 --> 00:06:14.460 align:start position:0%
+value, so see what
+ 
+
+00:06:14.460 --> 00:06:19.610 align:start position:0%
+value, so see what
+happened <00:06:14.918><c>here, </c><00:06:15.376><c>as </c><00:06:15.834><c>if </c><00:06:16.292><c>i </c><00:06:16.750><c>= </c><00:06:17.208><c>was </c><00:06:17.666><c>zero </c><00:06:18.124><c>here, </c><00:06:18.582><c>I </c><00:06:19.040><c>decrease </c><00:06:19.498><c>it</c>
+
+00:06:19.610 --> 00:06:19.620 align:start position:0%
+happened here, as if i = was zero here, I decrease it
+ 
+
+00:06:19.620 --> 00:06:21.409 align:start position:0%
+happened here, as if i = was zero here, I decrease it
+again  <00:06:19.840><c>Let </c><00:06:20.060><c>me </c><00:06:20.280><c>revert </c><00:06:20.500><c>it </c><00:06:20.720><c>to </c><00:06:20.940><c>i</c>
+
+00:06:21.409 --> 00:06:21.419 align:start position:0%
+again  Let me revert it to i
+ 
+
+00:06:21.419 --> 00:06:22.850 align:start position:0%
+again  Let me revert it to i
+plus <00:06:21.533><c>van, </c><00:06:21.647><c>I </c><00:06:21.761><c>will </c><00:06:21.875><c>remove </c><00:06:21.989><c>i </c><00:06:22.103><c>and </c><00:06:22.217><c>let </c><00:06:22.331><c>it </c><00:06:22.445><c>remain </c><00:06:22.559><c>as </c><00:06:22.673><c>a,</c>
+
+00:06:22.850 --> 00:06:22.860 align:start position:0%
+plus van, I will remove i and let it remain as a,
+ 
+
+00:06:22.860 --> 00:06:24.710 align:start position:0%
+plus van, I will remove i and let it remain as a,
+this <00:06:23.014><c>will </c><00:06:23.168><c>make </c><00:06:23.322><c>it </c><00:06:23.476><c>a </c><00:06:23.630><c>little </c><00:06:23.784><c>easier </c><00:06:23.938><c>for</c>
+
+00:06:24.710 --> 00:06:24.720 align:start position:0%
+this will make it a little easier for
+ 
+
+00:06:24.720 --> 00:06:26.570 align:start position:0%
+this will make it a little easier for
+you <00:06:25.044><c>guys </c><00:06:25.368><c>to </c><00:06:25.692><c>understand, </c><00:06:26.016><c>so </c><00:06:26.340><c>see</c>
+
+00:06:26.570 --> 00:06:26.580 align:start position:0%
+you guys to understand, so see
+ 
+
+00:06:26.580 --> 00:06:28.510 align:start position:0%
+you guys to understand, so see
+here <00:06:26.819><c>the</c>
+
+00:06:28.510 --> 00:06:28.520 align:start position:0%
+here the
+ 
+
+00:06:28.520 --> 00:06:30.890 align:start position:0%
+here the
+value <00:06:28.802><c>of </c><00:06:29.084><c>i </c><00:06:29.366><c>will </c><00:06:29.648><c>be </c><00:06:29.930><c>zero, </c><00:06:30.212><c>I </c><00:06:30.494><c>run </c><00:06:30.776><c>it</c>
+
+00:06:30.890 --> 00:06:30.900 align:start position:0%
+value of i will be zero, I run it
+ 
+
+00:06:30.900 --> 00:06:32.749 align:start position:0%
+value of i will be zero, I run it
+again <00:06:31.110><c>the </c><00:06:31.320><c>value </c><00:06:31.530><c>of </c><00:06:31.740><c>i </c><00:06:31.950><c>will </c><00:06:32.160><c>be </c><00:06:32.370><c>zero, </c><00:06:32.580><c>then</c>
+
+00:06:32.749 --> 00:06:32.759 align:start position:0%
+again the value of i will be zero, then
+ 
+
+00:06:32.759 --> 00:06:34.850 align:start position:0%
+again the value of i will be zero, then
+you <00:06:32.976><c>will </c><00:06:33.193><c>see </c><00:06:33.410><c>0 </c><00:06:33.627><c>= </c><00:06:33.844><c>0 </c><00:06:34.061><c>in </c><00:06:34.278><c>five </c><00:06:34.495><c>multiplied,</c>
+
+00:06:34.850 --> 00:06:34.860 align:start position:0%
+you will see 0 = 0 in five multiplied,
+ 
+
+00:06:34.860 --> 00:06:37.309 align:start position:0%
+you will see 0 = 0 in five multiplied,
+then <00:06:35.061><c>the </c><00:06:35.262><c>value </c><00:06:35.463><c>of </c><00:06:35.664><c>i </c><00:06:35.865><c>will </c><00:06:36.066><c>be </c><00:06:36.267><c>van, </c><00:06:36.468><c>so </c><00:06:36.669><c>see </c><00:06:36.870><c>this </c><00:06:37.071><c>the</c>
+
+00:06:37.309 --> 00:06:37.319 align:start position:0%
+then the value of i will be van, so see this the
+ 
+
+00:06:37.319 --> 00:06:38.870 align:start position:0%
+then the value of i will be van, so see this the
+value <00:06:37.439><c>of </c><00:06:37.559><c>i </c><00:06:37.679><c>will </c><00:06:37.799><c>be </c><00:06:37.919><c>0, </c><00:06:38.039><c>this </c><00:06:38.159><c>will </c><00:06:38.279><c>be </c><00:06:38.399><c>seen </c><00:06:38.519><c>for </c><00:06:38.639><c>3, </c><00:06:38.759><c>for</c>
+
+00:06:38.870 --> 00:06:38.880 align:start position:0%
+value of i will be 0, this will be seen for 3, for
+ 
+
+00:06:38.880 --> 00:06:41.029 align:start position:0%
+value of i will be 0, this will be seen for 3, for
+four <00:06:39.375><c>five </c><00:06:39.870><c>six </c><00:06:40.365><c>seven </c><00:06:40.860><c>nine,</c>
+
+00:06:41.029 --> 00:06:41.039 align:start position:0%
+four five six seven nine,
+ 
+
+00:06:41.039 --> 00:06:44.270 align:start position:0%
+four five six seven nine,
+but <00:06:41.339><c>it </c><00:06:41.639><c>becomes </c><00:06:41.939><c>like </c><00:06:42.239><c>10, </c><00:06:42.539><c>it </c><00:06:42.839><c>is </c><00:06:43.139><c>saying </c><00:06:43.439><c>skip, </c><00:06:43.739><c>so</c>
+
+00:06:44.270 --> 00:06:44.280 align:start position:0%
+but it becomes like 10, it is saying skip, so
+ 
+
+00:06:44.280 --> 00:06:46.249 align:start position:0%
+but it becomes like 10, it is saying skip, so
+what <00:06:44.395><c>is </c><00:06:44.510><c>happening, </c><00:06:44.625><c>as </c><00:06:44.740><c>the </c><00:06:44.855><c>value </c><00:06:44.970><c>of </c><00:06:45.085><c>i </c><00:06:45.200><c>will </c><00:06:45.315><c>go </c><00:06:45.430><c>inside </c><00:06:45.545><c>10 </c><00:06:45.660><c>people,</c>
+
+00:06:46.249 --> 00:06:46.259 align:start position:0%
+what is happening, as the value of i will go inside 10 people,
+ 
+
+00:06:46.259 --> 00:06:50.390 align:start position:0%
+what is happening, as the value of i will go inside 10 people,
+it <00:06:46.631><c>will </c><00:06:47.003><c>see </c><00:06:47.375><c>skip, </c><00:06:47.747><c>there </c><00:06:48.119><c>is</c>
+
+00:06:50.390 --> 00:06:50.400 align:start position:0%
+it will see skip, there is
+ 
+
+00:06:50.400 --> 00:06:52.610 align:start position:0%
+it will see skip, there is
+no <00:06:50.630><c>problem, </c><00:06:50.860><c>it </c><00:06:51.090><c>will </c><00:06:51.320><c>execute </c><00:06:51.550><c>because </c><00:06:51.780><c>it</c>
+
+00:06:52.610 --> 00:06:52.620 align:start position:0%
+no problem, it will execute because it
+ 
+
+00:06:52.620 --> 00:06:54.890 align:start position:0%
+no problem, it will execute because it
+is <00:06:53.579><c>above </c><00:06:54.538><c>continue,</c>
+
+00:06:54.890 --> 00:06:54.900 align:start position:0%
+is above continue,
+ 
+
+00:06:54.900 --> 00:06:56.450 align:start position:0%
+is above continue,
+whatever <00:06:55.015><c>is </c><00:06:55.130><c>till </c><00:06:55.245><c>the </c><00:06:55.360><c>top </c><00:06:55.475><c>of </c><00:06:55.590><c>the </c><00:06:55.705><c>continue </c><00:06:55.820><c>statement </c><00:06:55.935><c>will </c><00:06:56.050><c>be </c><00:06:56.165><c>executed, </c><00:06:56.280><c>like</c>
+
+00:06:56.450 --> 00:06:56.460 align:start position:0%
+whatever is till the top of the continue statement will be executed, like
+ 
+
+00:06:56.460 --> 00:06:59.749 align:start position:0%
+whatever is till the top of the continue statement will be executed, like
+it <00:06:57.036><c>saw </c><00:06:57.612><c>continue, </c><00:06:58.188><c>it </c><00:06:58.764><c>means </c><00:06:59.340><c>now</c>
+
+00:06:59.749 --> 00:06:59.759 align:start position:0%
+it saw continue, it means now
+ 
+
+00:06:59.759 --> 00:07:01.189 align:start position:0%
+it saw continue, it means now
+for <00:06:59.949><c>this </c><00:07:00.139><c>value </c><00:07:00.329><c>i.e. </c><00:07:00.519><c>for </c><00:07:00.709><c>this </c><00:07:00.899><c>particular</c>
+
+00:07:01.189 --> 00:07:01.199 align:start position:0%
+for this value i.e. for this particular
+ 
+
+00:07:01.199 --> 00:07:03.529 align:start position:0%
+for this value i.e. for this particular
+iteration <00:07:01.619><c>nothing </c><00:07:02.039><c>below </c><00:07:02.459><c>it </c><00:07:02.879><c>will </c><00:07:03.299><c>be</c>
+
+00:07:03.529 --> 00:07:03.539 align:start position:0%
+iteration nothing below it will be
+ 
+
+00:07:03.539 --> 00:07:04.850 align:start position:0%
+iteration nothing below it will be
+executed, <00:07:03.854><c>take </c><00:07:04.169><c>the </c><00:07:04.484><c>next </c><00:07:04.799><c>value</c>
+
+00:07:04.850 --> 00:07:04.860 align:start position:0%
+executed, take the next value
+ 
+
+00:07:04.860 --> 00:07:06.890 align:start position:0%
+executed, take the next value
+directly, <00:07:05.046><c>what </c><00:07:05.232><c>was </c><00:07:05.418><c>the </c><00:07:05.604><c>next </c><00:07:05.790><c>value, </c><00:07:05.976><c>i </c><00:07:06.162><c>= </c><00:07:06.348><c>11, </c><00:07:06.534><c>so </c><00:07:06.720><c>it</c>
+
+00:07:06.890 --> 00:07:06.900 align:start position:0%
+directly, what was the next value, i = 11, so it
+ 
+
+00:07:06.900 --> 00:07:09.050 align:start position:0%
+directly, what was the next value, i = 11, so it
+took <00:07:07.191><c>the </c><00:07:07.482><c>next </c><00:07:07.773><c>value, </c><00:07:08.064><c>okay, </c><00:07:08.355><c>I </c><00:07:08.646><c>hope </c><00:07:08.937><c>you</c>
+
+00:07:09.050 --> 00:07:09.060 align:start position:0%
+took the next value, okay, I hope you
+ 
+
+00:07:09.060 --> 00:07:12.129 align:start position:0%
+took the next value, okay, I hope you
+understood, <00:07:09.270><c>the </c><00:07:09.480><c>loop </c><00:07:09.690><c>gets </c><00:07:09.900><c>completely </c><00:07:10.110><c>broken </c><00:07:10.320><c>by </c><00:07:10.530><c>the </c><00:07:10.740><c>continue </c><00:07:10.950><c>sir's </c><00:07:11.160><c>plant </c><00:07:11.370><c>hydration </c><00:07:11.580><c>and</c>
+
+00:07:12.129 --> 00:07:12.139 align:start position:0%
+understood, the loop gets completely broken by the continue sir's plant hydration and
+ 
+
+00:07:12.139 --> 00:07:15.890 align:start position:0%
+understood, the loop gets completely broken by the continue sir's plant hydration and
+break,
+
+00:07:15.890 --> 00:07:15.900 align:start position:0%
+break,
+ 
+
+00:07:15.900 --> 00:07:18.309 align:start position:0%
+break,
+okay  <00:07:16.470><c>In </c><00:07:17.040><c>programming </c><00:07:17.610><c>we </c><00:07:18.180><c>say</c>
+
+00:07:18.309 --> 00:07:18.319 align:start position:0%
+okay  In programming we say
+ 
+
+00:07:18.319 --> 00:07:21.650 align:start position:0%
+okay  In programming we say
+breaking <00:07:18.647><c>out </c><00:07:18.975><c>of </c><00:07:19.303><c>loop </c><00:07:19.631><c>means </c><00:07:19.959><c>we </c><00:07:20.287><c>go </c><00:07:20.615><c>out </c><00:07:20.943><c>of </c><00:07:21.271><c>the </c><00:07:21.599><c>loop.</c>
+
+00:07:21.650 --> 00:07:21.660 align:start position:0%
+breaking out of loop means we go out of the loop.
+ 
+
+00:07:21.660 --> 00:07:24.110 align:start position:0%
+breaking out of loop means we go out of the loop.
+Okay, <00:07:22.128><c>I </c><00:07:22.596><c>hope </c><00:07:23.064><c>this </c><00:07:23.532><c>thing </c><00:07:24.000><c>is</c>
+
+00:07:24.110 --> 00:07:24.120 align:start position:0%
+Okay, I hope this thing is
+ 
+
+00:07:24.120 --> 00:07:26.390 align:start position:0%
+Okay, I hope this thing is
+clear <00:07:24.552><c>to </c><00:07:24.984><c>all </c><00:07:25.416><c>of </c><00:07:25.848><c>you. </c><00:07:26.280><c>Now</c>
+
+00:07:26.390 --> 00:07:26.400 align:start position:0%
+clear to all of you. Now
+ 
+
+00:07:26.400 --> 00:07:28.969 align:start position:0%
+clear to all of you. Now
+I <00:07:26.880><c>have </c><00:07:27.360><c>given </c><00:07:27.840><c>examples </c><00:07:28.320><c>here. </c><00:07:28.800><c>The</c>
+
+00:07:28.969 --> 00:07:28.979 align:start position:0%
+I have given examples here. The
+ 
+
+00:07:28.979 --> 00:07:30.350 align:start position:0%
+I have given examples here. The
+third <00:07:29.129><c>document </c><00:07:29.279><c>of </c><00:07:29.429><c>the </c><00:07:29.579><c>range </c><00:07:29.729><c>is </c><00:07:29.879><c>also </c><00:07:30.029><c>written </c><00:07:30.179><c>here.</c>
+
+00:07:30.350 --> 00:07:30.360 align:start position:0%
+third document of the range is also written here.
+ 
+
+00:07:30.360 --> 00:07:32.749 align:start position:0%
+third document of the range is also written here.
+Okay, <00:07:30.815><c>so </c><00:07:31.270><c>here </c><00:07:31.725><c>you </c><00:07:32.180><c>can </c><00:07:32.635><c>see,</c>
+
+00:07:32.749 --> 00:07:32.759 align:start position:0%
+Okay, so here you can see,
+ 
+
+00:07:32.759 --> 00:07:34.610 align:start position:0%
+Okay, so here you can see,
+you <00:07:33.209><c>will </c><00:07:33.659><c>understand </c><00:07:34.109><c>this </c><00:07:34.559><c>example</c>
+
+00:07:34.610 --> 00:07:34.620 align:start position:0%
+you will understand this example
+ 
+
+00:07:34.620 --> 00:07:36.469 align:start position:0%
+you will understand this example
+very <00:07:34.900><c>well. </c><00:07:35.180><c>So </c><00:07:35.460><c>this </c><00:07:35.740><c>was </c><00:07:36.020><c>the </c><00:07:36.300><c>break</c>
+
+00:07:36.469 --> 00:07:36.479 align:start position:0%
+very well. So this was the break
+ 
+
+00:07:36.479 --> 00:07:39.170 align:start position:0%
+very well. So this was the break
+statement. <00:07:37.079><c>Similarly, </c><00:07:37.679><c>the </c><00:07:38.279><c>same </c><00:07:38.879><c>is</c>
+
+00:07:39.170 --> 00:07:39.180 align:start position:0%
+statement. Similarly, the same is
+ 
+
+00:07:39.180 --> 00:07:40.430 align:start position:0%
+statement. Similarly, the same is
+written <00:07:39.310><c>about </c><00:07:39.440><c>the </c><00:07:39.570><c>continue </c><00:07:39.700><c>statement. </c><00:07:39.830><c>The </c><00:07:39.960><c>continue</c>
+
+00:07:40.430 --> 00:07:40.440 align:start position:0%
+written about the continue statement. The continue
+ 
+
+00:07:40.440 --> 00:07:50.330 align:start position:0%
+written about the continue statement. The continue
+statement
+
+00:07:50.330 --> 00:07:50.340 align:start position:0%
+ 
+ 
+
+00:07:50.340 --> 00:07:52.249 align:start position:0%
+ 
+is <00:07:50.448><c>that </c><00:07:50.556><c>if </c><00:07:50.664><c>you </c><00:07:50.772><c>run </c><00:07:50.880><c>this, </c><00:07:50.988><c>you </c><00:07:51.096><c>will </c><00:07:51.204><c>get </c><00:07:51.312><c>to </c><00:07:51.420><c>see </c><00:07:51.528><c>this </c><00:07:51.636><c>output. </c><00:07:51.744><c>So </c><00:07:51.852><c>this </c><00:07:51.960><c>was </c><00:07:52.068><c>the</c>
+
+00:07:52.249 --> 00:07:52.259 align:start position:0%
+is that if you run this, you will get to see this output. So this was the
+ 
+
+00:07:52.259 --> 00:07:54.110 align:start position:0%
+is that if you run this, you will get to see this output. So this was the
+bracket <00:07:52.421><c>statement. </c><00:07:52.583><c>Now </c><00:07:52.745><c>I </c><00:07:52.907><c>am </c><00:07:53.069><c>coming </c><00:07:53.231><c>back </c><00:07:53.393><c>to </c><00:07:53.555><c>this </c><00:07:53.717><c>thing </c><00:07:53.879><c>which</c>
+
+00:07:54.110 --> 00:07:56.689 align:start position:0%
+bracket statement. Now I am coming back to this thing which
+ 
+
+00:07:56.689 --> 00:07:56.699 align:start position:0%
+ 
+ 
+
+00:07:56.699 --> 00:07:59.150 align:start position:0%
+ 
+I <00:07:56.911><c>had </c><00:07:57.123><c>told </c><00:07:57.335><c>you </c><00:07:57.547><c>in </c><00:07:57.759><c>the </c><00:07:57.971><c>previous </c><00:07:58.183><c>day </c><00:07:58.395><c>i.e. </c><00:07:58.607><c>in </c><00:07:58.819><c>18, </c><00:07:59.031><c>to</c>
+
+00:07:59.150 --> 00:08:01.430 align:start position:0%
+I had told you in the previous day i.e. in 18, to
+ 
+
+00:08:01.430 --> 00:08:01.440 align:start position:0%
+ 
+ 
+
+00:08:01.440 --> 00:08:03.230 align:start position:0%
+ 
+emulate <00:08:01.592><c>a </c><00:08:01.744><c>two-way </c><00:08:01.896><c>loop. </c><00:08:02.048><c>I </c><00:08:02.200><c>am </c><00:08:02.352><c>doing </c><00:08:02.504><c>it </c><00:08:02.656><c>in </c><00:08:02.808><c>the </c><00:08:02.960><c>same </c><00:08:03.112><c>app.</c>
+
+00:08:03.230 --> 00:08:05.390 align:start position:0%
+emulate a two-way loop. I am doing it in the same app.
+ 
+
+00:08:05.390 --> 00:08:05.400 align:start position:0%
+ 
+ 
+
+00:08:05.400 --> 00:08:07.309 align:start position:0%
+ 
+Okay,
+
+00:08:07.309 --> 00:08:07.319 align:start position:0%
+Okay,
+ 
+
+00:08:07.319 --> 00:08:09.290 align:start position:0%
+Okay,
+in <00:08:07.551><c>that </c><00:08:07.783><c>app </c><00:08:08.015><c>I </c><00:08:08.247><c>had </c><00:08:08.479><c>asked </c><00:08:08.711><c>you </c><00:08:08.943><c>a </c><00:08:09.175><c>question</c>
+
+00:08:09.290 --> 00:08:09.300 align:start position:0%
+in that app I had asked you a question
+ 
+
+00:08:09.300 --> 00:08:12.589 align:start position:0%
+in that app I had asked you a question
+and <00:08:09.623><c>that </c><00:08:09.946><c>was </c><00:08:10.269><c>to </c><00:08:10.592><c>emulate </c><00:08:10.915><c>a </c><00:08:11.238><c>two-way </c><00:08:11.561><c>loop. </c><00:08:11.884><c>And </c><00:08:12.207><c>in </c><00:08:12.530><c>the</c>
+
+00:08:12.589 --> 00:08:12.599 align:start position:0%
+and that was to emulate a two-way loop. And in the
+ 
+
+00:08:12.599 --> 00:08:15.050 align:start position:0%
+and that was to emulate a two-way loop. And in the
+team, <00:08:13.359><c>in </c><00:08:14.119><c>the </c><00:08:14.879><c>team,</c>
+
+00:08:15.050 --> 00:08:15.060 align:start position:0%
+team, in the team,
+ 
+
+00:08:15.060 --> 00:08:19.089 align:start position:0%
+team, in the team,
+what <00:08:15.310><c>was </c><00:08:15.560><c>there </c><00:08:15.810><c>in </c><00:08:16.060><c>updating, </c><00:08:16.310><c>we </c><00:08:16.560><c>will </c><00:08:16.810><c>look </c><00:08:17.060><c>at </c><00:08:17.310><c>the </c><00:08:17.560><c>while </c><00:08:17.810><c>loop.</c>
+
+00:08:19.089 --> 00:08:19.099 align:start position:0%
+what was there in updating, we will look at the while loop.
+ 
+
+00:08:19.099 --> 00:08:21.230 align:start position:0%
+what was there in updating, we will look at the while loop.
+I <00:08:19.515><c>had </c><00:08:19.931><c>told </c><00:08:20.347><c>you </c><00:08:20.763><c>that </c><00:08:21.179><c>the</c>
+
+00:08:21.230 --> 00:08:21.240 align:start position:0%
+I had told you that the
+ 
+
+00:08:21.240 --> 00:08:24.230 align:start position:0%
+I had told you that the
+loop <00:08:21.485><c>will </c><00:08:21.730><c>run </c><00:08:21.975><c>once. </c><00:08:22.220><c>Okay, </c><00:08:22.465><c>what </c><00:08:22.710><c>happens </c><00:08:22.955><c>in </c><00:08:23.200><c>the </c><00:08:23.445><c>while </c><00:08:23.690><c>loop, </c><00:08:23.935><c>it </c><00:08:24.180><c>will</c>
+
+00:08:24.230 --> 00:08:24.240 align:start position:0%
+loop will run once. Okay, what happens in the while loop, it will
+ 
+
+00:08:24.240 --> 00:08:25.749 align:start position:0%
+loop will run once. Okay, what happens in the while loop, it will
+run <00:08:24.840><c>once.</c>
+
+00:08:25.749 --> 00:08:25.759 align:start position:0%
+run once.
+ 
+
+00:08:25.759 --> 00:08:28.909 align:start position:0%
+run once.
+Whether <00:08:26.063><c>the </c><00:08:26.367><c>condition </c><00:08:26.671><c>is </c><00:08:26.975><c>true </c><00:08:27.279><c>or </c><00:08:27.583><c>not, </c><00:08:27.887><c>whether </c><00:08:28.191><c>the </c><00:08:28.495><c>condition </c><00:08:28.799><c>is</c>
+
+00:08:28.909 --> 00:08:28.919 align:start position:0%
+Whether the condition is true or not, whether the condition is
+ 
+
+00:08:28.919 --> 00:08:32.389 align:start position:0%
+Whether the condition is true or not, whether the condition is
+true <00:08:29.479><c>or </c><00:08:30.039><c>false, </c><00:08:30.599><c>your </c><00:08:31.159><c>loop </c><00:08:31.719><c>will </c><00:08:32.279><c>run.</c>
+
+00:08:32.389 --> 00:08:32.399 align:start position:0%
+true or false, your loop will run.
+ 
+
+00:08:32.399 --> 00:08:36.409 align:start position:0%
+true or false, your loop will run.
+Okay, <00:08:32.752><c>and </c><00:08:33.105><c>after </c><00:08:33.458><c>that, </c><00:08:33.811><c>what </c><00:08:34.164><c>will </c><00:08:34.517><c>happen </c><00:08:34.870><c>is </c><00:08:35.223><c>that </c><00:08:35.576><c>the</c>
+
+00:08:36.409 --> 00:08:36.419 align:start position:0%
+Okay, and after that, what will happen is that the
+ 
+
+00:08:36.419 --> 00:08:39.769 align:start position:0%
+Okay, and after that, what will happen is that the
+next <00:08:36.879><c>condition </c><00:08:37.339><c>will </c><00:08:37.799><c>run </c><00:08:38.259><c>if </c><00:08:38.719><c>the </c><00:08:39.179><c>condition</c>
+
+00:08:39.769 --> 00:08:39.779 align:start position:0%
+next condition will run if the condition
+ 
+
+00:08:39.779 --> 00:08:48.009 align:start position:0%
+next condition will run if the condition
+is <00:08:40.002><c>true, </c><00:08:40.225><c>otherwise </c><00:08:40.448><c>it </c><00:08:40.671><c>will </c><00:08:40.894><c>not </c><00:08:41.117><c>run. </c><00:08:41.340><c>Okay, </c><00:08:41.563><c>so </c><00:08:41.786><c>let's </c><00:08:42.009><c>do </c><00:08:42.232><c>this</c>
+
+00:08:48.009 --> 00:08:48.019 align:start position:0%
+ 
+ 
+
+00:08:48.019 --> 00:08:50.329 align:start position:0%
+ 
+here. <00:08:49.119><c>I </c><00:08:50.219><c>will</c>
+
+00:08:50.329 --> 00:08:50.339 align:start position:0%
+here. I will
+ 
+
+00:08:50.339 --> 00:08:52.790 align:start position:0%
+here. I will
+comment <00:08:50.592><c>it </c><00:08:50.845><c>out, </c><00:08:51.098><c>I </c><00:08:51.351><c>will </c><00:08:51.604><c>not </c><00:08:51.857><c>delete </c><00:08:52.110><c>it </c><00:08:52.363><c>for </c><00:08:52.616><c>now</c>
+
+00:08:52.790 --> 00:08:52.800 align:start position:0%
+comment it out, I will not delete it for now
+ 
+
+00:08:52.800 --> 00:08:53.990 align:start position:0%
+comment it out, I will not delete it for now
+because <00:08:52.942><c>I </c><00:08:53.084><c>have </c><00:08:53.226><c>to </c><00:08:53.368><c>give </c><00:08:53.510><c>the </c><00:08:53.652><c>code </c><00:08:53.794><c>to </c><00:08:53.936><c>you</c>
+
+00:08:53.990 --> 00:08:54.000 align:start position:0%
+because I have to give the code to you
+ 
+
+00:08:54.000 --> 00:08:59.410 align:start position:0%
+because I have to give the code to you
+guys. <00:08:54.405><c>I </c><00:08:54.810><c>will </c><00:08:55.215><c>write </c><00:08:55.620><c>it.</c>
+
+00:08:59.410 --> 00:08:59.420 align:start position:0%
+ 
+ 
+
+00:08:59.420 --> 00:09:04.090 align:start position:0%
+ 
+After <00:08:59.687><c>writing </c><00:08:59.954><c>'width </c><00:09:00.221><c>true', </c><00:09:00.488><c>I </c><00:09:00.755><c>will </c><00:09:01.022><c>write </c><00:09:01.289><c>it </c><00:09:01.556><c>here,</c>
+
+00:09:04.090 --> 00:09:04.100 align:start position:0%
+ 
+ 
+
+00:09:04.100 --> 00:09:07.550 align:start position:0%
+ 
+like, <00:09:04.451><c>let's </c><00:09:04.802><c>say </c><00:09:05.153><c>I </c><00:09:05.504><c>want </c><00:09:05.855><c>to </c><00:09:06.206><c>condition </c><00:09:06.557><c>here, </c><00:09:06.908><c>if </c><00:09:07.259><c>i</c>
+
+00:09:07.550 --> 00:09:08.470 align:start position:0%
+like, let's say I want to condition here, if i
+ 
+
+00:09:08.470 --> 00:09:08.480 align:start position:0%
+ 
+ 
+
+00:09:08.480 --> 00:09:17.170 align:start position:0%
+ 
+percent <00:09:08.814><c>hundred </c><00:09:09.148><c>is </c><00:09:09.482><c>equal </c><00:09:09.816><c>to </c><00:09:10.150><c>zero, </c><00:09:10.484><c>then </c><00:09:10.818><c>what </c><00:09:11.152><c>will </c><00:09:11.486><c>you </c><00:09:11.820><c>do,</c>
+
+00:09:17.170 --> 00:09:17.180 align:start position:0%
+ 
+ 
+
+00:09:17.180 --> 00:09:20.570 align:start position:0%
+ 
+you <00:09:18.053><c>will </c><00:09:18.926><c>break </c><00:09:19.799><c>it,</c>
+
+00:09:20.570 --> 00:09:20.580 align:start position:0%
+you will break it,
+ 
+
+00:09:20.580 --> 00:09:22.310 align:start position:0%
+you will break it,
+what <00:09:20.660><c>will </c><00:09:20.740><c>you </c><00:09:20.820><c>do,</c>
+
+00:09:22.310 --> 00:09:22.320 align:start position:0%
+what will you do,
+ 
+
+00:09:22.320 --> 00:09:25.610 align:start position:0%
+what will you do,
+you <00:09:22.749><c>will </c><00:09:23.178><c>print </c><00:09:23.607><c>it </c><00:09:24.036><c>here, </c><00:09:24.465><c>okay, </c><00:09:24.894><c>very</c>
+
+00:09:25.610 --> 00:09:25.620 align:start position:0%
+you will print it here, okay, very
+ 
+
+00:09:25.620 --> 00:09:27.350 align:start position:0%
+you will print it here, okay, very
+simple <00:09:25.890><c>thing, </c><00:09:26.160><c>so </c><00:09:26.430><c>what </c><00:09:26.700><c>I </c><00:09:26.970><c>did </c><00:09:27.240><c>here,</c>
+
+00:09:27.350 --> 00:09:27.360 align:start position:0%
+simple thing, so what I did here,
+ 
+
+00:09:27.360 --> 00:09:30.230 align:start position:0%
+simple thing, so what I did here,
+I <00:09:27.820><c>wrote </c><00:09:28.280><c>i </c><00:09:28.740><c>percent </c><00:09:29.200><c>and </c><00:09:29.660><c>I </c><00:09:30.120><c>will</c>
+
+00:09:30.230 --> 00:09:30.240 align:start position:0%
+I wrote i percent and I will
+ 
+
+00:09:30.240 --> 00:09:31.850 align:start position:0%
+I wrote i percent and I will
+also <00:09:30.355><c>have </c><00:09:30.470><c>to </c><00:09:30.585><c>initialize </c><00:09:30.700><c>i </c><00:09:30.815><c>and </c><00:09:30.930><c>if </c><00:09:31.045><c>i </c><00:09:31.160><c>is </c><00:09:31.275><c>equal </c><00:09:31.390><c>to </c><00:09:31.505><c>i </c><00:09:31.620><c>plus </c><00:09:31.735><c>one,</c>
+
+00:09:31.850 --> 00:09:31.860 align:start position:0%
+also have to initialize i and if i is equal to i plus one,
+ 
+
+00:09:31.860 --> 00:09:33.290 align:start position:0%
+also have to initialize i and if i is equal to i plus one,
+and <00:09:33.180><c>here</c>
+
+00:09:33.290 --> 00:09:33.300 align:start position:0%
+and here
+ 
+
+00:09:33.300 --> 00:09:35.269 align:start position:0%
+and here
+I <00:09:33.500><c>will </c><00:09:33.700><c>write </c><00:09:33.900><c>i </c><00:09:34.100><c>is </c><00:09:34.300><c>equal </c><00:09:34.500><c>to </c><00:09:34.700><c>i </c><00:09:34.900><c>plus </c><00:09:35.100><c>one,</c>
+
+00:09:35.269 --> 00:09:35.279 align:start position:0%
+I will write i is equal to i plus one,
+ 
+
+00:09:35.279 --> 00:09:38.810 align:start position:0%
+I will write i is equal to i plus one,
+okay, <00:09:35.596><c>so </c><00:09:35.913><c>I </c><00:09:36.230><c>wrote </c><00:09:36.547><c>here </c><00:09:36.864><c>that </c><00:09:37.181><c>if </c><00:09:37.498><c>i </c><00:09:37.815><c>%</c>
+
+00:09:38.810 --> 00:09:38.820 align:start position:0%
+okay, so I wrote here that if i %
+ 
+
+00:09:38.820 --> 00:09:42.230 align:start position:0%
+okay, so I wrote here that if i %
+100 <00:09:39.360><c>= </c><00:09:39.900><c>0, </c><00:09:40.440><c>then </c><00:09:40.980><c>break. </c><00:09:41.520><c>Now </c><00:09:42.060><c>see,</c>
+
+00:09:42.230 --> 00:09:42.240 align:start position:0%
+100 = 0, then break. Now see,
+ 
+
+00:09:42.240 --> 00:09:44.090 align:start position:0%
+100 = 0, then break. Now see,
+if <00:09:42.398><c>I </c><00:09:42.556><c>run </c><00:09:42.714><c>this, </c><00:09:42.872><c>then </c><00:09:43.030><c>what </c><00:09:43.188><c>will </c><00:09:43.346><c>happen, </c><00:09:43.504><c>the </c><00:09:43.662><c>value </c><00:09:43.820><c>of </c><00:09:43.978><c>i</c>
+
+00:09:44.090 --> 00:09:44.100 align:start position:0%
+if I run this, then what will happen, the value of i
+ 
+
+00:09:44.100 --> 00:09:46.009 align:start position:0%
+if I run this, then what will happen, the value of i
+is <00:09:44.286><c>zero </c><00:09:44.472><c>first, </c><00:09:44.658><c>from </c><00:09:44.844><c>zero </c><00:09:45.030><c>to </c><00:09:45.216><c>99.  </c><00:09:45.402><c>Till </c><00:09:45.588><c>then </c><00:09:45.774><c>it</c>
+
+00:09:46.009 --> 00:09:46.019 align:start position:0%
+is zero first, from zero to 99.  Till then it
+ 
+
+00:09:46.019 --> 00:09:48.170 align:start position:0%
+is zero first, from zero to 99.  Till then it
+printed <00:09:46.166><c>it, </c><00:09:46.313><c>why </c><00:09:46.460><c>did </c><00:09:46.607><c>it </c><00:09:46.754><c>do </c><00:09:46.901><c>that, </c><00:09:47.048><c>because </c><00:09:47.195><c>as </c><00:09:47.342><c>soon </c><00:09:47.489><c>as </c><00:09:47.636><c>the</c>
+
+00:09:48.170 --> 00:09:48.180 align:start position:0%
+printed it, why did it do that, because as soon as the
+ 
+
+00:09:48.180 --> 00:09:51.350 align:start position:0%
+printed it, why did it do that, because as soon as the
+value <00:09:48.500><c>of </c><00:09:48.820><c>i </c><00:09:49.140><c>became </c><00:09:49.460><c>100, </c><00:09:49.780><c>what </c><00:09:50.100><c>happened </c><00:09:50.420><c>was </c><00:09:50.740><c>that </c><00:09:51.060><c>it</c>
+
+00:09:51.350 --> 00:09:51.360 align:start position:0%
+value of i became 100, what happened was that it
+ 
+
+00:09:51.360 --> 00:09:54.470 align:start position:0%
+value of i became 100, what happened was that it
+broke, <00:09:51.561><c>okay, </c><00:09:51.762><c>so </c><00:09:51.963><c>for </c><00:09:52.164><c>the </c><00:09:52.365><c>value </c><00:09:52.566><c>of </c><00:09:52.767><c>i </c><00:09:52.968><c>being </c><00:09:53.169><c>100, </c><00:09:53.370><c>it </c><00:09:53.571><c>came</c>
+
+00:09:54.470 --> 00:09:54.480 align:start position:0%
+broke, okay, so for the value of i being 100, it came
+ 
+
+00:09:54.480 --> 00:09:58.250 align:start position:0%
+broke, okay, so for the value of i being 100, it came
+out <00:09:54.994><c>of </c><00:09:55.508><c>the </c><00:09:56.022><c>loop, </c><00:09:56.536><c>that </c><00:09:57.050><c>is, </c><00:09:57.564><c>two </c><00:09:58.078><c>i</c>
+
+00:09:58.250 --> 00:09:58.260 align:start position:0%
+out of the loop, that is, two i
+ 
+
+00:09:58.260 --> 00:10:01.070 align:start position:0%
+out of the loop, that is, two i
+look <00:09:58.448><c>was </c><00:09:58.636><c>done, </c><00:09:58.824><c>okay, </c><00:09:59.012><c>so </c><00:09:59.200><c>first </c><00:09:59.388><c>of </c><00:09:59.576><c>all </c><00:09:59.764><c>what </c><00:09:59.952><c>will </c><00:10:00.140><c>happen </c><00:10:00.328><c>is </c><00:10:00.516><c>that </c><00:10:00.704><c>whatever </c><00:10:00.892><c>the</c>
+
+00:10:01.070 --> 00:10:01.080 align:start position:0%
+look was done, okay, so first of all what will happen is that whatever the
+ 
+
+00:10:01.080 --> 00:10:04.130 align:start position:0%
+look was done, okay, so first of all what will happen is that whatever the
+condition <00:10:01.655><c>is, </c><00:10:02.230><c>whether </c><00:10:02.805><c>it </c><00:10:03.380><c>is </c><00:10:03.955><c>true</c>
+
+00:10:04.130 --> 00:10:04.140 align:start position:0%
+condition is, whether it is true
+ 
+
+00:10:04.140 --> 00:10:06.050 align:start position:0%
+condition is, whether it is true
+or <00:10:04.380><c>false, </c><00:10:04.620><c>we </c><00:10:04.860><c>do </c><00:10:05.100><c>not </c><00:10:05.340><c>care, </c><00:10:05.580><c>this </c><00:10:05.820><c>is</c>
+
+00:10:06.050 --> 00:10:06.060 align:start position:0%
+or false, we do not care, this is
+ 
+
+00:10:06.060 --> 00:10:08.870 align:start position:0%
+or false, we do not care, this is
+our <00:10:06.305><c>condition, </c><00:10:06.550><c>whether </c><00:10:06.795><c>it </c><00:10:07.040><c>is </c><00:10:07.285><c>true </c><00:10:07.530><c>or </c><00:10:07.775><c>false, </c><00:10:08.020><c>this </c><00:10:08.265><c>loop </c><00:10:08.510><c>will</c>
+
+00:10:08.870 --> 00:10:11.329 align:start position:0%
+our condition, whether it is true or false, this loop will
+ 
+
+00:10:11.329 --> 00:10:13.490 align:start position:0%
+ 
+ 
+
+00:10:13.490 --> 00:10:15.530 align:start position:0%
+ 
+ 
+
+00:10:15.530 --> 00:10:18.650 align:start position:0%
+ 
+ 
+
+00:10:18.650 --> 00:10:18.660 align:start position:0%
+ 
+ 
+
+00:10:18.660 --> 00:10:22.250 align:start position:0%
+ 
+definitely <00:10:18.716><c>run, </c><00:10:18.772><c>then </c><00:10:18.828><c>after </c><00:10:18.884><c>that </c><00:10:18.940><c>the </c><00:10:18.996><c>condition </c><00:10:19.052><c>will </c><00:10:19.108><c>be </c><00:10:19.164><c>checked </c><00:10:19.220><c>every </c><00:10:19.276><c>time, </c><00:10:19.332><c>for </c><00:10:19.388><c>zero, </c><00:10:19.444><c>for </c><00:10:19.500><c>one, </c><00:10:19.556><c>for </c><00:10:19.612><c>two, </c><00:10:19.668><c>for </c><00:10:19.724><c>three, </c><00:10:19.780><c>for </c><00:10:19.836><c>four, </c><00:10:19.892><c>finally </c><00:10:19.948><c>the </c><00:10:20.004><c>value </c><00:10:20.060><c>of </c><00:10:20.116><c>i </c><00:10:20.172><c>will </c><00:10:20.228><c>be </c><00:10:20.284><c>99, </c><00:10:20.340><c>so </c><00:10:20.396><c>here </c><00:10:20.452><c>it </c><00:10:20.508><c>will </c><00:10:20.564><c>become </c><00:10:20.620><c>100 </c><00:10:20.676><c>and </c><00:10:20.732><c>we </c><00:10:20.788><c>will </c><00:10:20.844><c>come </c><00:10:20.900><c>out </c><00:10:20.956><c>of </c><00:10:21.012><c>the </c><00:10:21.068><c>loop, </c><00:10:21.124><c>okay, </c><00:10:21.180><c>the</c>
+
+00:10:22.250 --> 00:10:22.260 align:start position:0%
+definitely run, then after that the condition will be checked every time, for zero, for one, for two, for three, for four, finally the value of i will be 99, so here it will become 100 and we will come out of the loop, okay, the
+ 
+
+00:10:22.260 --> 00:10:23.829 align:start position:0%
+definitely run, then after that the condition will be checked every time, for zero, for one, for two, for three, for four, finally the value of i will be 99, so here it will become 100 and we will come out of the loop, okay, the
+question <00:10:22.620><c>is </c><00:10:22.980><c>asked,</c>
+
+00:10:23.829 --> 00:10:23.839 align:start position:0%
+question is asked,
+ 
+
+00:10:23.839 --> 00:10:26.449 align:start position:0%
+question is asked,
+if <00:10:24.245><c>you </c><00:10:24.651><c>are </c><00:10:25.057><c>confused, </c><00:10:25.463><c>then </c><00:10:25.869><c>you </c><00:10:26.275><c>should</c>
+
+00:10:26.449 --> 00:10:26.459 align:start position:0%
+if you are confused, then you should
+ 
+
+00:10:26.459 --> 00:10:27.949 align:start position:0%
+if you are confused, then you should
+see <00:10:26.579><c>in </c><00:10:26.699><c>the </c><00:10:26.819><c>previous </c><00:10:26.939><c>video, </c><00:10:27.059><c>I </c><00:10:27.179><c>explained </c><00:10:27.299><c>very </c><00:10:27.419><c>clearly </c><00:10:27.539><c>what </c><00:10:27.659><c>do </c><00:10:27.779><c>see</c>
+
+00:10:27.949 --> 00:10:27.959 align:start position:0%
+see in the previous video, I explained very clearly what do see
+ 
+
+00:10:27.959 --> 00:10:30.290 align:start position:0%
+see in the previous video, I explained very clearly what do see
+look <00:10:28.319><c>is, </c><00:10:28.679><c>and </c><00:10:29.039><c>read </c><00:10:29.399><c>this, </c><00:10:29.759><c>read </c><00:10:30.119><c>this</c>
+
+00:10:30.290 --> 00:10:30.300 align:start position:0%
+look is, and read this, read this
+ 
+
+00:10:30.300 --> 00:10:31.910 align:start position:0%
+look is, and read this, read this
+portion, <00:10:30.690><c>now </c><00:10:31.080><c>from </c><00:10:31.470><c>here </c><00:10:31.860><c>you</c>
+
+00:10:31.910 --> 00:10:31.920 align:start position:0%
+portion, now from here you
+ 
+
+00:10:31.920 --> 00:10:33.769 align:start position:0%
+portion, now from here you
+can <00:10:32.190><c>do </c><00:10:32.460><c>previous </c><00:10:32.730><c>next, </c><00:10:33.000><c>and </c><00:10:33.270><c>as </c><00:10:33.540><c>always</c>
+
+00:10:33.769 --> 00:10:33.779 align:start position:0%
+can do previous next, and as always
+ 
+
+00:10:33.779 --> 00:10:35.449 align:start position:0%
+can do previous next, and as always
+I <00:10:34.031><c>tell </c><00:10:34.283><c>you </c><00:10:34.535><c>that </c><00:10:34.787><c>if </c><00:10:35.039><c>you</c>
+
+00:10:35.449 --> 00:10:35.459 align:start position:0%
+I tell you that if you
+ 
+
+00:10:35.459 --> 00:10:37.730 align:start position:0%
+I tell you that if you
+want <00:10:35.744><c>the </c><00:10:36.029><c>code, </c><00:10:36.314><c>there </c><00:10:36.599><c>is </c><00:10:36.884><c>a </c><00:10:37.169><c>button </c><00:10:37.454><c>with </c><00:10:37.739><c>forecrappal,</c>
+
+00:10:37.730 --> 00:10:37.740 align:start position:0%
+want the code, there is a button with forecrappal,
+ 
+
+00:10:37.740 --> 00:10:39.949 align:start position:0%
+want the code, there is a button with forecrappal,
+click <00:10:38.124><c>on </c><00:10:38.508><c>it, </c><00:10:38.892><c>many </c><00:10:39.276><c>people </c><00:10:39.660><c>get</c>
+
+00:10:39.949 --> 00:10:39.959 align:start position:0%
+click on it, many people get
+ 
+
+00:10:39.959 --> 00:10:42.050 align:start position:0%
+click on it, many people get
+confused <00:10:40.169><c>about </c><00:10:40.379><c>this </c><00:10:40.589><c>also, </c><00:10:40.799><c>the</c>
+
+00:10:42.050 --> 00:10:42.060 align:start position:0%
+confused about this also, the
+ 
+
+00:10:42.060 --> 00:10:43.910 align:start position:0%
+confused about this also, the
+code <00:10:42.408><c>of </c><00:10:42.756><c>any </c><00:10:43.104><c>Apple  </c><00:10:43.452><c>How </c><00:10:43.800><c>to</c>
+
+00:10:43.910 --> 00:10:43.920 align:start position:0%
+code of any Apple  How to
+ 
+
+00:10:43.920 --> 00:10:46.850 align:start position:0%
+code of any Apple  How to
+get <00:10:44.190><c>it </c><00:10:44.460><c>out, </c><00:10:44.730><c>if </c><00:10:45.000><c>you </c><00:10:45.270><c>scrunch </c><00:10:45.540><c>it, </c><00:10:45.810><c>it </c><00:10:46.080><c>will </c><00:10:46.350><c>become </c><00:10:46.620><c>yours</c>
+
+00:10:46.850 --> 00:10:46.860 align:start position:0%
+get it out, if you scrunch it, it will become yours
+ 
+
+00:10:46.860 --> 00:10:48.530 align:start position:0%
+get it out, if you scrunch it, it will become yours
+and <00:10:47.040><c>then </c><00:10:47.220><c>you </c><00:10:47.400><c>can </c><00:10:47.580><c>do </c><00:10:47.760><c>it </c><00:10:47.940><c>easily, </c><00:10:48.120><c>it </c><00:10:48.300><c>will </c><00:10:48.480><c>automatically</c>
+
+00:10:48.530 --> 00:10:50.509 align:start position:0%
+and then you can do it easily, it will automatically
+ 
+
+00:10:50.509 --> 00:10:50.519 align:start position:0%
+ 
+ 
+
+00:10:50.519 --> 00:10:52.910 align:start position:0%
+ 
+appear <00:10:50.720><c>like </c><00:10:50.921><c>this </c><00:10:51.122><c>on </c><00:10:51.323><c>the </c><00:10:51.524><c>page, </c><00:10:51.725><c>okay, </c><00:10:51.926><c>so </c><00:10:52.127><c>I </c><00:10:52.328><c>hope </c><00:10:52.529><c>this </c><00:10:52.730><c>thing</c>
+
+00:10:52.910 --> 00:10:52.920 align:start position:0%
+appear like this on the page, okay, so I hope this thing
+ 
+
+00:10:52.920 --> 00:10:55.790 align:start position:0%
+appear like this on the page, okay, so I hope this thing
+is <00:10:53.460><c>clear </c><00:10:54.000><c>to </c><00:10:54.540><c>everyone, </c><00:10:55.080><c>now </c><00:10:55.620><c>let</c>
+
+00:10:55.790 --> 00:10:55.800 align:start position:0%
+is clear to everyone, now let
+ 
+
+00:10:55.800 --> 00:10:56.930 align:start position:0%
+is clear to everyone, now let
+us <00:10:55.942><c>read </c><00:10:56.084><c>a </c><00:10:56.226><c>little </c><00:10:56.368><c>about </c><00:10:56.510><c>do </c><00:10:56.652><c>c </c><00:10:56.794><c>look </c><00:10:56.936><c>here</c>
+
+00:10:56.930 --> 00:10:56.940 align:start position:0%
+us read a little about do c look here
+ 
+
+00:10:56.940 --> 00:11:02.290 align:start position:0%
+us read a little about do c look here
+and <00:10:57.077><c>then </c><00:10:57.214><c>we </c><00:10:57.351><c>will </c><00:10:57.488><c>do </c><00:10:57.625><c>the </c><00:10:57.762><c>video, </c><00:10:57.899><c>at</c>
+
+00:11:02.290 --> 00:11:02.300 align:start position:0%
+ 
+ 
+
+00:11:02.300 --> 00:11:04.610 align:start position:0%
+ 
+least <00:11:02.752><c>friends, </c><00:11:03.204><c>it </c><00:11:03.656><c>will </c><00:11:04.108><c>work </c><00:11:04.560><c>once,</c>
+
+00:11:04.610 --> 00:11:04.620 align:start position:0%
+least friends, it will work once,
+ 
+
+00:11:04.620 --> 00:11:06.530 align:start position:0%
+least friends, it will work once,
+what <00:11:04.845><c>happens </c><00:11:05.070><c>is </c><00:11:05.295><c>that </c><00:11:05.520><c>it </c><00:11:05.745><c>is </c><00:11:05.970><c>written </c><00:11:06.195><c>like </c><00:11:06.420><c>this</c>
+
+00:11:06.530 --> 00:11:09.949 align:start position:0%
+what happens is that it is written like this
+ 
+
+00:11:09.949 --> 00:11:09.959 align:start position:0%
+ 
+ 
+
+00:11:09.959 --> 00:11:12.710 align:start position:0%
+ 
+in <00:11:10.157><c>languages ​​</c><00:11:10.355><c>like </c><00:11:10.553><c>C </c><00:11:10.751><c>plus </c><00:11:10.949><c>Java </c><00:11:11.147><c>and </c><00:11:11.345><c>C, </c><00:11:11.543><c>but </c><00:11:11.741><c>you </c><00:11:11.939><c>guys </c><00:11:12.137><c>see </c><00:11:12.335><c>here, </c><00:11:12.533><c>the</c>
+
+00:11:12.710 --> 00:11:12.720 align:start position:0%
+in languages ​​like C plus Java and C, but you guys see here, the
+ 
+
+00:11:12.720 --> 00:11:14.569 align:start position:0%
+in languages ​​like C plus Java and C, but you guys see here, the
+repetition <00:11:12.951><c>of </c><00:11:13.182><c>loops </c><00:11:13.413><c>body </c><00:11:13.644><c>build </c><00:11:13.875><c>depends </c><00:11:14.106><c>on </c><00:11:14.337><c>the</c>
+
+00:11:14.569 --> 00:11:14.579 align:start position:0%
+repetition of loops body build depends on the
+ 
+
+00:11:14.579 --> 00:11:17.150 align:start position:0%
+repetition of loops body build depends on the
+condition, <00:11:14.963><c>end </c><00:11:15.347><c>off </c><00:11:15.731><c>because </c><00:11:16.115><c>it </c><00:11:16.499><c>happens</c>
+
+00:11:17.150 --> 00:11:17.160 align:start position:0%
+condition, end off because it happens
+ 
+
+00:11:17.160 --> 00:11:19.250 align:start position:0%
+condition, end off because it happens
+here, <00:11:17.609><c>okay, </c><00:11:18.058><c>if </c><00:11:18.507><c>the </c><00:11:18.956><c>condition</c>
+
+00:11:19.250 --> 00:11:19.260 align:start position:0%
+here, okay, if the condition
+ 
+
+00:11:19.260 --> 00:11:21.530 align:start position:0%
+here, okay, if the condition
+is <00:11:19.450><c>true, </c><00:11:19.640><c>then </c><00:11:19.830><c>it </c><00:11:20.020><c>will </c><00:11:20.210><c>cut </c><00:11:20.400><c>again, </c><00:11:20.590><c>if </c><00:11:20.780><c>it </c><00:11:20.970><c>is </c><00:11:21.160><c>true, </c><00:11:21.350><c>the</c>
+
+00:11:21.530 --> 00:11:21.540 align:start position:0%
+is true, then it will cut again, if it is true, the
+ 
+
+00:11:21.540 --> 00:11:23.569 align:start position:0%
+is true, then it will cut again, if it is true, the
+loop <00:11:21.935><c>will </c><00:11:22.330><c>continue </c><00:11:22.725><c>like </c><00:11:23.120><c>this, </c><00:11:23.515><c>okay,</c>
+
+00:11:23.569 --> 00:11:23.579 align:start position:0%
+loop will continue like this, okay,
+ 
+
+00:11:23.579 --> 00:11:25.210 align:start position:0%
+loop will continue like this, okay,
+
+
+00:11:25.210 --> 00:11:25.220 align:start position:0%
+ 
+ 
+
+00:11:25.220 --> 00:11:27.769 align:start position:0%
+ 
+I <00:11:25.616><c>told </c><00:11:26.012><c>you </c><00:11:26.408><c>how </c><00:11:26.804><c>to </c><00:11:27.200><c>do </c><00:11:27.596><c>it,</c>
+
+00:11:27.769 --> 00:11:27.779 align:start position:0%
+I told you how to do it,
+ 
+
+00:11:27.779 --> 00:11:30.130 align:start position:0%
+I told you how to do it,
+put <00:11:28.053><c>the </c><00:11:28.327><c>condition </c><00:11:28.601><c>here, </c><00:11:28.875><c>if </c><00:11:29.149><c>the </c><00:11:29.423><c>condition </c><00:11:29.697><c>is</c>
+
+00:11:30.130 --> 00:11:30.140 align:start position:0%
+put the condition here, if the condition is
+ 
+
+00:11:30.140 --> 00:11:32.150 align:start position:0%
+put the condition here, if the condition is
+not <00:11:30.446><c>satisfying </c><00:11:30.752><c>you, </c><00:11:31.058><c>then </c><00:11:31.364><c>break </c><00:11:31.670><c>out </c><00:11:31.976><c>of</c>
+
+00:11:32.150 --> 00:11:32.160 align:start position:0%
+not satisfying you, then break out of
+ 
+
+00:11:32.160 --> 00:11:34.430 align:start position:0%
+not satisfying you, then break out of
+the <00:11:32.364><c>loop, </c><00:11:32.568><c>okay, </c><00:11:32.772><c>then </c><00:11:32.976><c>we </c><00:11:33.180><c>will </c><00:11:33.384><c>use </c><00:11:33.588><c>the </c><00:11:33.792><c>break </c><00:11:33.996><c>statement, </c><00:11:34.200><c>so</c>
+
+00:11:34.430 --> 00:11:34.440 align:start position:0%
+the loop, okay, then we will use the break statement, so
+ 
+
+00:11:34.440 --> 00:11:36.769 align:start position:0%
+the loop, okay, then we will use the break statement, so
+an <00:11:35.490><c>example </c><00:11:36.540><c>is</c>
+
+00:11:36.769 --> 00:11:36.779 align:start position:0%
+an example is
+ 
+
+00:11:36.779 --> 00:11:38.690 align:start position:0%
+an example is
+given <00:11:37.059><c>here, </c><00:11:37.339><c>you </c><00:11:37.619><c>all </c><00:11:37.899><c>run </c><00:11:38.179><c>it </c><00:11:38.459><c>and</c>
+
+00:11:38.690 --> 00:11:38.700 align:start position:0%
+given here, you all run it and
+ 
+
+00:11:38.700 --> 00:11:41.210 align:start position:0%
+given here, you all run it and
+see, <00:11:38.966><c>I </c><00:11:39.232><c>want </c><00:11:39.498><c>you </c><00:11:39.764><c>to </c><00:11:40.030><c>come </c><00:11:40.296><c>back </c><00:11:40.562><c>to </c><00:11:40.828><c>the </c><00:11:41.094><c>team</c>
+
+00:11:41.210 --> 00:11:41.220 align:start position:0%
+see, I want you to come back to the team
+ 
+
+00:11:41.220 --> 00:11:43.750 align:start position:0%
+see, I want you to come back to the team
+wali <00:11:41.604><c>scrunch </c><00:11:41.988><c>and </c><00:11:42.372><c>see </c><00:11:42.756><c>it, </c><00:11:43.140><c>okay,</c>
+
+00:11:43.750 --> 00:11:43.760 align:start position:0%
+wali scrunch and see it, okay,
+ 
+
+00:11:43.760 --> 00:11:45.949 align:start position:0%
+wali scrunch and see it, okay,
+now <00:11:43.991><c>in </c><00:11:44.222><c>the </c><00:11:44.453><c>English </c><00:11:44.684><c>video, </c><00:11:44.915><c>how </c><00:11:45.146><c>if  </c><00:11:45.377><c>If </c><00:11:45.608><c>you </c><00:11:45.839><c>have</c>
+
+00:11:45.949 --> 00:11:45.959 align:start position:0%
+now in the English video, how if  If you have
+ 
+
+00:11:45.959 --> 00:11:47.090 align:start position:0%
+now in the English video, how if  If you have
+n't <00:11:46.214><c>accessed </c><00:11:46.469><c>the </c><00:11:46.724><c>playlist, </c><00:11:46.979><c>please</c>
+
+00:11:47.090 --> 00:11:47.100 align:start position:0%
+n't accessed the playlist, please
+ 
+
+00:11:47.100 --> 00:11:48.290 align:start position:0%
+n't accessed the playlist, please
+access <00:11:47.245><c>it </c><00:11:47.390><c>right </c><00:11:47.535><c>now </c><00:11:47.680><c>by </c><00:11:47.825><c>clicking </c><00:11:47.970><c>here </c><00:11:48.115><c>to</c>
+
+00:11:48.290 --> 00:11:48.300 align:start position:0%
+access it right now by clicking here to
+ 
+
+00:11:48.300 --> 00:11:50.870 align:start position:0%
+access it right now by clicking here to
+bookmark <00:11:48.755><c>it. </c><00:11:49.210><c>So </c><00:11:49.665><c>that </c><00:11:50.120><c>you </c><00:11:50.575><c>understand</c>
+
+00:11:50.870 --> 00:11:50.880 align:start position:0%
+bookmark it. So that you understand
+ 
+
+00:11:50.880 --> 00:11:53.949 align:start position:0%
+bookmark it. So that you understand
+this <00:11:51.069><c>video, </c><00:11:51.258><c>you </c><00:11:51.447><c>can </c><00:11:51.636><c>watch </c><00:11:51.825><c>this </c><00:11:52.014><c>video</c>
+
+00:11:53.949 --> 00:11:53.959 align:start position:0%
+this video, you can watch this video
+ 
+
+00:11:53.959 --> 00:11:55.600 align:start position:0%
+this video, you can watch this video
+next <00:11:54.959><c>time</c>
+
+00:11:55.600 --> 00:11:55.610 align:start position:0%
+next time
+ 
+
+00:11:55.610 --> 00:11:56.220 align:start position:0%
+next time
+[Praise]
+
+00:11:56.220 --> 00:11:56.230 align:start position:0%
+[Praise]
+ 
+
+00:11:56.230 --> 00:12:15.680 align:start position:0%
+[Praise]
+[Music]
+

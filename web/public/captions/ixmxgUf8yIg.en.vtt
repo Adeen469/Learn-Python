@@ -1,0 +1,1764 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:01.850 align:start position:0%
+ 
+We <00:00:00.173><c>have </c><00:00:00.346><c>shown </c><00:00:00.519><c>many </c><00:00:00.692><c>good </c><00:00:00.865><c>methods </c><00:00:01.038><c>of </c><00:00:01.211><c>strings </c><00:00:01.384><c>in </c><00:00:01.557><c>Python,</c>
+
+00:00:01.850 --> 00:00:01.860 align:start position:0%
+We have shown many good methods of strings in Python,
+ 
+
+00:00:01.860 --> 00:00:03.590 align:start position:0%
+We have shown many good methods of strings in Python,
+but <00:00:02.670><c>in </c><00:00:03.480><c>today's</c>
+
+00:00:03.590 --> 00:00:03.600 align:start position:0%
+but in today's
+ 
+
+00:00:03.600 --> 00:00:05.269 align:start position:0%
+but in today's
+video, <00:00:03.753><c>I </c><00:00:03.906><c>am </c><00:00:04.059><c>going </c><00:00:04.212><c>to </c><00:00:04.365><c>tell </c><00:00:04.518><c>you </c><00:00:04.671><c>a </c><00:00:04.824><c>method </c><00:00:04.977><c>of</c>
+
+00:00:05.269 --> 00:00:05.279 align:start position:0%
+video, I am going to tell you a method of
+ 
+
+00:00:05.279 --> 00:00:06.950 align:start position:0%
+video, I am going to tell you a method of
+string <00:00:05.799><c>formatting </c><00:00:06.319><c>which </c><00:00:06.839><c>will</c>
+
+00:00:06.950 --> 00:00:06.960 align:start position:0%
+string formatting which will
+ 
+
+00:00:06.960 --> 00:00:08.930 align:start position:0%
+string formatting which will
+surprise <00:00:07.580><c>you </c><00:00:08.200><c>and </c><00:00:08.820><c>you</c>
+
+00:00:08.930 --> 00:00:08.940 align:start position:0%
+surprise you and you
+ 
+
+00:00:08.940 --> 00:00:10.790 align:start position:0%
+surprise you and you
+too <00:00:09.276><c>will </c><00:00:09.612><c>appreciate </c><00:00:09.948><c>this </c><00:00:10.284><c>Python </c><00:00:10.620><c>video.</c>
+
+00:00:10.790 --> 00:00:10.800 align:start position:0%
+too will appreciate this Python video.
+ 
+
+00:00:10.800 --> 00:00:12.650 align:start position:0%
+too will appreciate this Python video.
+Now, <00:00:10.999><c>what </c><00:00:11.198><c>is </c><00:00:11.397><c>the </c><00:00:11.596><c>method </c><00:00:11.795><c>of </c><00:00:11.994><c>string </c><00:00:12.193><c>formatting </c><00:00:12.392><c>in </c><00:00:12.591><c>Python,</c>
+
+00:00:12.650 --> 00:00:12.660 align:start position:0%
+Now, what is the method of string formatting in Python,
+ 
+
+00:00:12.660 --> 00:00:14.209 align:start position:0%
+Now, what is the method of string formatting in Python,
+which <00:00:13.160><c>helps </c><00:00:13.660><c>you </c><00:00:14.160><c>to</c>
+
+00:00:14.209 --> 00:00:14.219 align:start position:0%
+which helps you to
+ 
+
+00:00:14.219 --> 00:00:16.310 align:start position:0%
+which helps you to
+place <00:00:14.549><c>variables </c><00:00:14.879><c>in </c><00:00:15.209><c>strings </c><00:00:15.539><c>very </c><00:00:15.869><c>conveniently. </c><00:00:16.199><c>Let's</c>
+
+00:00:16.310 --> 00:00:17.870 align:start position:0%
+place variables in strings very conveniently. Let's
+ 
+
+00:00:17.870 --> 00:00:17.880 align:start position:0%
+ 
+ 
+
+00:00:17.880 --> 00:00:19.250 align:start position:0%
+ 
+see <00:00:18.165><c>on </c><00:00:18.450><c>the </c><00:00:18.735><c>computer </c><00:00:19.020><c>screen</c>
+
+00:00:19.250 --> 00:00:19.260 align:start position:0%
+see on the computer screen
+ 
+
+00:00:19.260 --> 00:00:21.529 align:start position:0%
+see on the computer screen
+how <00:00:19.695><c>strings </c><00:00:20.130><c>are </c><00:00:20.565><c>created </c><00:00:21.000><c>and</c>
+
+00:00:21.529 --> 00:00:21.539 align:start position:0%
+how strings are created and
+ 
+
+00:00:21.539 --> 00:00:23.390 align:start position:0%
+how strings are created and
+we <00:00:21.711><c>get </c><00:00:21.883><c>to </c><00:00:22.055><c>see </c><00:00:22.227><c>this </c><00:00:22.399><c>from </c><00:00:22.571><c>Python </c><00:00:22.743><c>3.6 </c><00:00:22.915><c>version.</c>
+
+00:00:23.390 --> 00:00:23.400 align:start position:0%
+we get to see this from Python 3.6 version.
+ 
+
+00:00:23.400 --> 00:00:25.250 align:start position:0%
+we get to see this from Python 3.6 version.
+Python <00:00:23.669><c>has </c><00:00:23.938><c>such </c><00:00:24.207><c>a </c><00:00:24.476><c>great </c><00:00:24.745><c>feature, </c><00:00:25.014><c>let's</c>
+
+00:00:25.250 --> 00:00:25.260 align:start position:0%
+Python has such a great feature, let's
+ 
+
+00:00:25.260 --> 00:00:28.120 align:start position:0%
+Python has such a great feature, let's
+see <00:00:25.590><c>it. </c><00:00:25.920><c>Let's </c><00:00:26.250><c>get </c><00:00:26.580><c>started.</c>
+
+00:00:28.120 --> 00:00:28.130 align:start position:0%
+see it. Let's get started.
+ 
+
+00:00:28.130 --> 00:00:35.709 align:start position:0%
+see it. Let's get started.
+[Music]
+
+00:00:35.709 --> 00:00:35.719 align:start position:0%
+[Music]
+ 
+
+00:00:35.719 --> 00:00:37.970 align:start position:0%
+[Music]
+Now <00:00:36.372><c>friends, </c><00:00:37.025><c>the </c><00:00:37.678><c>first</c>
+
+00:00:37.970 --> 00:00:37.980 align:start position:0%
+Now friends, the first
+ 
+
+00:00:37.980 --> 00:00:39.590 align:start position:0%
+Now friends, the first
+thing <00:00:38.119><c>I </c><00:00:38.258><c>would </c><00:00:38.397><c>like </c><00:00:38.536><c>to </c><00:00:38.675><c>tell </c><00:00:38.814><c>you </c><00:00:38.953><c>about </c><00:00:39.092><c>string </c><00:00:39.231><c>is</c>
+
+00:00:39.590 --> 00:00:39.600 align:start position:0%
+thing I would like to tell you about string is
+ 
+
+00:00:39.600 --> 00:00:41.750 align:start position:0%
+thing I would like to tell you about string is
+that <00:00:39.936><c>it </c><00:00:40.272><c>is </c><00:00:40.608><c>used </c><00:00:40.944><c>for </c><00:00:41.280><c>string</c>
+
+00:00:41.750 --> 00:00:41.760 align:start position:0%
+that it is used for string
+ 
+
+00:00:41.760 --> 00:00:43.670 align:start position:0%
+that it is used for string
+formatting. <00:00:42.280><c>Now, </c><00:00:42.800><c>string </c><00:00:43.320><c>actually</c>
+
+00:00:43.670 --> 00:00:43.680 align:start position:0%
+formatting. Now, string actually
+ 
+
+00:00:43.680 --> 00:00:45.049 align:start position:0%
+formatting. Now, string actually
+solved <00:00:44.100><c>a </c><00:00:44.520><c>problem </c><00:00:44.940><c>which</c>
+
+00:00:45.049 --> 00:00:45.059 align:start position:0%
+solved a problem which
+ 
+
+00:00:45.059 --> 00:00:46.850 align:start position:0%
+solved a problem which
+was <00:00:45.199><c>there </c><00:00:45.339><c>in </c><00:00:45.479><c>Python </c><00:00:45.619><c>programming, </c><00:00:45.759><c>which </c><00:00:45.899><c>Python</c>
+
+00:00:46.850 --> 00:00:46.860 align:start position:0%
+was there in Python programming, which Python
+ 
+
+00:00:46.860 --> 00:00:48.950 align:start position:0%
+was there in Python programming, which Python
+programmers <00:00:47.244><c>had </c><00:00:47.628><c>to </c><00:00:48.012><c>face </c><00:00:48.396><c>and </c><00:00:48.780><c>that</c>
+
+00:00:48.950 --> 00:00:48.960 align:start position:0%
+programmers had to face and that
+ 
+
+00:00:48.960 --> 00:00:50.330 align:start position:0%
+programmers had to face and that
+was <00:00:49.188><c>the </c><00:00:49.416><c>problem </c><00:00:49.644><c>while </c><00:00:49.872><c>formatting </c><00:00:50.100><c>strings.</c>
+
+00:00:50.330 --> 00:00:50.340 align:start position:0%
+was the problem while formatting strings.
+ 
+
+00:00:50.340 --> 00:00:51.650 align:start position:0%
+was the problem while formatting strings.
+Now, <00:00:50.670><c>I </c><00:00:51.000><c>will </c><00:00:51.330><c>tell </c><00:00:51.660><c>you</c>
+
+00:00:51.650 --> 00:00:51.660 align:start position:0%
+Now, I will tell you
+ 
+
+00:00:51.660 --> 00:00:53.750 align:start position:0%
+Now, I will tell you
+what <00:00:51.900><c>string </c><00:00:52.140><c>formatting </c><00:00:52.380><c>is. </c><00:00:52.620><c>Do </c><00:00:52.860><c>you </c><00:00:53.100><c>know?  </c><00:00:53.340><c>It's</c>
+
+00:00:53.750 --> 00:00:53.760 align:start position:0%
+what string formatting is. Do you know?  It's
+ 
+
+00:00:53.760 --> 00:00:55.310 align:start position:0%
+what string formatting is. Do you know?  It's
+written <00:00:54.060><c>here </c><00:00:54.360><c>as </c><00:00:54.660><c>letter </c><00:00:54.960><c>is</c>
+
+00:00:55.310 --> 00:00:55.320 align:start position:0%
+written here as letter is
+ 
+
+00:00:55.320 --> 00:00:56.450 align:start position:0%
+written here as letter is
+equal <00:00:55.440><c>to </c><00:00:55.560><c>you </c><00:00:55.680><c>and </c><00:00:55.800><c>I </c><00:00:55.920><c>created </c><00:00:56.040><c>a </c><00:00:56.160><c>string </c><00:00:56.280><c>here</c>
+
+00:00:56.450 --> 00:00:56.460 align:start position:0%
+equal to you and I created a string here
+ 
+
+00:00:56.460 --> 00:01:00.410 align:start position:0%
+equal to you and I created a string here
+and <00:00:56.914><c>I </c><00:00:57.368><c>wrote </c><00:00:57.822><c>my </c><00:00:58.276><c>name </c><00:00:58.730><c>as </c><00:00:59.184><c>this </c><00:00:59.638><c>and</c>
+
+00:01:00.410 --> 00:01:00.420 align:start position:0%
+and I wrote my name as this and
+ 
+
+00:01:00.420 --> 00:01:02.029 align:start position:0%
+and I wrote my name as this and
+after <00:01:00.680><c>that </c><00:01:00.940><c>I </c><00:01:01.200><c>put </c><00:01:01.460><c>brackets </c><00:01:01.720><c>like </c><00:01:01.980><c>this</c>
+
+00:01:02.029 --> 00:01:02.039 align:start position:0%
+after that I put brackets like this
+ 
+
+00:01:02.039 --> 00:01:04.789 align:start position:0%
+after that I put brackets like this
+okay <00:01:02.483><c>and </c><00:01:02.927><c>after </c><00:01:03.371><c>doing </c><00:01:03.815><c>this </c><00:01:04.259><c>I</c>
+
+00:01:04.789 --> 00:01:04.799 align:start position:0%
+okay and after doing this I
+ 
+
+00:01:04.799 --> 00:01:08.450 align:start position:0%
+okay and after doing this I
+wrote <00:01:05.105><c>something </c><00:01:05.411><c>like </c><00:01:05.717><c>this </c><00:01:06.023><c>and </c><00:01:06.329><c>I </c><00:01:06.635><c>am </c><00:01:06.941><c>very </c><00:01:07.247><c>or </c><00:01:07.553><c>and</c>
+
+00:01:08.450 --> 00:01:08.460 align:start position:0%
+wrote something like this and I am very or and
+ 
+
+00:01:08.460 --> 00:01:14.090 align:start position:0%
+wrote something like this and I am very or and
+I <00:01:09.330><c>am </c><00:01:10.200><c>from </c><00:01:11.070><c>and </c><00:01:11.940><c>after </c><00:01:12.810><c>that </c><00:01:13.680><c>I</c>
+
+00:01:14.090 --> 00:01:14.100 align:start position:0%
+I am from and after that I
+ 
+
+00:01:14.100 --> 00:01:16.310 align:start position:0%
+I am from and after that I
+wrote <00:01:14.370><c>something </c><00:01:14.640><c>like </c><00:01:14.910><c>this </c><00:01:15.180><c>now </c><00:01:15.450><c>what </c><00:01:15.720><c>happens </c><00:01:15.990><c>is </c><00:01:16.260><c>that</c>
+
+00:01:16.310 --> 00:01:16.320 align:start position:0%
+wrote something like this now what happens is that
+ 
+
+00:01:16.320 --> 00:01:20.710 align:start position:0%
+wrote something like this now what happens is that
+country <00:01:17.479><c>is</c>
+
+00:01:20.710 --> 00:01:20.720 align:start position:0%
+ 
+ 
+
+00:01:20.720 --> 00:01:23.929 align:start position:0%
+ 
+equal <00:01:20.918><c>to </c><00:01:21.116><c>you </c><00:01:21.314><c>I </c><00:01:21.512><c>make </c><00:01:21.710><c>it </c><00:01:21.908><c>India </c><00:01:22.106><c>and </c><00:01:22.304><c>along </c><00:01:22.502><c>with </c><00:01:22.700><c>that </c><00:01:22.898><c>I </c><00:01:23.096><c>make</c>
+
+00:01:23.929 --> 00:01:23.939 align:start position:0%
+equal to you I make it India and along with that I make
+ 
+
+00:01:23.939 --> 00:01:26.570 align:start position:0%
+equal to you I make it India and along with that I make
+name
+
+00:01:26.570 --> 00:01:26.580 align:start position:0%
+name
+ 
+
+00:01:26.580 --> 00:01:29.330 align:start position:0%
+name
+equal <00:01:26.844><c>to </c><00:01:27.108><c>you </c><00:01:27.372><c>Harry </c><00:01:27.636><c>so </c><00:01:27.900><c>I </c><00:01:28.164><c>can </c><00:01:28.428><c>do </c><00:01:28.692><c>something </c><00:01:28.956><c>like </c><00:01:29.220><c>this</c>
+
+00:01:29.330 --> 00:01:29.340 align:start position:0%
+equal to you Harry so I can do something like this
+ 
+
+00:01:29.340 --> 00:01:31.789 align:start position:0%
+equal to you Harry so I can do something like this
+I <00:01:29.850><c>can </c><00:01:30.360><c>do </c><00:01:30.870><c>letter </c><00:01:31.380><c>dot</c>
+
+00:01:31.789 --> 00:01:31.799 align:start position:0%
+I can do letter dot
+ 
+
+00:01:31.799 --> 00:01:34.730 align:start position:0%
+I can do letter dot
+format <00:01:32.136><c>and </c><00:01:32.473><c>format </c><00:01:32.810><c>is </c><00:01:33.147><c>a </c><00:01:33.484><c>method, </c><00:01:33.821><c>it </c><00:01:34.158><c>is </c><00:01:34.495><c>a</c>
+
+00:01:34.730 --> 00:01:34.740 align:start position:0%
+format and format is a method, it is a
+ 
+
+00:01:34.740 --> 00:01:36.530 align:start position:0%
+format and format is a method, it is a
+string <00:01:35.064><c>method </c><00:01:35.388><c>and </c><00:01:35.712><c>I </c><00:01:36.036><c>can </c><00:01:36.360><c>do</c>
+
+00:01:36.530 --> 00:01:36.540 align:start position:0%
+string method and I can do
+ 
+
+00:01:36.540 --> 00:01:40.850 align:start position:0%
+string method and I can do
+name <00:01:37.380><c>and </c><00:01:38.220><c>country </c><00:01:39.060><c>so </c><00:01:39.900><c>if </c><00:01:40.740><c>I</c>
+
+00:01:40.850 --> 00:01:40.860 align:start position:0%
+name and country so if I
+ 
+
+00:01:40.860 --> 00:01:42.530 align:start position:0%
+name and country so if I
+do <00:01:41.016><c>something </c><00:01:41.172><c>like </c><00:01:41.328><c>this </c><00:01:41.484><c>then </c><00:01:41.640><c>the </c><00:01:41.796><c>value </c><00:01:41.952><c>of </c><00:01:42.108><c>name </c><00:01:42.264><c>will </c><00:01:42.420><c>go</c>
+
+00:01:42.530 --> 00:01:42.540 align:start position:0%
+do something like this then the value of name will go
+ 
+
+00:01:42.540 --> 00:01:44.030 align:start position:0%
+do something like this then the value of name will go
+in <00:01:42.690><c>this </c><00:01:42.840><c>bracket </c><00:01:42.990><c>and </c><00:01:43.140><c>the </c><00:01:43.290><c>value </c><00:01:43.440><c>of </c><00:01:43.590><c>country </c><00:01:43.740><c>will</c>
+
+00:01:44.030 --> 00:01:44.040 align:start position:0%
+in this bracket and the value of country will
+ 
+
+00:01:44.040 --> 00:01:45.590 align:start position:0%
+in this bracket and the value of country will
+go <00:01:44.121><c>in </c><00:01:44.202><c>that </c><00:01:44.283><c>bracket </c><00:01:44.364><c>so </c><00:01:44.445><c>overall </c><00:01:44.526><c>what </c><00:01:44.607><c>will </c><00:01:44.688><c>happen </c><00:01:44.769><c>is </c><00:01:44.850><c>that </c><00:01:44.931><c>if</c>
+
+00:01:45.590 --> 00:01:45.600 align:start position:0%
+go in that bracket so overall what will happen is that if
+ 
+
+00:01:45.600 --> 00:01:47.690 align:start position:0%
+go in that bracket so overall what will happen is that if
+I <00:01:46.500><c>print </c><00:01:47.400><c>this</c>
+
+00:01:47.690 --> 00:01:47.700 align:start position:0%
+I print this
+ 
+
+00:01:47.700 --> 00:01:49.850 align:start position:0%
+I print this
+I <00:01:48.179><c>print </c><00:01:48.658><c>this </c><00:01:49.137><c>print </c><00:01:49.616><c>letter</c>
+
+00:01:49.850 --> 00:01:49.860 align:start position:0%
+I print this print letter
+ 
+
+00:01:49.860 --> 00:01:52.730 align:start position:0%
+I print this print letter
+dot <00:01:50.259><c>format </c><00:01:50.658><c>then </c><00:01:51.057><c>I </c><00:01:51.456><c>will </c><00:01:51.855><c>get </c><00:01:52.254><c>my</c>
+
+00:01:52.730 --> 00:01:52.740 align:start position:0%
+dot format then I will get my
+ 
+
+00:01:52.740 --> 00:01:54.950 align:start position:0%
+dot format then I will get my
+name <00:01:52.934><c>is </c><00:01:53.128><c>Harry </c><00:01:53.322><c>and </c><00:01:53.516><c>I </c><00:01:53.710><c>am </c><00:01:53.904><c>from </c><00:01:54.098><c>India </c><00:01:54.292><c>as</c>
+
+00:01:54.950 --> 00:01:54.960 align:start position:0%
+name is Harry and I am from India as
+ 
+
+00:01:54.960 --> 00:01:56.810 align:start position:0%
+name is Harry and I am from India as
+you <00:01:55.224><c>can </c><00:01:55.488><c>see </c><00:01:55.752><c>here </c><00:01:56.016><c>okay </c><00:01:56.280><c>so</c>
+
+00:01:56.810 --> 00:01:56.820 align:start position:0%
+you can see here okay so
+ 
+
+00:01:56.820 --> 00:01:59.149 align:start position:0%
+you can see here okay so
+what <00:01:56.972><c>is </c><00:01:57.124><c>it </c><00:01:57.276><c>doing, </c><00:01:57.428><c>the </c><00:01:57.580><c>format </c><00:01:57.732><c>method </c><00:01:57.884><c>has </c><00:01:58.036><c>put </c><00:01:58.188><c>the </c><00:01:58.340><c>name </c><00:01:58.492><c>here</c>
+
+00:01:59.149 --> 00:01:59.159 align:start position:0%
+what is it doing, the format method has put the name here
+ 
+
+00:01:59.159 --> 00:02:01.670 align:start position:0%
+what is it doing, the format method has put the name here
+and <00:01:59.729><c>put </c><00:02:00.299><c>the </c><00:02:00.869><c>country </c><00:02:01.439><c>here</c>
+
+00:02:01.670 --> 00:02:01.680 align:start position:0%
+and put the country here
+ 
+
+00:02:01.680 --> 00:02:04.490 align:start position:0%
+and put the country here
+okay <00:02:02.850><c>now  </c><00:02:04.020><c>Suppose</c>
+
+00:02:04.490 --> 00:02:04.500 align:start position:0%
+okay now  Suppose
+ 
+
+00:02:04.500 --> 00:02:07.130 align:start position:0%
+okay now  Suppose
+I <00:02:04.720><c>give </c><00:02:04.940><c>it </c><00:02:05.160><c>to </c><00:02:05.380><c>me </c><00:02:05.600><c>like </c><00:02:05.820><c>this,</c>
+
+00:02:07.130 --> 00:02:07.140 align:start position:0%
+I give it to me like this,
+ 
+
+00:02:07.140 --> 00:02:09.710 align:start position:0%
+I give it to me like this,
+country <00:02:07.491><c>name, </c><00:02:07.842><c>then </c><00:02:08.193><c>what </c><00:02:08.544><c>happens, </c><00:02:08.895><c>it </c><00:02:09.246><c>gets </c><00:02:09.597><c>reversed,</c>
+
+00:02:09.710 --> 00:02:09.720 align:start position:0%
+country name, then what happens, it gets reversed,
+ 
+
+00:02:09.720 --> 00:02:12.770 align:start position:0%
+country name, then what happens, it gets reversed,
+okay, <00:02:10.220><c>country </c><00:02:10.720><c>first, </c><00:02:11.220><c>name </c><00:02:11.720><c>later, </c><00:02:12.220><c>my </c><00:02:12.720><c>name,</c>
+
+00:02:12.770 --> 00:02:12.780 align:start position:0%
+okay, country first, name later, my name,
+ 
+
+00:02:12.780 --> 00:02:14.270 align:start position:0%
+okay, country first, name later, my name,
+this <00:02:12.940><c>is </c><00:02:13.100><c>India </c><00:02:13.260><c>and </c><00:02:13.420><c>I </c><00:02:13.580><c>am </c><00:02:13.740><c>from </c><00:02:13.900><c>Harry, </c><00:02:14.060><c>which </c><00:02:14.220><c>is</c>
+
+00:02:14.270 --> 00:02:14.280 align:start position:0%
+this is India and I am from Harry, which is
+ 
+
+00:02:14.280 --> 00:02:16.190 align:start position:0%
+this is India and I am from Harry, which is
+wrong, <00:02:15.180><c>okay, </c><00:02:16.080><c>so</c>
+
+00:02:16.190 --> 00:02:16.200 align:start position:0%
+wrong, okay, so
+ 
+
+00:02:16.200 --> 00:02:17.750 align:start position:0%
+wrong, okay, so
+what <00:02:16.310><c>can </c><00:02:16.420><c>I </c><00:02:16.530><c>do </c><00:02:16.640><c>to </c><00:02:16.750><c>fix </c><00:02:16.860><c>this, </c><00:02:16.970><c>I </c><00:02:17.080><c>can </c><00:02:17.190><c>put </c><00:02:17.300><c>a </c><00:02:17.410><c>number </c><00:02:17.520><c>here,</c>
+
+00:02:17.750 --> 00:02:17.760 align:start position:0%
+what can I do to fix this, I can put a number here,
+ 
+
+00:02:17.760 --> 00:02:19.850 align:start position:0%
+what can I do to fix this, I can put a number here,
+like <00:02:18.690><c>the </c><00:02:19.620><c>first</c>
+
+00:02:19.850 --> 00:02:19.860 align:start position:0%
+like the first
+ 
+
+00:02:19.860 --> 00:02:22.130 align:start position:0%
+like the first
+value <00:02:20.048><c>I </c><00:02:20.236><c>am </c><00:02:20.424><c>giving, </c><00:02:20.612><c>after </c><00:02:20.800><c>formatting, </c><00:02:20.988><c>I </c><00:02:21.176><c>will</c>
+
+00:02:22.130 --> 00:02:22.140 align:start position:0%
+value I am giving, after formatting, I will
+ 
+
+00:02:22.140 --> 00:02:24.890 align:start position:0%
+value I am giving, after formatting, I will
+write <00:02:22.580><c>zero </c><00:02:23.020><c>here, </c><00:02:23.460><c>then </c><00:02:23.900><c>the </c><00:02:24.340><c>country </c><00:02:24.780><c>will</c>
+
+00:02:24.890 --> 00:02:24.900 align:start position:0%
+write zero here, then the country will
+ 
+
+00:02:24.900 --> 00:02:27.229 align:start position:0%
+write zero here, then the country will
+come <00:02:25.086><c>here </c><00:02:25.272><c>and </c><00:02:25.458><c>the </c><00:02:25.644><c>name </c><00:02:25.830><c>will </c><00:02:26.016><c>come </c><00:02:26.202><c>here, </c><00:02:26.388><c>okay, </c><00:02:26.574><c>so </c><00:02:26.760><c>earlier</c>
+
+00:02:27.229 --> 00:02:27.239 align:start position:0%
+come here and the name will come here, okay, so earlier
+ 
+
+00:02:27.239 --> 00:02:29.210 align:start position:0%
+come here and the name will come here, okay, so earlier
+in <00:02:27.504><c>Python, </c><00:02:27.769><c>string </c><00:02:28.034><c>formatting </c><00:02:28.299><c>was </c><00:02:28.564><c>done </c><00:02:28.829><c>like </c><00:02:29.094><c>this,</c>
+
+00:02:29.210 --> 00:02:29.220 align:start position:0%
+in Python, string formatting was done like this,
+ 
+
+00:02:29.220 --> 00:02:31.070 align:start position:0%
+in Python, string formatting was done like this,
+look, <00:02:29.595><c>my </c><00:02:29.970><c>name </c><00:02:30.345><c>is </c><00:02:30.720><c>Harry</c>
+
+00:02:31.070 --> 00:02:31.080 align:start position:0%
+look, my name is Harry
+ 
+
+00:02:31.080 --> 00:02:33.350 align:start position:0%
+look, my name is Harry
+and <00:02:31.234><c>I </c><00:02:31.388><c>am </c><00:02:31.542><c>from </c><00:02:31.696><c>India, </c><00:02:31.850><c>now </c><00:02:32.004><c>there </c><00:02:32.158><c>is </c><00:02:32.312><c>no </c><00:02:32.466><c>problem </c><00:02:32.620><c>with </c><00:02:32.774><c>this </c><00:02:32.928><c>approach, </c><00:02:33.082><c>it </c><00:02:33.236><c>does</c>
+
+00:02:33.350 --> 00:02:33.360 align:start position:0%
+and I am from India, now there is no problem with this approach, it does
+ 
+
+00:02:33.360 --> 00:02:35.330 align:start position:0%
+and I am from India, now there is no problem with this approach, it does
+not <00:02:34.290><c>mean </c><00:02:35.220><c>that</c>
+
+00:02:35.330 --> 00:02:35.340 align:start position:0%
+not mean that
+ 
+
+00:02:35.340 --> 00:02:36.949 align:start position:0%
+not mean that
+you <00:02:35.460><c>cannot </c><00:02:35.580><c>do </c><00:02:35.700><c>this, </c><00:02:35.820><c>now </c><00:02:35.940><c>you </c><00:02:36.060><c>can </c><00:02:36.180><c>definitely </c><00:02:36.300><c>do </c><00:02:36.420><c>it</c>
+
+00:02:36.949 --> 00:02:36.959 align:start position:0%
+you cannot do this, now you can definitely do it
+ 
+
+00:02:36.959 --> 00:02:38.449 align:start position:0%
+you cannot do this, now you can definitely do it
+and <00:02:37.619><c>you </c><00:02:38.279><c>will</c>
+
+00:02:38.449 --> 00:02:38.459 align:start position:0%
+and you will
+ 
+
+00:02:38.459 --> 00:02:39.890 align:start position:0%
+and you will
+also <00:02:38.647><c>find </c><00:02:38.835><c>this </c><00:02:39.023><c>in </c><00:02:39.211><c>old </c><00:02:39.399><c>programs, </c><00:02:39.587><c>the </c><00:02:39.775><c>only</c>
+
+00:02:39.890 --> 00:02:39.900 align:start position:0%
+also find this in old programs, the only
+ 
+
+00:02:39.900 --> 00:02:42.410 align:start position:0%
+also find this in old programs, the only
+problem <00:02:40.980><c>is </c><00:02:42.060><c>convenience,</c>
+
+00:02:42.410 --> 00:02:42.420 align:start position:0%
+problem is convenience,
+ 
+
+00:02:42.420 --> 00:02:44.630 align:start position:0%
+problem is convenience,
+somewhere, <00:02:42.885><c>friend, </c><00:02:43.350><c>I </c><00:02:43.815><c>have </c><00:02:44.280><c>to</c>
+
+00:02:44.630 --> 00:02:44.640 align:start position:0%
+somewhere, friend, I have to
+ 
+
+00:02:44.640 --> 00:02:46.009 align:start position:0%
+somewhere, friend, I have to
+write <00:02:44.749><c>a </c><00:02:44.858><c>lot </c><00:02:44.967><c>of </c><00:02:45.076><c>code </c><00:02:45.185><c>and </c><00:02:45.294><c>even </c><00:02:45.403><c>after </c><00:02:45.512><c>that </c><00:02:45.621><c>I </c><00:02:45.730><c>have </c><00:02:45.839><c>to</c>
+
+00:02:46.009 --> 00:02:46.019 align:start position:0%
+write a lot of code and even after that I have to
+ 
+
+00:02:46.019 --> 00:02:48.170 align:start position:0%
+write a lot of code and even after that I have to
+understand, <00:02:46.310><c>okay, </c><00:02:46.601><c>if </c><00:02:46.892><c>this </c><00:02:47.183><c>is </c><00:02:47.474><c>zero, </c><00:02:47.765><c>then </c><00:02:48.056><c>the</c>
+
+00:02:48.170 --> 00:02:48.180 align:start position:0%
+understand, okay, if this is zero, then the
+ 
+
+00:02:48.180 --> 00:02:50.330 align:start position:0%
+understand, okay, if this is zero, then the
+country <00:02:48.384><c>has </c><00:02:48.588><c>to </c><00:02:48.792><c>be </c><00:02:48.996><c>kept </c><00:02:49.200><c>here, </c><00:02:49.404><c>okay, </c><00:02:49.608><c>this </c><00:02:49.812><c>is </c><00:02:50.016><c>the </c><00:02:50.220><c>name,</c>
+
+00:02:50.330 --> 00:02:50.340 align:start position:0%
+country has to be kept here, okay, this is the name,
+ 
+
+00:02:50.340 --> 00:02:52.850 align:start position:0%
+country has to be kept here, okay, this is the name,
+then <00:02:50.796><c>the </c><00:02:51.252><c>name </c><00:02:51.708><c>has </c><00:02:52.164><c>to </c><00:02:52.620><c>be</c>
+
+00:02:52.850 --> 00:02:52.860 align:start position:0%
+then the name has to be
+ 
+
+00:02:52.860 --> 00:02:55.729 align:start position:0%
+then the name has to be
+kept <00:02:52.996><c>here, </c><00:02:53.132><c>if </c><00:02:53.268><c>we </c><00:02:53.404><c>give </c><00:02:53.540><c>arguments </c><00:02:53.676><c>to </c><00:02:53.812><c>the </c><00:02:53.948><c>format </c><00:02:54.084><c>from </c><00:02:54.220><c>5000 </c><00:02:54.356><c>in </c><00:02:54.492><c>the </c><00:02:54.628><c>same </c><00:02:54.764><c>way  </c><00:02:54.900><c>So</c>
+
+00:02:55.729 --> 00:02:55.739 align:start position:0%
+kept here, if we give arguments to the format from 5000 in the same way  So
+ 
+
+00:02:55.739 --> 00:02:57.410 align:start position:0%
+kept here, if we give arguments to the format from 5000 in the same way  So
+you <00:02:56.084><c>will </c><00:02:56.429><c>keep </c><00:02:56.774><c>searching </c><00:02:57.119><c>for</c>
+
+00:02:57.410 --> 00:02:57.420 align:start position:0%
+you will keep searching for
+ 
+
+00:02:57.420 --> 00:02:59.270 align:start position:0%
+you will keep searching for
+where <00:02:57.825><c>which </c><00:02:58.230><c>variable </c><00:02:58.635><c>will </c><00:02:59.040><c>have</c>
+
+00:02:59.270 --> 00:02:59.280 align:start position:0%
+where which variable will have
+ 
+
+00:02:59.280 --> 00:03:01.490 align:start position:0%
+where which variable will have
+what <00:02:59.676><c>value, </c><00:03:00.072><c>so </c><00:03:00.468><c>there </c><00:03:00.864><c>is </c><00:03:01.260><c>a</c>
+
+00:03:01.490 --> 00:03:01.500 align:start position:0%
+what value, so there is a
+ 
+
+00:03:01.500 --> 00:03:04.369 align:start position:0%
+what value, so there is a
+simple <00:03:01.960><c>way </c><00:03:02.420><c>to </c><00:03:02.880><c>do </c><00:03:03.340><c>it </c><00:03:03.800><c>which </c><00:03:04.260><c>is</c>
+
+00:03:04.369 --> 00:03:04.379 align:start position:0%
+simple way to do it which is
+ 
+
+00:03:04.379 --> 00:03:07.070 align:start position:0%
+simple way to do it which is
+written <00:03:04.670><c>like </c><00:03:04.961><c>this, </c><00:03:05.252><c>in </c><00:03:05.543><c>Python </c><00:03:05.834><c>you </c><00:03:06.125><c>first </c><00:03:06.416><c>write</c>
+
+00:03:07.070 --> 00:03:07.080 align:start position:0%
+written like this, in Python you first write
+ 
+
+00:03:07.080 --> 00:03:09.229 align:start position:0%
+written like this, in Python you first write
+create <00:03:07.416><c>a </c><00:03:07.752><c>string, </c><00:03:08.088><c>Python </c><00:03:08.424><c>will </c><00:03:08.760><c>automatically</c>
+
+00:03:09.229 --> 00:03:09.239 align:start position:0%
+create a string, Python will automatically
+ 
+
+00:03:09.239 --> 00:03:12.470 align:start position:0%
+create a string, Python will automatically
+recognize <00:03:09.986><c>today </c><00:03:10.733><c>string, </c><00:03:11.480><c>okay</c>
+
+00:03:12.470 --> 00:03:12.480 align:start position:0%
+recognize today string, okay
+ 
+
+00:03:12.480 --> 00:03:14.809 align:start position:0%
+recognize today string, okay
+means <00:03:13.590><c>that </c><00:03:14.700><c>you</c>
+
+00:03:14.809 --> 00:03:14.819 align:start position:0%
+means that you
+ 
+
+00:03:14.819 --> 00:03:16.369 align:start position:0%
+means that you
+can <00:03:15.069><c>now </c><00:03:15.319><c>add </c><00:03:15.569><c>variables </c><00:03:15.819><c>inside </c><00:03:16.069><c>your </c><00:03:16.319><c>string,</c>
+
+00:03:16.369 --> 00:03:16.379 align:start position:0%
+can now add variables inside your string,
+ 
+
+00:03:16.379 --> 00:03:19.670 align:start position:0%
+can now add variables inside your string,
+so <00:03:16.991><c>I </c><00:03:17.603><c>wrote </c><00:03:18.215><c>my </c><00:03:18.827><c>name </c><00:03:19.439><c>here,</c>
+
+00:03:19.670 --> 00:03:19.680 align:start position:0%
+so I wrote my name here,
+ 
+
+00:03:19.680 --> 00:03:22.130 align:start position:0%
+so I wrote my name here,
+now <00:03:19.980><c>I </c><00:03:20.280><c>can </c><00:03:20.580><c>write </c><00:03:20.880><c>it </c><00:03:21.180><c>in </c><00:03:21.480><c>such </c><00:03:21.780><c>a </c><00:03:22.080><c>way</c>
+
+00:03:22.130 --> 00:03:22.140 align:start position:0%
+now I can write it in such a way
+ 
+
+00:03:22.140 --> 00:03:23.509 align:start position:0%
+now I can write it in such a way
+that <00:03:22.266><c>I </c><00:03:22.392><c>can </c><00:03:22.518><c>directly </c><00:03:22.644><c>add </c><00:03:22.770><c>a </c><00:03:22.896><c>variable </c><00:03:23.022><c>here, </c><00:03:23.148><c>I </c><00:03:23.274><c>can</c>
+
+00:03:23.509 --> 00:03:23.519 align:start position:0%
+that I can directly add a variable here, I can
+ 
+
+00:03:23.519 --> 00:03:25.130 align:start position:0%
+that I can directly add a variable here, I can
+add <00:03:24.299><c>the </c><00:03:25.079><c>name</c>
+
+00:03:25.130 --> 00:03:25.140 align:start position:0%
+add the name
+ 
+
+00:03:25.140 --> 00:03:27.589 align:start position:0%
+add the name
+variable <00:03:25.296><c>here </c><00:03:25.452><c>and </c><00:03:25.608><c>what </c><00:03:25.764><c>will </c><00:03:25.920><c>I </c><00:03:26.076><c>put </c><00:03:26.232><c>here, </c><00:03:26.388><c>I </c><00:03:26.544><c>will </c><00:03:26.700><c>put</c>
+
+00:03:27.589 --> 00:03:27.599 align:start position:0%
+variable here and what will I put here, I will put
+ 
+
+00:03:27.599 --> 00:03:29.390 align:start position:0%
+variable here and what will I put here, I will put
+country <00:03:28.059><c>here, </c><00:03:28.519><c>okay, </c><00:03:28.979><c>so</c>
+
+00:03:29.390 --> 00:03:29.400 align:start position:0%
+country here, okay, so
+ 
+
+00:03:29.400 --> 00:03:32.210 align:start position:0%
+country here, okay, so
+automatically <00:03:29.859><c>this </c><00:03:30.318><c>string </c><00:03:30.777><c>which </c><00:03:31.236><c>is </c><00:03:31.695><c>Python </c><00:03:32.154><c>will</c>
+
+00:03:32.210 --> 00:03:33.369 align:start position:0%
+automatically this string which is Python will
+ 
+
+00:03:33.369 --> 00:03:33.379 align:start position:0%
+ 
+ 
+
+00:03:33.379 --> 00:03:35.570 align:start position:0%
+ 
+recognize <00:03:33.695><c>as </c><00:03:34.011><c>a </c><00:03:34.327><c>string, </c><00:03:34.643><c>first </c><00:03:34.959><c>of </c><00:03:35.275><c>all,</c>
+
+00:03:35.570 --> 00:03:35.580 align:start position:0%
+recognize as a string, first of all,
+ 
+
+00:03:35.580 --> 00:03:37.790 align:start position:0%
+recognize as a string, first of all,
+after <00:03:35.772><c>that </c><00:03:35.964><c>Python </c><00:03:36.156><c>will </c><00:03:36.348><c>come, </c><00:03:36.540><c>okay </c><00:03:36.732><c>because </c><00:03:36.924><c>you </c><00:03:37.116><c>have </c><00:03:37.308><c>created </c><00:03:37.500><c>the</c>
+
+00:03:37.790 --> 00:03:37.800 align:start position:0%
+after that Python will come, okay because you have created the
+ 
+
+00:03:37.800 --> 00:03:40.009 align:start position:0%
+after that Python will come, okay because you have created the
+string <00:03:38.419><c>and </c><00:03:39.038><c>you </c><00:03:39.657><c>have</c>
+
+00:03:40.009 --> 00:03:40.019 align:start position:0%
+string and you have
+ 
+
+00:03:40.019 --> 00:03:42.470 align:start position:0%
+string and you have
+written <00:03:40.232><c>the </c><00:03:40.445><c>name </c><00:03:40.658><c>inside </c><00:03:40.871><c>the </c><00:03:41.084><c>packet, </c><00:03:41.297><c>so </c><00:03:41.510><c>let </c><00:03:41.723><c>me </c><00:03:41.936><c>populate</c>
+
+00:03:42.470 --> 00:03:42.480 align:start position:0%
+written the name inside the packet, so let me populate
+ 
+
+00:03:42.480 --> 00:03:44.930 align:start position:0%
+written the name inside the packet, so let me populate
+the <00:03:42.733><c>value </c><00:03:42.986><c>of </c><00:03:43.239><c>name, </c><00:03:43.492><c>whatever </c><00:03:43.745><c>is </c><00:03:43.998><c>the </c><00:03:44.251><c>value </c><00:03:44.504><c>of </c><00:03:44.757><c>name,</c>
+
+00:03:44.930 --> 00:03:44.940 align:start position:0%
+the value of name, whatever is the value of name,
+ 
+
+00:03:44.940 --> 00:03:46.490 align:start position:0%
+the value of name, whatever is the value of name,
+which <00:03:45.204><c>is </c><00:03:45.468><c>Harry </c><00:03:45.732><c>in </c><00:03:45.996><c>this </c><00:03:46.260><c>case,</c>
+
+00:03:46.490 --> 00:03:46.500 align:start position:0%
+which is Harry in this case,
+ 
+
+00:03:46.500 --> 00:03:49.430 align:start position:0%
+which is Harry in this case,
+add <00:03:46.911><c>it </c><00:03:47.322><c>here, </c><00:03:47.733><c>okay, </c><00:03:48.144><c>done </c><00:03:48.555><c>and </c><00:03:48.966><c>I </c><00:03:49.377><c>am</c>
+
+00:03:49.430 --> 00:03:49.440 align:start position:0%
+add it here, okay, done and I am
+ 
+
+00:03:49.440 --> 00:03:51.589 align:start position:0%
+add it here, okay, done and I am
+from <00:03:49.638><c>country, </c><00:03:49.836><c>let </c><00:03:50.034><c>me </c><00:03:50.232><c>populate </c><00:03:50.430><c>the </c><00:03:50.628><c>value </c><00:03:50.826><c>of </c><00:03:51.024><c>country </c><00:03:51.222><c>as </c><00:03:51.420><c>well,</c>
+
+00:03:51.589 --> 00:03:51.599 align:start position:0%
+from country, let me populate the value of country as well,
+ 
+
+00:03:51.599 --> 00:03:53.990 align:start position:0%
+from country, let me populate the value of country as well,
+okay  <00:03:52.031><c>So </c><00:03:52.463><c>India </c><00:03:52.895><c>will </c><00:03:53.327><c>go </c><00:03:53.759><c>here,</c>
+
+00:03:53.990 --> 00:03:54.000 align:start position:0%
+okay  So India will go here,
+ 
+
+00:03:54.000 --> 00:03:55.030 align:start position:0%
+okay  So India will go here,
+
+
+00:03:55.030 --> 00:03:55.040 align:start position:0%
+ 
+ 
+
+00:03:55.040 --> 00:03:58.490 align:start position:0%
+ 
+okay, <00:03:55.606><c>it's </c><00:03:56.172><c>that </c><00:03:56.738><c>simple. </c><00:03:57.304><c>String. </c><00:03:57.870><c>Now, </c><00:03:58.436><c>here</c>
+
+00:03:58.490 --> 00:03:58.500 align:start position:0%
+okay, it's that simple. String. Now, here
+ 
+
+00:03:58.500 --> 00:03:59.930 align:start position:0%
+okay, it's that simple. String. Now, here
+I <00:03:58.719><c>told </c><00:03:58.938><c>you </c><00:03:59.157><c>earlier </c><00:03:59.376><c>about </c><00:03:59.595><c>string </c><00:03:59.814><c>formatting,</c>
+
+00:03:59.930 --> 00:03:59.940 align:start position:0%
+I told you earlier about string formatting,
+ 
+
+00:03:59.940 --> 00:04:01.369 align:start position:0%
+I told you earlier about string formatting,
+brother, <00:04:01.260><c>you</c>
+
+00:04:01.369 --> 00:04:01.379 align:start position:0%
+brother, you
+ 
+
+00:04:01.379 --> 00:04:03.589 align:start position:0%
+brother, you
+can <00:04:01.570><c>do </c><00:04:01.761><c>it </c><00:04:01.952><c>this </c><00:04:02.143><c>way </c><00:04:02.334><c>by </c><00:04:02.525><c>using </c><00:04:02.716><c>.2f. </c><00:04:02.907><c>Do </c><00:04:03.098><c>you </c><00:04:03.289><c>know </c><00:04:03.480><c>what</c>
+
+00:04:03.589 --> 00:04:03.599 align:start position:0%
+can do it this way by using .2f. Do you know what
+ 
+
+00:04:03.599 --> 00:04:05.770 align:start position:0%
+can do it this way by using .2f. Do you know what
+happens <00:04:03.869><c>if </c><00:04:04.139><c>I </c><00:04:04.409><c>give </c><00:04:04.679><c>price </c><00:04:04.949><c>here </c><00:04:05.219><c>as</c>
+
+00:04:05.770 --> 00:04:05.780 align:start position:0%
+happens if I give price here as
+ 
+
+00:04:05.780 --> 00:04:09.589 align:start position:0%
+happens if I give price here as
+kolen.2f, <00:04:06.197><c>then </c><00:04:06.614><c>what </c><00:04:07.031><c>will </c><00:04:07.448><c>happen </c><00:04:07.865><c>is </c><00:04:08.282><c>that </c><00:04:08.699><c>the</c>
+
+00:04:09.589 --> 00:04:09.599 align:start position:0%
+kolen.2f, then what will happen is that the
+ 
+
+00:04:09.599 --> 00:04:11.149 align:start position:0%
+kolen.2f, then what will happen is that the
+value <00:04:09.829><c>of </c><00:04:10.059><c>price, </c><00:04:10.289><c>for </c><00:04:10.519><c>example, </c><00:04:10.749><c>let </c><00:04:10.979><c>me</c>
+
+00:04:11.149 --> 00:04:11.159 align:start position:0%
+value of price, for example, let me
+ 
+
+00:04:11.159 --> 00:04:12.770 align:start position:0%
+value of price, for example, let me
+print <00:04:11.373><c>it </c><00:04:11.587><c>and </c><00:04:11.801><c>show </c><00:04:12.015><c>you, </c><00:04:12.229><c>and </c><00:04:12.443><c>if </c><00:04:12.657><c>I</c>
+
+00:04:12.770 --> 00:04:14.830 align:start position:0%
+print it and show you, and if I
+ 
+
+00:04:14.830 --> 00:04:14.840 align:start position:0%
+ 
+ 
+
+00:04:14.840 --> 00:04:17.449 align:start position:0%
+ 
+write <00:04:15.130><c>49.09999, </c><00:04:15.420><c>then </c><00:04:15.710><c>it </c><00:04:16.000><c>will </c><00:04:16.290><c>take </c><00:04:16.580><c>only </c><00:04:16.870><c>two </c><00:04:17.160><c>decimal</c>
+
+00:04:17.449 --> 00:04:17.459 align:start position:0%
+write 49.09999, then it will take only two decimal
+ 
+
+00:04:17.459 --> 00:04:19.849 align:start position:0%
+write 49.09999, then it will take only two decimal
+places, <00:04:18.014><c>okay, </c><00:04:18.569><c>so </c><00:04:19.124><c>here </c><00:04:19.679><c>you</c>
+
+00:04:19.849 --> 00:04:19.859 align:start position:0%
+places, okay, so here you
+ 
+
+00:04:19.859 --> 00:04:21.650 align:start position:0%
+places, okay, so here you
+see, <00:04:20.139><c>only </c><00:04:20.419><c>two </c><00:04:20.699><c>decimal </c><00:04:20.979><c>places, </c><00:04:21.259><c>which </c><00:04:21.539><c>is</c>
+
+00:04:21.650 --> 00:04:21.660 align:start position:0%
+see, only two decimal places, which is
+ 
+
+00:04:21.660 --> 00:04:24.050 align:start position:0%
+see, only two decimal places, which is
+49.10, <00:04:21.926><c>so </c><00:04:22.192><c>this </c><00:04:22.458><c>kind </c><00:04:22.724><c>of </c><00:04:22.990><c>reduction </c><00:04:23.256><c>can </c><00:04:23.522><c>also </c><00:04:23.788><c>be </c><00:04:24.054><c>done,</c>
+
+00:04:24.050 --> 00:04:24.060 align:start position:0%
+49.10, so this kind of reduction can also be done,
+ 
+
+00:04:24.060 --> 00:04:25.790 align:start position:0%
+49.10, so this kind of reduction can also be done,
+if <00:04:24.195><c>you </c><00:04:24.330><c>want </c><00:04:24.465><c>only </c><00:04:24.600><c>two </c><00:04:24.735><c>decimal </c><00:04:24.870><c>places </c><00:04:25.005><c>for </c><00:04:25.140><c>a </c><00:04:25.275><c>floating </c><00:04:25.410><c>value, </c><00:04:25.545><c>then </c><00:04:25.680><c>you</c>
+
+00:04:25.790 --> 00:04:25.800 align:start position:0%
+if you want only two decimal places for a floating value, then you
+ 
+
+00:04:25.800 --> 00:04:28.189 align:start position:0%
+if you want only two decimal places for a floating value, then you
+can <00:04:26.500><c>take </c><00:04:27.200><c>it, </c><00:04:27.900><c>okay,</c>
+
+00:04:28.189 --> 00:04:28.199 align:start position:0%
+can take it, okay,
+ 
+
+00:04:28.199 --> 00:04:30.830 align:start position:0%
+can take it, okay,
+price <00:04:28.422><c>point </c><00:04:28.645><c>to </c><00:04:28.868><c>f, </c><00:04:29.091><c>I </c><00:04:29.314><c>have </c><00:04:29.537><c>done </c><00:04:29.760><c>it </c><00:04:29.983><c>here, </c><00:04:30.206><c>so </c><00:04:30.429><c>in </c><00:04:30.652><c>this</c>
+
+00:04:30.830 --> 00:04:30.840 align:start position:0%
+price point to f, I have done it here, so in this
+ 
+
+00:04:30.840 --> 00:04:33.890 align:start position:0%
+price point to f, I have done it here, so in this
+way <00:04:31.330><c>you </c><00:04:31.820><c>can </c><00:04:32.310><c>do </c><00:04:32.800><c>it, </c><00:04:33.290><c>it </c><00:04:33.780><c>is</c>
+
+00:04:33.890 --> 00:04:33.900 align:start position:0%
+way you can do it, it is
+ 
+
+00:04:33.900 --> 00:04:36.230 align:start position:0%
+way you can do it, it is
+convenient <00:04:34.332><c>for </c><00:04:34.764><c>the </c><00:04:35.196><c>app </c><00:04:35.628><c>drink. </c><00:04:36.060><c>Now,</c>
+
+00:04:36.230 --> 00:04:36.240 align:start position:0%
+convenient for the app drink. Now,
+ 
+
+00:04:36.240 --> 00:04:37.730 align:start position:0%
+convenient for the app drink. Now,
+if <00:04:36.310><c>I </c><00:04:36.380><c>had </c><00:04:36.450><c>to </c><00:04:36.520><c>write </c><00:04:36.590><c>the </c><00:04:36.660><c>same </c><00:04:36.730><c>thing </c><00:04:36.800><c>in </c><00:04:36.870><c>extension, </c><00:04:36.940><c>then </c><00:04:37.010><c>what </c><00:04:37.080><c>I </c><00:04:37.150><c>would </c><00:04:37.220><c>do </c><00:04:37.290><c>is </c><00:04:37.360><c>simply </c><00:04:37.430><c>convert</c>
+
+00:04:37.730 --> 00:04:37.740 align:start position:0%
+if I had to write the same thing in extension, then what I would do is simply convert
+ 
+
+00:04:37.740 --> 00:04:39.890 align:start position:0%
+if I had to write the same thing in extension, then what I would do is simply convert
+it <00:04:38.400><c>into </c><00:04:39.060><c>a </c><00:04:39.720><c>string</c>
+
+00:04:39.890 --> 00:04:39.900 align:start position:0%
+it into a string
+ 
+
+00:04:39.900 --> 00:04:42.050 align:start position:0%
+it into a string
+and <00:04:40.230><c>then </c><00:04:40.560><c>what </c><00:04:40.890><c>I </c><00:04:41.220><c>would </c><00:04:41.550><c>do </c><00:04:41.880><c>is</c>
+
+00:04:42.050 --> 00:04:42.060 align:start position:0%
+and then what I would do is
+ 
+
+00:04:42.060 --> 00:04:44.150 align:start position:0%
+and then what I would do is
+test <00:04:42.232><c>this </c><00:04:42.404><c>equal, </c><00:04:42.576><c>so </c><00:04:42.748><c>I </c><00:04:42.920><c>have </c><00:04:43.092><c>written </c><00:04:43.264><c>this </c><00:04:43.436><c>and</c>
+
+00:04:44.150 --> 00:04:44.160 align:start position:0%
+test this equal, so I have written this and
+ 
+
+00:04:44.160 --> 00:04:46.730 align:start position:0%
+test this equal, so I have written this and
+this <00:04:44.406><c>is </c><00:04:44.652><c>what </c><00:04:44.898><c>is </c><00:04:45.144><c>happening </c><00:04:45.390><c>with </c><00:04:45.636><c>the </c><00:04:45.882><c>variable </c><00:04:46.128><c>price, </c><00:04:46.374><c>so </c><00:04:46.620><c>I</c>
+
+00:04:46.730 --> 00:04:46.740 align:start position:0%
+this is what is happening with the variable price, so I
+ 
+
+00:04:46.740 --> 00:04:48.890 align:start position:0%
+this is what is happening with the variable price, so I
+reduced <00:04:46.914><c>it.  </c><00:04:47.088><c>I </c><00:04:47.262><c>will </c><00:04:47.436><c>define </c><00:04:47.610><c>the </c><00:04:47.784><c>value </c><00:04:47.958><c>of </c><00:04:48.132><c>price </c><00:04:48.306><c>here, </c><00:04:48.480><c>I </c><00:04:48.654><c>will</c>
+
+00:04:48.890 --> 00:04:51.350 align:start position:0%
+reduced it.  I will define the value of price here, I will
+ 
+
+00:04:51.350 --> 00:04:51.360 align:start position:0%
+ 
+ 
+
+00:04:51.360 --> 00:04:53.330 align:start position:0%
+ 
+comment <00:04:51.523><c>it </c><00:04:51.686><c>out </c><00:04:51.849><c>by </c><00:04:52.012><c>pressing </c><00:04:52.175><c>control </c><00:04:52.338><c>x </c><00:04:52.501><c>and </c><00:04:52.664><c>now </c><00:04:52.827><c>if </c><00:04:52.990><c>I </c><00:04:53.153><c>run</c>
+
+00:04:53.330 --> 00:04:53.340 align:start position:0%
+comment it out by pressing control x and now if I run
+ 
+
+00:04:53.340 --> 00:04:55.790 align:start position:0%
+comment it out by pressing control x and now if I run
+this <00:04:53.688><c>then </c><00:04:54.036><c>you </c><00:04:54.384><c>guys </c><00:04:54.732><c>see </c><00:04:55.080><c>here</c>
+
+00:04:55.790 --> 00:04:59.469 align:start position:0%
+this then you guys see here
+ 
+
+00:04:59.469 --> 00:04:59.479 align:start position:0%
+ 
+ 
+
+00:04:59.479 --> 00:05:03.189 align:start position:0%
+ 
+what <00:04:59.681><c>happened </c><00:04:59.883><c>to </c><00:05:00.085><c>FOR </c><00:05:00.287><c>ONLY </c><00:05:00.489><c>49, </c><00:05:00.691><c>I </c><00:05:00.893><c>did </c><00:05:01.095><c>not </c><00:05:01.297><c>print </c><00:05:01.499><c>it,</c>
+
+00:05:03.189 --> 00:05:03.199 align:start position:0%
+what happened to FOR ONLY 49, I did not print it,
+ 
+
+00:05:03.199 --> 00:05:06.350 align:start position:0%
+what happened to FOR ONLY 49, I did not print it,
+friend <00:05:03.569><c>text </c><00:05:03.939><c>it, </c><00:05:04.309><c>so </c><00:05:04.679><c>as</c>
+
+00:05:06.350 --> 00:05:06.360 align:start position:0%
+friend text it, so as
+ 
+
+00:05:06.360 --> 00:05:08.870 align:start position:0%
+friend text it, so as
+you <00:05:06.780><c>see </c><00:05:07.200><c>here </c><00:05:07.620><c>I </c><00:05:08.040><c>do </c><00:05:08.460><c>FOR</c>
+
+00:05:08.870 --> 00:05:08.880 align:start position:0%
+you see here I do FOR
+ 
+
+00:05:08.880 --> 00:05:10.930 align:start position:0%
+you see here I do FOR
+ONLY <00:05:09.000><c>49.10</c>
+
+00:05:10.930 --> 00:05:10.940 align:start position:0%
+ONLY 49.10
+ 
+
+00:05:10.940 --> 00:05:14.650 align:start position:0%
+ONLY 49.10
+format, <00:05:13.380><c>if</c>
+
+00:05:14.650 --> 00:05:14.660 align:start position:0%
+format, if
+ 
+
+00:05:14.660 --> 00:05:17.390 align:start position:0%
+format, if
+I <00:05:14.826><c>want </c><00:05:14.992><c>the </c><00:05:15.158><c>points </c><00:05:15.324><c>of </c><00:05:15.490><c>including </c><00:05:15.656><c>then </c><00:05:15.822><c>I </c><00:05:15.988><c>can </c><00:05:16.154><c>write </c><00:05:16.320><c>it </c><00:05:16.486><c>by </c><00:05:16.652><c>putting </c><00:05:16.818><c>column </c><00:05:16.984><c>and </c><00:05:17.150><c>giving</c>
+
+00:05:17.390 --> 00:05:17.400 align:start position:0%
+I want the points of including then I can write it by putting column and giving
+ 
+
+00:05:17.400 --> 00:05:18.610 align:start position:0%
+I want the points of including then I can write it by putting column and giving
+space,
+
+00:05:18.610 --> 00:05:18.620 align:start position:0%
+space,
+ 
+
+00:05:18.620 --> 00:05:21.290 align:start position:0%
+space,
+I <00:05:19.260><c>can </c><00:05:19.900><c>do </c><00:05:20.540><c>this </c><00:05:21.180><c>even</c>
+
+00:05:21.290 --> 00:05:21.300 align:start position:0%
+I can do this even
+ 
+
+00:05:21.300 --> 00:05:23.330 align:start position:0%
+I can do this even
+with <00:05:22.260><c>extering, </c><00:05:23.220><c>so</c>
+
+00:05:23.330 --> 00:05:23.340 align:start position:0%
+with extering, so
+ 
+
+00:05:23.340 --> 00:05:24.890 align:start position:0%
+with extering, so
+I <00:05:23.460><c>can </c><00:05:23.580><c>do </c><00:05:23.700><c>the </c><00:05:23.820><c>same </c><00:05:23.940><c>thing </c><00:05:24.060><c>in </c><00:05:24.180><c>string </c><00:05:24.300><c>like </c><00:05:24.420><c>this, </c><00:05:24.540><c>friend </c><00:05:24.660><c>I </c><00:05:24.780><c>put</c>
+
+00:05:24.890 --> 00:05:24.900 align:start position:0%
+I can do the same thing in string like this, friend I put
+ 
+
+00:05:24.900 --> 00:05:27.469 align:start position:0%
+I can do the same thing in string like this, friend I put
+f, <00:05:25.310><c>I </c><00:05:25.720><c>put </c><00:05:26.130><c>double </c><00:05:26.540><c>quotes </c><00:05:26.950><c>inside </c><00:05:27.360><c>it,</c>
+
+00:05:27.469 --> 00:05:27.479 align:start position:0%
+f, I put double quotes inside it,
+ 
+
+00:05:27.479 --> 00:05:28.850 align:start position:0%
+f, I put double quotes inside it,
+I <00:05:27.764><c>wrote </c><00:05:28.049><c>my </c><00:05:28.334><c>string </c><00:05:28.619><c>and</c>
+
+00:05:28.850 --> 00:05:28.860 align:start position:0%
+I wrote my string and
+ 
+
+00:05:28.860 --> 00:05:30.650 align:start position:0%
+I wrote my string and
+inside <00:05:29.069><c>curly </c><00:05:29.278><c>basis </c><00:05:29.487><c>I </c><00:05:29.696><c>put </c><00:05:29.905><c>my </c><00:05:30.114><c>variables, </c><00:05:30.323><c>I </c><00:05:30.532><c>hope</c>
+
+00:05:30.650 --> 00:05:30.660 align:start position:0%
+inside curly basis I put my variables, I hope
+ 
+
+00:05:30.660 --> 00:05:32.570 align:start position:0%
+inside curly basis I put my variables, I hope
+you <00:05:31.260><c>guys </c><00:05:31.860><c>understood </c><00:05:32.460><c>something,</c>
+
+00:05:32.570 --> 00:05:32.580 align:start position:0%
+you guys understood something,
+ 
+
+00:05:32.580 --> 00:05:34.850 align:start position:0%
+you guys understood something,
+now <00:05:32.930><c>this </c><00:05:33.280><c>has </c><00:05:33.630><c>been </c><00:05:33.980><c>newly </c><00:05:34.330><c>introduced </c><00:05:34.680><c>in</c>
+
+00:05:34.850 --> 00:05:34.860 align:start position:0%
+now this has been newly introduced in
+ 
+
+00:05:34.860 --> 00:05:37.430 align:start position:0%
+now this has been newly introduced in
+Python <00:05:35.185><c>3.6 </c><00:05:35.510><c>onwards, </c><00:05:35.835><c>you </c><00:05:36.160><c>should </c><00:05:36.485><c>know </c><00:05:36.810><c>this </c><00:05:37.135><c>also</c>
+
+00:05:37.430 --> 00:05:37.440 align:start position:0%
+Python 3.6 onwards, you should know this also
+ 
+
+00:05:37.440 --> 00:05:39.529 align:start position:0%
+Python 3.6 onwards, you should know this also
+and <00:05:38.280><c>you </c><00:05:39.120><c>guys</c>
+
+00:05:39.529 --> 00:05:39.539 align:start position:0%
+and you guys
+ 
+
+00:05:39.539 --> 00:05:42.409 align:start position:0%
+and you guys
+can <00:05:39.839><c>directly </c><00:05:40.139><c>censor </c><00:05:40.439><c>the </c><00:05:40.739><c>variable </c><00:05:41.039><c>here, </c><00:05:41.339><c>you </c><00:05:41.639><c>can </c><00:05:41.939><c>read </c><00:05:42.239><c>it</c>
+
+00:05:42.409 --> 00:05:42.419 align:start position:0%
+can directly censor the variable here, you can read it
+ 
+
+00:05:42.419 --> 00:05:44.029 align:start position:0%
+can directly censor the variable here, you can read it
+once, <00:05:42.719><c>I </c><00:05:43.019><c>have </c><00:05:43.319><c>written </c><00:05:43.619><c>this </c><00:05:43.919><c>if</c>
+
+00:05:44.029 --> 00:05:44.039 align:start position:0%
+once, I have written this if
+ 
+
+00:05:44.039 --> 00:05:46.010 align:start position:0%
+once, I have written this if
+you <00:05:44.296><c>have </c><00:05:44.553><c>only </c><00:05:44.810><c>one </c><00:05:45.067><c>variable, </c><00:05:45.324><c>like </c><00:05:45.581><c>in </c><00:05:45.838><c>this</c>
+
+00:05:46.010 --> 00:05:46.020 align:start position:0%
+you have only one variable, like in this
+ 
+
+00:05:46.020 --> 00:05:47.870 align:start position:0%
+you have only one variable, like in this
+you <00:05:46.222><c>see </c><00:05:46.424><c>if </c><00:05:46.626><c>you </c><00:05:46.828><c>want </c><00:05:47.030><c>to </c><00:05:47.232><c>create </c><00:05:47.434><c>a </c><00:05:47.636><c>string</c>
+
+00:05:47.870 --> 00:05:47.880 align:start position:0%
+you see if you want to create a string
+ 
+
+00:05:47.880 --> 00:05:50.990 align:start position:0%
+you see if you want to create a string
+with <00:05:48.206><c>value </c><00:05:48.532><c>16 </c><00:05:48.858><c>side </c><00:05:49.184><c>of  </c><00:05:49.510><c>You </c><00:05:49.836><c>can </c><00:05:50.162><c>create </c><00:05:50.488><c>it </c><00:05:50.814><c>now.</c>
+
+00:05:50.990 --> 00:05:51.000 align:start position:0%
+with value 16 side of  You can create it now.
+ 
+
+00:05:51.000 --> 00:05:53.330 align:start position:0%
+with value 16 side of  You can create it now.
+Okay, <00:05:53.160><c>you</c>
+
+00:05:53.330 --> 00:05:53.340 align:start position:0%
+Okay, you
+ 
+
+00:05:53.340 --> 00:05:56.529 align:start position:0%
+Okay, you
+can <00:05:53.531><c>simply </c><00:05:53.722><c>do </c><00:05:53.913><c>this </c><00:05:54.104><c>and </c><00:05:54.295><c>you </c><00:05:54.486><c>will </c><00:05:54.677><c>get </c><00:05:54.868><c>it </c><00:05:55.059><c>as </c><00:05:55.250><c>a</c>
+
+00:05:56.529 --> 00:05:56.539 align:start position:0%
+can simply do this and you will get it as a
+ 
+
+00:05:56.539 --> 00:06:01.070 align:start position:0%
+can simply do this and you will get it as a
+string. <00:05:57.912><c>And </c><00:05:59.285><c>I </c><00:06:00.658><c>hope</c>
+
+00:06:01.070 --> 00:06:01.080 align:start position:0%
+string. And I hope
+ 
+
+00:06:01.080 --> 00:06:02.330 align:start position:0%
+string. And I hope
+this works.
+
+00:06:02.330 --> 00:06:02.340 align:start position:0%
+this works.
+ 
+
+00:06:02.340 --> 00:06:10.510 align:start position:0%
+this works.
+You <00:06:02.560><c>are </c><00:06:02.780><c>missing </c><00:06:03.000><c>a </c><00:06:03.220><c>bracket. </c><00:06:03.440><c>So </c><00:06:03.660><c>what </c><00:06:03.880><c>will </c><00:06:04.100><c>you </c><00:06:04.320><c>get,</c>
+
+00:06:10.510 --> 00:06:10.520 align:start position:0%
+ 
+ 
+
+00:06:10.520 --> 00:06:13.850 align:start position:0%
+ 
+60 <00:06:11.613><c>will </c><00:06:12.706><c>be </c><00:06:13.799><c>here.</c>
+
+00:06:13.850 --> 00:06:13.860 align:start position:0%
+60 will be here.
+ 
+
+00:06:13.860 --> 00:06:16.070 align:start position:0%
+60 will be here.
+Okay, <00:06:14.200><c>you </c><00:06:14.540><c>can </c><00:06:14.880><c>see. </c><00:06:15.220><c>And </c><00:06:15.560><c>if </c><00:06:15.900><c>I</c>
+
+00:06:16.070 --> 00:06:16.080 align:start position:0%
+Okay, you can see. And if I
+ 
+
+00:06:16.080 --> 00:06:18.230 align:start position:0%
+Okay, you can see. And if I
+print <00:06:16.285><c>its </c><00:06:16.490><c>type, </c><00:06:16.695><c>it </c><00:06:16.900><c>will </c><00:06:17.105><c>definitely </c><00:06:17.310><c>be </c><00:06:17.515><c>a</c>
+
+00:06:18.230 --> 00:06:18.240 align:start position:0%
+print its type, it will definitely be a
+ 
+
+00:06:18.240 --> 00:06:21.050 align:start position:0%
+print its type, it will definitely be a
+string <00:06:18.516><c>because </c><00:06:18.792><c>the </c><00:06:19.068><c>app </c><00:06:19.344><c>string, </c><00:06:19.620><c>you </c><00:06:19.896><c>know, </c><00:06:20.172><c>will </c><00:06:20.448><c>be </c><00:06:20.724><c>a </c><00:06:21.000><c>string</c>
+
+00:06:21.050 --> 00:06:21.060 align:start position:0%
+string because the app string, you know, will be a string
+ 
+
+00:06:21.060 --> 00:06:23.890 align:start position:0%
+string because the app string, you know, will be a string
+only.
+
+00:06:23.890 --> 00:06:23.900 align:start position:0%
+only.
+ 
+
+00:06:23.900 --> 00:06:27.469 align:start position:0%
+only.
+And <00:06:24.176><c>you </c><00:06:24.452><c>have </c><00:06:24.728><c>to </c><00:06:25.004><c>see </c><00:06:25.280><c>here </c><00:06:25.556><c>that </c><00:06:25.832><c>the </c><00:06:26.108><c>class </c><00:06:26.384><c>level </c><00:06:26.660><c>is </c><00:06:26.936><c>visible,</c>
+
+00:06:27.469 --> 00:06:27.479 align:start position:0%
+And you have to see here that the class level is visible,
+ 
+
+00:06:27.479 --> 00:06:28.850 align:start position:0%
+And you have to see here that the class level is visible,
+friend, <00:06:27.879><c>its </c><00:06:28.279><c>class </c><00:06:28.679><c>is</c>
+
+00:06:28.850 --> 00:06:28.860 align:start position:0%
+friend, its class is
+ 
+
+00:06:28.860 --> 00:06:31.370 align:start position:0%
+friend, its class is
+string, <00:06:29.244><c>so </c><00:06:29.628><c>this </c><00:06:30.012><c>is </c><00:06:30.396><c>what </c><00:06:30.780><c>happens</c>
+
+00:06:31.370 --> 00:06:31.380 align:start position:0%
+string, so this is what happens
+ 
+
+00:06:31.380 --> 00:06:33.469 align:start position:0%
+string, so this is what happens
+inside <00:06:31.875><c>abstract </c><00:06:32.370><c>Python. </c><00:06:32.865><c>Now </c><00:06:33.360><c>we</c>
+
+00:06:33.469 --> 00:06:33.479 align:start position:0%
+inside abstract Python. Now we
+ 
+
+00:06:33.479 --> 00:06:35.450 align:start position:0%
+inside abstract Python. Now we
+can <00:06:33.789><c>print </c><00:06:34.099><c>strings, </c><00:06:34.409><c>big </c><00:06:34.719><c>strings </c><00:06:35.029><c>in </c><00:06:35.339><c>which</c>
+
+00:06:35.450 --> 00:06:35.460 align:start position:0%
+can print strings, big strings in which
+ 
+
+00:06:35.460 --> 00:06:38.029 align:start position:0%
+can print strings, big strings in which
+we <00:06:35.677><c>want </c><00:06:35.894><c>to </c><00:06:36.111><c>plug </c><00:06:36.328><c>variables. </c><00:06:36.545><c>By </c><00:06:36.762><c>just </c><00:06:36.979><c>plugging </c><00:06:37.196><c>in,</c>
+
+00:06:38.029 --> 00:06:38.039 align:start position:0%
+we want to plug variables. By just plugging in,
+ 
+
+00:06:38.039 --> 00:06:40.730 align:start position:0%
+we want to plug variables. By just plugging in,
+we
+
+00:06:40.730 --> 00:06:40.740 align:start position:0%
+we
+ 
+
+00:06:40.740 --> 00:06:43.249 align:start position:0%
+we
+can <00:06:41.017><c>put </c><00:06:41.294><c>our </c><00:06:41.571><c>variables </c><00:06:41.848><c>inside </c><00:06:42.125><c>it. </c><00:06:42.402><c>Okay, </c><00:06:42.679><c>I </c><00:06:42.956><c>hope</c>
+
+00:06:43.249 --> 00:06:43.259 align:start position:0%
+can put our variables inside it. Okay, I hope
+ 
+
+00:06:43.259 --> 00:06:44.809 align:start position:0%
+can put our variables inside it. Okay, I hope
+you <00:06:43.619><c>understood </c><00:06:43.979><c>something. </c><00:06:44.339><c>Now </c><00:06:44.699><c>one</c>
+
+00:06:44.809 --> 00:06:44.819 align:start position:0%
+you understood something. Now one
+ 
+
+00:06:44.819 --> 00:06:46.070 align:start position:0%
+you understood something. Now one
+very <00:06:45.104><c>important </c><00:06:45.389><c>thing </c><00:06:45.674><c>that </c><00:06:45.959><c>I</c>
+
+00:06:46.070 --> 00:06:46.080 align:start position:0%
+very important thing that I
+ 
+
+00:06:46.080 --> 00:06:48.110 align:start position:0%
+very important thing that I
+want <00:06:46.349><c>to </c><00:06:46.618><c>tell </c><00:06:46.887><c>you </c><00:06:47.156><c>is </c><00:06:47.425><c>that </c><00:06:47.694><c>if</c>
+
+00:06:48.110 --> 00:06:48.120 align:start position:0%
+want to tell you is that if
+ 
+
+00:06:48.120 --> 00:06:50.150 align:start position:0%
+want to tell you is that if
+you <00:06:48.419><c>want </c><00:06:48.718><c>to </c><00:06:49.017><c>print </c><00:06:49.316><c>this </c><00:06:49.615><c>thing </c><00:06:49.914><c>literally,</c>
+
+00:06:50.150 --> 00:06:50.160 align:start position:0%
+you want to print this thing literally,
+ 
+
+00:06:50.160 --> 00:06:52.850 align:start position:0%
+you want to print this thing literally,
+literally, <00:06:50.676><c>I </c><00:06:51.192><c>mean, </c><00:06:51.708><c>this </c><00:06:52.224><c>is </c><00:06:52.740><c>written</c>
+
+00:06:52.850 --> 00:06:52.860 align:start position:0%
+literally, I mean, this is written
+ 
+
+00:06:52.860 --> 00:06:55.309 align:start position:0%
+literally, I mean, this is written
+here, <00:06:53.520><c>'my </c><00:06:54.180><c>name', </c><00:06:54.840><c>I</c>
+
+00:06:55.309 --> 00:06:55.319 align:start position:0%
+here, 'my name', I
+ 
+
+00:06:55.319 --> 00:06:56.450 align:start position:0%
+here, 'my name', I
+want <00:06:55.509><c>to </c><00:06:55.699><c>see </c><00:06:55.889><c>exactly </c><00:06:56.079><c>this </c><00:06:56.269><c>thing </c><00:06:56.459><c>here,</c>
+
+00:06:56.450 --> 00:06:56.460 align:start position:0%
+want to see exactly this thing here,
+ 
+
+00:06:56.460 --> 00:06:58.850 align:start position:0%
+want to see exactly this thing here,
+like  <00:06:56.618><c>Here </c><00:06:56.776><c>it </c><00:06:56.934><c>replaced </c><00:06:57.092><c>the </c><00:06:57.250><c>name </c><00:06:57.408><c>with </c><00:06:57.566><c>its </c><00:06:57.724><c>value, </c><00:06:57.882><c>that </c><00:06:58.040><c>is, </c><00:06:58.198><c>the </c><00:06:58.356><c>one </c><00:06:58.514><c>which </c><00:06:58.672><c>was</c>
+
+00:06:58.850 --> 00:06:58.860 align:start position:0%
+like  Here it replaced the name with its value, that is, the one which was
+ 
+
+00:06:58.860 --> 00:07:02.330 align:start position:0%
+like  Here it replaced the name with its value, that is, the one which was
+Harry <00:07:01.740><c>came</c>
+
+00:07:02.330 --> 00:07:02.340 align:start position:0%
+Harry came
+ 
+
+00:07:02.340 --> 00:07:04.010 align:start position:0%
+Harry came
+from <00:07:02.520><c>this </c><00:07:02.700><c>variable, </c><00:07:02.880><c>it </c><00:07:03.060><c>was </c><00:07:03.240><c>the </c><00:07:03.420><c>value </c><00:07:03.600><c>of </c><00:07:03.780><c>Neem,</c>
+
+00:07:04.010 --> 00:07:04.020 align:start position:0%
+from this variable, it was the value of Neem,
+ 
+
+00:07:04.020 --> 00:07:06.350 align:start position:0%
+from this variable, it was the value of Neem,
+so <00:07:04.740><c>it </c><00:07:05.460><c>got </c><00:07:06.180><c>populated</c>
+
+00:07:06.350 --> 00:07:06.360 align:start position:0%
+so it got populated
+ 
+
+00:07:06.360 --> 00:07:07.790 align:start position:0%
+so it got populated
+in <00:07:06.510><c>my </c><00:07:06.660><c>string. </c><00:07:06.810><c>Now </c><00:07:06.960><c>let's </c><00:07:07.110><c>say </c><00:07:07.260><c>I </c><00:07:07.410><c>want </c><00:07:07.560><c>to</c>
+
+00:07:07.790 --> 00:07:07.800 align:start position:0%
+in my string. Now let's say I want to
+ 
+
+00:07:07.800 --> 00:07:09.950 align:start position:0%
+in my string. Now let's say I want to
+show <00:07:08.295><c>this, </c><00:07:08.790><c>that </c><00:07:09.285><c>is, </c><00:07:09.780><c>show</c>
+
+00:07:09.950 --> 00:07:09.960 align:start position:0%
+show this, that is, show
+ 
+
+00:07:09.960 --> 00:07:12.890 align:start position:0%
+show this, that is, show
+this <00:07:10.167><c>my </c><00:07:10.374><c>name </c><00:07:10.581><c>in </c><00:07:10.788><c>the </c><00:07:10.995><c>output, </c><00:07:11.202><c>put </c><00:07:11.409><c>it </c><00:07:11.616><c>in </c><00:07:11.823><c>curly </c><00:07:12.030><c>brackets </c><00:07:12.237><c>and </c><00:07:12.444><c>let's </c><00:07:12.651><c>say</c>
+
+00:07:12.890 --> 00:07:12.900 align:start position:0%
+this my name in the output, put it in curly brackets and let's say
+ 
+
+00:07:12.900 --> 00:07:15.730 align:start position:0%
+this my name in the output, put it in curly brackets and let's say
+I <00:07:13.234><c>want </c><00:07:13.568><c>to </c><00:07:13.902><c>do </c><00:07:14.236><c>something </c><00:07:14.570><c>like </c><00:07:14.904><c>this, </c><00:07:15.238><c>use</c>
+
+00:07:15.730 --> 00:07:15.740 align:start position:0%
+I want to do something like this, use
+ 
+
+00:07:15.740 --> 00:07:18.409 align:start position:0%
+I want to do something like this, use
+strings <00:07:16.264><c>like </c><00:07:16.788><c>this, </c><00:07:17.312><c>let's </c><00:07:17.836><c>say </c><00:07:18.360><c>I</c>
+
+00:07:18.409 --> 00:07:18.419 align:start position:0%
+strings like this, let's say I
+ 
+
+00:07:18.419 --> 00:07:20.029 align:start position:0%
+strings like this, let's say I
+want <00:07:18.585><c>to </c><00:07:18.751><c>show </c><00:07:18.917><c>this </c><00:07:19.083><c>in </c><00:07:19.249><c>the </c><00:07:19.415><c>middle </c><00:07:19.581><c>of </c><00:07:19.747><c>a </c><00:07:19.913><c>program,</c>
+
+00:07:20.029 --> 00:07:20.039 align:start position:0%
+want to show this in the middle of a program,
+ 
+
+00:07:20.039 --> 00:07:21.770 align:start position:0%
+want to show this in the middle of a program,
+brother <00:07:21.479><c>I</c>
+
+00:07:21.770 --> 00:07:21.780 align:start position:0%
+brother I
+ 
+
+00:07:21.780 --> 00:07:23.450 align:start position:0%
+brother I
+want <00:07:21.959><c>to </c><00:07:22.138><c>do </c><00:07:22.317><c>the </c><00:07:22.496><c>string </c><00:07:22.675><c>like </c><00:07:22.854><c>this, </c><00:07:23.033><c>so</c>
+
+00:07:23.450 --> 00:07:23.460 align:start position:0%
+want to do the string like this, so
+ 
+
+00:07:23.460 --> 00:07:25.909 align:start position:0%
+want to do the string like this, so
+I <00:07:23.737><c>want </c><00:07:24.014><c>to </c><00:07:24.291><c>see </c><00:07:24.568><c>the </c><00:07:24.845><c>name </c><00:07:25.122><c>literally </c><00:07:25.399><c>printed </c><00:07:25.676><c>here,</c>
+
+00:07:25.909 --> 00:07:25.919 align:start position:0%
+I want to see the name literally printed here,
+ 
+
+00:07:25.919 --> 00:07:28.370 align:start position:0%
+I want to see the name literally printed here,
+if <00:07:26.324><c>I </c><00:07:26.729><c>run </c><00:07:27.134><c>this </c><00:07:27.539><c>now,</c>
+
+00:07:28.370 --> 00:07:28.380 align:start position:0%
+if I run this now,
+ 
+
+00:07:28.380 --> 00:07:31.129 align:start position:0%
+if I run this now,
+it <00:07:28.666><c>will </c><00:07:28.952><c>give </c><00:07:29.238><c>me </c><00:07:29.524><c>the </c><00:07:29.810><c>value </c><00:07:30.096><c>by </c><00:07:30.382><c>replacing </c><00:07:30.668><c>the </c><00:07:30.954><c>name,</c>
+
+00:07:31.129 --> 00:07:31.139 align:start position:0%
+it will give me the value by replacing the name,
+ 
+
+00:07:31.139 --> 00:07:33.050 align:start position:0%
+it will give me the value by replacing the name,
+you <00:07:31.424><c>can </c><00:07:31.709><c>see </c><00:07:31.994><c>here </c><00:07:32.279><c>my</c>
+
+00:07:33.050 --> 00:07:33.060 align:start position:0%
+you can see here my
+ 
+
+00:07:33.060 --> 00:07:34.790 align:start position:0%
+you can see here my
+name <00:07:33.175><c>is </c><00:07:33.290><c>Harry </c><00:07:33.405><c>and </c><00:07:33.520><c>I </c><00:07:33.635><c>am </c><00:07:33.750><c>from </c><00:07:33.865><c>India, </c><00:07:33.980><c>see </c><00:07:34.095><c>it </c><00:07:34.210><c>is </c><00:07:34.325><c>like </c><00:07:34.440><c>this</c>
+
+00:07:34.790 --> 00:07:34.800 align:start position:0%
+name is Harry and I am from India, see it is like this
+ 
+
+00:07:34.800 --> 00:07:36.469 align:start position:0%
+name is Harry and I am from India, see it is like this
+my <00:07:35.175><c>name </c><00:07:35.550><c>is </c><00:07:35.925><c>Hari </c><00:07:36.300><c>and</c>
+
+00:07:36.469 --> 00:07:36.479 align:start position:0%
+my name is Hari and
+ 
+
+00:07:36.479 --> 00:07:39.830 align:start position:0%
+my name is Hari and
+from <00:07:36.861><c>India, </c><00:07:37.243><c>but </c><00:07:37.625><c>if </c><00:07:38.007><c>I </c><00:07:38.389><c>want </c><00:07:38.771><c>it </c><00:07:39.153><c>to </c><00:07:39.535><c>be</c>
+
+00:07:39.830 --> 00:07:39.840 align:start position:0%
+from India, but if I want it to be
+ 
+
+00:07:39.840 --> 00:07:42.469 align:start position:0%
+from India, but if I want it to be
+displayed <00:07:40.155><c>today, </c><00:07:40.470><c>then </c><00:07:40.785><c>I </c><00:07:41.100><c>will </c><00:07:41.415><c>do </c><00:07:41.730><c>it </c><00:07:42.045><c>like </c><00:07:42.360><c>this,</c>
+
+00:07:42.469 --> 00:07:42.479 align:start position:0%
+displayed today, then I will do it like this,
+ 
+
+00:07:42.479 --> 00:07:46.129 align:start position:0%
+displayed today, then I will do it like this,
+okay, <00:07:43.144><c>I </c><00:07:43.809><c>will </c><00:07:44.474><c>put </c><00:07:45.139><c>it</c>
+
+00:07:46.129 --> 00:07:46.139 align:start position:0%
+okay, I will put it
+ 
+
+00:07:46.139 --> 00:07:48.529 align:start position:0%
+okay, I will put it
+in <00:07:46.367><c>curly </c><00:07:46.595><c>brackets </c><00:07:46.823><c>like </c><00:07:47.051><c>this </c><00:07:47.279><c>and </c><00:07:47.507><c>you </c><00:07:47.735><c>can </c><00:07:47.963><c>see </c><00:07:48.191><c>here </c><00:07:48.419><c>that</c>
+
+00:07:48.529 --> 00:07:48.539 align:start position:0%
+in curly brackets like this and you can see here that
+ 
+
+00:07:48.539 --> 00:07:51.790 align:start position:0%
+in curly brackets like this and you can see here that
+now <00:07:49.019><c>I </c><00:07:49.499><c>am</c>
+
+00:07:51.790 --> 00:07:51.800 align:start position:0%
+ 
+ 
+
+00:07:51.800 --> 00:07:54.830 align:start position:0%
+ 
+showing <00:07:52.276><c>it, </c><00:07:52.752><c>so </c><00:07:53.228><c>if </c><00:07:53.704><c>you </c><00:07:54.180><c>want </c><00:07:54.656><c>the</c>
+
+00:07:54.830 --> 00:07:54.840 align:start position:0%
+showing it, so if you want the
+ 
+
+00:07:54.840 --> 00:07:57.770 align:start position:0%
+showing it, so if you want the
+curly <00:07:55.499><c>brackets </c><00:07:56.158><c>to </c><00:07:56.817><c>be </c><00:07:57.476><c>visible</c>
+
+00:07:57.770 --> 00:07:57.780 align:start position:0%
+curly brackets to be visible
+ 
+
+00:07:57.780 --> 00:07:59.510 align:start position:0%
+curly brackets to be visible
+in <00:07:57.895><c>your </c><00:07:58.010><c>string, </c><00:07:58.125><c>then </c><00:07:58.240><c>you </c><00:07:58.355><c>will </c><00:07:58.470><c>have </c><00:07:58.585><c>to </c><00:07:58.700><c>put </c><00:07:58.815><c>double </c><00:07:58.930><c>curly </c><00:07:59.045><c>brackets.  </c><00:07:59.160><c>In</c>
+
+00:07:59.510 --> 00:07:59.520 align:start position:0%
+in your string, then you will have to put double curly brackets.  In
+ 
+
+00:07:59.520 --> 00:08:01.189 align:start position:0%
+in your string, then you will have to put double curly brackets.  In
+this <00:08:00.150><c>way, </c><00:08:00.780><c>many</c>
+
+00:08:01.189 --> 00:08:01.199 align:start position:0%
+this way, many
+ 
+
+00:08:01.199 --> 00:08:02.629 align:start position:0%
+this way, many
+people <00:08:01.362><c>do </c><00:08:01.525><c>not </c><00:08:01.688><c>know </c><00:08:01.851><c>this </c><00:08:02.014><c>thing, </c><00:08:02.177><c>they </c><00:08:02.340><c>struggle</c>
+
+00:08:02.629 --> 00:08:02.639 align:start position:0%
+people do not know this thing, they struggle
+ 
+
+00:08:02.639 --> 00:08:04.430 align:start position:0%
+people do not know this thing, they struggle
+and
+
+00:08:04.430 --> 00:08:04.440 align:start position:0%
+and
+ 
+
+00:08:04.440 --> 00:08:06.409 align:start position:0%
+and
+you <00:08:04.585><c>guys </c><00:08:04.730><c>will </c><00:08:04.875><c>come </c><00:08:05.020><c>to </c><00:08:05.165><c>a </c><00:08:05.310><c>point </c><00:08:05.455><c>in </c><00:08:05.600><c>your </c><00:08:05.745><c>Python </c><00:08:05.890><c>programming </c><00:08:06.035><c>career </c><00:08:06.180><c>when</c>
+
+00:08:06.409 --> 00:08:06.419 align:start position:0%
+you guys will come to a point in your Python programming career when
+ 
+
+00:08:06.419 --> 00:08:08.870 align:start position:0%
+you guys will come to a point in your Python programming career when
+you <00:08:06.672><c>will </c><00:08:06.925><c>feel </c><00:08:07.178><c>that </c><00:08:07.431><c>yes </c><00:08:07.684><c>friend, </c><00:08:07.937><c>please </c><00:08:08.190><c>it </c><00:08:08.443><c>is </c><00:08:08.696><c>useful,</c>
+
+00:08:08.870 --> 00:08:08.880 align:start position:0%
+you will feel that yes friend, please it is useful,
+ 
+
+00:08:08.880 --> 00:08:12.529 align:start position:0%
+you will feel that yes friend, please it is useful,
+I <00:08:09.329><c>need </c><00:08:09.778><c>it </c><00:08:10.227><c>and </c><00:08:10.676><c>when </c><00:08:11.125><c>you </c><00:08:11.574><c>need </c><00:08:12.023><c>it, </c><00:08:12.472><c>you</c>
+
+00:08:12.529 --> 00:08:12.539 align:start position:0%
+I need it and when you need it, you
+ 
+
+00:08:12.539 --> 00:08:14.450 align:start position:0%
+I need it and when you need it, you
+replace <00:08:12.887><c>the </c><00:08:13.235><c>variable, </c><00:08:13.583><c>how </c><00:08:13.931><c>do </c><00:08:14.279><c>I</c>
+
+00:08:14.450 --> 00:08:14.460 align:start position:0%
+replace the variable, how do I
+ 
+
+00:08:14.460 --> 00:08:16.909 align:start position:0%
+replace the variable, how do I
+retain <00:08:14.694><c>my </c><00:08:14.928><c>string </c><00:08:15.162><c>as </c><00:08:15.396><c>n </c><00:08:15.630><c>now </c><00:08:15.864><c>how </c><00:08:16.098><c>to </c><00:08:16.332><c>print </c><00:08:16.566><c>the </c><00:08:16.800><c>string</c>
+
+00:08:16.909 --> 00:08:16.919 align:start position:0%
+retain my string as n now how to print the string
+ 
+
+00:08:16.919 --> 00:08:18.650 align:start position:0%
+retain my string as n now how to print the string
+like <00:08:17.169><c>the </c><00:08:17.419><c>Roy </c><00:08:17.669><c>string </c><00:08:17.919><c>meri </c><00:08:18.169><c>dikhti </c><00:08:18.419><c>thi,</c>
+
+00:08:18.650 --> 00:08:18.660 align:start position:0%
+like the Roy string meri dikhti thi,
+ 
+
+00:08:18.660 --> 00:08:20.510 align:start position:0%
+like the Roy string meri dikhti thi,
+you <00:08:18.996><c>can </c><00:08:19.332><c>print </c><00:08:19.668><c>it </c><00:08:20.004><c>like </c><00:08:20.340><c>this,</c>
+
+00:08:20.510 --> 00:08:20.520 align:start position:0%
+you can print it like this,
+ 
+
+00:08:20.520 --> 00:08:22.610 align:start position:0%
+you can print it like this,
+if <00:08:21.079><c>you </c><00:08:21.638><c>guys </c><00:08:22.197><c>have</c>
+
+00:08:22.610 --> 00:08:22.620 align:start position:0%
+if you guys have
+ 
+
+00:08:22.620 --> 00:08:24.110 align:start position:0%
+if you guys have
+not <00:08:22.840><c>yet </c><00:08:23.060><c>accessed </c><00:08:23.280><c>the </c><00:08:23.500><c>playlist </c><00:08:23.720><c>then </c><00:08:23.940><c>definitely</c>
+
+00:08:24.110 --> 00:08:24.120 align:start position:0%
+not yet accessed the playlist then definitely
+ 
+
+00:08:24.120 --> 00:08:26.210 align:start position:0%
+not yet accessed the playlist then definitely
+access <00:08:24.317><c>it </c><00:08:24.514><c>or </c><00:08:24.711><c>bookmark </c><00:08:24.908><c>it </c><00:08:25.105><c>by </c><00:08:25.302><c>clicking </c><00:08:25.499><c>on </c><00:08:25.696><c>it </c><00:08:25.893><c>right </c><00:08:26.090><c>now</c>
+
+00:08:26.210 --> 00:08:26.220 align:start position:0%
+access it or bookmark it by clicking on it right now
+ 
+
+00:08:26.220 --> 00:08:27.770 align:start position:0%
+access it or bookmark it by clicking on it right now
+and <00:08:26.483><c>access </c><00:08:26.746><c>it </c><00:08:27.009><c>by </c><00:08:27.272><c>clicking </c><00:08:27.535><c>here,</c>
+
+00:08:27.770 --> 00:08:27.780 align:start position:0%
+and access it by clicking here,
+ 
+
+00:08:27.780 --> 00:08:29.809 align:start position:0%
+and access it by clicking here,
+thank <00:08:28.054><c>you </c><00:08:28.328><c>so </c><00:08:28.602><c>much, </c><00:08:28.876><c>I </c><00:08:29.150><c>am </c><00:08:29.424><c>watching </c><00:08:29.698><c>this</c>
+
+00:08:29.809 --> 00:08:29.819 align:start position:0%
+thank you so much, I am watching this
+ 
+
+00:08:29.819 --> 00:08:32.950 align:start position:0%
+thank you so much, I am watching this
+video <00:08:30.161><c>and </c><00:08:30.503><c>I </c><00:08:30.845><c>will </c><00:08:31.187><c>see </c><00:08:31.529><c>you </c><00:08:31.871><c>next </c><00:08:32.213><c>time</c>
+
+00:08:32.950 --> 00:08:32.960 align:start position:0%
+video and I will see you next time
+ 
+
+00:08:32.960 --> 00:08:33.539 align:start position:0%
+video and I will see you next time
+[Prasha]
+
+00:08:33.539 --> 00:08:33.549 align:start position:0%
+[Prasha]
+ 
+
+00:08:33.549 --> 00:08:53.019 align:start position:0%
+[Prasha]
+[Music]
+

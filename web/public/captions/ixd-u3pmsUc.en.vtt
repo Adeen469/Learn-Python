@@ -1,0 +1,1732 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.330 align:start position:0%
+ 
+Generators <00:00:00.228><c>are </c><00:00:00.456><c>used </c><00:00:00.684><c>to </c><00:00:00.912><c>generate </c><00:00:01.140><c>values ​​</c><00:00:01.368><c>on </c><00:00:01.596><c>the </c><00:00:01.824><c>fly </c><00:00:02.052><c>in </c><00:00:02.280><c>Python.</c>
+
+00:00:02.330 --> 00:00:04.610 align:start position:0%
+Generators are used to generate values ​​on the fly in Python.
+ 
+
+00:00:04.610 --> 00:00:04.620 align:start position:0%
+ 
+ 
+
+00:00:04.620 --> 00:00:05.690 align:start position:0%
+ 
+In <00:00:04.740><c>today's </c><00:00:04.860><c>video, </c><00:00:04.980><c>we're </c><00:00:05.100><c>going </c><00:00:05.220><c>to </c><00:00:05.340><c>look </c><00:00:05.460><c>at</c>
+
+00:00:05.690 --> 00:00:05.700 align:start position:0%
+In today's video, we're going to look at
+ 
+
+00:00:05.700 --> 00:00:07.309 align:start position:0%
+In today's video, we're going to look at
+how <00:00:05.910><c>to </c><00:00:06.120><c>use </c><00:00:06.330><c>a </c><00:00:06.540><c>generator. </c><00:00:06.750><c>What's </c><00:00:06.960><c>the</c>
+
+00:00:07.309 --> 00:00:07.319 align:start position:0%
+how to use a generator. What's the
+ 
+
+00:00:07.319 --> 00:00:09.770 align:start position:0%
+how to use a generator. What's the
+syntax <00:00:07.639><c>for </c><00:00:07.959><c>using </c><00:00:08.279><c>a </c><00:00:08.599><c>generator? </c><00:00:08.919><c>Let's </c><00:00:09.239><c>look</c>
+
+00:00:09.770 --> 00:00:09.780 align:start position:0%
+syntax for using a generator? Let's look
+ 
+
+00:00:09.780 --> 00:00:11.209 align:start position:0%
+syntax for using a generator? Let's look
+at <00:00:10.043><c>the </c><00:00:10.306><c>computer </c><00:00:10.569><c>screen. </c><00:00:10.832><c>Let's </c><00:00:11.095><c>get</c>
+
+00:00:11.209 --> 00:00:11.219 align:start position:0%
+at the computer screen. Let's get
+ 
+
+00:00:11.219 --> 00:00:12.790 align:start position:0%
+at the computer screen. Let's get
+started.
+
+00:00:12.790 --> 00:00:12.800 align:start position:0%
+started.
+ 
+
+00:00:12.800 --> 00:00:21.410 align:start position:0%
+started.
+[Music]
+
+00:00:21.410 --> 00:00:21.420 align:start position:0%
+[Music]
+ 
+
+00:00:21.420 --> 00:00:24.410 align:start position:0%
+[Music]
+Generators <00:00:21.972><c>are </c><00:00:22.524><c>quite </c><00:00:23.076><c>different </c><00:00:23.628><c>from </c><00:00:24.180><c>lists.</c>
+
+00:00:24.410 --> 00:00:24.420 align:start position:0%
+Generators are quite different from lists.
+ 
+
+00:00:24.420 --> 00:00:25.970 align:start position:0%
+Generators are quite different from lists.
+Now, <00:00:24.545><c>why </c><00:00:24.670><c>am </c><00:00:24.795><c>I </c><00:00:24.920><c>comparing </c><00:00:25.045><c>a </c><00:00:25.170><c>generator </c><00:00:25.295><c>to </c><00:00:25.420><c>a </c><00:00:25.545><c>list? </c><00:00:25.670><c>Lists </c><00:00:25.795><c>store</c>
+
+00:00:25.970 --> 00:00:25.980 align:start position:0%
+Now, why am I comparing a generator to a list? Lists store
+ 
+
+00:00:25.980 --> 00:00:27.890 align:start position:0%
+Now, why am I comparing a generator to a list? Lists store
+values,
+
+00:00:27.890 --> 00:00:27.900 align:start position:0%
+values,
+ 
+
+00:00:27.900 --> 00:00:30.470 align:start position:0%
+values,
+but <00:00:30.300><c>generators</c>
+
+00:00:30.470 --> 00:00:30.480 align:start position:0%
+but generators
+ 
+
+00:00:30.480 --> 00:00:32.450 align:start position:0%
+but generators
+generate <00:00:30.749><c>values ​​</c><00:00:31.018><c>on </c><00:00:31.287><c>the </c><00:00:31.556><c>fly. </c><00:00:31.825><c>So, </c><00:00:32.094><c>let</c>
+
+00:00:32.450 --> 00:00:32.460 align:start position:0%
+generate values ​​on the fly. So, let
+ 
+
+00:00:32.460 --> 00:00:34.069 align:start position:0%
+generate values ​​on the fly. So, let
+me <00:00:32.790><c>quickly </c><00:00:33.120><c>show </c><00:00:33.450><c>you, </c><00:00:33.780><c>or</c>
+
+00:00:34.069 --> 00:00:34.079 align:start position:0%
+me quickly show you, or
+ 
+
+00:00:34.079 --> 00:00:35.630 align:start position:0%
+me quickly show you, or
+look <00:00:34.364><c>at </c><00:00:34.649><c>your </c><00:00:34.934><c>computer </c><00:00:35.219><c>screen,</c>
+
+00:00:35.630 --> 00:00:35.640 align:start position:0%
+look at your computer screen,
+ 
+
+00:00:35.640 --> 00:00:37.430 align:start position:0%
+look at your computer screen,
+what <00:00:35.985><c>a </c><00:00:36.330><c>generator </c><00:00:36.675><c>exactly </c><00:00:37.020><c>is.</c>
+
+00:00:37.430 --> 00:00:37.440 align:start position:0%
+what a generator exactly is.
+ 
+
+00:00:37.440 --> 00:00:39.650 align:start position:0%
+what a generator exactly is.
+Generators <00:00:37.722><c>in </c><00:00:38.004><c>Python </c><00:00:38.286><c>are </c><00:00:38.568><c>a </c><00:00:38.850><c>special </c><00:00:39.132><c>type </c><00:00:39.414><c>of</c>
+
+00:00:39.650 --> 00:00:39.660 align:start position:0%
+Generators in Python are a special type of
+ 
+
+00:00:39.660 --> 00:00:47.410 align:start position:0%
+Generators in Python are a special type of
+function <00:00:40.500><c>called </c><00:00:41.340><c>setAllowYouTube.</c>
+
+00:00:47.410 --> 00:00:47.420 align:start position:0%
+ 
+ 
+
+00:00:47.420 --> 00:00:50.450 align:start position:0%
+ 
+This <00:00:48.393><c>generator </c><00:00:49.366><c>object </c><00:00:50.339><c>is</c>
+
+00:00:50.450 --> 00:00:50.460 align:start position:0%
+This generator object is
+ 
+
+00:00:50.460 --> 00:00:53.389 align:start position:0%
+This generator object is
+special <00:00:51.165><c>in </c><00:00:51.870><c>that </c><00:00:52.575><c>it </c><00:00:53.280><c>does</c>
+
+00:00:53.389 --> 00:00:53.399 align:start position:0%
+special in that it does
+ 
+
+00:00:53.399 --> 00:00:55.850 align:start position:0%
+special in that it does
+n't <00:00:53.954><c>store </c><00:00:54.509><c>values, </c><00:00:55.064><c>but </c><00:00:55.619><c>it</c>
+
+00:00:55.850 --> 00:00:55.860 align:start position:0%
+n't store values, but it
+ 
+
+00:00:55.860 --> 00:00:58.250 align:start position:0%
+n't store values, but it
+stores <00:00:56.400><c>information </c><00:00:56.940><c>that </c><00:00:57.480><c>allows</c>
+
+00:00:58.250 --> 00:00:58.260 align:start position:0%
+stores information that allows
+ 
+
+00:00:58.260 --> 00:01:01.549 align:start position:0%
+stores information that allows
+values ​​<00:00:59.025><c>to </c><00:00:59.790><c>be </c><00:01:00.555><c>created, </c><00:01:01.320><c>instantaneously</c>
+
+00:01:01.549 --> 00:01:01.559 align:start position:0%
+values ​​to be created, instantaneously
+ 
+
+00:01:01.559 --> 00:01:03.830 align:start position:0%
+values ​​to be created, instantaneously
+created <00:01:01.814><c>on </c><00:01:02.069><c>the </c><00:01:02.324><c>fly. </c><00:01:02.579><c>Okay, </c><00:01:02.834><c>so </c><00:01:03.089><c>what </c><00:01:03.344><c>does </c><00:01:03.599><c>this</c>
+
+00:01:03.830 --> 00:01:03.840 align:start position:0%
+created on the fly. Okay, so what does this
+ 
+
+00:01:03.840 --> 00:01:06.649 align:start position:0%
+created on the fly. Okay, so what does this
+mean? <00:01:04.260><c>It </c><00:01:04.680><c>means </c><00:01:05.100><c>that </c><00:01:05.520><c>the </c><00:01:05.940><c>values ​​</c><00:01:06.360><c>are</c>
+
+00:01:06.649 --> 00:01:06.659 align:start position:0%
+mean? It means that the values ​​are
+ 
+
+00:01:06.659 --> 00:01:09.230 align:start position:0%
+mean? It means that the values ​​are
+n't <00:01:07.007><c>stored </c><00:01:07.355><c>in </c><00:01:07.703><c>advance, </c><00:01:08.051><c>but </c><00:01:08.399><c>the</c>
+
+00:01:09.230 --> 00:01:09.240 align:start position:0%
+n't stored in advance, but the
+ 
+
+00:01:09.240 --> 00:01:12.590 align:start position:0%
+n't stored in advance, but the
+ingredients <00:01:09.677><c>for </c><00:01:10.114><c>creating </c><00:01:10.551><c>the </c><00:01:10.988><c>values ​​</c><00:01:11.425><c>are </c><00:01:11.862><c>stored. </c><00:01:12.299><c>Do</c>
+
+00:01:12.590 --> 00:01:12.600 align:start position:0%
+ingredients for creating the values ​​are stored. Do
+ 
+
+00:01:12.600 --> 00:01:14.750 align:start position:0%
+ingredients for creating the values ​​are stored. Do
+you <00:01:13.260><c>understand </c><00:01:13.920><c>what </c><00:01:14.580><c>this</c>
+
+00:01:14.750 --> 00:01:14.760 align:start position:0%
+you understand what this
+ 
+
+00:01:14.760 --> 00:01:16.850 align:start position:0%
+you understand what this
+means? <00:01:15.200><c>I </c><00:01:15.640><c>understand.  </c><00:01:16.080><c>For</c>
+
+00:01:16.850 --> 00:01:16.860 align:start position:0%
+means? I understand.  For
+ 
+
+00:01:16.860 --> 00:01:19.670 align:start position:0%
+means? I understand.  For
+example, <00:01:17.190><c>you </c><00:01:17.520><c>can </c><00:01:17.850><c>say </c><00:01:18.180><c>that </c><00:01:18.510><c>this </c><00:01:18.840><c>is </c><00:01:19.170><c>a </c><00:01:19.500><c>mango</c>
+
+00:01:19.670 --> 00:01:19.680 align:start position:0%
+example, you can say that this is a mango
+ 
+
+00:01:19.680 --> 00:01:21.350 align:start position:0%
+example, you can say that this is a mango
+tree <00:01:19.816><c>standing. </c><00:01:19.952><c>If </c><00:01:20.088><c>a </c><00:01:20.224><c>mango </c><00:01:20.360><c>is </c><00:01:20.496><c>standing </c><00:01:20.632><c>in </c><00:01:20.768><c>front </c><00:01:20.904><c>of </c><00:01:21.040><c>you, </c><00:01:21.176><c>then</c>
+
+00:01:21.350 --> 00:01:21.360 align:start position:0%
+tree standing. If a mango is standing in front of you, then
+ 
+
+00:01:21.360 --> 00:01:24.370 align:start position:0%
+tree standing. If a mango is standing in front of you, then
+you <00:01:21.620><c>can </c><00:01:21.880><c>see </c><00:01:22.140><c>that</c>
+
+00:01:24.370 --> 00:01:24.380 align:start position:0%
+ 
+ 
+
+00:01:24.380 --> 00:01:27.950 align:start position:0%
+ 
+this <00:01:24.782><c>mango </c><00:01:25.184><c>seed </c><00:01:25.586><c>is </c><00:01:25.988><c>lying </c><00:01:26.390><c>there. </c><00:01:26.792><c>Your </c><00:01:27.194><c>seed </c><00:01:27.596><c>is</c>
+
+00:01:27.950 --> 00:01:27.960 align:start position:0%
+this mango seed is lying there. Your seed is
+ 
+
+00:01:27.960 --> 00:01:29.870 align:start position:0%
+this mango seed is lying there. Your seed is
+not <00:01:28.157><c>a </c><00:01:28.354><c>mango </c><00:01:28.551><c>tree </c><00:01:28.748><c>but </c><00:01:28.945><c>it </c><00:01:29.142><c>has </c><00:01:29.339><c>the</c>
+
+00:01:29.870 --> 00:01:29.880 align:start position:0%
+not a mango tree but it has the
+ 
+
+00:01:29.880 --> 00:01:32.749 align:start position:0%
+not a mango tree but it has the
+capacity <00:01:30.171><c>to </c><00:01:30.462><c>grow </c><00:01:30.753><c>into </c><00:01:31.044><c>a </c><00:01:31.335><c>mango </c><00:01:31.626><c>tree. </c><00:01:31.917><c>Okay,</c>
+
+00:01:32.749 --> 00:01:32.759 align:start position:0%
+capacity to grow into a mango tree. Okay,
+ 
+
+00:01:32.759 --> 00:01:35.030 align:start position:0%
+capacity to grow into a mango tree. Okay,
+and <00:01:33.099><c>the </c><00:01:33.439><c>time </c><00:01:33.779><c>from </c><00:01:34.119><c>the </c><00:01:34.459><c>tree </c><00:01:34.799><c>does</c>
+
+00:01:35.030 --> 00:01:35.040 align:start position:0%
+and the time from the tree does
+ 
+
+00:01:35.040 --> 00:01:37.069 align:start position:0%
+and the time from the tree does
+not <00:01:35.152><c>even </c><00:01:35.264><c>give </c><00:01:35.376><c>space </c><00:01:35.488><c>as </c><00:01:35.600><c>much </c><00:01:35.712><c>as </c><00:01:35.824><c>the </c><00:01:35.936><c>mango </c><00:01:36.048><c>seed. </c><00:01:36.160><c>Okay, </c><00:01:36.272><c>yes, </c><00:01:36.384><c>that </c><00:01:36.496><c>is </c><00:01:36.608><c>a </c><00:01:36.720><c>different </c><00:01:36.832><c>thing</c>
+
+00:01:37.069 --> 00:01:37.079 align:start position:0%
+not even give space as much as the mango seed. Okay, yes, that is a different thing
+ 
+
+00:01:37.079 --> 00:01:38.450 align:start position:0%
+not even give space as much as the mango seed. Okay, yes, that is a different thing
+that <00:01:37.174><c>it </c><00:01:37.269><c>will </c><00:01:37.364><c>take </c><00:01:37.459><c>a </c><00:01:37.554><c>lot </c><00:01:37.649><c>of </c><00:01:37.744><c>time </c><00:01:37.839><c>to </c><00:01:37.934><c>grow </c><00:01:38.029><c>a </c><00:01:38.124><c>mango </c><00:01:38.219><c>tree.</c>
+
+00:01:38.450 --> 00:01:38.460 align:start position:0%
+that it will take a lot of time to grow a mango tree.
+ 
+
+00:01:38.460 --> 00:01:40.190 align:start position:0%
+that it will take a lot of time to grow a mango tree.
+But <00:01:38.691><c>an </c><00:01:38.922><c>analogy </c><00:01:39.153><c>came </c><00:01:39.384><c>to </c><00:01:39.615><c>my </c><00:01:39.846><c>mind, </c><00:01:40.077><c>so</c>
+
+00:01:40.190 --> 00:01:40.200 align:start position:0%
+But an analogy came to my mind, so
+ 
+
+00:01:40.200 --> 00:01:42.830 align:start position:0%
+But an analogy came to my mind, so
+I <00:01:40.716><c>told </c><00:01:41.232><c>you. </c><00:01:41.748><c>Okay, </c><00:01:42.264><c>now </c><00:01:42.780><c>let's</c>
+
+00:01:42.830 --> 00:01:42.840 align:start position:0%
+I told you. Okay, now let's
+ 
+
+00:01:42.840 --> 00:01:45.170 align:start position:0%
+I told you. Okay, now let's
+see <00:01:43.049><c>about </c><00:01:43.258><c>the </c><00:01:43.467><c>yield </c><00:01:43.676><c>keyword. </c><00:01:43.885><c>Now </c><00:01:44.094><c>see, </c><00:01:44.303><c>I </c><00:01:44.512><c>will </c><00:01:44.721><c>show </c><00:01:44.930><c>you</c>
+
+00:01:45.170 --> 00:01:45.180 align:start position:0%
+see about the yield keyword. Now see, I will show you
+ 
+
+00:01:45.180 --> 00:01:47.330 align:start position:0%
+see about the yield keyword. Now see, I will show you
+this <00:01:45.820><c>thing </c><00:01:46.460><c>directly </c><00:01:47.100><c>here.</c>
+
+00:01:47.330 --> 00:01:47.340 align:start position:0%
+this thing directly here.
+ 
+
+00:01:47.340 --> 00:01:49.730 align:start position:0%
+this thing directly here.
+Okay, <00:01:47.712><c>I </c><00:01:48.084><c>will </c><00:01:48.456><c>show </c><00:01:48.828><c>you </c><00:01:49.200><c>directly</c>
+
+00:01:49.730 --> 00:01:49.740 align:start position:0%
+Okay, I will show you directly
+ 
+
+00:01:49.740 --> 00:01:52.490 align:start position:0%
+Okay, I will show you directly
+how <00:01:50.070><c>this </c><00:01:50.400><c>thing </c><00:01:50.730><c>works. </c><00:01:51.060><c>Now </c><00:01:51.390><c>see, </c><00:01:51.720><c>when </c><00:01:52.050><c>I </c><00:01:52.380><c>am</c>
+
+00:01:52.490 --> 00:01:52.500 align:start position:0%
+how this thing works. Now see, when I am
+ 
+
+00:01:52.500 --> 00:01:54.710 align:start position:0%
+how this thing works. Now see, when I am
+creating <00:01:52.994><c>this </c><00:01:53.488><c>def </c><00:01:53.982><c>my </c><00:01:54.476><c>generator,</c>
+
+00:01:54.710 --> 00:01:54.720 align:start position:0%
+creating this def my generator,
+ 
+
+00:01:54.720 --> 00:01:57.289 align:start position:0%
+creating this def my generator,
+instead <00:01:54.986><c>of </c><00:01:55.252><c>return, </c><00:01:55.518><c>I </c><00:01:55.784><c>will </c><00:01:56.050><c>use </c><00:01:56.316><c>yield. </c><00:01:56.582><c>Okay, </c><00:01:56.848><c>I </c><00:01:57.114><c>will</c>
+
+00:01:57.289 --> 00:01:57.299 align:start position:0%
+instead of return, I will use yield. Okay, I will
+ 
+
+00:01:57.299 --> 00:01:58.550 align:start position:0%
+instead of return, I will use yield. Okay, I will
+not <00:01:57.470><c>return </c><00:01:57.641><c>anything. </c><00:01:57.812><c>I </c><00:01:57.983><c>am </c><00:01:58.154><c>not </c><00:01:58.325><c>using </c><00:01:58.496><c>yield.</c>
+
+00:01:58.550 --> 00:01:58.560 align:start position:0%
+not return anything. I am not using yield.
+ 
+
+00:01:58.560 --> 00:02:01.190 align:start position:0%
+not return anything. I am not using yield.
+What <00:01:58.794><c>does </c><00:01:59.028><c>the </c><00:01:59.262><c>yield </c><00:01:59.496><c>keyword </c><00:01:59.730><c>do? </c><00:01:59.964><c>The </c><00:02:00.198><c>read</c>
+
+00:02:01.190 --> 00:02:01.200 align:start position:0%
+What does the yield keyword do? The read
+ 
+
+00:02:01.200 --> 00:02:03.590 align:start position:0%
+What does the yield keyword do? The read
+keyword <00:02:01.710><c>returns </c><00:02:02.220><c>a </c><00:02:02.730><c>generator </c><00:02:03.240><c>and</c>
+
+00:02:03.590 --> 00:02:03.600 align:start position:0%
+keyword returns a generator and
+ 
+
+00:02:03.600 --> 00:02:06.170 align:start position:0%
+keyword returns a generator and
+suspends <00:02:04.340><c>execution. </c><00:02:05.080><c>So, </c><00:02:05.820><c>in</c>
+
+00:02:06.170 --> 00:02:06.180 align:start position:0%
+suspends execution. So, in
+ 
+
+00:02:06.180 --> 00:02:13.750 align:start position:0%
+suspends execution. So, in
+Python, <00:02:06.534><c>the </c><00:02:06.888><c>get </c><00:02:07.242><c>generator </c><00:02:07.596><c>statement </c><00:02:07.950><c>returns. </c><00:02:08.304><c>Do </c><00:02:08.658><c>you</c>
+
+00:02:13.750 --> 00:02:13.760 align:start position:0%
+ 
+ 
+
+00:02:13.760 --> 00:02:16.430 align:start position:0%
+ 
+understand <00:02:14.044><c>what </c><00:02:14.328><c>this </c><00:02:14.612><c>means? </c><00:02:14.896><c>Now </c><00:02:15.180><c>I </c><00:02:15.464><c>will </c><00:02:15.748><c>explain </c><00:02:16.032><c>it </c><00:02:16.316><c>to</c>
+
+00:02:16.430 --> 00:02:16.440 align:start position:0%
+understand what this means? Now I will explain it to
+ 
+
+00:02:16.440 --> 00:02:17.930 align:start position:0%
+understand what this means? Now I will explain it to
+you.  <00:02:16.679><c>Let </c><00:02:16.918><c>me </c><00:02:17.157><c>explain </c><00:02:17.396><c>what </c><00:02:17.635><c>this </c><00:02:17.874><c>means.</c>
+
+00:02:17.930 --> 00:02:17.940 align:start position:0%
+you.  Let me explain what this means.
+ 
+
+00:02:17.940 --> 00:02:20.210 align:start position:0%
+you.  Let me explain what this means.
+Whenever <00:02:18.371><c>we </c><00:02:18.802><c>iterate </c><00:02:19.233><c>something, </c><00:02:19.664><c>okay, </c><00:02:20.095><c>so</c>
+
+00:02:20.210 --> 00:02:20.220 align:start position:0%
+Whenever we iterate something, okay, so
+ 
+
+00:02:20.220 --> 00:02:22.790 align:start position:0%
+Whenever we iterate something, okay, so
+what <00:02:20.528><c>happens? </c><00:02:20.836><c>But </c><00:02:21.144><c>the </c><00:02:21.452><c>next </c><00:02:21.760><c>function </c><00:02:22.068><c>is </c><00:02:22.376><c>called,</c>
+
+00:02:22.790 --> 00:02:22.800 align:start position:0%
+what happens? But the next function is called,
+ 
+
+00:02:22.800 --> 00:02:24.470 align:start position:0%
+what happens? But the next function is called,
+like, <00:02:23.087><c>man, </c><00:02:23.374><c>I've </c><00:02:23.661><c>created </c><00:02:23.948><c>a </c><00:02:24.235><c>generator,</c>
+
+00:02:24.470 --> 00:02:24.480 align:start position:0%
+like, man, I've created a generator,
+ 
+
+00:02:24.480 --> 00:02:27.949 align:start position:0%
+like, man, I've created a generator,
+Jane. <00:02:25.031><c>Man, </c><00:02:25.582><c>I </c><00:02:26.133><c>said </c><00:02:26.684><c>Jane </c><00:02:27.235><c>=</c>
+
+00:02:27.949 --> 00:02:27.959 align:start position:0%
+Jane. Man, I said Jane =
+ 
+
+00:02:27.959 --> 00:02:30.410 align:start position:0%
+Jane. Man, I said Jane =
+myGenerator. <00:02:28.427><c>Okay, </c><00:02:28.895><c>I've </c><00:02:29.363><c>created </c><00:02:29.831><c>this </c><00:02:30.299><c>generator.</c>
+
+00:02:30.410 --> 00:02:30.420 align:start position:0%
+myGenerator. Okay, I've created this generator.
+ 
+
+00:02:30.420 --> 00:02:33.070 align:start position:0%
+myGenerator. Okay, I've created this generator.
+Now, <00:02:30.780><c>as </c><00:02:31.140><c>soon </c><00:02:31.500><c>as </c><00:02:31.860><c>I </c><00:02:32.220><c>iterate </c><00:02:32.580><c>over </c><00:02:32.940><c>it,</c>
+
+00:02:33.070 --> 00:02:33.080 align:start position:0%
+Now, as soon as I iterate over it,
+ 
+
+00:02:33.080 --> 00:02:35.570 align:start position:0%
+Now, as soon as I iterate over it,
+okay,
+
+00:02:35.570 --> 00:02:35.580 align:start position:0%
+okay,
+ 
+
+00:02:35.580 --> 00:02:39.170 align:start position:0%
+okay,
+what <00:02:35.933><c>will </c><00:02:36.286><c>happen </c><00:02:36.639><c>is, </c><00:02:36.992><c>I'll </c><00:02:37.345><c>get </c><00:02:37.698><c>zero </c><00:02:38.051><c>in </c><00:02:38.404><c>range </c><00:02:38.757><c>five,</c>
+
+00:02:39.170 --> 00:02:39.180 align:start position:0%
+what will happen is, I'll get zero in range five,
+ 
+
+00:02:39.180 --> 00:02:40.390 align:start position:0%
+what will happen is, I'll get zero in range five,
+which <00:02:39.450><c>I've </c><00:02:39.720><c>written</c>
+
+00:02:40.390 --> 00:02:40.400 align:start position:0%
+which I've written
+ 
+
+00:02:40.400 --> 00:02:42.830 align:start position:0%
+which I've written
+here. <00:02:41.530><c>Okay, </c><00:02:42.660><c>then</c>
+
+00:02:42.830 --> 00:02:42.840 align:start position:0%
+here. Okay, then
+ 
+
+00:02:42.840 --> 00:02:44.390 align:start position:0%
+here. Okay, then
+after <00:02:43.000><c>that, </c><00:02:43.160><c>if </c><00:02:43.320><c>I </c><00:02:43.480><c>run </c><00:02:43.640><c>it </c><00:02:43.800><c>again, </c><00:02:43.960><c>I'll </c><00:02:44.120><c>get </c><00:02:44.280><c>one.</c>
+
+00:02:44.390 --> 00:02:44.400 align:start position:0%
+after that, if I run it again, I'll get one.
+ 
+
+00:02:44.400 --> 00:02:46.070 align:start position:0%
+after that, if I run it again, I'll get one.
+And <00:02:44.880><c>so, </c><00:02:45.360><c>let </c><00:02:45.840><c>me</c>
+
+00:02:46.070 --> 00:02:46.080 align:start position:0%
+And so, let me
+ 
+
+00:02:46.080 --> 00:02:47.509 align:start position:0%
+And so, let me
+run <00:02:46.226><c>it </c><00:02:46.372><c>this </c><00:02:46.518><c>way </c><00:02:46.664><c>for </c><00:02:46.810><c>you. </c><00:02:46.956><c>You </c><00:02:47.102><c>can </c><00:02:47.248><c>see, </c><00:02:47.394><c>here</c>
+
+00:02:47.509 --> 00:02:47.519 align:start position:0%
+run it this way for you. You can see, here
+ 
+
+00:02:47.519 --> 00:02:49.790 align:start position:0%
+run it this way for you. You can see, here
+I <00:02:47.891><c>see </c><00:02:48.263><c>zero. </c><00:02:48.635><c>If </c><00:02:49.007><c>I </c><00:02:49.379><c>keep</c>
+
+00:02:49.790 --> 00:02:49.800 align:start position:0%
+I see zero. If I keep
+ 
+
+00:02:49.800 --> 00:02:52.009 align:start position:0%
+I see zero. If I keep
+running <00:02:50.062><c>this </c><00:02:50.324><c>again </c><00:02:50.586><c>and </c><00:02:50.848><c>again, </c><00:02:51.110><c>I'll </c><00:02:51.372><c>get </c><00:02:51.634><c>zero </c><00:02:51.896><c>one.</c>
+
+00:02:52.009 --> 00:02:52.019 align:start position:0%
+running this again and again, I'll get zero one.
+ 
+
+00:02:52.019 --> 00:02:56.210 align:start position:0%
+running this again and again, I'll get zero one.
+But <00:02:52.514><c>here, </c><00:02:53.009><c>the </c><00:02:53.504><c>punch </c><00:02:53.999><c>value </c><00:02:54.494><c>of </c><00:02:54.989><c>punch, </c><00:02:55.484><c>it </c><00:02:55.979><c>does</c>
+
+00:02:56.210 --> 00:02:56.220 align:start position:0%
+But here, the punch value of punch, it does
+ 
+
+00:02:56.220 --> 00:02:58.309 align:start position:0%
+But here, the punch value of punch, it does
+n't <00:02:56.628><c>need </c><00:02:57.036><c>to </c><00:02:57.444><c>be </c><00:02:57.852><c>stored </c><00:02:58.260><c>already.</c>
+
+00:02:58.309 --> 00:02:58.319 align:start position:0%
+n't need to be stored already.
+ 
+
+00:02:58.319 --> 00:03:00.110 align:start position:0%
+n't need to be stored already.
+Now, <00:02:58.550><c>you </c><00:02:58.781><c>might </c><00:02:59.012><c>be </c><00:02:59.243><c>understanding </c><00:02:59.474><c>the </c><00:02:59.705><c>punch </c><00:02:59.936><c>value,</c>
+
+00:03:00.110 --> 00:03:00.120 align:start position:0%
+Now, you might be understanding the punch value,
+ 
+
+00:03:00.120 --> 00:03:01.970 align:start position:0%
+Now, you might be understanding the punch value,
+but <00:03:00.276><c>if </c><00:03:00.432><c>I </c><00:03:00.588><c>put </c><00:03:00.744><c>this </c><00:03:00.900><c>many </c><00:03:01.056><c>zeros </c><00:03:01.212><c>here, </c><00:03:01.368><c>then </c><00:03:01.524><c>it </c><00:03:01.680><c>will</c>
+
+00:03:01.970 --> 00:03:01.980 align:start position:0%
+but if I put this many zeros here, then it will
+ 
+
+00:03:01.980 --> 00:03:04.670 align:start position:0%
+but if I put this many zeros here, then it will
+save <00:03:02.379><c>time </c><00:03:02.778><c>and </c><00:03:03.177><c>it </c><00:03:03.576><c>will </c><00:03:03.975><c>run </c><00:03:04.374><c>faster</c>
+
+00:03:04.670 --> 00:03:04.680 align:start position:0%
+save time and it will run faster
+ 
+
+00:03:04.680 --> 00:03:06.650 align:start position:0%
+save time and it will run faster
+because <00:03:04.937><c>it's </c><00:03:05.194><c>generating </c><00:03:05.451><c>values ​​</c><00:03:05.708><c>on </c><00:03:05.965><c>the </c><00:03:06.222><c>fly; </c><00:03:06.479><c>it's</c>
+
+00:03:06.650 --> 00:03:09.290 align:start position:0%
+because it's generating values ​​on the fly; it's
+ 
+
+00:03:09.290 --> 00:03:09.300 align:start position:0%
+ 
+ 
+
+00:03:09.300 --> 00:03:11.089 align:start position:0%
+ 
+not <00:03:09.648><c>storing </c><00:03:09.996><c>the </c><00:03:10.344><c>values ​​</c><00:03:10.692><c>here. </c><00:03:11.040><c>Now,</c>
+
+00:03:11.089 --> 00:03:11.099 align:start position:0%
+not storing the values ​​here. Now,
+ 
+
+00:03:11.099 --> 00:03:12.710 align:start position:0%
+not storing the values ​​here. Now,
+many <00:03:11.296><c>of </c><00:03:11.493><c>you </c><00:03:11.690><c>will </c><00:03:11.887><c>say, </c><00:03:12.084><c>why </c><00:03:12.281><c>did </c><00:03:12.478><c>we</c>
+
+00:03:12.710 --> 00:03:12.720 align:start position:0%
+many of you will say, why did we
+ 
+
+00:03:12.720 --> 00:03:14.390 align:start position:0%
+many of you will say, why did we
+need <00:03:12.835><c>to </c><00:03:12.950><c>do </c><00:03:13.065><c>this? </c><00:03:13.180><c>Why </c><00:03:13.295><c>did </c><00:03:13.410><c>we </c><00:03:13.525><c>need </c><00:03:13.640><c>to </c><00:03:13.755><c>do </c><00:03:13.870><c>this?  </c><00:03:13.985><c>You </c><00:03:14.100><c>could </c><00:03:14.215><c>have</c>
+
+00:03:14.390 --> 00:03:14.400 align:start position:0%
+need to do this? Why did we need to do this?  You could have
+ 
+
+00:03:14.400 --> 00:03:15.890 align:start position:0%
+need to do this? Why did we need to do this?  You could have
+returned <00:03:14.860><c>the </c><00:03:15.320><c>list </c><00:03:15.780><c>directly,</c>
+
+00:03:15.890 --> 00:03:15.900 align:start position:0%
+returned the list directly,
+ 
+
+00:03:15.900 --> 00:03:18.530 align:start position:0%
+returned the list directly,
+but <00:03:16.217><c>if </c><00:03:16.534><c>you </c><00:03:16.851><c>return </c><00:03:17.168><c>a </c><00:03:17.485><c>list, </c><00:03:17.802><c>then </c><00:03:18.119><c>the</c>
+
+00:03:18.530 --> 00:03:18.540 align:start position:0%
+but if you return a list, then the
+ 
+
+00:03:18.540 --> 00:03:22.130 align:start position:0%
+but if you return a list, then the
+game <00:03:19.028><c>will </c><00:03:19.516><c>have </c><00:03:20.004><c>to </c><00:03:20.492><c>store </c><00:03:20.980><c>that </c><00:03:21.468><c>many </c><00:03:21.956><c>values.</c>
+
+00:03:22.130 --> 00:03:22.140 align:start position:0%
+game will have to store that many values.
+ 
+
+00:03:22.140 --> 00:03:23.330 align:start position:0%
+game will have to store that many values.
+If <00:03:22.260><c>we </c><00:03:22.380><c>are </c><00:03:22.500><c>storing </c><00:03:22.620><c>that </c><00:03:22.740><c>many </c><00:03:22.860><c>values, </c><00:03:22.980><c>then </c><00:03:23.100><c>it </c><00:03:23.220><c>will</c>
+
+00:03:23.330 --> 00:03:23.340 align:start position:0%
+If we are storing that many values, then it will
+ 
+
+00:03:23.340 --> 00:03:25.369 align:start position:0%
+If we are storing that many values, then it will
+also <00:03:23.483><c>take </c><00:03:23.626><c>up </c><00:03:23.769><c>memory. </c><00:03:23.912><c>But </c><00:03:24.055><c>it </c><00:03:24.198><c>is </c><00:03:24.341><c>possible </c><00:03:24.484><c>that </c><00:03:24.627><c>we </c><00:03:24.770><c>may </c><00:03:24.913><c>have </c><00:03:25.056><c>to </c><00:03:25.199><c>run</c>
+
+00:03:25.369 --> 00:03:25.379 align:start position:0%
+also take up memory. But it is possible that we may have to run
+ 
+
+00:03:25.379 --> 00:03:26.809 align:start position:0%
+also take up memory. But it is possible that we may have to run
+this <00:03:25.643><c>generator </c><00:03:25.907><c>only </c><00:03:26.171><c>for </c><00:03:26.435><c>five </c><00:03:26.699><c>values,</c>
+
+00:03:26.809 --> 00:03:26.819 align:start position:0%
+this generator only for five values,
+ 
+
+00:03:26.819 --> 00:03:29.210 align:start position:0%
+this generator only for five values,
+or <00:03:27.074><c>we </c><00:03:27.329><c>can </c><00:03:27.584><c>run </c><00:03:27.839><c>them </c><00:03:28.094><c>one </c><00:03:28.349><c>by </c><00:03:28.604><c>one </c><00:03:28.859><c>whenever</c>
+
+00:03:29.210 --> 00:03:29.220 align:start position:0%
+or we can run them one by one whenever
+ 
+
+00:03:29.220 --> 00:03:31.670 align:start position:0%
+or we can run them one by one whenever
+needed, <00:03:29.427><c>and </c><00:03:29.634><c>the </c><00:03:29.841><c>memory </c><00:03:30.048><c>will </c><00:03:30.255><c>get </c><00:03:30.462><c>freed </c><00:03:30.669><c>up </c><00:03:30.876><c>as </c><00:03:31.083><c>we </c><00:03:31.290><c>go. </c><00:03:31.497><c>So</c>
+
+00:03:31.670 --> 00:03:31.680 align:start position:0%
+needed, and the memory will get freed up as we go. So
+ 
+
+00:03:31.680 --> 00:03:33.949 align:start position:0%
+needed, and the memory will get freed up as we go. So
+this <00:03:31.980><c>is </c><00:03:32.280><c>the </c><00:03:32.580><c>advantage </c><00:03:32.880><c>of </c><00:03:33.180><c>running </c><00:03:33.480><c>the </c><00:03:33.780><c>generator.</c>
+
+00:03:33.949 --> 00:03:33.959 align:start position:0%
+this is the advantage of running the generator.
+ 
+
+00:03:33.959 --> 00:03:35.809 align:start position:0%
+this is the advantage of running the generator.
+Now <00:03:34.127><c>it </c><00:03:34.295><c>is </c><00:03:34.463><c>not </c><00:03:34.631><c>necessary </c><00:03:34.799><c>to </c><00:03:34.967><c>run </c><00:03:35.135><c>the </c><00:03:35.303><c>generator </c><00:03:35.471><c>like </c><00:03:35.639><c>this.</c>
+
+00:03:35.809 --> 00:03:37.970 align:start position:0%
+Now it is not necessary to run the generator like this.
+ 
+
+00:03:37.970 --> 00:03:37.980 align:start position:0%
+ 
+ 
+
+00:03:37.980 --> 00:03:39.589 align:start position:0%
+ 
+I <00:03:38.119><c>will </c><00:03:38.258><c>show </c><00:03:38.397><c>you </c><00:03:38.536><c>another </c><00:03:38.675><c>way </c><00:03:38.814><c>to </c><00:03:38.953><c>run </c><00:03:39.092><c>the </c><00:03:39.231><c>generator.</c>
+
+00:03:39.589 --> 00:03:39.599 align:start position:0%
+I will show you another way to run the generator.
+ 
+
+00:03:39.599 --> 00:03:43.570 align:start position:0%
+I will show you another way to run the generator.
+If <00:03:40.179><c>I </c><00:03:40.759><c>say </c><00:03:41.339><c>for </c><00:03:41.919><c>key </c><00:03:42.499><c>in </c><00:03:43.079><c>s</c>
+
+00:03:43.570 --> 00:03:43.580 align:start position:0%
+If I say for key in s
+ 
+
+00:03:43.580 --> 00:03:46.850 align:start position:0%
+If I say for key in s
+and <00:03:44.031><c>I </c><00:03:44.482><c>check </c><00:03:44.933><c>print </c><00:03:45.384><c>here, </c><00:03:45.835><c>then </c><00:03:46.286><c>on </c><00:03:46.737><c>the</c>
+
+00:03:46.850 --> 00:03:46.860 align:start position:0%
+and I check print here, then on the
+ 
+
+00:03:46.860 --> 00:03:48.229 align:start position:0%
+and I check print here, then on the
+fly <00:03:47.031><c>the </c><00:03:47.202><c>values ​​</c><00:03:47.373><c>will </c><00:03:47.544><c>start </c><00:03:47.715><c>spreading. </c><00:03:47.886><c>For </c><00:03:48.057><c>me,</c>
+
+00:03:48.229 --> 00:03:48.239 align:start position:0%
+fly the values ​​will start spreading. For me,
+ 
+
+00:03:48.239 --> 00:03:50.750 align:start position:0%
+fly the values ​​will start spreading. For me,
+zero <00:03:48.573><c>one </c><00:03:48.907><c>two </c><00:03:49.241><c>three </c><00:03:49.575><c>four, </c><00:03:49.909><c>until </c><00:03:50.243><c>it </c><00:03:50.577><c>reaches</c>
+
+00:03:50.750 --> 00:03:50.760 align:start position:0%
+zero one two three four, until it reaches
+ 
+
+00:03:50.760 --> 00:03:52.309 align:start position:0%
+zero one two three four, until it reaches
+here, <00:03:52.080><c>the</c>
+
+00:03:52.309 --> 00:03:52.319 align:start position:0%
+here, the
+ 
+
+00:03:52.319 --> 00:03:54.470 align:start position:0%
+here, the
+values ​​<00:03:52.523><c>will </c><00:03:52.727><c>start </c><00:03:52.931><c>getting </c><00:03:53.135><c>printed. </c><00:03:53.339><c>Now </c><00:03:53.543><c>I </c><00:03:53.747><c>have </c><00:03:53.951><c>given </c><00:03:54.155><c>a </c><00:03:54.359><c>very</c>
+
+00:03:54.470 --> 00:03:54.480 align:start position:0%
+values ​​will start getting printed. Now I have given a very
+ 
+
+00:03:54.480 --> 00:03:56.030 align:start position:0%
+values ​​will start getting printed. Now I have given a very
+big <00:03:54.710><c>command. </c><00:03:54.940><c>If </c><00:03:55.170><c>there </c><00:03:55.400><c>are </c><00:03:55.630><c>too </c><00:03:55.860><c>many</c>
+
+00:03:56.030 --> 00:03:56.040 align:start position:0%
+big command. If there are too many
+ 
+
+00:03:56.040 --> 00:03:57.890 align:start position:0%
+big command. If there are too many
+zeros, <00:03:56.257><c>I </c><00:03:56.474><c>have </c><00:03:56.691><c>done </c><00:03:56.908><c>a </c><00:03:57.125><c>huge </c><00:03:57.342><c>excess </c><00:03:57.559><c>with </c><00:03:57.776><c>it.</c>
+
+00:03:57.890 --> 00:03:57.900 align:start position:0%
+zeros, I have done a huge excess with it.
+ 
+
+00:03:57.900 --> 00:04:01.789 align:start position:0%
+zeros, I have done a huge excess with it.
+How <00:03:58.422><c>many </c><00:03:58.944><c>three </c><00:03:59.466><c>two </c><00:03:59.988><c>five </c><00:04:00.510><c>two </c><00:04:01.032><c>seven </c><00:04:01.554><c>five,</c>
+
+00:04:01.789 --> 00:04:01.799 align:start position:0%
+How many three two five two seven five,
+ 
+
+00:04:01.799 --> 00:04:03.229 align:start position:0%
+How many three two five two seven five,
+it <00:04:01.919><c>will </c><00:04:02.039><c>have </c><00:04:02.159><c>to </c><00:04:02.279><c>go </c><00:04:02.399><c>up </c><00:04:02.519><c>to </c><00:04:02.639><c>crores, </c><00:04:02.759><c>friend. </c><00:04:02.879><c>Where </c><00:04:02.999><c>is </c><00:04:03.119><c>it </c><00:04:03.239><c>going?</c>
+
+00:04:03.229 --> 00:04:03.239 align:start position:0%
+it will have to go up to crores, friend. Where is it going?
+ 
+
+00:04:03.239 --> 00:04:05.750 align:start position:0%
+it will have to go up to crores, friend. Where is it going?
+₹1 <00:04:03.423><c>lakh </c><00:04:03.607><c>has </c><00:04:03.791><c>already </c><00:04:03.975><c>gone, </c><00:04:04.159><c>now </c><00:04:04.343><c>it </c><00:04:04.527><c>has </c><00:04:04.711><c>to </c><00:04:04.895><c>go </c><00:04:05.079><c>up </c><00:04:05.263><c>to </c><00:04:05.447><c>5 </c><00:04:05.631><c>crores.</c>
+
+00:04:05.750 --> 00:04:05.760 align:start position:0%
+₹1 lakh has already gone, now it has to go up to 5 crores.
+ 
+
+00:04:05.760 --> 00:04:07.309 align:start position:0%
+₹1 lakh has already gone, now it has to go up to 5 crores.
+It <00:04:06.220><c>should </c><00:04:06.680><c>be </c><00:04:07.140><c>stopped,</c>
+
+00:04:07.309 --> 00:04:07.319 align:start position:0%
+It should be stopped,
+ 
+
+00:04:07.319 --> 00:04:10.250 align:start position:0%
+It should be stopped,
+friend. <00:04:07.564><c>Okay, </c><00:04:07.809><c>so </c><00:04:08.054><c>it </c><00:04:08.299><c>is </c><00:04:08.544><c>too </c><00:04:08.789><c>big.  </c><00:04:09.034><c>The </c><00:04:09.279><c>input </c><00:04:09.524><c>has </c><00:04:09.769><c>been </c><00:04:10.014><c>given,</c>
+
+00:04:10.250 --> 00:04:10.260 align:start position:0%
+friend. Okay, so it is too big.  The input has been given,
+ 
+
+00:04:10.260 --> 00:04:11.750 align:start position:0%
+friend. Okay, so it is too big.  The input has been given,
+it <00:04:10.432><c>should </c><00:04:10.604><c>be </c><00:04:10.776><c>given </c><00:04:10.948><c>in </c><00:04:11.120><c>a </c><00:04:11.292><c>shorter </c><00:04:11.464><c>form, </c><00:04:11.636><c>but</c>
+
+00:04:11.750 --> 00:04:11.760 align:start position:0%
+it should be given in a shorter form, but
+ 
+
+00:04:11.760 --> 00:04:14.390 align:start position:0%
+it should be given in a shorter form, but
+as <00:04:11.965><c>I </c><00:04:12.170><c>wanted </c><00:04:12.375><c>to </c><00:04:12.580><c>tell </c><00:04:12.785><c>you </c><00:04:12.990><c>that </c><00:04:13.195><c>it </c><00:04:13.400><c>does</c>
+
+00:04:14.390 --> 00:04:14.400 align:start position:0%
+as I wanted to tell you that it does
+ 
+
+00:04:14.400 --> 00:04:16.610 align:start position:0%
+as I wanted to tell you that it does
+not <00:04:14.750><c>return </c><00:04:15.100><c>anything </c><00:04:15.450><c>after </c><00:04:15.800><c>being </c><00:04:16.150><c>executed </c><00:04:16.500><c>directly,</c>
+
+00:04:16.610 --> 00:04:16.620 align:start position:0%
+not return anything after being executed directly,
+ 
+
+00:04:16.620 --> 00:04:18.650 align:start position:0%
+not return anything after being executed directly,
+but <00:04:16.979><c>it </c><00:04:17.338><c>executes </c><00:04:17.697><c>the </c><00:04:18.056><c>on-d </c><00:04:18.415><c>flag.</c>
+
+00:04:18.650 --> 00:04:18.660 align:start position:0%
+but it executes the on-d flag.
+ 
+
+00:04:18.660 --> 00:04:20.810 align:start position:0%
+but it executes the on-d flag.
+You <00:04:18.812><c>guys </c><00:04:18.964><c>understand </c><00:04:19.116><c>the </c><00:04:19.268><c>meaning </c><00:04:19.420><c>of </c><00:04:19.572><c>this, </c><00:04:19.724><c>if </c><00:04:19.876><c>I </c><00:04:20.028><c>had </c><00:04:20.180><c>done </c><00:04:20.332><c>the </c><00:04:20.484><c>same </c><00:04:20.636><c>thing</c>
+
+00:04:20.810 --> 00:04:20.820 align:start position:0%
+You guys understand the meaning of this, if I had done the same thing
+ 
+
+00:04:20.820 --> 00:04:23.870 align:start position:0%
+You guys understand the meaning of this, if I had done the same thing
+with <00:04:21.081><c>a </c><00:04:21.342><c>short </c><00:04:21.603><c>list, </c><00:04:21.864><c>then </c><00:04:22.125><c>this </c><00:04:22.386><c>function </c><00:04:22.647><c>would </c><00:04:22.908><c>have </c><00:04:23.169><c>taken </c><00:04:23.430><c>so </c><00:04:23.691><c>much</c>
+
+00:04:23.870 --> 00:04:23.880 align:start position:0%
+with a short list, then this function would have taken so much
+ 
+
+00:04:23.880 --> 00:04:26.330 align:start position:0%
+with a short list, then this function would have taken so much
+time <00:04:24.070><c>to </c><00:04:24.260><c>run </c><00:04:24.450><c>that </c><00:04:24.640><c>it </c><00:04:24.830><c>would </c><00:04:25.020><c>have </c><00:04:25.210><c>had </c><00:04:25.400><c>to </c><00:04:25.590><c>create </c><00:04:25.780><c>a </c><00:04:25.970><c>list</c>
+
+00:04:26.330 --> 00:04:26.340 align:start position:0%
+time to run that it would have had to create a list
+ 
+
+00:04:26.340 --> 00:04:28.610 align:start position:0%
+time to run that it would have had to create a list
+in <00:04:26.614><c>the </c><00:04:26.888><c>memory </c><00:04:27.162><c>and </c><00:04:27.436><c>along </c><00:04:27.710><c>with </c><00:04:27.984><c>that, </c><00:04:28.258><c>that</c>
+
+00:04:28.610 --> 00:04:30.770 align:start position:0%
+in the memory and along with that, that
+ 
+
+00:04:30.770 --> 00:04:30.780 align:start position:0%
+ 
+ 
+
+00:04:30.780 --> 00:04:32.810 align:start position:0%
+ 
+list <00:04:30.930><c>is </c><00:04:31.080><c>always </c><00:04:31.230><c>present </c><00:04:31.380><c>in </c><00:04:31.530><c>our </c><00:04:31.680><c>program </c><00:04:31.830><c>and </c><00:04:31.980><c>then </c><00:04:32.130><c>we </c><00:04:32.280><c>treat </c><00:04:32.430><c>that </c><00:04:32.580><c>list</c>
+
+00:04:32.810 --> 00:04:32.820 align:start position:0%
+list is always present in our program and then we treat that list
+ 
+
+00:04:32.820 --> 00:04:35.390 align:start position:0%
+list is always present in our program and then we treat that list
+and <00:04:33.097><c>with </c><00:04:33.374><c>the </c><00:04:33.651><c>help </c><00:04:33.928><c>of </c><00:04:34.205><c>for </c><00:04:34.482><c>loop, </c><00:04:34.759><c>just </c><00:04:35.036><c>imagine</c>
+
+00:04:35.390 --> 00:04:35.400 align:start position:0%
+and with the help of for loop, just imagine
+ 
+
+00:04:35.400 --> 00:04:37.909 align:start position:0%
+and with the help of for loop, just imagine
+how <00:04:35.634><c>much </c><00:04:35.868><c>memory </c><00:04:36.102><c>our </c><00:04:36.336><c>program </c><00:04:36.570><c>would </c><00:04:36.804><c>be </c><00:04:37.038><c>using </c><00:04:37.272><c>at </c><00:04:37.506><c>one </c><00:04:37.740><c>time,</c>
+
+00:04:37.909 --> 00:04:37.919 align:start position:0%
+how much memory our program would be using at one time,
+ 
+
+00:04:37.919 --> 00:04:40.430 align:start position:0%
+how much memory our program would be using at one time,
+it <00:04:38.719><c>definitely </c><00:04:39.519><c>does </c><00:04:40.319><c>not</c>
+
+00:04:40.430 --> 00:04:40.440 align:start position:0%
+it definitely does not
+ 
+
+00:04:40.440 --> 00:04:43.510 align:start position:0%
+it definitely does not
+go, <00:04:40.728><c>so </c><00:04:41.016><c>this </c><00:04:41.304><c>kind </c><00:04:41.592><c>of </c><00:04:41.880><c>experiment </c><00:04:42.168><c>can </c><00:04:42.456><c>be </c><00:04:42.744><c>done </c><00:04:43.032><c>with </c><00:04:43.320><c>the</c>
+
+00:04:43.510 --> 00:04:43.520 align:start position:0%
+go, so this kind of experiment can be done with the
+ 
+
+00:04:43.520 --> 00:04:46.490 align:start position:0%
+go, so this kind of experiment can be done with the
+help <00:04:43.831><c>of </c><00:04:44.142><c>for </c><00:04:44.453><c>loop. </c><00:04:44.764><c>Now </c><00:04:45.075><c>what </c><00:04:45.386><c>are </c><00:04:45.697><c>the </c><00:04:46.008><c>benefits </c><00:04:46.319><c>of</c>
+
+00:04:46.490 --> 00:04:46.500 align:start position:0%
+help of for loop. Now what are the benefits of
+ 
+
+00:04:46.500 --> 00:04:49.430 align:start position:0%
+help of for loop. Now what are the benefits of
+using <00:04:46.985><c>a </c><00:04:47.470><c>generator, </c><00:04:47.955><c>I </c><00:04:48.440><c>am</c>
+
+00:04:49.430 --> 00:04:49.440 align:start position:0%
+using a generator, I am
+ 
+
+00:04:49.440 --> 00:04:50.689 align:start position:0%
+using a generator, I am
+not <00:04:49.679><c>talking </c><00:04:49.918><c>about </c><00:04:50.157><c>the </c><00:04:50.396><c>home-made </c><00:04:50.635><c>generator</c>
+
+00:04:50.689 --> 00:04:50.699 align:start position:0%
+not talking about the home-made generator
+ 
+
+00:04:50.699 --> 00:04:52.610 align:start position:0%
+not talking about the home-made generator
+which <00:04:50.916><c>runs </c><00:04:51.133><c>with </c><00:04:51.350><c>a </c><00:04:51.567><c>handle, </c><00:04:51.784><c>do </c><00:04:52.001><c>not </c><00:04:52.218><c>think </c><00:04:52.435><c>that</c>
+
+00:04:52.610 --> 00:04:52.620 align:start position:0%
+which runs with a handle, do not think that
+ 
+
+00:04:52.620 --> 00:04:54.350 align:start position:0%
+which runs with a handle, do not think that
+this <00:04:52.815><c>is </c><00:04:53.010><c>different, </c><00:04:53.205><c>this </c><00:04:53.400><c>is </c><00:04:53.595><c>a </c><00:04:53.790><c>Python </c><00:04:53.985><c>generator, </c><00:04:54.180><c>do</c>
+
+00:04:54.350 --> 00:04:54.360 align:start position:0%
+this is different, this is a Python generator, do
+ 
+
+00:04:54.360 --> 00:04:57.710 align:start position:0%
+this is different, this is a Python generator, do
+not <00:04:54.614><c>get </c><00:04:54.868><c>the </c><00:04:55.122><c>impression </c><00:04:55.376><c>that </c><00:04:55.630><c>it </c><00:04:55.884><c>should </c><00:04:56.138><c>be </c><00:04:56.392><c>run </c><00:04:56.646><c>with </c><00:04:56.900><c>a </c><00:04:57.154><c>handle </c><00:04:57.408><c>and</c>
+
+00:04:57.710 --> 00:04:57.720 align:start position:0%
+not get the impression that it should be run with a handle and
+ 
+
+00:04:57.720 --> 00:05:01.430 align:start position:0%
+not get the impression that it should be run with a handle and
+then <00:04:58.240><c>run </c><00:04:58.760><c>the </c><00:04:59.280><c>automatic </c><00:04:59.800><c>one, </c><00:05:00.320><c>these </c><00:05:00.840><c>generators</c>
+
+00:05:01.430 --> 00:05:01.440 align:start position:0%
+then run the automatic one, these generators
+ 
+
+00:05:01.440 --> 00:05:03.530 align:start position:0%
+then run the automatic one, these generators
+offer <00:05:01.657><c>benefits </c><00:05:01.874><c>over </c><00:05:02.091><c>other </c><00:05:02.308><c>types </c><00:05:02.525><c>of </c><00:05:02.742><c>sequences, </c><00:05:02.959><c>such </c><00:05:03.176><c>as</c>
+
+00:05:03.530 --> 00:05:03.540 align:start position:0%
+offer benefits over other types of sequences, such as
+ 
+
+00:05:03.540 --> 00:05:05.510 align:start position:0%
+offer benefits over other types of sequences, such as
+lists <00:05:03.900><c>and </c><00:05:04.260><c>sets, </c><00:05:04.620><c>see </c><00:05:04.980><c>friend, </c><00:05:05.340><c>list-</c>
+
+00:05:05.510 --> 00:05:05.520 align:start position:0%
+lists and sets, see friend, list-
+ 
+
+00:05:05.520 --> 00:05:07.790 align:start position:0%
+lists and sets, see friend, list-
+apparent <00:05:05.970><c>sets </c><00:05:06.420><c>store </c><00:05:06.870><c>vertical </c><00:05:07.320><c>values.</c>
+
+00:05:07.790 --> 00:05:07.800 align:start position:0%
+apparent sets store vertical values.
+ 
+
+00:05:07.800 --> 00:05:09.950 align:start position:0%
+apparent sets store vertical values.
+What <00:05:08.310><c>is </c><00:05:08.820><c>a </c><00:05:09.330><c>generator? </c><00:05:09.840><c>It</c>
+
+00:05:09.950 --> 00:05:09.960 align:start position:0%
+What is a generator? It
+ 
+
+00:05:09.960 --> 00:05:11.990 align:start position:0%
+What is a generator? It
+stores <00:05:10.440><c>information, </c><00:05:10.920><c>yields </c><00:05:11.400><c>information, </c><00:05:11.880><c>and</c>
+
+00:05:11.990 --> 00:05:12.000 align:start position:0%
+stores information, yields information, and
+ 
+
+00:05:12.000 --> 00:05:13.850 align:start position:0%
+stores information, yields information, and
+generates <00:05:12.231><c>values ​​</c><00:05:12.462><c>on </c><00:05:12.693><c>the </c><00:05:12.924><c>fly. </c><00:05:13.155><c>Okay, </c><00:05:13.386><c>so </c><00:05:13.617><c>the</c>
+
+00:05:13.850 --> 00:05:13.860 align:start position:0%
+generates values ​​on the fly. Okay, so the
+ 
+
+00:05:13.860 --> 00:05:16.870 align:start position:0%
+generates values ​​on the fly. Okay, so the
+benefits <00:05:14.108><c>of </c><00:05:14.356><c>a </c><00:05:14.604><c>generator </c><00:05:14.852><c>are </c><00:05:15.100><c>that </c><00:05:15.348><c>it </c><00:05:15.596><c>generates</c>
+
+00:05:16.870 --> 00:05:16.880 align:start position:0%
+benefits of a generator are that it generates
+ 
+
+00:05:16.880 --> 00:05:19.430 align:start position:0%
+benefits of a generator are that it generates
+values ​​<00:05:17.192><c>on </c><00:05:17.504><c>the </c><00:05:17.816><c>fly. </c><00:05:18.128><c>On </c><00:05:18.440><c>the </c><00:05:18.752><c>fly </c><00:05:19.064><c>means </c><00:05:19.376><c>it</c>
+
+00:05:19.430 --> 00:05:19.440 align:start position:0%
+values ​​on the fly. On the fly means it
+ 
+
+00:05:19.440 --> 00:05:22.129 align:start position:0%
+values ​​on the fly. On the fly means it
+generates <00:05:19.762><c>values ​​</c><00:05:20.084><c>on </c><00:05:20.406><c>the </c><00:05:20.728><c>fly. </c><00:05:21.050><c>Rather </c><00:05:21.372><c>than </c><00:05:21.694><c>having </c><00:05:22.016><c>to</c>
+
+00:05:22.129 --> 00:05:22.139 align:start position:0%
+generates values ​​on the fly. Rather than having to
+ 
+
+00:05:22.139 --> 00:05:23.930 align:start position:0%
+generates values ​​on the fly. Rather than having to
+create <00:05:22.659><c>and </c><00:05:23.179><c>store </c><00:05:23.699><c>the</c>
+
+00:05:23.930 --> 00:05:23.940 align:start position:0%
+create and store the
+ 
+
+00:05:23.940 --> 00:05:26.749 align:start position:0%
+create and store the
+entire <00:05:24.155><c>sequence </c><00:05:24.370><c>in </c><00:05:24.585><c>memory, </c><00:05:24.800><c>if </c><00:05:25.015><c>we </c><00:05:25.230><c>store </c><00:05:25.445><c>the </c><00:05:25.660><c>entire </c><00:05:25.875><c>sequence </c><00:05:26.090><c>in </c><00:05:26.305><c>memory, </c><00:05:26.520><c>I</c>
+
+00:05:26.749 --> 00:05:26.759 align:start position:0%
+entire sequence in memory, if we store the entire sequence in memory, I
+ 
+
+00:05:26.759 --> 00:05:28.070 align:start position:0%
+entire sequence in memory, if we store the entire sequence in memory, I
+told <00:05:27.960><c>you</c>
+
+00:05:28.070 --> 00:05:28.080 align:start position:0%
+told you
+ 
+
+00:05:28.080 --> 00:05:30.770 align:start position:0%
+told you
+how <00:05:28.346><c>much </c><00:05:28.612><c>memory </c><00:05:28.878><c>our </c><00:05:29.144><c>program </c><00:05:29.410><c>will </c><00:05:29.676><c>take </c><00:05:29.942><c>up. </c><00:05:30.208><c>It's </c><00:05:30.474><c>a</c>
+
+00:05:30.770 --> 00:05:30.780 align:start position:0%
+how much memory our program will take up. It's a
+ 
+
+00:05:30.780 --> 00:05:33.950 align:start position:0%
+how much memory our program will take up. It's a
+powerful <00:05:31.515><c>tool </c><00:05:32.250><c>for </c><00:05:32.985><c>working </c><00:05:33.720><c>with</c>
+
+00:05:33.950 --> 00:05:33.960 align:start position:0%
+powerful tool for working with
+ 
+
+00:05:33.960 --> 00:05:36.850 align:start position:0%
+powerful tool for working with
+large <00:05:34.109><c>and </c><00:05:34.258><c>complex </c><00:05:34.407><c>data. </c><00:05:34.556><c>As </c><00:05:34.705><c>I </c><00:05:34.854><c>told </c><00:05:35.003><c>you, </c><00:05:35.152><c>if </c><00:05:35.301><c>we </c><00:05:35.450><c>have </c><00:05:35.599><c>to </c><00:05:35.748><c>do</c>
+
+00:05:36.850 --> 00:05:39.969 align:start position:0%
+large and complex data. As I told you, if we have to do
+ 
+
+00:05:39.969 --> 00:05:39.979 align:start position:0%
+ 
+ 
+
+00:05:39.979 --> 00:05:42.950 align:start position:0%
+ 
+calculations <00:05:40.179><c>on </c><00:05:40.379><c>the </c><00:05:40.579><c>data </c><00:05:40.779><c>set, </c><00:05:40.979><c>it </c><00:05:41.179><c>will </c><00:05:41.379><c>be </c><00:05:41.579><c>plain </c><00:05:41.779><c>numbers. </c><00:05:41.979><c>If </c><00:05:42.179><c>we </c><00:05:42.379><c>have </c><00:05:42.579><c>to </c><00:05:42.779><c>do</c>
+
+00:05:42.950 --> 00:05:42.960 align:start position:0%
+calculations on the data set, it will be plain numbers. If we have to do
+ 
+
+00:05:42.960 --> 00:05:45.290 align:start position:0%
+calculations on the data set, it will be plain numbers. If we have to do
+calculations, <00:05:44.070><c>then </c><00:05:45.180><c>obviously</c>
+
+00:05:45.290 --> 00:05:45.300 align:start position:0%
+calculations, then obviously
+ 
+
+00:05:45.300 --> 00:05:47.570 align:start position:0%
+calculations, then obviously
+we <00:05:45.591><c>won't </c><00:05:45.882><c>do </c><00:05:46.173><c>those </c><00:05:46.464><c>calculations </c><00:05:46.755><c>for </c><00:05:47.046><c>every </c><00:05:47.337><c>value.</c>
+
+00:05:47.570 --> 00:05:47.580 align:start position:0%
+we won't do those calculations for every value.
+ 
+
+00:05:47.580 --> 00:05:48.950 align:start position:0%
+we won't do those calculations for every value.
+Right <00:05:48.000><c>now, </c><00:05:48.420><c>we're </c><00:05:48.840><c>just</c>
+
+00:05:48.950 --> 00:05:48.960 align:start position:0%
+Right now, we're just
+ 
+
+00:05:48.960 --> 00:05:51.170 align:start position:0%
+Right now, we're just
+printing <00:05:49.356><c>the </c><00:05:49.752><c>values. </c><00:05:50.148><c>This </c><00:05:50.544><c>is </c><00:05:50.940><c>very</c>
+
+00:05:51.170 --> 00:05:51.180 align:start position:0%
+printing the values. This is very
+ 
+
+00:05:51.180 --> 00:05:53.930 align:start position:0%
+printing the values. This is very
+simple <00:05:51.487><c>here, </c><00:05:51.794><c>so </c><00:05:52.101><c>it's </c><00:05:52.408><c>the </c><00:05:52.715><c>simplest </c><00:05:53.022><c>form. </c><00:05:53.329><c>But </c><00:05:53.636><c>if</c>
+
+00:05:53.930 --> 00:05:53.940 align:start position:0%
+simple here, so it's the simplest form. But if
+ 
+
+00:05:53.940 --> 00:05:55.670 align:start position:0%
+simple here, so it's the simplest form. But if
+I <00:05:54.127><c>did </c><00:05:54.314><c>something </c><00:05:54.501><c>like </c><00:05:54.688><c>this, </c><00:05:54.875><c>we're </c><00:05:55.062><c>applying </c><00:05:55.249><c>some </c><00:05:55.436><c>data</c>
+
+00:05:55.670 --> 00:05:55.680 align:start position:0%
+I did something like this, we're applying some data
+ 
+
+00:05:55.680 --> 00:05:57.409 align:start position:0%
+I did something like this, we're applying some data
+science, <00:05:57.060><c>applying</c>
+
+00:05:57.409 --> 00:05:57.419 align:start position:0%
+science, applying
+ 
+
+00:05:57.419 --> 00:05:59.930 align:start position:0%
+science, applying
+two <00:05:58.004><c>network </c><00:05:58.589><c>calls </c><00:05:59.174><c>to </c><00:05:59.759><c>each</c>
+
+00:05:59.930 --> 00:05:59.940 align:start position:0%
+two network calls to each
+ 
+
+00:05:59.940 --> 00:06:01.610 align:start position:0%
+two network calls to each
+particular <00:06:00.112><c>value. </c><00:06:00.284><c>That </c><00:06:00.456><c>is, </c><00:06:00.628><c>before </c><00:06:00.800><c>a </c><00:06:00.972><c>yield, </c><00:06:01.144><c>there </c><00:06:01.316><c>are</c>
+
+00:06:01.610 --> 00:06:01.620 align:start position:0%
+particular value. That is, before a yield, there are
+ 
+
+00:06:01.620 --> 00:06:04.550 align:start position:0%
+particular value. That is, before a yield, there are
+some <00:06:02.880><c>complex</c>
+
+00:06:04.550 --> 00:06:04.560 align:start position:0%
+some complex
+ 
+
+00:06:04.560 --> 00:06:08.210 align:start position:0%
+some complex
+computations <00:06:05.640><c>here. </c><00:06:06.720><c>So, </c><00:06:07.800><c>complex</c>
+
+00:06:08.210 --> 00:06:08.220 align:start position:0%
+computations here. So, complex
+ 
+
+00:06:08.220 --> 00:06:11.450 align:start position:0%
+computations here. So, complex
+computations <00:06:08.475><c>have </c><00:06:08.730><c>to </c><00:06:08.985><c>happen.  </c><00:06:09.240><c>It </c><00:06:09.495><c>will </c><00:06:09.750><c>have </c><00:06:10.005><c>to </c><00:06:10.260><c>be </c><00:06:10.515><c>done </c><00:06:10.770><c>for </c><00:06:11.025><c>every </c><00:06:11.280><c>value,</c>
+
+00:06:11.450 --> 00:06:11.460 align:start position:0%
+computations have to happen.  It will have to be done for every value,
+ 
+
+00:06:11.460 --> 00:06:13.909 align:start position:0%
+computations have to happen.  It will have to be done for every value,
+okay, <00:06:11.725><c>those </c><00:06:11.990><c>computations </c><00:06:12.255><c>will </c><00:06:12.520><c>have </c><00:06:12.785><c>to </c><00:06:13.050><c>be </c><00:06:13.315><c>done</c>
+
+00:06:13.909 --> 00:06:13.919 align:start position:0%
+okay, those computations will have to be done
+ 
+
+00:06:13.919 --> 00:06:15.730 align:start position:0%
+okay, those computations will have to be done
+for <00:06:14.219><c>every </c><00:06:14.519><c>value, </c><00:06:14.819><c>which </c><00:06:15.119><c>will</c>
+
+00:06:15.730 --> 00:06:15.740 align:start position:0%
+for every value, which will
+ 
+
+00:06:15.740 --> 00:06:17.990 align:start position:0%
+for every value, which will
+obviously <00:06:16.045><c>take </c><00:06:16.350><c>a </c><00:06:16.655><c>lot </c><00:06:16.960><c>of </c><00:06:17.265><c>time, </c><00:06:17.570><c>friend, </c><00:06:17.875><c>if</c>
+
+00:06:17.990 --> 00:06:18.000 align:start position:0%
+obviously take a lot of time, friend, if
+ 
+
+00:06:18.000 --> 00:06:19.490 align:start position:0%
+obviously take a lot of time, friend, if
+we <00:06:18.440><c>generate </c><00:06:18.880><c>so </c><00:06:19.320><c>many</c>
+
+00:06:19.490 --> 00:06:19.500 align:start position:0%
+we generate so many
+ 
+
+00:06:19.500 --> 00:06:21.170 align:start position:0%
+we generate so many
+values ​​<00:06:19.800><c>simultaneously, </c><00:06:20.100><c>first </c><00:06:20.400><c>of </c><00:06:20.700><c>all, </c><00:06:21.000><c>those</c>
+
+00:06:21.170 --> 00:06:21.180 align:start position:0%
+values ​​simultaneously, first of all, those
+ 
+
+00:06:21.180 --> 00:06:22.670 align:start position:0%
+values ​​simultaneously, first of all, those
+computations <00:06:21.369><c>will </c><00:06:21.558><c>be </c><00:06:21.747><c>time </c><00:06:21.936><c>consuming, </c><00:06:22.125><c>okay, </c><00:06:22.314><c>because</c>
+
+00:06:22.670 --> 00:06:22.680 align:start position:0%
+computations will be time consuming, okay, because
+ 
+
+00:06:22.680 --> 00:06:24.650 align:start position:0%
+computations will be time consuming, okay, because
+those <00:06:22.879><c>computations </c><00:06:23.078><c>will </c><00:06:23.277><c>be </c><00:06:23.476><c>done </c><00:06:23.675><c>for </c><00:06:23.874><c>all </c><00:06:24.073><c>the </c><00:06:24.272><c>values, </c><00:06:24.471><c>if</c>
+
+00:06:24.650 --> 00:06:24.660 align:start position:0%
+those computations will be done for all the values, if
+ 
+
+00:06:24.660 --> 00:06:26.029 align:start position:0%
+those computations will be done for all the values, if
+we <00:06:24.860><c>store </c><00:06:25.060><c>this </c><00:06:25.260><c>thing </c><00:06:25.460><c>in </c><00:06:25.660><c>a </c><00:06:25.860><c>list,</c>
+
+00:06:26.029 --> 00:06:26.039 align:start position:0%
+we store this thing in a list,
+ 
+
+00:06:26.039 --> 00:06:28.309 align:start position:0%
+we store this thing in a list,
+secondly, <00:06:26.313><c>how </c><00:06:26.587><c>much </c><00:06:26.861><c>memory </c><00:06:27.135><c>will </c><00:06:27.409><c>it </c><00:06:27.683><c>consume, </c><00:06:27.957><c>friend,</c>
+
+00:06:28.309 --> 00:06:28.319 align:start position:0%
+secondly, how much memory will it consume, friend,
+ 
+
+00:06:28.319 --> 00:06:29.990 align:start position:0%
+secondly, how much memory will it consume, friend,
+let's <00:06:28.550><c>hold </c><00:06:28.781><c>on, </c><00:06:29.012><c>it </c><00:06:29.243><c>is </c><00:06:29.474><c>taking </c><00:06:29.705><c>time </c><00:06:29.936><c>and</c>
+
+00:06:29.990 --> 00:06:30.000 align:start position:0%
+let's hold on, it is taking time and
+ 
+
+00:06:30.000 --> 00:06:32.029 align:start position:0%
+let's hold on, it is taking time and
+memory, <00:06:30.265><c>it </c><00:06:30.530><c>is </c><00:06:30.795><c>better </c><00:06:31.060><c>to </c><00:06:31.325><c>keep </c><00:06:31.590><c>generating </c><00:06:31.855><c>the</c>
+
+00:06:32.029 --> 00:06:32.039 align:start position:0%
+memory, it is better to keep generating the
+ 
+
+00:06:32.039 --> 00:06:34.689 align:start position:0%
+memory, it is better to keep generating the
+values ​​<00:06:32.299><c>one </c><00:06:32.559><c>by </c><00:06:32.819><c>one </c><00:06:33.079><c>as </c><00:06:33.339><c>and </c><00:06:33.599><c>when </c><00:06:33.859><c>we </c><00:06:34.119><c>need </c><00:06:34.379><c>them,</c>
+
+00:06:34.689 --> 00:06:34.699 align:start position:0%
+values ​​one by one as and when we need them,
+ 
+
+00:06:34.699 --> 00:06:38.029 align:start position:0%
+values ​​one by one as and when we need them,
+and <00:06:35.235><c>keep </c><00:06:35.771><c>doing </c><00:06:36.307><c>what </c><00:06:36.843><c>is </c><00:06:37.379><c>here, </c><00:06:37.915><c>so</c>
+
+00:06:38.029 --> 00:06:38.039 align:start position:0%
+and keep doing what is here, so
+ 
+
+00:06:38.039 --> 00:06:39.890 align:start position:0%
+and keep doing what is here, so
+as <00:06:38.299><c>I </c><00:06:38.559><c>make </c><00:06:38.819><c>the </c><00:06:39.079><c>next </c><00:06:39.339><c>call, </c><00:06:39.599><c>the</c>
+
+00:06:39.890 --> 00:06:39.900 align:start position:0%
+as I make the next call, the
+ 
+
+00:06:39.900 --> 00:06:41.330 align:start position:0%
+as I make the next call, the
+next <00:06:40.026><c>value </c><00:06:40.152><c>is </c><00:06:40.278><c>stored </c><00:06:40.404><c>in </c><00:06:40.530><c>my </c><00:06:40.656><c>generator, </c><00:06:40.782><c>it </c><00:06:40.908><c>will </c><00:06:41.034><c>keep </c><00:06:41.160><c>getting</c>
+
+00:06:41.330 --> 00:06:41.340 align:start position:0%
+next value is stored in my generator, it will keep getting
+ 
+
+00:06:41.340 --> 00:06:43.430 align:start position:0%
+next value is stored in my generator, it will keep getting
+generated, <00:06:41.688><c>it </c><00:06:42.036><c>will </c><00:06:42.384><c>keep </c><00:06:42.732><c>getting </c><00:06:43.080><c>generated,</c>
+
+00:06:43.430 --> 00:06:43.440 align:start position:0%
+generated, it will keep getting generated,
+ 
+
+00:06:43.440 --> 00:06:45.170 align:start position:0%
+generated, it will keep getting generated,
+here <00:06:44.069><c>if </c><00:06:44.698><c>I</c>
+
+00:06:45.170 --> 00:06:45.180 align:start position:0%
+here if I
+ 
+
+00:06:45.180 --> 00:06:46.610 align:start position:0%
+here if I
+want <00:06:45.351><c>to </c><00:06:45.522><c>generate </c><00:06:45.693><c>it </c><00:06:45.864><c>in </c><00:06:46.035><c>a </c><00:06:46.206><c>sequence, </c><00:06:46.377><c>then</c>
+
+00:06:46.610 --> 00:06:46.620 align:start position:0%
+want to generate it in a sequence, then
+ 
+
+00:06:46.620 --> 00:06:48.770 align:start position:0%
+want to generate it in a sequence, then
+I <00:06:47.040><c>can </c><00:06:47.460><c>do </c><00:06:47.880><c>it </c><00:06:48.300><c>like </c><00:06:48.720><c>this,</c>
+
+00:06:48.770 --> 00:06:48.780 align:start position:0%
+I can do it like this,
+ 
+
+00:06:48.780 --> 00:06:51.370 align:start position:0%
+I can do it like this,
+and <00:06:48.990><c>the </c><00:06:49.200><c>benefit </c><00:06:49.410><c>of </c><00:06:49.620><c>generator</c>
+
+00:06:51.370 --> 00:06:51.380 align:start position:0%
+and the benefit of generator
+ 
+
+00:06:51.380 --> 00:06:54.770 align:start position:0%
+and the benefit of generator
+means <00:06:51.678><c>that </c><00:06:51.976><c>friend, </c><00:06:52.274><c>I </c><00:06:52.572><c>don't </c><00:06:52.870><c>do </c><00:06:53.168><c>all </c><00:06:53.466><c>the </c><00:06:53.764><c>work </c><00:06:54.062><c>at </c><00:06:54.360><c>once, </c><00:06:54.658><c>keep</c>
+
+00:06:54.770 --> 00:06:54.780 align:start position:0%
+means that friend, I don't do all the work at once, keep
+ 
+
+00:06:54.780 --> 00:06:56.570 align:start position:0%
+means that friend, I don't do all the work at once, keep
+postponing <00:06:55.116><c>the </c><00:06:55.452><c>work, </c><00:06:55.788><c>once </c><00:06:56.124><c>I </c><00:06:56.460><c>get</c>
+
+00:06:56.570 --> 00:06:56.580 align:start position:0%
+postponing the work, once I get
+ 
+
+00:06:56.580 --> 00:06:58.189 align:start position:0%
+postponing the work, once I get
+one <00:06:56.777><c>value, </c><00:06:56.974><c>then </c><00:06:57.171><c>I </c><00:06:57.368><c>will </c><00:06:57.565><c>do </c><00:06:57.762><c>the </c><00:06:57.959><c>next</c>
+
+00:06:58.189 --> 00:06:58.199 align:start position:0%
+one value, then I will do the next
+ 
+
+00:06:58.199 --> 00:06:59.990 align:start position:0%
+one value, then I will do the next
+value <00:06:58.535><c>computation </c><00:06:58.871><c>later, </c><00:06:59.207><c>which </c><00:06:59.543><c>is </c><00:06:59.879><c>a</c>
+
+00:06:59.990 --> 00:07:00.000 align:start position:0%
+value computation later, which is a
+ 
+
+00:07:00.000 --> 00:07:01.790 align:start position:0%
+value computation later, which is a
+good <00:07:00.210><c>thing, </c><00:07:00.420><c>those </c><00:07:00.630><c>lazy </c><00:07:00.840><c>people </c><00:07:01.050><c>do </c><00:07:01.260><c>not </c><00:07:01.470><c>get </c><00:07:01.680><c>tired,</c>
+
+00:07:01.790 --> 00:07:01.800 align:start position:0%
+good thing, those lazy people do not get tired,
+ 
+
+00:07:01.800 --> 00:07:03.950 align:start position:0%
+good thing, those lazy people do not get tired,
+okay, <00:07:02.310><c>so </c><00:07:02.820><c>generators </c><00:07:03.330><c>are </c><00:07:03.840><c>lazy</c>
+
+00:07:03.950 --> 00:07:03.960 align:start position:0%
+okay, so generators are lazy
+ 
+
+00:07:03.960 --> 00:07:05.830 align:start position:0%
+okay, so generators are lazy
+Lazy <00:07:04.380><c>means </c><00:07:04.800><c>that </c><00:07:05.220><c>it</c>
+
+00:07:05.830 --> 00:07:05.840 align:start position:0%
+Lazy means that it
+ 
+
+00:07:05.840 --> 00:07:09.230 align:start position:0%
+Lazy means that it
+slows <00:07:06.386><c>down </c><00:07:06.932><c>the </c><00:07:07.478><c>computation, </c><00:07:08.024><c>the </c><00:07:08.570><c>values ​​</c><00:07:09.116><c>are</c>
+
+00:07:09.230 --> 00:07:09.240 align:start position:0%
+slows down the computation, the values ​​are
+ 
+
+00:07:09.240 --> 00:07:11.210 align:start position:0%
+slows down the computation, the values ​​are
+called <00:07:09.387><c>yield. </c><00:07:09.534><c>I </c><00:07:09.681><c>will </c><00:07:09.828><c>generate </c><00:07:09.975><c>them </c><00:07:10.122><c>later </c><00:07:10.269><c>and </c><00:07:10.416><c>give </c><00:07:10.563><c>them </c><00:07:10.710><c>to </c><00:07:10.857><c>you.</c>
+
+00:07:11.210 --> 00:07:13.309 align:start position:0%
+called yield. I will generate them later and give them to you.
+ 
+
+00:07:13.309 --> 00:07:13.319 align:start position:0%
+ 
+ 
+
+00:07:13.319 --> 00:07:14.870 align:start position:0%
+ 
+Don't <00:07:13.425><c>take </c><00:07:13.531><c>all </c><00:07:13.637><c>the </c><00:07:13.743><c>values ​​</c><00:07:13.849><c>right </c><00:07:13.955><c>now, </c><00:07:14.061><c>take </c><00:07:14.167><c>them </c><00:07:14.273><c>when </c><00:07:14.379><c>you </c><00:07:14.485><c>need </c><00:07:14.591><c>them. </c><00:07:14.697><c>Okay,</c>
+
+00:07:14.870 --> 00:07:14.880 align:start position:0%
+Don't take all the values ​​right now, take them when you need them. Okay,
+ 
+
+00:07:14.880 --> 00:07:17.090 align:start position:0%
+Don't take all the values ​​right now, take them when you need them. Okay,
+right <00:07:15.106><c>now, </c><00:07:15.332><c>run </c><00:07:15.558><c>less </c><00:07:15.784><c>than </c><00:07:16.010><c>this. </c><00:07:16.236><c>For </c><00:07:16.462><c>example, </c><00:07:16.688><c>if </c><00:07:16.914><c>you</c>
+
+00:07:17.090 --> 00:07:17.100 align:start position:0%
+right now, run less than this. For example, if you
+ 
+
+00:07:17.100 --> 00:07:18.590 align:start position:0%
+right now, run less than this. For example, if you
+ask <00:07:17.202><c>for </c><00:07:17.304><c>one </c><00:07:17.406><c>value </c><00:07:17.508><c>from </c><00:07:17.610><c>this </c><00:07:17.712><c>generator, </c><00:07:17.814><c>it </c><00:07:17.916><c>will </c><00:07:18.018><c>give </c><00:07:18.120><c>you </c><00:07:18.222><c>zero. </c><00:07:18.324><c>It </c><00:07:18.426><c>will </c><00:07:18.528><c>tell</c>
+
+00:07:18.590 --> 00:07:18.600 align:start position:0%
+ask for one value from this generator, it will give you zero. It will tell
+ 
+
+00:07:18.600 --> 00:07:20.510 align:start position:0%
+ask for one value from this generator, it will give you zero. It will tell
+you <00:07:18.786><c>to </c><00:07:18.972><c>tell </c><00:07:19.158><c>me </c><00:07:19.344><c>when </c><00:07:19.530><c>you </c><00:07:19.716><c>need </c><00:07:19.902><c>the </c><00:07:20.088><c>remaining </c><00:07:20.274><c>values.</c>
+
+00:07:20.510 --> 00:07:20.520 align:start position:0%
+you to tell me when you need the remaining values.
+ 
+
+00:07:20.520 --> 00:07:22.309 align:start position:0%
+you to tell me when you need the remaining values.
+Then <00:07:20.681><c>if </c><00:07:20.842><c>you </c><00:07:21.003><c>ask </c><00:07:21.164><c>for </c><00:07:21.325><c>the </c><00:07:21.486><c>next </c><00:07:21.647><c>value, </c><00:07:21.808><c>it </c><00:07:21.969><c>will </c><00:07:22.130><c>give</c>
+
+00:07:22.309 --> 00:07:23.870 align:start position:0%
+Then if you ask for the next value, it will give
+ 
+
+00:07:23.870 --> 00:07:23.880 align:start position:0%
+ 
+ 
+
+00:07:23.880 --> 00:07:25.909 align:start position:0%
+ 
+you <00:07:23.981><c>the </c><00:07:24.082><c>next </c><00:07:24.183><c>value. </c><00:07:24.284><c>It </c><00:07:24.385><c>will </c><00:07:24.486><c>give </c><00:07:24.587><c>you </c><00:07:24.688><c>one, </c><00:07:24.789><c>it </c><00:07:24.890><c>will </c><00:07:24.991><c>give </c><00:07:25.092><c>you </c><00:07:25.193><c>three.</c>
+
+00:07:25.909 --> 00:07:25.919 align:start position:0%
+you the next value. It will give you one, it will give you three.
+ 
+
+00:07:25.919 --> 00:07:27.770 align:start position:0%
+you the next value. It will give you one, it will give you three.
+What <00:07:26.099><c>will </c><00:07:26.279><c>this </c><00:07:26.459><c>do? </c><00:07:26.639><c>It </c><00:07:26.819><c>will </c><00:07:26.999><c>save </c><00:07:27.179><c>5 </c><00:07:27.359><c>crore </c><00:07:27.539><c>computers.</c>
+
+00:07:27.770 --> 00:07:27.780 align:start position:0%
+What will this do? It will save 5 crore computers.
+ 
+
+00:07:27.780 --> 00:07:30.110 align:start position:0%
+What will this do? It will save 5 crore computers.
+Okay, <00:07:28.320><c>so </c><00:07:28.860><c>I </c><00:07:29.400><c>hope </c><00:07:29.940><c>you</c>
+
+00:07:30.110 --> 00:07:30.120 align:start position:0%
+Okay, so I hope you
+ 
+
+00:07:30.120 --> 00:07:32.270 align:start position:0%
+Okay, so I hope you
+guys <00:07:30.420><c>have </c><00:07:30.720><c>understood </c><00:07:31.020><c>this. </c><00:07:31.320><c>Okay, </c><00:07:31.620><c>so</c>
+
+00:07:32.270 --> 00:07:32.280 align:start position:0%
+guys have understood this. Okay, so
+ 
+
+00:07:32.280 --> 00:07:34.850 align:start position:0%
+guys have understood this. Okay, so
+lazy <00:07:32.784><c>means </c><00:07:33.288><c>that </c><00:07:33.792><c>like, </c><00:07:34.296><c>generally, </c><00:07:34.800><c>you</c>
+
+00:07:34.850 --> 00:07:36.770 align:start position:0%
+lazy means that like, generally, you
+ 
+
+00:07:36.770 --> 00:07:36.780 align:start position:0%
+ 
+ 
+
+00:07:36.780 --> 00:07:39.529 align:start position:0%
+ 
+generate <00:07:37.079><c>all </c><00:07:37.378><c>the </c><00:07:37.677><c>values ​​</c><00:07:37.976><c>in </c><00:07:38.275><c>a </c><00:07:38.574><c>more </c><00:07:38.873><c>efficient </c><00:07:39.172><c>memory-friendly </c><00:07:39.471><c>manner.</c>
+
+00:07:39.529 --> 00:07:41.029 align:start position:0%
+generate all the values ​​in a more efficient memory-friendly manner.
+ 
+
+00:07:41.029 --> 00:07:41.039 align:start position:0%
+ 
+ 
+
+00:07:41.039 --> 00:07:42.589 align:start position:0%
+ 
+If <00:07:41.159><c>you </c><00:07:41.279><c>don't </c><00:07:41.399><c>generate </c><00:07:41.519><c>all </c><00:07:41.639><c>the </c><00:07:41.759><c>values ​​</c><00:07:41.879><c>upfront, </c><00:07:41.999><c>it </c><00:07:42.119><c>will </c><00:07:42.239><c>take </c><00:07:42.359><c>time </c><00:07:42.479><c>and</c>
+
+00:07:42.589 --> 00:07:42.599 align:start position:0%
+If you don't generate all the values ​​upfront, it will take time and
+ 
+
+00:07:42.599 --> 00:07:46.010 align:start position:0%
+If you don't generate all the values ​​upfront, it will take time and
+memory. <00:07:43.235><c>Okay, </c><00:07:43.871><c>so </c><00:07:44.507><c>this </c><00:07:45.143><c>is </c><00:07:45.779><c>the</c>
+
+00:07:46.010 --> 00:07:46.020 align:start position:0%
+memory. Okay, so this is the
+ 
+
+00:07:46.020 --> 00:07:47.570 align:start position:0%
+memory. Okay, so this is the
+thing, <00:07:46.380><c>friend, </c><00:07:46.740><c>do </c><00:07:47.100><c>you </c><00:07:47.460><c>understand</c>
+
+00:07:47.570 --> 00:07:47.580 align:start position:0%
+thing, friend, do you understand
+ 
+
+00:07:47.580 --> 00:07:49.670 align:start position:0%
+thing, friend, do you understand
+why <00:07:47.778><c>you </c><00:07:47.976><c>have </c><00:07:48.174><c>to </c><00:07:48.372><c>use </c><00:07:48.570><c>the </c><00:07:48.768><c>generator? </c><00:07:48.966><c>Now </c><00:07:49.164><c>remember </c><00:07:49.362><c>one </c><00:07:49.560><c>thing</c>
+
+00:07:49.670 --> 00:07:49.680 align:start position:0%
+why you have to use the generator? Now remember one thing
+ 
+
+00:07:49.680 --> 00:07:51.469 align:start position:0%
+why you have to use the generator? Now remember one thing
+that <00:07:49.980><c>the </c><00:07:50.280><c>generator </c><00:07:50.580><c>set </c><00:07:50.880><c>is </c><00:07:51.180><c>simple.</c>
+
+00:07:51.469 --> 00:07:51.479 align:start position:0%
+that the generator set is simple.
+ 
+
+00:07:51.479 --> 00:07:53.809 align:start position:0%
+that the generator set is simple.
+You <00:07:51.799><c>may </c><00:07:52.119><c>not </c><00:07:52.439><c>always </c><00:07:52.759><c>get </c><00:07:53.079><c>it. </c><00:07:53.399><c>The</c>
+
+00:07:53.809 --> 00:07:53.819 align:start position:0%
+You may not always get it. The
+ 
+
+00:07:53.819 --> 00:07:56.510 align:start position:0%
+You may not always get it. The
+next <00:07:54.031><c>generator </c><00:07:54.243><c>you </c><00:07:54.455><c>get  </c><00:07:54.667><c>It </c><00:07:54.879><c>looks </c><00:07:55.091><c>like </c><00:07:55.303><c>there </c><00:07:55.515><c>are </c><00:07:55.727><c>a </c><00:07:55.939><c>lot </c><00:07:56.151><c>of</c>
+
+00:07:56.510 --> 00:07:56.520 align:start position:0%
+next generator you get  It looks like there are a lot of
+ 
+
+00:07:56.520 --> 00:07:58.790 align:start position:0%
+next generator you get  It looks like there are a lot of
+computations <00:07:57.140><c>happening </c><00:07:57.760><c>simultaneously, </c><00:07:58.380><c>so</c>
+
+00:07:58.790 --> 00:07:58.800 align:start position:0%
+computations happening simultaneously, so
+ 
+
+00:07:58.800 --> 00:08:01.850 align:start position:0%
+computations happening simultaneously, so
+obviously
+
+00:08:01.850 --> 00:08:01.860 align:start position:0%
+obviously
+ 
+
+00:08:01.860 --> 00:08:03.230 align:start position:0%
+obviously
+you <00:08:01.974><c>don't </c><00:08:02.088><c>want </c><00:08:02.202><c>to </c><00:08:02.316><c>do </c><00:08:02.430><c>all </c><00:08:02.544><c>those </c><00:08:02.658><c>computations </c><00:08:02.772><c>at </c><00:08:02.886><c>once, </c><00:08:03.000><c>so </c><00:08:03.114><c>if</c>
+
+00:08:03.230 --> 00:08:03.240 align:start position:0%
+you don't want to do all those computations at once, so if
+ 
+
+00:08:03.240 --> 00:08:05.210 align:start position:0%
+you don't want to do all those computations at once, so if
+you <00:08:03.510><c>are </c><00:08:03.780><c>using </c><00:08:04.050><c>a </c><00:08:04.320><c>generator, </c><00:08:04.590><c>if </c><00:08:04.860><c>you</c>
+
+00:08:05.210 --> 00:08:05.220 align:start position:0%
+you are using a generator, if you
+ 
+
+00:08:05.220 --> 00:08:07.909 align:start position:0%
+you are using a generator, if you
+ever <00:08:05.676><c>see </c><00:08:06.132><c>a </c><00:08:06.588><c>complex </c><00:08:07.044><c>generator, </c><00:08:07.500><c>do</c>
+
+00:08:07.909 --> 00:08:07.919 align:start position:0%
+ever see a complex generator, do
+ 
+
+00:08:07.919 --> 00:08:10.430 align:start position:0%
+ever see a complex generator, do
+n't <00:08:08.184><c>panic, </c><00:08:08.449><c>and </c><00:08:08.714><c>always </c><00:08:08.979><c>remember </c><00:08:09.244><c>that </c><00:08:09.509><c>whenever </c><00:08:09.774><c>you</c>
+
+00:08:10.430 --> 00:08:10.440 align:start position:0%
+n't panic, and always remember that whenever you
+ 
+
+00:08:10.440 --> 00:08:12.350 align:start position:0%
+n't panic, and always remember that whenever you
+see <00:08:10.764><c>a </c><00:08:11.088><c>yield </c><00:08:11.412><c>statement, </c><00:08:11.736><c>we </c><00:08:12.060><c>are</c>
+
+00:08:12.350 --> 00:08:12.360 align:start position:0%
+see a yield statement, we are
+ 
+
+00:08:12.360 --> 00:08:14.270 align:start position:0%
+see a yield statement, we are
+talking <00:08:12.566><c>about </c><00:08:12.772><c>a </c><00:08:12.978><c>generator, </c><00:08:13.184><c>which </c><00:08:13.390><c>means </c><00:08:13.596><c>that </c><00:08:13.802><c>values ​​</c><00:08:14.008><c>are </c><00:08:14.214><c>being</c>
+
+00:08:14.270 --> 00:08:14.280 align:start position:0%
+talking about a generator, which means that values ​​are being
+ 
+
+00:08:14.280 --> 00:08:15.650 align:start position:0%
+talking about a generator, which means that values ​​are being
+generated <00:08:14.479><c>on </c><00:08:14.678><c>the </c><00:08:14.877><c>fly. </c><00:08:15.076><c>If </c><00:08:15.275><c>any </c><00:08:15.474><c>function</c>
+
+00:08:15.650 --> 00:08:15.660 align:start position:0%
+generated on the fly. If any function
+ 
+
+00:08:15.660 --> 00:08:18.110 align:start position:0%
+generated on the fly. If any function
+is <00:08:16.128><c>yielding </c><00:08:16.596><c>instead </c><00:08:17.064><c>of </c><00:08:17.532><c>returning, </c><00:08:18.000><c>then</c>
+
+00:08:18.110 --> 00:08:18.120 align:start position:0%
+is yielding instead of returning, then
+ 
+
+00:08:18.120 --> 00:08:20.450 align:start position:0%
+is yielding instead of returning, then
+you <00:08:18.359><c>should </c><00:08:18.598><c>remember </c><00:08:18.837><c>this. </c><00:08:19.076><c>I </c><00:08:19.315><c>hope </c><00:08:19.554><c>you </c><00:08:19.793><c>all </c><00:08:20.032><c>have</c>
+
+00:08:20.450 --> 00:08:20.460 align:start position:0%
+you should remember this. I hope you all have
+ 
+
+00:08:20.460 --> 00:08:22.969 align:start position:0%
+you should remember this. I hope you all have
+understood <00:08:20.840><c>this </c><00:08:21.220><c>clearly. </c><00:08:21.600><c>That's </c><00:08:21.980><c>all </c><00:08:22.360><c>for </c><00:08:22.740><c>now</c>
+
+00:08:22.969 --> 00:08:22.979 align:start position:0%
+understood this clearly. That's all for now
+ 
+
+00:08:22.979 --> 00:08:24.770 align:start position:0%
+understood this clearly. That's all for now
+in <00:08:23.159><c>this </c><00:08:23.339><c>video, </c><00:08:23.519><c>thank </c><00:08:23.699><c>you </c><00:08:23.879><c>so </c><00:08:24.059><c>much, </c><00:08:24.239><c>thank </c><00:08:24.419><c>you </c><00:08:24.599><c>for</c>
+
+00:08:24.770 --> 00:08:24.780 align:start position:0%
+in this video, thank you so much, thank you for
+ 
+
+00:08:24.780 --> 00:08:26.930 align:start position:0%
+in this video, thank you so much, thank you for
+watching <00:08:25.099><c>this </c><00:08:25.418><c>video, </c><00:08:25.737><c>and </c><00:08:26.056><c>I </c><00:08:26.375><c>will </c><00:08:26.694><c>see</c>
+
+00:08:26.930 --> 00:08:26.940 align:start position:0%
+watching this video, and I will see
+ 
+
+00:08:26.940 --> 00:08:28.720 align:start position:0%
+watching this video, and I will see
+you <00:08:27.390><c>next </c><00:08:27.840><c>time.</c>
+
+00:08:28.720 --> 00:08:28.730 align:start position:0%
+you next time.
+ 
+
+00:08:28.730 --> 00:08:29.320 align:start position:0%
+you next time.
+[Appreciation]
+
+00:08:29.320 --> 00:08:29.330 align:start position:0%
+[Appreciation]
+ 
+
+00:08:29.330 --> 00:08:48.809 align:start position:0%
+[Appreciation]
+[Music]
+
