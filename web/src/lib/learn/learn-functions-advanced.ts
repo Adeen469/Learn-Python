@@ -3042,27 +3042,165 @@ finally:
     ],
   },
   {
-    slug: "python-challenges-try-except",
-    title: "Code Challenge",
-    intro: "Time to practise error handling. This challenge asks you to write a safe division function that never crashes, even when the divisor is zero.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      { type: "para", text: "Write a function called safe_divide(a, b) that tries to divide a by b and returns the result. When b is zero, it must catch the ZeroDivisionError and return None instead of crashing. Then call it with (10, 2) and with (10, 0), and print both results." },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Put the division inside a try block and return the result from there.",
-          "The except block should catch ZeroDivisionError and return None.",
-          "10 divided by 2 is 5.0, and 10 divided by 0 gives None.",
-          "The caller can check the result with is None to know the division failed.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "code",
-        title: "A division function that never crashes",
-        code: `def safe_divide(a, b):
+    slug: "python-test-try-except",
+    title: "Take a Test",
+    intro:
+      "Test what you learned about Try...Except. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is an exception, and what happens to a program when one is not handled?",
+          answer:
+            "An exception is an error that happens while a program is running, such as dividing by zero, opening a file that does not exist, or turning text into a number when the text is not a number. Without handling, an exception stops the program at once and prints a long error message. With a try block you can tell Python to attempt a risky piece of code, and with an except block you can tell it what to do if that code fails, so the program keeps running instead of crashing.",
+        },
+        {
+          question: "Why should you catch a specific error instead of a bare except?",
+          answer:
+            "Each kind of error has its own name, such as ZeroDivisionError, ValueError, and KeyError, and you should catch the specific error you expect, because that makes your code clear and stops you from hiding a different bug by accident. Do not use a bare except with no error name in real programs: it catches every error, including ones you did not expect, and that can hide serious bugs.",
+        },
+        {
+          question: "How do you see the exact error message when you catch an error?",
+          answer:
+            "You can catch the general Exception class and store the error in a variable with the word as, like except Exception as e. The message then tells you what went wrong in Python's own words, for example division by zero, and you can print it, write it to a log, or show it while you are fixing a bug.",
+        },
+        {
+          question: "What does the else block after except do?",
+          answer:
+            "You can add an else block after except, which runs only when no error happened. It is a good place for code that should run after a successful try, because it keeps the try block small and makes it clear that the else code only runs when the risky code worked.",
+        },
+        {
+          question: "What does the finally block do, and when should you use it?",
+          answer:
+            "A finally block runs after try and except, no matter what happened. It runs when the code succeeds, when an error is caught, and even when an error is not caught. This makes finally the right place for cleanup work that must happen in every case, such as closing a file. For files, the with statement is usually simpler than try and finally, because it closes the file for you, so use finally when the cleanup is something with cannot do, such as releasing a lock.",
+        },
+        {
+          question: "How does a function like safe_divide use try and except to never crash?",
+          answer:
+            "The function puts the division inside a try block and returns the result from there, and its except block catches ZeroDivisionError and returns None instead. So safe_divide(10, 2) returns 5.0 and safe_divide(10, 0) returns None. Returning None is a clear signal to the caller that the division could not be done, and the caller should check for None before using the result.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Catch a division by zero",
+            code: `try:
+    print(10 / 0)
+except ZeroDivisionError:
+    print("You cannot divide by zero")`,
+            output: "You cannot divide by zero",
+          },
+          options: [
+            "You cannot divide by zero",
+            "0",
+            "ZeroDivisionError: division by zero",
+            "Nothing — the program crashes silently",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What is an exception?",
+          options: [
+            "A spelling mistake in a variable name",
+            "An error that happens while a program is running",
+            "A function that never returns",
+            "A comment that Python cannot read",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Catch a ValueError from a bad conversion",
+            code: `try:
+    age = int("abc")
+    print(age)
+except ValueError:
+    print("Please enter a valid number")`,
+            output: "Please enter a valid number",
+          },
+          options: [
+            "Please enter a valid number",
+            "abc",
+            "ValueError: invalid literal for int()",
+            "0",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which error does int(\"abc\") raise?",
+          options: ["ZeroDivisionError", "ValueError", "KeyError", "TypeError"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Catch any error and print its message",
+            code: `try:
+    print(10 / 0)
+except Exception as e:
+    print("Something went wrong:", e)`,
+            output: "Something went wrong: division by zero",
+          },
+          options: [
+            "Something went wrong: division by zero",
+            "Something went wrong: ZeroDivisionError",
+            "Something went wrong: 10 / 0",
+            "Something went wrong: None",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does except Exception as e give you?",
+          options: [
+            "The exact error message, stored in e",
+            "The line number of the error only",
+            "A new exception to raise",
+            "The name of the file only",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Finally runs when there is no error",
+            code: `try:
+    print(10 / 2)
+except ZeroDivisionError:
+    print("Error")
+finally:
+    print("This always runs")`,
+            output: "5.0\nThis always runs",
+          },
+          options: [
+            "5.0 then This always runs",
+            "5.0 only",
+            "Error then This always runs",
+            "This always runs only",
+          ],
+          correct: 0,
+        },
+        {
+          question: "When does a finally block run?",
+          options: [
+            "Only when there is no error",
+            "Only when an error is caught",
+            "Always, no matter what happened",
+            "Only when an error is not caught",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A division function that never crashes",
+            code: `def safe_divide(a, b):
     try:
         return a / b
     except ZeroDivisionError:
@@ -3070,31 +3208,69 @@ finally:
 
 print(safe_divide(10, 2))
 print(safe_divide(10, 0))`,
-        output: "5.0\nNone",
-      },
-      { type: "para", text: "The first call returns 5.0, the normal answer. The second call would crash without the try block, but the except block catches the ZeroDivisionError and the function returns None instead. Returning None is a clear signal to the caller that the division could not be done." },
-      {
-        type: "code",
-        title: "Using the result safely",
-        code: `result = safe_divide(10, 0)
+            output: "5.0\nNone",
+          },
+          options: ["5.0 then None", "5.0 then 0", "5 then None", "None then 5.0"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Using the result safely",
+            code: `def safe_divide(a, b):
+    try:
+        return a / b
+    except ZeroDivisionError:
+        return None
+
+result = safe_divide(10, 0)
 if result is None:
     print("Cannot divide by zero")
 else:
     print("Answer:", result)`,
-        output: "Cannot divide by zero",
-      },
-      { type: "tip", text: "A function that returns None on failure is a common pattern. Always check for None before using the result, or the error will just appear one step later." },
-    ],
+            output: "Cannot divide by zero",
+          },
+          options: [
+            "Cannot divide by zero",
+            "Answer: None",
+            "Answer: 0",
+            "ZeroDivisionError: division by zero",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Why should you not use a bare except with no error name?",
+          options: [
+            "Because it is slower than catching a specific error",
+            "Because it catches every error, including ones you did not expect, and can hide serious bugs",
+            "Because it only catches ZeroDivisionError",
+            "Because it stops the finally block from running",
+          ],
+          correct: 1,
+        },
+        {
+          question: "For opening a file, what is usually simpler than try and finally?",
+          options: [
+            "A bare except",
+            "The with statement, because it closes the file for you",
+            "Catching Exception as e",
+            "An else block",
+          ],
+          correct: 1,
+        },
+      ],
+    },
     practice: [
+      "Retake the test after re-reading the Try...Except lesson.",
+      "Write a try and except block that divides 10 by 0 and prints a friendly message.",
       "Write a function safe_int(text) that returns int(text) when it works and None when the text is not a number.",
-      "Write a function that reads a value from a dictionary with a key, catches KeyError, and returns a default message.",
-      "Wrap a file open in try and except FileNotFoundError, and print a friendly message when the file is missing.",
     ],
     summary: [
-      "A function can catch an error and return None instead of crashing.",
-      "The caller should check for None before using the result.",
-      "Catch the specific error you expect, like ZeroDivisionError.",
-      "Returning None is a clear signal that the work could not be done.",
+      "An exception is a runtime error that can stop a program.",
+      "try runs risky code and except handles the error.",
+      "Catch the specific error you expect.",
+      "finally always runs, so it is the right place for cleanup.",
     ],
   },
   {
@@ -3152,59 +3328,208 @@ print("Hello %s, you are %d years old" % (name, age))`,
     ],
   },
   {
-    slug: "python-challenges-string-formatting",
-    title: "Code Challenge",
-    intro: "Time to practise string formatting. This challenge asks you to print a neat shop receipt, with every item name lined up on the left and every price lined up on the right.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      { type: "para", text: "You have three items with prices: Book for 299, Pen for 25, and Bag for 499. Print one line per item, with the item name in a field 10 characters wide on the left, and the price in a field 5 characters wide on the right, like Rs followed by the price. Then print a Total line in the same layout with the sum of all three prices." },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Use an f-string like f\"{item:<10} Rs {price:>5}\" for one row.",
-          "The <10 makes the name take 10 characters, lined up on the left.",
-          "The >5 makes the price take 5 characters, lined up on the right.",
-          "Keep a running total with a variable that starts at 0 and grows in the loop.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "code",
-        title: "A neat receipt with f-strings",
-        code: `items = [("Book", 299), ("Pen", 25), ("Bag", 499)]
+    slug: "python-test-string-formatting",
+    title: "Take a Test",
+    intro:
+      "Test what you learned about string formatting. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is an f-string, and what can you put inside its curly brackets?",
+          answer:
+            "An f-string starts with the letter f before the opening quote. Inside the string, curly brackets hold an expression, and Python replaces the brackets with the value of that expression. You can put a variable, a calculation, or a function call inside the brackets, like f\"Next year I will be {age + 1}\".",
+        },
+        {
+          question: "How does a format spec after a colon control how a value looks?",
+          answer:
+            "The format after the colon controls how the value looks. The spec :.2f means a float with two digits after the decimal point, so 100 divided by 3 prints as 33.33 instead of a long decimal. A width of 10 with > lines the text up on the right, < lines it up on the left, and a leading zero like 03d pads a number with zeros to three digits.",
+        },
+        {
+          question: "How do you line values up in columns with f-strings?",
+          answer:
+            "A format spec can set the width of a value and how it lines up. For a receipt, f\"{item:<10} Rs {price:>5}\" makes the item name take 10 characters lined up on the left and the price take 5 characters lined up on the right, so the names line up on the left and the prices line up on the right. Fixed-width fields are the trick behind neat tables in plain text: pick a width that fits your longest value, and every row lines up.",
+        },
+        {
+          question: "How does the format method work, and how is it different from an f-string?",
+          answer:
+            "Before f-strings, the format method was the standard way. Curly brackets mark the places where values go, and the values are passed to format in order, like \"My name is {} and I am {} years old\".format(name, age). An f-string puts the values straight inside the string, so it is shorter and easier to read, and for new code f-strings are the clearest choice.",
+        },
+        {
+          question: "How does percent formatting work, and what do %s, %d, and %.2f mean?",
+          answer:
+            "The percent operator is the oldest style: %s means a string, %d means an integer, and %.2f means a float with two decimal places. For example, \"Price: %.2f\" % 19.5 prints Price: 19.50, and \"Hello %s, you are %d years old\" % (name, age) prints Hello Asha, you are 20 years old. You will still meet this style in other people's code.",
+        },
+        {
+          question: "What should you keep in mind when writing expressions inside an f-string?",
+          answer:
+            "F-strings only work in Python 3.6 and later. Keep the expression inside the brackets short: if you need a long calculation, work it out first, store it in a variable, and put the variable in the f-string. That keeps the string easy to read and easy to check.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Your first f-string",
+            code: `name = "Asha"
+age = 20
+print(f"My name is {name} and I am {age} years old")
+print(f"Next year I will be {age + 1}")
+print(f"{100 / 3:.2f}")`,
+            output: "My name is Asha and I am 20 years old\nNext year I will be 21\n33.33",
+          },
+          options: [
+            "My name is Asha and I am 20 years old, Next year I will be 21, 33.33",
+            "My name is {name} and I am {age} years old, Next year I will be {age + 1}, 33.333333333333336",
+            "My name is Asha and I am 20 years old, Next year I will be 20, 33.33",
+            "My name is Asha and I am 20 years old, Next year I will be 21, 33.3",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does the format spec :.2f mean?",
+          options: [
+            "A float with two digits after the decimal point",
+            "A float with two digits before the decimal point",
+            "An integer padded to two digits",
+            "A string cut to two characters",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Width, alignment, and zero padding",
+            code: `print(f"{'Python':>10}")
+print(f"{'Python':<10}!")
+print(f"{7:03d}")
+print(f"{'Price:':<10}{19.5:>6.2f}")`,
+            output: "    Python\nPython    !\n007\nPrice:     19.50",
+          },
+          options: [
+            "\"    Python\", \"Python    !\", \"007\", \"Price:     19.50\"",
+            "\"Python    \", \"    Python!\", \"700\", \"Price: 19.50\"",
+            "\"    Python\", \"Python    !\", \"007\", \"Price: 19.50\"",
+            "\"Python\", \"Python!\", \"7\", \"Price: 19.50\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does {7:03d} print?",
+          options: ["007", "700", "7", "  7"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Two older styles that still appear",
+            code: `name = "Asha"
+age = 20
+print("My name is {} and I am {} years old".format(name, age))
+print("Price: %.2f" % 19.5)
+print("Hello %s, you are %d years old" % (name, age))`,
+            output: "My name is Asha and I am 20 years old\nPrice: 19.50\nHello Asha, you are 20 years old",
+          },
+          options: [
+            "My name is Asha and I am 20 years old, Price: 19.50, Hello Asha, you are 20 years old",
+            "My name is {} and I am {} years old, Price: 19.5, Hello %s, you are %d years old",
+            "My name is Asha and I am 20 years old, Price: 19.5, Hello Asha, you are 20 years old",
+            "My name is 20 and I am Asha years old, Price: 19.50, Hello 20, you are Asha years old",
+          ],
+          correct: 0,
+        },
+        {
+          question: "In percent formatting, what does %d mean?",
+          options: ["A string", "An integer", "A float with two decimals", "A date"],
+          correct: 1,
+        },
+        {
+          question: "In an f-string, what does > do in a format spec like {:>10}?",
+          options: [
+            "Lines the value up on the right",
+            "Lines the value up on the left",
+            "Centres the value",
+            "Pads the value with zeros",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A neat receipt with f-strings",
+            code: `items = [("Book", 299), ("Pen", 25), ("Bag", 499)]
 grand = 0
 for item, price in items:
     print(f"{item:<10} Rs {price:>5}")
     grand = grand + price
 print(f"{'Total':<10} Rs {grand:>5}")`,
-        output: "Book       Rs   299\nPen        Rs    25\nBag        Rs   499\nTotal      Rs   823",
-      },
-      { type: "para", text: "The names line up on the left and the prices line up on the right, so the receipt is easy to read down the column. The total is 823, because 299 plus 25 plus 499 is 823." },
-      {
-        type: "code",
-        title: "The same receipt with a fourth item",
-        code: `items = [("Book", 299), ("Pen", 25), ("Bag", 499), ("Pencil", 10)]
+            output: "Book       Rs   299\nPen        Rs    25\nBag        Rs   499\nTotal      Rs   823",
+          },
+          options: [
+            "Book       Rs   299\nPen        Rs    25\nBag        Rs   499\nTotal      Rs   823",
+            "Book       Rs   299\nPen        Rs    25\nBag        Rs   499\nTotal      Rs   833",
+            "Book Rs 299\nPen Rs 25\nBag Rs 499\nTotal Rs 823",
+            "Book       Rs   299\nPen        Rs    25\nBag        Rs   499\nTotal      Rs  1073",
+          ],
+          correct: 0,
+        },
+        {
+          question: "In the receipt, what is the total of 299, 25, and 499?",
+          options: ["823", "833", "773", "1073"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "The same receipt with a fourth item",
+            code: `items = [("Book", 299), ("Pen", 25), ("Bag", 499), ("Pencil", 10)]
 grand = 0
 for item, price in items:
     print(f"{item:<10} Rs {price:>6.2f}")
     grand = grand + price
 print(f"{'Total':<10} Rs {grand:>6.2f}")`,
-        output: "Book       Rs 299.00\nPen        Rs  25.00\nBag        Rs 499.00\nPencil     Rs  10.00\nTotal      Rs 833.00",
-      },
-      { type: "para", text: "With a fourth item and two decimal places, the columns still line up and the total is 833.00. The only changes are the extra item and the .2f in the format spec." },
-      { type: "tip", text: "Fixed-width fields are the trick behind neat tables in plain text. Pick a width that fits your longest value, and every row lines up." },
-    ],
+            output: "Book       Rs 299.00\nPen        Rs  25.00\nBag        Rs 499.00\nPencil     Rs  10.00\nTotal      Rs 833.00",
+          },
+          options: [
+            "Book       Rs 299.00\nPen        Rs  25.00\nBag        Rs 499.00\nPencil     Rs  10.00\nTotal      Rs 833.00",
+            "Book       Rs 299.00\nPen        Rs  25.00\nBag        Rs 499.00\nPencil     Rs  10.00\nTotal      Rs 823.00",
+            "Book       Rs 299\nPen        Rs  25\nBag        Rs 499\nPencil     Rs  10\nTotal      Rs 833",
+            "Book       Rs 299.00\nPen        Rs  25.00\nBag        Rs 499.00\nTotal      Rs 823.00",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which style should you use for new code?",
+          options: [
+            "Percent formatting, because it is the oldest",
+            "The format method, because f-strings are too new",
+            "F-strings, because they are shorter and easier to read",
+            "Plain plus joining, because it is the fastest",
+          ],
+          correct: 2,
+        },
+        {
+          question: "From which Python version do f-strings work?",
+          options: ["Python 2.7", "Python 3.0", "Python 3.6 and later", "Python 3.12 only"],
+          correct: 2,
+        },
+      ],
+    },
     practice: [
-      "Add a fourth item to the receipt and print the new total.",
-      "Print the same receipt with prices shown to two decimal places, like 299.00.",
-      "Print a class list with each name left-aligned in 12 characters and each mark right-aligned in 3 characters.",
+      "Retake the test after re-reading the String Formatting lesson.",
+      "Use an f-string to print your name and age in one sentence.",
+      "Print the value of 22 / 7 with exactly three digits after the decimal point.",
     ],
     summary: [
-      "A width in a format spec makes columns line up.",
-      "< lines a value up on the left, > lines it up on the right.",
-      "A loop with a running total builds the grand total one row at a time.",
-      "Fixed-width fields make plain-text tables easy to read.",
+      "An f-string puts expressions inside curly brackets in a string.",
+      "A format spec after a colon controls decimals, width, and alignment.",
+      "The format method and the percent operator are older styles that still appear.",
+      "For new code, f-strings are the clearest choice.",
     ],
   },
   {
