@@ -1934,64 +1934,202 @@ print(now.time())`,
     ],
   },
   {
-    slug: "python-challenges-datetime",
-    title: "Code Challenge",
-    intro: "Time to practise dates. This challenge asks you to work out a person's age on a fixed day and count the days left until the new year.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      { type: "para", text: "Asha was born on 20 May 2008. Using the fixed today of 16 November 2026, work out her age in whole years and print it. Then work out how many days there are from 16 November 2026 until 1 January 2027, and print that number too." },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Build both dates with datetime.date(year, month, day).",
-          "A simple year difference is not enough: subtract one if this year's birthday has not happened yet.",
-          "Compare (month, day) pairs: (11, 16) is after (5, 20), so the birthday has happened.",
-          "Subtracting two dates gives a timedelta; read its days attribute.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "code",
-        title: "Age and days to the new year",
-        code: `import datetime
+    slug: "python-test-datetime",
+    title: "Take a Test",
+    intro:
+      "Test what you learned about dates. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What are the three main classes in the datetime module, and what does each hold?",
+          answer:
+            "The datetime module has three main classes: date for a calendar day, time for a time of day, and datetime for both together. You build a date with the year, month, and day, like datetime.date(2026, 11, 16), and a datetime with the year, month, day, hour, minute, and second. A date prints in year-month-day order, and its year, month, and day are plain attributes you can read directly.",
+        },
+        {
+          question: "How do you format a date as readable text, and what do %A, %d, %B, and %Y mean?",
+          answer:
+            "The strftime method turns a date into text with a format string. The code %A is the full weekday name, %d is the day, %B is the full month name, and %Y is the four-digit year. So 16 November 2026 formats as Monday, 16 November 2026. For times, %H is the hour and %M is the minute.",
+        },
+        {
+          question: "What is a timedelta, and how do you use it to find a date a week later?",
+          answer:
+            "A timedelta is a length of time, like 7 days or 3 hours. Adding a timedelta to a date gives a new date that many days later, so 16 November 2026 plus a timedelta of 7 days is 23 November 2026. Subtracting two dates gives a timedelta, and its days attribute tells you how many days lie between them.",
+        },
+        {
+          question: "How do you work out a person's age in whole years from a birth date?",
+          answer:
+            "Take the year difference, then subtract one if this year's birthday has not happened yet. You can check that by comparing (month, day) pairs: (11, 16) is after (5, 20), so a birthday on 20 May has already happened by 16 November. Asha was born on 20 May 2008, so on 16 November 2026 she is 18, because 2026 minus 2008 is 18 and her birthday had already passed.",
+        },
+        {
+          question: "How do you find how many days there are between two dates?",
+          answer:
+            "Subtract the earlier date from the later date, which gives a timedelta, and read its days attribute. From 16 November 2026 to 25 December 2026 there are 39 days, and from 16 November 2026 to 1 January 2027 there are 46 days. Keep dates as date objects for as long as possible and format them into text only at the end, because maths on dates works on objects, not on strings.",
+        },
+        {
+          question: "Why does this lesson use a fixed date instead of date.today(), and when should you use date.today()?",
+          answer:
+            "Dates from the real clock, like date.today(), change every day, so their outputs cannot be fixed in a lesson. That is why this lesson uses a fixed date, 16 November 2026, so the outputs are exact. In your own programs, date.today() and datetime.now() are the right calls, and fixed dates are for tests so the answers never change.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "Which class holds a calendar day, with no time of day?",
+          options: ["date", "time", "datetime", "timedelta"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Building a date and reading its parts",
+            code: `import datetime
 
-birth = datetime.date(2008, 5, 20)
 today = datetime.date(2026, 11, 16)
-age = today.year - birth.year
-if (today.month, today.day) < (birth.month, birth.day):
-    age = age - 1
-print(age)
+print(today)
+print(today.year, today.month, today.day)
+print(today.strftime("%A, %d %B %Y"))`,
+            output: "2026-11-16\n2026 11 16\nMonday, 16 November 2026",
+          },
+          options: [
+            "2026-11-16, 2026 11 16, Monday, 16 November 2026",
+            "16-11-2026, 2026 11 16, Monday, 16 November 2026",
+            "2026-11-16, 16 11 2026, 16 November 2026",
+            "November 16, 2026, 2026 11 16, Monday, 16 November 2026",
+          ],
+          correct: 0,
+        },
+        {
+          question: "In a strftime format string, what does %B mean?",
+          options: [
+            "The full weekday name",
+            "The full month name",
+            "The day of the month",
+            "The four-digit year",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A week later and days until Christmas",
+            code: `import datetime
 
-new_year = datetime.date(2027, 1, 1)
-print((new_year - today).days)`,
-        output: "18\n46",
-      },
-      { type: "para", text: "Asha is 18, because 2026 minus 2008 is 18 and her birthday on 20 May had already passed by 16 November. There are 46 days from 16 November to 1 January: 14 days left in November plus 31 days in December, plus 1 January itself counted as the target day." },
-      {
-        type: "code",
-        title: "A hundred days later",
-        code: `import datetime
+today = datetime.date(2026, 11, 16)
+print(today + datetime.timedelta(days=7))
+christmas = datetime.date(2026, 12, 25)
+print((christmas - today).days)`,
+            output: "2026-11-23\n39",
+          },
+          options: ["2026-11-23 then 39", "2026-11-23 then 40", "2026-11-16 then 39", "2026-11-24 then 39"],
+          correct: 0,
+        },
+        {
+          question: "What does subtracting two dates give you?",
+          options: [
+            "A new date",
+            "A timedelta, whose days attribute is the gap",
+            "A string of the difference",
+            "An integer number of weeks",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A datetime and its time part",
+            code: `import datetime
+
+now = datetime.datetime(2026, 11, 16, 10, 30, 0)
+print(now)
+print(now.strftime("%H:%M"))
+print(now.date())
+print(now.time())`,
+            output: "2026-11-16 10:30:00\n10:30\n2026-11-16\n10:30:00",
+          },
+          options: [
+            "2026-11-16 10:30:00, 10:30, 2026-11-16, 10:30:00",
+            "2026-11-16, 10:30, 2026-11-16 10:30:00, 10:30",
+            "16 November 2026 10:30, 10:30, 2026-11-16, 10:30:00",
+            "2026-11-16 10:30:00, 10:30:00, 2026-11-16, 10:30",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does now.date() return for a datetime?",
+          options: [
+            "The date part as a date object",
+            "The time part as a string",
+            "The weekday name",
+            "The number of days since 2000",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Asha was born on 20 May 2008. How old is she on 16 November 2026?",
+          options: ["17", "18", "19", "16"],
+          correct: 1,
+        },
+        {
+          question: "How many days are there from 16 November 2026 to 1 January 2027?",
+          options: ["45", "46", "47", "39"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A hundred days later",
+            code: `import datetime
 
 today = datetime.date(2026, 11, 16)
 later = today + datetime.timedelta(days=100)
 print(later)
 print(later.strftime("%A"))`,
-        output: "2027-02-24\nWednesday",
-      },
-      { type: "para", text: "Adding 100 days to 16 November 2026 lands on 24 February 2027, which is a Wednesday. The same timedelta trick works for any number of days, forward or back." },
-      { type: "tip", text: "Comparing (month, day) pairs is a neat trick for birthdays. A tuple comparison checks the month first, and only looks at the day when the months are equal." },
-    ],
+            output: "2027-02-24\nWednesday",
+          },
+          options: [
+            "2027-02-24 then Wednesday",
+            "2027-02-24 then Thursday",
+            "2027-02-23 then Wednesday",
+            "2027-03-24 then Wednesday",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which call gives you today's real date, changing every day?",
+          options: [
+            "datetime.date(2026, 11, 16)",
+            "datetime.date.today()",
+            "datetime.timedelta(days=1)",
+            "datetime.date.strftime()",
+          ],
+          correct: 1,
+        },
+        {
+          question: "Why should you keep dates as date objects and format them into text only at the end?",
+          options: [
+            "Because text dates print faster",
+            "Because maths on dates, like adding days, works on objects, not on strings",
+            "Because strftime only works on strings",
+            "Because date objects use less memory than text",
+          ],
+          correct: 1,
+        },
+      ],
+    },
     practice: [
-      "Work out your own age on 16 November 2026 using your real birthday.",
-      "Find the date 100 days after 2026-11-16 and print it as a full weekday name and date.",
-      "Find how many days there are between 2026-11-16 and your next birthday.",
+      "Retake the test after re-reading the Dates lesson.",
+      "Create a date for your birthday in 2026 and print it in the format Day, DD Month YYYY.",
+      "Use a timedelta to find the date 30 days after 2026-11-16 and print it.",
     ],
     summary: [
-      "Age in years is the year difference, minus one if this year's birthday has not come yet.",
-      "Comparing (month, day) pairs tells you whether a birthday has passed.",
-      "Subtracting dates gives a timedelta whose days attribute is the gap.",
-      "Use fixed dates in tests so the answers never change.",
+      "The datetime module works with date, time, and datetime objects.",
+      "A date prints as year-month-day and has year, month, and day attributes.",
+      "strftime formats a date into readable text with codes like %A and %B.",
+      "A timedelta adds or subtracts days; subtracting dates gives a timedelta.",
     ],
   },
   {
@@ -2052,27 +2190,143 @@ print(round(math.sin(math.radians(90)), 2))`,
     ],
   },
   {
-    slug: "python-challenges-math",
-    title: "Code Challenge",
-    intro: "Time to practise the math module. This challenge asks you to find the area of a circle and the distance between two points, both with math functions.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      { type: "para", text: "First, find the area of a circle with radius 5, using math.pi, and print it rounded to two decimal places. Second, find the straight-line distance between the points (0, 0) and (3, 4), using math.sqrt, and print it. Both answers come from one formula each." },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "The area of a circle is pi times radius squared.",
-          "The distance between two points is the square root of (x2 - x1) squared plus (y2 - y1) squared.",
-          "round(answer, 2) keeps two decimal places.",
-          "The distance from (0, 0) to (3, 4) is a classic 3-4-5 triangle, so the answer is 5.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "code",
-        title: "Circle area and point distance",
-        code: `import math
+    slug: "python-test-math",
+    title: "Take a Test",
+    intro:
+      "Test what you learned about math. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What does the math module add that plain Python does not have built in?",
+          answer:
+            "The math module adds the maths that plain Python does not have built in: square roots, rounding, powers, factorials, and constants like pi. It works on numbers, not on lists or strings. The built-in functions abs, min, max, and sum cover the simplest maths and need no import, so reach for the math module when you need roots, powers, factorials, or trigonometry.",
+        },
+        {
+          question: "What do math.sqrt, math.pow, math.factorial, and math.gcd return?",
+          answer:
+            "The sqrt function gives the square root, pow raises a number to a power, and factorial multiplies a number down to 1. Notice that sqrt and pow return floats, even when the answer is a whole number: math.sqrt(16) is 4.0 and math.pow(2, 3) is 8.0. The gcd function finds the greatest common divisor of two numbers, which is 6 for 12 and 18.",
+        },
+        {
+          question: "How are math.floor, math.ceil, and round different?",
+          answer:
+            "The floor function rounds down to the nearest whole number, so math.floor(3.7) is 3, and ceil rounds up, so math.ceil(3.2) is 4. The built-in round function rounds to the nearest whole number, or to a number of decimal places you choose: round(3.567, 2) is 3.57 and round(3.567) is 4.",
+        },
+        {
+          question: "What constants does the math module hold, and what do the trigonometry functions take as input?",
+          answer:
+            "The math module holds useful constants: pi is 3.14159, e is 2.71828, and inf is infinity. It also has trigonometry functions like sin, cos, and tan, which take angles in radians, not degrees. The radians function converts degrees to radians for you, so math.sin(math.radians(90)) is 1.0.",
+        },
+        {
+          question: "How do you find the area of a circle and the distance between two points with math?",
+          answer:
+            "The area of a circle is pi times radius squared, so for radius 5 it is math.pi * 5 * 5, which rounds to 78.54. The distance between two points is the square root of (x2 - x1) squared plus (y2 - y1) squared, so the distance from (0, 0) to (3, 4) is math.sqrt(9 + 16), which is 5.0. Writing the code in the shape of the formula makes it easy to check.",
+        },
+        {
+          question: "What should you watch out for with the return types of math functions?",
+          answer:
+            "Watch the return types: math.sqrt and math.pow give floats, even for whole-number answers. If you need a whole number, wrap the result in int, or use the ** operator, which keeps integers as integers. For example, math.sqrt(16) is 4.0, but 16 ** 0.5 is also a float, while 2 ** 3 is the integer 8.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Square roots, powers, and factorials",
+            code: `import math
+
+print(math.sqrt(16))
+print(math.pow(2, 3))
+print(math.factorial(5))
+print(math.gcd(12, 18))`,
+            output: "4.0\n8.0\n120\n6",
+          },
+          options: [
+            "4.0, 8.0, 120, 6",
+            "4, 8, 120, 6",
+            "4.0, 8.0, 25, 6",
+            "4.0, 6.0, 120, 3",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Why does math.sqrt(16) print 4.0 and not 4?",
+          options: [
+            "Because sqrt always returns a float, even for whole-number answers",
+            "Because 16 is not a perfect square",
+            "Because sqrt rounds up to one decimal place",
+            "Because the answer is really 4.04",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does math.gcd(12, 18) return?",
+          options: ["3", "6", "9", "12"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Floor, ceiling, and round",
+            code: `import math
+
+print(math.floor(3.7), math.ceil(3.2))
+print(round(3.567, 2))
+print(round(3.567))
+print(math.pi)`,
+            output: "3 4\n3.57\n4\n3.141592653589793",
+          },
+          options: [
+            "3 4, 3.57, 4, 3.141592653589793",
+            "4 3, 3.57, 4, 3.14",
+            "3 4, 3.56, 3, 3.141592653589793",
+            "3 4, 3.57, 3, 3.141592653589793",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does math.ceil(3.2) return?",
+          options: ["3", "4", "3.2", "3.0"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Constants and a sine value",
+            code: `import math
+
+print(math.e)
+print(math.radians(90))
+print(round(math.sin(math.radians(90)), 2))`,
+            output: "2.718281828459045\n1.5707963267948966\n1.0",
+          },
+          options: [
+            "2.718281828459045, 1.5707963267948966, 1.0",
+            "2.71, 90.0, 1.0",
+            "2.718281828459045, 90.0, 0.0",
+            "3.141592653589793, 1.5707963267948966, 1.0",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What do the trigonometry functions sin, cos, and tan take as input?",
+          options: [
+            "Angles in degrees",
+            "Angles in radians",
+            "Angles as fractions of pi",
+            "Side lengths of a triangle",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Circle area and point distance",
+            code: `import math
 
 radius = 5
 area = math.pi * radius * radius
@@ -2082,31 +2336,57 @@ x1, y1 = 0, 0
 x2, y2 = 3, 4
 distance = math.sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2)
 print(distance)`,
-        output: "78.54\n5.0",
-      },
-      { type: "para", text: "The area is 78.54, because pi times 25 is about 78.5398, which rounds to 78.54. The distance is 5.0, because 3 squared plus 4 squared is 25, and the square root of 25 is 5." },
-      {
-        type: "code",
-        title: "A bigger circle and a second distance",
-        code: `import math
+            output: "78.54\n5.0",
+          },
+          options: ["78.54 then 5.0", "78.5 then 5", "78.54 then 7.0", "25.0 then 5.0"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A bigger circle and a second distance",
+            code: `import math
 
 print(round(math.pi * 10 * 10, 2))
 print(math.sqrt((4 - 1) ** 2 + (6 - 2) ** 2))`,
-        output: "314.16\n5.0",
-      },
-      { type: "para", text: "A circle with radius 10 has an area of 314.16, and the distance from (1, 2) to (4, 6) is 5.0, another 3-4-5 triangle. The same two formulas give both answers." },
-      { type: "tip", text: "When a formula has squares and a square root, write it in the same shape as the maths: (x2 - x1) ** 2 + (y2 - y1) ** 2 inside math.sqrt. The code then reads like the formula." },
-    ],
+            output: "314.16\n5.0",
+          },
+          options: ["314.16 then 5.0", "314.15 then 5.0", "314.16 then 7.0", "100.0 then 5.0"],
+          correct: 0,
+        },
+        {
+          question: "What is math.factorial(5)?",
+          options: ["25", "15", "120", "720"],
+          correct: 2,
+        },
+        {
+          question: "Which of these needs no import at all?",
+          options: ["math.sqrt", "math.pi", "abs, min, max, and sum", "math.sin"],
+          correct: 2,
+        },
+        {
+          question: "If you need a whole number from math.sqrt, what should you do?",
+          options: [
+            "Wrap the result in int, or use the ** operator, which keeps integers as integers",
+            "Use math.floor, which always returns an int",
+            "Use math.ceil, which always returns an int",
+            "Nothing — sqrt always returns an int",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Find the area of a circle with radius 10, rounded to two decimal places.",
-      "Find the distance between the points (1, 2) and (4, 6).",
-      "Use math.factorial to find how many ways 6 books can be arranged on a shelf.",
+      "Retake the test after re-reading the Math lesson.",
+      "Use math.sqrt to find the square root of 144, then use math.pow to find 3 to the power of 4.",
+      "Find the factorial of 7 and the greatest common divisor of 24 and 36.",
     ],
     summary: [
-      "The area of a circle is pi times radius squared.",
-      "The distance between two points uses squares and a square root.",
-      "round(answer, 2) keeps two decimal places.",
-      "Writing code in the shape of the formula makes it easy to check.",
+      "The math module adds sqrt, pow, factorial, gcd, floor, and ceil.",
+      "sqrt and pow return floats, even for whole-number answers.",
+      "floor rounds down, ceil rounds up, and round rounds to the nearest.",
+      "math.pi, math.e, and the trigonometry functions cover geometry work.",
     ],
   },
   {
