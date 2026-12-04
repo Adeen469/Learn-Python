@@ -2447,27 +2447,147 @@ print(json.dumps(data, indent=2))`,
     ],
   },
   {
-    slug: "python-challenges-json",
-    title: "Code Challenge",
-    intro: "Time to practise JSON. This challenge asks you to read a JSON list of students, work out their average mark, and find the top scorer.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      { type: "para", text: "You are given a JSON string with three students, each having a name and a marks value: Asha with 88, Ravi with 92, and Meena with 75. Parse the JSON into a Python list, print the average mark, and print the name of the student with the highest mark." },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Use json.loads to turn the JSON string into a list of dictionaries.",
-          "The average is the sum of the marks divided by the number of students.",
-          "max with a key function finds the top student: max(students, key=lambda s: s[\"marks\"]).",
-          "The average of 88, 92, and 75 is 85.0, and the top scorer is Ravi.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "code",
-        title: "Average mark and top scorer from JSON",
-        code: `import json
+    slug: "python-test-json",
+    title: "Take a Test",
+    intro:
+      "Test what you learned about JSON. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is JSON, and how does it look different from a Python dictionary?",
+          answer:
+            "JSON is the standard text format for sharing data between programs, used by web services, config files, and saved data, because almost every language can read it. JSON text looks like a Python dictionary, but with double quotes around every key and string, and with true, false, and null instead of True, False, and None.",
+        },
+        {
+          question: "What do json.dumps and json.loads do?",
+          answer:
+            "The dumps function, with an s for string, turns a Python value into a JSON string, which is a plain string you can print, send over the internet, or write to a file. The loads function turns JSON text back into Python values: dictionaries become dicts, lists become lists, JSON true becomes Python True, and JSON null becomes Python None.",
+        },
+        {
+          question: "What do json.dump and json.load do, and how are they different from dumps and loads?",
+          answer:
+            "The json module also has dump and load without the s, which write to and read from a file directly. Use dump to save data to a file, and load to read it back. The versions with an s work with strings in memory, while the versions without an s work with files.",
+        },
+        {
+          question: "How do you make JSON output easy to read by eye?",
+          answer:
+            "By default dumps puts everything on one line. The indent argument spreads the JSON over many lines with spaces, which is much easier to read when you are checking data by eye. For example, json.dumps(data, indent=2) puts each key on its own line with two spaces of indent.",
+        },
+        {
+          question: "What values can JSON hold, and what cannot be dumped?",
+          answer:
+            "JSON keys must be strings, and values must be numbers, strings, booleans, None, lists, or dictionaries. A set or a date cannot be dumped, so convert those first. For example, a Python set would need converting to a list before json.dumps can handle it.",
+        },
+        {
+          question: "You have parsed JSON into a list of student dictionaries. How do you find the average mark and the top scorer?",
+          answer:
+            "Once parsed, the data is plain Python, so sum, max, and loops all work. The average is the sum of the marks divided by the number of students: sum(s[\"marks\"] for s in students) / len(students). The top scorer comes from max with a key function: max(students, key=lambda s: s[\"marks\"]) returns the whole dictionary for the best student, from which you read the name.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Turning a dictionary into JSON text",
+            code: `import json
+
+data = {"name": "Asha", "age": 20, "marks": [88, 92, 75]}
+text = json.dumps(data)
+print(text)
+print(type(text))`,
+            output: "{\"name\": \"Asha\", \"age\": 20, \"marks\": [88, 92, 75]}\n<class 'str'>",
+          },
+          options: [
+            "{\"name\": \"Asha\", \"age\": 20, \"marks\": [88, 92, 75]}, <class 'str'>",
+            "{'name': 'Asha', 'age': 20, 'marks': [88, 92, 75]}, <class 'dict'>",
+            "{\"name\": \"Asha\", \"age\": 20, \"marks\": [88, 92, 75]}, <class 'dict'>",
+            "{'name': 'Asha', 'age': 20, 'marks': [88, 92, 75]}, <class 'str'>",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does json.dumps return?",
+          options: [
+            "A dictionary",
+            "A JSON string",
+            "A file object",
+            "A list of keys",
+          ],
+          correct: 1,
+        },
+        {
+          question: "In JSON, what is Python's True written as?",
+          options: ["True", "true", "TRUE", "1"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Turning JSON text back into Python",
+            code: `import json
+
+text = '{"name": "Asha", "age": 20, "marks": [88, 92, 75]}'
+back = json.loads(text)
+print(back["name"], back["marks"][1])
+print(type(back))`,
+            output: "Asha 92\n<class 'dict'>",
+          },
+          options: [
+            "Asha 92, <class 'dict'>",
+            "Asha 88, <class 'dict'>",
+            "Asha 92, <class 'str'>",
+            "Asha 75, <class 'list'>",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does JSON null become when parsed with json.loads?",
+          options: ["False", "0", "None", "An empty string"],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Readable JSON with indent",
+            code: `import json
+
+data = {"name": "Asha", "age": 20, "marks": [88, 92, 75]}
+print(json.dumps(data, indent=2))`,
+            output: "{\n  \"name\": \"Asha\",\n  \"age\": 20,\n  \"marks\": [\n    88,\n    92,\n    75\n  ]\n}",
+          },
+          options: [
+            "Each key on its own line, with two spaces of indent",
+            "Everything on one line",
+            "Each key on its own line, with four spaces of indent",
+            "Only the name and age, with the marks left out",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which pair works with files directly, not strings?",
+          options: [
+            "json.dumps and json.loads",
+            "json.dump and json.load",
+            "json.write and json.read",
+            "json.save and json.open",
+          ],
+          correct: 1,
+        },
+        {
+          question: "Which of these CANNOT be dumped to JSON?",
+          options: ["A list", "A dictionary", "A set", "A number"],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Average mark and top scorer from JSON",
+            code: `import json
 
 text = '[{"name": "Asha", "marks": 88}, {"name": "Ravi", "marks": 92}, {"name": "Meena", "marks": 75}]'
 students = json.loads(text)
@@ -2475,34 +2595,60 @@ total = sum(s["marks"] for s in students)
 print(total / len(students))
 top = max(students, key=lambda s: s["marks"])
 print(top["name"])`,
-        output: "85.0\nRavi",
-      },
-      { type: "para", text: "The three marks add up to 255, and 255 divided by 3 is 85.0. The max call compares each student's marks value and returns the whole dictionary for Ravi, from which we read the name." },
-      {
-        type: "code",
-        title: "Adding a fourth student",
-        code: `import json
+            output: "85.0\nRavi",
+          },
+          options: ["85.0 then Ravi", "85.0 then Asha", "87.4 then Ravi", "255 then Ravi"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Adding a fourth student",
+            code: `import json
 
 text = '[{"name": "Asha", "marks": 88}, {"name": "Ravi", "marks": 92}, {"name": "Meena", "marks": 75}, {"name": "Arjun", "marks": 95}]'
 students = json.loads(text)
 print(sum(s["marks"] for s in students) / len(students))
 top = max(students, key=lambda s: s["marks"])
 print(top["name"])`,
-        output: "87.5\nArjun",
-      },
-      { type: "para", text: "With Arjun's 95 added, the four marks average 87.5 and the top scorer is Arjun. The code did not change at all, only the JSON text it parses." },
-      { type: "tip", text: "When JSON data arrives as text, parse it once with json.loads and then work with plain Python values. Do not search the raw text with string methods, that is fragile and slow." },
-    ],
+            output: "87.5\nArjun",
+          },
+          options: ["87.5 then Arjun", "87.5 then Ravi", "85.0 then Arjun", "350 then Arjun"],
+          correct: 0,
+        },
+        {
+          question: "After json.loads, what can you do with the parsed data?",
+          options: [
+            "Only print it as text",
+            "Work with plain Python values, so sum, max, and loops all work",
+            "Only dump it back to JSON at once",
+            "Nothing — you must parse it again first",
+          ],
+          correct: 1,
+        },
+        {
+          question: "Why should you parse JSON once with json.loads instead of searching the raw text with string methods?",
+          options: [
+            "Because string methods cannot read JSON at all",
+            "Because searching raw text is fragile and slow",
+            "Because json.loads is the only function that prints JSON",
+            "Because raw JSON text has no quotes in it",
+          ],
+          correct: 1,
+        },
+      ],
+    },
     practice: [
-      "Add a fourth student to the JSON string and print the new average.",
-      "Print the names of all students who scored 80 or more.",
-      "Turn the parsed list back into JSON text with indent=2 and print it.",
+      "Retake the test after re-reading the JSON lesson.",
+      "Turn the dictionary {\"city\": \"Mumbai\", \"temp\": 32} into JSON text and print it.",
+      "Parse the JSON string '{\"score\": 90, \"passed\": true}' and print the value of score.",
     ],
     summary: [
-      "json.loads turns a JSON string into Python lists and dictionaries.",
-      "Once parsed, the data is plain Python, so sum, max, and loops all work.",
-      "max with a key function finds the best item by one of its fields.",
-      "Parse JSON once, then work with the Python values.",
+      "JSON is a text format for data, readable by almost every language.",
+      "json.dumps turns Python values into a JSON string.",
+      "json.loads turns a JSON string back into Python values.",
+      "dump and load work with files instead of strings.",
     ],
   },
   {
@@ -2569,57 +2715,215 @@ print(re.sub("Python", "Coding", text))`,
     ],
   },
   {
-    slug: "python-challenges-regex",
-    title: "Code Challenge",
-    intro: "Time to practise regular expressions. This challenge asks you to pull phone numbers out of a sentence and to hide every number in a message.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      { type: "para", text: "You are given the sentence: Call me at 98765 43210 or 91234 56789. Use re.findall to pull out both phone numbers, where each number is five digits, a space, and five more digits. Then use re.sub to replace every number in the sentence I have 3 cats and 12 books with the word NUMBER." },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "\\d matches one digit, and {5} means exactly five of them.",
-          "The phone pattern is \\d{5} \\d{5}, with a space in the middle.",
-          "Write patterns as raw strings, like r\"\\d{5} \\d{5}\".",
-          "re.sub takes the pattern, the replacement text, and the sentence.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "code",
-        title: "Finding phone numbers and hiding numbers",
-        code: `import re
+    slug: "python-test-regex",
+    title: "Take a Test",
+    intro:
+      "Test what you learned about RegEx. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a regular expression, and what is it used for?",
+          answer:
+            "A regular expression, often shortened to regex, is a small pattern language for searching and matching text. It can find emails, phone numbers, and dates inside messy text in one line, work that would take many lines of plain string code. You write the pattern as a string, and the re module checks your text against it.",
+        },
+        {
+          question: "What do \\d, \\w, +, *, and ? mean in a pattern?",
+          answer:
+            "Use \\d to match a digit and \\w to match a word character. Use + for one or more, * for zero or more, and ? for zero or one. So the pattern \\d+ means one or more digits, and it matches a whole run of digits like 98765 as one match.",
+        },
+        {
+          question: "What do ^, $, and square brackets like [a-z] do in a pattern?",
+          answer:
+            "Use ^ for the start of the text and $ for the end, which forces the whole string to match, not just a part of it. Use square brackets like [a-z] to match one character from a set, and {5} means exactly five of the thing before it, so \\d{5} matches exactly five digits in a row.",
+        },
+        {
+          question: "What is the difference between re.search, re.findall, re.match, and re.sub?",
+          answer:
+            "The function re.findall returns a list of every part of the text that matches the pattern, while re.search finds only the first match. The function re.match checks whether the text matches a pattern from the start, and re.sub replaces every match with new text. Test a pattern with re.findall first, because it shows you exactly what matched, and only switch to re.sub or re.match once the pattern finds the right text.",
+        },
+        {
+          question: "Why should regex patterns always be written as raw strings?",
+          answer:
+            "Always write regex patterns as raw strings, with r before the quotes. Without the r, Python treats backslashes as escapes first, and your pattern can silently change meaning. The r makes Python pass the backslash to the regex engine unchanged, so r\"\\d+\" really means one or more digits.",
+        },
+        {
+          question: "How does the email pattern r\"^[\\w.]+@[\\w]+\\.[a-z]+$\" work?",
+          answer:
+            "This pattern describes an email address: some word characters, then @, then more word characters, then a dot, then lowercase letters. The ^ at the start and the $ at the end force the whole string to match, not just a part of it. So hello@example.com matches and gives True, while not-an-email does not match and gives False.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Finding all the numbers in a sentence",
+            code: `import re
+
+text = "My numbers are 98765 and 43210"
+print(re.findall(r"\\d+", text))`,
+            output: "['98765', '43210']",
+          },
+          options: [
+            "['98765', '43210']",
+            "['9', '8', '7', '6', '5']",
+            "['My numbers are 98765 and 43210']",
+            "98765",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does \\d+ match?",
+          options: [
+            "Exactly one digit",
+            "One or more digits in a row",
+            "One or more letters",
+            "Any single character",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Checking whether text matches a pattern",
+            code: `import re
+
+pattern = r"^[\\w.]+@[\\w]+\\.[a-z]+$"
+print(bool(re.match(pattern, "hello@example.com")))
+print(bool(re.match(pattern, "not-an-email")))`,
+            output: "True\nFalse",
+          },
+          options: ["True then False", "False then True", "True then True", "False then False"],
+          correct: 0,
+        },
+        {
+          question: "What do ^ and $ do in a pattern?",
+          options: [
+            "They match the start and the end of the text, forcing the whole string to match",
+            "They match any digit and any letter",
+            "They mean one or more and zero or more",
+            "They match a space and a full stop",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Replacing text that matches a pattern",
+            code: `import re
+
+text = "Python is fun. Python is easy."
+print(re.sub("Python", "Coding", text))`,
+            output: "Coding is fun. Coding is easy.",
+          },
+          options: [
+            "Coding is fun. Coding is easy.",
+            "Python is fun. Python is easy.",
+            "Coding is fun. Python is easy.",
+            "Coding is fun. Coding is fun.",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which function returns a list of every part of the text that matches the pattern?",
+          options: ["re.search", "re.findall", "re.match", "re.sub"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Finding phone numbers and hiding numbers",
+            code: `import re
 
 text = "Call me at 98765 43210 or 91234 56789"
 print(re.findall(r"\\d{5} \\d{5}", text))
 print(re.sub(r"\\d+", "NUMBER", "I have 3 cats and 12 books"))`,
-        output: "['98765 43210', '91234 56789']\nI have NUMBER cats and NUMBER books",
-      },
-      { type: "para", text: "The findall call returns a list with both phone numbers, each kept as one string with its space. The sub call replaces 3 and 12, each a run of digits, with the word NUMBER, and leaves the words untouched." },
-      {
-        type: "code",
-        title: "Numbers in an order and a PIN check",
-        code: `import re
+            output: "['98765 43210', '91234 56789']\nI have NUMBER cats and NUMBER books",
+          },
+          options: [
+            "['98765 43210', '91234 56789'] then 'I have NUMBER cats and NUMBER books'",
+            "['98765', '43210', '91234', '56789'] then 'I have NUMBER cats and NUMBER books'",
+            "['98765 43210', '91234 56789'] then 'I have 3 cats and 12 books'",
+            "['98765 43210'] then 'I have NUMBER cats and NUMBER books'",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does \\d{5} match?",
+          options: [
+            "Five or more digits",
+            "Exactly five digits in a row",
+            "Up to five digits",
+            "The digit 5",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Numbers in an order and a PIN check",
+            code: `import re
 
 print(re.findall(r"\\d+", "Order 12 costs 450 and takes 3 days"))
 print(bool(re.match(r"^\\d{6}$", "560001")))
 print(bool(re.match(r"^\\d{6}$", "56001")))`,
-        output: "['12', '450', '3']\nTrue\nFalse",
-      },
-      { type: "para", text: "The \\d+ pattern pulls 12, 450, and 3 out of the order sentence, and the ^\\d{6}$ pattern accepts the six-digit PIN 560001 but rejects 56001, which has only five digits." },
-      { type: "tip", text: "Test a pattern with re.findall first, because it shows you exactly what matched. Only switch to re.sub or re.match once the pattern finds the right text." },
-    ],
+            output: "['12', '450', '3']\nTrue\nFalse",
+          },
+          options: [
+            "['12', '450', '3'] then True then False",
+            "['12', '450', '3'] then True then True",
+            "['1', '2', '4', '5', '0', '3'] then True then False",
+            "['12', '450', '3'] then False then True",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Why is the PIN 56001 rejected by the pattern ^\\d{6}$?",
+          options: [
+            "Because it has only five digits, and the pattern needs exactly six",
+            "Because it starts with 5",
+            "Because the pattern only accepts letters",
+            "Because it has no spaces in it",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Why should you write patterns as raw strings, like r\"\\d+\"?",
+          options: [
+            "Because raw strings run faster",
+            "Because without the r, Python treats backslashes as escapes first and the pattern can silently change meaning",
+            "Because the re module only accepts raw strings",
+            "Because raw strings ignore the ^ and $ anchors",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does re.sub do?",
+          options: [
+            "It finds the first match and returns it",
+            "It replaces every match with new text",
+            "It splits the text at every match",
+            "It checks whether the whole text matches",
+          ],
+          correct: 1,
+        },
+      ],
+    },
     practice: [
-      "Use re.findall with the pattern \\d+ to pull all the numbers out of Order 12 costs 450 and takes 3 days.",
-      "Write a pattern that matches a 6-digit PIN code and test it on 560001 and on 56001.",
-      "Use re.sub to replace every email-like word in a sentence with the word EMAIL.",
+      "Retake the test after re-reading the RegEx lesson.",
+      "Use re.findall to pull all the numbers out of the sentence Order 12 costs 450 and takes 3 days.",
+      "Write a pattern that matches a simple phone number of 10 digits.",
     ],
     summary: [
-      "\\d{5} matches exactly five digits in a row.",
-      "re.findall returns every match as a list.",
-      "re.sub replaces every match with new text.",
-      "Test a pattern with findall before using it to replace or check.",
+      "A regular expression is a pattern that describes what text looks like.",
+      "The re module searches, matches, and replaces with patterns.",
+      "\\d matches a digit; \\w matches a word character; + means one or more.",
+      "Raw strings keep backslashes safe inside patterns.",
     ],
   },
   {
