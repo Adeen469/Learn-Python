@@ -559,22 +559,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Rangfolge ist die feste Reihenfolge, in der Python einen Ausdruck ausrechnet.", "Klammern kommen zuerst, dann Potenzen, dann Multiplikation und Division, dann Addition und Subtraktion.", "Potenzen gruppieren sich von rechts nach links, also ist 2 ** 3 ** 2 gleich 512.", "Im Zweifel füge Klammern hinzu, um die Reihenfolge klar zu machen."],
     practice: ["Rechne 2 + 3 * 4, (2 + 3) * 4 und 10 - 2 * 3 von Hand aus und prüfe sie dann in Python.", "Gib 2 ** 3 ** 2 aus und erkläre, warum die Antwort 512 ist.", "Füge Klammern zum Ausdruck 5 + 2 * 3 - 1 hinzu, um die Reihenfolge offensichtlich zu machen."],
   },
-  "python-challenges-operators-basics": {
-    title: "Code-Challenge",
-    intro: "Eine kleine Challenge, um zu testen, was du über Operatoren gelernt hast. Versuch es selbst, bevor du die Lösung liest.",
-    blocks: {
-      0: { text: "Die Challenge" },
-      1: { text: "Schreibe ein Programm, das ausrechnet, ob ein Schüler eine Prüfung besteht. Speichere die Punkte von 100. Ein Schüler besteht, wenn die Punkte 40 oder mehr sind. Gib mit einem Vergleich aus, ob er bestanden hat, gib mit einem verketteten Vergleich aus, ob die Punkte zwischen 40 und 100 liegen, und gib die Note mit einem ternären Operator aus: \"Distinction\", wenn die Punkte 75 oder mehr sind, sonst \"Pass\" oder \"Fail\"." },
-      2: { text: "Hinweise" },
-      3: { items: ["marks >= 40 ergibt True, wenn der Schüler besteht.", "Ein verketteter Vergleich wie 40 <= marks <= 100 testet einen Bereich in einem Schritt.", "Ein ternärer Operator hat die Form value_if_true if condition else value_if_false.", "Zwei ternäre Operatoren lassen sich verschachteln, aber halte es einfach: einer für Distinction oder nicht, dann einer für Pass oder Fail."] },
-      4: { text: "Die Lösung" },
-      5: { text: "Hier ist eine korrekte Lösung mit den Beispielpunkten, die in der Ausgabe gezeigt werden." },
-      7: { text: "Mit 82 Punkten besteht der Schüler, die Punkte liegen im Bereich, und die Note ist Distinction. Der verschachtelte ternäre Operator bleibt kurz und lesbar, weil der zweite ternäre Operator in Klammern steht." },
-      9: { text: "Wenn eine Regel mehr als eine Bedingung hat, teste sie mit Werten auf beiden Seiten jeder Grenze: 39, 40, 74, 75 und 100." },
-    },
-    summary: ["Vergleichsoperatoren ergeben True oder False.", "Verkettete Vergleiche testen einen Bereich in einem Schritt.", "Ein ternärer Operator wählt einen von zwei Werten anhand einer Bedingung.", "Teste Grenzwerte wie 39, 40, 74 und 75, wenn eine Regel Grenzen hat."],
-    practice: ["Löse die Challenge mit 55 Punkten und prüfe, ob die Note Pass ist.", "Schreibe ein Programm, das mit % und and testet, ob eine Zahl gerade und größer als 10 ist.", "Benutze einen ternären Operator, um aus einem Alter von 16 \"Adult\" oder \"Minor\" auszugeben."],
-  },
   "python-lists": {
     title: "Python-Listen",
     intro: "Eine Liste speichert viele Werte an einem Ort, der Reihe nach. Listen halten die Artikel eines Einkaufswagens, die Punkte einer Klasse oder die Namen in einem Team – und du kannst sie ändern, während das Programm läuft.",

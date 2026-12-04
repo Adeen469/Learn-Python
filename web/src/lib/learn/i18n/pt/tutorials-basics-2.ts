@@ -144,31 +144,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Use uma compreensão para criar uma lista com os quadrados dos números de 1 a 6.",
     ],
   },
-  "python-challenges-lists-basics": {
-    title: "Desafio de código",
-    intro: "Um pequeno desafio para testar o que você aprendeu sobre listas. Tente resolver sozinho antes de ler a solução.",
-    blocks: {
-      0: { text: "O desafio" },
-      1: { text: "Escreva um programa que mantém uma lista de compras. Comece com uma lista vazia. Adicione três itens com append, insira um item no início, remova um item por valor e depois imprima a lista final, o número de itens e os itens ordenados em ordem alfabética. Use um loop para imprimir cada item em sua própria linha." },
-      2: { text: "Dicas" },
-      3: { items: ["append adiciona um item ao final; insert(0, item) coloca um item no início.", "remove exclui o primeiro item com um determinado valor.", "len dá o número de itens, e sorted dá uma nova lista ordenada.", "Um loop for imprime cada item em sua própria linha."] },
-      4: { text: "A solução" },
-      5: { text: "Aqui está uma solução correta, usando os itens de exemplo mostrados na saída." },
-      7: { text: "A lista termina com três itens: butter, milk e eggs. A cópia ordenada os mostra em ordem alfabética, enquanto a lista original mantém sua própria ordem." },
-      9: { text: "Quando você criar uma lista passo a passo, imprima-a após cada passo enquanto estiver aprendendo, para ver exatamente o que cada método fez." },
-    },
-    summary: [
-      "append adiciona ao final e insert adiciona em uma posição.",
-      "remove exclui o primeiro item com um determinado valor.",
-      "len conta os itens e sorted dá uma nova lista ordenada.",
-      "Um loop for imprime cada item em sua própria linha.",
-    ],
-    practice: [
-      "Resolva o desafio com três itens de sua escolha.",
-      "Adicione um quarto item, ordene a lista no lugar e imprima-a.",
-      "Use um loop para imprimir cada item com seu número de posição usando enumerate.",
-    ],
-  },
   "python-tuples": {
     title: "Tuplas em Python",
     intro: "Uma tupla é como uma lista, mas não pode ser alterada depois de criada. As tuplas são perfeitas para dados que devem permanecer fixos, como um ponto em um mapa ou uma data em um calendário.",

@@ -90,22 +90,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Indizes beginnen bei 0, und negative Indizes zählen vom Ende.", "Ersetze Elemente nach Index, füge mit append hinzu und entferne mit remove.", "Eine Schleife kann eine Summe aufbauen; sum macht dieselbe Aufgabe in einem Aufruf.", "Eine List Comprehension erstellt eine gefilterte oder veränderte Liste in einer Zeile."],
     practice: ["Mache Übung 1 mit deiner eigenen Liste von fünf Lieblingsgerichten.", "Sortiere eine Liste mit fünf Zahlen und gib dann den kleinsten und den größten Wert aus.", "Nutze eine Comprehension, um eine Liste der Quadrate der Zahlen 1 bis 6 zu erstellen."],
   },
-  "python-challenges-lists-basics": {
-    title: "Code-Challenge",
-    intro: "Eine kleine Challenge, um zu testen, was du über Listen gelernt hast. Versuche sie selbst, bevor du die Lösung liest.",
-    blocks: {
-      0: { text: "Die Challenge" },
-      1: { text: "Schreibe ein Programm, das eine Einkaufsliste verwaltet. Beginne mit einer leeren Liste. Füge drei Elemente mit append hinzu, füge ein Element am Anfang ein, entferne ein Element nach Wert und gib dann die fertige Liste, die Anzahl der Elemente und die alphabetisch sortierten Elemente aus. Nutze eine Schleife, um jedes Element in einer eigenen Zeile auszugeben." },
-      2: { text: "Hinweise" },
-      3: { items: ["append fügt ein Element am Ende hinzu; insert(0, item) setzt eines an den Anfang.", "remove löscht das erste Element mit einem bestimmten Wert.", "len gibt die Anzahl der Elemente an, und sorted gibt eine neue sortierte Liste.", "Eine for-Schleife gibt jedes Element in einer eigenen Zeile aus."] },
-      4: { text: "Die Lösung" },
-      5: { text: "Hier ist eine korrekte Lösung mit den Beispiel-Elementen aus der Ausgabe." },
-      7: { text: "Die Liste endet mit drei Elementen: butter, milk und eggs. Die sortierte Kopie zeigt sie in alphabetischer Reihenfolge, während die ursprüngliche Liste ihre eigene Reihenfolge behält." },
-      9: { text: "Wenn du eine Liste Schritt für Schritt aufbaust, gib sie während des Lernens nach jedem Schritt aus, damit du genau siehst, was jede Methode gemacht hat." },
-    },
-    summary: ["append fügt am Ende hinzu und insert an einer Position.", "remove löscht das erste Element mit einem bestimmten Wert.", "len zählt die Elemente und sorted gibt eine neue sortierte Liste.", "Eine for-Schleife gibt jedes Element in einer eigenen Zeile aus."],
-    practice: ["Löse die Challenge mit drei eigenen Elementen.", "Füge ein viertes Element hinzu, sortiere die Liste an Ort und Stelle und gib sie aus.", "Nutze eine Schleife, um jedes Element mit seiner Positionsnummer auszugeben, mit enumerate."],
-  },
   "python-tuples": {
     title: "Python-Tupel",
     intro: "Ein Tupel ist wie eine Liste, kann aber nach dem Erstellen nicht mehr geändert werden. Tupel sind perfekt für Daten, die fest bleiben sollen, wie ein Punkt auf einer Karte oder ein Datum im Kalender.",

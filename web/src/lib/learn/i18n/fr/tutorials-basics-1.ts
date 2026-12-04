@@ -559,22 +559,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["La priorité est l'ordre fixe dans lequel Python calcule une expression.", "Les parenthèses viennent d'abord, puis les puissances, puis la multiplication et la division, puis l'addition et la soustraction.", "Les puissances se regroupent de droite à gauche, donc 2 ** 3 ** 2 vaut 512.", "En cas de doute, ajoutez des parenthèses pour rendre l'ordre clair."],
     practice: ["Calculez 2 + 3 * 4, (2 + 3) * 4 et 10 - 2 * 3 à la main, puis vérifiez en Python.", "Affichez 2 ** 3 ** 2 et expliquez pourquoi la réponse est 512.", "Ajoutez des parenthèses à l'expression 5 + 2 * 3 - 1 pour rendre l'ordre évident."],
   },
-  "python-challenges-operators-basics": {
-    title: "Défi de code",
-    intro: "Un petit défi pour tester ce que vous avez appris sur les opérateurs. Essayez par vous-même avant de lire la solution.",
-    blocks: {
-      0: { text: "Le défi" },
-      1: { text: "Écrivez un programme qui détermine si un élève réussit un examen. Stockez les notes sur 100. Un élève réussit quand les notes sont de 40 ou plus. Affichez s'il a réussi en utilisant une comparaison, affichez si les notes sont entre 40 et 100 en utilisant une comparaison enchaînée, et affichez la mention en utilisant un ternaire : « Distinction » quand les notes sont de 75 ou plus, sinon « Pass » ou « Fail »." },
-      2: { text: "Indices" },
-      3: { items: ["marks >= 40 donne True quand l'élève réussit.", "Une comparaison enchaînée comme 40 <= marks <= 100 teste un intervalle en une étape.", "Un ternaire a la forme valeur_si_vrai if condition else valeur_si_faux.", "Deux ternaires peuvent être imbriqués, mais restez simple : un pour Distinction ou non, puis un pour Pass ou Fail."] },
-      4: { text: "La solution" },
-      5: { text: "Voici une solution correcte, utilisant les exemples de notes indiqués dans la sortie." },
-      7: { text: "Avec 82 notes, l'élève réussit, les notes sont dans l'intervalle, et la mention est Distinction. Le ternaire imbriqué reste court et lisible en mettant le deuxième ternaire entre parenthèses." },
-      9: { text: "Quand une règle a plus d'une condition, testez-la avec des valeurs des deux côtés de chaque limite : 39, 40, 74, 75 et 100." },
-    },
-    summary: ["Les opérateurs de comparaison donnent True ou False.", "Les comparaisons enchaînées testent un intervalle en une étape.", "Un ternaire choisit l'une des deux valeurs selon une condition.", "Testez les valeurs limites comme 39, 40, 74 et 75 quand une règle a des limites."],
-    practice: ["Résolvez le défi avec des notes de 55 et vérifiez que la mention est Pass.", "Écrivez un programme qui teste si un nombre est pair et supérieur à 10, en utilisant % et and.", "Utilisez un ternaire pour afficher « Adult » ou « Minor » à partir d'un âge de 16 ans."],
-  },
   "python-lists": {
     title: "Listes Python",
     intro: "Une liste stocke de nombreuses valeurs en un seul endroit, dans l'ordre. Les listes contiennent les articles d'un panier, les notes d'une classe ou les noms d'une équipe, et vous pouvez les modifier pendant l'exécution du programme.",

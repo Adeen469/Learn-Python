@@ -149,36 +149,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Utilisez une compréhension pour construire une liste des carrés des nombres de 1 à 6.",
     ],
   },
-  "python-challenges-lists-basics": {
-    title: "Défi de code",
-    intro: "Un petit défi pour tester ce que vous avez appris sur les listes. Essayez-le vous-même avant de lire la solution.",
-    blocks: {
-      0: { text: "Le défi" },
-      1: { text: "Écrivez un programme qui tient une liste de courses. Commencez avec une liste vide. Ajoutez trois articles avec append, insérez un article au début, supprimez un article par sa valeur, puis affichez la liste finale, le nombre d’articles et les articles triés par ordre alphabétique. Utilisez une boucle pour afficher chaque article sur sa propre ligne." },
-      2: { text: "Indices" },
-      3: { items: [
-        "append ajoute un article à la fin ; insert(0, item) en place un au début.",
-        "remove supprime le premier article ayant une valeur donnée.",
-        "len donne le nombre d’articles, et sorted donne une nouvelle liste triée.",
-        "Une boucle for affiche chaque article sur sa propre ligne.",
-      ] },
-      4: { text: "La solution" },
-      5: { text: "Voici une solution correcte, utilisant les exemples d’articles montrés dans la sortie." },
-      7: { text: "La liste se termine avec trois articles : butter, milk et eggs. La copie triée les montre par ordre alphabétique, tandis que la liste d’origine garde son propre ordre." },
-      9: { text: "Quand vous construisez une liste étape par étape, affichez-la après chaque étape pendant votre apprentissage, pour voir exactement ce que chaque méthode a fait." },
-    },
-    summary: [
-      "append ajoute à la fin et insert ajoute à une position.",
-      "remove supprime le premier article ayant une valeur donnée.",
-      "len compte les articles et sorted donne une nouvelle liste triée.",
-      "Une boucle for affiche chaque article sur sa propre ligne.",
-    ],
-    practice: [
-      "Résolvez le défi avec trois articles de votre choix.",
-      "Ajoutez un quatrième article, triez la liste en place et affichez-la.",
-      "Utilisez une boucle pour afficher chaque article avec son numéro de position à l’aide de enumerate.",
-    ],
-  },
   "python-tuples": {
     title: "Tuples Python",
     intro: "Un tuple ressemble à une liste, mais il ne peut pas être modifié après sa création. Les tuples sont parfaits pour les données qui doivent rester fixes, comme un point sur une carte ou une date sur un calendrier.",

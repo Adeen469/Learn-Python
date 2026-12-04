@@ -4260,74 +4260,271 @@ print(True or False and False)`,
     ],
   },
   {
-    slug: "python-challenges-operators-basics",
-    title: "Code Challenge",
+    slug: "python-test-operators-basics",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about operators. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that works out whether a student passes an exam. Store the marks out of 100. A student passes when the marks are 40 or more. Print whether they passed using a comparison, print whether the marks are between 40 and 100 using a chained comparison, and print the grade using a ternary: \"Distinction\" when marks are 75 or more, otherwise \"Pass\" or \"Fail\".",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "marks >= 40 gives True when the student passes.",
-          "A chained comparison like 40 <= marks <= 100 tests a range in one step.",
-          "A ternary has the form value_if_true if condition else value_if_false.",
-          "Two ternaries can be nested, but keep it simple: one for Distinction or not, then one for Pass or Fail.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample marks shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `marks = 82
-passed = marks >= 40
-in_range = 40 <= marks <= 100
-grade = "Distinction" if marks >= 75 else ("Pass" if marks >= 40 else "Fail")
-print("Passed:", passed)
-print("In range:", in_range)
-print("Grade:", grade)`,
-        output: "Passed: True\nIn range: True\nGrade: Distinction",
-      },
-      {
-        type: "para",
-        text: "With 82 marks, the student passes, the marks are in range, and the grade is Distinction. The nested ternary is kept short and readable by putting the second ternary in brackets.",
-      },
-      {
-        type: "code",
-        title: "Check: a failing student",
-        code: `marks = 35
-passed = marks >= 40
-in_range = 40 <= marks <= 100
-grade = "Distinction" if marks >= 75 else ("Pass" if marks >= 40 else "Fail")
-print("Passed:", passed)
-print("In range:", in_range)
-print("Grade:", grade)`,
-        output: "Passed: False\nIn range: False\nGrade: Fail",
-      },
-      {
-        type: "tip",
-        text: "When a rule has more than one condition, test it with values on both sides of every boundary: 39, 40, 74, 75, and 100.",
-      },
-    ],
+      "Test what you learned about operators: arithmetic, assignment, comparison, logical, identity, membership, bitwise, ternary, and precedence. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is an operator, and what are the seven operator groups in Python?",
+          answer:
+            "An operator is a symbol that works on one or more values, called operands, and produces a result. For example, in 2 + 3, the plus sign is the operator and 2 and 3 are the operands. The seven groups are arithmetic, assignment, comparison, logical, identity, membership, and bitwise.",
+        },
+        {
+          question: "What is the difference between = and ==, and why is mixing them up a common mistake?",
+          answer:
+            "A single equals sign assigns a value to a variable, like x = 5, while a double equals sign compares two values and gives True or False. Mixing them up is one of the most common beginner mistakes. Writing if age = 18 is a syntax error in Python, which is a helpful safety net.",
+        },
+        {
+          question: "What does the ternary operator look like, and when should you use it instead of if-else?",
+          answer:
+            "The ternary operator has the form value_if_true if condition else value_if_false, like \"adult\" if age >= 18 else \"minor\". It is an expression, so it produces a value you can store or print. Use it when you only need to pick between two values, and use if-else when you need to run several lines. Do not nest ternaries inside each other.",
+        },
+        {
+          question: "What is the difference between is and ==, and when should you use is?",
+          answer:
+            "Equality, with ==, tests whether two values are the same, while identity, with is, tests whether two names point to the very same object. Two lists with the same values are equal but not identical. The most common correct use of is is testing for None, like x is None. Do not use is to compare numbers or strings.",
+        },
+        {
+          question: "How do in and not in work, and what do they test in a dictionary?",
+          answer:
+            "The in operator gives True when a value appears in a collection, and not in gives the opposite result. Both work with lists, tuples, sets, dictionaries, and strings. For a dictionary, in tests the keys, not the values, so \"name\" in student is True when the dictionary has a key called name.",
+        },
+        {
+          question: "What is precedence, and why is -2 ** 2 equal to -4 and not 4?",
+          answer:
+            "Precedence is the fixed order in which Python works out the parts of an expression: brackets first, then powers, then multiplication and division, then addition and subtraction, and comparisons last. The expression -2 ** 2 is -4, not 4, because the power is worked out before the minus sign. Write (-2) ** 2 when you mean the square of negative two. When in doubt, use brackets to make the order clear.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "One operator from each group",
+            code: `print(10 + 5)
+print(10 == 10)
+print(True and False)
+print("a" in "apple")
+print(2 ** 3)`,
+            output: "15\nTrue\nFalse\nTrue\n8",
+          },
+          options: [
+            "15\nTrue\nFalse\nTrue\n8",
+            "15\nTrue\nTrue\nTrue\n6",
+            "15\nFalse\nFalse\nTrue\n8",
+            "10\nTrue\nFalse\nFalse\n8",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Order matters",
+            code: `print(10 + 2 * 3)
+print((10 + 2) * 3)
+print(2 ** 3 ** 2)`,
+            output: "16\n36\n512",
+          },
+          options: [
+            "36\n36\n64",
+            "16\n36\n512",
+            "16\n16\n512",
+            "36\n16\n64",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What is 7 % 2, and what does it tell you about 7?",
+          options: [
+            "1, so 7 is odd",
+            "0, so 7 is even",
+            "3, so 7 is odd",
+            "1, so 7 is even",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "The short forms in action",
+            code: `x = 10
+x += 3
+print(x)
+x -= 3
+print(x)
+x *= 2
+print(x)
+x /= 2
+print(x)`,
+            output: "13\n10\n20\n10.0",
+          },
+          options: [
+            "13\n10\n20\n10.0",
+            "13\n16\n32\n16.0",
+            "13\n10\n20\n10",
+            "10\n13\n10\n20",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does x += 3 mean?",
+          options: [
+            "x is compared with 3",
+            "x = x + 3",
+            "x is set to 3",
+            "x is increased by 1 three times",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Picking a value in one line",
+            code: `age = 20
+status = "adult" if age >= 18 else "minor"
+print(status)
+age = 15
+status = "adult" if age >= 18 else "minor"
+print(status)`,
+            output: "adult\nminor",
+          },
+          options: [
+            "adult\nadult",
+            "minor\nminor",
+            "adult\nminor",
+            "minor\nadult",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Comparing numbers",
+            code: `print(5 == 5)
+print(5 != 6)
+print(5 > 3)
+print(5 < 3)
+print(5 >= 5)
+print(5 <= 4)`,
+            output: "True\nTrue\nTrue\nFalse\nTrue\nFalse",
+          },
+          options: [
+            "True\nTrue\nTrue\nFalse\nTrue\nFalse",
+            "True\nFalse\nTrue\nFalse\nTrue\nFalse",
+            "True\nTrue\nFalse\nTrue\nTrue\nFalse",
+            "False\nTrue\nTrue\nFalse\nFalse\nTrue",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does \"Zebra\" < \"apple\" give, and why?",
+          options: [
+            "False, because Z comes after a",
+            "True, because capital letters come before small letters",
+            "False, because the strings are different lengths",
+            "True, because apple comes first in the dictionary",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "and, or, and not",
+            code: `print(True and True)
+print(True and False)
+print(True or False)
+print(False or False)
+print(not True)
+print(not False)`,
+            output: "True\nFalse\nTrue\nFalse\nFalse\nTrue",
+          },
+          options: [
+            "True\nFalse\nTrue\nFalse\nFalse\nTrue",
+            "True\nTrue\nTrue\nFalse\nFalse\nTrue",
+            "True\nFalse\nFalse\nFalse\nTrue\nFalse",
+            "True\nFalse\nTrue\nTrue\nFalse\nTrue",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Equal values, different objects",
+            code: `a = [1, 2, 3]
+b = a
+c = [1, 2, 3]
+print(a is b)
+print(a is c)
+print(a == c)`,
+            output: "True\nFalse\nTrue",
+          },
+          options: [
+            "True\nTrue\nTrue",
+            "True\nFalse\nTrue",
+            "False\nFalse\nTrue",
+            "True\nFalse\nFalse",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Checking dictionary keys",
+            code: `student = {"name": "Ada", "age": 17}
+print("name" in student)
+print("city" in student)
+print("Ada" in student)`,
+            output: "True\nFalse\nFalse",
+          },
+          options: [
+            "True\nFalse\nFalse",
+            "True\nTrue\nTrue",
+            "True\nFalse\nTrue",
+            "False\nFalse\nFalse",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "AND, OR, and XOR on bits",
+            code: `print(5 & 3)
+print(5 | 3)
+print(5 ^ 3)
+print(~5)`,
+            output: "1\n7\n6\n-6",
+          },
+          options: [
+            "1\n7\n6\n-6",
+            "2\n8\n6\n6",
+            "1\n7\n2\n-5",
+            "3\n5\n6\n-6",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with marks of 55 and check that the grade is Pass.",
-      "Write a program that tests whether a number is even and greater than 10, using % and and.",
-      "Use a ternary to print \"Adult\" or \"Minor\" from an age of 16.",
+      "Retake the test after re-reading the Operators lessons.",
+      "Work out 2 + 3 * 4, (2 + 3) * 4, and 10 - 2 * 3 by hand, then check your answers in Python.",
+      "Use a ternary to store \"Pass\" or \"Fail\" from a marks value of 35, then print it.",
     ],
     summary: [
-      "Comparison operators give True or False.",
-      "Chained comparisons test a range in one step.",
-      "A ternary picks one of two values based on a condition.",
-      "Test boundary values like 39, 40, 74, and 75 when a rule has limits.",
+      "An operator works on values called operands and produces a result.",
+      "A single equals sign assigns a value; a double equals sign compares values.",
+      "and needs both sides True; or needs at least one side True.",
+      "Brackets come first in precedence, and powers group from right to left.",
     ],
   },
   {
@@ -5164,77 +5361,250 @@ print(sum(numbers))`,
     ],
   },
   {
-    slug: "python-challenges-lists-basics",
-    title: "Code Challenge",
+    slug: "python-test-lists-basics",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about lists. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that keeps a shopping list. Start with an empty list. Add three items with append, insert one item at the start, remove one item by value, and then print the final list, the number of items, and the items sorted alphabetically. Use a loop to print each item on its own line.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "append adds one item to the end; insert(0, item) puts one at the start.",
-          "remove deletes the first item with a given value.",
-          "len gives the number of items, and sorted gives a new sorted list.",
-          "A for loop prints each item on its own line.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample items shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `shopping = []
-shopping.append("milk")
-shopping.append("bread")
-shopping.append("eggs")
-shopping.insert(0, "butter")
-shopping.remove("bread")
-print(shopping)
-print("Items:", len(shopping))
-print(sorted(shopping))
-for item in shopping:
-    print(item)`,
-        output: "['butter', 'milk', 'eggs']\nItems: 3\n['butter', 'eggs', 'milk']\nbutter\nmilk\neggs",
-      },
-      {
-        type: "para",
-        text: "The list ends with three items: butter, milk, and eggs. The sorted copy shows them in alphabetical order, while the original list keeps its own order.",
-      },
-      {
-        type: "code",
-        title: "Check: the same program with different items",
-        code: `shopping = []
-shopping.append("rice")
-shopping.append("dal")
-shopping.insert(0, "oil")
-print(shopping)
-print("Items:", len(shopping))`,
-        output: "['oil', 'rice', 'dal']\nItems: 3",
-      },
-      {
-        type: "tip",
-        text: "When you build a list step by step, print it after each step while you are learning, so you can see exactly what each method did.",
-      },
-    ],
+      "Test what you learned about lists. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question:
+            "Why do list indexes start at 0, and how do negative indexes work?",
+          answer:
+            "The first item in a list is at index 0, the second at index 1, and so on, so the last valid index is always len(list) - 1. A negative index counts from the end, so -1 is the last item and -2 is the second last. Reading past the end, like fruits[3] on a list of three items, raises an IndexError.",
+        },
+        {
+          question: "What is the difference between append and extend?",
+          answer:
+            "Append adds one item to the end of a list, while extend adds every item from another list to the end. Appending a list adds the whole list as one single item, so [1, 2].append([3, 4]) gives [1, 2, [3, 4]], but extending with the same list gives [1, 2, 3, 4]. Use append to collect results one by one, and extend to join two lists together.",
+        },
+        {
+          question:
+            "Why does assigning a list to a new name not copy it, and how do you make a real copy?",
+          answer:
+            "When you write b = a for a list, both names point to the same list, so changing the list through b also changes what a sees. To make a separate list with the same items, use the copy method, a slice of the whole list like a[:], or the list function, list(a). After a real copy, changing one list does not affect the other.",
+        },
+        {
+          question:
+            "What is a list comprehension, and when should you use a normal loop instead?",
+          answer:
+            "A list comprehension has the form [expression for item in list], and it builds a new list in one short line, replacing a loop and an append. You can add an if at the end to keep only the items that pass a test. A comprehension is best for one simple change or filter; if the logic needs several steps or nested conditions, a normal loop is clearer.",
+        },
+        {
+          question: "What is the difference between sort and sorted?",
+          answer:
+            "The sort method arranges a list in place and returns None, so writing scores = scores.sort() would replace your list with None. The sorted function returns a new sorted list and leaves the original alone, so use it when you need the items in order but do not want to change the original list. Both accept reverse=True to sort from largest to smallest.",
+        },
+        {
+          question:
+            "What is the difference between remove and pop, and what happens when the value or index is missing?",
+          answer:
+            "Remove deletes the first item with a given value, while pop removes an item by its index and hands it back to you, so you can store it in a variable. Without an index, pop removes the last item. Remove raises a ValueError when the value is not in the list, so check with in first when you are not sure.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Reading the first and last item",
+            code: `fruits = ["apple", "banana", "mango"]
+print(fruits[0])
+print(fruits[-1])`,
+            output: "apple\nmango",
+          },
+          options: [
+            "\"apple\" then \"mango\"",
+            "\"mango\" then \"apple\"",
+            "\"apple\" then \"banana\"",
+            "\"banana\" then \"mango\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Repeating a list with star",
+            code: `print([0] * 5)`,
+            output: "[0, 0, 0, 0, 0]",
+          },
+          options: [
+            "[0, 0, 0, 0, 0]",
+            "[0, 5]",
+            "0",
+            "[5]",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Slicing a list",
+            code: `numbers = [10, 20, 30, 40, 50]
+print(numbers[1:4])`,
+            output: "[20, 30, 40]",
+          },
+          options: [
+            "[20, 30, 40]",
+            "[10, 20, 30]",
+            "[20, 30, 40, 50]",
+            "[10, 20, 30, 40]",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which method adds an item at a chosen position in a list?",
+          options: ["append", "insert", "extend", "remove"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "extend adds each item separately",
+            code: `a = [1, 2]
+b = [3, 4]
+a.extend(b)
+print(a)`,
+            output: "[1, 2, 3, 4]",
+          },
+          options: [
+            "[1, 2, 3, 4]",
+            "[1, 2, [3, 4]]",
+            "[3, 4, 1, 2]",
+            "[1, 2]",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "remove deletes the first match",
+            code: `fruits = ["apple", "banana", "cherry", "banana"]
+fruits.remove("banana")
+print(fruits)`,
+            output: "['apple', 'cherry', 'banana']",
+          },
+          options: [
+            "['apple', 'cherry', 'banana']",
+            "['apple', 'banana', 'cherry']",
+            "['apple', 'cherry']",
+            "['banana', 'cherry', 'banana']",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "pop returns the removed item",
+            code: `tasks = ["wash", "cook", "clean"]
+done = tasks.pop()
+print(done)
+print(tasks)`,
+            output: "clean\n['wash', 'cook']",
+          },
+          options: [
+            "\"clean\" then \"['wash', 'cook']\"",
+            "\"wash\" then \"['cook', 'clean']\"",
+            "\"clean\" then \"['wash', 'cook', 'clean']\"",
+            "\"['wash', 'cook']\" then \"clean\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A list comprehension of squares",
+            code: `squares = [x * x for x in range(5)]
+print(squares)`,
+            output: "[0, 1, 4, 9, 16]",
+          },
+          options: [
+            "[0, 1, 4, 9, 16]",
+            "[1, 4, 9, 16, 25]",
+            "[0, 1, 2, 3, 4]",
+            "[0, 2, 4, 6, 8]",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Sorting in place",
+            code: `scores = [85, 92, 78, 90]
+scores.sort()
+print(scores)`,
+            output: "[78, 85, 90, 92]",
+          },
+          options: [
+            "[78, 85, 90, 92]",
+            "[92, 90, 85, 78]",
+            "[85, 92, 78, 90]",
+            "None",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which of these does NOT make a separate copy of a list?",
+          options: ["b = a", "b = a.copy()", "b = a[:]", "b = list(a)"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Two names, one list",
+            code: `a = [1, 2, 3]
+b = a
+b.append(4)
+print(a)`,
+            output: "[1, 2, 3, 4]",
+          },
+          options: [
+            "[1, 2, 3, 4]",
+            "[1, 2, 3]",
+            "[1, 2, 3, 4, 4]",
+            "[]",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Looping with enumerate",
+            code: `fruits = ["apple", "banana", "mango"]
+for i, fruit in enumerate(fruits):
+    print(i, fruit)`,
+            output: "0 apple\n1 banana\n2 mango",
+          },
+          options: [
+            "\"0 apple\", \"1 banana\", \"2 mango\"",
+            "\"1 apple\", \"2 banana\", \"3 mango\"",
+            "\"apple\", \"banana\", \"mango\"",
+            "\"0\", \"1\", \"2\"",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with three items of your own.",
-      "Add a fourth item, sort the list in place, and print it.",
-      "Use a loop to print each item with its position number using enumerate.",
+      "Retake the test after re-reading the Lists, Access, and Add lessons.",
+      "Build a shopping list with append and insert, then remove one item and print the list sorted.",
+      "Copy a list with the copy method, change the copy, and print both to prove they are separate.",
     ],
     summary: [
-      "append adds to the end and insert adds at a position.",
-      "remove deletes the first item with a given value.",
-      "len counts the items and sorted gives a new sorted list.",
-      "A for loop prints each item on its own line.",
+      "A list holds ordered values in square brackets; indexes start at 0 and negative indexes count from the end.",
+      "append adds to the end, insert adds at a position, and extend adds every item from another list.",
+      "remove deletes by value and pop deletes by index and returns the value.",
+      "Assignment shares one list; copy, a[:], and list(a) make a separate list, and sort changes a list in place while sorted returns a new one.",
     ],
   },
   {

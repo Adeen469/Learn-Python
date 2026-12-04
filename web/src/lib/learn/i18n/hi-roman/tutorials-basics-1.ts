@@ -559,22 +559,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Precedence fixed order hai jisme Python expression ko work out karta hai.", "Pehle brackets aate hain, phir powers, phir multiplication aur division, phir addition aur subtraction.", "Powers right se left group hote hain, isliye 2 ** 3 ** 2, 512 hai.", "Jab doubt ho, to order clear karne ke liye brackets add karo."],
     practice: ["2 + 3 * 4, (2 + 3) * 4 aur 10 - 2 * 3 ko haath se nikalo, phir Python mein check karo.", "2 ** 3 ** 2 print karo aur explain karo ki answer 512 kyun hai.", "Expression 5 + 2 * 3 - 1 mein brackets add karo taaki order obvious ho jaye."],
   },
-  "python-challenges-operators-basics": {
-    title: "Code Challenge",
-    intro: "Operators ke baare mein tumne jo seekha hai, use test karne ke liye ek chhota challenge. Solution padhne se pehle khud try karo.",
-    blocks: {
-      0: { text: "Challenge" },
-      1: { text: "Ek program likho jo work out kare ki student exam pass karta hai ya nahi. Marks 100 mein se store karo. Student tab pass hota hai jab marks 40 ya usse zyada hon. Comparison se print karo ki wo pass hue ya nahi, chained comparison se print karo ki marks 40 aur 100 ke beech mein hain ya nahi, aur ternary se grade print karo: \"Distinction\" jab marks 75 ya usse zyada hon, warna \"Pass\" ya \"Fail\"." },
-      2: { text: "Hints" },
-      3: { items: ["marks >= 40 True deta hai jab student pass ho.", "40 <= marks <= 100 jaisi chained comparison ek step mein range test karti hai.", "Ternary is form mein hota hai: value_if_true if condition else value_if_false.", "Do ternaries ko nest kar sakte ho, lekin simple rakho: ek Distinction ke liye ya nahi, phir ek Pass ya Fail ke liye."] },
-      4: { text: "Solution" },
-      5: { text: "Ye ek sahi solution hai, jo sample marks ke saath output mein dikhaya gaya hai." },
-      7: { text: "82 marks ke saath, student pass hota hai, marks range mein hain, aur grade Distinction hai. Nested ternary ko dusre ternary ko brackets mein daal kar chhota aur readable rakha gaya hai." },
-      9: { text: "Jab rule mein ek se zyada conditions hon, to har boundary ke dono sides wali values se test karo: 39, 40, 74, 75 aur 100." },
-    },
-    summary: ["Comparison operators True ya False dete hain.", "Chained comparisons ek step mein range test karte hain.", "Ternary condition par based do values mein se ek ko chunta hai.", "Jab rule mein limits hon, to 39, 40, 74 aur 75 jaise boundary values test karo."],
-    practice: ["Challenge ko 55 marks ke saath solve karo aur check karo ki grade Pass hai.", "Ek program likho jo % aur and se test kare ki number even hai aur 10 se bada hai.", "16 ki age se \"Adult\" ya \"Minor\" print karne ke liye ternary use karo."],
-  },
   "python-lists": {
     title: "Python Lists",
     intro: "List ek jagah par kai values store karti hai, order mein. Lists mein shopping cart ke items, class ke scores ya team ke naam hote hain, aur tum unhe program chalte time badal sakte ho.",

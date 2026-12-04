@@ -90,22 +90,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Los índices empiezan en 0, y los índices negativos cuentan desde el final.", "Sustituye elementos por índice, añade con append y quita con remove.", "Un bucle puede acumular un total; sum hace el mismo trabajo en una llamada.", "Una comprensión de listas crea una lista filtrada o cambiada en una línea."],
     practice: ["Haz el Ejercicio 1 con tu propia lista de cinco comidas favoritas.", "Ordena una lista de cinco números, luego imprime los valores menor y mayor.", "Usa una comprensión para crear una lista con los cuadrados de los números del 1 al 6."],
   },
-  "python-challenges-lists-basics": {
-    title: "Reto de código",
-    intro: "Un pequeño reto para comprobar lo que aprendiste sobre las listas. Pruébalo tú mismo antes de leer la solución.",
-    blocks: {
-      0: { text: "El reto" },
-      1: { text: "Escribe un programa que lleve una lista de la compra. Empieza con una lista vacía. Añade tres artículos con append, inserta un artículo al principio, quita un artículo por valor y luego imprime la lista final, el número de artículos y los artículos ordenados alfabéticamente. Usa un bucle para imprimir cada artículo en su propia línea." },
-      2: { text: "Pistas" },
-      3: { items: ["append añade un elemento al final; insert(0, item) coloca uno al principio.", "remove elimina el primer elemento con un valor dado.", "len da el número de elementos, y sorted da una lista nueva ordenada.", "Un bucle for imprime cada elemento en su propia línea."] },
-      4: { text: "La solución" },
-      5: { text: "Aquí tienes una solución correcta, usando los artículos de ejemplo que se muestran en la salida." },
-      7: { text: "La lista termina con tres artículos: butter, milk y eggs. La copia ordenada los muestra en orden alfabético, mientras que la lista original mantiene su propio orden." },
-      9: { text: "Cuando construyas una lista paso a paso, imprímela después de cada paso mientras aprendes, para que puedas ver exactamente lo que hizo cada método." },
-    },
-    summary: ["append añade al final e insert añade en una posición.", "remove elimina el primer elemento con un valor dado.", "len cuenta los elementos y sorted da una lista nueva ordenada.", "Un bucle for imprime cada elemento en su propia línea."],
-    practice: ["Resuelve el reto con tres artículos propios.", "Añade un cuarto artículo, ordena la lista in situ e imprímela.", "Usa un bucle para imprimir cada artículo con su número de posición usando enumerate."],
-  },
   "python-tuples": {
     title: "Tuplas de Python",
     intro: "Una tupla es como una lista, pero no se puede cambiar después de crearla. Las tuplas son perfectas para datos que deben quedar fijos, como un punto en un mapa o una fecha en un calendario.",

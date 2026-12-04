@@ -559,22 +559,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["La precedencia es el orden fijo en que Python calcula una expresión.", "Los paréntesis van primero, luego las potencias, luego la multiplicación y la división, luego la suma y la resta.", "Las potencias se agrupan de derecha a izquierda, así que 2 ** 3 ** 2 es 512.", "Ante la duda, añade paréntesis para que el orden quede claro."],
     practice: ["Calcula 2 + 3 * 4, (2 + 3) * 4 y 10 - 2 * 3 a mano, y luego compruébalo en Python.", "Imprime 2 ** 3 ** 2 y explica por qué la respuesta es 512.", "Añade paréntesis a la expresión 5 + 2 * 3 - 1 para que el orden sea obvio."],
   },
-  "python-challenges-operators-basics": {
-    title: "Reto de código",
-    intro: "Un pequeño reto para comprobar lo que aprendiste sobre operadores. Inténtalo tú mismo antes de leer la solución.",
-    blocks: {
-      0: { text: "El reto" },
-      1: { text: "Escribe un programa que calcule si un estudiante aprueba un examen. Guarda las notas sobre 100. Un estudiante aprueba cuando las notas son 40 o más. Imprime si aprobó usando una comparación, imprime si las notas están entre 40 y 100 usando una comparación encadenada, e imprime la calificación usando un ternario: \"Distinction\" cuando las notas son 75 o más, si no \"Pass\" o \"Fail\"." },
-      2: { text: "Pistas" },
-      3: { items: ["marks >= 40 da True cuando el estudiante aprueba.", "Una comparación encadenada como 40 <= marks <= 100 comprueba un rango en un solo paso.", "Un ternario tiene la forma value_if_true if condition else value_if_false.", "Dos ternarios se pueden anidar, pero hazlo sencillo: uno para Distinction o no, y luego uno para Pass o Fail."] },
-      4: { text: "La solución" },
-      5: { text: "Aquí tienes una solución correcta, con las notas de ejemplo mostradas en la salida." },
-      7: { text: "Con 82 notas, el estudiante aprueba, las notas están en rango, y la calificación es Distinction. El ternario anidado se mantiene corto y legible poniendo el segundo ternario entre paréntesis." },
-      9: { text: "Cuando una regla tiene más de una condición, pruébala con valores a ambos lados de cada límite: 39, 40, 74, 75 y 100." },
-    },
-    summary: ["Los operadores de comparación dan True o False.", "Las comparaciones encadenadas comprueban un rango en un solo paso.", "Un ternario elige uno de dos valores según una condición.", "Prueba valores límite como 39, 40, 74 y 75 cuando una regla tiene límites."],
-    practice: ["Resuelve el reto con notas de 55 y comprueba que la calificación es Pass.", "Escribe un programa que compruebe si un número es par y mayor que 10, usando % y and.", "Usa un ternario para imprimir \"Adult\" o \"Minor\" a partir de una edad de 16."],
-  },
   "python-lists": {
     title: "Listas de Python",
     intro: "Una lista guarda muchos valores en un lugar, en orden. Las listas guardan los artículos de un carrito de compras, las notas de una clase o los nombres de un equipo, y puedes cambiarlas mientras se ejecuta el programa.",

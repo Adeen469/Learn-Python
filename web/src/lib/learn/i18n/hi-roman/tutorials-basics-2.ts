@@ -144,31 +144,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Comprehension use karke 1 se 6 tak ke numbers ke squares ki list banao.",
     ],
   },
-  "python-challenges-lists-basics": {
-    title: "Code Challenge",
-    intro: "Lists ke baare mein tumne jo seekha hai, use test karne ka ek chhota challenge hai. Solution padhne se pehle khud try karo.",
-    blocks: {
-      0: { text: "Challenge" },
-      1: { text: "Ek program likho jo shopping list rakhta hai. Ek khaali list se shuru karo. append se teen items add karo, shuru mein ek item insert karo, ek item value se remove karo, aur phir final list, items ki ginti, aur alphabetically sorted items print karo. Har item ko apni line par print karne ke liye loop use karo." },
-      2: { text: "Hints" },
-      3: { items: ["append ek item end mein add karta hai; insert(0, item) ek item shuru mein dalta hai.", "remove diye gaye value wala pehla item delete karta hai.", "len items ki ginti deta hai, aur sorted ek nayi sorted list deta hai.", "for loop har item ko apni line par print karta hai."] },
-      4: { text: "Solution" },
-      5: { text: "Ye ek sahi solution hai, jo output mein dikhaye gaye sample items use karta hai." },
-      7: { text: "List mein aakhir mein teen items bachte hain: butter, milk, aur eggs. Sorted copy unhe alphabetical order mein dikhata hai, jabki original list apna khud ka order rakhti hai." },
-      9: { text: "Jab tum step by step list banate ho, to seekhte waqt har step ke baad use print karo, taaki tum exactly dekh sako ki har method ne kya kiya." },
-    },
-    summary: [
-      "append end mein add karta hai aur insert kisi position par add karta hai.",
-      "remove diye gaye value wala pehla item delete karta hai.",
-      "len items ko ginta hai aur sorted ek nayi sorted list deta hai.",
-      "for loop har item ko apni line par print karta hai.",
-    ],
-    practice: [
-      "Challenge apne teen items ke saath solve karo.",
-      "Chauthe item ko add karo, list ko wahin sort karo, aur print karo.",
-      "enumerate use karke har item ko uske position number ke saath print karo.",
-    ],
-  },
   "python-tuples": {
     title: "Python Tuples",
     intro: "Tuple list jaisa hi hota hai, lekin banne ke baad use change nahi kar sakte. Tuples us data ke liye perfect hain jo fixed rehna chahiye, jaise map par ek point ya calendar par ek date.",
