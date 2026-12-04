@@ -2524,114 +2524,340 @@ print(add(2))`,
     ],
   },
   {
-    slug: "python-challenges-magic-methods",
-    title: "Code Challenge",
+    slug: "python-test-magic-methods",
+    title: "Take a Test",
     intro:
-      "Time to practise magic methods. Build a Playlist class that uses __len__, __contains__, __str__, and __add__ together, so playlists can be counted, searched, printed, and combined.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Create a class called Playlist that stores a name and a list of songs. Give it an add method, a __len__ method that returns the number of songs, a __contains__ method that checks whether a song is in the playlist, and a __str__ method that returns a line like Morning: 2 songs. Then add an __add__ method that combines two playlists into a new one whose name joins both names with a plus sign. Test it with a Morning playlist of two songs and an Evening playlist of one song.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "__len__ and __contains__ can both use the songs list directly.",
-          "__str__ must return a string, so convert the count with str.",
-          "In __add__, make a new Playlist, set its songs to the two lists joined together, and return it.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "para",
-        text: "Each magic method gives the playlist one built-in behaviour: len counts the songs, in searches them, print shows a summary, and + merges two playlists. The original playlists are not changed by the addition, because __add__ builds a new one.",
-      },
-      {
-        type: "code",
-        title: "Solution: the Playlist class",
-        code: `class Playlist:
-    def __init__(self, name):
-        self.name = name
-        self.songs = []
-
-    def add(self, song):
-        self.songs.append(song)
-
-    def __len__(self):
-        return len(self.songs)
-
-    def __contains__(self, song):
-        return song in self.songs
+      "Test what you learned about magic methods — __str__, __repr__, __eq__, __add__, __len__, __lt__, __contains__, and __call__. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a dunder method, and how does Python call it?",
+          answer:
+            "A dunder method is a special method whose name starts and ends with two underscores, like __init__, __str__, or __len__. Python calls these methods automatically in response to built-in behaviour: print calls __str__, len calls __len__, and + calls __add__. You only define them.",
+        },
+        {
+          question: "What does __str__ do, and what must it return?",
+          answer:
+            "__str__ decides what print shows for an object. It takes only self and must return a string, giving a clear, human-readable description like a book's title and author. Without it, printing an object shows a memory address instead.",
+        },
+        {
+          question: "How do __str__ and __repr__ differ?",
+          answer:
+            "__str__ is for the reader: a friendly line like Book: Python Basics. __repr__ is for the programmer: a precise form like Book('Python Basics') that looks like the code to recreate the object. When both are defined, print uses __str__ while a list of objects uses __repr__, and print falls back to __repr__ when __str__ is missing.",
+        },
+        {
+          question: "What does __eq__ do, and what mistake must you avoid inside it?",
+          answer:
+            "__eq__ decides what == means for your objects: it takes self and the other object, compares the attributes that matter, and returns True or False. Python also reuses it for != and for membership tests like object in list. Never write return self == other inside it, because that calls __eq__ again forever and ends in a RecursionError.",
+        },
+        {
+          question: "What does __add__ do, and what must it not do?",
+          answer:
+            "__add__ decides what the + sign does between two objects: it takes self and the other object and returns whatever the sum should be. It should return a fresh object and leave both originals unchanged, which matches how adding numbers works.",
+        },
+        {
+          question: "What built-in behaviour do __len__, __lt__, __contains__, and __call__ each unlock?",
+          answer:
+            "__len__ decides what len returns and must return a whole number zero or more. __lt__ decides what the less-than sign means, so sort and sorted can order a list of objects. __contains__ decides what in means, and not in works for free by flipping its answer. __call__ lets an object be called like a function, while the object remembers its state between calls.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What is a dunder method?",
+          options: [
+            "A special method with double underscores that Python calls automatically",
+            "A method that takes no arguments at all",
+            "A method that can only be called on the class",
+            "A method that always returns a string",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "__str__ and __len__ for a Book class",
+            code: `class Book:
+    def __init__(self, title, pages):
+        self.title = title
+        self.pages = pages
 
     def __str__(self):
-        return self.name + ": " + str(len(self.songs)) + " songs"
+        return self.title + " (" + str(self.pages) + " pages)"
+
+    def __len__(self):
+        return self.pages
+
+b = Book("Python Basics", 250)
+print(b)
+print(len(b))`,
+            output: "Python Basics (250 pages)\n250",
+          },
+          options: [
+            "\"Python Basics (250 pages)\" then \"250\"",
+            "\"Python Basics (250 pages)\" then \"Python Basics\"",
+            "\"250\" then \"Python Basics (250 pages)\"",
+            "A memory address then \"250\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "__add__ for a Point class",
+            code: `class Point:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
 
     def __add__(self, other):
-        new = Playlist(self.name + " + " + other.name)
-        new.songs = self.songs + other.songs
-        return new
-
-p1 = Playlist("Morning")
-p1.add("Song A")
-p1.add("Song B")
-p2 = Playlist("Evening")
-p2.add("Song C")
-p3 = p1 + p2
-print(p3)
-print(len(p3))
-print("Song A" in p3)`,
-        output: "Morning + Evening: 3 songs\n3\nTrue",
-      },
-      {
-        type: "para",
-        text: "The same methods work on an empty playlist too. It prints 0 songs, len is 0, and a song that was never added is not in it, until add changes that.",
-      },
-      {
-        type: "code",
-        title: "An empty playlist, then one song",
-        code: `class Playlist:
-    def __init__(self, name):
-        self.name = name
-        self.songs = []
-
-    def add(self, song):
-        self.songs.append(song)
-
-    def __len__(self):
-        return len(self.songs)
-
-    def __contains__(self, song):
-        return song in self.songs
+        return Point(self.x + other.x, self.y + other.y)
 
     def __str__(self):
-        return self.name + ": " + str(len(self.songs)) + " songs"
+        return "(" + str(self.x) + ", " + str(self.y) + ")"
 
-p = Playlist("Favourites")
+p1 = Point(1, 2)
+p2 = Point(3, 4)
+print(p1 + p2)
+print(p1)`,
+            output: "(4, 6)\n(1, 2)",
+          },
+          options: [
+            "\"(4, 6)\" then \"(1, 2)\"",
+            "\"(4, 6)\" then \"(4, 6)\"",
+            "\"(1, 2)\" then \"(4, 6)\"",
+            "\"(3, 4)\" then \"(1, 2)\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "__repr__ for a Point class",
+            code: `class Point:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+    def __repr__(self):
+        return f"Point({self.x}, {self.y})"
+
+p = Point(3, 4)
 print(p)
-print(len(p))
-print("Song A" in p)
-p.add("Song A")
-print(p)
-print("Song A" in p)`,
-        output: "Favourites: 0 songs\n0\nFalse\nFavourites: 1 songs\nTrue",
-      },
-      {
-        type: "note",
-        text: "The __add__ method sets new.songs to the two lists joined with +, which makes a new list. The two original playlists keep their own lists, so adding a song to the combined playlist does not change them.",
-      },
-    ],
+print(repr(p))
+print([p, Point(1, 2)])`,
+            output: "Point(3, 4)\nPoint(3, 4)\n[Point(3, 4), Point(1, 2)]",
+          },
+          options: [
+            "\"Point(3, 4)\", \"Point(3, 4)\", \"[Point(3, 4), Point(1, 2)]\"",
+            "\"Point(3, 4)\", \"Point(3, 4)\", \"[(3, 4), (1, 2)]\"",
+            "A memory address, \"Point(3, 4)\", \"[Point(3, 4), Point(1, 2)]\"",
+            "\"(3, 4)\", \"(3, 4)\", \"[(3, 4), (1, 2)]\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "When a class defines both __str__ and __repr__, what does print use?",
+          options: [
+            "__str__; a list of objects uses __repr__",
+            "__repr__; a list of objects uses __str__",
+            "__str__ for both print and lists",
+            "__repr__ for both print and lists",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "__eq__ for a Box class",
+            code: `class Box:
+    def __init__(self, weight):
+        self.weight = weight
+
+    def __eq__(self, other):
+        return self.weight == other.weight
+
+b1 = Box(10)
+b2 = Box(10)
+b3 = Box(15)
+print(b1 == b2)
+print(b1 == b3)
+print(b1 != b3)`,
+            output: "True\nFalse\nTrue",
+          },
+          options: [
+            "\"True\", \"False\", \"True\"",
+            "\"True\", \"True\", \"False\"",
+            "\"False\", \"False\", \"True\"",
+            "\"True\", \"False\", \"False\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Besides ==, what else does Python use __eq__ for?",
+          options: [
+            "!= and membership tests like object in list",
+            "Only < and >",
+            "Only len and print",
+            "Nothing else — == only",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "__add__ for a Money class",
+            code: `class Money:
+    def __init__(self, amount):
+        self.amount = amount
+
+    def __add__(self, other):
+        return Money(self.amount + other.amount)
+
+    def __str__(self):
+        return str(self.amount) + " rupees"
+
+m1 = Money(100)
+m2 = Money(50)
+print(m1 + m2)
+print(m1)`,
+            output: "150 rupees\n100 rupees",
+          },
+          options: [
+            "\"150 rupees\" then \"100 rupees\"",
+            "\"150 rupees\" then \"150 rupees\"",
+            "\"100 rupees\" then \"150 rupees\"",
+            "\"50 rupees\" then \"100 rupees\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "__len__ for a Team class",
+            code: `class Team:
+    def __init__(self, name):
+        self.name = name
+        self.members = []
+
+    def add(self, member):
+        self.members.append(member)
+
+    def __len__(self):
+        return len(self.members)
+
+t = Team("Error 404")
+print(len(t))
+t.add("Sam")
+t.add("Alex")
+print(len(t))`,
+            output: "0\n2",
+          },
+          options: ["\"0\" then \"2\"", "\"2\" then \"0\"", "\"0\" then \"0\"", "\"2\" then \"2\""],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "__lt__ lets students be sorted by marks",
+            code: `class Student:
+    def __init__(self, name, marks):
+        self.name = name
+        self.marks = marks
+
+    def __lt__(self, other):
+        return self.marks < other.marks
+
+    def __str__(self):
+        return self.name + " (" + str(self.marks) + ")"
+
+students = [Student("Sam", 85), Student("Alex", 92), Student("Mia", 78)]
+students.sort()
+for s in students:
+    print(s)`,
+            output: "Mia (78)\nSam (85)\nAlex (92)",
+          },
+          options: [
+            "\"Mia (78)\", \"Sam (85)\", \"Alex (92)\"",
+            "\"Alex (92)\", \"Sam (85)\", \"Mia (78)\"",
+            "\"Sam (85)\", \"Alex (92)\", \"Mia (78)\"",
+            "\"Mia (78)\", \"Alex (92)\", \"Sam (85)\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "__contains__ for a Team class",
+            code: `class Team:
+    def __init__(self, name):
+        self.name = name
+        self.members = []
+
+    def add(self, member):
+        self.members.append(member)
+
+    def __contains__(self, member):
+        return member in self.members
+
+t = Team("Error 404")
+t.add("Sam")
+t.add("Alex")
+print("Sam" in t)
+print("Mia" in t)
+print("Alex" not in t)`,
+            output: "True\nFalse\nFalse",
+          },
+          options: [
+            "\"True\", \"False\", \"False\"",
+            "\"True\", \"False\", \"True\"",
+            "\"True\", \"True\", \"False\"",
+            "\"False\", \"False\", \"True\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "__call__ for a Counter class",
+            code: `class Counter:
+    def __init__(self):
+        self.count = 0
+
+    def __call__(self):
+        self.count += 1
+        return self.count
+
+c = Counter()
+print(c())
+print(c())
+print(c())`,
+            output: "1\n2\n3",
+          },
+          options: ["\"1\", \"2\", \"3\"", "\"0\", \"1\", \"2\"", "\"1\", \"1\", \"1\"", "\"3\", \"3\", \"3\""],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Add an __eq__ method to the Playlist class that returns True when two playlists have the same songs in the same order.",
-      "Add a __lt__ method that compares playlists by the number of songs, and sort a list of three playlists.",
-      "Create a class called Team with __len__, __contains__, and __str__, and test all three on one team.",
+      "Retake the test after re-reading the Magic Methods lessons.",
+      "Add a __str__ method to a class of your own and print an object of it, then add a __repr__ and print a list of two objects.",
+      "Build a Playlist class with __len__, __contains__, __str__, and __add__, and test counting, searching, printing, and combining two playlists.",
     ],
     summary: [
-      "Magic methods give a class built-in behaviour like len, in, print, and +.",
-      "Each dunder method handles one built-in operation.",
-      "__add__ should return a new object and leave the originals unchanged.",
-      "Combining several dunder methods makes a class feel like a built-in type.",
+      "Dunder methods have double underscores and Python calls them automatically.",
+      "__str__ is the friendly display; __repr__ is the precise one.",
+      "__eq__, __lt__, and __add__ give objects ==, <, and +.",
+      "__len__, __contains__, and __call__ give objects len, in, and being callable.",
     ],
   },
   {
@@ -2727,34 +2953,189 @@ c.show()`,
     ],
   },
   {
-    slug: "python-challenges-inheritance",
-    title: "Code Challenge",
+    slug: "python-test-inheritance",
+    title: "Take a Test",
     intro:
-      "Time to practise inheritance. Build a Vehicle parent class with two children, Car and Bike, that share the parent's start method and each add something of their own.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Create a parent class called Vehicle with a brand attribute and a start method that prints a line like City Motors is starting. Then create a child class called Car that adds a seats attribute and a show method that prints a line like City Motors has 5 seats. Create a second child class called Bike with a ring_bell method that prints a line like Speed Star bike rings its bell! Make one Car and one Bike, and call start on both of them.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Write the parent name in brackets: class Car(Vehicle).",
-          "In the Car constructor, call super().__init__(brand) before storing the seats.",
-          "Bike needs no constructor of its own, because the parent's constructor already sets the brand.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "para",
-        text: "Both children inherit the brand attribute and the start method from Vehicle, so that code is written only once. Car adds its own seats and show method, and Bike adds ring_bell. Each child uses what it inherited plus what is special to it.",
-      },
-      {
-        type: "code",
-        title: "Solution: Vehicle, Car, and Bike",
-        code: `class Vehicle:
+      "Test what you learned about inheritance. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is inheritance?",
+          answer:
+            "Inheritance lets a new class, called the child class, reuse everything from an existing class, called the parent class. The child gets all the parent's methods and attributes for free, and can add its own or change some of them.",
+        },
+        {
+          question: "How do you write a child class?",
+          answer:
+            "Write the parent class name in brackets after the child class name: class Dog(Animal). The child object can then call the parent's methods as if they were its own.",
+        },
+        {
+          question: "What does super() do in a child's constructor?",
+          answer:
+            "A child constructor replaces the parent's constructor entirely, so it must call super().__init__ to run the parent's setup. super() gives access to the parent class, and it is the clean way to reuse the parent's constructor instead of copying its code.",
+        },
+        {
+          question: "What is an is-a relationship, and when should you not use inheritance?",
+          answer:
+            "Inheritance models an is-a relationship: a dog is an animal, so Dog inheriting from Animal makes sense. If the relationship is has-a instead, for example a car has an engine, use a separate object stored as an attribute rather than inheritance.",
+        },
+        {
+          question: "What does isinstance check?",
+          answer:
+            "isinstance(object, Class) checks whether an object belongs to a class. An object of a child class is also an instance of its parent class, so isinstance of a Car is True for both Car and Vehicle.",
+        },
+        {
+          question: "What happens if a child defines its own __init__ but forgets super().__init__?",
+          answer:
+            "The parent's setup never runs, so the attributes the parent sets, like name or brand, are never created. The child object is then missing data that the parent's methods expect.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does a child class get from its parent?",
+          options: [
+            "All the parent's methods and attributes, for free",
+            "Only the parent's __init__ method",
+            "Only the parent's name",
+            "Nothing — the child starts empty",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A child class reusing a parent method",
+            code: `class Animal:
+    def __init__(self, name):
+        self.name = name
+
+    def eat(self):
+        print(self.name, "is eating.")
+
+class Dog(Animal):
+    def bark(self):
+        print(self.name, "says woof!")
+
+d = Dog("Buddy")
+d.eat()
+d.bark()`,
+            output: "Buddy is eating.\nBuddy says woof!",
+          },
+          options: [
+            "\"Buddy is eating.\" then \"Buddy says woof!\"",
+            "\"Buddy says woof!\" then \"Buddy is eating.\"",
+            "Only \"Buddy is eating.\"",
+            "Only \"Buddy says woof!\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "How do you declare that Dog inherits from Animal?",
+          options: [
+            "class Dog(Animal):",
+            "class Dog extends Animal:",
+            "class Animal(Dog):",
+            "class Dog: Animal",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A child constructor that calls super()",
+            code: `class Animal:
+    def __init__(self, name):
+        self.name = name
+
+    def eat(self):
+        print(self.name, "is eating.")
+
+class Cat(Animal):
+    def __init__(self, name, colour):
+        super().__init__(name)
+        self.colour = colour
+
+    def show(self):
+        print(self.name, "is", self.colour)
+
+c = Cat("Mimi", "white")
+c.eat()
+c.show()`,
+            output: "Mimi is eating.\nMimi is white",
+          },
+          options: [
+            "\"Mimi is eating.\" then \"Mimi is white\"",
+            "\"Mimi is white\" then \"Mimi is eating.\"",
+            "Only \"Mimi is eating.\"",
+            "An error, because Cat has its own __init__",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does super().__init__(name) do?",
+          options: [
+            "It runs the parent's constructor so the parent's setup still happens",
+            "It creates a second parent object",
+            "It deletes the child's own attributes",
+            "It returns the parent class itself",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Checking the family tree with isinstance",
+            code: `class Vehicle:
+    def __init__(self, brand):
+        self.brand = brand
+
+    def start(self):
+        print(self.brand, "is starting.")
+
+class Car(Vehicle):
+    def __init__(self, brand, seats):
+        super().__init__(brand)
+        self.seats = seats
+
+class Bike(Vehicle):
+    pass
+
+c = Car("City Motors", 5)
+b = Bike("Speed Star")
+print(isinstance(c, Car))
+print(isinstance(c, Vehicle))
+print(isinstance(b, Vehicle))
+print(isinstance(b, Car))`,
+            output: "True\nTrue\nTrue\nFalse",
+          },
+          options: [
+            "\"True\", \"True\", \"True\", \"False\"",
+            "\"True\", \"True\", \"True\", \"True\"",
+            "\"True\", \"False\", \"True\", \"False\"",
+            "\"False\", \"True\", \"True\", \"False\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which relationship fits inheritance?",
+          options: [
+            "is-a, like a dog is an animal",
+            "has-a, like a car has an engine",
+            "uses-a, like a program uses a file",
+            "made-of, like a house is made of bricks",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Vehicle, Car, and Bike",
+            code: `class Vehicle:
     def __init__(self, brand):
         self.brand = brand
 
@@ -2779,54 +3160,69 @@ c.show()
 b = Bike("Speed Star")
 b.start()
 b.ring_bell()`,
-        output:
-          "City Motors is starting.\nCity Motors has 5 seats.\nSpeed Star is starting.\nSpeed Star bike rings its bell!",
-      },
-      {
-        type: "para",
-        text: "The isinstance checks confirm the family tree. A Car is a Vehicle, and a Bike is a Vehicle, but a Bike is not a Car, because the two children are separate branches under the same parent.",
-      },
-      {
-        type: "code",
-        title: "Checking the family tree with isinstance",
-        code: `class Vehicle:
-    def __init__(self, brand):
-        self.brand = brand
-
-    def start(self):
-        print(self.brand, "is starting.")
-
-class Car(Vehicle):
-    def __init__(self, brand, seats):
-        super().__init__(brand)
-        self.seats = seats
-
-class Bike(Vehicle):
-    pass
-
-c = Car("City Motors", 5)
-b = Bike("Speed Star")
-print(isinstance(c, Car))
-print(isinstance(c, Vehicle))
-print(isinstance(b, Vehicle))
-print(isinstance(b, Car))`,
-        output: "True\nTrue\nTrue\nFalse",
-      },
-      {
-        type: "note",
-        text: "If the Car object has no brand, the super().__init__ call is probably missing. A child constructor replaces the parent's constructor entirely, so it must call super().__init__ to run the parent's setup.",
-      },
-    ],
+            output:
+              "City Motors is starting.\nCity Motors has 5 seats.\nSpeed Star is starting.\nSpeed Star bike rings its bell!",
+          },
+          options: [
+            "\"City Motors is starting.\", \"City Motors has 5 seats.\", \"Speed Star is starting.\", \"Speed Star bike rings its bell!\"",
+            "\"City Motors has 5 seats.\", \"City Motors is starting.\", \"Speed Star bike rings its bell!\", \"Speed Star is starting.\"",
+            "\"City Motors is starting.\", \"City Motors has 5 seats.\", \"Speed Star is starting.\"",
+            "\"City Motors is starting.\", \"Speed Star is starting.\", \"City Motors has 5 seats.\", \"Speed Star bike rings its bell!\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Does Bike need its own constructor in the Vehicle example?",
+          options: [
+            "No — the parent's constructor already sets the brand",
+            "Yes — every child class must define its own __init__",
+            "Yes — otherwise Bike objects have no brand",
+            "No — Bike objects do not need a brand",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What happens if Car's __init__ forgets super().__init__?",
+          options: [
+            "The brand is never set, because the parent's constructor never runs",
+            "The brand is set twice",
+            "The seats are never set",
+            "Nothing — the parent's constructor runs anyway",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What can a child class add that the parent does not have?",
+          options: [
+            "Its own methods and attributes, like bark or seats",
+            "A second parent class",
+            "New built-in functions",
+            "Nothing — a child can only reuse what the parent has",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does isinstance(b, Car) return when b is a Bike?",
+          options: [
+            "False — Bike and Car are separate branches under Vehicle",
+            "True — both inherit from Vehicle",
+            "True — both are vehicles",
+            "An error, because Bike is not a Car",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Add a child class called Truck to the Vehicle family, with a load capacity attribute and a method that prints it.",
-      "Create a parent class called Person with a name attribute, and child classes called Teacher and Student that each add one method of their own.",
-      "Override the start method in the Car class so it prints the parent's line plus one extra line, using super().start() first.",
+      "Retake the test after re-reading the Inheritance lesson.",
+      "Create a parent class Vehicle with a start method, and a child class Bike that adds a ring_bell method, then test both on a Bike object.",
+      "Check with isinstance whether your Bike object is an instance of Vehicle and of Bike, and of Car.",
     ],
     summary: [
-      "A child class inherits the parent's methods and attributes.",
+      "Inheritance lets a child class reuse a parent class's code.",
       "The parent name goes in brackets after the child class name.",
-      "super().__init__ runs the parent's constructor from the child's.",
-      "A child object is also an instance of its parent class.",
+      "super() calls the parent's methods, including its constructor.",
+      "The child can add new methods and attributes of its own.",
     ],
   },
   {
