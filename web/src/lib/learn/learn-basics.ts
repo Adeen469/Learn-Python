@@ -1537,77 +1537,269 @@ print("Total:", total)`,
     ],
   },
   {
-    slug: "python-challenges-variables",
-    title: "Code Challenge",
+    slug: "python-test-variables",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about variables. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program for a small shop. Store the name of a product, its price, and how many are in stock. Then sell 3 items: reduce the stock by 3 and add the money earned to a total_sales variable that starts at 0. Print the product name, the items left in stock, and the total money earned.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Start total_sales at 0 before the sale.",
-          "Selling 3 items means stock = stock - 3.",
-          "Money earned is price times 3.",
-          "Use an f-string to print a clear sentence for each result.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample values shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `product = "Notebook"
-price = 45
-stock = 10
-total_sales = 0
-stock = stock - 3
-total_sales = total_sales + price * 3
-print(f"Product: {product}")
-print(f"Items left in stock: {stock}")
-print(f"Total money earned: {total_sales}")`,
-        output: "Product: Notebook\nItems left in stock: 7\nTotal money earned: 135",
-      },
-      {
-        type: "para",
-        text: "The stock drops from 10 to 7, and the money earned is 45 times 3, which is 135. The variables stock and total_sales change during the program, which is exactly what variables are for.",
-      },
-      {
-        type: "code",
-        title: "Check: selling 3 more items",
-        code: `product = "Notebook"
-price = 45
-stock = 7
-total_sales = 135
-stock = stock - 3
-total_sales = total_sales + price * 3
-print(f"Items left in stock: {stock}")
-print(f"Total money earned: {total_sales}")`,
-        output: "Items left in stock: 4\nTotal money earned: 270",
-      },
-      {
-        type: "tip",
-        text: "When a value changes over time, like stock or total sales, print it after each change while you are learning, so you can see the change happen.",
-      },
-    ],
+      "Test what you learned about variables, their names, and how to print and change them. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a variable, and how do you create one in Python?",
+          answer:
+            "A variable is a name that stores a value so you can use it later. You create one with an equals sign, like age = 17, with the name on the left and the value on the right. After that, writing the name anywhere in the program means that value.",
+        },
+        {
+          question: "What are the rules for variable names in Python?",
+          answer:
+            "A name must start with a letter or an underscore, and it can only contain letters, digits, and underscores. It cannot contain spaces, it cannot start with a digit, and it cannot be a Python keyword like if, for, or class. Python is also case sensitive, so age and Age are two different variables.",
+        },
+        {
+          question: "What is snake_case, and why do Python programmers use it for variable names?",
+          answer:
+            "Snake_case means lowercase letters with underscores between words, like total_price. Names should say what the value is, so the code reads like a sentence. Short but clear names like age and first_name are preferred over unclear ones like tp.",
+        },
+        {
+          question: "How does multiple assignment work, and how do you swap two variables in one line?",
+          answer:
+            "You can assign several variables in one line by writing the names on the left separated by commas and the values on the right separated by commas, and Python matches them in order. The same trick swaps two values: a, b = b, a swaps them with no temporary variable needed. Chained assignment like x = y = z = 0 gives the same value to several names at once.",
+        },
+        {
+          question: "What is the difference between a global variable and a local variable?",
+          answer:
+            "A global variable is created outside any function, at the top level of a file, and every function in the file can read it. A local variable is created inside a function, exists only while that function is running, and disappears when the function ends, so using it outside gives a NameError.",
+        },
+        {
+          question: "How do you change a global variable from inside a function, and what happens if you forget the keyword?",
+          answer:
+            "You write the global keyword inside the function, like global score, before assigning to it. Without it, Python treats the assignment as creating a new local variable with the same name, and the global value stays unchanged. Global variables should be used sparingly, because functions that change them are harder to test and reuse.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Changing a variable",
+            code: `score = 0
+print(score)
+score = 10
+print(score)
+score = score + 5
+print(score)`,
+            output: "0\n10\n15",
+          },
+          options: [
+            "0\n0\n0",
+            "0\n10\n15",
+            "10\n15\n15",
+            "0\n10\n5",
+          ],
+          correct: 1,
+        },
+        {
+          question: "Which of these is a valid variable name?",
+          options: ["2age", "my age", "total_price", "class"],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Case matters",
+            code: `age = 17
+Age = 18
+print(age)
+print(Age)`,
+            output: "17\n18",
+          },
+          options: [
+            "18\n18",
+            "17\n17",
+            "17\n18",
+            "It gives an error, because age is defined twice",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "One line, three variables",
+            code: `name, age, city = "Ada", 17, "Mumbai"
+print(name)
+print(age)
+print(city)`,
+            output: "Ada\n17\nMumbai",
+          },
+          options: [
+            "Ada\n17\nMumbai",
+            "Mumbai\n17\nAda",
+            "Ada, 17, Mumbai",
+            "It gives an error, because three variables cannot share one line",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Swapping two values",
+            code: `a = 10
+b = 20
+a, b = b, a
+print(a)
+print(b)`,
+            output: "20\n10",
+          },
+          options: [
+            "10\n20",
+            "20\n20",
+            "20\n10",
+            "10\n10",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "One value, three names",
+            code: `x = y = z = 0
+print(x, y, z)
+x = 5
+print(x, y, z)`,
+            output: "0 0 0\n5 0 0",
+          },
+          options: [
+            "0 0 0\n5 5 5",
+            "0 0 0\n5 0 0",
+            "0\n5",
+            "0 0 0\n0 0 0",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Building sentences with f-strings",
+            code: `name = "Ada"
+age = 17
+print(f"My name is {name} and I am {age} years old.")`,
+            output: "My name is Ada and I am 17 years old.",
+          },
+          options: [
+            "My name is {name} and I am {age} years old.",
+            "My name is Ada and I am 17 years old.",
+            "My name is name and I am age years old.",
+            "It gives an error, because f-strings cannot hold numbers",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A global variable read inside a function",
+            code: `city = "Mumbai"
+
+def show_city():
+    print("City:", city)
+
+show_city()
+print(city)`,
+            output: "City: Mumbai\nMumbai",
+          },
+          options: [
+            "City: Mumbai\nMumbai",
+            "City: Mumbai",
+            "Mumbai",
+            "It gives an error, because a function cannot read a variable from outside",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "The global keyword",
+            code: `score = 0
+
+def add_points(points):
+    global score
+    score = score + points
+
+add_points(10)
+add_points(5)
+print(score)`,
+            output: "15",
+          },
+          options: ["0", "5", "10", "15"],
+          correct: 3,
+        },
+        {
+          question: "What happens if a function assigns to a global variable without the global keyword?",
+          options: [
+            "The global value is changed",
+            "A new local variable is created and the global value stays unchanged",
+            "Python gives a syntax error",
+            "The function cannot run at all",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Exercise: a simple bill",
+            code: `pen_price = 10
+notebook_price = 45
+pens = 3
+notebooks = 2
+total = pen_price * pens + notebook_price * notebooks
+print("Total:", total)`,
+            output: "Total: 120",
+          },
+          options: [
+            "Total: 55",
+            "Total: 110",
+            "Total: 120",
+            "Total: 275",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Maths with variables",
+            code: `length = 5
+width = 4
+area = length * width
+print("Area:", area)`,
+            output: "Area: 20",
+          },
+          options: [
+            "Area: 9",
+            "Area: 20",
+            "Area: length * width",
+            "Area: 54",
+          ],
+          correct: 1,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with your own product, price, and stock.",
-      "Sell 5 more items in the same program and print the new stock and total.",
-      "Add a variable for the shop name and print it at the top of the output.",
+      "Retake the test after re-reading the Variables lessons.",
+      "Create variables for your name, age, and city, then print one sentence about yourself using an f-string.",
+      "Write a function that changes a global counter using the global keyword, then call it twice and print the counter.",
     ],
     summary: [
-      "Variables hold values that change as the program runs.",
-      "Update a variable by assigning a new value based on the old one.",
-      "Money earned is price times the number of items sold.",
-      "Print values after each change to check your program step by step.",
+      "A variable is a name that stores a value for later use.",
+      "Names must start with a letter or underscore and use snake_case.",
+      "a, b = b, a swaps two values in one line.",
+      "Use the global keyword to change a global variable from inside a function.",
     ],
   },
   {
@@ -1676,75 +1868,164 @@ print(type({"name": "Ada"}))`,
     ],
   },
   {
-    slug: "python-challenges-datatypes",
-    title: "Code Challenge",
+    slug: "python-test-datatypes",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about data types. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that creates one variable of each type: an int, a float, a str, a bool, a list, and a dict. Print each variable together with its type, using type(). Then change the int variable to hold a string and print its type again, to prove that a variable can change type.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "type(value) gives the type, and print can show a value and its type together.",
-          "A list uses square brackets and a dict uses curly brackets with key and value pairs.",
-          "Assigning a new value to a name replaces the old value and its type.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample values shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `age = 17
-height = 5.6
-name = "Ada"
-is_student = True
-scores = [85, 90, 78]
-student = {"name": "Ada", "age": 17}
-print(age, type(age))
-print(height, type(height))
-print(name, type(name))
-print(is_student, type(is_student))
-print(scores, type(scores))
-print(student, type(student))`,
-        output: "17 <class 'int'>\n5.6 <class 'float'>\nAda <class 'str'>\nTrue <class 'bool'>\n[85, 90, 78] <class 'list'>\n{'name': 'Ada', 'age': 17} <class 'dict'>",
-      },
-      {
-        type: "para",
-        text: "A variable in Python is only a name pointing at a value. When you assign a new value of a different type, the name simply points at the new value.",
-      },
-      {
-        type: "code",
-        title: "A variable can change its type",
-        code: `age = 17
+      "Test what you learned about data types. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a data type, and why does it matter what type a value has?",
+          answer:
+            "A data type is the kind of a value, like a number, text, or a true-or-false value. The type decides which operations make sense: you can add two numbers, but you cannot add a number to text. Python treats values of different types differently.",
+        },
+        {
+          question: "What are the eight main data types in Python, and what does each one hold?",
+          answer:
+            "The main types are int for whole numbers, float for numbers with a decimal point, str for text, bool for True or False, list for an ordered collection of values, tuple for an ordered collection that cannot change, set for an unordered collection of unique values, and dict for key and value pairs.",
+        },
+        {
+          question: "How do you check the type of a value, and what does type(10) show?",
+          answer:
+            "You use the type function, like type(10), which shows <class 'int'>. In the same way, type(3.5) shows <class 'float'>, type(\"Ada\") shows <class 'str'>, and type(True) shows <class 'bool'>.",
+        },
+        {
+          question: "Does Python ask you to declare the type when you create a variable?",
+          answer:
+            "No. Python figures out the type from the value itself, so you never declare a type when you create a variable. The same name can even hold a different type later after a new assignment, although good programs usually keep one name for one kind of value.",
+        },
+        {
+          question: "What is the difference between a list, a tuple, and a set?",
+          answer:
+            "A list is an ordered collection that can change, like [1, 2, 3]. A tuple is also ordered, like (1, 2), but it cannot change. A set is unordered and holds only unique values, like {1, 2}.",
+        },
+        {
+          question: "What happens when you add a number and a string, and why?",
+          answer:
+            "Adding an int and a string gives a TypeError. Adding two ints gives a number, and adding two strings joins them, but the type of a value decides what you can do with it, and adding a number to text is not an operation Python allows.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Checking types with type()",
+            code: `print(type(10))
+print(type(3.5))
+print(type("Ada"))
+print(type(True))`,
+            output: "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>",
+          },
+          options: [
+            "int\nfloat\nstr\nbool",
+            "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>",
+            "10\n3.5\nAda\nTrue",
+            "number\ndecimal\ntext\nboolean",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What is the type of 3.5?",
+          options: ["int", "float", "str", "bool"],
+          correct: 1,
+        },
+        {
+          question: "What is the type of \"Ada\"?",
+          options: ["int", "float", "str", "bool"],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Types of collections",
+            code: `print(type([1, 2, 3]))
+print(type((1, 2)))
+print(type({1, 2}))
+print(type({"name": "Ada"}))`,
+            output: "<class 'list'>\n<class 'tuple'>\n<class 'set'>\n<class 'dict'>",
+          },
+          options: [
+            "<class 'list'>\n<class 'tuple'>\n<class 'set'>\n<class 'dict'>",
+            "<class 'list'>\n<class 'list'>\n<class 'list'>\n<class 'list'>",
+            "list\ntuple\nset\ndict",
+            "<class 'tuple'>\n<class 'list'>\n<class 'dict'>\n<class 'set'>",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which of these is a tuple?",
+          options: ["[1, 2]", "(1, 2)", "{1, 2}", "{\"name\": \"Ada\"}"],
+          correct: 1,
+        },
+        {
+          question: "Which of these is a dict?",
+          options: ["[1, 2, 3]", "(1, 2)", "{1, 2}", "{\"name\": \"Ada\"}"],
+          correct: 3,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A variable can change its type",
+            code: `age = 17
 print(age, type(age))
 age = "seventeen"
 print(age, type(age))`,
-        output: "17 <class 'int'>\nseventeen <class 'str'>",
-      },
-      {
-        type: "note",
-        text: "Changing a variable's type is allowed, but it is usually a bad habit in real programs, because the reader expects one name to hold one kind of value.",
-      },
-    ],
+            output: "17 <class 'int'>\nseventeen <class 'str'>",
+          },
+          options: [
+            "17 <class 'int'>\nseventeen <class 'str'>",
+            "17 <class 'int'>\nseventeen <class 'int'>",
+            "17 <class 'str'>\nseventeen <class 'str'>",
+            "It gives an error, because a variable cannot change type",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which type holds an ordered collection that cannot change?",
+          options: ["list", "tuple", "set", "dict"],
+          correct: 1,
+        },
+        {
+          question: "Which type holds key and value pairs?",
+          options: ["list", "tuple", "set", "dict"],
+          correct: 3,
+        },
+        {
+          question: "What happens when you try to add a number and a string, like 5 + \"hello\"?",
+          options: [
+            "It gives \"5hello\"",
+            "It gives 5",
+            "It gives a TypeError",
+            "It gives \"hello5\"",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What is the type of True?",
+          options: ["int", "float", "str", "bool"],
+          correct: 3,
+        },
+        {
+          question: "Which of these is a set?",
+          options: ["[1, 2]", "(1, 2)", "{1, 2}", "{\"name\": \"Ada\"}"],
+          correct: 2,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with your own values for each type.",
-      "Create a tuple and a set, then print each with its type.",
-      "Change a string variable to hold a number and print its type before and after.",
+      "Retake the test after re-reading the Data Types lesson.",
+      "Create one variable of each main type and print each one together with its type using type().",
+      "Change an int variable to hold a string, then print its type before and after.",
     ],
     summary: [
-      "type() shows the type of any value.",
+      "Every value has a type, and the type decides what you can do with it.",
       "The main types are int, float, str, bool, list, tuple, set, and dict.",
-      "A variable can hold a different type after a new assignment.",
-      "In real programs, keep one name for one kind of value.",
+      "type() shows the type of any value.",
+      "Python finds the type from the value, so you never declare it.",
     ],
   },
   {
