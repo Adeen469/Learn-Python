@@ -3321,34 +3321,131 @@ for shape in [Square(4), Circle(5), Square(2)]:
     ],
   },
   {
-    slug: "python-challenges-polymorphism",
-    title: "Code Challenge",
+    slug: "python-test-polymorphism",
+    title: "Take a Test",
     intro:
-      "Time to practise polymorphism. Build an Animal family where each animal makes its own sound, and write one function that makes any animal sound without knowing which animal it is.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Create a parent class called Animal with a sound method that prints Some sound. Then create three child classes, Dog, Cat, and Cow, each overriding sound with its own noise: Woof!, Meow!, and Moo! Then write a function called make_sound that takes one animal and calls its sound method. Finally, put one of each animal in a list and call make_sound on each one in a loop.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Each child class overrides sound with the same method name and no extra parameters.",
-          "The make_sound function does not need to check what kind of animal it got; it just calls animal.sound().",
-          "The loop passes each animal to the same function, and each one answers differently.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "para",
-        text: "The make_sound function is written once and works for every animal, because it only relies on the sound method that all of them share. The list holds three different kinds of objects, and the same call in the loop gives three different sounds.",
-      },
-      {
-        type: "code",
-        title: "Solution: animals and one shared function",
-        code: `class Animal:
+      "Test what you learned about polymorphism. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is polymorphism?",
+          answer:
+            "Polymorphism means many forms: one method call can behave differently for different objects. In Python it usually works through method overriding, where a child class gives a new version of a method it inherited, and the child's version runs when the method is called on a child object.",
+        },
+        {
+          question: "How does the loop over animals show the power of polymorphism?",
+          answer:
+            "Code that calls speak on a list of animals does not need to know which animal each one is. Each object decides for itself what speak means, and the same single call produces a different sound for each animal.",
+        },
+        {
+          question: "How does polymorphism work for calculations, not just sounds?",
+          answer:
+            "Every shape has an area method, but a square and a circle work it out with different formulas. A loop over mixed shapes calls area on each one, and each shape returns its own answer, with no if statements needed to tell them apart.",
+        },
+        {
+          question: "What happens if you misspell the method name when you try to override it?",
+          answer:
+            "Python does not check that the method you override actually exists in the parent. If you misspell the name, you silently create a new method instead of overriding, and the parent's version keeps running.",
+        },
+        {
+          question: "Why keep the method name and parameters the same in the override?",
+          answer:
+            "Code that calls the method should not need to know whether the object is a parent or a child. Keeping the name and parameters the same means the same call works for every object in the family.",
+        },
+        {
+          question: "What does the parent's method still do after a child overrides it?",
+          answer:
+            "The parent's method still exists and still runs for parent objects. The Animal class still prints \"The animal makes a sound.\" for an Animal, while a Dog prints its own line.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does polymorphism mean?",
+          options: [
+            "One method call behaves differently for different objects",
+            "One class can have many parent classes",
+            "One object can change its class at run time",
+            "One method can have many different names",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Each animal overrides speak",
+            code: `class Animal:
+    def speak(self):
+        print("The animal makes a sound.")
+
+class Dog(Animal):
+    def speak(self):
+        print("The dog says woof!")
+
+class Cat(Animal):
+    def speak(self):
+        print("The cat says meow!")
+
+for animal in [Animal(), Dog(), Cat()]:
+    animal.speak()`,
+            output:
+              "The animal makes a sound.\nThe dog says woof!\nThe cat says meow!",
+          },
+          options: [
+            "\"The animal makes a sound.\", \"The dog says woof!\", \"The cat says meow!\"",
+            "\"The dog says woof!\", \"The cat says meow!\", \"The animal makes a sound.\"",
+            "\"The animal makes a sound.\" three times",
+            "\"The dog says woof!\" three times",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Shapes with their own area formulas",
+            code: `class Shape:
+    def area(self):
+        return 0
+
+class Square(Shape):
+    def __init__(self, side):
+        self.side = side
+
+    def area(self):
+        return self.side * self.side
+
+class Circle(Shape):
+    def __init__(self, radius):
+        self.radius = radius
+
+    def area(self):
+        return 3.14 * self.radius * self.radius
+
+for shape in [Square(4), Circle(5), Square(2)]:
+    print(shape.area())`,
+            output: "16\n78.5\n4",
+          },
+          options: ["\"16\", \"78.5\", \"4\"", "\"16\", \"78.5\", \"78.5\"", "\"4\", \"78.5\", \"16\"", "\"0\", \"0\", \"0\""],
+          correct: 0,
+        },
+        {
+          question: "What is method overriding?",
+          options: [
+            "A child class gives a new version of a method it inherited",
+            "A parent class deletes a method from its child",
+            "A method is called twice with different arguments",
+            "A method is renamed in the child class",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Animals and one shared function",
+            code: `class Animal:
     def sound(self):
         print("Some sound")
 
@@ -3369,16 +3466,32 @@ def make_sound(animal):
 
 for pet in [Dog(), Cat(), Cow()]:
     make_sound(pet)`,
-        output: "Woof!\nMeow!\nMoo!",
-      },
-      {
-        type: "para",
-        text: "The same pattern works for shapes. One loop calls area on a square, a circle, and another square, and each shape uses its own formula, with no checks to tell them apart.",
-      },
-      {
-        type: "code",
-        title: "The same pattern with shapes",
-        code: `class Shape:
+            output: "Woof!\nMeow!\nMoo!",
+          },
+          options: [
+            "\"Woof!\", \"Meow!\", \"Moo!\"",
+            "\"Some sound\" three times",
+            "\"Moo!\", \"Meow!\", \"Woof!\"",
+            "\"Woof!\", \"Meow!\", \"Some sound\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does the make_sound function need to know about the animal it gets?",
+          options: [
+            "Nothing — it just calls animal.sound()",
+            "Whether it is a Dog, a Cat, or a Cow",
+            "The animal's name and age",
+            "Which parent class the animal has",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "The same pattern with shapes",
+            code: `class Shape:
     def area(self):
         return 0
 
@@ -3399,23 +3512,78 @@ class Circle(Shape):
 shapes = [Square(5), Circle(2), Square(3)]
 for shape in shapes:
     print(shape.area())`,
-        output: "25\n12.56\n9",
-      },
-      {
-        type: "note",
-        text: "If every animal prints Some sound, the child methods probably have a different name from the parent's, so they are new methods instead of overrides. The names must match exactly, including spelling.",
-      },
-    ],
+            output: "25\n12.56\n9",
+          },
+          options: ["\"25\", \"12.56\", \"9\"", "\"25\", \"12.56\", \"12.56\"", "\"9\", \"12.56\", \"25\"", "\"25\", \"6.28\", \"9\""],
+          correct: 0,
+        },
+        {
+          question: "Which version of speak runs when you call it on a Dog object?",
+          options: [
+            "The Dog's version",
+            "The Animal's version",
+            "Both versions, one after the other",
+            "Neither — speak is not defined for a Dog",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What happens if the child's method name is misspelled when you try to override it?",
+          options: [
+            "It becomes a new method, and the parent's version keeps running",
+            "Python raises an error when the class is defined",
+            "The parent's method is deleted",
+            "The child's method runs anyway, because Python matches by meaning",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "The parent's own area method",
+            code: `class Shape:
+    def area(self):
+        return 0
+
+print(Shape().area())`,
+            output: "0",
+          },
+          options: ["0", "None", "An error — Shape has no area", "1"],
+          correct: 0,
+        },
+        {
+          question: "What does the parent's speak print for a plain Animal object?",
+          options: [
+            "\"The animal makes a sound.\"",
+            "\"The dog says woof!\"",
+            "\"The cat says meow!\"",
+            "Nothing — Animal has no speak method",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Why is polymorphism useful?",
+          options: [
+            "Code written for the parent works with every child",
+            "It lets one object inherit from many parents",
+            "It makes programs run faster",
+            "It removes the need for classes entirely",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Add a Bird child class that overrides sound with Chirp!, and add it to the list in the loop.",
-      "Create a parent class called Vehicle with a move method, and child classes Car, Bike, and Boat that override it with their own lines.",
-      "Write a function called show_area that takes one shape and prints its area, and call it on a square and a circle.",
+      "Retake the test after re-reading the Polymorphism lesson.",
+      "Create a parent class Shape with an area method, and child classes Square and Circle that override it, then call area on a mixed list in a loop.",
+      "Add a Bird child class to an Animal family that overrides sound, and pass it to a function that only calls animal.sound().",
     ],
     summary: [
-      "Polymorphism means one call behaves differently for different objects.",
-      "Each child overrides the same method with its own version.",
-      "A function written for the parent works for every child.",
-      "A loop over mixed objects needs no checks to tell them apart.",
+      "Polymorphism means one method call behaves differently for different objects.",
+      "It works through method overriding in child classes.",
+      "Code written for the parent works with every child.",
+      "The method name and parameters should stay the same in the override.",
     ],
   },
   {
@@ -3515,34 +3683,146 @@ print(s.age)`,
     ],
   },
   {
-    slug: "python-challenges-encapsulation",
-    title: "Code Challenge",
+    slug: "python-test-encapsulation",
+    title: "Take a Test",
     intro:
-      "Time to practise encapsulation. Build a BankAccount class that hides its balance behind a private attribute, and only allows deposits and withdrawals through methods that check the amounts.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Create a class called BankAccount with an owner and a private balance stored as __balance. Add a deposit method that adds money only when the amount is more than 0, a withdraw method that subtracts money only when there is enough balance and prints Withdrew followed by the amount, or prints Not enough balance. when there is not, and a get_balance method that returns the balance. Then open an account for Sam with 1000, deposit 500, withdraw 200, print the balance, try to withdraw 2000, and print the balance again.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Store the balance as self.__balance inside __init__, so it is private.",
-          "The withdraw method must check the balance before it subtracts anything.",
-          "Outside code should only use deposit, withdraw, and get_balance, never the attribute directly.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "para",
-        text: "The balance is private, so the only way to change it is through the methods, and each method checks the amount first. The failed withdrawal of 2000 leaves the balance untouched at 1300, which is exactly what a bank account should do.",
-      },
-      {
-        type: "code",
-        title: "Solution: the BankAccount class",
-        code: `class BankAccount:
+      "Test what you learned about encapsulation. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is encapsulation?",
+          answer:
+            "Encapsulation has two parts. First, the data and the methods that work on it live together inside the class, so an object is one self-contained unit. Second, the internal details are hidden, and other code reaches the data only through the public methods the class offers.",
+        },
+        {
+          question: "What do public, protected, and private names mean in Python?",
+          answer:
+            "A normal name like owner is public, and anyone can use it. A name with one leading underscore, like _balance, is protected: a signal that it is for internal use and should not be touched from outside. A name with two leading underscores, like __pin, is private, and Python renames it behind the scenes.",
+        },
+        {
+          question: "How does a property give the strongest form of encapsulation?",
+          answer:
+            "The real value sits in an underscore attribute, and the property is the public way in. Its setter can check every new value and refuse one that does not make sense, so the object can never hold bad data, no matter who tries to set it.",
+        },
+        {
+          question: "Why are Python's underscores conventions, not locks?",
+          answer:
+            "A protected attribute can still be read from outside, and a private one can still be reached through its renamed form. The point is communication: the underscores tell other programmers to use the public methods instead.",
+        },
+        {
+          question: "How does the BankAccount challenge protect the balance?",
+          answer:
+            "The balance is private, stored as __balance, so the only way to change it is through deposit, withdraw, and get_balance. Each method checks the amount first: deposit ignores amounts of 0 or less, and withdraw refuses when there is not enough balance.",
+        },
+        {
+          question: "What is name mangling?",
+          answer:
+            "Inside a class, Python renames a double-underscore attribute like __balance to _BankAccount__balance. That is why reading acc.__balance directly from outside raises an AttributeError: the name you wrote no longer exists on the object.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What is encapsulation?",
+          options: [
+            "Bundling data and its methods inside a class, and hiding the internal details",
+            "Splitting one class into many small files",
+            "Making every attribute public so anyone can change it",
+            "Copying a class's methods into every object by hand",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Public and protected attributes",
+            code: `class BankAccount:
+    def __init__(self, owner, balance):
+        self.owner = owner
+        self._balance = balance
+
+    def show_balance(self):
+        print(self.owner, "has balance", self._balance)
+
+acc = BankAccount("Account Holder", 5000)
+print(acc.owner)
+print(acc._balance)
+acc.show_balance()`,
+            output:
+              "Account Holder\n5000\nAccount Holder has balance 5000",
+          },
+          options: [
+            "\"Account Holder\", \"5000\", \"Account Holder has balance 5000\"",
+            "\"Account Holder\", then an error on acc._balance",
+            "\"Account Holder\", \"5000\", \"Account Holder has balance 0\"",
+            "An error on the first print, because owner is private",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does one leading underscore, like _balance, mean?",
+          options: [
+            "Protected: for internal use, do not touch from outside",
+            "Private: Python renames it so it cannot be reached",
+            "Public: anyone may use it freely",
+            "Constant: it can never be changed",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A property that protects the age value",
+            code: `class Student:
+    def __init__(self, age):
+        self._age = age
+
+    @property
+    def age(self):
+        return self._age
+
+    @age.setter
+    def age(self, value):
+        if value < 0:
+            print("Age cannot be negative. Keeping old value.")
+        else:
+            self._age = value
+
+s = Student(20)
+print(s.age)
+s.age = 21
+print(s.age)
+s.age = -5
+print(s.age)`,
+            output:
+              "20\n21\nAge cannot be negative. Keeping old value.\n21",
+          },
+          options: [
+            "\"20\", \"21\", \"Age cannot be negative. Keeping old value.\", \"21\"",
+            "\"20\", \"21\", \"Age cannot be negative. Keeping old value.\", \"-5\"",
+            "\"20\", \"21\", \"-5\", \"-5\"",
+            "\"20\", \"21\", then an error",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does a double underscore do to an attribute name?",
+          options: [
+            "Python renames it (name mangling), so it is harder to reach from outside",
+            "It makes the attribute read-only",
+            "It deletes the attribute when the object is created",
+            "It shares the attribute with every object of the class",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A BankAccount with a private balance",
+            code: `class BankAccount:
     def __init__(self, owner, balance):
         self.owner = owner
         self.__balance = balance
@@ -3567,16 +3847,32 @@ acc.withdraw(200)
 print(acc.get_balance())
 acc.withdraw(2000)
 print(acc.get_balance())`,
-        output: "Withdrew 200\n1300\nNot enough balance.\n1300",
-      },
-      {
-        type: "para",
-        text: "The deposit check matters too. A negative deposit is not money coming in, so the method ignores it and the balance stays the same.",
-      },
-      {
-        type: "code",
-        title: "A negative deposit is ignored",
-        code: `class BankAccount:
+            output: "Withdrew 200\n1300\nNot enough balance.\n1300",
+          },
+          options: [
+            "\"Withdrew 200\", \"1300\", \"Not enough balance.\", \"1300\"",
+            "\"Withdrew 200\", \"1300\", \"Not enough balance.\", \"-700\"",
+            "\"Withdrew 200\", \"1500\", \"Not enough balance.\", \"1500\"",
+            "\"Withdrew 200\", \"1300\", \"Withdrew 2000\", \"-700\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What happens when you read acc.__balance from outside the class?",
+          options: [
+            "Python raises an AttributeError",
+            "It prints the balance normally",
+            "Python raises a TypeError",
+            "It returns 0",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A negative deposit is ignored",
+            code: `class BankAccount:
     def __init__(self, owner, balance):
         self.owner = owner
         self.__balance = balance
@@ -3592,23 +3888,58 @@ acc = BankAccount("Mia", 100)
 acc.deposit(50)
 acc.deposit(-500)
 print(acc.get_balance())`,
-        output: "150",
-      },
-      {
-        type: "note",
-        text: "Trying to read acc.__balance directly from outside the class raises an AttributeError, because inside the class the name has become _BankAccount__balance. Use get_balance instead, which is the public way in.",
-      },
-    ],
+            output: "150",
+          },
+          options: ["150", "-350", "100", "650"],
+          correct: 0,
+        },
+        {
+          question: "What is the public way to read the balance in the BankAccount challenge?",
+          options: ["get_balance()", "acc.__balance", "acc._balance", "acc.balance"],
+          correct: 0,
+        },
+        {
+          question: "What should outside code use to change an object's data?",
+          options: [
+            "The public methods the class offers",
+            "The private attributes, by their renamed form",
+            "The underscore attributes, directly",
+            "The class variables, through the class name",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does the withdraw method check before subtracting?",
+          options: [
+            "That there is enough balance",
+            "That the amount is negative",
+            "That the owner name is correct",
+            "That the account is public",
+          ],
+          correct: 0,
+        },
+        {
+          question: "When should you reach for double underscores?",
+          options: [
+            "Only when a name clash with a child class is a real risk",
+            "On every attribute, from the start",
+            "Whenever you want a value to be truly secret",
+            "Only on attributes that are never read",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Add a transfer method to BankAccount that withdraws from one account and deposits into another, using only the public methods.",
-      "Create a class called Student with a private marks attribute and a property that refuses values above 100 or below 0.",
-      "Create a class called Safe with a private code and a method that returns True only when the entered code matches.",
+      "Retake the test after re-reading the Encapsulation lesson.",
+      "Create a class with a public attribute, a protected attribute, and a private attribute, then print each one from outside and note what happens.",
+      "Create a BankAccount with a private balance and deposit, withdraw, and get_balance methods, and test a withdrawal that is too large.",
     ],
     summary: [
-      "Encapsulation hides data inside the object and exposes it through methods.",
-      "A double underscore makes an attribute private through name mangling.",
-      "Methods check values before changing the hidden data.",
-      "Outside code should use the public methods, not the private attributes.",
+      "Encapsulation bundles data and its methods inside a class.",
+      "Internal data is marked with underscores to signal it should not be touched directly.",
+      "Public methods are the controlled way to read and change the data.",
+      "A property can check every new value before it is stored.",
     ],
   },
   {
