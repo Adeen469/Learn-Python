@@ -348,36 +348,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Joignez deux tuples de votre choix et affichez le résultat.",
     ],
   },
-  "python-challenges-tuples-basics": {
-    title: "Défi de code",
-    intro: "Un petit défi pour tester ce que vous avez appris sur les tuples. Essayez-le vous-même avant de lire la solution.",
-    blocks: {
-      0: { text: "Le défi" },
-      1: { text: "Écrivez un programme qui stocke trois élèves sous forme de tuples (nom, notes). Affichez le nom et les notes de chaque élève à l’aide d’une boucle qui déballe les paires. Affichez ensuite le nom de l’élève ayant les meilleures notes, et la moyenne des notes des trois élèves, arrondie à une décimale." },
-      2: { text: "Indices" },
-      3: { items: [
-        "Un tuple de tuples contient les trois élèves : ((\"Asha\", 90), (\"Ravi\", 85), (\"Meera\", 92)).",
-        "Déballez chaque paire directement dans la ligne de la boucle : for name, marks in students.",
-        "max avec un key trouve les meilleures notes ; une boucle peut aussi suivre le meilleur élève.",
-        "La moyenne est le total divisé par 3, arrondi avec round(value, 1).",
-      ] },
-      4: { text: "La solution" },
-      5: { text: "Voici une solution correcte, utilisant les exemples d’élèves montrés dans la sortie." },
-      7: { text: "La moyenne est 267 divisé par 3, ce qui donne exactement 89.0. Pour trouver le meilleur élève, comparez les notes au fur et à mesure de la boucle, ou utilisez max avec une fonction key." },
-      9: { text: "Les tuples conviennent naturellement aux enregistrements comme (nom, notes), car les deux valeurs vont ensemble et ne devraient pas changer séparément." },
-    },
-    summary: [
-      "Un tuple de tuples stocke des enregistrements comme (nom, notes).",
-      "Déballez les paires directement dans la ligne de la boucle.",
-      "Une boucle peut accumuler un total tout en affichant chaque élément.",
-      "max avec un key trouve l’enregistrement ayant la plus grande valeur.",
-    ],
-    practice: [
-      "Résolvez le défi avec trois élèves de votre choix.",
-      "Ajoutez un quatrième élève au tuple et affichez la nouvelle moyenne.",
-      "Affichez les élèves triés par notes en utilisant sorted avec un key.",
-    ],
-  },
   "python-sets": {
     title: "Ensembles Python",
     intro: "Un ensemble est une collection d’éléments uniques sans ordre. Les ensembles sont l’outil qu’il faut quand seul compte quels éléments sont présents, et non leur ordre ou leur position.",
@@ -591,36 +561,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Faites l’exercice 1 avec une liste de vos propres nombres répétés.",
       "Créez deux ensembles de vos aliments préférés et affichez leur intersection.",
       "Vérifiez si un ensemble de nombres est un sous-ensemble d’un autre.",
-    ],
-  },
-  "python-challenges-sets-basics": {
-    title: "Défi de code",
-    intro: "Un petit défi pour tester ce que vous avez appris sur les ensembles. Essayez-le vous-même avant de lire la solution.",
-    blocks: {
-      0: { text: "Le défi" },
-      1: { text: "Écrivez un programme qui trouve les mots uniques d’une phrase. Prenez la phrase \"the cat sat on the mat and the dog sat on the rug\", découpez-la en mots, et transformez les mots en ensemble. Affichez le nombre de mots uniques et les mots uniques par ordre alphabétique. Affichez ensuite les mots qui apparaissent à la fois dans cette phrase et dans la phrase \"the dog chased the cat\"." },
-      2: { text: "Indices" },
-      3: { items: [
-        "split() découpe une phrase en liste de mots.",
-        "set(words) supprime les doublons.",
-        "sorted donne les mots uniques par ordre alphabétique.",
-        "L’intersection de deux ensembles donne les mots qui apparaissent dans les deux phrases.",
-      ] },
-      4: { text: "La solution" },
-      5: { text: "Voici une solution correcte, utilisant les exemples de phrases montrés dans la sortie." },
-      7: { text: "La phrase compte 13 mots, mais seulement 8 sont uniques, car the, sat et on se répètent. Les deux phrases partagent trois mots : cat, dog et the." },
-      9: { text: "Les ensembles sont le moyen le plus rapide de supprimer les doublons d’une liste ou d’une phrase. Convertissez, puis triez pour l’affichage." },
-    },
-    summary: [
-      "set() transforme une liste de mots en mots uniques.",
-      "len compte les mots uniques et sorted les montre en ordre.",
-      "L’intersection trouve les mots qui apparaissent dans les deux phrases.",
-      "Les ensembles sont le moyen le plus rapide de supprimer les doublons.",
-    ],
-    practice: [
-      "Résolvez le défi avec une phrase de votre choix.",
-      "Comptez les lettres uniques de votre nom à l’aide d’un ensemble.",
-      "Trouvez les mots qui apparaissent dans une phrase mais pas dans une autre, en utilisant la différence.",
     ],
   },
   "python-dictionaries": {

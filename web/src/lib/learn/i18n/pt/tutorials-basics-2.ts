@@ -338,31 +338,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Junte duas tuplas de sua escolha e imprima o resultado.",
     ],
   },
-  "python-challenges-tuples-basics": {
-    title: "Desafio de código",
-    intro: "Um pequeno desafio para testar o que você aprendeu sobre tuplas. Tente resolver sozinho antes de ler a solução.",
-    blocks: {
-      0: { text: "O desafio" },
-      1: { text: "Escreva um programa que guarda três alunos como tuplas de (name, marks). Imprima o nome e as notas de cada aluno usando um loop que desempacota os pares. Depois imprima o nome do aluno com as maiores notas e a média das notas dos três, arredondada para uma casa decimal." },
-      2: { text: "Dicas" },
-      3: { items: ["Uma tupla de tuplas guarda os três alunos: ((\"Asha\", 90), (\"Ravi\", 85), (\"Meera\", 92)).", "Desempacote cada par diretamente na linha do loop: for name, marks in students.", "max com uma key encontra as maiores notas; um loop também pode acompanhar o melhor aluno.", "A média é o total dividido por 3, arredondado com round(value, 1)."] },
-      4: { text: "A solução" },
-      5: { text: "Aqui está uma solução correta, usando os alunos de exemplo mostrados na saída." },
-      7: { text: "A média é 267 dividido por 3, que é exatamente 89.0. Para encontrar o melhor aluno, compare as notas durante o loop ou use max com uma função key." },
-      9: { text: "As tuplas são uma escolha natural para registros como (name, marks), porque os dois valores pertencem juntos e não devem mudar sozinhos." },
-    },
-    summary: [
-      "Uma tupla de tuplas guarda registros como (name, marks).",
-      "Desempacote os pares diretamente na linha do loop.",
-      "Um loop pode acumular um total enquanto imprime cada item.",
-      "max com uma key encontra o registro com o maior valor.",
-    ],
-    practice: [
-      "Resolva o desafio com três alunos de sua escolha.",
-      "Adicione um quarto aluno à tupla e imprima a nova média.",
-      "Imprima os alunos ordenados por notas usando sorted com uma key.",
-    ],
-  },
   "python-sets": {
     title: "Conjuntos em Python",
     intro: "Um conjunto é uma coleção de itens únicos sem ordem. Os conjuntos são a ferramenta certa quando você só se importa com quais itens estão presentes, e não com a ordem ou a posição deles.",
@@ -576,31 +551,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Faça o Exercício 1 com uma lista de números repetidos de sua escolha.",
       "Crie dois conjuntos com as suas comidas favoritas e imprima a interseção deles.",
       "Verifique se um conjunto de números é subconjunto de outro.",
-    ],
-  },
-  "python-challenges-sets-basics": {
-    title: "Desafio de código",
-    intro: "Um pequeno desafio para testar o que você aprendeu sobre conjuntos. Tente resolver sozinho antes de ler a solução.",
-    blocks: {
-      0: { text: "O desafio" },
-      1: { text: "Escreva um programa que encontra as palavras únicas de uma frase. Pegue a frase \"the cat sat on the mat and the dog sat on the rug\", divida-a em palavras e transforme as palavras em um conjunto. Imprima o número de palavras únicas e as palavras únicas em ordem alfabética. Depois imprima as palavras que aparecem tanto nesta frase quanto na frase \"the dog chased the cat\"." },
-      2: { text: "Dicas" },
-      3: { items: ["split() divide uma frase em uma lista de palavras.", "set(words) remove as duplicatas.", "sorted dá as palavras únicas em ordem alfabética.", "A interseção de dois conjuntos dá as palavras que aparecem nas duas frases."] },
-      4: { text: "A solução" },
-      5: { text: "Aqui está uma solução correta, usando as frases de exemplo mostradas na saída." },
-      7: { text: "A frase tem 13 palavras, mas apenas 8 são únicas, porque the, sat e on se repetem. As duas frases compartilham três palavras: cat, dog e the." },
-      9: { text: "Os conjuntos são a forma mais rápida de remover duplicatas de uma lista ou de uma frase. Converta e depois ordene para exibir." },
-    },
-    summary: [
-      "set() transforma uma lista de palavras em palavras únicas.",
-      "len conta as palavras únicas e sorted as mostra em ordem.",
-      "A interseção encontra as palavras que aparecem nas duas frases.",
-      "Os conjuntos são a forma mais rápida de remover duplicatas.",
-    ],
-    practice: [
-      "Resolva o desafio com uma frase de sua escolha.",
-      "Conte as letras únicas do seu nome usando um conjunto.",
-      "Encontre as palavras que aparecem em uma frase, mas não em outra, usando difference.",
     ],
   },
   "python-dictionaries": {

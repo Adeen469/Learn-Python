@@ -338,31 +338,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Apne do tuples ko join karo aur result print karo.",
     ],
   },
-  "python-challenges-tuples-basics": {
-    title: "Code Challenge",
-    intro: "Tuples ke baare mein tumne jo seekha hai, use test karne ka ek chhota challenge hai. Solution padhne se pehle khud try karo.",
-    blocks: {
-      0: { text: "Challenge" },
-      1: { text: "Ek program likho jo teen students ko (name, marks) ke tuples ki tarah store kare. Har student ka name aur marks loop se print karo jo pairs ko unpack karta hai. Phir sabse zyada marks wale student ka name print karo, aur teeno ke average marks print karo, jo ek decimal place tak rounded hon." },
-      2: { text: "Hints" },
-      3: { items: ["Tuples ka tuple teeno students ko rakhta hai: (('Asha', 90), ('Ravi', 85), ('Meera', 92)).", "Har pair ko loop line mein hi unpack karo: for name, marks in students.", "max key ke saath sabse zyada marks dhoondhta hai; loop se bhi best student track kar sakte ho.", "Average total ko 3 se divide karke milta hai, round(value, 1) se rounded."] },
-      4: { text: "Solution" },
-      5: { text: "Ye ek sahi solution hai, jo output mein dikhaye gaye sample students use karta hai." },
-      7: { text: "Average 267 ko 3 se divide karke milta hai, jo exactly 89.0 hai. Top student dhoondhne ke liye loop karte waqt marks compare karo, ya key function ke saath max use karo." },
-      9: { text: "Tuples (name, marks) jaise records ke liye natural fit hain, kyunki dono values saath mein belong karti hain aur apne aap change nahi honi chahiye." },
-    },
-    summary: [
-      "Tuples ka tuple (name, marks) jaise records store karta hai.",
-      "Pairs ko loop line mein hi unpack karo.",
-      "Loop total bana sakta hai aur saath mein har item print kar sakta hai.",
-      "max key ke saath sabse zyada value wala record dhoondhta hai.",
-    ],
-    practice: [
-      "Challenge apne teen students ke saath solve karo.",
-      "Tuple mein chautha student add karo aur naya average print karo.",
-      "Students ko marks ke hisaab se sorted print karo, key ke saath sorted use karke.",
-    ],
-  },
   "python-sets": {
     title: "Python Sets",
     intro: "Set unique items ki collection hoti hai, jiska koi order nahi hota. Sets sahi tool hain jab tumhe sirf ye pata ho ki kaunse items present hain, unka order ya position nahi.",
@@ -576,31 +551,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Exercise 1 apne repeated numbers ki list ke saath karo.",
       "Apni favourite foods ke do sets banao aur unka intersection print karo.",
       "Check karo ki numbers ka ek set doosre ka subset hai ya nahi.",
-    ],
-  },
-  "python-challenges-sets-basics": {
-    title: "Code Challenge",
-    intro: "Sets ke baare mein tumne jo seekha hai, use test karne ka ek chhota challenge hai. Solution padhne se pehle khud try karo.",
-    blocks: {
-      0: { text: "Challenge" },
-      1: { text: "Ek program likho jo sentence ke unique words dhoondhe. Sentence 'the cat sat on the mat and the dog sat on the rug' lo, use words mein split karo, aur words ko set mein badlo. Unique words ki ginti aur unique words ko alphabetical order mein print karo. Phir woh words print karo jo is sentence aur 'the dog chased the cat' sentence dono mein aate hain." },
-      2: { text: "Hints" },
-      3: { items: ["split() sentence ko words ki list mein todta hai.", "set(words) duplicates hata deta hai.", "sorted unique words ko alphabetical order mein deta hai.", "Do sets ka intersection woh words deta hai jo dono sentences mein aate hain."] },
-      4: { text: "Solution" },
-      5: { text: "Ye ek sahi solution hai, jo output mein dikhaye gaye sample sentences use karta hai." },
-      7: { text: "Sentence mein 13 words hain, lekin sirf 8 unique hain, kyunki the, sat, aur on repeat hote hain. Dono sentences mein teen words common hain: cat, dog, aur the." },
-      9: { text: "Sets list ya sentence se duplicates hatane ka sabse fast tareeka hain. Convert karo, phir display ke liye sort karo." },
-    },
-    summary: [
-      "set() words ki list ko unique words mein badal deta hai.",
-      "len unique words ko ginta hai aur sorted unhe order mein dikhata hai.",
-      "Intersection woh words dhoondhta hai jo dono sentences mein aate hain.",
-      "Sets duplicates hatane ka sabse fast tareeka hain.",
-    ],
-    practice: [
-      "Challenge apne sentence ke saath solve karo.",
-      "Set use karke apne naam ke unique letters gino.",
-      "difference use karke woh words dhoondho jo ek sentence mein aate hain lekin doosre mein nahi.",
     ],
   },
   "python-dictionaries": {

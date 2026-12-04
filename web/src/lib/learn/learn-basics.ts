@@ -6145,69 +6145,235 @@ print(sum(numbers))`,
     ],
   },
   {
-    slug: "python-challenges-tuples-basics",
-    title: "Code Challenge",
+    slug: "python-test-tuples-basics",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about tuples. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that stores three students as tuples of (name, marks). Print each student's name and marks using a loop that unpacks the pairs. Then print the name of the student with the highest marks, and the average marks of all three, rounded to one decimal place.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "A tuple of tuples holds the three students: ((\"Asha\", 90), (\"Ravi\", 85), (\"Meera\", 92)).",
-          "Unpack each pair directly in the loop line: for name, marks in students.",
-          "max with a key finds the highest marks; a loop can also track the best student.",
-          "The average is the total divided by 3, rounded with round(value, 1).",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample students shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `students = (("Asha", 90), ("Ravi", 85), ("Meera", 92))
-total = 0
-for name, marks in students:
-    print(name, "scored", marks)
-    total = total + marks
-print("Average:", round(total / 3, 1))`,
-        output: "Asha scored 90\nRavi scored 85\nMeera scored 92\nAverage: 89.0",
-      },
-      {
-        type: "para",
-        text: "The average is 267 divided by 3, which is exactly 89.0. To find the top student, compare the marks as you loop, or use max with a key function.",
-      },
-      {
-        type: "code",
-        title: "Finding the top student",
-        code: `students = (("Asha", 90), ("Ravi", 85), ("Meera", 92))
-top = max(students, key=lambda s: s[1])
-print("Top student:", top[0], "with", top[1], "marks")`,
-        output: "Top student: Meera with 92 marks",
-      },
-      {
-        type: "tip",
-        text: "Tuples are a natural fit for records like (name, marks), because the two values belong together and should not change on their own.",
-      },
-    ],
+      "Test what you learned about tuples. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a tuple, and how is it different from a list?",
+          answer:
+            "A tuple is an ordered collection written with round brackets, and like a list it keeps its items in order and lets you read them by index. Unlike a list, a tuple cannot be changed after it is created: you cannot add, remove, or replace its items. Trying to change a tuple item raises a TypeError.",
+        },
+        {
+          question: "Why would you choose a tuple instead of a list?",
+          answer:
+            "A tuple is safer, because nothing in your program can change its values by accident, and it is a little faster and uses a little less memory than a list. A tuple also says the values belong together and are fixed, like a date (16, 11, 2026). Tuples can be used as dictionary keys, but lists cannot.",
+        },
+        {
+          question:
+            "How do you update a tuple if it cannot be changed?",
+          answer:
+            "The usual way is to convert the tuple to a list, change the list, and convert it back to a tuple, which gives you a new tuple with the change you wanted while the original stays untouched. You can also join tuples with plus, which builds a fresh tuple from the two originals. Remember that a one-item tuple needs a trailing comma, as in (\"mango\",).",
+        },
+        {
+          question:
+            "What is unpacking, and what happens if the number of variables does not match the number of items?",
+          answer:
+            "Unpacking pulls the items of a tuple into separate variables in one line, like name, age = (\"Asha\", 20). The number of variables must match the number of items, or Python gives an error. Unpacking is most useful when a function returns several values as one tuple, and the caller unpacks the result into separate variables.",
+        },
+        {
+          question: "What does a starred variable do when unpacking a tuple?",
+          answer:
+            "A starred variable collects all the leftover items into a list, so first, *rest = (1, 2, 3, 4, 5) gives first the value 1 and rest the list [2, 3, 4, 5]. The starred variable can sit anywhere in the list of names. Only one starred variable is allowed in an unpacking, because two of them would leave Python unable to decide where one group ends and the other begins.",
+        },
+        {
+          question:
+            "Which methods does a tuple have, and which built-in functions work on it?",
+          answer:
+            "Tuples have only two methods: count, which tells you how many times a value appears, and index, which tells you the position of its first appearance. There is no sort or append method, because the data stays exactly as it was created. The built-in functions len, min, max, and sum work on tuples, and sorted works too, but it returns a list, not a tuple.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Reading a tuple by index",
+            code: `point = (3, 4)
+print(point[0])
+print(point[1])
+print(len(point))`,
+            output: "3\n4\n2",
+          },
+          options: ["\"3\", \"4\", \"2\"", "\"3\", \"4\", \"3\"", "\"0\", \"1\", \"2\"", "\"4\", \"3\", \"2\""],
+          correct: 0,
+        },
+        {
+          question: "Which brackets are used to write a tuple?",
+          options: [
+            "Square brackets [ ]",
+            "Round brackets ( )",
+            "Curly brackets { }",
+            "Angle brackets < >",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A one-item tuple needs a comma",
+            code: `single = (5,)
+print(single)
+print(type(single))`,
+            output: "(5,)\n<class 'tuple'>",
+          },
+          options: [
+            "\"(5,)\" then \"<class 'tuple'>\"",
+            "\"5\" then \"<class 'int'>\"",
+            "\"(5)\" then \"<class 'tuple'>\"",
+            "It is an error",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Unpacking a tuple",
+            code: `name, age = ("Asha", 20)
+print(name)
+print(age)`,
+            output: "Asha\n20",
+          },
+          options: ["\"Asha\" then \"20\"", "\"20\" then \"Asha\"", "\"('Asha', 20)\"", "It is an error"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Collecting the rest with a star",
+            code: `first, *rest = (1, 2, 3, 4, 5)
+print(first)
+print(rest)`,
+            output: "1\n[2, 3, 4, 5]",
+          },
+          options: [
+            "\"1\" then \"[2, 3, 4, 5]\"",
+            "\"1\" then \"(2, 3, 4, 5)\"",
+            "\"1\" then \"2\"",
+            "\"[1, 2, 3, 4, 5]\" then \"1\"",
+          ],
+          correct: 0,
+        },
+        {
+          question:
+            "What does numbers[1:4] give when numbers = (10, 20, 30, 40, 50)?",
+          options: [
+            "(20, 30, 40)",
+            "[20, 30, 40]",
+            "(10, 20, 30)",
+            "(30, 40, 50)",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Updating a tuple through a list",
+            code: `fruits = ("apple", "banana", "cherry")
+temp = list(fruits)
+temp[1] = "mango"
+fruits = tuple(temp)
+print(fruits)`,
+            output: "('apple', 'mango', 'cherry')",
+          },
+          options: [
+            "('apple', 'mango', 'cherry')",
+            "('apple', 'banana', 'cherry')",
+            "['apple', 'mango', 'cherry']",
+            "It is an error",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Joining tuples with plus",
+            code: `a = (1, 2, 3)
+b = (4, 5)
+print(a + b)
+print(a)`,
+            output: "(1, 2, 3, 4, 5)\n(1, 2, 3)",
+          },
+          options: [
+            "\"(1, 2, 3, 4, 5)\" then \"(1, 2, 3)\"",
+            "\"(1, 2, 3, 4, 5)\" then \"(1, 2, 3, 4, 5)\"",
+            "\"(4, 5, 1, 2, 3)\" then \"(1, 2, 3)\"",
+            "\"[1, 2, 3, 4, 5]\" then \"[1, 2, 3]\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Repeating a tuple",
+            code: `print((1, 2) * 3)`,
+            output: "(1, 2, 1, 2, 1, 2)",
+          },
+          options: [
+            "(1, 2, 1, 2, 1, 2)",
+            "(1, 2, 3)",
+            "(3, 6)",
+            "[1, 2, 1, 2, 1, 2]",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "count and index",
+            code: `marks = (85, 90, 78, 90, 92)
+print(marks.count(90))
+print(marks.index(78))`,
+            output: "2\n2",
+          },
+          options: ["\"2\" then \"2\"", "\"2\" then \"1\"", "\"1\" then \"2\"", "\"3\" then \"2\""],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "sorted returns a list",
+            code: `marks = (85, 90, 78, 90, 92)
+print(sorted(marks))`,
+            output: "[78, 85, 90, 90, 92]",
+          },
+          options: [
+            "[78, 85, 90, 90, 92]",
+            "(78, 85, 90, 90, 92)",
+            "[92, 90, 90, 85, 78]",
+            "(85, 90, 78, 90, 92)",
+          ],
+          correct: 0,
+        },
+        {
+          question:
+            "What error do you get when you try point[0] = 9 on a tuple?",
+          options: ["TypeError", "IndexError", "ValueError", "KeyError"],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with three students of your own.",
-      "Add a fourth student to the tuple and print the new average.",
-      "Print the students sorted by marks using sorted with a key.",
+      "Retake the test after re-reading the Tuples, Unpack, and Update lessons.",
+      "Create a tuple of your birth date, unpack it into day, month, and year, and print each part.",
+      "Try changing one item of a tuple and read the error, then update it using the list trick.",
     ],
     summary: [
-      "A tuple of tuples stores records like (name, marks).",
-      "Unpack pairs directly in the loop line.",
-      "A loop can build up a total while it prints each item.",
-      "max with a key finds the record with the highest value.",
+      "A tuple is an ordered, unchangeable collection written with round brackets.",
+      "Read tuple items by index or slice, just like a list; slicing a tuple gives a new tuple.",
+      "Unpacking pulls items into variables, and a starred variable collects the leftovers into a list.",
+      "Tuples have only count and index; use list() and tuple() to update one, and plus to join two.",
     ],
   },
   {
@@ -6826,70 +6992,239 @@ print(sorted(colors))`,
     ],
   },
   {
-    slug: "python-challenges-sets-basics",
-    title: "Code Challenge",
+    slug: "python-test-sets-basics",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about sets. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that finds the unique words in a sentence. Take the sentence \"the cat sat on the mat and the dog sat on the rug\", split it into words, and turn the words into a set. Print the number of unique words and the unique words in alphabetical order. Then print the words that appear in both this sentence and the sentence \"the dog chased the cat\".",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "split() breaks a sentence into a list of words.",
-          "set(words) removes the duplicates.",
-          "sorted gives the unique words in alphabetical order.",
-          "The intersection of two sets gives the words that appear in both sentences.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample sentences shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `sentence = "the cat sat on the mat and the dog sat on the rug"
-words = set(sentence.split())
-print("Unique words:", len(words))
-print(sorted(words))
-other = set("the dog chased the cat".split())
-print("Common words:", sorted(words & other))`,
-        output: "Unique words: 8\n['and', 'cat', 'dog', 'mat', 'on', 'rug', 'sat', 'the']\nCommon words: ['cat', 'dog', 'the']",
-      },
-      {
-        type: "para",
-        text: "The sentence has 13 words, but only 8 are unique, because the, sat, and on repeat. The two sentences share three words: cat, dog, and the.",
-      },
-      {
-        type: "code",
-        title: "Check: the same idea with a shorter sentence",
-        code: `sentence = "apple banana apple cherry banana"
-words = set(sentence.split())
-print("Unique words:", len(words))
-print(sorted(words))`,
-        output: "Unique words: 3\n['apple', 'banana', 'cherry']",
-      },
-      {
-        type: "tip",
-        text: "Sets are the fastest way to remove duplicates from a list or a sentence. Convert, then sort for display.",
-      },
-    ],
+      "Test what you learned about sets and frozensets. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a set, and what makes it different from a list?",
+          answer:
+            "A set is a collection of unique items with no order, written with curly brackets. It does not allow duplicates, so creating a set from {1, 2, 2, 3, 3, 3} leaves only 1, 2, and 3. A set is the right tool when you only care about which items are present, not their order or position.",
+        },
+        {
+          question:
+            "How do you read items from a set if it has no indexes?",
+          answer:
+            "A set has no order, so it has no indexes, and writing colors[0] on a set gives a TypeError. The main way to use a set is the in operator, which tests whether an item is present and is fast even for a large set. A for loop visits every item once, but the order is not guaranteed, so use sorted to show the items in a fixed order.",
+        },
+        {
+          question: "What is the difference between add and update?",
+          answer:
+            "Add puts one item into a set, and adding the same item twice changes nothing, because a set cannot hold duplicates. Update adds many items at once from a list, a tuple, or another set, and the set still holds each item only once, even if some of the new items were already present. Update changes the set in place, like a union that keeps the first set.",
+        },
+        {
+          question:
+            "What is the difference between remove and discard?",
+          answer:
+            "Remove deletes an item, but it gives a KeyError if the item is not in the set, so discard is the safer choice when you are not sure. Discard deletes an item only if it is there, and it does nothing if the item is missing. Pop removes and returns one item, but you cannot choose which one, because a set has no order.",
+        },
+        {
+          question:
+            "What do union, intersection, difference, and symmetric difference do?",
+          answer:
+            "Union joins two sets into one set with all the items from both, and intersection keeps only the items that appear in both sets. Difference keeps the items in the first set that are not in the second set, and symmetric difference keeps the items that are in one set or the other, but not in both. The operators |, &, -, and ^ make new sets and leave the originals unchanged.",
+        },
+        {
+          question: "What is a frozenset, and why would you use one?",
+          answer:
+            "A frozenset is an immutable version of a set: it holds unique items with no order, but once it is created you cannot add or remove items, and it has no add, remove, or discard method. Because a frozenset never changes, it is hashable, which means it can be used as a dictionary key or as an item in another set. A normal set cannot do this, because it can change.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A set removes duplicates",
+            code: `numbers = {1, 2, 2, 3, 3, 3}
+print(len(numbers))
+print(sorted(numbers))`,
+            output: "3\n[1, 2, 3]",
+          },
+          options: [
+            "\"3\" then \"[1, 2, 3]\"",
+            "\"6\" then \"[1, 2, 2, 3, 3, 3]\"",
+            "\"3\" then \"[1, 2, 2, 3, 3, 3]\"",
+            "\"6\" then \"[1, 2, 3]\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which brackets are used to write a set?",
+          options: [
+            "Square brackets [ ]",
+            "Round brackets ( )",
+            "Curly brackets { }",
+            "Angle brackets < >",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Add and discard items",
+            code: `colors = {"red", "blue"}
+colors.add("green")
+colors.discard("red")
+print(sorted(colors))`,
+            output: "['blue', 'green']",
+          },
+          options: [
+            "['blue', 'green']",
+            "['red', 'blue', 'green']",
+            "['green']",
+            "['blue', 'red']",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Union, intersection and difference",
+            code: `a = {1, 2, 3, 4}
+b = {3, 4, 5, 6}
+print(sorted(a | b))
+print(sorted(a & b))
+print(sorted(a - b))`,
+            output: "[1, 2, 3, 4, 5, 6]\n[3, 4]\n[1, 2]",
+          },
+          options: [
+            "\"[1, 2, 3, 4, 5, 6]\", \"[3, 4]\", \"[1, 2]\"",
+            "\"[3, 4]\", \"[1, 2, 3, 4, 5, 6]\", \"[1, 2]\"",
+            "\"[1, 2, 3, 4, 5, 6]\", \"[1, 2]\", \"[3, 4]\"",
+            "\"[1, 2]\", \"[3, 4]\", \"[5, 6]\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Updating with a list that has a duplicate",
+            code: `fruits = {"apple", "banana"}
+fruits.update(["orange", "apple", "kiwi"])
+print(sorted(fruits))
+print(len(fruits))`,
+            output: "['apple', 'banana', 'kiwi', 'orange']\n4",
+          },
+          options: [
+            "\"['apple', 'banana', 'kiwi', 'orange']\" then \"4\"",
+            "\"['apple', 'apple', 'banana', 'kiwi', 'orange']\" then \"5\"",
+            "\"['apple', 'banana', 'kiwi', 'orange']\" then \"5\"",
+            "\"['apple', 'banana', 'orange']\" then \"3\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "remove and discard",
+            code: `numbers = {1, 2, 3, 4}
+numbers.remove(2)
+numbers.discard(9)
+print(sorted(numbers))`,
+            output: "[1, 3, 4]",
+          },
+          options: [
+            "[1, 3, 4]",
+            "[1, 2, 3, 4]",
+            "[2, 3, 4]",
+            "It is an error, because 9 is not in the set",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What happens when you try colors[0] on a set?",
+          options: [
+            "A TypeError, because a set is not subscriptable",
+            "An IndexError, because the set has no first item",
+            "It returns the first item",
+            "A KeyError, because 0 is not in the set",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Symmetric difference",
+            code: `a = {1, 2, 3}
+b = {2, 3, 4}
+print(sorted(a ^ b))`,
+            output: "[1, 4]",
+          },
+          options: ["[1, 4]", "[2, 3]", "[1, 2, 3, 4]", "[4]"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A set comprehension",
+            code: `numbers = {1, 2, 3, 4, 5, 6}
+evens = {n for n in numbers if n % 2 == 0}
+print(sorted(evens))`,
+            output: "[2, 4, 6]",
+          },
+          options: ["[2, 4, 6]", "[1, 3, 5]", "{2, 4, 6}", "[1, 2, 3, 4, 5, 6]"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Creating a frozenset",
+            code: `colors = frozenset(["red", "green", "blue"])
+print(sorted(colors))
+print(len(colors))
+print("red" in colors)`,
+            output: "['blue', 'green', 'red']\n3\nTrue",
+          },
+          options: [
+            "\"['blue', 'green', 'red']\", \"3\", \"True\"",
+            "\"['red', 'green', 'blue']\", \"3\", \"True\"",
+            "\"['blue', 'green', 'red']\", \"3\", \"False\"",
+            "It is an error, because a frozenset cannot be sorted",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Testing the relation between two sets",
+            code: `a = {1, 2, 3}
+b = {2, 3, 4}
+print(a.issubset({1, 2, 3, 4}))
+print(a.isdisjoint({5, 6}))`,
+            output: "True\nTrue",
+          },
+          options: ["\"True\" then \"True\"", "\"True\" then \"False\"", "\"False\" then \"True\"", "\"False\" then \"False\""],
+          correct: 0,
+        },
+        {
+          question: "Which of these values can NOT go into a set?",
+          options: ["A number", "A string", "A tuple", "A list"],
+          correct: 3,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with a sentence of your own.",
-      "Count the unique letters in your name using a set.",
-      "Find the words that appear in one sentence but not in another, using difference.",
+      "Retake the test after re-reading the Sets, Add, and Join lessons.",
+      "Turn a list with repeated numbers into a set, then print the unique numbers in sorted order.",
+      "Create two sets of your favourite foods and print their union, intersection, and difference.",
     ],
     summary: [
-      "set() turns a list of words into unique words.",
-      "len counts the unique words and sorted shows them in order.",
-      "Intersection finds the words that appear in both sentences.",
-      "Sets are the fastest way to remove duplicates.",
+      "A set stores unique items with no order, written with curly brackets.",
+      "Use add for one item and update for many; use in to test membership.",
+      "remove raises a KeyError for a missing item, while discard does nothing.",
+      "Union, intersection, difference, and symmetric difference compare two sets, and a frozenset is a set that cannot change.",
     ],
   },
   {
