@@ -3052,75 +3052,258 @@ print(clean.title())`,
     ],
   },
   {
-    slug: "python-challenges-strings-basics",
-    title: "Code Challenge",
+    slug: "python-test-strings-basics",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about strings. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that takes a full name like \"ada lovelace\" and prints it in title case. Then print the first name only, the last name only, and the full name backwards. Finally, print whether the name contains the letter a, and how many times the letter a appears.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "title() capitalises the first letter of every word.",
-          "split() breaks the name into a list of words.",
-          "A slice with a step of -1 reverses a string.",
-          "in tests whether a piece is inside a string, and count tells you how many times it appears.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample name shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `name = "ada lovelace"
-name = name.title()
-print(name)
-parts = name.split()
-print(parts[0])
-print(parts[1])
-print(name[::-1])
-print("a" in name.lower())
-print(name.lower().count("a"))`,
-        output: "Ada Lovelace\nAda\nLovelace\necalevoL adA\nTrue\n3",
-      },
-      {
-        type: "para",
-        text: "The name is cleaned to title case first, then split into two words. The reversed string is built with a slice, and the letter count uses the lowercase version so that the capital A at the start is counted too.",
-      },
-      {
-        type: "code",
-        title: "Check: the same program with another name",
-        code: `name = "alan turing"
-name = name.title()
-print(name)
-parts = name.split()
-print(parts[0], parts[1])
-print(name[::-1])`,
-        output: "Alan Turing\nAlan Turing\ngniruT nalA",
-      },
-      {
-        type: "tip",
-        text: "When you count or search for a letter, convert the string to lowercase first, so that capital and small versions of the letter are treated the same.",
-      },
-    ],
+      "Test what you learned about strings: creating them, slicing them, changing them, joining them, and formatting them. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a string, and how do indexes work in one?",
+          answer:
+            "A string is a sequence of characters, like letters, digits, spaces, and symbols, written inside single or double quotes. Every character has a position number called an index, and counting starts at zero, so the first character is at index 0. Negative indexes count from the end, so index -1 is the last character.",
+        },
+        {
+          question: "What is slicing, and why does text[2:5] have a length of 3?",
+          answer:
+            "Slicing takes a piece of a string using square brackets with a start and a stop, written as text[start:stop]. The slice starts at the start index and stops just before the stop index, so the character at the stop index is not included. That is why text[2:5] takes the characters at indexes 2, 3, and 4, a total of 3 characters.",
+        },
+        {
+          question: "What does it mean that strings are immutable, and how do you change a string then?",
+          answer:
+            "A string cannot be changed after it is created, so writing name[0] = \"J\" gives an error. To change a string, you build a new string from pieces of the old one, like \"J\" + name[1:], or use a method like replace, upper, or strip, which returns a new string. You must store the result, or the new text is lost.",
+        },
+        {
+          question: "What is an f-string, and what can you put inside its curly braces?",
+          answer:
+            "An f-string starts with the letter f just before the opening quote, and anything inside curly braces is evaluated and placed into the string. The braces can hold a variable, arithmetic like price * quantity, a method call, or a formatted number like {pi:.2f}, which shows two decimal places.",
+        },
+        {
+          question: "What are escape characters, and when would you use a raw string?",
+          answer:
+            "An escape sequence is a backslash followed by a letter, and Python turns it into a special character: \\n makes a new line, \\t makes a tab, and \\\\ prints one real backslash. A raw string, written with the letter r before the quote, treats backslashes as plain characters, which is much easier for Windows file paths like C:\\Users\\Ada.",
+        },
+        {
+          question: "What is the difference between split and join, and what does each one return?",
+          answer:
+            "The split method breaks a string into a list of pieces at a separator you choose, such as a comma or a space. The join method does the opposite: it glues a list of strings together with a separator between them, like \" \".join([\"Python\", \"is\", \"fun\"]), which gives \"Python is fun\".",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Length and joining",
+            code: `name = "Python"
+print(len(name))
+print(name + " is fun")
+print("Hello, " + "World!")`,
+            output: "6\nPython is fun\nHello, World!",
+          },
+          options: [
+            "6\nPython is fun\nHello, World!",
+            "7\nPythonis fun\nHello, World!",
+            "6\nPython is fun\nHello,World!",
+            "Python\nPython is fun\nHello, World!",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Indexing a string",
+            code: `name = "Python"
+print(name[0])
+print(name[1])
+print(name[-1])
+print(name[-2])`,
+            output: "P\ny\nn\no",
+          },
+          options: [
+            "P\ny\nn\no",
+            "P\ny\no\nn",
+            "y\nP\nn\no",
+            "P\ny\nn\nP",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does \"ha\" * 3 give?",
+          options: ["hahaha", "ha3", "ha ha ha", "3ha"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Basic slices",
+            code: `text = "Python Programming"
+print(text[0:6])
+print(text[7:])
+print(text[:6])
+print(text[-11:])`,
+            output: "Python\nProgramming\nPython\nProgramming",
+          },
+          options: [
+            "Python\nProgramming\nPython\nProgramming",
+            "Python \nProgramming\nPython \nProgramming",
+            "Python\nProgrammin\nPython\nProgramming",
+            "Pytho\nProgramming\nPytho\nrogramming",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does \"Hello\"[::-1] give?",
+          options: ["Hello", "olleH", "Hlo", "ell"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Changing case",
+            code: `text = "hello world"
+print(text.upper())
+print(text.title())
+print("HELLO".lower())`,
+            output: "HELLO WORLD\nHello World\nhello",
+          },
+          options: [
+            "HELLO WORLD\nHello world\nhello",
+            "HELLO WORLD\nHello World\nhello",
+            "hello world\nHello World\nHELLO",
+            "HELLO WORLD\nhello World\nhello",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Strip and replace",
+            code: `text = "  hello world  "
+print(text.strip())
+print("hello".replace("l", "L"))
+print("banana".replace("a", "o"))`,
+            output: "hello world\nheLLo\nbonono",
+          },
+          options: [
+            "hello world\nhello\nbanana",
+            "hello world\nheLLo\nbonono",
+            "  hello world  \nheLLo\nbonono",
+            "hello world\nheLLo\nbonana",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Joining a list of words",
+            code: `words = ["Python", "is", "fun"]
+print(" ".join(words))
+print("-".join(["2026", "11", "16"]))
+print(", ".join(["apple", "banana", "mango"]))`,
+            output: "Python is fun\n2026-11-16\napple, banana, mango",
+          },
+          options: [
+            "Pythonis fun\n20261116\napple banana mango",
+            "Python is fun\n2026-11-16\napple, banana, mango",
+            "Python is fun\n2026/11/16\napple,banana,mango",
+            "[\"Python\", \"is\", \"fun\"]\n2026-11-16\napple, banana, mango",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Expressions and number formatting",
+            code: `price = 199
+quantity = 3
+print(f"Total: Rs. {price * quantity}")
+pi = 3.14159
+print(f"Pi rounded: {pi:.2f}")`,
+            output: "Total: Rs. 597\nPi rounded: 3.14",
+          },
+          options: [
+            "Total: Rs. 597\nPi rounded: 3.14",
+            "Total: Rs. price * quantity\nPi rounded: 3.14159",
+            "Total: Rs. 1993\nPi rounded: 3.1",
+            "Total: Rs. 597\nPi rounded: 3.14159",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "New line and tab",
+            code: `print("Hello\\nWorld")
+print("Name:\\tAda")`,
+            output: "Hello\nWorld\nName:\tAda",
+          },
+          options: [
+            "Hello\\nWorld\nName:\\tAda",
+            "Hello\nWorld\nName:\tAda",
+            "Hello World\nName: Ada",
+            "Hello\nWorld\nName:Ada",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Counting, finding, and testing",
+            code: `print("banana".count("a"))
+print("hello".find("l"))
+print("hello".find("z"))
+print("Python".startswith("Py"))
+print("Python".endswith("on"))`,
+            output: "3\n2\n-1\nTrue\nTrue",
+          },
+          options: [
+            "3\n2\n-1\nTrue\nTrue",
+            "3\n1\n0\nTrue\nTrue",
+            "2\n2\n-1\nTrue\nFalse",
+            "3\n2\nFalse\nTrue\nTrue",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Split a string, join a list",
+            code: `print("apple,banana,cherry".split(","))
+print("hello world".split())
+print("-".join(["2026", "11", "16"]))`,
+            output: "['apple', 'banana', 'cherry']\n['hello', 'world']\n2026-11-16",
+          },
+          options: [
+            "['apple', 'banana', 'cherry']\n['hello', 'world']\n2026-11-16",
+            "apple,banana,cherry\nhello world\n2026-11-16",
+            "['apple', 'banana', 'cherry']\nhello world\n2026/11/16",
+            "apple banana cherry\n['hello', 'world']\n2026-11-16",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with your own full name.",
-      "Print your name in uppercase, then slice out the first three letters.",
-      "Count how many times the letter e appears in your favourite food.",
+      "Retake the test after re-reading the Strings lessons.",
+      "Take the string \"ada lovelace\", print it in title case, then print the first name, the last name, and the full name backwards.",
+      "Clean up the messy text \"  HELLO WORLD  \" by stripping the spaces and printing it in lowercase and title case.",
     ],
     summary: [
-      "title() fixes the case of a name, and split() breaks it into words.",
-      "A slice with a step of -1 reverses a string.",
-      "in tests for a piece inside a string, and count tells you how many times it appears.",
-      "Convert to lowercase before counting a letter, so capitals are counted too.",
+      "A string is text inside single or double quotes, and indexes start at 0.",
+      "A slice text[start:stop] stops just before the stop index, and [::-1] reverses a string.",
+      "Strings are immutable, so methods like upper, strip, and replace return a new string.",
+      "f-strings place values inside curly braces, and split and join move between strings and lists.",
     ],
   },
   {
@@ -3192,74 +3375,184 @@ if can_vote:
     ],
   },
   {
-    slug: "python-challenges-booleans",
-    title: "Code Challenge",
+    slug: "python-test-booleans",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about booleans. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that stores a user's age and whether they have a ticket. Print whether they can enter a show, which needs an age of 18 or more AND a ticket. Then print whether they can enter a different show, which needs an age of 18 or more OR a ticket. Test the program with two different sets of values.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "age >= 18 gives a boolean that is True when the user is old enough.",
-          "and gives True only when both sides are True.",
-          "or gives True when at least one side is True.",
-          "Store each result in a variable with a clear name before printing it.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample values shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `age = 20
+      "Test what you learned about booleans. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a boolean, and how is it written in Python?",
+          answer:
+            "A boolean has only two possible values: True and False, written with a capital first letter. Booleans answer yes-or-no questions, such as whether a user is old enough or whether a list is empty.",
+        },
+        {
+          question: "How do comparisons produce booleans, and what do 10 > 9, 10 == 9, and 10 < 9 give?",
+          answer:
+            "Every comparison gives back a boolean. 10 > 9 is True, 10 == 9 is False, and 10 < 9 is False. Booleans are what if statements test.",
+        },
+        {
+          question: "What does the bool function return for 0, 1, an empty string, and a list holding one zero?",
+          answer:
+            "The bool function turns any value into True or False. Zero, empty text, and empty collections are False, and almost everything else is True. So bool(0) is False, bool(1) is True, bool(\"\") is False, and bool([0]) is True, because the list is not empty even though it holds a zero.",
+        },
+        {
+          question: "How does an if statement use a boolean, and why store a condition in a variable first?",
+          answer:
+            "An if statement runs its block when its condition is True and skips it when the condition is False. Storing a boolean in a variable first, like can_vote = age >= 18, makes the condition easy to read and the if line short and clear.",
+        },
+        {
+          question: "How do and and or work, using the example of a show that needs age 18 or more and a ticket?",
+          answer:
+            "and gives True only when both sides are True, and or gives True when at least one side is True. A 20-year-old with a ticket passes both shows, but a 15-year-old with a ticket fails the strict show that needs both, and passes the easy show that needs only one of them.",
+        },
+        {
+          question: "Why are True and False also numbers in Python, and should you rely on that?",
+          answer:
+            "True and False are also numbers in Python: True is 1 and False is 0, so True + True gives 2. This is a useful fact, but you should not rely on it in normal code; use booleans for yes-or-no facts, not for counting.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Booleans from comparisons",
+            code: `print(10 > 9)
+print(10 == 9)
+print(10 < 9)
+print(5 == 5)`,
+            output: "True\nFalse\nFalse\nTrue",
+          },
+          options: [
+            "True\nFalse\nFalse\nTrue",
+            "True\nTrue\nFalse\nTrue",
+            "False\nFalse\nTrue\nFalse",
+            "True\nFalse\nTrue\nTrue",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which of these is a boolean value in Python?",
+          options: ["true", "True", "TRUE", "\"True\""],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "What is True and what is False",
+            code: `print(bool(1))
+print(bool(0))
+print(bool("hello"))
+print(bool(""))
+print(bool([]))
+print(bool([0]))`,
+            output: "True\nFalse\nTrue\nFalse\nFalse\nTrue",
+          },
+          options: [
+            "True\nFalse\nTrue\nFalse\nFalse\nTrue",
+            "True\nFalse\nTrue\nFalse\nTrue\nFalse",
+            "1\n0\nTrue\nFalse\nFalse\nFalse",
+            "True\nTrue\nTrue\nFalse\nFalse\nTrue",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What is bool([0])?",
+          options: ["True", "False", "0", "An error"],
+          correct: 0,
+        },
+        {
+          question: "What is bool(\"\")?",
+          options: ["True", "False", "An error", "\"\""],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A boolean variable in an if",
+            code: `age = 20
+can_vote = age >= 18
+print(can_vote)
+if can_vote:
+    print("You can vote")`,
+            output: "True\nYou can vote",
+          },
+          options: [
+            "True\nYou can vote",
+            "False",
+            "True",
+            "You can vote",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What is True + True in Python?",
+          options: ["True", "2", "\"TrueTrue\"", "An error"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Two shows, two rules",
+            code: `age = 15
 has_ticket = True
 old_enough = age >= 18
 strict_show = old_enough and has_ticket
 easy_show = old_enough or has_ticket
 print("Strict show:", strict_show)
 print("Easy show:", easy_show)`,
-        output: "Strict show: True\nEasy show: True",
-      },
-      {
-        type: "para",
-        text: "With an age of 20 and a ticket, both shows allow entry. The second set of values shows the difference between and and or: a 15-year-old with a ticket fails the strict show but passes the easy one.",
-      },
-      {
-        type: "code",
-        title: "Check: a younger user with a ticket",
-        code: `age = 15
-has_ticket = True
-old_enough = age >= 18
-strict_show = old_enough and has_ticket
-easy_show = old_enough or has_ticket
-print("Strict show:", strict_show)
-print("Easy show:", easy_show)`,
-        output: "Strict show: False\nEasy show: True",
-      },
-      {
-        type: "tip",
-        text: "When a condition gets long, store its parts in named booleans first. old_enough and has_ticket reads far better than age >= 18 and has_ticket == True.",
-      },
-    ],
+            output: "Strict show: False\nEasy show: True",
+          },
+          options: [
+            "Strict show: True\nEasy show: True",
+            "Strict show: False\nEasy show: False",
+            "Strict show: False\nEasy show: True",
+            "Strict show: True\nEasy show: False",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What does 5 > 3 give?",
+          options: ["5", "3", "True", "False"],
+          correct: 2,
+        },
+        {
+          question: "What does 5 == 3 give?",
+          options: ["True", "False", "5", "3"],
+          correct: 1,
+        },
+        {
+          question: "What does 5 != 3 give?",
+          options: ["True", "False", "5", "3"],
+          correct: 0,
+        },
+        {
+          question: "Which of these makes an if block run?",
+          options: [
+            "A condition that is False",
+            "A condition that is True",
+            "A condition that is 0",
+            "A condition that is an empty string",
+          ],
+          correct: 1,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with an age of 17 and no ticket, and work out both answers by hand first.",
-      "Write a program that prints whether a number is between 10 and 20 using and.",
-      "Use bool() to test whether an empty string and a non-empty string are True or False.",
+      "Retake the test after re-reading the Booleans lesson.",
+      "Print the results of 5 > 3, 5 == 3, and 5 != 3.",
+      "Use bool() on 0, 1, \"\", \"hi\", and [] and print the results.",
     ],
     summary: [
-      "Comparisons give booleans: True or False.",
-      "and needs both sides True; or needs at least one side True.",
-      "Storing conditions in named booleans makes code easy to read.",
-      "Test every combination of values when a rule has more than one condition.",
+      "A boolean is either True or False, written with a capital first letter.",
+      "Comparisons give booleans, and if statements test them.",
+      "Zero, empty text, and empty collections are False; almost everything else is True.",
+      "Storing a condition in a named boolean makes code easier to read.",
     ],
   },
   {
