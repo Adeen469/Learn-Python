@@ -1155,34 +1155,148 @@ print(c.area)`,
     ],
   },
   {
-    slug: "python-challenges-class-properties",
-    title: "Code Challenge",
+    slug: "python-test-class-properties",
+    title: "Take a Test",
     intro:
-      "Time to practise properties. Build a Temperature class with a celsius property that refuses impossible values, and a fahrenheit property that is worked out from the celsius value.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Create a class called Temperature that stores a temperature in Celsius. Give it a celsius property with a setter that refuses any value below -273.15, the coldest possible temperature, and prints Too cold. Keeping old value. Then add a read-only fahrenheit property that returns the temperature in Fahrenheit, using the formula Celsius times 9 divided by 5 plus 32. Test it with 25 degrees, then set it to 0, then try -300.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Store the real value in self._celsius and expose it through a property named celsius.",
-          "The fahrenheit property needs only a getter, because it is computed from celsius.",
-          "In the setter, only change self._celsius when the new value is allowed.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "para",
-        text: "The celsius setter guards the value, and the fahrenheit getter computes its answer from the stored Celsius value every time it is read. Setting celsius to 0 changes the Fahrenheit reading automatically, because it is worked out fresh on each read.",
-      },
-      {
-        type: "code",
-        title: "Solution: the Temperature class",
-        code: `class Temperature:
+      "Test what you learned about class properties. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "Why control access to an attribute?",
+          answer:
+            "When an attribute is public, anyone can set it to anything, even a value that makes no sense, like a negative age. Getters and setters fix this: the setter can check the new value first and refuse it if it is wrong.",
+        },
+        {
+          question: "What is a getter and what is a setter?",
+          answer:
+            "A getter is a method that runs when you read an attribute, and a setter is a method that runs when you change it. Together they let the class control how its data is read and changed.",
+        },
+        {
+          question: "How do you write a property in Python?",
+          answer:
+            "Write a method with the name you want the attribute to have and decorate it with @property to make the getter. Then write a second method with the same name, decorated with @name.setter, to make the setter. From outside, the attribute is used like a normal one, but your methods run behind the scenes.",
+        },
+        {
+          question: "What makes a property read-only?",
+          answer:
+            "If you write only the getter and no setter, the attribute becomes read-only. Trying to change it raises an AttributeError. This is useful for values that should never change after the object is created, such as an ID number.",
+        },
+        {
+          question: "Why is the real value stored in an underscore attribute like _age?",
+          answer:
+            "The underscore is a signal that the attribute is meant to be used only inside the class. The property named age is the public way in, and it keeps the check in one place instead of spreading it through the code.",
+        },
+        {
+          question: "How can a property compute a value instead of storing one?",
+          answer:
+            "A property can work out its value on the fly each time it is read. The Circle class has no stored area: its area property is worked out from the radius every time it is read.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does the @property decorator do?",
+          options: [
+            "It turns a method into a getter for an attribute",
+            "It makes an attribute private",
+            "It deletes an attribute from the class",
+            "It turns a method into a class method",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A property that protects the age value",
+            code: `class Student:
+    def __init__(self, age):
+        self._age = age
+
+    @property
+    def age(self):
+        return self._age
+
+    @age.setter
+    def age(self, value):
+        if value < 0:
+            print("Age cannot be negative. Keeping old value.")
+        else:
+            self._age = value
+
+s = Student(20)
+print(s.age)
+s.age = 21
+print(s.age)
+s.age = -5
+print(s.age)`,
+            output:
+              "20\n21\nAge cannot be negative. Keeping old value.\n21",
+          },
+          options: [
+            "\"20\", \"21\", \"Age cannot be negative. Keeping old value.\", \"21\"",
+            "\"20\", \"21\", \"Age cannot be negative. Keeping old value.\", \"-5\"",
+            "\"20\", \"21\", \"-5\", \"-5\"",
+            "\"20\", \"21\", then an error",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which decorator makes a setter for the age property?",
+          options: ["@age.setter", "@property.setter", "@setter", "@age.getter"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A read-only property",
+            code: `class Circle:
+    def __init__(self, radius):
+        self._radius = radius
+
+    @property
+    def radius(self):
+        return self._radius
+
+    @property
+    def area(self):
+        return 3.14 * self._radius * self._radius
+
+c = Circle(5)
+print(c.radius)
+print(c.area)`,
+            output: "5\n78.5",
+          },
+          options: ["\"5\" then \"78.5\"", "\"5\" then \"15.7\"", "\"78.5\" then \"5\"", "\"5\" then \"25\""],
+          correct: 0,
+        },
+        {
+          question: "What happens when you try to change a read-only property?",
+          options: [
+            "Python raises an AttributeError",
+            "The value changes normally",
+            "Python raises a TypeError",
+            "The property is deleted",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does the underscore in _age signal?",
+          options: [
+            "The attribute is meant to be used only inside the class",
+            "The attribute is a constant that never changes",
+            "The attribute belongs to the class, not to any object",
+            "The attribute is deleted when the object is created",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A Temperature class with properties",
+            code: `class Temperature:
     def __init__(self, celsius):
         self._celsius = celsius
 
@@ -1208,16 +1322,52 @@ t.celsius = 0
 print(t.fahrenheit)
 t.celsius = -300
 print(t.celsius)`,
-        output: "25\n77.0\n32.0\nToo cold. Keeping old value.\n0",
-      },
-      {
-        type: "para",
-        text: "The conversion works both ways in size: 100 degrees Celsius is the boiling point of water, and the property reports it as 212 degrees Fahrenheit.",
-      },
-      {
-        type: "code",
-        title: "Boiling point in Fahrenheit",
-        code: `class Temperature:
+            output: "25\n77.0\n32.0\nToo cold. Keeping old value.\n0",
+          },
+          options: [
+            "\"25\", \"77.0\", \"32.0\", \"Too cold. Keeping old value.\", \"0\"",
+            "\"25\", \"77.0\", \"32.0\", \"Too cold. Keeping old value.\", \"-300\"",
+            "\"25\", \"77.0\", \"0.0\", \"Too cold. Keeping old value.\", \"0\"",
+            "\"25\", \"77.0\", \"32.0\", then an error",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What formula does the fahrenheit property use?",
+          options: [
+            "Celsius times 9 divided by 5 plus 32",
+            "Celsius times 5 divided by 9 plus 32",
+            "Celsius plus 273.15",
+            "Celsius times 9 divided by 5 minus 32",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does t.fahrenheit = 100 do?",
+          options: [
+            "It raises an AttributeError, because fahrenheit has no setter",
+            "It sets the temperature to 100 Fahrenheit",
+            "It changes the celsius value to 100",
+            "It deletes the fahrenheit property",
+          ],
+          correct: 0,
+        },
+        {
+          question: "When should you add a property to a class?",
+          options: [
+            "Only when you need a check or a computed value; start with plain attributes",
+            "On every attribute, from the start",
+            "Only after the class is finished and tested",
+            "Never — properties are only for libraries",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Boiling point in Fahrenheit",
+            code: `class Temperature:
     def __init__(self, celsius):
         self._celsius = celsius
 
@@ -1231,23 +1381,38 @@ print(t.celsius)`,
 
 t = Temperature(100)
 print(t.celsius, "C is", t.fahrenheit, "F")`,
-        output: "100 C is 212.0 F",
-      },
-      {
-        type: "note",
-        text: "The fahrenheit property has no setter, so writing t.fahrenheit = 100 raises an AttributeError. That is the point: Fahrenheit is worked out from Celsius, so it must never be set on its own.",
-      },
-    ],
+            output: "100 C is 212.0 F",
+          },
+          options: [
+            "\"100 C is 212.0 F\"",
+            "\"100 C is 100.0 F\"",
+            "\"100 C is 180.0 F\"",
+            "\"100 C is 373.15 F\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "In the age setter, what happens when the new value is -5?",
+          options: [
+            "It prints a message and keeps the old value",
+            "It stores -5 like any other value",
+            "It raises an AttributeError",
+            "It sets the age to 0",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Add a kelvin property to the Temperature class that returns celsius plus 273.15, as a read-only property.",
-      "Create a class called BankAccount with a balance property whose setter refuses negative values.",
-      "Create a class called Rectangle with a read-only area property and a width setter that refuses zero or negative values.",
+      "Retake the test after re-reading the Class Properties lesson.",
+      "Create a class with a property called marks that refuses values above 100 or below 0, and test it with a good and a bad value.",
+      "Create a class called Rectangle with a read-only area property and a length setter that refuses zero or negative values.",
     ],
     summary: [
-      "@property turns a method into a getter that runs on every read.",
-      "A setter can check a new value and refuse it when it is wrong.",
-      "A computed property works out its value from other data each time it is read.",
-      "A property with no setter is read-only.",
+      "Getters run when an attribute is read; setters run when it is changed.",
+      "@property creates a getter and @name.setter creates a setter.",
+      "A setter can reject values that do not make sense.",
+      "A property without a setter is read-only.",
     ],
   },
   {
@@ -1343,34 +1508,137 @@ e.show()`,
     ],
   },
   {
-    slug: "python-challenges-class-methods",
-    title: "Code Challenge",
+    slug: "python-test-class-methods",
+    title: "Take a Test",
     intro:
-      "Time to practise class methods. Build a Student class that counts how many students have been made, and add an alternative constructor that builds a student from a single string.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Create a class called Student with a class variable called count that starts at 0. Every time a student is created, the constructor should add 1 to the count. Add a class method called from_string that takes a string like Sam-20, splits it into a name and an age, and returns a new Student. Add another class method called total that prints Total students: followed by the count. Then create one student with from_string and one with the normal constructor, and call total.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Increase the count inside __init__ with Student.count += 1.",
-          "Mark both helper methods with @classmethod and take cls as the first parameter.",
-          "In from_string, split the string on the hyphen and convert the age to an integer before passing it to cls.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "para",
-        text: "The count is a class variable, so it is shared by every student. The constructor adds one to it for each new object, and the total method reads it through cls. The from_string method builds a student from a string and still goes through the normal constructor, so the count stays correct.",
-      },
-      {
-        type: "code",
-        title: "Solution: the Student class",
-        code: `class Student:
+      "Test what you learned about class methods. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a class method, and what does cls refer to?",
+          answer:
+            "A class method is marked with the @classmethod decorator, and instead of self it takes cls as its first parameter. cls refers to the class itself, not to one object, so the method can read and change data shared by every object of the class.",
+        },
+        {
+          question: "How do the three kinds of methods differ?",
+          answer:
+            "A normal method takes self and works on one object's data. A static method takes neither self nor cls and works on nothing but its arguments. A class method takes cls and works on the class and its shared data.",
+        },
+        {
+          question: "What is an alternative constructor?",
+          answer:
+            "An alternative constructor is a class method that creates an object from data in a different format. A class has one __init__, but data often arrives as a string like Worker One-50000, so from_string splits the string, converts the pieces, and returns cls with those pieces as arguments.",
+        },
+        {
+          question: "Why does changing a class variable through a class method affect every object?",
+          answer:
+            "Because cls.company = new_name writes to the class itself, and every object reads the shared value from the class. Changing it once changes what all objects see.",
+        },
+        {
+          question: "How can a class method be called?",
+          answer:
+            "You can call it on the class, like Employee.change_company(\"New Tech\"), or on an object. Either way, cls is the class.",
+        },
+        {
+          question: "Why use cls instead of the class name inside an alternative constructor?",
+          answer:
+            "Because it uses cls, the method works correctly even for child classes: cls is whichever class the method was called on, so a child class builds a child object, not a parent one.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "Which decorator marks a class method?",
+          options: ["@classmethod", "@staticmethod", "@property", "@method"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A class method that changes shared data",
+            code: `class Employee:
+    company = "Tech Corp"
+
+    def __init__(self, name):
+        self.name = name
+
+    @classmethod
+    def change_company(cls, new_name):
+        cls.company = new_name
+
+e1 = Employee("Worker One")
+e2 = Employee("Worker Two")
+print(e1.company)
+Employee.change_company("New Tech")
+print(e1.company)
+print(e2.company)`,
+            output: "Tech Corp\nNew Tech\nNew Tech",
+          },
+          options: [
+            "\"Tech Corp\" then \"New Tech\" then \"New Tech\"",
+            "\"Tech Corp\" then \"Tech Corp\" then \"New Tech\"",
+            "\"New Tech\" then \"New Tech\" then \"New Tech\"",
+            "\"Tech Corp\" then \"New Tech\" then \"Tech Corp\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does cls refer to in a class method?",
+          options: [
+            "The class itself",
+            "One object of the class",
+            "The first argument passed by the caller",
+            "The parent class only",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Building an object from a string",
+            code: `class Employee:
+    def __init__(self, name, salary):
+        self.name = name
+        self.salary = salary
+
+    @classmethod
+    def from_string(cls, data):
+        name, salary = data.split("-")
+        return cls(name, int(salary))
+
+    def show(self):
+        print(self.name, "earns", self.salary)
+
+e = Employee.from_string("Worker One-50000")
+e.show()`,
+            output: "Worker One earns 50000",
+          },
+          options: [
+            "\"Worker One earns 50000\"",
+            "\"Worker One earns 50000\" with salary as the string \"50000\"",
+            "\"Worker One-50000 earns 0\"",
+            "Nothing — from_string cannot call cls",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does a static method take as its first parameter?",
+          options: [
+            "Neither self nor cls",
+            "self",
+            "cls",
+            "The class variable it works on",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Counting students with a class variable",
+            code: `class Student:
     count = 0
 
     def __init__(self, name, age):
@@ -1392,16 +1660,42 @@ s2 = Student("Alex", 22)
 Student.total()
 print(s1.name, s1.age)
 print(s2.name, s2.age)`,
-        output: "Total students: 2\nSam 20\nAlex 22",
-      },
-      {
-        type: "para",
-        text: "Building two more students from strings raises the count to two again in a fresh run. The count always matches the number of objects created, however they were built.",
-      },
-      {
-        type: "code",
-        title: "Counting students built from strings",
-        code: `class Student:
+            output: "Total students: 2\nSam 20\nAlex 22",
+          },
+          options: [
+            "\"Total students: 2\", \"Sam 20\", \"Alex 22\"",
+            "\"Total students: 1\", \"Sam 20\", \"Alex 22\"",
+            "\"Total students: 2\", \"Sam 20\", \"Alex 20\"",
+            "\"Total students: 0\", \"Sam 20\", \"Alex 22\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does writing s1.count = 99 do?",
+          options: [
+            "It creates a separate attribute on s1 only; the shared count is unchanged",
+            "It changes the count for every student",
+            "It raises an AttributeError",
+            "It deletes the class variable",
+          ],
+          correct: 0,
+        },
+        {
+          question: "How should alternative constructors be named?",
+          options: [
+            "from_ plus the source format, like from_string",
+            "make_ plus the class name, like make_student",
+            "build_ plus the data type, like build_str",
+            "Any name, as long as it starts with an underscore",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Counting students built from strings",
+            code: `class Student:
     count = 0
 
     def __init__(self, name, age):
@@ -1421,23 +1715,58 @@ print(s2.name, s2.age)`,
 Student.from_string("Mia-19")
 Student.from_string("Raj-21")
 Student.total()`,
-        output: "Total students: 2",
-      },
-      {
-        type: "note",
-        text: "Change the class variable through the class name or through cls, never through an object. Writing s1.count = 99 would only create a separate attribute on that one student and leave the shared count unchanged.",
-      },
-    ],
+            output: "Total students: 2",
+          },
+          options: [
+            "\"Total students: 2\"",
+            "\"Total students: 0\"",
+            "\"Total students: 1\"",
+            "\"Total students: 4\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which kind of method works on one object's data?",
+          options: [
+            "A normal (instance) method, which takes self",
+            "A class method, which takes cls",
+            "A static method, which takes neither",
+            "A property, which takes value",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does from_string return?",
+          options: [
+            "A new object, built with cls(...)",
+            "A string with the name and salary joined",
+            "The class itself",
+            "Nothing — it only splits the string",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What is a class variable?",
+          options: [
+            "Data shared by all objects of the class, like company",
+            "A variable that only one object can see",
+            "A variable that is deleted when an object is created",
+            "Another name for a method argument",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Add a from_dict class method to the Student class that builds a student from a dictionary with name and age keys.",
-      "Create a class called Book with a class variable that counts books, and a class method that prints the count.",
-      "Add a class method to Book called from_string that splits a string like Title|Author on the | character.",
+      "Retake the test after re-reading the Class Methods lesson.",
+      "Create a class with a class variable discount set to 10 and a class method that changes it, then check that all objects see the new value.",
+      "Write one class with a normal method, a static method, and a class method, and call each one the right way.",
     ],
     summary: [
-      "A class variable is shared by every object of the class.",
-      "A class method takes cls and works on the class itself.",
-      "An alternative constructor converts data into __init__ arguments and returns a new object.",
-      "Using cls keeps the method correct for child classes too.",
+      "Class methods are marked with @classmethod and take cls.",
+      "cls refers to the class, not to one object.",
+      "They can read and change class variables shared by all objects.",
+      "Alternative constructors like from_string build objects from other formats.",
     ],
   },
   {
