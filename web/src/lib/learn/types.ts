@@ -18,6 +18,29 @@ export interface LearnTutorial {
   practice: string[];
   /** 3-5 takeaway lines. */
   summary: string[];
+  /** Present only on Take a Test pages (replaces the old Code Challenge). */
+  test?: LearnTest;
+}
+
+/** One multiple-choice question on a Take a Test page. */
+export interface LearnTestMcq {
+  question: string;
+  /** Optional code snippet shown with the question (a real code block, with output). */
+  code?: Extract<TutorialBlock, { type: "code" }>;
+  options: string[];
+  /** Index of the correct option in `options`. */
+  correct: number;
+}
+
+/**
+ * A Take a Test page: banks of theory + MCQ questions, all from the
+ * topic's lessons. Each attempt picks 1 theory question (of 4–8)
+ * and 4 MCQs (of 8–16) at random, and shuffles every MCQ's options
+ * — so a reload is always a fresh test.
+ */
+export interface LearnTest {
+  theoryBank: { question: string; answer: string }[];
+  mcqBank: LearnTestMcq[];
 }
 
 /**

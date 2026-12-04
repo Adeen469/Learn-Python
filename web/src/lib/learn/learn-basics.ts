@@ -313,76 +313,205 @@ print(total)`,
     ],
   },
   {
-    slug: "python-challenges-statements",
-    title: "Code Challenge",
+    slug: "python-test-statements",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about Python syntax and statements. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that stores your name, your age, and your favourite number in three variables. Then print three lines: a greeting with your name, a line saying your age next year, and a line showing your favourite number doubled. Use one statement per line, and use a compound if statement to print a bonus line when your age is 18 or more.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Assign values with the equals sign, like name = \"Ada\".",
-          "Age next year is age + 1, and doubling a number is number * 2.",
-          "An if statement needs a colon at the end of its first line and an indented block under it.",
-          "print can show several values at once, separated by commas.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution. The values are the sample values used for the output below; your own program will print your own name, age, and number.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `name = "Ada"
-age = 20
-favourite = 7
-print("Hello,", name)
-print("Next year you will be", age + 1)
-print("Your favourite number doubled is", favourite * 2)
-if age >= 18:
-    print("You are an adult")`,
-        output: "Hello, Ada\nNext year you will be 21\nYour favourite number doubled is 14\nYou are an adult",
-      },
-      {
-        type: "para",
-        text: "Notice how each statement does one job: three assignments, three prints, and one if block. If your program prints the same four lines with your own values, you have solved the challenge.",
-      },
-      {
-        type: "code",
-        title: "Check: the same program with different values",
-        code: `name = "Ravi"
-age = 15
-favourite = 3
-print("Hello,", name)
-print("Next year you will be", age + 1)
-print("Your favourite number doubled is", favourite * 2)
-if age >= 18:
-    print("You are an adult")`,
-        output: "Hello, Ravi\nNext year you will be 16\nYour favourite number doubled is 6",
-      },
-      {
-        type: "note",
-        text: "In the second run the bonus line does not print, because 15 is less than 18. That is the if statement working correctly, not a mistake.",
-      },
-    ],
+      "Test what you learned about Python syntax and statements. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question:
+            "Why does Python use indentation to group lines together, instead of braces { } like other languages?",
+          answer:
+            "In Python, indentation is part of the syntax, not decoration. The lines under an if statement or a loop must be indented by the same amount, usually four spaces. A line with the wrong indentation either fails with an error or belongs to the wrong block, so the structure of the code is visible from how it looks.",
+        },
+        {
+          question: "What is a statement, and what is a program made of?",
+          answer:
+            "A statement is a single instruction, like assigning a value to a variable or printing a result. A program is a list of statements that run in order, each doing one small job, and together they do something useful.",
+        },
+        {
+          question: "What happens to the lines after a line that has an error?",
+          answer:
+            "Python runs lines in order, so if a line has an error, the lines after it do not run. Always fix the first error shown.",
+        },
+        {
+          question:
+            "What is the difference between a simple statement and a compound statement?",
+          answer:
+            "A simple statement fits on one line, like an assignment or a print. A compound statement, like if or for, has a header line ending in a colon and an indented block of statements underneath it. The block runs only when the header says so.",
+        },
+        {
+          question: "Why does Python not need semicolons at the end of each line?",
+          answer:
+            "One statement per line is the normal style in Python, so no semicolon is needed. You can put two short statements on one line with a semicolon, but it is harder to read and rarely a good idea.",
+        },
+        {
+          question: "How can a long statement be split over several lines?",
+          answer:
+            "A statement can be split over several lines if it sits inside brackets. Python knows the statement is not finished until the brackets close. Blank lines between statements are ignored and just make code easier to read.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "In what order does Python run the lines in a file?",
+          options: [
+            "From the last line to the first line",
+            "From the first line to the last line, in order",
+            "In a random order every time",
+            "Only the lines that contain print",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Lines run in order",
+            code: `print("First")
+print("Second")`,
+            output: "First\nSecond",
+          },
+          options: [
+            "Only \"First\"",
+            "Only \"Second\"",
+            "\"First\" then \"Second\"",
+            "Nothing — it is an error",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What is a compound statement?",
+          options: [
+            "A statement that fits on one line",
+            "A statement with a header ending in a colon and an indented block underneath it",
+            "A statement split across lines with a semicolon",
+            "A blank line between two statements",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A compound statement with a block",
+            code: `score = 85
+if score >= 50:
+    print("Pass")
+    print("Well done")`,
+            output: "Pass\nWell done",
+          },
+          options: [
+            "Only \"Pass\"",
+            "Only \"Well done\"",
+            "\"Pass\" then \"Well done\"",
+            "Nothing, because the block is indented",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What does this line do?",
+          code: {
+            type: "code",
+            title: "Case matters",
+            code: `Print("Hello")`,
+            output: "NameError: name 'Print' is not defined",
+          },
+          options: [
+            "Prints Hello",
+            "Fails with a NameError, because the function is print with a small p",
+            "Prints hello in small letters",
+            "Nothing — it is a comment",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Adding two numbers",
+            code: `x = 5
+y = 10
+print(x + y)`,
+            output: "15",
+          },
+          options: ["15", "510", "\"x + y\"", "Nothing — it is an error"],
+          correct: 0,
+        },
+        {
+          question: "Which of these is a compound statement?",
+          options: ["x = 5", "print(\"hi\")", "if age >= 18:", "A blank line"],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Three statements, one program",
+            code: `name = "Ada"
+age = 17
+print(name, "is", age, "years old")`,
+            output: "Ada is 17 years old",
+          },
+          options: [
+            "Ada is 17 years old",
+            "name is age years old",
+            "Ada17",
+            "Nothing — it is an error",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What happens to the lines after a line that has an error?",
+          options: [
+            "They still run",
+            "They do not run",
+            "They run twice",
+            "Only the print lines are skipped",
+          ],
+          correct: 1,
+        },
+        {
+          question: "How many spaces is the usual indentation in Python?",
+          options: ["Two", "Four", "Eight", "Any number — it does not matter"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "One statement across two lines",
+            code: `total = (10 + 20
+         + 30)
+print(total)`,
+            output: "60",
+          },
+          options: ["60", "102030", "30", "Nothing — it is an error"],
+          correct: 0,
+        },
+        {
+          question: "What does Python do with blank lines between statements?",
+          options: [
+            "It ignores them",
+            "It treats them as errors",
+            "It ends the program",
+            "It turns them into comments",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with your own name, age, and favourite number.",
-      "Add a fourth variable for your city and print a line about it.",
-      "Change the if condition so the bonus line prints when your age is under 18 instead.",
+      "Retake the test after re-reading the Syntax and Statements lessons.",
+      "Write a program with three statements and one if block, then change one value and predict the output before running it.",
+      "Remove the indentation from one line inside an if block and read the error Python gives you.",
     ],
     summary: [
-      "A program is built from simple statements that run in order.",
-      "Assignments store values, and print shows results.",
-      "An if statement runs its indented block only when its condition is true.",
-      "Test your program with different values to check every branch.",
+      "Python runs code from top to bottom, one line at a time.",
+      "Indentation groups lines into blocks, usually four spaces per level.",
+      "Simple statements fit on one line; compound statements have an indented block.",
+      "A statement inside brackets can span several lines.",
     ],
   },
   {
@@ -514,72 +643,220 @@ print(f"Pi is about {3.14159:.2f}")`,
     ],
   },
   {
-    slug: "python-challenges-output",
-    title: "Code Challenge",
+    slug: "python-test-output",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about printing text and numbers. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that prints a simple receipt. Store the name of an item, its price, and how many were bought. Then print three lines: the item name, the quantity and price, and the total cost. Use sep to print the date as 16-11-2026 on one line, and use end to print two words on the same line at the end.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "The total cost is price times quantity.",
-          "print with commas puts a space between values.",
-          "sep changes what goes between the values, for example sep=\"-\".",
-          "end=\" \" keeps the next print on the same line.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample values shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `item = "Notebook"
-price = 45
-quantity = 4
-print("Item:", item)
-print("Quantity:", quantity, "Price:", price)
-print("Total:", price * quantity)
-print(16, 11, 2026, sep="-")
-print("Thank", end=" ")
-print("you!")`,
-        output: "Item: Notebook\nQuantity: 4 Price: 45\nTotal: 180\n16-11-2026\nThank you!",
-      },
-      {
-        type: "para",
-        text: "The receipt prints five lines. The date uses sep to join the day, month, and year with dashes, and the last two words join into one line because end was set to a space.",
-      },
-      {
-        type: "code",
-        title: "Check: formatting a decimal total",
-        code: `price = 19.99
+      "Test what you learned about printing text and numbers. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What does the print function do, and what must you write around text you want to print?",
+          answer:
+            "The print function shows values on the screen. Text must be put inside quotes, either single or double, so print knows it is text and not a variable name or a number. Numbers can be printed without quotes.",
+        },
+        {
+          question: "When you print several values separated by commas, what does Python put between them?",
+          answer:
+            "Python puts a space between values printed with commas. For example, print(\"My age is\", 17) shows My age is 17. You can mix text and numbers in one print this way without converting anything yourself.",
+        },
+        {
+          question: "What are the sep and end settings of print, and what are their default values?",
+          answer:
+            "The sep setting controls what goes between the values in one print, and it defaults to a space. The end setting controls what comes after the last value, and it defaults to a new line. Changing end to a space keeps the next print on the same line.",
+        },
+        {
+          question: "Why does print(7 / 2) show 3.5, and what does print(8 / 2) show?",
+          answer:
+            "Division with a single slash always gives a float, even when the answer is whole. So 7 / 2 gives 3.5, and 8 / 2 gives 4.0, not 4. To get whole-number division you use a double slash, //.",
+        },
+        {
+          question: "How do you control how many decimal places a number shows when you print it?",
+          answer:
+            "You can use the round function, like round(10 / 3, 2), which limits the number to two decimal places. An f-string can also format a number while it is printed, like f\"{3.14159:.2f}\", which shows 3.14. Formatting only changes the printed text, not the stored value.",
+        },
+        {
+          question: "Why does Python 3 need parentheses around print, and what happens if you leave them out?",
+          answer:
+            "In Python 3, print is a function, so its values must go inside parentheses. Writing print \"Hello\" without them is old Python 2 style and gives a syntax error in Python 3.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Printing lines of text",
+            code: `print("Hello, World!")
+print('Python is fun')`,
+            output: "Hello, World!\nPython is fun",
+          },
+          options: [
+            "Hello, World! Python is fun",
+            "Hello, World!\nPython is fun",
+            "Only \"Hello, World!\"",
+            "Nothing — single quotes do not work in print",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Several values in one print",
+            code: `print("My age is", 17)
+print("Python", "is", "fun")`,
+            output: "My age is 17\nPython is fun",
+          },
+          options: [
+            "My age is17\nPythonisfun",
+            "My age is 17\nPython is fun",
+            "My age is, 17\nPython, is, fun",
+            "My age is 17 Python is fun",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "sep and end in action",
+            code: `print(1, 2, 3, sep="-")
+print("Hello", end=" ")
+print("World")`,
+            output: "1-2-3\nHello World",
+          },
+          options: [
+            "1 2 3\nHello\nWorld",
+            "1-2-3\nHello World",
+            "1-2-3 Hello World",
+            "123\nHelloWorld",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What is the default value of sep in print?",
+          options: [
+            "A comma",
+            "A dash",
+            "A space",
+            "A new line",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What is the default value of end in print?",
+          options: [
+            "A space",
+            "A new line",
+            "Nothing at all",
+            "A comma",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Numbers and calculations",
+            code: `print(42)
+print(2 + 3)
+print(7 / 2)`,
+            output: "42\n5\n3.5",
+          },
+          options: [
+            "42\n5\n3",
+            "42\n5\n3.5",
+            "42\n23\n3.5",
+            "\"42\"\n\"5\"\n\"3.5\"",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does print(8 / 2) show?",
+          options: ["4", "4.0", "8", "2"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Variables and their values",
+            code: `price = 199
 quantity = 3
-print("Total:", round(price * quantity, 2))`,
-        output: "Total: 59.97",
-      },
-      {
-        type: "tip",
-        text: "When money is involved, always round the total to two decimal places, or the printed total can show a long string of decimal digits.",
-      },
-    ],
+print(price)
+print(price * quantity)
+print("Total:", price * quantity)`,
+            output: "199\n597\nTotal: 597",
+          },
+          options: [
+            "199\n597\nTotal: 597",
+            "price\nprice * quantity\nTotal: price * quantity",
+            "199\n1993\nTotal: 1993",
+            "199\n597\n597",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Rounding and formatting numbers",
+            code: `print(10 / 3)
+print(round(10 / 3, 2))
+print(f"Pi is about {3.14159:.2f}")`,
+            output: "3.3333333333333335\n3.33\nPi is about 3.14",
+          },
+          options: [
+            "3.33\n3.33\nPi is about 3.14159",
+            "3.3333333333333335\n3.33\nPi is about 3.14",
+            "3\n3.33\nPi is about 3.14",
+            "3.3333333333333335\n3.3333333333333335\nPi is about 3.14",
+          ],
+          correct: 1,
+        },
+        {
+          question: "If you change a variable and print it again, what is shown?",
+          options: [
+            "The old value",
+            "The new value",
+            "Both values on one line",
+            "Nothing — a variable can only be printed once",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does print(\"2 + 3 =\", 2 + 3) show?",
+          options: [
+            "2 + 3 = 5",
+            "2 + 3 = 2 + 3",
+            "5",
+            "\"2 + 3 =\" \"5\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "Which of these is valid Python 3?",
+          options: [
+            "print \"Hello\"",
+            "print(\"Hello\")",
+            "print 'Hello'",
+            "print Hello",
+          ],
+          correct: 1,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with your own item, price, and quantity.",
-      "Add a line that prints the price of one item rounded to two decimal places.",
-      "Print the date 1-1-2027 using sep, then print Good bye on one line using end.",
+      "Retake the test after re-reading the Print Text and Print Numbers lessons.",
+      "Print a receipt for an item: its name, its price, and the total for 3 of them, rounded to two decimal places.",
+      "Use sep to print a date as 16-11-2026, then use end to print two words on the same line.",
     ],
     summary: [
-      "print can mix text, numbers, and variables in one line.",
-      "sep controls what goes between values, and end controls what follows the line.",
-      "The total cost is price times quantity.",
-      "Round money totals to two decimal places before printing them.",
+      "print shows text or numbers on the screen.",
+      "Text goes inside single or double quotes.",
+      "Several values in one print are joined with a space by default.",
+      "sep changes the joiner and end changes what comes after the line.",
     ],
   },
   {
@@ -646,74 +923,209 @@ print(10 + 20 + 30)`,
     ],
   },
   {
-    slug: "python-challenges-comments",
-    title: "Code Challenge",
+    slug: "python-test-comments",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about comments. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that works out the total cost of three items and prints it. Add a comment at the top saying what the program does, a comment next to each price explaining what the item is, and a comment above the total explaining how it is worked out. Then comment out the most expensive item, run the program, and check the new total.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Store each price in its own variable, like pen = 10.",
-          "A comment starts with a hash sign and can sit at the end of a line.",
-          "The total is the sum of the three prices.",
-          "Putting a hash in front of a line stops Python from running it.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution with the sample prices shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `# This program works out the total cost of three items
-pen = 10      # a blue pen
-notebook = 45  # a ruled notebook
-bag = 350     # a school bag
-# Add the three prices together to get the total
-total = pen + notebook + bag
-print("Total:", total)`,
-        output: "Total: 405",
-      },
-      {
-        type: "para",
-        text: "Each comment says something useful: what the program does, what each price is for, and how the total is worked out. Comments like these help a reader understand the program without guessing.",
-      },
-      {
-        type: "code",
-        title: "The same program with the bag commented out",
-        code: `# This program works out the total cost of three items
-pen = 10      # a blue pen
-notebook = 45  # a ruled notebook
-# bag = 350     # a school bag
-# Add the three prices together to get the total
+      "Test what you learned about comments. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a comment, and what does Python do with it when the program runs?",
+          answer:
+            "A comment is a note for humans that Python ignores completely. It starts with a hash sign, and Python runs only the code before it on that line. Comments explain the program to people reading it later.",
+        },
+        {
+          question: "What makes a good comment, and what should it explain?",
+          answer:
+            "A good comment explains the reason behind a line, not just what it does. When you return to a program after a week, a good comment reminds you what you were thinking, so you do not have to read every line again to work it out.",
+        },
+        {
+          question: "How do you write a comment that is longer than one line, since Python has no multi-line comment syntax?",
+          answer:
+            "Python has no special multi-line comment syntax, so you write several lines that each start with a hash sign. You can also use a triple-quoted string on its own as a note, but it is really a string that Python creates and throws away, so hash lines are the clearer choice.",
+        },
+        {
+          question: "How can comments help you while you are testing a program?",
+          answer:
+            "You can use comments to turn off a line of code while testing. Put a hash in front of it, run the program, and remove the hash when you want the line back. This lets you test the rest of the program without deleting anything.",
+        },
+        {
+          question: "What happens if you comment out a line that creates a variable, and then use that variable later?",
+          answer:
+            "The variable no longer exists, because the line that created it never runs. Using it later gives a NameError. So when you comment out a variable, you must also remove it from any calculation that uses it.",
+        },
+        {
+          question: "Where can a comment sit on a line, and what happens to the code before it?",
+          answer:
+            "A comment can sit on its own line, or at the end of a line of code. Anything after the hash sign is ignored, but the code before the hash on the same line still runs normally.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "Which character starts a comment in Python?",
+          options: ["//", "#", "--", "/*"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Comments are ignored by Python",
+            code: `# This program greets the user
+print("Hello!")  # print a greeting
+# print("This line never runs")`,
+            output: "Hello!",
+          },
+          options: [
+            "Hello!",
+            "This program greets the user\nHello!",
+            "Hello!\nThis line never runs",
+            "Nothing — the first line is a comment",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does Python do with a comment when the program runs?",
+          options: [
+            "It prints it to the screen",
+            "It ignores it completely",
+            "It stores it in a variable",
+            "It runs it as code",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A comment that explains the why",
+            code: `# Prices are in rupees, so divide by 83 to show dollars
+price_in_dollars = 830 / 83
+print(price_in_dollars)`,
+            output: "10.0",
+          },
+          options: ["83", "10", "10.0", "830"],
+          correct: 2,
+        },
+        {
+          question: "Which of these is the best comment for the line price_in_dollars = 830 / 83?",
+          options: [
+            "# divide 830 by 83",
+            "# Prices are in rupees, so divide by 83 to show dollars",
+            "# this is a line of code",
+            "# print the price",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Several hash lines for a long note",
+            code: `# This program works out a bill.
+# It adds the price of each item
+# and then prints the total.
+print(10 + 20 + 30)`,
+            output: "60",
+          },
+          options: [
+            "This program works out a bill.\n60",
+            "60",
+            "10 + 20 + 30",
+            "Nothing — the program is all comments",
+          ],
+          correct: 1,
+        },
+        {
+          question: "How do you write a multi-line comment in Python?",
+          options: [
+            "With /* and */ around the note",
+            "With several lines that each start with a hash sign",
+            "With three slashes at the start of the note",
+            "Python has a special multi-line comment keyword",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Commenting out a line",
+            code: `pen = 10
+notebook = 45
+# bag = 350
 total = pen + notebook
 print("Total:", total)`,
-        output: "Total: 55",
-      },
-      {
-        type: "note",
-        text: "Commenting out the bag also meant removing it from the total, because the name bag no longer exists. A commented-out variable cannot be used anywhere else in the program.",
-      },
-    ],
+            output: "Total: 55",
+          },
+          options: [
+            "Total: 405",
+            "Total: 55",
+            "Total: 350",
+            "It gives an error, because bag is missing",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What happens if you use a variable whose line you commented out?",
+          options: [
+            "Python treats it as zero",
+            "Python gives a NameError",
+            "Python uses its old value from before",
+            "Python skips the line that uses it",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A comment after code",
+            code: `print("A")  # this prints A
+print("B")`,
+            output: "A\nB",
+          },
+          options: [
+            "A",
+            "A\nB",
+            "B",
+            "Nothing — the first line is a comment",
+          ],
+          correct: 1,
+        },
+        {
+          question: "Which of these is a comment?",
+          options: [
+            "print(\"Hello\")",
+            "# print(\"Hello\")",
+            "\"Hello\"",
+            "print # \"Hello\"",
+          ],
+          correct: 1,
+        },
+        {
+          question: "Why would you put a hash in front of a line while testing?",
+          options: [
+            "To make the line run faster",
+            "To turn the line off without deleting it",
+            "To print the line as a message",
+            "To make the line run twice",
+          ],
+          correct: 1,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with three items of your own.",
-      "Write a program with a three-line comment at the top explaining what it does.",
-      "Comment out a line in one of your earlier programs and check what changes.",
+      "Retake the test after re-reading the Comments lesson.",
+      "Write a program that works out the total cost of three items, with a comment at the top and a comment next to each price.",
+      "Comment out the most expensive item in your program, run it, and check the new total.",
     ],
     summary: [
-      "Comments explain a program to humans and are ignored by Python.",
-      "Put a useful comment at the top of a program and next to tricky lines.",
-      "A hash at the start of a line switches that line off.",
-      "A commented-out variable cannot be used anywhere else.",
+      "A comment starts with a hash sign and is ignored by Python.",
+      "Good comments explain why code is written a certain way.",
+      "Use one hash line per line for longer notes.",
+      "Comments can temporarily switch off a line while you test.",
     ],
   },
   {

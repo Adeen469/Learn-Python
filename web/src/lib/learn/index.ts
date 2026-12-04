@@ -21,7 +21,7 @@
 import type { LearnReference, LearnTutorial } from "./types";
 import { ALL_LEARN_TOPICS } from "./sidebar";
 
-export type { LearnReference, LearnTutorial, TutorialBlock } from "./types";
+export type { LearnReference, LearnTest, LearnTestMcq, LearnTutorial, TutorialBlock } from "./types";
 
 type TutorialChunkId =
   | "learn-basics"
