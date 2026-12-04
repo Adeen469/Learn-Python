@@ -120,22 +120,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Un générateur produit des valeurs une par une avec yield.", "Les générateurs se souviennent de l’endroit où ils se sont arrêtés entre deux valeurs.", "Ils utilisent très peu de mémoire, même pour des séquences sans fin.", "next() demande une valeur ; une boucle for les demande toutes."],
     practice: ["Écrivez un générateur qui produit les 10 premiers nombres carrés.", "Écrivez un générateur qui lit un fichier et produit une ligne à la fois.", "Utilisez une expression génératrice pour trouver la somme des carrés des nombres de 1 à 100 sans créer de liste."],
   },
-  "python-challenges-functions-basics": {
-    title: "Défi de code",
-    intro: "Il est temps d’utiliser ce que vous avez appris sur les fonctions. Ce défi vous demande de construire un petit programme de relevé de notes à partir de trois petites fonctions, chacune faisant un travail clair.",
-    blocks: {
-      0: { text: "Le défi" },
-      1: { text: "Écrivez un programme pour une élève nommée Asha avec les notes [88, 92, 75]. D’abord, écrivez une fonction average qui prend un nombre quelconque de notes avec *args et renvoie leur moyenne. Ensuite, écrivez une fonction grade qui prend une moyenne et renvoie A pour 90 ou plus, B pour 80 ou plus, C pour 70 ou plus, et D en dessous. Enfin, écrivez une fonction report qui prend un nom et un nombre quelconque de notes, utilise les deux autres fonctions, et affiche le nom, la moyenne et la note." },
-      2: { text: "Indices" },
-      3: { items: ["average peut utiliser sum(marks) / len(marks), où marks est le tuple *args.", "grade est une chaîne de vérifications if, elif et else, en commençant par la note la plus haute.", "report doit appeler average et grade au lieu de répéter leur logique.", "La moyenne de 88, 92 et 75 est 85.0, ce qui doit donner la note B."] },
-      4: { text: "La solution" },
-      6: { text: "Remarquez comment report ne calcule jamais la moyenne ni la note elle-même. Elle demande à average et grade de faire ces travaux, chaque fonction reste donc courte et chacune peut être testée seule. Si les règles de notation changent plus tard, vous ne changez qu’une seule fonction." },
-      8: { text: "Les trois mêmes fonctions fonctionnent pour n’importe quel élève et n’importe quelles notes. Ravi a une moyenne de 91.25, ce qui est un A, et Meena une moyenne de 70.0, ce qui est un C. Rien ne change dans les fonctions, seules les valeurs passées changent." },
-      9: { text: "Quand un défi semble grand, divisez-le d’abord en fonctions et écrivez une fonction à la fois. Testez chaque fonction seule avant de les assembler." },
-    },
-    summary: ["Un défi est plus facile quand il est divisé en petites fonctions avec un seul travail chacune.", "*args permet à une fonction de prendre un nombre quelconque de notes.", "Une fonction doit en appeler une autre au lieu de répéter sa logique.", "Testez chaque petite fonction seule avant de les assembler."],
-    practice: ["Modifiez le programme report pour qu’il affiche aussi la note la plus haute et la plus basse, en utilisant max et min dans une nouvelle fonction.", "Ajoutez une fonction pass_or_fail qui renvoie Pass quand la moyenne est de 40 ou plus et Fail sinon, et affichez-la dans le relevé.", "Appelez report pour un deuxième élève avec quatre notes et vérifiez que la note est correcte."],
-  },
   "python-range": {
     title: "Range",
     intro: "La fonction range crée une suite de nombres pour les boucles. C’est la façon standard de répéter quelque chose un nombre fixe de fois, ou de parcourir des nombres avec un pas.",

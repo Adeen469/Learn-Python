@@ -9656,72 +9656,226 @@ for fruit in fruits:
     ],
   },
   {
-    slug: "python-challenges-for-loops",
-    title: "Code Challenge",
+    slug: "python-test-for-loops",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about for loops. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that prints the multiplication table of 7, from 7 times 1 to 7 times 10. Each line should look like 7 x 3 = 21. Then print the sum of all ten answers. Use a single for loop over range(1, 11) for the table, and build up the total inside the same loop.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "range(1, 11) gives the numbers 1 to 10.",
-          "The answer for each line is 7 times the loop variable.",
-          "Use an f-string to print each line, like f\"7 x {i} = {7 * i}\".",
-          "Start a total at 0 before the loop and add each answer to it inside the loop.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the number 7 as in the challenge.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `total = 0
-for i in range(1, 11):
-    answer = 7 * i
-    print(f"7 x {i} = {answer}")
-    total = total + answer
-print("Sum of all answers:", total)`,
-        output: "7 x 1 = 7\n7 x 2 = 14\n7 x 3 = 21\n7 x 4 = 28\n7 x 5 = 35\n7 x 6 = 42\n7 x 7 = 49\n7 x 8 = 56\n7 x 9 = 63\n7 x 10 = 70\nSum of all answers: 385",
-      },
-      {
-        type: "para",
-        text: "The loop runs ten times, once for each multiplier from 1 to 10. The total builds up inside the loop and is printed once, after the loop ends, at the same indentation as the for line.",
-      },
-      {
-        type: "code",
-        title: "Check: the table of 5",
-        code: `total = 0
-for i in range(1, 11):
-    answer = 5 * i
-    print(f"5 x {i} = {answer}")
-    total = total + answer
-print("Sum of all answers:", total)`,
-        output: "5 x 1 = 5\n5 x 2 = 10\n5 x 3 = 15\n5 x 4 = 20\n5 x 5 = 25\n5 x 6 = 30\n5 x 7 = 35\n5 x 8 = 40\n5 x 9 = 45\n5 x 10 = 50\nSum of all answers: 275",
-      },
-      {
-        type: "tip",
-        text: "When a loop builds up a result, print the result after the loop, not inside it. A print inside the loop shows the running total after every step.",
-      },
-    ],
+      "Test what you learned about for loops. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is a for loop, and what does the loop variable do?",
+          answer:
+            "A for loop walks through a sequence, such as a list, a string, or a range of numbers, and runs its block once for each item. The loop variable takes each item in turn, so inside the block you can use the current item. When the items run out, the loop ends and the program moves on.",
+        },
+        {
+          question: "Why does range(1, 6) give the numbers 1 to 5, and not 1 to 6?",
+          answer:
+            "The range function makes a sequence of numbers, and the stop value is not included, so range(1, 6) gives 1, 2, 3, 4, and 5. This is the same stop rule as slicing, where list[1:4] also stops just before the stop index. To get the numbers 1 to 10, you need range(1, 11).",
+        },
+        {
+          question: "How does range work when you give it a step?",
+          answer:
+            "Range can take a step, so range(0, 10, 2) gives 0, 2, 4, 6, and 8, because it jumps by two each time. A negative step counts down, so range(5, 0, -1) gives 5, 4, 3, 2, and 1. The stop value is still not included, so the countdown stops at 1 and never reaches 0.",
+        },
+        {
+          question:
+            "Why is a loop better than writing one line per item when a list grows?",
+          answer:
+            "A loop prints each item in turn with one short block, so if a list grows to a hundred items, the loop still needs only two lines of code. Writing one print line per item would need a hundred lines, and you would have to add a new line every time the list grew. Loops turn boring repetition into a few lines, and they are the heart of almost every program.",
+        },
+        {
+          question:
+            "How do you build up a total inside a loop, and where must the print go?",
+          answer:
+            "Start a variable at zero before the loop, add each item to it inside the loop, and print the result after the loop ends. The print must be outside the loop, at the same indentation as the for line, or it will print after every step instead of once at the end. A print inside the loop shows the running total after every step, which is useful for checking but not the final answer.",
+        },
+        {
+          question: "What makes a good loop variable name?",
+          answer:
+            "Give the loop variable a name that says what one item is, like fruit for a list of fruits or number for a range of numbers. Clear names make loops much easier to read, because the reader can see at once what the loop is working on. A vague name like x hides that meaning.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Looping over a range",
+            code: `for i in range(1, 6):
+    print(i)`,
+            output: "1\n2\n3\n4\n5",
+          },
+          options: [
+            "\"1\", \"2\", \"3\", \"4\", \"5\"",
+            "\"1\", \"2\", \"3\", \"4\", \"5\", \"6\"",
+            "\"0\", \"1\", \"2\", \"3\", \"4\", \"5\"",
+            "\"0\", \"1\", \"2\", \"3\", \"4\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Looping over a string",
+            code: `for ch in "Hi":
+    print(ch)`,
+            output: "H\ni",
+          },
+          options: ["\"H\" then \"i\"", "\"Hi\"", "\"H\", \"i\", \"Hi\"", "\"i\" then \"H\""],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Range with a step",
+            code: `for n in range(0, 10, 2):
+    print(n)`,
+            output: "0\n2\n4\n6\n8",
+          },
+          options: [
+            "\"0\", \"2\", \"4\", \"6\", \"8\"",
+            "\"0\", \"2\", \"4\", \"6\", \"8\", \"10\"",
+            "\"1\", \"3\", \"5\", \"7\", \"9\"",
+            "\"0\", \"1\", \"2\", \"3\", \"4\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Range with a negative step",
+            code: `for n in range(5, 0, -1):
+    print(n)`,
+            output: "5\n4\n3\n2\n1",
+          },
+          options: [
+            "\"5\", \"4\", \"3\", \"2\", \"1\"",
+            "\"5\", \"4\", \"3\", \"2\", \"1\", \"0\"",
+            "\"1\", \"2\", \"3\", \"4\", \"5\"",
+            "\"0\", \"1\", \"2\", \"3\", \"4\", \"5\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Printing every item in a list",
+            code: `fruits = ["apple", "banana", "mango"]
+for fruit in fruits:
+    print(fruit)`,
+            output: "apple\nbanana\nmango",
+          },
+          options: [
+            "\"apple\", \"banana\", \"mango\"",
+            "\"mango\", \"banana\", \"apple\"",
+            "\"['apple', 'banana', 'mango']\"",
+            "\"apple\", \"banana\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Part of a multiplication table",
+            code: `for i in range(1, 4):
+    print(f"7 x {i} = {7 * i}")`,
+            output: "7 x 1 = 7\n7 x 2 = 14\n7 x 3 = 21",
+          },
+          options: [
+            "\"7 x 1 = 7\", \"7 x 2 = 14\", \"7 x 3 = 21\"",
+            "\"7 x 1 = 7\", \"7 x 2 = 14\", \"7 x 3 = 21\", \"7 x 4 = 28\"",
+            "\"7 x 0 = 0\", \"7 x 1 = 7\", \"7 x 2 = 14\"",
+            "\"7 x 1 = 1\", \"7 x 2 = 2\", \"7 x 3 = 3\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Adding the numbers 1 to 10",
+            code: `total = 0
+for n in range(1, 11):
+    total = total + n
+print(total)`,
+            output: "55",
+          },
+          options: ["55", "45", "100", "10"],
+          correct: 0,
+        },
+        {
+          question: "What numbers does range(1, 6) give?",
+          options: ["1 to 5", "1 to 6", "0 to 5", "0 to 6"],
+          correct: 0,
+        },
+        {
+          question: "What happens when a for loop runs out of items?",
+          options: [
+            "The loop runs once more",
+            "The loop ends and the program moves on",
+            "It gives an error",
+            "The loop starts again from the first item",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Printing the total after the loop",
+            code: `numbers = [10, 20, 30]
+total = 0
+for n in numbers:
+    total = total + n
+print("Total:", total)`,
+            output: "Total: 60",
+          },
+          options: [
+            "Total: 60",
+            "Total: 10, then Total: 30, then Total: 60",
+            "Total: 30",
+            "Total: 0",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Counting items with a loop",
+            code: `count = 0
+for fruit in ["apple", "banana", "mango"]:
+    count = count + 1
+print(count)`,
+            output: "3",
+          },
+          options: ["3", "0", "2", "apple banana mango"],
+          correct: 0,
+        },
+        {
+          question:
+            "Which is the best loop variable name for looping over a list called fruits?",
+          options: ["fruit", "x", "f", "item1"],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with the table of 9 instead of 7.",
-      "Use a loop to print the squares of the numbers 1 to 10.",
-      "Use a loop to add the even numbers from 2 to 20 and print the total.",
+      "Retake the test after re-reading the For Loops lesson.",
+      "Use a for loop to print the numbers from 1 to 10, one per line.",
+      "Use a loop to add the numbers from 1 to 100 and print the total.",
     ],
     summary: [
       "A for loop runs its block once for each item in a sequence.",
-      "range(1, 11) gives the numbers 1 to 10.",
-      "An f-string prints each line of the table in a clear format.",
-      "Build up a total inside the loop and print it once, after the loop ends.",
+      "range(1, 6) gives the numbers 1 to 5, because the stop is excluded.",
+      "Loops over lists keep code short no matter how long the list grows.",
+      "Build up results like totals by updating a variable inside the loop.",
     ],
   },
 ];

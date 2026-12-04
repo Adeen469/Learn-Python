@@ -120,22 +120,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Ein Generator erzeugt Werte einen nach dem anderen mit yield.", "Generatoren merken sich, wo sie zwischen den Werten aufgehört haben.", "Sie brauchen sehr wenig Speicher, selbst bei endlosen Folgen.", "next() fragt nach einem Wert; eine for-Schleife fragt nach allen."],
     practice: ["Schreibe einen Generator, der die ersten 10 Quadratzahlen liefert.", "Schreibe einen Generator, der eine Datei liest und eine Zeile nach der anderen liefert.", "Benutze einen Generatorausdruck, um die Summe der Quadrate der Zahlen von 1 bis 100 zu finden, ohne eine Liste zu erzeugen."],
   },
-  "python-challenges-functions-basics": {
-    title: "Code-Challenge",
-    intro: "Zeit, das Gelernte über Funktionen anzuwenden. Diese Challenge lässt dich ein kleines Notenprogramm aus drei kleinen Funktionen bauen, von denen jede eine klare Aufgabe hat.",
-    blocks: {
-      0: { text: "Die Challenge" },
-      1: { text: "Schreibe ein Programm für eine Schülerin namens Asha mit den Noten [88, 92, 75]. Schreibe zuerst eine Funktion average, die mit *args beliebig viele Noten nimmt und ihren Durchschnitt zurückgibt. Schreibe dann eine Funktion grade, die einen Durchschnitt nimmt und A für 90 oder mehr, B für 80 oder mehr, C für 70 oder mehr und D darunter zurückgibt. Schreibe schließlich eine Funktion report, die einen Namen und beliebig viele Noten nimmt, die anderen beiden Funktionen benutzt und Name, Durchschnitt und Note ausgibt." },
-      2: { text: "Hinweise" },
-      3: { items: ["average kann sum(marks) / len(marks) benutzen, wobei marks das *args-Tupel ist.", "grade ist eine Kette aus if-, elif- und else-Prüfungen, beginnend bei der höchsten Note.", "report sollte average und grade aufrufen, statt ihre Logik zu wiederholen.", "Der Durchschnitt von 88, 92 und 75 ist 85.0, was Note B ergeben sollte."] },
-      4: { text: "Lösung" },
-      6: { text: "Beachte, wie report den Durchschnitt oder die Note nie selbst ausrechnet. Es bittet average und grade, diese Aufgaben zu erledigen, sodass jede Funktion kurz bleibt und jede für sich getestet werden kann. Wenn sich die Notenregeln später ändern, änderst du nur eine Funktion." },
-      8: { text: "Dieselben drei Funktionen funktionieren für jede Schülerin und jeden Schüler und alle Noten. Ravi hat einen Durchschnitt von 91.25, also ein A, und Meena einen Durchschnitt von 70.0, also ein C. In den Funktionen ändert sich nichts, nur die übergebenen Werte." },
-      9: { text: "Wenn eine Challenge groß wirkt, teile sie zuerst in Funktionen auf und schreibe eine Funktion nach der anderen. Teste jede Funktion allein, bevor du sie zusammenfügst." },
-    },
-    summary: ["Eine Challenge ist leichter, wenn sie in kleine Funktionen mit je einer Aufgabe aufgeteilt ist.", "*args lässt eine Funktion beliebig viele Noten nehmen.", "Eine Funktion sollte eine andere aufrufen, statt ihre Logik zu wiederholen.", "Teste jede kleine Funktion allein, bevor du sie zusammenfügst."],
-    practice: ["Ändere das report-Programm so, dass es auch die höchste und die niedrigste Note ausgibt – mit max und min in einer neuen Funktion.", "Füge eine Funktion pass_or_fail hinzu, die Pass zurückgibt, wenn der Durchschnitt 40 oder mehr ist, und sonst Fail, und gib sie im Bericht aus.", "Rufe report für eine zweite Schülerin oder einen zweiten Schüler mit vier Noten auf und prüfe, ob die Note stimmt."],
-  },
   "python-range": {
     title: "Range",
     intro: "Die Funktion range erzeugt eine Zahlenfolge für Schleifen. Sie ist der Standardweg, etwas eine feste Anzahl von Malen zu wiederholen oder Zahlen mit einem Schritt durchzugehen.",

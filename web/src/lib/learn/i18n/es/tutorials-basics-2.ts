@@ -644,20 +644,4 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Un bucle for ejecuta su bloque una vez por cada elemento de una secuencia.", "range(1, 6) da los números del 1 al 5, porque el final está excluido.", "Los bucles sobre listas mantienen el código corto sin importar cuánto crezca la lista.", "Acumula resultados como totales actualizando una variable dentro del bucle."],
     practice: ["Usa un bucle for para imprimir los números del 1 al 10, uno por línea.", "Crea una lista de cinco animales e imprime cada uno con un bucle.", "Usa un bucle para sumar los números del 1 al 100 e imprimir el total."],
   },
-  "python-challenges-for-loops": {
-    title: "Reto de código",
-    intro: "Un pequeño reto para comprobar lo que aprendiste sobre los bucles for. Pruébalo tú mismo antes de leer la solución.",
-    blocks: {
-      0: { text: "El reto" },
-      1: { text: "Escribe un programa que imprima la tabla de multiplicar del 7, de 7 por 1 a 7 por 10. Cada línea debe verse como 7 x 3 = 21. Luego imprime la suma de las diez respuestas. Usa un solo bucle for sobre range(1, 11) para la tabla, y acumula el total dentro del mismo bucle." },
-      2: { text: "Pistas" },
-      3: { items: ["range(1, 11) da los números del 1 al 10.", "La respuesta de cada línea es 7 veces la variable del bucle.", "Usa un f-string para imprimir cada línea, como f\"7 x {i} = {7 * i}\".", "Empieza un total en 0 antes del bucle y añade cada respuesta dentro del bucle."] },
-      4: { text: "La solución" },
-      5: { text: "Aquí tienes una solución correcta, usando el número 7 como en el reto." },
-      7: { text: "El bucle se ejecuta diez veces, una por cada multiplicador del 1 al 10. El total se acumula dentro del bucle y se imprime una vez, después de que termine el bucle, con la misma sangría que la línea del for." },
-      9: { text: "Cuando un bucle acumula un resultado, imprime el resultado después del bucle, no dentro de él. Un print dentro del bucle muestra el total acumulado después de cada paso." },
-    },
-    summary: ["Un bucle for ejecuta su bloque una vez por cada elemento de una secuencia.", "range(1, 11) da los números del 1 al 10.", "Un f-string imprime cada línea de la tabla en un formato claro.", "Acumula un total dentro del bucle e imprímelo una vez, después de que termine el bucle."],
-    practice: ["Resuelve el reto con la tabla del 9 en lugar del 7.", "Usa un bucle para imprimir los cuadrados de los números del 1 al 10.", "Usa un bucle para sumar los números pares del 2 al 20 e imprimir el total."],
-  },
 };

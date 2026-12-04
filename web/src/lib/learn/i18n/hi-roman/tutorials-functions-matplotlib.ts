@@ -120,22 +120,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Generator yield se values ek-ek karke produce karta hai.", "Generators yaad rakhte hain ki values ke beech woh kahan ruke the.", "Ye bahut kam memory use karte hain, endless sequences ke liye bhi.", "next() ek value mangta hai; for loop saari values mangta hai."],
     practice: ["Ek generator likho jo pehle 10 square numbers yield kare.", "Ek generator likho jo file padhe aur ek-ek karke line yield kare.", "Generator expression use karke 1 se 100 tak numbers ke squares ka sum nikalo, bina list banaye."],
   },
-  "python-challenges-functions-basics": {
-    title: "Code Challenge",
-    intro: "Ab waqt hai functions par jo seekha use istemal karne ka. Is challenge mein tumhe teen chhote functions se ek chhota marksheet program banana hai, har ek ka ek saaf kaam hai.",
-    blocks: {
-      0: { text: "Challenge" },
-      1: { text: "Asha naam ki student ke liye program likho jiske marks [88, 92, 75] hain. Pehle, ek function average likho jo *args se kisi bhi number mein marks le aur unka average return kare. Phir ek function grade likho jo average le aur 90 ya zyada par A, 80 ya zyada par B, 70 ya zyada par C, aur usse neeche D return kare. Aakhir mein, ek function report likho jo naam aur kisi bhi number mein marks le, dusre do functions use kare, aur naam, average, aur grade print kare." },
-      2: { text: "Hints" },
-      3: { items: ["average sum(marks) / len(marks) use kar sakta hai, jahan marks *args tuple hai.", "grade if, elif, aur else checks ki chain hai, sabse zyada mark se shuru karke.", "report ko average aur grade call karna chahiye, unki logic repeat karne ke bajaye.", "88, 92, aur 75 ka average 85.0 hai, jisse grade B milna chahiye."] },
-      4: { text: "Solution" },
-      6: { text: "Dhyaan do ki report khud kabhi average ya grade nahi nikalta. Woh average aur grade se woh kaam karwata hai, to har function chhota rehta hai aur har ek ko alag se test kiya ja sakta hai. Agar grading rules baad mein badlen, to sirf ek function badalna padega." },
-      8: { text: "Wahi teen functions kisi bhi student aur kisi bhi marks ke liye kaam karte hain. Ravi ka average 91.25 hai, jo A hai, aur Meena ka average 70.0 hai, jo C hai. Functions mein kuch nahi badla, sirf pass ki gayi values badli." },
-      9: { text: "Jab challenge bada lage, to pehle use functions mein baanto aur ek-ek karke ek function likho. Unhe jodne se pehle har function ko alag se test karo." },
-    },
-    summary: ["Challenge easy ho jata hai jab use chhote functions mein baanta jaye, har ek ka ek kaam.", "*args function ko kisi bhi number mein marks lene deta hai.", "Ek function ko dusre ki logic repeat karne ke bajaye use call karna chahiye.", "Jodne se pehle har chhote function ko alag se test karo."],
-    practice: ["Report program badlo taaki woh highest aur lowest mark bhi print kare, ek naye function mein max aur min use karke.", "Ek function pass_or_fail add karo jo average 40 ya zyada hone par Pass aur warna Fail return kare, aur use report mein print karo.", "Dusre student ke liye chaar marks ke saath report call karo aur check karo ki grade sahi hai."],
-  },
   "python-range": {
     title: "Range",
     intro: "range function loops ke liye numbers ki sequence banata hai. Ye kisi cheez ko fixed baar repeat karne, ya numbers par step ke saath chalne ka standard tareeka hai.",

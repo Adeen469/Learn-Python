@@ -1047,34 +1047,4 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Utilisez une boucle pour additionner les nombres de 1 à 100 et affichez le total.",
     ],
   },
-  "python-challenges-for-loops": {
-    title: "Défi de code",
-    intro: "Un petit défi pour tester ce que vous avez appris sur les boucles for. Essayez-le vous-même avant de lire la solution.",
-    blocks: {
-      0: { text: "Le défi" },
-      1: { text: "Écrivez un programme qui affiche la table de multiplication de 7, de 7 fois 1 à 7 fois 10. Chaque ligne doit ressembler à 7 x 3 = 21. Affichez ensuite la somme des dix réponses. Utilisez une seule boucle for sur range(1, 11) pour la table, et accumulez le total dans la même boucle." },
-      2: { text: "Indices" },
-      3: { items: [
-        "range(1, 11) donne les nombres de 1 à 10.",
-        "La réponse de chaque ligne est 7 fois la variable de boucle.",
-        "Utilisez une f-string pour afficher chaque ligne, comme f\"7 x {i} = {7 * i}\".",
-        "Commencez un total à 0 avant la boucle et ajoutez chaque réponse à l’intérieur de la boucle.",
-      ] },
-      4: { text: "La solution" },
-      5: { text: "Voici une solution correcte, utilisant le nombre 7 comme dans le défi." },
-      7: { text: "La boucle tourne dix fois, une fois pour chaque multiplicateur de 1 à 10. Le total s’accumule dans la boucle et est affiché une seule fois, après la fin de la boucle, avec la même indentation que la ligne for." },
-      9: { text: "Quand une boucle accumule un résultat, affichez le résultat après la boucle, et non à l’intérieur. Un affichage dans la boucle montre le total courant après chaque étape." },
-    },
-    summary: [
-      "Une boucle for exécute son bloc une fois pour chaque élément d’une séquence.",
-      "range(1, 11) donne les nombres de 1 à 10.",
-      "Une f-string affiche chaque ligne de la table dans un format clair.",
-      "Accumulez un total dans la boucle et affichez-le une seule fois, après la fin de la boucle.",
-    ],
-    practice: [
-      "Résolvez le défi avec la table de 9 au lieu de 7.",
-      "Utilisez une boucle pour afficher les carrés des nombres de 1 à 10.",
-      "Utilisez une boucle pour additionner les nombres pairs de 2 à 20 et affichez le total.",
-    ],
-  },
 };

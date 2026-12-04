@@ -644,20 +644,4 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Eine for-Schleife führt ihren Block einmal für jedes Element in einer Sequenz aus.", "range(1, 6) gibt die Zahlen 1 bis 5, weil der Stop-Wert ausgeschlossen ist.", "Schleifen über Listen halten den Code kurz, egal wie lang die Liste wird.", "Baue Ergebnisse wie Summen auf, indem du eine Variable in der Schleife aktualisierst."],
     practice: ["Nutze eine for-Schleife, um die Zahlen von 1 bis 10 auszugeben, eine pro Zeile.", "Erstelle eine Liste mit fünf Tieren und gib jedes mit einer Schleife aus.", "Nutze eine Schleife, um die Zahlen von 1 bis 100 zu addieren, und gib die Summe aus."],
   },
-  "python-challenges-for-loops": {
-    title: "Code-Challenge",
-    intro: "Eine kleine Challenge, um zu testen, was du über for-Schleifen gelernt hast. Versuche sie selbst, bevor du die Lösung liest.",
-    blocks: {
-      0: { text: "Die Challenge" },
-      1: { text: "Schreibe ein Programm, das das Einmaleins von 7 ausgibt, von 7 mal 1 bis 7 mal 10. Jede Zeile sollte wie 7 x 3 = 21 aussehen. Gib dann die Summe aller zehn Antworten aus. Nutze eine einzige for-Schleife über range(1, 11) für die Tabelle und baue die Summe in derselben Schleife auf." },
-      2: { text: "Hinweise" },
-      3: { items: ["range(1, 11) gibt die Zahlen 1 bis 10.", "Die Antwort für jede Zeile ist 7 mal die Schleifenvariable.", "Nutze einen f-String, um jede Zeile auszugeben, wie f\"7 x {i} = {7 * i}\".", "Starte eine Summe bei 0 vor der Schleife und addiere jede Antwort in der Schleife dazu."] },
-      4: { text: "Die Lösung" },
-      5: { text: "Hier ist eine korrekte Lösung mit der Zahl 7 wie in der Challenge." },
-      7: { text: "Die Schleife läuft zehnmal, einmal für jeden Multiplikator von 1 bis 10. Die Summe baut sich in der Schleife auf und wird einmal ausgegeben, nachdem die Schleife endet, auf derselben Einrückung wie die for-Zeile." },
-      9: { text: "Wenn eine Schleife ein Ergebnis aufbaut, gib das Ergebnis nach der Schleife aus, nicht in ihr. Ein print in der Schleife zeigt die laufende Summe nach jedem Schritt." },
-    },
-    summary: ["Eine for-Schleife führt ihren Block einmal für jedes Element in einer Sequenz aus.", "range(1, 11) gibt die Zahlen 1 bis 10.", "Ein f-String gibt jede Zeile der Tabelle in einem klaren Format aus.", "Baue eine Summe in der Schleife auf und gib sie einmal aus, nachdem die Schleife endet."],
-    practice: ["Löse die Challenge mit dem Einmaleins von 9 statt 7.", "Nutze eine Schleife, um die Quadrate der Zahlen 1 bis 10 auszugeben.", "Nutze eine Schleife, um die geraden Zahlen von 2 bis 20 zu addieren, und gib die Summe aus."],
-  },
 };

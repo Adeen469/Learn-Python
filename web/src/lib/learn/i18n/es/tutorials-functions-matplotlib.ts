@@ -120,22 +120,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Un generador produce valores de uno en uno con yield.", "Los generadores recuerdan dónde se detuvieron entre valores.", "Usan muy poca memoria, incluso para secuencias infinitas.", "next() pide un valor; un bucle for pide todos."],
     practice: ["Escribe un generador que produzca los 10 primeros números cuadrados.", "Escribe un generador que lea un archivo y produzca una línea cada vez.", "Usa una expresión generadora para hallar la suma de los cuadrados de los números del 1 al 100 sin crear una lista."],
   },
-  "python-challenges-functions-basics": {
-    title: "Reto de código",
-    intro: "Es hora de usar lo que aprendiste sobre funciones. Este reto te pide crear un pequeño programa de notas con tres funciones pequeñas, cada una con un trabajo claro.",
-    blocks: {
-      0: { text: "El reto" },
-      1: { text: "Escribe un programa para una estudiante llamada Asha con las notas [88, 92, 75]. Primero, escribe una función average que tome cualquier número de notas con *args y devuelva su promedio. Luego escribe una función grade que tome un promedio y devuelva A si es 90 o más, B si es 80 o más, C si es 70 o más, y D si es menos. Por último, escribe una función report que tome un nombre y cualquier número de notas, use las otras dos funciones e imprima el nombre, el promedio y la nota." },
-      2: { text: "Pistas" },
-      3: { items: ["average puede usar sum(marks) / len(marks), donde marks es la tupla *args.", "grade es una cadena de comprobaciones if, elif y else, empezando por la nota más alta.", "report debe llamar a average y grade en lugar de repetir su lógica.", "El promedio de 88, 92 y 75 es 85.0, que debería dar la nota B."] },
-      4: { text: "Solución" },
-      6: { text: "Fíjate en cómo report nunca calcula el promedio ni la nota por sí mismo. Pide a average y grade que hagan esos trabajos, así cada función sigue siendo corta y cada una se puede probar por separado. Si las reglas de calificación cambian más adelante, cambias una sola función." },
-      8: { text: "Las mismas tres funciones sirven para cualquier estudiante y cualquier nota. Ravi promedia 91.25, que es una A, y Meena promedia 70.0, que es una C. Nada cambia en las funciones, solo los valores que se les pasan." },
-      9: { text: "Cuando un reto parezca grande, divídelo primero en funciones y escribe una función cada vez. Prueba cada función por separado antes de unirlas." },
-    },
-    summary: ["Un reto es más fácil cuando se divide en funciones pequeñas con un trabajo cada una.", "*args permite que una función reciba cualquier número de notas.", "Una función debe llamar a otra en lugar de repetir su lógica.", "Prueba cada función pequeña por separado antes de unirlas."],
-    practice: ["Cambia el programa report para que también imprima la nota más alta y la más baja, usando max y min dentro de una función nueva.", "Añade una función pass_or_fail que devuelva Pass cuando el promedio sea 40 o más y Fail en caso contrario, e imprímela en el informe.", "Llama a report para un segundo estudiante con cuatro notas y comprueba que la nota sea correcta."],
-  },
   "python-range": {
     title: "Range",
     intro: "La función range crea una secuencia de números para los bucles. Es la forma estándar de repetir algo un número fijo de veces, o de recorrer números con un paso.",

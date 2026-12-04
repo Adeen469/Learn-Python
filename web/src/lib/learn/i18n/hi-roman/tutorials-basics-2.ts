@@ -1032,29 +1032,4 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Loop use karke 1 se 100 tak ke numbers add karo aur total print karo.",
     ],
   },
-  "python-challenges-for-loops": {
-    title: "Code Challenge",
-    intro: "for loops ke baare mein tumne jo seekha hai, use test karne ka ek chhota challenge hai. Solution padhne se pehle khud try karo.",
-    blocks: {
-      0: { text: "Challenge" },
-      1: { text: "Ek program likho jo 7 ka multiplication table print kare, 7 times 1 se 7 times 10 tak. Har line aisi dikhni chahiye: 7 x 3 = 21. Phir daso answers ka sum print karo. Table ke liye range(1, 11) par ek hi for loop use karo, aur total ko same loop ke andar banate raho." },
-      2: { text: "Hints" },
-      3: { items: ["range(1, 11) numbers 1 se 10 deta hai.", "Har line ka answer 7 times loop variable hota hai.", "Har line print karne ke liye f-string use karo, jaise f'7 x {i} = {7 * i}'.", "Loop se pehle total 0 se shuru karo aur loop ke andar har answer ko usme add karo."] },
-      4: { text: "Solution" },
-      5: { text: "Ye ek sahi solution hai, jo challenge ki tarah number 7 use karta hai." },
-      7: { text: "Loop das baar chalta hai, 1 se 10 tak ke har multiplier ke liye ek baar. Total loop ke andar banta rehta hai aur ek baar print hota hai, loop khatam hone ke baad, for line ki hi indentation par." },
-      9: { text: "Jab loop koi result banata hai, to result ko loop ke baad print karo, loop ke andar nahi. Loop ke andar print karne se har step ke baad running total dikhta hai." },
-    },
-    summary: [
-      "for loop apne block ko sequence ke har item ke liye ek baar chalata hai.",
-      "range(1, 11) numbers 1 se 10 deta hai.",
-      "f-string table ki har line ko clear format mein print karta hai.",
-      "Loop ke andar total banao aur loop khatam hone ke baad use ek baar print karo.",
-    ],
-    practice: [
-      "Challenge 7 ki jagah 9 ke table ke saath solve karo.",
-      "Loop use karke 1 se 10 tak ke numbers ke squares print karo.",
-      "Loop use karke 2 se 20 tak ke even numbers add karo aur total print karo.",
-    ],
-  },
 };

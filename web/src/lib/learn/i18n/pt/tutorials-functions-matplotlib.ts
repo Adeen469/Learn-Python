@@ -120,22 +120,6 @@ export const TRANSLATIONS: TutorialTranslations = {
     summary: ["Um gerador produz valores um de cada vez com yield.", "Os geradores lembram onde pararam entre um valor e outro.", "Eles usam pouquíssima memória, mesmo para sequências infinitas.", "next() pede um valor; um loop for pede todos eles."],
     practice: ["Escreva um gerador que produza os 10 primeiros números quadrados.", "Escreva um gerador que leia um arquivo e produza uma linha de cada vez.", "Use uma expressão geradora para encontrar a soma dos quadrados dos números de 1 a 100 sem criar uma lista."],
   },
-  "python-challenges-functions-basics": {
-    title: "Desafio de código",
-    intro: "Hora de usar o que você aprendeu sobre funções. Este desafio pede que você crie um pequeno programa de boletim com três funções pequenas, cada uma fazendo um trabalho bem claro.",
-    blocks: {
-      0: { text: "O desafio" },
-      1: { text: "Escreva um programa para uma aluna chamada Asha com as notas [88, 92, 75]. Primeiro, escreva uma função average que receba qualquer número de notas com *args e devolva a média delas. Depois, escreva uma função grade que receba uma média e devolva A para 90 ou mais, B para 80 ou mais, C para 70 ou mais e D abaixo disso. Por fim, escreva uma função report que receba um nome e qualquer número de notas, use as outras duas funções e imprima o nome, a média e a nota." },
-      2: { text: "Dicas" },
-      3: { items: ["average pode usar sum(marks) / len(marks), onde marks é a tupla de *args.", "grade é uma cadeia de verificações if, elif e else, começando pela nota mais alta.", "report deve chamar average e grade em vez de repetir a lógica delas.", "A média de 88, 92 e 75 é 85.0, o que deve dar a nota B."] },
-      4: { text: "Solução" },
-      6: { text: "Note como report nunca calcula a média nem a nota por conta própria. Ele pede a average e a grade que façam esses trabalhos, então cada função continua curta e cada uma pode ser testada sozinha. Se as regras de notas mudarem depois, você muda uma função só." },
-      8: { text: "As mesmas três funções funcionam para qualquer aluno e quaisquer notas. Ravi tem média 91.25, que é A, e Meena tem média 70.0, que é C. Nada nas funções muda, só os valores passados." },
-      9: { text: "Quando um desafio parece grande, divida-o em funções primeiro e escreva uma função de cada vez. Teste cada função sozinha antes de juntá-las." },
-    },
-    summary: ["Um desafio fica mais fácil quando dividido em funções pequenas com um trabalho cada.", "*args permite que uma função receba qualquer número de notas.", "Uma função deve chamar outra em vez de repetir sua lógica.", "Teste cada função pequena sozinha antes de juntá-las."],
-    practice: ["Mude o programa report para que ele também imprima a maior e a menor nota, usando max e min dentro de uma função nova.", "Adicione uma função pass_or_fail que devolva Pass quando a média for 40 ou mais e Fail caso contrário, e imprima-a no relatório.", "Chame report para um segundo aluno com quatro notas e confira se a nota está certa."],
-  },
   "python-range": {
     title: "Range",
     intro: "A função range cria uma sequência de números para loops. É a forma padrão de repetir algo um número fixo de vezes, ou de percorrer números com um passo.",

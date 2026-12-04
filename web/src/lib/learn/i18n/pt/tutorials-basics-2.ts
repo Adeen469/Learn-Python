@@ -1032,29 +1032,4 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Use um loop para somar os números de 1 a 100 e imprimir o total.",
     ],
   },
-  "python-challenges-for-loops": {
-    title: "Desafio de código",
-    intro: "Um pequeno desafio para testar o que você aprendeu sobre loops for. Tente resolver sozinho antes de ler a solução.",
-    blocks: {
-      0: { text: "O desafio" },
-      1: { text: "Escreva um programa que imprime a tabuada do 7, de 7 vezes 1 até 7 vezes 10. Cada linha deve parecer com 7 x 3 = 21. Depois imprima a soma de todas as dez respostas. Use um único loop for sobre range(1, 11) para a tabuada e acumule o total dentro do mesmo loop." },
-      2: { text: "Dicas" },
-      3: { items: ["range(1, 11) dá os números de 1 a 10.", "A resposta de cada linha é 7 vezes a variável do loop.", "Use uma f-string para imprimir cada linha, como f\"7 x {i} = {7 * i}\".", "Comece um total em 0 antes do loop e some cada resposta a ele dentro do loop."] },
-      4: { text: "A solução" },
-      5: { text: "Aqui está uma solução correta, usando o número 7 como no desafio." },
-      7: { text: "O loop é executado dez vezes, uma para cada multiplicador de 1 a 10. O total é acumulado dentro do loop e impresso uma vez, depois que o loop termina, na mesma indentação que a linha do for." },
-      9: { text: "Quando um loop acumula um resultado, imprima o resultado depois do loop, e não dentro dele. Um print dentro do loop mostra o total acumulado após cada passo." },
-    },
-    summary: [
-      "Um loop for executa seu bloco uma vez para cada item de uma sequência.",
-      "range(1, 11) dá os números de 1 a 10.",
-      "Uma f-string imprime cada linha da tabuada em um formato claro.",
-      "Acumule um total dentro do loop e imprima-o uma vez, depois que o loop terminar.",
-    ],
-    practice: [
-      "Resolva o desafio com a tabuada do 9 em vez do 7.",
-      "Use um loop para imprimir os quadrados dos números de 1 a 10.",
-      "Use um loop para somar os números pares de 2 a 20 e imprimir o total.",
-    ],
-  },
 };

@@ -514,68 +514,281 @@ print(list(squares))`,
     ],
   },
   {
-    slug: "python-challenges-functions-basics",
-    title: "Code Challenge",
-    intro: "Time to use what you learned about functions. This challenge asks you to build a small marksheet program from three small functions, each doing one clear job.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      { type: "para", text: "Write a program for a student named Asha with marks [88, 92, 75]. First, write a function average that takes any number of marks with *args and returns their average. Then write a function grade that takes an average and returns A for 90 or more, B for 80 or more, C for 70 or more, and D below that. Finally, write a function report that takes a name and any number of marks, uses the other two functions, and prints the name, the average, and the grade." },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "average can use sum(marks) / len(marks), where marks is the *args tuple.",
-          "grade is a chain of if, elif, and else checks, starting from the highest mark.",
-          "report should call average and grade instead of repeating their logic.",
-          "The average of 88, 92, and 75 is 85.0, which should give grade B.",
-        ],
-      },
-      { type: "heading", text: "Solution" },
-      {
-        type: "code",
-        title: "Marksheet with three small functions",
-        code: `def average(*marks):
-    return sum(marks) / len(marks)
+    slug: "python-test-functions-basics",
+    title: "Take a Test",
+    intro:
+      "Test what you learned about functions, arguments, *args and **kwargs, scope, decorators, lambda, recursion, and generators. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question:
+            "What is a function, and what happens when you only define one without calling it?",
+          answer:
+            "A function is a named block of code that does one job, created with the def keyword followed by the function name and brackets. Defining a function does nothing on its own: the code inside runs only when you call the function. You can call it as many times as you like, which keeps programs short because you write the lines once and reuse them.",
+        },
+        {
+          question:
+            "What is the difference between positional, keyword, and default arguments?",
+          answer:
+            "Positional arguments are matched to parameters by their order, so swapping them changes the result without any error. Keyword arguments are passed by name, so they can be given in any order and make calls easier to read. A default argument gives a parameter a value in the definition, so the caller may skip it, and default parameters must come after the parameters without defaults.",
+        },
+        {
+          question: "What do *args and **kwargs collect, and in what order do they appear?",
+          answer:
+            "A parameter written with one star, like *numbers, collects all extra positional arguments into a tuple, so the function can take any number of values. A parameter with two stars, like **details, collects all extra keyword arguments into a dictionary, with the argument names as keys. In a definition the order is normal parameters first, then *args, then **kwargs.",
+        },
+        {
+          question:
+            "What is the difference between a local and a global variable, and when do you need the global keyword?",
+          answer:
+            "A global variable is created outside any function and can be read everywhere in the file, while a local variable is created inside a function and disappears when the function ends. Assigning a name inside a function creates a new local variable by default, even if a global with the same name exists. To update a global from inside a function you must say so with the global keyword, and nonlocal does the same job for a variable of an enclosing function.",
+        },
+        {
+          question:
+            "What is a decorator, and what does the @ line above a function actually do?",
+          answer:
+            "A decorator is a function that wraps another function to add behaviour to it, without changing the original code. The line @shout above greet is shorthand for greet = shout(greet): Python passes greet into shout, and shout returns a wrapper that usually calls the original function with something extra done before or after it. A wrapper written with *args and **kwargs works with any function, and @functools.wraps(func) keeps the original name and docstring.",
+        },
+        {
+          question:
+            "What is recursion, and why must every recursive function have a base case?",
+          answer:
+            "Recursion is when a function calls itself to solve a smaller piece of the same problem, like factorial(5) being 5 times factorial(4). The base case is the simple input with a direct answer, such as factorial(1) returning 1, and it is what stops the calls. Without a base case the function calls itself forever until Python stops it with a RecursionError at about 1000 nested calls.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What happens when you define a function but never call it?",
+          options: [
+            "Its code runs once at once",
+            "Nothing happens — its code runs only when you call it",
+            "Python gives a NameError",
+            "Its code runs every time the file is saved",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Calling a function twice",
+            code: `def greet():
+    print("Hello, welcome to Python!")
 
-def grade(score):
-    if score >= 90:
-        return "A"
-    elif score >= 80:
-        return "B"
-    elif score >= 70:
-        return "C"
-    else:
-        return "D"
+greet()
+greet()`,
+            output: "Hello, welcome to Python!\nHello, welcome to Python!",
+          },
+          options: [
+            "\"Hello, welcome to Python!\" once",
+            "\"Hello, welcome to Python!\" twice",
+            "Nothing — a function must return a value to print",
+            "NameError: name 'greet' is not defined",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A function with parameters",
+            code: `def add(a, b):
+    return a + b
 
-def report(name, *marks):
-    avg = average(*marks)
-    print(name, "average:", avg)
-    print(name, "grade:", grade(avg))
+result = add(3, 4)
+print(result)
+print(add(10, 20))`,
+            output: "7\n30",
+          },
+          options: ["7 then 30", "30 then 7", "34 then 1020", "Nothing — add does not print"],
+          correct: 0,
+        },
+        {
+          question: "What does calling a generator function do?",
+          options: [
+            "It runs the whole function at once and returns a list",
+            "It returns a generator object without running the body yet",
+            "It runs the function until the first return and stops",
+            "It raises StopIteration at once",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Swapped positional arguments",
+            code: `def introduce(name, age):
+    print("My name is", name)
+    print("I am", age, "years old")
 
-report("Asha", 88, 92, 75)`,
-        output: "Asha average: 85.0\nAsha grade: B",
-      },
-      { type: "para", text: "Notice how report never works out the average or the grade itself. It asks average and grade to do those jobs, so each function stays short and each one can be tested on its own. If the grading rules change later, you change one function only." },
-      {
-        type: "code",
-        title: "Trying the report with other students",
-        code: `report("Ravi", 92, 95, 88, 90)
-report("Meena", 65, 70, 75)`,
-        output: "Ravi average: 91.25\nRavi grade: A\nMeena average: 70.0\nMeena grade: C",
-      },
-      { type: "para", text: "The same three functions work for any student and any marks. Ravi averages 91.25, which is an A, and Meena averages 70.0, which is a C. Nothing in the functions changes, only the values passed in." },
-      { type: "tip", text: "When a challenge feels big, split it into functions first and write one function at a time. Test each function alone before you join them together." },
-    ],
+introduce(20, "Asha")`,
+            output: "My name is 20\nI am Asha years old",
+          },
+          options: [
+            "\"My name is Asha\" then \"I am 20 years old\"",
+            "\"My name is 20\" then \"I am Asha years old\"",
+            "TypeError: the arguments are in the wrong order",
+            "Nothing — Python refuses swapped arguments",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A default value",
+            code: `def greet(name="friend"):
+    print("Hello,", name)
+
+greet("Ravi")
+greet()`,
+            output: "Hello, Ravi\nHello, friend",
+          },
+          options: [
+            "\"Hello, Ravi\" then \"Hello, Ravi\"",
+            "\"Hello, Ravi\" then \"Hello, friend\"",
+            "\"Hello, friend\" then \"Hello, Ravi\"",
+            "TypeError: greet() is missing an argument",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Adding any number of values",
+            code: `def total(*numbers):
+    return sum(numbers)
+
+print(total(1, 2, 3))
+print(total(10, 20, 30, 40))
+print(total())`,
+            output: "6\n100\n0",
+          },
+          options: ["6, 100, 0", "6, 100, an error", "123, 10203040, 0", "6, 60, 0"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "All three kinds in one function",
+            code: `def order(item, *extras, **options):
+    print(item, extras, options)
+
+order("pizza", "cheese", "olives", size="large")`,
+            output: "pizza ('cheese', 'olives') {'size': 'large'}",
+          },
+          options: [
+            "pizza cheese olives large",
+            "pizza ('cheese', 'olives') {'size': 'large'}",
+            "pizza ['cheese', 'olives'] {'size': 'large'}",
+            "pizza ('cheese', 'olives') size=large",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Same name, two variables",
+            code: `x = 10
+
+def show():
+    x = 5
+    print("Inside:", x)
+
+show()
+print("Outside:", x)`,
+            output: "Inside: 5\nOutside: 10",
+          },
+          options: [
+            "\"Inside: 5\" then \"Outside: 5\"",
+            "\"Inside: 5\" then \"Outside: 10\"",
+            "\"Inside: 10\" then \"Outside: 10\"",
+            "\"Inside: 10\" then \"Outside: 5\"",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A decorator that counts calls",
+            code: `def count_calls(func):
+    def wrapper(*args, **kwargs):
+        wrapper.calls = wrapper.calls + 1
+        print("Call number:", wrapper.calls)
+        return func(*args, **kwargs)
+    wrapper.calls = 0
+    return wrapper
+
+@count_calls
+def add(a, b):
+    return a + b
+
+print(add(2, 3))
+print(add(10, 5))`,
+            output: "Call number: 1\n5\nCall number: 2\n15",
+          },
+          options: [
+            "\"Call number: 1\" then 5, then \"Call number: 1\" then 15",
+            "\"Call number: 1\" then 5, then \"Call number: 2\" then 15",
+            "5 then 15, with no call numbers printed",
+            "\"Call number: 0\" then 5, then \"Call number: 1\" then 15",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Doubling numbers and keeping evens",
+            code: `nums = [1, 2, 3, 4, 5]
+
+print(list(map(lambda x: x * 2, nums)))
+print(list(filter(lambda x: x % 2 == 0, nums)))`,
+            output: "[2, 4, 6, 8, 10]\n[2, 4]",
+          },
+          options: [
+            "[2, 4, 6, 8, 10] then [2, 4]",
+            "[1, 2, 3, 4, 5] then [2, 4]",
+            "[2, 4, 6, 8, 10] then [1, 3, 5]",
+            "[2, 4, 6, 8, 10] then [2, 4, 6, 8, 10]",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Factorial with recursion",
+            code: `def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+    return n * factorial(n - 1)
+
+print(factorial(5))
+print(factorial(0))`,
+            output: "120\n1",
+          },
+          options: ["120 then 1", "120 then 0", "25 then 0", "15 then 1"],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Change the report program so it also prints the highest and lowest mark, using max and min inside a new function.",
-      "Add a function pass_or_fail that returns Pass when the average is 40 or more and Fail otherwise, and print it in the report.",
-      "Call report for a second student with four marks and check the grade is right.",
+      "Retake the test after re-reading the Functions, Arguments, *args / **kwargs, and Scope lessons.",
+      "Write the marksheet program from the challenge: average with *args, grade, and report, then test it with two students.",
+      "Write a decorator that prints a function's name before calling it, and use it on a function that adds two numbers.",
     ],
     summary: [
-      "A challenge is easier when split into small functions with one job each.",
-      "*args lets a function take any number of marks.",
-      "One function should call another instead of repeating its logic.",
-      "Test each small function alone before joining them together.",
+      "A function is a named, reusable block of code created with def, and it runs only when called.",
+      "Positional arguments match by order, keyword arguments match by name, and defaults come last.",
+      "*args collects extra positional arguments into a tuple and **kwargs collects extra keyword arguments into a dictionary.",
+      "Local variables vanish when their function ends; the global keyword updates a global from inside a function.",
     ],
   },
   {
