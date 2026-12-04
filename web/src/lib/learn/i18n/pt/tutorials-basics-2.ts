@@ -792,31 +792,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Conte as letras da palavra \"banana\" usando um dicionário.",
     ],
   },
-  "python-challenges-dictionaries-basics": {
-    title: "Desafio de código",
-    intro: "Um pequeno desafio para testar o que você aprendeu sobre dicionários. Tente resolver sozinho antes de ler a solução.",
-    blocks: {
-      0: { text: "O desafio" },
-      1: { text: "Escreva um programa que guarda uma pequena agenda telefônica como um dicionário de nomes e números. Adicione dois contatos, altere um número, remova um contato com pop e depois imprima a agenda, o número de contatos e o número de um nome que não está na agenda, usando get com uma mensagem padrão. Por fim, percorra a agenda e imprima cada contato." },
-      2: { text: "Dicas" },
-      3: { items: ["Atribuir a uma nova chave adiciona um contato; atribuir a uma chave antiga altera o número dele.", "pop remove um contato e retorna o número dele.", "get com um segundo argumento retorna esse valor quando o nome está ausente.", "items percorre nomes e números juntos."] },
-      4: { text: "A solução" },
-      5: { text: "Aqui está uma solução correta, usando os contatos de exemplo mostrados na saída." },
-      7: { text: "O número de Asha foi alterado de 9876543210 para 9999999999, e Ravi foi removido. Só resta um contato, e procurar por Meera dá a mensagem padrão em vez de um erro." },
-      9: { text: "Um dicionário é a ferramenta certa sempre que você procura coisas por nome. Se você se pegar buscando em uma lista um nome correspondente, um dicionário fará isso mais rápido e com menos código." },
-    },
-    summary: [
-      "Um dicionário guarda nomes e valores como pares de chave e valor.",
-      "Atribuir a uma chave adiciona ou altera um par.",
-      "pop remove um par e retorna seu valor.",
-      "get com um padrão evita erros para chaves ausentes.",
-    ],
-    practice: [
-      "Resolva o desafio com três contatos de sua escolha.",
-      "Altere o número de um contato e imprima a agenda antes e depois.",
-      "Conte as palavras de uma frase de sua escolha usando um dicionário.",
-    ],
-  },
   "python-conditions": {
     title: "If em Python",
     intro: "Uma instrução if permite que um programa tome decisões. Com condições, seu código pode seguir um caminho quando algo é verdadeiro e um caminho diferente quando é falso.",
@@ -984,31 +959,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Escreva uma instrução if com pass no bloco dela e imprima uma linha depois dela.",
       "Escreva uma função com pass dentro dela, depois chame-a e verifique que nada acontece.",
       "Escreva um loop que usa pass para números pares e imprime números ímpares.",
-    ],
-  },
-  "python-challenges-if-basics": {
-    title: "Desafio de código",
-    intro: "Um pequeno desafio para testar o que você aprendeu sobre instruções if. Tente resolver sozinho antes de ler a solução.",
-    blocks: {
-      0: { text: "O desafio" },
-      1: { text: "Escreva um programa que calcula o preço do ingresso para um visitante. Crianças menores de 5 anos entram de graça. Crianças de 5 a 12 anos pagam 50 rúpias. Adultos de 13 a 59 anos pagam 100 rúpias. Idosos com 60 anos ou mais pagam 60 rúpias. Imprima o preço para uma determinada idade e adicione uma mensagem dizendo se o visitante é uma criança, um adulto ou um idoso." },
-      2: { text: "Dicas" },
-      3: { items: ["Use uma cadeia if-elif-else, verificando as idades da mais jovem para a mais velha.", "Cada ramificação deve definir o preço e a categoria e depois imprimi-los.", "Teste com idades dos dois lados de cada limite: 4, 5, 12, 13, 59 e 60."] },
-      4: { text: "A solução" },
-      5: { text: "Aqui está uma solução correta, usando a idade de exemplo mostrada na saída." },
-      7: { text: "Uma idade de 10 cai na segunda ramificação, então o preço é 50 rúpias. A cadeia verifica as condições em ordem e executa somente a primeira que for verdadeira." },
-      9: { text: "Quando uma regra tem limites, teste os valores dos dois lados de cada limite. Uma única comparação errada, como < em vez de <=, aparece na hora." },
-    },
-    summary: [
-      "Uma cadeia if-elif-else escolhe um resultado entre muitos.",
-      "Verifique as condições em ordem e execute somente a primeira que for True.",
-      "Cada ramificação pode definir vários valores antes de imprimir.",
-      "Teste os valores limites dos dois lados de cada limite.",
-    ],
-    practice: [
-      "Resolva o desafio com uma idade de 45 e verifique o preço.",
-      "Adicione uma ramificação para estudantes de 13 a 25 anos que pagam 70 rúpias.",
-      "Escreva um programa que imprime a nota para marcas de 88 usando uma cadeia elif.",
     ],
   },
   "python-match": {

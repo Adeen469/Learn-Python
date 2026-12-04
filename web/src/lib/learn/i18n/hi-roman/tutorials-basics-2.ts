@@ -792,31 +792,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Dictionary use karke 'banana' word ke letters gino.",
     ],
   },
-  "python-challenges-dictionaries-basics": {
-    title: "Code Challenge",
-    intro: "Dictionaries ke baare mein tumne jo seekha hai, use test karne ka ek chhota challenge hai. Solution padhne se pehle khud try karo.",
-    blocks: {
-      0: { text: "Challenge" },
-      1: { text: "Ek program likho jo chhoti phone book ko names aur numbers ke dictionary ki tarah store kare. Do contacts add karo, ek number change karo, pop se ek contact remove karo, aur phir phone book, contacts ki ginti, aur ek aise naam ka number print karo jo book mein nahi hai, default message ke saath get use karke. Aakhir mein phone book par loop karo aur har contact print karo." },
-      2: { text: "Hints" },
-      3: { items: ["Nayi key ko assign karne se contact add hota hai; purani key ko assign karne se uska number change hota hai.", "pop contact remove karta hai aur uska number return karta hai.", "Doosre argument ke saath get woh value return karta hai jab naam missing ho.", "items names aur numbers par saath mein loop karta hai."] },
-      4: { text: "Solution" },
-      5: { text: "Ye ek sahi solution hai, jo output mein dikhaye gaye sample contacts use karta hai." },
-      7: { text: "Asha ka number 9876543210 se badal kar 9999999999 ho gaya, aur Ravi remove ho gaya. Sirf ek contact bacha hai, aur Meera ko dhoondhne par error ki jagah default message milta hai." },
-      9: { text: "Dictionary sahi tool hai jab bhi tum cheezein naam se dhoondhte ho. Agar tum matching naam dhoondhne ke liye list search kar rahe ho, to dictionary use zyada fast aur kam code mein karega." },
-    },
-    summary: [
-      "Dictionary names aur values ko key aur value pairs ki tarah store karta hai.",
-      "Key ko assign karne se pair add ya change hota hai.",
-      "pop pair remove karta hai aur uski value return karta hai.",
-      "Default ke saath get missing keys ke liye errors se bachata hai.",
-    ],
-    practice: [
-      "Challenge apne teen contacts ke saath solve karo.",
-      "Ek contact ka number change karo aur phone book ko pehle aur baad mein print karo.",
-      "Apne sentence ke words dictionary se gino.",
-    ],
-  },
   "python-conditions": {
     title: "Python If",
     intro: "if statement program ko decisions lene deta hai. Conditions ke saath, tumhara code ek raasta le sakta hai jab kuch true ho aur doosra raasta jab woh false ho.",
@@ -984,31 +959,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "if statement likho jiske block mein pass ho aur uske baad ek line print karo.",
       "Function likho jiske andar pass ho, phir use call karo aur check karo ki kuch nahi hota.",
       "Loop likho jo even numbers ke liye pass use kare aur odd numbers print kare.",
-    ],
-  },
-  "python-challenges-if-basics": {
-    title: "Code Challenge",
-    intro: "if statements ke baare mein tumne jo seekha hai, use test karne ka ek chhota challenge hai. Solution padhne se pehle khud try karo.",
-    blocks: {
-      0: { text: "Challenge" },
-      1: { text: "Ek program likho jo visitor ke liye ticket price nikale. 5 se chhote bachche free mein enter karte hain. 5 se 12 saal ke bachche 50 rupees dete hain. 13 se 59 saal ke adults 100 rupees dete hain. 60 ya zyada umar ke seniors 60 rupees dete hain. Di gayi age ke liye price print karo, aur message bhi add karo jo bataye ki visitor bachcha hai, adult hai, ya senior hai." },
-      2: { text: "Hints" },
-      3: { items: ["if-elif-else chain use karo, ages ko sabse chhote se sabse bade tak check karte hue.", "Har branch ko price aur category set karni chahiye, phir unhe print karna chahiye.", "Har boundary ke dono sides wali ages se test karo: 4, 5, 12, 13, 59, aur 60."] },
-      4: { text: "Solution" },
-      5: { text: "Ye ek sahi solution hai, jo output mein dikhayi gayi sample age use karta hai." },
-      7: { text: "10 saal ki age doosri branch mein aati hai, isliye price 50 rupees hai. Chain conditions ko order mein check karta hai aur sirf pehli True wali chalata hai." },
-      9: { text: "Jab kisi rule mein boundaries hon, to har boundary ke dono sides wali values test karo. Ek galat comparison, jaise < ki jagah <=, turant dikh jata hai." },
-    },
-    summary: [
-      "if-elif-else chain kai outcomes mein se ek pick karta hai.",
-      "Conditions ko order mein check karo aur sirf pehli True wali chalao.",
-      "Har branch print karne se pehle kai values set kar sakti hai.",
-      "Har limit ke dono sides wali boundary values test karo.",
-    ],
-    practice: [
-      "Challenge 45 saal ki age ke saath solve karo aur price check karo.",
-      "13 se 25 saal ke students ke liye branch add karo jo 70 rupees dete hain.",
-      "Ek program likho jo 88 marks ke liye grade print kare, elif chain use karke.",
     ],
   },
   "python-match": {

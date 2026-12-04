@@ -7890,75 +7890,276 @@ print(counts)`,
     ],
   },
   {
-    slug: "python-challenges-dictionaries-basics",
-    title: "Code Challenge",
+    slug: "python-test-dictionaries-basics",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about dictionaries. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that stores a small phone book as a dictionary of names and numbers. Add two contacts, change one number, remove one contact with pop, and then print the phone book, the number of contacts, and the number for a name that is not in the book, using get with a default message. Finally, loop over the phone book and print each contact.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Assigning to a new key adds a contact; assigning to an old key changes its number.",
-          "pop removes a contact and returns its number.",
-          "get with a second argument returns that value when the name is missing.",
-          "items loops through names and numbers together.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample contacts shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `phonebook = {}
-phonebook["Asha"] = 9876543210
-phonebook["Ravi"] = 9123456780
-phonebook["Asha"] = 9999999999
-removed = phonebook.pop("Ravi")
-print("Removed:", removed)
-print(phonebook)
-print("Contacts:", len(phonebook))
-print("Meera:", phonebook.get("Meera", "Not found"))
-for name, number in phonebook.items():
-    print(name, number)`,
-        output: "Removed: 9123456780\n{'Asha': 9999999999}\nContacts: 1\nMeera: Not found\nAsha 9999999999",
-      },
-      {
-        type: "para",
-        text: "Asha's number was changed from 9876543210 to 9999999999, and Ravi was removed. Only one contact is left, and looking up Meera gives the default message instead of an error.",
-      },
-      {
-        type: "code",
-        title: "Check: adding the contact back",
-        code: `phonebook = {"Asha": 9999999999}
-phonebook["Meera"] = 8888888888
-print(phonebook)
-print("Contacts:", len(phonebook))`,
-        output: "{'Asha': 9999999999, 'Meera': 8888888888}\nContacts: 2",
-      },
-      {
-        type: "tip",
-        text: "A dictionary is the right tool whenever you look things up by name. If you find yourself searching a list for a matching name, a dictionary will do it faster and with less code.",
-      },
-    ],
+      "Test what you learned about dictionaries. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question:
+            "What is a dictionary, and how is it different from a list?",
+          answer:
+            "A dictionary stores data as key and value pairs, so you find a value by its name instead of its position. You create one with curly brackets, with each pair written as key, colon, value, and pairs separated by commas. Unlike a list, a dictionary does not use positions, and a dictionary keeps its pairs in the order you added them.",
+        },
+        {
+          question:
+            "What is the difference between reading a value with square brackets and reading it with get?",
+          answer:
+            "Reading with square brackets, like student[\"city\"], gives a KeyError and stops your program when the key is missing. The get method is safer, because it returns None when the key is missing instead of giving an error. You can also give get a second value, which it returns as a default when the key is not there, which is useful when a piece of data is optional.",
+        },
+        {
+          question:
+            "How does assigning to a key both add and change pairs, and what is the danger of a misspelled key?",
+          answer:
+            "Assigning to a key that already exists changes its value, and assigning to a key that does not exist adds a new pair at the end, so the same line does both jobs. The danger is a misspelled key: if you meant to change an existing value but typed the key wrong, Python silently adds a new pair and leaves the old one unchanged. Keys must be unique, and adding the same key twice replaces the old value.",
+        },
+        {
+          question: "What is the difference between pop and popitem?",
+          answer:
+            "Pop removes a pair by its key and returns the value that was removed, so you can use that value before it is gone, and it takes a default value to avoid a KeyError when the key is missing. Popitem removes the last pair that was added and returns it as a pair of key and value. Pop is for a pair you choose by name, while popitem is for the most recent pair.",
+        },
+        {
+          question:
+            "Why does assigning a dictionary to a new name not copy it, and how do you make a real copy?",
+          answer:
+            "When you write b = a for a dictionary, both names point to the same dictionary, so changing it through b also changes what a sees. The copy method makes a separate dictionary with the same pairs, and the dict function, dict(a), does the same thing. The copy is shallow, so if a value is itself a dictionary or a list, changing it through the copy also changes the original, and nested data needs copy.deepcopy.",
+        },
+        {
+          question:
+            "How do you read a value from a nested dictionary, and what happens when a key is missing at some level?",
+          answer:
+            "A nested dictionary is a dictionary whose values are themselves dictionaries, and you read a nested value by chaining the keys, one pair of square brackets for each level, like students[\"Ravi\"][\"course\"]. Reading a missing key at any level gives a KeyError, so use get at each level, like students.get(\"Asha\", {}).get(\"age\"), when you are not sure the keys exist.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Reading values by key",
+            code: `student = {"name": "Asha", "age": 20, "course": "Python"}
+print(student["name"])
+print(student["age"])
+print(len(student))`,
+            output: "Asha\n20\n3",
+          },
+          options: [
+            "\"Asha\", \"20\", \"3\"",
+            "\"Asha\", \"Python\", \"3\"",
+            "\"name\", \"age\", \"3\"",
+            "\"Asha\", \"20\", \"2\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Use get instead of square brackets",
+            code: `user = {"name": "Rahul", "age": 25}
+print(user.get("name"))
+print(user.get("city"))
+print(user.get("city", "Unknown"))`,
+            output: "Rahul\nNone\nUnknown",
+          },
+          options: [
+            "\"Rahul\", \"None\", \"Unknown\"",
+            "\"Rahul\", \"Unknown\", \"Unknown\"",
+            "\"Rahul\", then a KeyError",
+            "\"Rahul\", \"\", \"Unknown\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Keys and values",
+            code: `marks = {"Maths": 90, "English": 85, "Science": 92}
+print(list(marks.keys()))
+print(list(marks.values()))`,
+            output: "['Maths', 'English', 'Science']\n[90, 85, 92]",
+          },
+          options: [
+            "\"['Maths', 'English', 'Science']\" then \"[90, 85, 92]\"",
+            "\"[90, 85, 92]\" then \"['Maths', 'English', 'Science']\"",
+            "\"['Maths', 'English', 'Science']\" then \"['Maths', 'English', 'Science']\"",
+            "\"dict_keys\" then \"dict_values\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Updating many pairs at once",
+            code: `scores = {"Maths": 80, "English": 90}
+scores.update({"English": 95, "Science": 75})
+print(scores)`,
+            output: "{'Maths': 80, 'English': 95, 'Science': 75}",
+          },
+          options: [
+            "{'Maths': 80, 'English': 95, 'Science': 75}",
+            "{'Maths': 80, 'English': 90, 'Science': 75}",
+            "{'Maths': 80, 'English': 95}",
+            "{'English': 95, 'Science': 75}",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "setdefault adds only a missing key",
+            code: `scores = {"Maths": 80}
+scores.setdefault("Science", 75)
+scores.setdefault("Maths", 100)
+print(scores)`,
+            output: "{'Maths': 80, 'Science': 75}",
+          },
+          options: [
+            "{'Maths': 80, 'Science': 75}",
+            "{'Maths': 100, 'Science': 75}",
+            "{'Maths': 80}",
+            "{'Maths': 100, 'Science': 75, 'English': 90}",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Removing with pop",
+            code: `book = {"title": "Python Basics", "pages": 200, "author": "Asha"}
+print(book.pop("pages"))
+print(book)`,
+            output: "200\n{'title': 'Python Basics', 'author': 'Asha'}",
+          },
+          options: [
+            "\"200\" then \"{'title': 'Python Basics', 'author': 'Asha'}\"",
+            "\"200\" then \"{'title': 'Python Basics', 'pages': 200, 'author': 'Asha'}\"",
+            "\"('pages', 200)\" then \"{'title': 'Python Basics', 'author': 'Asha'}\"",
+            "\"None\" then \"{'title': 'Python Basics', 'author': 'Asha'}\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Removing the last pair",
+            code: `book = {"title": "Python Basics", "pages": 200, "author": "Asha"}
+print(book.popitem())
+print(book)`,
+            output: "('author', 'Asha')\n{'title': 'Python Basics', 'pages': 200}",
+          },
+          options: [
+            "\"('author', 'Asha')\" then \"{'title': 'Python Basics', 'pages': 200}\"",
+            "\"('title', 'Python Basics')\" then \"{'pages': 200, 'author': 'Asha'}\"",
+            "\"Asha\" then \"{'title': 'Python Basics', 'pages': 200}\"",
+            "\"('author', 'Asha')\" then \"{'title': 'Python Basics', 'pages': 200, 'author': 'Asha'}\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Looping over values",
+            code: `marks = {"Maths": 90, "English": 85, "Science": 92}
+total = 0
+for score in marks.values():
+    total = total + score
+print("Total:", total)`,
+            output: "Total: 267",
+          },
+          options: ["Total: 267", "Total: 90", "Total: 92", "Total: 175"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Two names, one dictionary",
+            code: `a = {"name": "Asha", "age": 20}
+b = a
+b["age"] = 21
+print(a)`,
+            output: "{'name': 'Asha', 'age': 21}",
+          },
+          options: [
+            "{'name': 'Asha', 'age': 21}",
+            "{'name': 'Asha', 'age': 20}",
+            "{'name': 'Asha', 'age': 20, 'age': 21}",
+            "{}",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A dictionary of students",
+            code: `students = {
+    "Asha": {"age": 20, "course": "Python"},
+    "Ravi": {"age": 22, "course": "Java"},
+}
+print(students["Asha"])
+print(students["Ravi"]["course"])`,
+            output: "{'age': 20, 'course': 'Python'}\nJava",
+          },
+          options: [
+            "\"{'age': 20, 'course': 'Python'}\" then \"Java\"",
+            "\"{'age': 20, 'course': 'Python'}\" then \"Python\"",
+            "\"Asha\" then \"Java\"",
+            "\"{'age': 22, 'course': 'Java'}\" then \"Java\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Counting words with a dictionary",
+            code: `sentence = "the cat sat on the mat"
+counts = {}
+for word in sentence.split():
+    counts[word] = counts.get(word, 0) + 1
+print(counts)`,
+            output: "{'the': 2, 'cat': 1, 'sat': 1, 'on': 1, 'mat': 1}",
+          },
+          options: [
+            "{'the': 2, 'cat': 1, 'sat': 1, 'on': 1, 'mat': 1}",
+            "{'the': 1, 'cat': 1, 'sat': 1, 'on': 1, 'mat': 1}",
+            "{'the': 6, 'cat': 1, 'sat': 1, 'on': 1, 'mat': 1}",
+            "['the', 'cat', 'sat', 'on', 'mat']",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What happens when you add the same key twice to a dictionary?",
+          options: [
+            "It gives an error",
+            "Both pairs are kept",
+            "The second value replaces the first one",
+            "The first value replaces the second one",
+          ],
+          correct: 2,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with three contacts of your own.",
-      "Change one contact's number and print the phone book before and after.",
-      "Count the words in a sentence of your own using a dictionary.",
+      "Retake the test after re-reading the Dictionaries, Access, and Nested lessons.",
+      "Build a phone book dictionary, change one number, and look up a missing name with get and a default.",
+      "Count the words in a sentence of your own using a dictionary and get.",
     ],
     summary: [
-      "A dictionary stores names and values as key and value pairs.",
-      "Assigning to a key adds or changes a pair.",
-      "pop removes a pair and returns its value.",
-      "get with a default avoids errors for missing keys.",
+      "A dictionary stores key and value pairs; read a value by its key.",
+      "Square brackets raise a KeyError for a missing key, while get returns None or a default.",
+      "Assigning to a key adds or changes a pair; update changes many pairs at once.",
+      "pop removes by key and returns the value, and a shallow copy shares nested values.",
     ],
   },
   {
@@ -8465,87 +8666,268 @@ farewell()`,
     ],
   },
   {
-    slug: "python-challenges-if-basics",
-    title: "Code Challenge",
+    slug: "python-test-if-basics",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about if statements. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that works out the ticket price for a visitor. Children under 5 enter free. Children from 5 to 12 pay 50 rupees. Adults from 13 to 59 pay 100 rupees. Seniors aged 60 or more pay 60 rupees. Print the price for a given age, and add a message saying whether the visitor is a child, an adult, or a senior.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "Use an if-elif-else chain, checking the ages from youngest to oldest.",
-          "Each branch should set the price and the category, then print them.",
-          "Test with ages on both sides of every boundary: 4, 5, 12, 13, 59, and 60.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample age shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `age = 10
-if age < 5:
-    price = 0
-    category = "child"
-elif age <= 12:
-    price = 50
-    category = "child"
-elif age < 60:
-    price = 100
-    category = "adult"
+      "Test what you learned about if statements. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question:
+            "What is a condition, and what happens when it is True or False?",
+          answer:
+            "A condition is an expression that is either True or False, built with comparison operators like ==, !=, >, <, >=, and <=. When the condition is True, Python runs the indented lines under the if, and when it is False, Python skips them. The lines under an if must be indented by the same amount, usually four spaces, or they fail or belong to the wrong block.",
+        },
+        {
+          question:
+            "What is the difference between = and ==, and why does mixing them up cause trouble?",
+          answer:
+            "A single equals sign is only for giving a value to a variable, while two equals signs test whether two values are equal. Writing if x = 5: is a syntax error, because a condition needs a comparison, not an assignment. Mixing them up is one of the most common beginner mistakes, so check your equals signs whenever a condition behaves strangely.",
+        },
+        {
+          question:
+            "How does an elif chain work, and why does the order of the conditions matter?",
+          answer:
+            "Elif is short for else if, and it sits between an if and an optional else to add another condition to test. Python checks the conditions from top to bottom and runs the first block whose condition is True, and once one block runs, the rest are skipped. The order matters: in a grade program the conditions must be checked from highest to lowest, or every mark above 40 would stop at the first test and always get Grade C.",
+        },
+        {
+          question:
+            "What is the difference between and, or, and not?",
+          answer:
+            "The and operator gives True only when both sides are True, while the or operator gives True when at least one side is True. The not operator flips a boolean, so not True is False. Together, they let you build conditions with more than one part, and and has higher precedence than or, so use brackets when the grouping is not obvious.",
+        },
+        {
+          question:
+            "What is a nested if, and when should you use and instead?",
+          answer:
+            "A nested if is an if statement placed inside the block of another if statement, and the inner if is only tested when the outer condition is True. This is useful when a decision has two layers, like checking whether a user is old enough and then checking whether they have a ticket. Use a nested if when the inner check needs its own message, and use and when both checks lead to the same outcome.",
+        },
+        {
+          question:
+            "What is pass for, and how is it different from continue?",
+          answer:
+            "Pass does nothing, but it counts as a statement, so it fills a block that must exist but has no code yet. Python needs at least one statement inside every block, so an if, a loop, or a function with an empty block is a syntax error, and pass makes it valid. Pass is not the same as continue: continue skips the rest of the current round of a loop, while pass does nothing and the loop carries on normally.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A simple if else choice",
+            code: `age = 18
+if age >= 18:
+    print("You can vote")
 else:
-    price = 60
-    category = "senior"
-print(f"Age {age}: {category}, Rs. {price}")`,
-        output: "Age 10: child, Rs. 50",
-      },
-      {
-        type: "para",
-        text: "An age of 10 falls into the second branch, so the price is 50 rupees. The chain checks the conditions in order and runs only the first one that is true.",
-      },
-      {
-        type: "code",
-        title: "Check: a senior and a baby",
-        code: `for age in [3, 65]:
-    if age < 5:
-        price = 0
-        category = "child"
-    elif age <= 12:
-        price = 50
-        category = "child"
-    elif age < 60:
-        price = 100
-        category = "adult"
+    print("You cannot vote")`,
+            output: "You can vote",
+          },
+          options: [
+            "\"You can vote\"",
+            "\"You cannot vote\"",
+            "\"You can vote\" then \"You cannot vote\"",
+            "Nothing",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What happens if you write if x = 5: in a program?",
+          options: [
+            "It is a syntax error, because = assigns a value instead of comparing",
+            "It checks whether x equals 5",
+            "It assigns 5 to x and then checks the condition",
+            "It always runs the block, because 5 is truthy",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "The wrong order gives the wrong answer",
+            code: `marks = 95
+if marks >= 40:
+    print("Grade C")
+elif marks >= 60:
+    print("Grade B")
+elif marks >= 90:
+    print("Grade A")`,
+            output: "Grade C",
+          },
+          options: ["Grade C", "Grade B", "Grade A", "Nothing"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Else as the final fallback",
+            code: `marks = 25
+if marks >= 90:
+    print("Grade A")
+elif marks >= 60:
+    print("Grade B")
+elif marks >= 40:
+    print("Grade C")
+else:
+    print("Grade D")`,
+            output: "Grade D",
+          },
+          options: ["Grade D", "Grade C", "Grade B", "Nothing"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A one-line if",
+            code: `age = 20
+if age >= 18: print("You can vote")
+temperature = 28
+if temperature > 30: print("It is hot")
+print("Done")`,
+            output: "You can vote\nDone",
+          },
+          options: [
+            "\"You can vote\" then \"Done\"",
+            "\"You can vote\" then \"It is hot\" then \"Done\"",
+            "\"It is hot\" then \"Done\"",
+            "\"Done\"",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A ternary if-else",
+            code: `age = 20
+status = "adult" if age >= 18 else "minor"
+print(status)`,
+            output: "adult",
+          },
+          options: ["adult", "minor", "True", "It is an error"],
+          correct: 0,
+        },
+        {
+          question:
+            "In an if-elif chain, how many blocks run when two of the conditions are True?",
+          options: [
+            "Only the first True block runs",
+            "Only the last True block runs",
+            "Both True blocks run",
+            "None of the blocks run",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Combining two conditions",
+            code: `age = 20
+is_citizen = True
+if age >= 18 and is_citizen:
+    print("You can vote")
+else:
+    print("You cannot vote")`,
+            output: "You can vote",
+          },
+          options: [
+            "\"You can vote\"",
+            "\"You cannot vote\"",
+            "\"True\"",
+            "It is an error",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Either condition is enough",
+            code: `is_student = False
+is_senior = True
+if is_student or is_senior:
+    print("Discount applies")
+else:
+    print("No discount")`,
+            output: "Discount applies",
+          },
+          options: [
+            "\"Discount applies\"",
+            "\"No discount\"",
+            "\"True\"",
+            "Nothing",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Flipping a condition with not",
+            code: `is_logged_in = False
+if not is_logged_in:
+    print("Please log in")`,
+            output: "Please log in",
+          },
+          options: ["Please log in", "Nothing", "False", "It is an error"],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Two layers of checks",
+            code: `age = 20
+has_ticket = True
+if age >= 18:
+    if has_ticket:
+        print("Welcome to the show")
     else:
-        price = 60
-        category = "senior"
-    print(f"Age {age}: {category}, Rs. {price}")`,
-        output: "Age 3: child, Rs. 0\nAge 65: senior, Rs. 60",
-      },
-      {
-        type: "tip",
-        text: "When a rule has boundaries, test the values on both sides of every boundary. A single wrong comparison, like < instead of <=, shows up at once.",
-      },
-    ],
+        print("You need a ticket")
+else:
+    print("You are too young")`,
+            output: "Welcome to the show",
+          },
+          options: [
+            "Welcome to the show",
+            "You need a ticket",
+            "You are too young",
+            "Welcome to the show, then You need a ticket",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Pass as a placeholder",
+            code: `age = 20
+if age >= 18:
+    pass
+else:
+    print("Too young")
+print("Done")`,
+            output: "Done",
+          },
+          options: ["Done", "Too young", "Done, then Too young", "Nothing"],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with an age of 45 and check the price.",
-      "Add a branch for students aged 13 to 25 who pay 70 rupees.",
-      "Write a program that prints the grade for marks of 88 using an elif chain.",
+      "Retake the test after re-reading the If, Elif, and Logical Operators lessons.",
+      "Write a grade program with an elif chain, then swap the order of two conditions and see what goes wrong.",
+      "Rewrite a nested if using and, and compare the two versions.",
     ],
     summary: [
-      "An if-elif-else chain picks one outcome out of many.",
-      "Check conditions in order and run only the first True one.",
-      "Each branch can set several values before printing.",
-      "Test boundary values on both sides of every limit.",
+      "if runs a block only when its condition is True, and else runs when it is False.",
+      "Use == to compare values, not a single equals sign.",
+      "elif adds extra choices, checked from top to bottom, and only the first True block runs.",
+      "and needs both sides True, or needs at least one side True, and not flips a condition.",
     ],
   },
   {

@@ -802,36 +802,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Comptez les lettres du mot \"banana\" à l’aide d’un dictionnaire.",
     ],
   },
-  "python-challenges-dictionaries-basics": {
-    title: "Défi de code",
-    intro: "Un petit défi pour tester ce que vous avez appris sur les dictionnaires. Essayez-le vous-même avant de lire la solution.",
-    blocks: {
-      0: { text: "Le défi" },
-      1: { text: "Écrivez un programme qui stocke un petit annuaire téléphonique sous forme de dictionnaire de noms et de numéros. Ajoutez deux contacts, modifiez un numéro, supprimez un contact avec pop, puis affichez l’annuaire, le nombre de contacts, et le numéro d’un nom qui n’est pas dans l’annuaire, en utilisant get avec un message par défaut. Enfin, bouclez sur l’annuaire et affichez chaque contact." },
-      2: { text: "Indices" },
-      3: { items: [
-        "Affecter une valeur à une nouvelle clé ajoute un contact ; affecter une valeur à une ancienne clé modifie son numéro.",
-        "pop supprime un contact et renvoie son numéro.",
-        "get avec un second argument renvoie cette valeur quand le nom est absent.",
-        "items boucle sur les noms et les numéros ensemble.",
-      ] },
-      4: { text: "La solution" },
-      5: { text: "Voici une solution correcte, utilisant les exemples de contacts montrés dans la sortie." },
-      7: { text: "Le numéro d’Asha est passé de 9876543210 à 9999999999, et Ravi a été supprimé. Il ne reste qu’un seul contact, et chercher Meera donne le message par défaut au lieu d’une erreur." },
-      9: { text: "Un dictionnaire est l’outil qu’il faut chaque fois que vous cherchez des choses par leur nom. Si vous vous retrouvez à chercher dans une liste un nom qui correspond, un dictionnaire le fera plus vite et avec moins de code." },
-    },
-    summary: [
-      "Un dictionnaire stocke des noms et des valeurs sous forme de paires clé et valeur.",
-      "Affecter une valeur à une clé ajoute ou modifie une paire.",
-      "pop supprime une paire et renvoie sa valeur.",
-      "get avec une valeur par défaut évite les erreurs pour les clés absentes.",
-    ],
-    practice: [
-      "Résolvez le défi avec trois contacts de votre choix.",
-      "Modifiez le numéro d’un contact et affichez l’annuaire avant et après.",
-      "Comptez les mots d’une phrase de votre choix à l’aide d’un dictionnaire.",
-    ],
-  },
   "python-conditions": {
     title: "Le if en Python",
     intro: "Une instruction if permet à un programme de prendre des décisions. Avec des conditions, votre code peut suivre un chemin quand quelque chose est vrai et un chemin différent quand c’est faux.",
@@ -1004,35 +974,6 @@ export const TRANSLATIONS: TutorialTranslations = {
       "Écrivez une instruction if avec pass dans son bloc et affichez une ligne après elle.",
       "Écrivez une fonction avec pass à l’intérieur, puis appelez-la et vérifiez que rien ne se passe.",
       "Écrivez une boucle qui utilise pass pour les nombres pairs et affiche les nombres impairs.",
-    ],
-  },
-  "python-challenges-if-basics": {
-    title: "Défi de code",
-    intro: "Un petit défi pour tester ce que vous avez appris sur les instructions if. Essayez-le vous-même avant de lire la solution.",
-    blocks: {
-      0: { text: "Le défi" },
-      1: { text: "Écrivez un programme qui calcule le prix du billet pour un visiteur. Les enfants de moins de 5 ans entrent gratuitement. Les enfants de 5 à 12 ans paient 50 roupies. Les adultes de 13 à 59 ans paient 100 roupies. Les seniors de 60 ans ou plus paient 60 roupies. Affichez le prix pour un âge donné, et ajoutez un message indiquant si le visiteur est un enfant, un adulte ou un senior." },
-      2: { text: "Indices" },
-      3: { items: [
-        "Utilisez une chaîne if-elif-else, en vérifiant les âges du plus jeune au plus âgé.",
-        "Chaque branche doit définir le prix et la catégorie, puis les afficher.",
-        "Testez avec des âges des deux côtés de chaque limite : 4, 5, 12, 13, 59 et 60.",
-      ] },
-      4: { text: "La solution" },
-      5: { text: "Voici une solution correcte, utilisant l’exemple d’âge montré dans la sortie." },
-      7: { text: "Un âge de 10 ans tombe dans la deuxième branche, donc le prix est de 50 roupies. La chaîne vérifie les conditions dans l’ordre et n’exécute que la première qui est vraie." },
-      9: { text: "Quand une règle a des limites, testez les valeurs des deux côtés de chaque limite. Une seule comparaison fausse, comme < au lieu de <=, apparaît aussitôt." },
-    },
-    summary: [
-      "Une chaîne if-elif-else choisit un résultat parmi plusieurs.",
-      "Vérifiez les conditions dans l’ordre et n’exécutez que la première qui est True.",
-      "Chaque branche peut définir plusieurs valeurs avant d’afficher.",
-      "Testez les valeurs limites des deux côtés de chaque limite.",
-    ],
-    practice: [
-      "Résolvez le défi avec un âge de 45 ans et vérifiez le prix.",
-      "Ajoutez une branche pour les étudiants de 13 à 25 ans qui paient 70 roupies.",
-      "Écrivez un programme qui affiche la note pour des points de 88 en utilisant une chaîne elif.",
     ],
   },
   "python-match": {
