@@ -2096,71 +2096,182 @@ print(round(0.1 + 0.2, 2))`,
     ],
   },
   {
-    slug: "python-challenges-numbers",
-    title: "Code Challenge",
+    slug: "python-test-numbers",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about numbers. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that takes a total bill of 1000 rupees and splits it equally between 3 friends. Print how much each friend pays as a whole number of rupees using whole-number division, how many rupees are left over, and the exact share rounded to two decimal places. Then print the square of 12.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "// gives whole-number division and % gives the remainder.",
-          "/ gives the exact division as a float.",
-          "round(value, 2) limits a number to two decimal places.",
-          "** is the power operator, so 12 ** 2 is 12 squared.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample values shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `bill = 1000
+      "Test what you learned about numbers. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is the difference between an int and a float, and how do you tell them apart?",
+          answer:
+            "An int is a whole number, like 17 or -4, with no limit on its size. A float is a number with a decimal point, like 5.6 or 3.14. Any number with a decimal point in it is a float, even if the decimal part is zero, so 7.0 is a float and 7 is an int.",
+        },
+        {
+          question: "What does each arithmetic operator do: +, -, *, /, //, %, and **?",
+          answer:
+            "Plus adds, minus subtracts, and star multiplies. Slash divides and always gives a float, double slash gives whole-number division, percent gives the remainder, and double star raises a number to a power. For example, 10 // 3 is 3, 10 % 3 is 1, and 2 ** 3 is 8.",
+        },
+        {
+          question: "Why does 0.1 + 0.2 give 0.30000000000000004 instead of 0.3?",
+          answer:
+            "Computers store decimal numbers in binary, so some decimals cannot be stored exactly. Adding 0.1 and 0.2 therefore gives a tiny error, 0.30000000000000004. For money, round the result to two decimal places, or work in the smallest unit, like paise instead of rupees.",
+        },
+        {
+          question: "How do you split a bill of 1000 rupees equally between 3 friends, and what is left over?",
+          answer:
+            "Whole-number division gives each friend 333 rupees, because 1000 // 3 is 333, and the remainder 1000 % 3 is 1 rupee left over. The exact share is 1000 / 3, which is 333.33 rupees when rounded to two decimal places.",
+        },
+        {
+          question: "What are complex numbers, and when would you use them?",
+          answer:
+            "Complex numbers, like 3 + 4j, are the third kind of number in Python. They are used in maths and engineering, but you will rarely need them in everyday programs.",
+        },
+        {
+          question: "What is the difference between / and //, and which one gives a float?",
+          answer:
+            "A single slash divides and always gives a float, so 10 / 3 is 3.3333333333333335 and 8 / 2 is 4.0. A double slash gives whole-number division, so 10 // 3 is 3. The percent sign gives the remainder left after that division.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What is the type of 7.0?",
+          options: ["int", "float", "str", "bool"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Ints and floats",
+            code: `print(type(17))
+print(type(5.6))
+print(type(7.0))
+print(2 + 3)
+print(2.5 + 1.5)`,
+            output: "<class 'int'>\n<class 'float'>\n<class 'float'>\n5\n4.0",
+          },
+          options: [
+            "<class 'int'>\n<class 'float'>\n<class 'int'>\n5\n4",
+            "<class 'int'>\n<class 'float'>\n<class 'float'>\n5\n4.0",
+            "<class 'float'>\n<class 'float'>\n<class 'float'>\n5\n4.0",
+            "<class 'int'>\n<class 'int'>\n<class 'float'>\n23\n2.51.5",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "The arithmetic operators",
+            code: `print(10 + 3)
+print(10 - 3)
+print(10 * 3)
+print(10 / 3)
+print(10 // 3)
+print(10 % 3)
+print(2 ** 3)`,
+            output: "13\n7\n30\n3.3333333333333335\n3\n1\n8",
+          },
+          options: [
+            "13\n7\n30\n3.3333333333333335\n3\n1\n8",
+            "13\n7\n30\n3\n3\n1\n6",
+            "13\n7\n30\n3.33\n3\n1\n8",
+            "13\n7\n30\n3.3333333333333335\n3.3333333333333335\n1\n8",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What is 10 // 3?",
+          options: ["3.3333333333333335", "3", "1", "3.0"],
+          correct: 1,
+        },
+        {
+          question: "What is 10 % 3?",
+          options: ["3", "1", "0", "3.3333333333333335"],
+          correct: 1,
+        },
+        {
+          question: "What is 2 ** 10?",
+          options: ["20", "100", "1024", "512"],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "A float surprise, and the fix",
+            code: `print(0.1 + 0.2)
+print(round(0.1 + 0.2, 2))`,
+            output: "0.30000000000000004\n0.3",
+          },
+          options: [
+            "0.3\n0.3",
+            "0.30000000000000004\n0.3",
+            "0.30000000000000004\n0.30000000000000004",
+            "0.3\n0.30",
+          ],
+          correct: 1,
+        },
+        {
+          question: "How do you test whether a number is even using %?",
+          options: [
+            "number % 2 is 1",
+            "number % 2 is 0",
+            "number % 2 is 2",
+            "number // 2 is 0",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Splitting a bill",
+            code: `bill = 1000
 friends = 3
 print("Each friend pays:", bill // friends)
 print("Left over:", bill % friends)
 print("Exact share:", round(bill / friends, 2))
 print("Square of 12:", 12 ** 2)`,
-        output: "Each friend pays: 333\nLeft over: 1\nExact share: 333.33\nSquare of 12: 144",
-      },
-      {
-        type: "para",
-        text: "The bill does not split evenly: 3 times 333 is 999, so 1 rupee is left over. The exact share is 333.33 rupees when rounded to two decimal places.",
-      },
-      {
-        type: "code",
-        title: "Check: a bill that splits evenly",
-        code: `bill = 900
-friends = 3
-print("Each friend pays:", bill // friends)
-print("Left over:", bill % friends)
-print("Exact share:", round(bill / friends, 2))`,
-        output: "Each friend pays: 300\nLeft over: 0\nExact share: 300.0",
-      },
-      {
-        type: "tip",
-        text: "When you split money, decide what happens to the leftover rupees first. In real programs, one person often pays the extra rupee.",
-      },
-    ],
+            output: "Each friend pays: 333\nLeft over: 1\nExact share: 333.33\nSquare of 12: 144",
+          },
+          options: [
+            "Each friend pays: 333\nLeft over: 1\nExact share: 333.33\nSquare of 12: 144",
+            "Each friend pays: 333.33\nLeft over: 0\nExact share: 333\nSquare of 12: 24",
+            "Each friend pays: 333\nLeft over: 3\nExact share: 333.33\nSquare of 12: 144",
+            "Each friend pays: 334\nLeft over: 1\nExact share: 333.33\nSquare of 12: 144",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What is 9 ** 0.5?",
+          options: ["4.5", "3.0", "81", "9"],
+          correct: 1,
+        },
+        {
+          question: "What does print(8 / 2) show?",
+          options: ["4", "4.0", "2", "8"],
+          correct: 1,
+        },
+        {
+          question: "Which of these is a complex number in Python?",
+          options: ["3.14", "3 + 4j", "3.0", "34"],
+          correct: 1,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with a bill of 500 rupees split between 4 friends.",
-      "Print the cube of 5 and the remainder of 100 divided by 7.",
-      "Work out the average of 85, 90, and 78 and print it rounded to one decimal place.",
+      "Retake the test after re-reading the Numbers lesson.",
+      "Print the answers to 15 divided by 4 using both / and //, and the remainder using %.",
+      "Split a bill of 500 rupees between 4 friends and print each share, the leftover, and the exact share rounded to two decimal places.",
     ],
     summary: [
-      "// gives the whole-number share and % gives the leftover.",
-      "/ gives the exact share as a float.",
-      "round(value, 2) shows money to two decimal places.",
-      "** raises a number to a power.",
+      "int is a whole number and float is a number with a decimal point.",
+      "Division with / always gives a float; // gives whole-number division.",
+      "% gives the remainder and ** gives the power.",
+      "Floats can be slightly inexact, so round money to two decimals.",
     ],
   },
   {
@@ -2232,72 +2343,185 @@ print("Next year you will be", age + 1)`,
     ],
   },
   {
-    slug: "python-challenges-casting",
-    title: "Code Challenge",
+    slug: "python-test-casting",
+    title: "Take a Test",
     intro:
-      "A small challenge to test what you learned about casting. Try it yourself before reading the solution.",
-    blocks: [
-      { type: "heading", text: "The challenge" },
-      {
-        type: "para",
-        text: "Write a program that starts with the text values \"25\" and \"3.5\". Convert the first one to an int and the second one to a float, add them together, and print the result. Then convert the sum to a string and print a sentence like The total is 28.5. Finally, print what happens when you convert the float 28.5 to an int.",
-      },
-      { type: "heading", text: "Hints" },
-      {
-        type: "list",
-        items: [
-          "int(\"25\") gives the number 25 and float(\"3.5\") gives 3.5.",
-          "Adding an int and a float gives a float.",
-          "str(number) turns a number into text you can join with plus.",
-          "int(28.5) cuts off the decimal part and gives 28.",
-        ],
-      },
-      { type: "heading", text: "The solution" },
-      {
-        type: "para",
-        text: "Here is one correct solution, using the sample values shown in the output.",
-      },
-      {
-        type: "code",
-        title: "Solution",
-        code: `first = int("25")
+      "Test what you learned about casting. Pick the right option for each multiple-choice question, then answer the theory question in your own words. Every attempt picks fresh questions, so no two tries are the same.",
+    blocks: [],
+    test: {
+      theoryBank: [
+        {
+          question: "What is casting, and why would you convert the text \"42\" to a number?",
+          answer:
+            "Casting means changing a value from one type to another. The text \"42\" and the number 42 look similar, but Python treats them very differently: you cannot add 8 to the text \"42\", but after converting it with int, the addition works and gives 50.",
+        },
+        {
+          question: "What does int do to a float like 3.9, and does it round the number?",
+          answer:
+            "Converting a decimal number to int cuts off the part after the decimal point. It does not round the number, so int(3.9) gives 3, not 4. In the same way, int(28.5) gives 28.",
+        },
+        {
+          question: "What does the bool function return for 0, 1, an empty string, and a non-empty string?",
+          answer:
+            "The bool function follows a simple rule: zero, empty text, and empty lists are False, and almost everything else is True. So bool(0) is False, bool(1) is True, bool(\"\") is False, and bool(\"hello\") is True.",
+        },
+        {
+          question: "Why does int(\"3.5\") fail, and how do you convert the text \"3.5\" to a whole number?",
+          answer:
+            "int(\"3.5\") fails with an error, because the text 3.5 is not a whole number. You must convert it to float first, then to int, like int(float(\"3.5\")), which gives 3.",
+        },
+        {
+          question: "Why is casting so important when you use input?",
+          answer:
+            "The input function always returns text, even when the user types digits. So if you need a number, you must wrap the input in int or float right away, like int(input(\"Age: \")), or adding to it will fail or join text instead of doing maths.",
+        },
+        {
+          question: "What happens when you add an int and a float, and what type is the result?",
+          answer:
+            "Adding an int and a float gives a float. For example, int(\"25\") + float(\"3.5\") is 28.5, a float, because one of the two numbers was a float.",
+        },
+      ],
+      mcqBank: [
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Converting between types",
+            code: `print(int("42") + 8)
+print(float("3.5") + 1)
+print(str(100) + " points")
+print(int(3.9))`,
+            output: "50\n4.5\n100 points\n3",
+          },
+          options: [
+            "50\n4.5\n100 points\n3",
+            "428\n3.51\n100 points\n4",
+            "50\n4.5\n100\n4",
+            "50\n3.5\n100 points\n3",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What is int(7.9)?",
+          options: ["8", "7", "7.9", "7.0"],
+          correct: 1,
+        },
+        {
+          question: "What is float(7)?",
+          options: ["7", "7.0", "\"7\"", "7.9"],
+          correct: 1,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "More conversions, including bool",
+            code: `print(float(7))
+print(int(7.9))
+print(bool(1))
+print(bool(0))
+print(bool(""))`,
+            output: "7.0\n7\nTrue\nFalse\nFalse",
+          },
+          options: [
+            "7\n7\nTrue\nFalse\nFalse",
+            "7.0\n7\nTrue\nFalse\nFalse",
+            "7.0\n8\nTrue\nTrue\nFalse",
+            "7.0\n7\n1\n0\n\"\"",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What is bool(\"\")?",
+          options: ["True", "False", "An error", "\"\""],
+          correct: 1,
+        },
+        {
+          question: "What is bool(\"hello\")?",
+          options: ["True", "False", "An error", "\"hello\""],
+          correct: 0,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Casting input to a number",
+            code: `age_text = "17"
+age = int(age_text)
+print("Next year you will be", age + 1)`,
+            output: "Next year you will be 18",
+          },
+          options: [
+            "Next year you will be 171",
+            "Next year you will be 18",
+            "Next year you will be age + 1",
+            "It gives an error, because age_text is text",
+          ],
+          correct: 1,
+        },
+        {
+          question: "What happens when you run int(\"hello\")?",
+          options: [
+            "It gives 0",
+            "It gives \"hello\"",
+            "It fails with a ValueError",
+            "It gives 5, the length of the text",
+          ],
+          correct: 2,
+        },
+        {
+          question: "What is int(float(\"3.5\"))?",
+          options: ["3.5", "4", "3", "An error"],
+          correct: 2,
+        },
+        {
+          question: "What does this program print?",
+          code: {
+            type: "code",
+            title: "Adding text numbers together",
+            code: `first = int("25")
 second = float("3.5")
 total = first + second
 print(total)
 print("The total is " + str(total))
 print(int(total))`,
-        output: "28.5\nThe total is 28.5\n28",
-      },
-      {
-        type: "para",
-        text: "The sum is 28.5, a float, because one of the two numbers was a float. Converting 28.5 to an int cuts off the .5 and leaves 28, without rounding up.",
-      },
-      {
-        type: "code",
-        title: "Check: the same idea with different values",
-        code: `first = int("100")
-second = float("0.99")
-total = first + second
-print(total)
-print("The total is " + str(total))
-print(int(total))`,
-        output: "100.99\nThe total is 100.99\n100",
-      },
-      {
-        type: "note",
-        text: "If the text cannot become a number, like int(\"hello\"), Python stops with a ValueError. In real programs, that conversion should sit inside a try block.",
-      },
-    ],
+            output: "28.5\nThe total is 28.5\n28",
+          },
+          options: [
+            "28.5\nThe total is 28.5\n28",
+            "28.5\nThe total is 28.5\n29",
+            "253.5\nThe total is 253.5\n253",
+            "28\nThe total is 28\n28",
+          ],
+          correct: 0,
+        },
+        {
+          question: "What is the type of int(\"25\") + float(\"3.5\")?",
+          options: ["int", "float", "str", "bool"],
+          correct: 1,
+        },
+        {
+          question: "Why does \"Age: \" + 17 give an error, and how do you fix it?",
+          options: [
+            "Plus cannot join text and a number; convert the number with str first",
+            "Plus cannot join text at all; use a comma instead",
+            "17 is too big to join with text",
+            "It does not give an error; it prints \"Age: 17\"",
+          ],
+          correct: 0,
+        },
+      ],
+    },
     practice: [
-      "Solve the challenge with the text values \"40\" and \"2.5\".",
-      "Convert the string \"99\" to a float and print its type.",
-      "Convert the float 7.9 to an int and to a string, and print both results.",
+      "Retake the test after re-reading the Casting lesson.",
+      "Convert the string \"25\" to a number, add 5 to it, and print the answer.",
+      "Convert the float 9.99 to an int and print the result, then explain why it is 9 and not 10.",
     ],
     summary: [
-      "int and float turn text into numbers; str turns numbers into text.",
-      "Adding an int and a float gives a float.",
-      "int cuts off the decimal part without rounding.",
-      "A conversion that cannot work raises a ValueError.",
+      "Casting converts a value from one type to another.",
+      "int makes whole numbers, float makes decimal numbers, and str makes text.",
+      "Converting a float to int cuts off the decimal part without rounding.",
+      "Zero and empty text become False, and almost everything else becomes True.",
     ],
   },
   {
