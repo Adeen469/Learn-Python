@@ -404,6 +404,14 @@ function TestSection({ test, slug }: { test: LearnTest; slug: string }) {
   const correctCount = attempt.mcqs.filter(
     (m, i) => picked[i] === m.correct
   ).length;
+  // Theory counts too: the total is 5 (4 MCQs + 1 theory). A theory
+  // verdict of "incorrect" or "unavailable" adds 0; the total stays 5.
+  const theoryPoint =
+    theoryRating.status === "rated" && theoryRating.verdict === "correct"
+      ? 1
+      : 0;
+  const totalScore = correctCount + theoryPoint;
+  const totalQuestions = attempt.mcqs.length + 1;
   const done = answered === attempt.mcqs.length;
 
   function pick(i: number, option: number) {
@@ -453,8 +461,8 @@ function TestSection({ test, slug }: { test: LearnTest; slug: string }) {
     const theory =
       theoryRating.status === "rated" ? theoryRating.verdict : "unavailable";
     const entry: TestScore = {
-      score: correctCount,
-      total: attempt.mcqs.length,
+      score: totalScore,
+      total: totalQuestions,
       theory,
       date: todayKey(),
     };
@@ -662,8 +670,8 @@ function TestSection({ test, slug }: { test: LearnTest; slug: string }) {
           <section className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-neutral-800 bg-neutral-950 p-5">
             <p className="flex items-baseline gap-2 text-base font-bold text-white">
               You got
-              <Counter value={correctCount} fontSize={28} fontWeight={700} />
-              out of {attempt.mcqs.length} correct
+              <Counter value={totalScore} fontSize={28} fontWeight={700} />
+              out of {totalQuestions} correct
             </p>
             <button
               type="button"
