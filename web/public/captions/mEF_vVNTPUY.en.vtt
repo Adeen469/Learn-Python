@@ -1,0 +1,495 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.475
+In our previous videos, we have seen a lot
+of things, but one of them was how we can
+
+00:00:05.475 --> 00:00:06.340
+do multiple inheritance.
+
+00:00:06.340 --> 00:00:10.440
+Now, I am talking about a problem here,
+which is called a diamond-shaped problem.
+
+00:00:10.440 --> 00:00:13.360
+And I will tell you what is a
+diamond-shaped problem.
+
+00:00:13.360 --> 00:00:19.224
+A diamond-shaped problem is a kind of
+confusion that is created by which class
+
+00:00:19.224 --> 00:00:20.900
+and method to use.
+
+00:00:20.900 --> 00:00:22.500
+It is called a diamond-shaped problem.
+
+00:00:22.500 --> 00:00:26.500
+Now, in Python, this problem is not very
+big, it only confuses.
+
+00:00:26.500 --> 00:00:32.413
+But in C++, there is a lot of problems in
+these languages and that is why some
+
+00:00:32.413 --> 00:00:34.500
+languages do not support multiple
+inheritance.
+
+00:00:34.500 --> 00:00:37.000
+So, here we see what is a diamond-shaped
+problem.
+
+00:00:37.000 --> 00:00:39.000
+I will write it down and make a new file.
+
+00:00:39.000 --> 00:00:42.500
+But I will show you a class diagram in the
+new file.
+
+00:00:42.500 --> 00:00:44.500
+Now, there is nothing new in the class
+diagram.
+
+00:00:44.500 --> 00:00:46.500
+I will make it 13.
+
+00:00:46.500 --> 00:00:50.000
+As you can see, I have made four classes
+here.
+
+00:00:50.000 --> 00:00:51.500
+A, B, C and D.
+
+00:00:51.500 --> 00:00:53.500
+I will implement this diagram right now.
+
+00:00:53.500 --> 00:00:55.500
+Just look at this diagram.
+
+00:00:55.500 --> 00:01:00.250
+The class B is being made from A, C is
+being made from A, and D is being made
+
+00:01:00.250 --> 00:01:02.500
+from B and C, which is made from A.
+
+00:01:02.500 --> 00:01:04.500
+So, this is the class diagram.
+
+00:01:04.500 --> 00:01:06.500
+A made B.
+
+00:01:06.500 --> 00:01:09.500
+That is, A is a father and B is a child.
+
+00:01:09.500 --> 00:01:11.500
+Similarly, B made D.
+
+00:01:11.500 --> 00:01:13.500
+That is, first B was then D.
+
+00:01:13.500 --> 00:01:15.500
+So, D is a child and B is a father.
+
+00:01:15.500 --> 00:01:18.500
+So, D is a child class and B is a parent
+class.
+
+00:01:18.500 --> 00:01:20.500
+Now, I will implement this.
+
+00:01:20.500 --> 00:01:28.273
+So, I will write the class A, then I will
+write the class B, and then I will write
+
+00:01:28.273 --> 00:01:29.500
+the class C.
+
+00:01:29.500 --> 00:01:32.500
+And then I will write the class D.
+
+00:01:32.500 --> 00:01:34.500
+You have guessed it right.
+
+00:01:34.500 --> 00:01:36.500
+You are very intelligent.
+
+00:01:36.500 --> 00:01:39.500
+Now, I will tell you how this problem is.
+
+00:01:39.500 --> 00:01:41.500
+So, I will write it in B.
+
+00:01:41.500 --> 00:01:43.500
+I will write it in A.
+
+00:01:43.500 --> 00:01:45.500
+I will inherit C from A.
+
+00:01:45.500 --> 00:01:48.500
+And then I will inherit D from B and C.
+
+00:01:48.500 --> 00:01:50.500
+So, I will write it in B, C.
+
+00:01:50.500 --> 00:01:53.500
+Now, you can see that it is written in O,
+O, O.
+
+00:01:53.500 --> 00:01:56.500
+This means that it is subclassed by,
+subclassed by.
+
+00:01:56.500 --> 00:01:58.500
+So, I had told you this in the first
+video.
+
+00:01:58.500 --> 00:02:01.500
+Now, suppose I make a method of A here.
+
+00:02:01.500 --> 00:02:03.500
+So, what will I do here?
+
+00:02:03.500 --> 00:02:07.500
+I will write the name of the method, MET.
+
+00:02:07.500 --> 00:02:10.500
+And I will write the method, and I will
+print it.
+
+00:02:10.500 --> 00:02:12.500
+And what is this?
+
+00:02:12.500 --> 00:02:14.500
+P, R, I, N, T.
+
+00:02:14.500 --> 00:02:17.500
+This is a method from class.
+
+00:02:17.500 --> 00:02:19.500
+A, okay.
+
+00:02:19.500 --> 00:02:21.500
+This is a method from class.
+
+00:02:21.500 --> 00:02:23.500
+And then what will I do? I will copy it.
+
+00:02:23.500 --> 00:02:25.500
+And I will overwrite it.
+
+00:02:25.500 --> 00:02:27.500
+I will do one thing. I will make an
+object.
+
+00:02:27.500 --> 00:02:29.500
+If I make an object here.
+
+00:02:29.500 --> 00:02:31.500
+A, B, C, D.
+
+00:02:31.500 --> 00:02:33.500
+I will make A like this.
+
+00:02:33.500 --> 00:02:35.500
+I will make A like this.
+
+00:02:35.500 --> 00:02:37.500
+I will make C like this.
+
+00:02:37.500 --> 00:02:39.500
+I will make C like this.
+
+00:02:39.500 --> 00:02:41.500
+I will make D like this.
+
+00:02:41.500 --> 00:02:43.500
+So, suppose here,
+
+00:02:43.500 --> 00:02:46.500
+there is a method called MET in A.
+
+00:02:46.500 --> 00:02:50.500
+And suppose I run D in D.
+
+00:02:50.500 --> 00:02:52.500
+I will do MET.
+
+00:02:52.500 --> 00:02:54.500
+Then what will happen? I will run it.
+
+00:02:54.500 --> 00:02:56.500
+I will run it like this.
+
+00:02:56.500 --> 00:02:58.500
+This is a method from class A.
+
+00:02:58.500 --> 00:03:00.500
+Why? Because D does not have an option.
+
+00:03:00.500 --> 00:03:02.500
+It keeps going back and forth.
+
+00:03:02.500 --> 00:03:04.500
+Eventually, it came here.
+
+00:03:04.500 --> 00:03:06.500
+And it printed this as a method from
+class.
+
+00:03:06.500 --> 00:03:08.500
+But if I put it in B,
+
+00:03:08.500 --> 00:03:10.500
+and do something like this.
+
+00:03:10.500 --> 00:03:12.500
+Then what will happen?
+
+00:03:12.500 --> 00:03:14.500
+Where does B and C come from?
+
+00:03:14.500 --> 00:03:16.500
+And B and C come from A.
+
+00:03:16.500 --> 00:03:18.500
+So, what happens now?
+
+00:03:18.500 --> 00:03:20.500
+It creates confusion.
+
+00:03:20.500 --> 00:03:22.500
+That B method will run.
+
+00:03:22.500 --> 00:03:24.500
+C will run.
+
+00:03:24.500 --> 00:03:26.500
+A will run.
+
+00:03:26.500 --> 00:03:28.500
+So, here it will be clear.
+
+00:03:28.500 --> 00:03:30.500
+If I run it here.
+
+00:03:30.500 --> 00:03:32.500
+Then it will run B.
+
+00:03:32.500 --> 00:03:34.500
+Because first it will consider B.
+
+00:03:34.500 --> 00:03:36.500
+Then it will consider C.
+
+00:03:36.500 --> 00:03:38.500
+If we do not find it here.
+
+00:03:38.500 --> 00:03:40.500
+Then it will go to A.
+
+00:03:40.500 --> 00:03:42.500
+In Python, it is clear.
+
+00:03:42.500 --> 00:03:44.500
+Because it creates multiple inheritance.
+
+00:03:44.500 --> 00:03:46.500
+Because it uses multiple inheritance.
+
+00:03:46.500 --> 00:03:48.500
+Now, if you consider this MET.
+
+00:03:48.500 --> 00:03:50.500
+If I put it in C.
+
+00:03:50.500 --> 00:03:52.500
+I copy and paste it.
+
+00:03:52.500 --> 00:03:54.500
+I will do C here.
+
+00:03:54.500 --> 00:03:56.500
+I will run it.
+
+00:03:56.500 --> 00:03:58.500
+There will be no difference.
+
+00:03:58.500 --> 00:04:00.500
+But if I do C, B.
+
+00:04:00.500 --> 00:04:02.500
+I write C first.
+
+00:04:02.500 --> 00:04:04.500
+Then write B.
+
+00:04:04.500 --> 00:04:06.500
+Now it will change.
+
+00:04:06.500 --> 00:04:08.500
+This is a method from class C.
+
+00:04:08.500 --> 00:04:10.500
+So, what will happen?
+
+00:04:10.500 --> 00:04:12.500
+What will happen?
+
+00:04:12.500 --> 00:04:14.500
+Obviously, it will print itself.
+
+00:04:14.500 --> 00:04:16.500
+I copy and paste it.
+
+00:04:16.500 --> 00:04:18.500
+And here I will do D.
+
+00:04:18.500 --> 00:04:20.500
+And I will run it.
+
+00:04:20.500 --> 00:04:22.500
+This is a method from class D.
+
+00:04:22.500 --> 00:04:24.500
+So, this is our diamond problem.
+
+00:04:24.500 --> 00:04:26.500
+Diamond shape problem.
+
+00:04:26.500 --> 00:04:28.500
+And this problem cannot solve many
+languages.
+
+00:04:28.500 --> 00:04:30.500
+Although, the resolution order in Python.
+
+00:04:30.500 --> 00:04:32.500
+And the syntax of Python.
+
+00:04:32.500 --> 00:04:34.500
+It solves it.
+
+00:04:34.500 --> 00:04:36.500
+And here we can know.
+
+00:04:36.500 --> 00:04:38.500
+Which method it will run.
+
+00:04:38.500 --> 00:04:40.500
+But in any language.
+
+00:04:40.500 --> 00:04:42.500
+It becomes a problem.
+
+00:04:42.500 --> 00:04:44.500
+Because diamond problem cannot solve
+
+00:04:44.500 --> 00:04:46.500
+some languages.
+
+00:04:46.500 --> 00:04:48.500
+And that is why it is said to us.
+
+00:04:48.500 --> 00:04:50.500
+Or any programmer is advised.
+
+00:04:50.500 --> 00:04:52.500
+That multiple inheritance is avoided.
+
+00:04:52.500 --> 00:04:54.500
+Because it creates many problems.
+
+00:04:54.500 --> 00:04:56.500
+So, here you see.
+
+00:04:56.500 --> 00:04:58.500
+How it became OO.
+
+00:04:58.500 --> 00:05:00.500
+It has created confusion.
+
+00:05:00.500 --> 00:05:02.500
+It has become Jameela.
+
+00:05:02.500 --> 00:05:04.500
+So, to avoid this.
+
+00:05:04.500 --> 00:05:06.500
+We avoid multiple inheritance.
+
+00:05:06.500 --> 00:05:08.500
+That is why it is said.
+
+00:05:08.500 --> 00:05:10.500
+That we are inheriting our classes.
+
+00:05:10.500 --> 00:05:12.500
+Single inheritance.
+
+00:05:12.500 --> 00:05:14.500
+Or multi-level inheritance.
+
+00:05:14.500 --> 00:05:16.500
+The simple things we can make.
+
+00:05:16.500 --> 00:05:18.500
+So, for now.
+
+00:05:18.500 --> 00:05:20.500
+This is all in this video.
+
+00:05:20.500 --> 00:05:22.500
+If you have not accessed our playlist.
+
+00:05:22.500 --> 00:05:24.500
+By the way, for absolute beginners.
+
+00:05:24.500 --> 00:05:26.500
+This is not a playlist.
+
+00:05:26.500 --> 00:05:28.500
+It has become a full-fledged course.
+
+00:05:28.500 --> 00:05:30.500
+And this is a complete course.
+
+00:05:30.500 --> 00:05:32.500
+So, I will tell you.
+
+00:05:32.500 --> 00:05:34.500
+You should at least see this in your life.
+
+00:05:34.500 --> 00:05:36.500
+Because I have learnt it as simple as
+possible.
+
+00:05:36.500 --> 00:05:38.500
+The things that I have learnt in 8-10
+years.
+
+00:05:38.500 --> 00:05:40.500
+I have packed them in one course.
+
+00:05:40.500 --> 00:05:42.500
+And I have given it for free.
+
+00:05:42.500 --> 00:05:44.500
+So, do consider it.
+
+00:05:44.500 --> 00:05:46.500
+If you like this video.
+
+00:05:46.500 --> 00:05:48.500
+Then do like it.
+
+00:05:48.500 --> 00:05:50.500
+So, thank you so much for watching this
+video.
+
+00:05:50.500 --> 00:05:52.500
+And I will see you next time.

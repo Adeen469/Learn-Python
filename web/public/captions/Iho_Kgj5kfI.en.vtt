@@ -1,0 +1,611 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.540
+Today's video will be about Abstract Base
+Class and Abstract Method
+
+00:00:04.540 --> 00:00:06.660
+So I will tell you what Abstract Base
+Class is
+
+00:00:06.660 --> 00:00:09.860
+First we will see what is the benefit of
+making Abstract Base Class
+
+00:00:09.860 --> 00:00:11.380
+And what is this Abstract Method
+
+00:00:11.380 --> 00:00:14.860
+So I will make an abstract base class name
+from FATAC
+
+00:00:14.860 --> 00:00:19.000
+So I will go to new, then to Python file,
+then I will write abstract
+
+00:00:19.000 --> 00:00:21.900
+B C Abstract B C means Abstract Base Class
+
+00:00:21.900 --> 00:00:23.340
+Don't understand anything else
+
+00:00:23.340 --> 00:00:28.740
+Now I will make a class and I will tell
+you what is it
+
+00:00:28.740 --> 00:00:34.860
+Sometimes I want to make a class that
+works like a base class
+
+00:00:34.860 --> 00:00:36.380
+Like I will give you an example
+
+00:00:36.380 --> 00:00:38.780
+Suppose I want to make a class called
+Rectangle
+
+00:00:38.780 --> 00:00:42.020
+Now what will I do in Rectangle
+
+00:00:42.020 --> 00:00:44.900
+I will make a class called Rectangle
+
+00:00:44.900 --> 00:00:50.300
+And I will write type, a variable type is
+equal to Rectangle
+
+00:00:50.300 --> 00:00:55.460
+And here I will write sites is equal to 4
+
+00:00:56.420 --> 00:00:58.980
+And I want to make a class like this
+
+00:00:58.980 --> 00:01:00.620
+But what will I do here
+
+00:01:00.620 --> 00:01:03.420
+I want to get a function called print area
+
+00:01:03.420 --> 00:01:05.260
+I will write print area
+
+00:01:05.260 --> 00:01:07.020
+And I will make it like this
+
+00:01:07.020 --> 00:01:12.620
+And here I will write return self.length
+into
+
+00:01:12.620 --> 00:01:15.580
+Here I will write self.bread
+
+00:01:15.580 --> 00:01:17.180
+Okay, self.land is the self.bread
+
+00:01:17.180 --> 00:01:18.140
+Now what will I do here
+
+00:01:18.140 --> 00:01:22.660
+I will write self.length is equal to 6
+
+00:01:22.660 --> 00:01:24.740
+I will make a constructor
+
+00:01:24.900 --> 00:01:27.460
+I will make an innate
+
+00:01:27.460 --> 00:01:28.660
+And what will I do in this constructor
+
+00:01:28.660 --> 00:01:30.220
+I will make self.length as 6
+
+00:01:30.220 --> 00:01:33.620
+And I will make self.bread as 7
+
+00:01:33.620 --> 00:01:36.260
+So it will print as 42
+
+00:01:36.260 --> 00:01:39.380
+But I want to make a class called square
+
+00:01:39.380 --> 00:01:40.900
+And when I will make a class called square
+
+00:01:40.900 --> 00:01:42.500
+I will print the print area
+
+00:01:42.500 --> 00:01:43.940
+I will make the print area function
+
+00:01:43.940 --> 00:01:47.740
+And I will return the square of
+self.length
+
+00:01:47.740 --> 00:01:51.380
+So I thought why don't I make a class
+called shape
+
+00:01:51.380 --> 00:01:55.020
+Which will have some rules
+
+00:01:55.020 --> 00:01:58.020
+The class called shape will impose a rule
+
+00:01:58.020 --> 00:02:01.380
+The first rule will impose that everyone
+should have a print area function
+
+00:02:01.380 --> 00:02:05.140
+No one should be able to make a class in
+which there is no print area function
+
+00:02:05.140 --> 00:02:07.780
+Print area is such a function that
+everyone has to make
+
+00:02:07.780 --> 00:02:09.940
+I have completed this order
+
+00:02:09.940 --> 00:02:11.740
+So to complete this order
+
+00:02:11.740 --> 00:02:12.460
+What do we do
+
+00:02:12.460 --> 00:02:14.740
+We use ABC meta class
+
+00:02:14.740 --> 00:02:16.220
+Now what is ABC meta class
+
+00:02:16.220 --> 00:02:16.980
+I will tell you
+
+00:02:16.980 --> 00:02:18.860
+We have an ABC module in Python
+
+00:02:18.860 --> 00:02:19.940
+So what will I do here
+
+00:02:19.980 --> 00:02:22.820
+I will write from ABC import
+
+00:02:22.820 --> 00:02:25.100
+First I will import ABC meta
+
+00:02:25.100 --> 00:02:27.340
+So I will import ABC meta here
+
+00:02:27.340 --> 00:02:30.820
+And along with that I will import abstract
+method
+
+00:02:30.820 --> 00:02:32.420
+Now abstract method is a decorator
+
+00:02:32.420 --> 00:02:33.860
+You listen to me carefully
+
+00:02:33.860 --> 00:02:34.980
+You will understand everything
+
+00:02:34.980 --> 00:02:35.700
+So what will I do here
+
+00:02:35.700 --> 00:02:37.180
+I will make a class shape
+
+00:02:37.180 --> 00:02:39.260
+And I will enter the class shape
+
+00:02:39.260 --> 00:02:40.420
+And I will say
+
+00:02:40.420 --> 00:02:44.580
+That everyone has to implement the
+function called print area
+
+00:02:44.580 --> 00:02:46.700
+Everyone has to print
+
+00:02:46.700 --> 00:02:48.420
+And this is the abstract method
+
+00:02:48.420 --> 00:02:49.660
+Abstract method means
+
+00:02:49.660 --> 00:02:52.580
+That everyone has to define everything
+
+00:02:52.580 --> 00:02:56.940
+So here I will make a function called
+print area
+
+00:02:56.940 --> 00:02:58.700
+And what will I do after doing it
+
+00:02:58.700 --> 00:03:00.740
+I will return zero
+
+00:03:00.740 --> 00:03:02.620
+Now suppose I have to do rectangle
+
+00:03:02.620 --> 00:03:03.420
+Now what will I have to do
+
+00:03:03.420 --> 00:03:06.540
+I will have to inherit the rectangle
+
+00:03:06.540 --> 00:03:08.620
+Now suppose I don't do the print area
+
+00:03:08.620 --> 00:03:10.140
+I don't want to do it
+
+00:03:10.140 --> 00:03:12.260
+Now I will run it correctly
+
+00:03:12.260 --> 00:03:14.020
+Then there will be no error here
+
+00:03:14.020 --> 00:03:15.180
+Because I have not made any object
+
+00:03:15.180 --> 00:03:18.700
+But as soon as I try to make an object
+here
+
+00:03:18.780 --> 00:03:19.780
+I will do one thing
+
+00:03:19.780 --> 00:03:22.340
+React1 is equal to rectangle
+
+00:03:22.340 --> 00:03:23.340
+And as soon as I do this
+
+00:03:23.340 --> 00:03:25.140
+React1 is equal to rectangle
+
+00:03:25.140 --> 00:03:26.460
+And after its rectangle
+
+00:03:26.460 --> 00:03:28.420
+Do I have to give it to the constructor or
+not
+
+00:03:28.420 --> 00:03:28.980
+I don't have to
+
+00:03:28.980 --> 00:03:30.460
+I have made the constructor empty
+
+00:03:30.460 --> 00:03:32.300
+But as soon as I run it
+
+00:03:32.300 --> 00:03:34.260
+It has just been run
+
+00:03:34.260 --> 00:03:35.940
+So it has not thrown here
+
+00:03:35.940 --> 00:03:38.820
+Because I have not written here meta class
+is equal to ABC meta
+
+00:03:38.820 --> 00:03:41.860
+I have to write here meta class is equal
+to ABC meta
+
+00:03:41.860 --> 00:03:43.300
+Now if I run it
+
+00:03:43.300 --> 00:03:44.740
+Here it has not done any error
+
+00:03:44.740 --> 00:03:46.980
+Because I have defined the print area
+
+00:03:46.980 --> 00:03:48.060
+If by any chance
+
+00:03:48.060 --> 00:03:49.980
+I don't define the print area here
+
+00:03:49.980 --> 00:03:50.780
+Then what will it do?
+
+00:03:50.780 --> 00:03:52.980
+It will tell me to define the print area
+
+00:03:52.980 --> 00:03:54.700
+You have not defined the print area
+
+00:03:54.700 --> 00:03:55.860
+So this is the way
+
+00:03:55.860 --> 00:03:58.660
+We have some methods to force
+
+00:03:58.660 --> 00:04:00.300
+That you have to define
+
+00:04:00.300 --> 00:04:01.940
+If you are inheriting from this class
+
+00:04:01.940 --> 00:04:03.780
+If you are inheriting from the shape class
+
+00:04:03.780 --> 00:04:05.220
+Then it is necessary for you
+
+00:04:05.220 --> 00:04:08.220
+To define the print area
+
+00:04:08.220 --> 00:04:10.100
+This is being spoken from the rectangle
+class
+
+00:04:10.100 --> 00:04:12.260
+The shape class of the rectangle class
+
+00:04:12.260 --> 00:04:13.180
+Or it gives an order
+
+00:04:13.180 --> 00:04:16.620
+That you have to implement the function
+called print area
+
+00:04:16.620 --> 00:04:18.220
+You have to implement it according to
+yourself
+
+00:04:18.220 --> 00:04:19.260
+And this is your wish
+
+00:04:19.260 --> 00:04:20.540
+How to implement it
+
+00:04:20.540 --> 00:04:24.340
+Now here if you are using the version
+above Python 3.4
+
+00:04:24.340 --> 00:04:26.340
+Then the syntax becomes a little easier
+for you
+
+00:04:26.340 --> 00:04:27.340
+What do you do?
+
+00:04:27.340 --> 00:04:28.580
+Instead of simply ABC meta
+
+00:04:28.580 --> 00:04:29.700
+Just print ABC
+
+00:04:29.700 --> 00:04:31.420
+I am working so I comment out
+
+00:04:31.420 --> 00:04:35.820
+And here I write from ABC import ABC
+
+00:04:35.820 --> 00:04:37.180
+You have to print ABC
+
+00:04:37.180 --> 00:04:38.460
+Import
+
+00:04:38.460 --> 00:04:40.460
+And you have to import the abstract method
+
+00:04:40.460 --> 00:04:41.740
+Now what you have to do here
+
+00:04:41.740 --> 00:04:43.380
+By giving the class
+
+00:04:43.380 --> 00:04:44.300
+Meta class is equal to
+
+00:04:44.300 --> 00:04:46.700
+You can write ABC here
+
+00:04:46.700 --> 00:04:48.780
+And it will work in a similar way
+
+00:04:48.780 --> 00:04:49.780
+You see here
+
+00:04:49.780 --> 00:04:51.580
+It will work in a similar way
+
+00:04:51.580 --> 00:04:53.580
+And you can comment out this
+
+00:04:53.580 --> 00:04:55.580
+Sorry, you can remove the comment
+
+00:04:55.580 --> 00:04:56.940
+And you will get it here
+
+00:04:56.940 --> 00:04:59.180
+If you take the React 1.
+
+00:04:59.180 --> 00:05:00.100
+If you print the area
+
+00:05:00.100 --> 00:05:01.380
+What should be printed?
+
+00:05:01.380 --> 00:05:02.380
+What will be printed?
+
+00:05:02.380 --> 00:05:03.780
+6.7 or 4.2 will be printed
+
+00:05:03.780 --> 00:05:05.620
+Obviously, let's check it out
+
+00:05:05.620 --> 00:05:07.100
+Let's see if it is working or not
+
+00:05:07.100 --> 00:05:07.820
+If I run it
+
+00:05:07.820 --> 00:05:08.860
+So you see here
+
+00:05:08.860 --> 00:05:10.500
+4.2 is printed
+
+00:05:10.500 --> 00:05:13.060
+So ABC is our module
+
+00:05:13.060 --> 00:05:14.660
+Our ABC Python
+
+00:05:14.660 --> 00:05:17.220
+And what is ABC meta class?
+
+00:05:17.220 --> 00:05:19.580
+If we inherit any class
+
+00:05:19.580 --> 00:05:21.900
+From ABC meta class
+
+00:05:21.900 --> 00:05:22.820
+Then that class
+
+00:05:22.820 --> 00:05:23.860
+For our children
+
+00:05:23.860 --> 00:05:28.780
+That is, it can give an order to our child
+classes
+
+00:05:28.780 --> 00:05:33.100
+That you have to implement some methods
+
+00:05:33.100 --> 00:05:35.180
+So this is our use of ABC meta class
+
+00:05:35.180 --> 00:05:37.140
+I hope you have understood
+
+00:05:37.140 --> 00:05:38.940
+And you know the two types of syntax
+
+00:05:38.940 --> 00:05:40.540
+You must have understood
+
+00:05:40.540 --> 00:05:43.540
+This syntax will work in the lower version
+of 3.4
+
+00:05:43.540 --> 00:05:46.020
+But this one will work above 3.4
+
+00:05:46.020 --> 00:05:49.060
+I want to give you a suggestion
+
+00:05:49.060 --> 00:05:52.500
+That you use 3.6 or 3.7
+
+00:05:52.500 --> 00:05:54.020
+3.8 is not good yet
+
+00:05:54.020 --> 00:05:55.860
+But if you get 3.8 in the coming time
+
+00:05:55.860 --> 00:05:57.940
+Then you should keep yourself up to 3.7
+
+00:05:57.940 --> 00:05:59.660
+Because there are some modules
+
+00:05:59.660 --> 00:06:00.660
+Like tensile flow
+
+00:06:00.660 --> 00:06:03.420
+Let's take some time to adjust
+
+00:06:03.420 --> 00:06:06.420
+So I hope you have understood this example
+in my videos
+
+00:06:06.420 --> 00:06:08.260
+If you haven't accessed my Python playlist
+
+00:06:08.260 --> 00:06:10.660
+Then you can go and access it
+
+00:06:10.660 --> 00:06:13.980
+So that you can see all the videos in
+front of you
+
+00:06:13.980 --> 00:06:16.260
+And you will be able to see them well from
+the beginning
+
+00:06:16.260 --> 00:06:17.820
+If you have not liked this video
+
+00:06:17.820 --> 00:06:18.820
+Then like it
+
+00:06:18.820 --> 00:06:21.740
+And if by any chance you have subscribed
+to the channel
+
+00:06:21.740 --> 00:06:22.980
+If you have not hit the bell icon
+
+00:06:22.980 --> 00:06:23.980
+Then you can do it
+
+00:06:23.980 --> 00:06:26.380
+Because whenever I publish a video like
+this
+
+00:06:26.380 --> 00:06:27.140
+You will get it
+
+00:06:27.140 --> 00:06:28.260
+Whether it is on another series
+
+00:06:28.260 --> 00:06:29.260
+Or on Django
+
+00:06:29.260 --> 00:06:30.260
+Or if there is a series
+
+00:06:30.260 --> 00:06:32.580
+Or on your Android app development
+
+00:06:32.580 --> 00:06:34.460
+If there is any, then you will get to know
+
+00:06:34.460 --> 00:06:36.060
+And you must check out this channel
+
+00:06:36.060 --> 00:06:36.900
+If you are watching it for the first time
+
+00:06:36.900 --> 00:06:38.900
+Because I might have made that series
+
+00:06:38.900 --> 00:06:39.900
+Till the time you are watching the video
+
+00:06:39.900 --> 00:06:41.900
+So that's all for now
+
+00:06:41.900 --> 00:06:42.900
+Thank you so much guys for watching this
+video
+
+00:06:42.900 --> 00:06:44.900
+And I will see you next time

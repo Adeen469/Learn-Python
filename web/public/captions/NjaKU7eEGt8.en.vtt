@@ -1,0 +1,543 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:12.800
+In this video, we will talk about the
+enumerate function and how it can make our
+
+00:00:12.800 --> 00:00:20.800
+life easier when we are doing the
+programming in Python.
+
+00:00:20.800 --> 00:00:27.025
+So guys, the spyjam will keep on opening,
+but the important thing is that if you
+
+00:00:27.025 --> 00:00:32.860
+haven't accessed the playlist, then you
+can access it and watch the video from it.
+
+00:00:32.860 --> 00:00:38.377
+So I am going to repeat the habit of
+wasting time here and open a spyjam
+
+00:00:38.377 --> 00:00:43.550
+program here, but before that it is
+necessary to open the spyjam, so I am
+
+00:00:43.550 --> 00:00:49.412
+going to open the spyjam and then add
+Python to it and make a new Python file,
+
+00:00:49.412 --> 00:00:52.860
+whose name I will put enumtute, which
+means enumerate tutorial.
+
+00:00:52.860 --> 00:01:00.860
+The enumerate is not a big thing, it can
+be done without an enumerate function in
+
+00:01:00.860 --> 00:01:07.860
+Python, but once you understand the
+enumerate function, it is not a big deal.
+
+00:01:07.860 --> 00:01:11.860
+So I am going to show you the enumerate
+function.
+
+00:01:11.860 --> 00:01:15.860
+I have a list of enumerate functions.
+
+00:01:15.860 --> 00:01:19.860
+I am going to take my vegetables.
+
+00:01:19.860 --> 00:01:23.860
+I am going to take Bindi and potatoes.
+
+00:01:23.860 --> 00:01:25.860
+I am also going to take potatoes.
+
+00:01:25.860 --> 00:01:28.860
+The Chinese wife told me to bring
+chopsticks.
+
+00:01:28.860 --> 00:01:33.860
+And the children of the children like to
+eat chowmein.
+
+00:01:33.860 --> 00:01:36.860
+I have also put chowmein in this list.
+
+00:01:37.860 --> 00:01:41.760
+After putting these four things in this
+list, Mark Zuckerberg's wife calls Mark
+
+00:01:41.760 --> 00:01:43.860
+Zuckerberg and says that I was pranking.
+
+00:01:43.860 --> 00:01:45.860
+So I am going to do the work.
+
+00:01:45.860 --> 00:01:48.860
+Remove the other items of the list.
+
+00:01:48.860 --> 00:01:53.860
+Just one, three, five, seven, which is
+called the odd number item.
+
+00:01:53.860 --> 00:01:56.860
+Mark Zuckerberg said that he was angry and
+said that he was going to abuse him.
+
+00:01:56.860 --> 00:01:58.860
+You are joking.
+
+00:01:58.860 --> 00:02:00.860
+Now Mark Zuckerberg will do the work.
+
+00:02:00.860 --> 00:02:02.860
+Mark Zuckerberg will put a follow up.
+
+00:02:02.860 --> 00:02:05.860
+He will say for item in L1.
+
+00:02:06.860 --> 00:02:08.860
+After writing L1, what will he do?
+
+00:02:08.860 --> 00:02:09.860
+He will write.
+
+00:02:09.860 --> 00:02:11.860
+How do I know which item?
+
+00:02:11.860 --> 00:02:13.860
+He will say okay.
+
+00:02:13.860 --> 00:02:15.860
+He will say I is equal to one.
+
+00:02:15.860 --> 00:02:17.860
+He will say I is equal to one.
+
+00:02:17.860 --> 00:02:24.860
+After that he will say if I percent two
+equals to equals to not equals to zero.
+
+00:02:24.860 --> 00:02:26.860
+Not equals to zero.
+
+00:02:26.860 --> 00:02:28.860
+We can also do is not zero.
+
+00:02:28.860 --> 00:02:30.860
+Is not zero.
+
+00:02:30.860 --> 00:02:31.860
+Then what will happen?
+
+00:02:31.860 --> 00:02:34.860
+He will print the item.
+
+00:02:34.860 --> 00:02:36.860
+What will he do after that?
+
+00:02:36.860 --> 00:02:42.860
+After printing the item, he will say I
+plus equals to one.
+
+00:02:42.860 --> 00:02:45.860
+Now I will run this program as soon as
+possible.
+
+00:02:45.860 --> 00:02:47.860
+I will run this program as soon as
+possible.
+
+00:02:47.860 --> 00:02:48.860
+It is simple.
+
+00:02:48.860 --> 00:02:53.860
+The thing that Mark Zuckerberg said that
+his wife will come here.
+
+00:02:53.860 --> 00:02:58.860
+So Mark Zuckerberg, because he uses
+automatic things, he will write here.
+
+00:02:58.860 --> 00:03:00.860
+I will put an app string here.
+
+00:03:00.860 --> 00:03:04.860
+Those who have not seen the app string
+video, they are a little worried.
+
+00:03:04.860 --> 00:03:06.860
+I am joking.
+
+00:03:06.860 --> 00:03:07.860
+I know the app string video.
+
+00:03:07.860 --> 00:03:08.860
+Everyone has seen it.
+
+00:03:08.860 --> 00:03:09.860
+So everyone will be able to follow it.
+
+00:03:09.860 --> 00:03:12.860
+By any chance, you come in that program.
+
+00:03:12.860 --> 00:03:15.860
+Those who have not seen the app string
+video, then this is the app string video.
+
+00:03:15.860 --> 00:03:17.860
+39 number of the video.
+
+00:03:17.860 --> 00:03:18.860
+Let's see.
+
+00:03:18.860 --> 00:03:20.860
+I will write here.
+
+00:03:20.860 --> 00:03:23.860
+Please buy item.
+
+00:03:23.860 --> 00:03:25.860
+His board's name is Jarvis.
+
+00:03:25.860 --> 00:03:26.860
+I will write.
+
+00:03:26.860 --> 00:03:28.860
+Jarvis please buy item.
+
+00:03:28.860 --> 00:03:30.860
+So he will go here.
+
+00:03:30.860 --> 00:03:31.860
+Jarvis please buy Bindi.
+
+00:03:31.860 --> 00:03:32.860
+Jarvis please buy Chopsticks.
+
+00:03:32.860 --> 00:03:35.860
+So Bindi and Chopsticks will bring Jarvis.
+
+00:03:35.860 --> 00:03:36.860
+Okay.
+
+00:03:36.860 --> 00:03:37.860
+Now what happened here?
+
+00:03:37.860 --> 00:03:40.860
+We had to face a lot of problems.
+
+00:03:40.860 --> 00:03:42.860
+We had to make a different variable.
+
+00:03:42.860 --> 00:03:44.860
+After that, we had to increment it.
+
+00:03:44.860 --> 00:03:46.860
+This is what happens in Python to make a
+shot.
+
+00:03:46.860 --> 00:03:47.860
+Enumerate function.
+
+00:03:47.860 --> 00:03:49.860
+What does an enumerate function do in
+Python?
+
+00:03:49.860 --> 00:03:54.860
+You have to write for item enumerate of
+L1.
+
+00:03:54.860 --> 00:03:56.860
+What does this do?
+
+00:03:56.860 --> 00:03:58.860
+It gives both index and item.
+
+00:03:58.860 --> 00:04:02.860
+So if I write index comma item in
+enumerate L1.
+
+00:04:02.860 --> 00:04:04.860
+So the number that comes in index, which
+is the value of I,
+
+00:04:04.860 --> 00:04:06.860
+starts from 0.
+
+00:04:06.860 --> 00:04:08.860
+And what will come in item?
+
+00:04:08.860 --> 00:04:10.860
+The item of this list will come.
+
+00:04:10.860 --> 00:04:12.860
+But there is a error here.
+
+00:04:12.860 --> 00:04:15.860
+The error is that the index starts from 0.
+
+00:04:15.860 --> 00:04:16.860
+I started from 1.
+
+00:04:16.860 --> 00:04:21.860
+So I will write if I percent 2 equals to
+equals to 0.
+
+00:04:21.860 --> 00:04:23.860
+I will write something like this.
+
+00:04:23.860 --> 00:04:24.860
+Why did I write this?
+
+00:04:24.860 --> 00:04:26.860
+Because here it starts from 0.
+
+00:04:26.860 --> 00:04:27.860
+0, 1, 2, 3, 4.
+
+00:04:27.860 --> 00:04:28.860
+So 0 equals to 2.
+
+00:04:28.860 --> 00:04:30.860
+So now I want an even value.
+
+00:04:30.860 --> 00:04:31.860
+If I start from 0.
+
+00:04:31.860 --> 00:04:32.860
+But if I start from 1.
+
+00:04:32.860 --> 00:04:33.860
+I want an odd value.
+
+00:04:33.860 --> 00:04:35.860
+You verify this.
+
+00:04:35.860 --> 00:04:37.860
+1, 2, 3, 4.
+
+00:04:37.860 --> 00:04:39.860
+So you want 1 and 3.
+
+00:04:39.860 --> 00:04:40.860
+But if you start from 0.
+
+00:04:40.860 --> 00:04:42.860
+So 0, 1, 2, 3.
+
+00:04:42.860 --> 00:04:43.860
+So 0 and 2.
+
+00:04:43.860 --> 00:04:45.860
+I hope you understood.
+
+00:04:45.860 --> 00:04:47.860
+By any chance.
+
+00:04:47.860 --> 00:04:48.860
+If you didn't understand.
+
+00:04:48.860 --> 00:04:50.860
+You can watch this video again.
+
+00:04:50.860 --> 00:04:52.860
+It doesn't cost money.
+
+00:04:52.860 --> 00:04:54.860
+Now the rest will be the same.
+
+00:04:54.860 --> 00:04:57.860
+But this time you will have to write only
+this much.
+
+00:04:57.860 --> 00:04:59.860
+And it can't be better for your life.
+
+00:04:59.860 --> 00:05:00.860
+So you have to write index.
+
+00:05:00.860 --> 00:05:02.860
+I need index.
+
+00:05:02.860 --> 00:05:04.860
+Now I will run this.
+
+00:05:04.860 --> 00:05:05.860
+So you will see.
+
+00:05:05.860 --> 00:05:06.860
+It is printing the same thing.
+
+00:05:06.860 --> 00:05:07.860
+Jarvis, please.
+
+00:05:07.860 --> 00:05:08.860
+By windy.
+
+00:05:08.860 --> 00:05:09.860
+Jarvis, please.
+
+00:05:09.860 --> 00:05:10.860
+By chopstick.
+
+00:05:10.860 --> 00:05:13.860
+So I wanted to tell you about a quick
+video enumerate function.
+
+00:05:13.860 --> 00:05:14.860
+Which I have made.
+
+00:05:14.860 --> 00:05:16.860
+So thank you so much guys.
+
+00:05:16.860 --> 00:05:17.860
+If you understood.
+
+00:05:17.860 --> 00:05:19.860
+And if you didn't understand.
+
+00:05:19.860 --> 00:05:20.860
+Then watch this video again.
+
+00:05:20.860 --> 00:05:22.860
+And if you didn't understand.
+
+00:05:22.860 --> 00:05:23.860
+Then watch this video again.
+
+00:05:23.860 --> 00:05:24.860
+And if you didn't know.
+
+00:05:24.860 --> 00:05:25.860
+By any chance.
+
+00:05:25.860 --> 00:05:26.860
+You don't know.
+
+00:05:26.860 --> 00:05:27.860
+What are f-strings?
+
+00:05:27.860 --> 00:05:28.860
+Why?
+
+00:05:28.860 --> 00:05:29.860
+How?
+
+00:05:29.860 --> 00:05:30.860
+Where?
+
+00:05:30.860 --> 00:05:31.860
+When?
+
+00:05:31.860 --> 00:05:33.860
+So access this python tutorial playlist.
+
+00:05:33.860 --> 00:05:36.860
+And watch the video from here.
+
+00:05:36.860 --> 00:05:37.860
+Sorry.
+
+00:05:37.860 --> 00:05:38.860
+Not from here.
+
+00:05:38.860 --> 00:05:39.860
+From here.
+
+00:05:39.860 --> 00:05:41.860
+To get a clear understanding.
+
+00:05:41.860 --> 00:05:43.860
+Once you come down here.
+
+00:05:43.860 --> 00:05:45.860
+By closing this path.
+
+00:05:45.860 --> 00:05:47.860
+Then you will reach this video.
+
+00:05:47.860 --> 00:05:48.860
+After reaching this video.
+
+00:05:48.860 --> 00:05:50.860
+I guarantee you.
+
+00:05:50.860 --> 00:05:52.860
+That you will get a clear understanding of
+python.
+
+00:05:52.860 --> 00:05:55.860
+That you will be able to watch these
+videos.
+
+00:05:55.860 --> 00:05:57.860
+Which videos you will be able to watch.
+
+00:05:57.860 --> 00:05:59.860
+These videos which are uploaded on this
+channel.
+
+00:05:59.860 --> 00:06:01.860
+Like game development.
+
+00:06:01.860 --> 00:06:04.860
+Like your machine learning.
+
+00:06:04.860 --> 00:06:06.860
+After that we have made you.
+
+00:06:06.860 --> 00:06:08.860
+With the help of this website python.
+
+00:06:08.860 --> 00:06:10.860
+Then you can take yourself to an advanced
+level.
+
+00:06:10.860 --> 00:06:12.860
+You can learn about git.
+
+00:06:12.860 --> 00:06:13.860
+Possibilities are endless.
+
+00:06:13.860 --> 00:06:15.860
+So let's wrap up this video quickly.
+
+00:06:15.860 --> 00:06:18.860
+And if you are not liking this video.
+
+00:06:18.860 --> 00:06:20.860
+I know all of you have subscribed.
+
+00:06:20.860 --> 00:06:22.860
+If you haven't subscribed to this channel.
+
+00:06:22.860 --> 00:06:24.860
+Then this channel will be lost.
+
+00:06:24.860 --> 00:06:26.860
+I can guarantee you this.
+
+00:06:26.860 --> 00:06:27.860
+Subscribe this channel.
+
+00:06:27.860 --> 00:06:28.860
+Hit the bell icon.
+
+00:06:28.860 --> 00:06:29.860
+And like this video.
+
+00:06:29.860 --> 00:06:31.860
+Thank you so much guys.
+
+00:06:31.860 --> 00:06:32.860
+For watching this video.
+
+00:06:32.860 --> 00:06:34.860
+And I will see you next time.

@@ -1,0 +1,488 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.000
+What's up everyone! It's time to make
+another problem statement
+
+00:00:04.000 --> 00:00:07.000
+And I will give you the problem statement
+
+00:00:07.000 --> 00:00:11.000
+I will tell you that all these videos are
+being added
+
+00:00:11.000 --> 00:00:14.714
+Don't forget to access the playlists of
+our Pitch and Tutorial for Absolute
+
+00:00:14.714 --> 00:00:15.114
+Beginners
+
+00:00:15.124 --> 00:00:17.000
+And don't forget to join the channel
+
+00:00:17.000 --> 00:00:20.000
+And as the other members are joining the
+channel
+
+00:00:20.000 --> 00:00:24.000
+I am taking all the requests from all the
+people who are commenting
+
+00:00:24.000 --> 00:00:26.000
+Which video to make and which not to
+
+00:00:26.000 --> 00:00:30.000
+And I am preparing my plans for the next
+problem
+
+00:00:30.000 --> 00:00:34.000
+I will not waste any time here
+
+00:00:34.000 --> 00:00:36.000
+I will give you the next problem
+
+00:00:36.000 --> 00:00:38.000
+The next Palindrome
+
+00:00:38.000 --> 00:00:42.000
+So let me tell you that our problem number
+5 is
+
+00:00:42.000 --> 00:00:44.000
+I will write it down here
+
+00:00:44.000 --> 00:00:47.000
+So our problem number 4 is not 5
+
+00:00:47.000 --> 00:00:50.000
+So whatever it is, we will discuss here
+
+00:00:50.000 --> 00:00:54.000
+The name of this problem is The Next
+Palindrome
+
+00:00:54.000 --> 00:00:56.000
+So what is the next Palindrome?
+
+00:00:56.000 --> 00:00:58.000
+Let's talk about it first
+
+00:00:58.000 --> 00:01:03.000
+For example, I have a number 6116
+
+00:01:03.000 --> 00:01:06.000
+If I reverse this number, what will it be?
+
+00:01:06.000 --> 00:01:07.000
+6116
+
+00:01:07.000 --> 00:01:10.000
+No, when I reverse it, what will it be?
+
+00:01:10.000 --> 00:01:12.000
+It will be the same number
+
+00:01:12.000 --> 00:01:16.000
+So a string that we call Palindrome
+
+00:01:16.000 --> 00:01:21.000
+If I talk about 616, it is also a
+Palindrome
+
+00:01:21.000 --> 00:01:23.000
+So I will write it here
+
+00:01:23.000 --> 00:01:34.000
+A Palindrome is a string which when
+reversed is itself
+
+00:01:34.000 --> 00:01:39.000
+Is equal to itself
+
+00:01:39.000 --> 00:01:42.000
+Let me write examples
+
+00:01:42.000 --> 00:01:49.000
+Examples of Palindrome includes 616
+
+00:01:49.000 --> 00:01:52.000
+It has become a MOM, it is not necessary,
+it is just numbers
+
+00:01:52.000 --> 00:01:54.000
+What happened to me?
+
+00:01:54.000 --> 00:01:56.000
+I did not have a PAP
+
+00:01:56.000 --> 00:01:58.000
+So I don't want to write such examples
+
+00:01:58.000 --> 00:02:00.000
+I don't want to write PAP
+
+00:02:00.000 --> 00:02:03.000
+It is a good example of a Palindrome
+
+00:02:03.000 --> 00:02:08.000
+Along with that, if I write 1, 0, 0, 0,
+how many 0s should I write?
+
+00:02:08.000 --> 00:02:10.000
+So this is also a Palindrome
+
+00:02:10.000 --> 00:02:12.000
+So I hope you understand
+
+00:02:12.000 --> 00:02:13.000
+Don't get confused here
+
+00:02:13.000 --> 00:02:14.000
+I have made the capital of M
+
+00:02:14.000 --> 00:02:16.000
+I will keep the M small
+
+00:02:16.000 --> 00:02:19.000
+If there is a case sensitivity, then there
+will be no Palindrome
+
+00:02:19.000 --> 00:02:21.000
+The first one and the last one should not
+be small
+
+00:02:21.000 --> 00:02:23.000
+So this is our condition
+
+00:02:23.000 --> 00:02:25.000
+Let's talk about the problem
+
+00:02:25.000 --> 00:02:26.000
+What is the problem?
+
+00:02:26.000 --> 00:02:34.000
+You have to take a number as an input from
+the user
+
+00:02:34.000 --> 00:02:36.000
+You have to take an input from the user
+
+00:02:36.000 --> 00:02:38.000
+You have to say give an input
+
+00:02:38.000 --> 00:02:40.000
+The user will give you an input
+
+00:02:40.000 --> 00:02:41.000
+What do you have to do?
+
+00:02:41.000 --> 00:02:45.000
+You have to take the next Palindrome of
+that number
+
+00:02:45.000 --> 00:02:55.000
+You have to find the next Palindrome
+corresponding to that number
+
+00:02:55.000 --> 00:02:56.000
+Now you are done
+
+00:02:56.000 --> 00:02:57.000
+What did you say?
+
+00:02:57.000 --> 00:02:59.000
+Suppose you have given 6
+
+00:02:59.000 --> 00:03:01.000
+Suppose you have given 10
+
+00:03:01.000 --> 00:03:04.000
+Suppose you have given 10 in the input
+
+00:03:04.000 --> 00:03:06.000
+I will tell you one more input format
+
+00:03:06.000 --> 00:03:14.000
+Your input should be a number of test
+cases
+
+00:03:14.000 --> 00:03:23.000
+And then take all the cases as input from
+the user
+
+00:03:23.000 --> 00:03:25.000
+I will tell you how to do it
+
+00:03:25.000 --> 00:03:28.000
+Your first input should be number of test
+cases
+
+00:03:28.000 --> 00:03:30.000
+And then what you have to do?
+
+00:03:30.000 --> 00:03:34.000
+And then take all the test cases as input
+from the user
+
+00:03:34.000 --> 00:03:36.000
+Suppose you have given the input
+
+00:03:36.000 --> 00:03:43.000
+You will say enter the number of strings
+you want to take
+
+00:03:43.000 --> 00:03:45.000
+You will do something like this
+
+00:03:45.000 --> 00:03:47.000
+Suppose you have given 5
+
+00:03:47.000 --> 00:03:49.000
+You have given 5
+
+00:03:49.000 --> 00:03:53.000
+Suppose you have given 4.56
+
+00:03:53.000 --> 00:03:55.000
+Suppose you have given 4.51
+
+00:03:55.000 --> 00:03:57.000
+Suppose you have given 10
+
+00:03:57.000 --> 00:04:03.000
+Suppose you have given 8.233
+
+00:04:03.000 --> 00:04:06.000
+Now I know the answer of all these inputs
+
+00:04:06.000 --> 00:04:08.000
+Don't ask me in the comments
+
+00:04:08.000 --> 00:04:09.000
+Do you remember the answer?
+
+00:04:09.000 --> 00:04:11.000
+I have run the program so I remember
+
+00:04:11.000 --> 00:04:13.000
+So you should get it in the output
+
+00:04:13.000 --> 00:04:23.000
+Next palindrome for 4.51 is 4.54
+
+00:04:23.000 --> 00:04:25.000
+Then you have to write the next palindrome
+
+00:04:25.000 --> 00:04:28.000
+You have to write the next palindrome for
+the rest of the outputs
+
+00:04:28.000 --> 00:04:31.000
+For all your numbers
+
+00:04:31.000 --> 00:04:33.000
+So what will be the next palindrome for
+10?
+
+00:04:33.000 --> 00:04:34.000
+It will be 11
+
+00:04:34.000 --> 00:04:36.000
+It will be 11 for 10
+
+00:04:36.000 --> 00:04:39.000
+Similarly what will be for 2.133?
+
+00:04:39.000 --> 00:04:41.000
+I will write it here
+
+00:04:41.000 --> 00:04:43.000
+What will be the next palindrome for
+2.133?
+
+00:04:43.000 --> 00:04:45.000
+It will be for 2.133
+
+00:04:45.000 --> 00:04:47.000
+I am not sitting here
+
+00:04:47.000 --> 00:04:49.000
+I have run the program
+
+00:04:49.000 --> 00:04:51.000
+You have to run the program
+
+00:04:51.000 --> 00:04:53.000
+And see if these test cases are passing or
+not
+
+00:04:53.000 --> 00:04:55.000
+First you have to take the number of test
+cases
+
+00:04:55.000 --> 00:04:57.000
+How many times do you want to take test
+cases here?
+
+00:04:57.000 --> 00:04:58.000
+For example I have taken 3
+
+00:04:58.000 --> 00:05:00.000
+If you do 100 then you will have to type
+100 input
+
+00:05:00.000 --> 00:05:01.000
+If you do not take 100
+
+00:05:01.000 --> 00:05:02.000
+For the purpose of testing
+
+00:05:02.000 --> 00:05:03.000
+Take a small number
+
+00:05:03.000 --> 00:05:05.000
+But your program should be capable
+
+00:05:05.000 --> 00:05:07.000
+Of handling all the numbers
+
+00:05:08.000 --> 00:05:10.000
+So I hope you understood the problem
+statement
+
+00:05:10.000 --> 00:05:12.000
+You will get this statement
+
+00:05:12.000 --> 00:05:14.000
+You will get this statement on Code
+Vidhari
+
+00:05:14.000 --> 00:05:15.000
+On the channel
+
+00:05:15.000 --> 00:05:17.000
+You have to go in the description
+
+00:05:17.000 --> 00:05:19.000
+You will get the website of Code Vidhari
+
+00:05:19.000 --> 00:05:21.000
+You will get the first link in the
+description
+
+00:05:21.000 --> 00:05:22.000
+You have to click on it
+
+00:05:22.000 --> 00:05:23.000
+And you will get a problem
+
+00:05:23.000 --> 00:05:24.000
+Along with that
+
+00:05:24.000 --> 00:05:25.000
+I will give a shout out
+
+00:05:25.000 --> 00:05:26.000
+All the people who will solve it
+
+00:05:26.000 --> 00:05:27.000
+You will know
+
+00:05:27.000 --> 00:05:29.000
+All the people who are solving the problem
+
+00:05:29.000 --> 00:05:30.000
+I am giving a shout out
+
+00:05:30.000 --> 00:05:31.000
+So shout out
+
+00:05:31.000 --> 00:05:32.000
+All the people who are getting it
+
+00:05:32.000 --> 00:05:34.000
+Are getting it together
+
+00:05:34.000 --> 00:05:36.000
+And I am giving a shout out
+
+00:05:36.000 --> 00:05:37.000
+So I am not giving a shout out
+
+00:05:37.000 --> 00:05:39.000
+All the people who will solve it
+
+00:05:39.000 --> 00:05:41.000
+Will be given a shout out
+
+00:05:41.000 --> 00:05:42.000
+So for now
+
+00:05:42.000 --> 00:05:43.000
+I will say this much
+
+00:05:43.000 --> 00:05:44.000
+Like this video
+
+00:05:44.000 --> 00:05:45.000
+And accept the challenge
+
+00:05:45.000 --> 00:05:46.000
+So that I get to know
+
+00:05:46.000 --> 00:05:49.000
+That you are going to solve this problem
+
+00:05:49.000 --> 00:05:50.000
+And I will give you a shout out
+
+00:05:50.000 --> 00:05:51.000
+If you comment
+
+00:05:51.000 --> 00:05:52.000
+Then I will give you a shout out
+
+00:05:52.000 --> 00:05:53.000
+Or if you do not comment
+
+00:05:53.000 --> 00:05:54.000
+Then how will I know
+
+00:05:54.000 --> 00:05:55.000
+What is your name
+
+00:05:55.000 --> 00:05:56.000
+Who are you
+
+00:05:56.000 --> 00:05:57.000
+So if you will tell me
+
+00:05:57.000 --> 00:05:58.000
+About yourself
+
+00:05:58.000 --> 00:05:59.000
+I will be happy
+
+00:05:59.000 --> 00:06:00.000
+In the comment section
+
+00:06:00.000 --> 00:06:02.000
+So we will track
+
+00:06:02.000 --> 00:06:03.000
+In the comment
+
+00:06:03.000 --> 00:06:04.000
+Like this video
+
+00:06:04.000 --> 00:06:05.000
+Thank you so much guys
+
+00:06:05.000 --> 00:06:06.000
+For watching this video
+
+00:06:06.000 --> 00:06:08.000
+And I will see you next time

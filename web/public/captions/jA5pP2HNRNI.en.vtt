@@ -1,0 +1,904 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.905
+In today's video, we will talk about some
+new things or we will talk about how to
+
+00:00:05.905 --> 00:00:06.600
+use modules.
+
+00:00:06.600 --> 00:00:11.800
+So what I will do here is, I will open my
+JetBrains Pyjama and after that I will
+
+00:00:11.800 --> 00:00:16.133
+write a code, but before that, if you have
+not accessed the Python playlist, then
+
+00:00:16.133 --> 00:00:17.000
+open the channel,
+
+00:00:17.000 --> 00:00:20.145
+go to the playlist section and access the
+Python playlist. What will happen to it?
+
+00:00:20.145 --> 00:00:23.500
+It will just be on your side and you will
+be able to learn Python well.
+
+00:00:23.500 --> 00:00:27.593
+Now, I don't know why Pyjama takes so much
+time to open Pyjama, although it takes
+
+00:00:27.593 --> 00:00:31.430
+more time in people's computers, so tell
+me how much time it takes in your
+
+00:00:31.430 --> 00:00:34.500
+computer, so that I know if my computer is
+slow or not.
+
+00:00:34.500 --> 00:00:39.802
+By the way, I am using SSD, SSD is a solid
+state drive. I don't know where I am
+
+00:00:39.802 --> 00:00:43.709
+taking the discussion, I will have to
+focus on the discussion, the project is
+
+00:00:43.709 --> 00:00:46.500
+also opening, so I have to talk and
+entertain you,
+
+00:00:47.500 --> 00:00:53.929
+I will make a new Python file and here I
+will name it using.py, it is a very
+
+00:00:53.929 --> 00:00:57.500
+strange name, it is using.py, no problem,
+it will work.
+
+00:00:57.500 --> 00:01:03.500
+What is there in the name, it works, so
+here I have made a file named using.py.
+
+00:01:03.500 --> 00:01:09.167
+From which I told you that you can do
+this, we solved an equation in which we
+
+00:01:09.167 --> 00:01:12.500
+used the module, the name of the module is
+daytime,
+
+00:01:12.500 --> 00:01:16.786
+but here it happens that we sometimes have
+to use very different modules, now assume
+
+00:01:16.786 --> 00:01:21.071
+that someone has made a new Python module
+and its purpose is something, assume that
+
+00:01:21.071 --> 00:01:22.500
+we have a random module,
+
+00:01:22.500 --> 00:01:27.778
+so I write input random, I will tell you
+what I have done in detail, if I am using
+
+00:01:27.778 --> 00:01:32.500
+any module, its code is written in the
+back end, if you are in Pycham, then you
+
+00:01:32.500 --> 00:01:36.944
+press control and click on the name of
+that module and the code of that module
+
+00:01:36.944 --> 00:01:37.500
+will open.
+
+00:01:37.500 --> 00:01:42.776
+Now you can see the code of that module,
+how it has been written, although I will
+
+00:01:42.776 --> 00:01:46.500
+close it now and after closing it, I will
+come back here.
+
+00:01:46.500 --> 00:01:52.260
+Now once I have imported this module, then
+I will use the sub-modules in this module
+
+00:01:52.260 --> 00:01:55.500
+or the sub-modules in this module to be
+provided.
+
+00:01:55.500 --> 00:02:01.567
+Sometimes our sub-modules do not have a
+direct function, like random modules have
+
+00:02:01.567 --> 00:02:02.500
+direct functions.
+
+00:02:02.500 --> 00:02:06.786
+Now what I will do here is that I can go
+to the documentation of random modules by
+
+00:02:06.786 --> 00:02:07.500
+opening this tab.
+
+00:02:07.500 --> 00:02:12.237
+So what you have to do is that if you want
+to use any module, then first of all, you
+
+00:02:12.237 --> 00:02:15.553
+do not have to remember its functions,
+because remember the functions are not our
+
+00:02:15.553 --> 00:02:16.500
+responsibility as a programmer.
+
+00:02:16.500 --> 00:02:21.167
+Our responsibility as a programmer is that
+we should master Python and learn more
+
+00:02:21.167 --> 00:02:21.567
+things.
+
+00:02:21.577 --> 00:02:27.500
+So I will write the random module Python
+here and I am writing my spelling wrong,
+
+00:02:27.500 --> 00:02:30.500
+but thanks to Google for correcting this
+order.
+
+00:02:30.500 --> 00:02:34.500
+After this, the version that you are using
+is also very important.
+
+00:02:34.500 --> 00:02:38.667
+Now what happens in Google is that the old
+versions have been ranked because there
+
+00:02:38.667 --> 00:02:43.389
+are more visits on it and 3.7.1 is less
+visited on it, but the lower one is
+
+00:02:43.389 --> 00:02:44.500
+relevant, so open it.
+
+00:02:44.500 --> 00:02:47.658
+Like YouTube videos are available,
+sometimes you search for good videos, but
+
+00:02:47.658 --> 00:02:49.500
+you do not get them in search.
+
+00:02:49.500 --> 00:02:52.500
+That is why I say subscribe to the channel
+so that you do not miss the channel.
+
+00:02:52.500 --> 00:02:54.500
+Now let's come to the documentation of
+random modules.
+
+00:02:54.500 --> 00:02:56.500
+I have come to the documentation of random
+modules.
+
+00:02:56.500 --> 00:02:59.500
+Here you can see a lot of functions.
+
+00:02:59.500 --> 00:03:05.100
+I will tell you about the main functions
+and I have shortlisted some functions
+
+00:03:05.100 --> 00:03:05.500
+here.
+
+00:03:05.500 --> 00:03:11.800
+Now if you want to use a random module,
+then what do you do about the functions of
+
+00:03:11.800 --> 00:03:12.500
+the giant?
+
+00:03:12.500 --> 00:03:17.400
+The official documentation here, to be
+very honest, it is a little easy to
+
+00:03:17.400 --> 00:03:19.500
+experience that you know a lot.
+
+00:03:19.500 --> 00:03:25.184
+But I am making this video so that I can
+tell you easily how to use this random
+
+00:03:25.184 --> 00:03:25.584
+module.
+
+00:03:25.594 --> 00:03:29.500
+So if I make a variable here, I want to
+generate a random number.
+
+00:03:29.500 --> 00:03:32.500
+Let me talk about the simplest use case.
+
+00:03:32.500 --> 00:03:34.500
+I want to use a random number.
+
+00:03:34.500 --> 00:03:40.500
+I will write here that random number is
+equal to random dot randant.
+
+00:03:40.500 --> 00:03:42.500
+Now you can see how the color changes.
+
+00:03:42.500 --> 00:03:47.188
+The color changes because I am using this
+module, so sometimes your module is grayed
+
+00:03:47.188 --> 00:03:47.588
+out.
+
+00:03:47.597 --> 00:03:51.324
+This means you have not used that module
+and you remove unnecessary import
+
+00:03:51.324 --> 00:03:52.500
+statements from your module.
+
+00:03:52.500 --> 00:03:55.500
+Now here it has brought random code in
+this program.
+
+00:03:55.500 --> 00:03:58.500
+Now I am using it's function.
+
+00:03:59.500 --> 00:04:05.500
+If I write random dot randant 0 to 5, then
+I can get any number from 0.
+
+00:04:05.500 --> 00:04:07.500
+Including 0 and including 5.
+
+00:04:07.500 --> 00:04:09.500
+As you can see here I got 5.
+
+00:04:09.500 --> 00:04:10.500
+I could also get 0.
+
+00:04:10.500 --> 00:04:13.500
+Now if I write 0 to 1, then what will
+happen?
+
+00:04:13.500 --> 00:04:15.500
+Look here I got 0.
+
+00:04:15.500 --> 00:04:18.500
+Now if I write 0 to 1, then one of the
+zero and one will get one.
+
+00:04:18.500 --> 00:04:23.500
+So this is a very good module that helps
+you in selecting a random number.
+
+00:04:23.500 --> 00:04:26.500
+So this is a function that I wanted to
+tell you.
+
+00:04:26.500 --> 00:04:28.500
+There is also a function called random dot
+random.
+
+00:04:28.500 --> 00:04:36.500
+So if I remove this print statement and I
+write rand is equal to random dot random.
+
+00:04:36.500 --> 00:04:40.250
+Now if there is another random function
+inside random, then why don't you put it
+
+00:04:40.250 --> 00:04:40.650
+directly?
+
+00:04:40.660 --> 00:04:42.500
+So it happens that there is a random
+function inside the module.
+
+00:04:42.500 --> 00:04:44.500
+So there is a function directly inside
+this module.
+
+00:04:44.500 --> 00:04:50.500
+Sometimes there is a sub-module like
+random dot normal distribution dot random.
+
+00:04:50.500 --> 00:04:51.500
+This is not normal.
+
+00:04:51.500 --> 00:04:53.500
+I am telling you that this can happen in
+any module.
+
+00:04:53.500 --> 00:04:58.944
+Like if I talk about machine learning,
+then it happens from sklearn dot ensemble
+
+00:04:58.944 --> 00:05:00.500
+input random forest classifier.
+
+00:05:00.500 --> 00:05:02.500
+So there is a class called random forest
+classifier.
+
+00:05:02.500 --> 00:05:05.500
+It is inside our ensemble sub-module.
+
+00:05:05.500 --> 00:05:07.500
+There is a tree sub-module in sklearn.
+
+00:05:07.500 --> 00:05:09.500
+So all these things we will see in the
+future.
+
+00:05:09.500 --> 00:05:11.500
+If you want to learn machine learning,
+then I have a playlist.
+
+00:05:11.500 --> 00:05:15.500
+But right now I will run random dot random
+while sticking to basic python.
+
+00:05:15.500 --> 00:05:17.500
+And I have not printed it.
+
+00:05:17.500 --> 00:05:19.500
+So I will print the rand here.
+
+00:05:19.500 --> 00:05:21.500
+And here I will write it as I will run it.
+
+00:05:21.500 --> 00:05:24.500
+See here it is generating random numbers
+from 0 to 1.
+
+00:05:24.500 --> 00:05:26.500
+So it will generate from 0 to 1.
+
+00:05:26.500 --> 00:05:29.500
+If we do not generate from 0 to 1.
+
+00:05:29.500 --> 00:05:31.500
+We have to generate from 0 to 100.
+
+00:05:31.500 --> 00:05:32.500
+So it is very simple.
+
+00:05:32.500 --> 00:05:33.500
+I will multiply it by 100.
+
+00:05:33.500 --> 00:05:35.500
+So it will generate from 0 to 100.
+
+00:05:35.500 --> 00:05:37.500
+This random number here is 18.6514.
+
+00:05:37.500 --> 00:05:38.500
+This is generated.
+
+00:05:38.500 --> 00:05:40.500
+Now here you will note one thing.
+
+00:05:40.500 --> 00:05:41.500
+These are not integers.
+
+00:05:41.500 --> 00:05:42.500
+These are numbers.
+
+00:05:42.500 --> 00:05:44.500
+When I am talking about numbers, I am not
+talking about integers.
+
+00:05:44.500 --> 00:05:46.500
+I am talking about normal numbers.
+
+00:05:46.500 --> 00:05:50.500
+So here you can use random dot random
+function like this.
+
+00:05:50.500 --> 00:05:54.500
+Now here I am telling you one more thing.
+
+00:05:54.500 --> 00:05:57.500
+Random dot choice which I use the most.
+
+00:05:57.500 --> 00:05:59.500
+Which I use the most.
+
+00:05:59.500 --> 00:06:01.500
+So I will show you random dot choice too.
+
+00:06:01.500 --> 00:06:03.500
+Suppose I have a list.
+
+00:06:03.500 --> 00:06:05.500
+So I write LST.
+
+00:06:05.500 --> 00:06:07.500
+And in that suppose there are some
+channels.
+
+00:06:07.500 --> 00:06:10.500
+Suppose star plus.
+
+00:06:10.500 --> 00:06:13.500
+Which used to make stories.
+
+00:06:13.500 --> 00:06:15.500
+Which used to make stories.
+
+00:06:15.500 --> 00:06:17.500
+And then there is dd1.
+
+00:06:17.500 --> 00:06:19.500
+Which used to give power to dd1.
+
+00:06:19.500 --> 00:06:21.500
+R.A. used to give power to dd1.
+
+00:06:21.500 --> 00:06:23.500
+Junior G used to give power to dd1.
+
+00:06:23.500 --> 00:06:27.500
+And then there is my Aaj Tak.
+
+00:06:27.500 --> 00:06:33.290
+And then there is a Lullu channel code
+with Harry.
+
+00:06:33.290 --> 00:06:35.290
+Which is not a TV channel.
+
+00:06:35.290 --> 00:06:36.290
+But I am writing it.
+
+00:06:36.290 --> 00:06:37.290
+Don't forgive me.
+
+00:06:37.290 --> 00:06:42.290
+Now here I will write random dot choice.
+
+00:06:42.290 --> 00:06:44.290
+And then I will give it LST.
+
+00:06:44.290 --> 00:06:46.290
+Now I will tell you what I have done here.
+
+00:06:46.290 --> 00:06:47.290
+I will tell you what this return will do.
+
+00:06:47.290 --> 00:06:48.290
+Suppose I have written it here.
+
+00:06:48.290 --> 00:06:50.290
+I have put it in the choice name variable.
+
+00:06:50.290 --> 00:06:53.290
+Now if I will print the choice name
+variable.
+
+00:06:53.290 --> 00:06:56.290
+And I will show it to you.
+
+00:06:56.290 --> 00:06:57.290
+Then see this.
+
+00:06:57.290 --> 00:06:59.290
+Someone picked random and gave it to me.
+
+00:06:59.290 --> 00:07:00.290
+Now I will run it again.
+
+00:07:00.290 --> 00:07:01.290
+So see here.
+
+00:07:01.290 --> 00:07:04.290
+Star plus which he has printed.
+
+00:07:04.290 --> 00:07:05.290
+Now if I will run it again.
+
+00:07:05.290 --> 00:07:06.290
+Then I have given it till today.
+
+00:07:06.290 --> 00:07:08.290
+It is not necessary that it will not
+repeat.
+
+00:07:08.290 --> 00:07:09.290
+It can also repeat.
+
+00:07:09.290 --> 00:07:11.290
+It will just randomly pick it up.
+
+00:07:11.290 --> 00:07:13.290
+Like you are playing Ludo.
+
+00:07:13.290 --> 00:07:15.290
+It can be anything from 1 to 6.
+
+00:07:15.290 --> 00:07:17.290
+So this is it.
+
+00:07:17.290 --> 00:07:19.290
+So I have told you the random module.
+
+00:07:19.290 --> 00:07:22.290
+Now you have to explore the modules
+yourself.
+
+00:07:22.290 --> 00:07:25.290
+You can't learn any book, any video
+tutorial.
+
+00:07:25.290 --> 00:07:27.290
+And no person can learn all the modules.
+
+00:07:27.290 --> 00:07:29.290
+You have to make yourself so capable.
+
+00:07:29.290 --> 00:07:32.290
+That you can search any module online.
+
+00:07:32.290 --> 00:07:35.290
+And then come back here and be able to use
+its functions.
+
+00:07:35.290 --> 00:07:38.290
+We have to make ourselves so capable.
+
+00:07:38.290 --> 00:07:40.290
+So I hope you have understood some
+modules.
+
+00:07:40.290 --> 00:07:43.290
+And you have understood how you can use
+the modules.
+
+00:07:43.290 --> 00:07:44.290
+Now what is here?
+
+00:07:44.290 --> 00:07:45.290
+Modules.
+
+00:07:45.290 --> 00:07:46.290
+I have used this inbuilt module.
+
+00:07:46.290 --> 00:07:48.290
+Sometimes we have to install the modules.
+
+00:07:48.290 --> 00:07:50.290
+So to install the modules.
+
+00:07:50.290 --> 00:07:51.290
+What are you doing here?
+
+00:07:51.290 --> 00:07:52.290
+Go to PyCharm.
+
+00:07:52.290 --> 00:07:53.290
+Go to terminal.
+
+00:07:53.290 --> 00:07:54.290
+Here write PIP install.
+
+00:07:54.290 --> 00:07:56.290
+I have already told you in this playlist.
+
+00:07:56.290 --> 00:07:58.290
+But I will tell you again.
+
+00:07:58.290 --> 00:07:59.290
+PIP install.
+
+00:07:59.290 --> 00:08:00.290
+Write the name of the module.
+
+00:08:00.290 --> 00:08:01.290
+For example PIP install.
+
+00:08:01.290 --> 00:08:02.290
+Write SKlearn here.
+
+00:08:02.290 --> 00:08:04.290
+So my second learn module will be
+installed.
+
+00:08:04.290 --> 00:08:05.290
+And it will collect.
+
+00:08:05.290 --> 00:08:06.290
+Second learn.
+
+00:08:06.290 --> 00:08:07.290
+It will download.
+
+00:08:07.290 --> 00:08:08.290
+And after downloading it will install it.
+
+00:08:08.290 --> 00:08:10.290
+And after downloading it will install it.
+
+00:08:10.290 --> 00:08:12.290
+And after installing it.
+
+00:08:12.290 --> 00:08:13.290
+You will be able to use it.
+
+00:08:13.290 --> 00:08:16.290
+So if I write here import SKlearn.
+
+00:08:16.290 --> 00:08:17.290
+So here there is an error.
+
+00:08:17.290 --> 00:08:18.290
+It is not SKlearn module.
+
+00:08:18.290 --> 00:08:20.290
+No module named SKlearn.
+
+00:08:20.290 --> 00:08:22.290
+But once it is installed.
+
+00:08:22.290 --> 00:08:23.290
+First this module will be installed.
+
+00:08:23.290 --> 00:08:25.290
+And it is also installing dependencies.
+
+00:08:25.290 --> 00:08:26.290
+So let it be installed.
+
+00:08:26.290 --> 00:08:29.290
+And I hope you will explore all these
+things yourself.
+
+00:08:29.290 --> 00:08:32.290
+And I have told about SKlearn module in
+the machine learning series.
+
+00:08:32.290 --> 00:08:34.290
+If you want to see then you can go and
+see.
+
+00:08:34.290 --> 00:08:36.290
+Although this video is about Python.
+
+00:08:36.290 --> 00:08:38.290
+It is about Python basic select advance.
+
+00:08:38.290 --> 00:08:40.290
+So for that I will not talk about SKlearn.
+
+00:08:40.290 --> 00:08:42.290
+So I hope you will understand the things.
+
+00:08:42.290 --> 00:08:44.290
+And these things will be clear to you.
+
+00:08:44.290 --> 00:08:46.290
+Now here I will give you a task.
+
+00:08:46.290 --> 00:08:48.290
+And you have to do that task.
+
+00:08:48.290 --> 00:08:50.290
+You have to pick up two modules.
+
+00:08:50.290 --> 00:08:52.290
+You can pick up any two modules.
+
+00:08:52.290 --> 00:08:54.290
+And after picking up those two modules.
+
+00:08:54.290 --> 00:08:55.290
+What you have to do is.
+
+00:08:55.290 --> 00:08:57.290
+You have to use any of their two
+functions.
+
+00:08:57.290 --> 00:08:58.290
+And print something.
+
+00:08:58.290 --> 00:08:59.290
+You have to print something.
+
+00:08:59.290 --> 00:09:00.290
+You have to print something.
+
+00:09:00.290 --> 00:09:01.290
+You have to print something.
+
+00:09:01.290 --> 00:09:02.290
+You have to print something.
+
+00:09:02.290 --> 00:09:03.290
+You have to print something.
+
+00:09:03.290 --> 00:09:04.290
+You have to print something.
+
+00:09:04.290 --> 00:09:05.290
+You have to print something.
+
+00:09:05.290 --> 00:09:06.290
+You have to print something.
+
+00:09:06.290 --> 00:09:07.290
+You have to print something.
+
+00:09:07.290 --> 00:09:08.290
+You have to print something.
+
+00:09:08.290 --> 00:09:09.290
+You have to print something.
+
+00:09:09.290 --> 00:09:10.290
+You have to print something.
+
+00:09:10.290 --> 00:09:11.290
+You have to print something.
+
+00:09:11.290 --> 00:09:12.290
+You have to print something.
+
+00:09:12.290 --> 00:09:13.290
+You have to print something.
+
+00:09:13.290 --> 00:09:14.290
+You have to print something.
+
+00:09:14.290 --> 00:09:15.290
+You have to print something.
+
+00:09:15.290 --> 00:09:16.290
+You have to print something.
+
+00:09:16.290 --> 00:09:17.290
+You have to print something.
+
+00:09:17.290 --> 00:09:18.290
+You have to print something.
+
+00:09:18.290 --> 00:09:19.290
+You have to print something.
+
+00:09:19.290 --> 00:09:20.290
+You have to print something.
+
+00:09:20.290 --> 00:09:21.290
+You have to print something.
+
+00:09:21.290 --> 00:09:22.290
+You have to print something.
+
+00:09:22.290 --> 00:09:23.290
+You have to print something.
+
+00:09:23.290 --> 00:09:24.290
+You have to print something.
+
+00:09:24.290 --> 00:09:25.290
+You have to print something.
+
+00:09:25.290 --> 00:09:26.290
+You have to print something.
+
+00:09:26.290 --> 00:09:27.290
+You have to print something.
+
+00:09:27.290 --> 00:09:28.290
+You have to print something.
+
+00:09:28.290 --> 00:09:29.290
+You have to print something.
+
+00:09:29.290 --> 00:09:33.446
+and after that, even if you put the
+program in the long term, even then if I
+
+00:09:33.446 --> 00:09:38.334
+like any program, then I will like it and
+give it a heart and I will give it a pin,
+
+00:09:38.334 --> 00:09:42.734
+then all the programs are made, if you do
+not even comment, then you have made it in
+
+00:09:42.734 --> 00:09:46.157
+your computer because practice is more
+important, but if you are making it, then
+
+00:09:46.157 --> 00:09:49.823
+do comment, I also want to see which
+module you have chosen and which function
+
+00:09:49.823 --> 00:09:51.290
+of that module you have chosen,
+
+00:09:51.290 --> 00:09:56.012
+there are a lot of modules, you can search
+online, it is not necessary that the code
+
+00:09:56.012 --> 00:09:59.623
+will teach you everything, it is not
+necessary that whatever you are learning,
+
+00:09:59.623 --> 00:10:03.790
+you can learn from the code with patience,
+you can search here, top 10 python
+
+00:10:03.790 --> 00:10:06.290
+modules, fun python modules, you can write
+like this,
+
+00:10:06.290 --> 00:10:10.722
+or any python module to do something, you
+can take anything, python module to play
+
+00:10:10.722 --> 00:10:14.563
+audio, you search, python module to play
+videos, python module to download this,
+
+00:10:14.563 --> 00:10:18.995
+python module to write anything and use
+it, I have seen which module you have
+
+00:10:18.995 --> 00:10:19.395
+used,
+
+00:10:19.405 --> 00:10:23.926
+the only thing is that when the module is
+being used, then you do not have any
+
+00:10:23.926 --> 00:10:28.290
+module in your hand, the module code is
+already written and you are just using it,
+
+00:10:28.290 --> 00:10:32.457
+so I hope you have understood this, our
+escalon module has been installed by the
+
+00:10:32.457 --> 00:10:37.179
+way, and it is not installed here either,
+so I can use all these modules now because
+
+00:10:37.179 --> 00:10:38.290
+I have installed it,
+
+00:10:38.290 --> 00:10:43.501
+you guys give me your comments, and as you
+guys have shown love to this video, if you
+
+00:10:43.501 --> 00:10:49.001
+want me to continue, then give me a like,
+and I am trying my best to take this video
+
+00:10:49.001 --> 00:10:49.401
+forward,
+
+00:10:49.411 --> 00:10:52.903
+I will keep adding videos in this video
+series daily, so please like and keep me
+
+00:10:52.903 --> 00:10:56.290
+as my host, and tell me in the comment
+section how your progress is going,
+
+00:10:56.290 --> 00:11:01.290
+so thank you so much guys for watching
+this video, and I will see you next time.

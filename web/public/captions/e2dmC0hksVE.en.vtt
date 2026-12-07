@@ -1,0 +1,622 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.080 --> 00:00:04.480
+In the previous video, we saw what are the
+inheritance, multiple inheritance,
+
+00:00:04.480 --> 00:00:09.247
+multi-level inheritance and in today's
+video, I will tell you what are the
+
+00:00:09.247 --> 00:00:11.080
+public, private, protected, access
+specifiers.
+
+00:00:11.080 --> 00:00:14.080
+First of all, I will tell you from the
+perspective of object-oriented
+
+00:00:14.080 --> 00:00:16.080
+programming, then from the perspective of
+Python programming.
+
+00:00:16.080 --> 00:00:20.330
+So, I will do one thing here, I will make
+a program called upstand.py and I will
+
+00:00:20.330 --> 00:00:23.080
+show you what I will do in the program
+called upstand.py.
+
+00:00:23.080 --> 00:00:27.802
+Now, I will make a class and then I will
+tell you what are the public, protected,
+
+00:00:27.802 --> 00:00:28.202
+private.
+
+00:00:28.212 --> 00:00:36.080
+First of all, I will give you an example
+of what are the public, private and
+
+00:00:36.080 --> 00:00:37.080
+protected variables.
+
+00:00:37.080 --> 00:00:43.080
+Now, here I will give you an example of
+the public. It is a very popular example.
+
+00:00:43.080 --> 00:00:48.480
+Suppose you have a paper and you have no
+information in it and you want to share it
+
+00:00:48.480 --> 00:00:49.080
+with everyone.
+
+00:00:49.080 --> 00:00:53.330
+If you want to share it with everyone,
+then what will you do? You will hide it
+
+00:00:53.330 --> 00:00:54.080
+outside your house.
+
+00:00:54.080 --> 00:00:58.880
+If you hide it outside your house, then
+anyone will be able to see the person
+
+00:00:58.880 --> 00:01:00.080
+walking in the street.
+
+00:01:00.080 --> 00:01:03.080
+And the person walking in the street can
+make that information public.
+
+00:01:03.080 --> 00:01:06.080
+That means, the access you have made is
+made public.
+
+00:01:06.080 --> 00:01:09.480
+Now, the person will be able to see the
+person walking in the street. But he can
+
+00:01:09.480 --> 00:01:10.080
+see the tea.
+
+00:01:10.080 --> 00:01:12.080
+Now, let's talk about the private.
+
+00:01:12.080 --> 00:01:15.080
+Let's talk about the private before the
+private, public, protected, private.
+
+00:01:15.080 --> 00:01:19.080
+What is protected? You might want to see
+it only your family.
+
+00:01:19.080 --> 00:01:22.080
+So, you don't want an outsider to see it.
+
+00:01:22.080 --> 00:01:25.080
+Protected means that only your family can
+see it.
+
+00:01:25.080 --> 00:01:28.080
+So, what will you do? You will hide the
+paper inside your house.
+
+00:01:28.080 --> 00:01:30.080
+So, your family will see it.
+
+00:01:30.080 --> 00:01:34.413
+That means, your mother, father, brother,
+sister, everyone can take the access of
+
+00:01:34.413 --> 00:01:35.080
+that information.
+
+00:01:35.080 --> 00:01:37.080
+Now, let's talk about the private.
+
+00:01:37.080 --> 00:01:41.080
+Private means that you can only see that
+information.
+
+00:01:41.080 --> 00:01:43.080
+That means, it is only your property.
+
+00:01:43.080 --> 00:01:45.080
+They are not sharing it with anyone.
+
+00:01:45.080 --> 00:01:48.080
+So, what will you do? You will hide the
+paper inside your house.
+
+00:01:48.080 --> 00:01:51.080
+If you hide the paper inside your room,
+sorry.
+
+00:01:51.080 --> 00:01:54.080
+You will hide it inside your home, and you
+will hide it inside your room.
+
+00:01:54.080 --> 00:01:56.080
+If you hide it inside your room, then only
+you can see it.
+
+00:01:56.080 --> 00:01:58.080
+Because no one will be able to see it in
+your room.
+
+00:01:58.080 --> 00:02:00.080
+So, these are the three types of access
+specifiers.
+
+00:02:00.080 --> 00:02:03.080
+Now, when we do C++ and Java programming,
+
+00:02:03.080 --> 00:02:05.080
+then things are different there.
+
+00:02:05.080 --> 00:02:08.080
+But, the biggest feature of Python
+programming is that
+
+00:02:08.080 --> 00:02:12.080
+no one stops the syntax of Python
+programming by doing anything.
+
+00:02:12.080 --> 00:02:16.080
+But, there are some naming conventions
+that I want to tell you here.
+
+00:02:16.080 --> 00:02:18.080
+And those naming conventions are very
+important.
+
+00:02:18.080 --> 00:02:21.080
+So, let's do one thing. Let's copy a class
+from an old program.
+
+00:02:21.080 --> 00:02:25.080
+And after copying it, we will see what
+these things are.
+
+00:02:25.080 --> 00:02:28.080
+So, the first naming convention that I
+want to tell you,
+
+00:02:28.080 --> 00:02:30.080
+so, I will comment it out.
+
+00:02:30.080 --> 00:02:33.080
+And the first naming convention that I
+want to tell you is that
+
+00:02:33.080 --> 00:02:36.080
+if you want to public any variable,
+
+00:02:36.080 --> 00:02:38.080
+then you name that variable as it is.
+
+00:02:38.080 --> 00:02:40.080
+I have put the number of leaves here.
+
+00:02:40.080 --> 00:02:42.080
+Where is the public variable?
+
+00:02:42.080 --> 00:02:44.080
+So, you can public such variables.
+
+00:02:44.080 --> 00:02:48.080
+But, if you want to do the variable
+protected,
+
+00:02:48.080 --> 00:02:52.080
+then you can start with the name
+underscore.
+
+00:02:52.080 --> 00:02:55.080
+I have made a variable with the name
+underscore protect.
+
+00:02:55.080 --> 00:02:57.080
+Now, it doesn't mean that I can't print
+it.
+
+00:02:57.080 --> 00:03:00.080
+If I make an instance of an employee
+class,
+
+00:03:00.080 --> 00:03:02.080
+and if I have to make an instance of an
+employee class,
+
+00:03:02.080 --> 00:03:04.080
+then I have to give the name salary and
+the role.
+
+00:03:04.080 --> 00:03:06.080
+So, I give the name Harry,
+
+00:03:06.080 --> 00:03:09.080
+I give the name salary and the role.
+
+00:03:09.080 --> 00:03:12.080
+And if I write EMP dot,
+
+00:03:12.080 --> 00:03:15.080
+dot underscore protect,
+
+00:03:15.080 --> 00:03:16.080
+if I print it,
+
+00:03:16.080 --> 00:03:18.080
+then you will see that it will print
+easily.
+
+00:03:18.080 --> 00:03:19.080
+There won't be any tension.
+
+00:03:19.080 --> 00:03:20.080
+So, you will ask me,
+
+00:03:20.080 --> 00:03:22.080
+how did Harry print it?
+
+00:03:22.080 --> 00:03:25.080
+This was our protected variable.
+
+00:03:25.080 --> 00:03:29.080
+So, this was printed because I can access
+it.
+
+00:03:29.080 --> 00:03:30.080
+Now, what does protected mean?
+
+00:03:30.080 --> 00:03:33.080
+I will tell you in terms of object-intro
+programming.
+
+00:03:33.080 --> 00:03:35.080
+Protected means that
+
+00:03:35.080 --> 00:03:37.080
+the base class that you can use,
+
+00:03:37.080 --> 00:03:38.080
+you can do that.
+
+00:03:38.080 --> 00:03:39.080
+Along with that,
+
+00:03:39.080 --> 00:03:41.080
+the classes that are being derived,
+
+00:03:41.080 --> 00:03:42.080
+you can use them.
+
+00:03:42.080 --> 00:03:45.080
+But no external class can use it.
+
+00:03:45.080 --> 00:03:48.080
+No external program can use it.
+
+00:03:48.080 --> 00:03:50.080
+But if I want it to be like this,
+
+00:03:50.080 --> 00:03:51.080
+then what will I do?
+
+00:03:51.080 --> 00:03:52.080
+I will put underscore here.
+
+00:03:52.080 --> 00:03:53.080
+But it doesn't mean that
+
+00:03:53.080 --> 00:03:56.080
+this thing has been syntactically
+enforced.
+
+00:03:56.080 --> 00:03:58.080
+This thing has not been syntactically
+enforced.
+
+00:03:58.080 --> 00:04:00.080
+You can still print the protected variable
+here.
+
+00:04:00.080 --> 00:04:02.080
+I will run it and show it to you.
+
+00:04:02.080 --> 00:04:03.080
+See, it is coming here.
+
+00:04:03.080 --> 00:04:05.080
+So, it means that I can print it from
+here.
+
+00:04:05.080 --> 00:04:09.080
+I won't have any problem here if I try to
+print it.
+
+00:04:09.080 --> 00:04:12.080
+But, if I want to private my variable,
+
+00:04:12.080 --> 00:04:13.080
+then what will I do?
+
+00:04:13.080 --> 00:04:16.080
+I will make a private variable with double
+underscore.
+
+00:04:16.080 --> 00:04:20.080
+And I have made a 98 variable with a
+private name.
+
+00:04:20.080 --> 00:04:23.080
+So, if I want any variable to be private,
+
+00:04:23.080 --> 00:04:25.080
+then I will write it with double
+underscore.
+
+00:04:25.080 --> 00:04:28.080
+This means that I am telling my fellow
+developers
+
+00:04:28.080 --> 00:04:30.080
+that this variable is private.
+
+00:04:30.080 --> 00:04:32.080
+They don't have to use it outside the
+class.
+
+00:04:32.080 --> 00:04:34.080
+They have to use it inside the class.
+
+00:04:34.080 --> 00:04:36.080
+The meaning of protected means that
+
+00:04:36.080 --> 00:04:38.080
+you can use it in this class
+
+00:04:38.080 --> 00:04:40.080
+or you can use it in any other class
+
+00:04:40.080 --> 00:04:42.080
+that is being made from it.
+
+00:04:42.080 --> 00:04:44.080
+But, if I private this variable,
+
+00:04:44.080 --> 00:04:46.080
+I have done it from 98.
+
+00:04:46.080 --> 00:04:48.080
+Now, if I try to access it,
+
+00:04:48.080 --> 00:04:52.080
+then you will see that this is a very
+important thing here.
+
+00:04:52.080 --> 00:04:54.080
+I am writing emp.undasco.private.
+
+00:04:54.080 --> 00:04:56.080
+See, there is an error here.
+
+00:04:56.080 --> 00:04:57.080
+Why did the error come?
+
+00:04:57.080 --> 00:04:59.080
+It says that it has no attribute private.
+
+00:04:59.080 --> 00:05:01.080
+Now, you will say that it is private.
+
+00:05:01.080 --> 00:05:03.080
+This variable has not been made private.
+
+00:05:03.080 --> 00:05:06.080
+Here, Python has done name-angling.
+
+00:05:06.080 --> 00:05:08.080
+What is name-angling?
+
+00:05:08.080 --> 00:05:10.080
+You cannot access it like this.
+
+00:05:10.080 --> 00:05:12.080
+If you made it from this name,
+
+00:05:12.080 --> 00:05:14.080
+but if you want to access it,
+
+00:05:14.080 --> 00:05:17.080
+then you will have to apply an underscore
+employee.
+
+00:05:17.080 --> 00:05:19.080
+After applying underscore employee,
+
+00:05:19.080 --> 00:05:22.080
+you will write underscore private.
+
+00:05:22.080 --> 00:05:24.080
+So, when you write underscore private,
+
+00:05:24.080 --> 00:05:26.080
+then you will run it.
+
+00:05:26.080 --> 00:05:28.080
+See, it is 98.
+
+00:05:28.080 --> 00:05:29.080
+So, it says name-angling.
+
+00:05:29.080 --> 00:05:32.080
+Python has saved it like this.
+
+00:05:33.080 --> 00:05:35.080
+underscore employee underscore private.
+
+00:05:35.080 --> 00:05:36.080
+Why did you do this, Python?
+
+00:05:36.080 --> 00:05:40.080
+Because you have to use it by mistake.
+
+00:05:40.080 --> 00:05:42.080
+That's why it has made it a little
+complex.
+
+00:05:42.080 --> 00:05:44.080
+It is called name-angling.
+
+00:05:44.080 --> 00:05:47.080
+So, I hope you have understood
+public-private-protected.
+
+00:05:47.080 --> 00:05:48.080
+What happens in Python?
+
+00:05:48.080 --> 00:05:51.080
+I will summarize one more time for you.
+
+00:05:51.080 --> 00:05:53.080
+Public means that you are a variable.
+
+00:05:53.080 --> 00:05:54.080
+You have no meaning.
+
+00:05:54.080 --> 00:05:56.080
+You can use it anywhere.
+
+00:05:56.080 --> 00:05:57.080
+It is called public variable.
+
+00:05:57.080 --> 00:06:00.080
+Protected means that you want this
+variable
+
+00:06:00.080 --> 00:06:04.080
+to come into my child classes.
+
+00:06:04.080 --> 00:06:06.080
+Child classes will come into them.
+
+00:06:06.080 --> 00:06:09.080
+But no other environment can access it
+from outside.
+
+00:06:09.080 --> 00:06:12.080
+Only the subclasses can access it.
+
+00:06:12.080 --> 00:06:14.080
+Then I will make the variable protected.
+
+00:06:14.080 --> 00:06:17.080
+Obviously, my own class can use protected
+variables.
+
+00:06:17.080 --> 00:06:18.080
+But along with me,
+
+00:06:18.080 --> 00:06:20.080
+all my subclasses can use it.
+
+00:06:20.080 --> 00:06:23.080
+Private means that it is only my property.
+
+00:06:23.080 --> 00:06:25.080
+I can only use it.
+
+00:06:25.080 --> 00:06:28.080
+If I am making a private variable in a
+class employee,
+
+00:06:28.080 --> 00:06:29.080
+I can name it.
+
+00:06:29.080 --> 00:06:31.080
+I can also name it as PR instead of
+private.
+
+00:06:31.080 --> 00:06:32.080
+There is nothing like that.
+
+00:06:32.080 --> 00:06:34.080
+You have to name it as private.
+
+00:06:34.080 --> 00:06:36.080
+You can also name it as PR.
+
+00:06:36.080 --> 00:06:38.080
+But what will happen here?
+
+00:06:38.080 --> 00:06:39.080
+Name-angling will happen.
+
+00:06:39.080 --> 00:06:42.080
+I wrote it as underscore underscore PR is
+equal to 98.
+
+00:06:42.080 --> 00:06:44.080
+But you can't use it by mistake.
+
+00:06:44.080 --> 00:06:46.080
+So, how will you save it?
+
+00:06:46.080 --> 00:06:48.080
+You can save it as underscore class name.
+
+00:06:48.080 --> 00:06:50.080
+Then underscore underscore PR.
+
+00:06:50.080 --> 00:06:52.080
+This is called name-angling.
+
+00:06:52.080 --> 00:06:53.080
+This is a method of Python.
+
+00:06:53.080 --> 00:06:54.080
+To save you from mistake,
+
+00:06:54.080 --> 00:06:56.080
+you can't use private variable.
+
+00:06:56.080 --> 00:06:58.080
+This is why name-angling is Python.
+
+00:06:58.080 --> 00:07:00.080
+I hope you have understood.
+
+00:07:00.080 --> 00:07:03.080
+If you haven't done my Python programming
+playlist,
+
+00:07:03.080 --> 00:07:06.080
+then do like this video.
+
+00:07:06.080 --> 00:07:08.080
+If you haven't subscribed to my channel,
+
+00:07:08.080 --> 00:07:10.080
+then don't forget to hit the bell icon.
+
+00:07:10.080 --> 00:07:12.080
+If you have done it,
+
+00:07:12.080 --> 00:07:15.080
+then subscribe to my channel.
+
+00:07:15.080 --> 00:07:18.080
+I will see you in the next video.
+
+00:07:18.080 --> 00:07:20.080
+Thank you so much for watching this video.
+
+00:07:20.080 --> 00:07:22.080
+I will see you next time.

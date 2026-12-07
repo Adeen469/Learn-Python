@@ -1,0 +1,655 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.800
+So guys, we have finished our Python
+tutorial and now I will tell you about
+
+00:00:04.800 --> 00:00:08.000
+learning path if you want to go for web
+development
+
+00:00:08.000 --> 00:00:11.000
+Guys, what are you learning for Python?
+
+00:00:11.000 --> 00:00:15.083
+You should not think that I am only
+learning for web development or for
+
+00:00:15.083 --> 00:00:18.000
+machine learning or I am only learning for
+my exams
+
+00:00:18.000 --> 00:00:24.095
+This Python is a language where you can do
+almost everything and that is why the
+
+00:00:24.095 --> 00:00:26.000
+popularity of Python is increasing
+
+00:00:26.000 --> 00:00:29.000
+So now I will take you to my playlist
+
+00:00:29.000 --> 00:00:33.211
+First of all, I want to show you that
+there is a playlist for you, web
+
+00:00:33.211 --> 00:00:34.000
+development using Flask
+
+00:00:34.000 --> 00:00:39.000
+If you want to learn web development in
+Flask, then you can follow this series
+
+00:00:39.000 --> 00:00:44.000
+And from the beginning, I have taught you
+the whole deployment, by hosting on the
+
+00:00:44.000 --> 00:00:45.000
+domain purchase server
+
+00:00:45.000 --> 00:00:47.000
+I mean, it is a completely complete series
+
+00:00:47.000 --> 00:00:49.000
+Or I have taken the series to the
+conclusion
+
+00:00:49.000 --> 00:00:52.000
+I have started with an introduction, how
+websites work
+
+00:00:52.000 --> 00:00:55.000
+And then I have taken it to the conclusion
+
+00:00:55.000 --> 00:00:58.000
+The way I have taken this series to the
+completion, I have almost started
+
+00:00:58.000 --> 00:01:01.000
+There will be more videos in which there
+will be learning, path and conclusion
+
+00:01:01.000 --> 00:01:05.000
+And this series is also finished, but I
+want you to complete this series
+
+00:01:05.000 --> 00:01:08.000
+Now let's talk a little about web
+development
+
+00:01:08.000 --> 00:01:10.000
+What is web development first?
+
+00:01:10.000 --> 00:01:15.000
+If you have seen these videos of Flask,
+then I have told you in my first video
+
+00:01:15.000 --> 00:01:17.000
+And I will tell you again what is it?
+
+00:01:17.000 --> 00:01:19.000
+Client and server
+
+00:01:19.000 --> 00:01:20.000
+What is it?
+
+00:01:20.000 --> 00:01:22.000
+It is a relationship between client and
+server
+
+00:01:22.000 --> 00:01:24.000
+And who is the client?
+
+00:01:24.000 --> 00:01:25.000
+It is the browser
+
+00:01:25.000 --> 00:01:27.000
+Which I am in this case
+
+00:01:27.000 --> 00:01:28.000
+And what is YouTube.com?
+
+00:01:28.000 --> 00:01:29.000
+It is a server
+
+00:01:29.000 --> 00:01:33.000
+When I am saying from YouTube.com that my
+brother send me a playlist where the list
+
+00:01:33.000 --> 00:01:34.000
+is equal to this
+
+00:01:34.000 --> 00:01:35.000
+Then what will he do?
+
+00:01:35.000 --> 00:01:37.000
+He will see in his database
+
+00:01:37.000 --> 00:01:40.000
+And then he will match the details, match
+the sessions
+
+00:01:40.000 --> 00:01:42.000
+He will process all the data
+
+00:01:42.000 --> 00:01:43.000
+What will be the server?
+
+00:01:43.000 --> 00:01:45.000
+The server side will have a machine
+
+00:01:45.000 --> 00:01:49.000
+When I enter YouTube.com, first its IP
+address will be lost
+
+00:01:49.000 --> 00:01:53.000
+Then it will go to that machine where it
+has to be processed
+
+00:01:53.000 --> 00:01:55.000
+Then it will do back-end processing
+
+00:01:55.000 --> 00:01:58.000
+And then it will send me HTML content
+
+00:01:58.000 --> 00:02:01.000
+Which will pass my browser and show it
+
+00:02:01.000 --> 00:02:04.000
+So this is a whole process in which I am
+not going in detail
+
+00:02:04.000 --> 00:02:06.000
+But this is a simple thing, what is the
+client side?
+
+00:02:06.000 --> 00:02:07.000
+What is the server side?
+
+00:02:07.000 --> 00:02:10.000
+If I want to do anything in the client
+side, then what will I do?
+
+00:02:10.000 --> 00:02:13.000
+My server will send me JavaScript with
+HTML
+
+00:02:13.000 --> 00:02:15.000
+Which will help me to manipulate that HTML
+
+00:02:15.000 --> 00:02:18.000
+Now if I click here on this, then this
+will be done
+
+00:02:18.000 --> 00:02:20.000
+If I click here, then this will be done
+
+00:02:20.000 --> 00:02:21.000
+If I click there, then that will be done
+
+00:02:21.000 --> 00:02:22.000
+Who will tell me all these things?
+
+00:02:22.000 --> 00:02:24.000
+My server's
+
+00:02:24.000 --> 00:02:26.000
+The server was sent via JavaScript
+
+00:02:26.000 --> 00:02:27.000
+It will come in the browser
+
+00:02:27.000 --> 00:02:30.000
+And that JavaScript will tell me what to
+do
+
+00:02:30.000 --> 00:02:32.000
+How to do it when I click on something
+
+00:02:32.000 --> 00:02:35.000
+Now here because of Python, if you learn
+web development
+
+00:02:35.000 --> 00:02:36.000
+Then you have two options
+
+00:02:36.000 --> 00:02:38.000
+The first is Flash, the second is Django
+
+00:02:38.000 --> 00:02:40.000
+In these two, I will tell you the
+difference
+
+00:02:40.000 --> 00:02:42.000
+If you talk about speed, then Flash is
+faster
+
+00:02:42.000 --> 00:02:45.000
+And if you want to make something from the
+ground level
+
+00:02:45.000 --> 00:02:48.000
+And you want more control in your hands
+
+00:02:48.000 --> 00:02:51.000
+Then I will say that you use Flash
+
+00:02:51.000 --> 00:02:54.000
+But if you want something to be made
+
+00:02:54.000 --> 00:02:57.000
+And you get something like kitchen sink
+
+00:02:57.000 --> 00:02:59.000
+You have some cookbook
+
+00:02:59.000 --> 00:03:00.000
+Then what will we do?
+
+00:03:00.000 --> 00:03:01.000
+We will use Django
+
+00:03:01.000 --> 00:03:03.000
+If you want to create a simple website
+
+00:03:03.000 --> 00:03:06.000
+You want to learn very quick web
+development
+
+00:03:06.000 --> 00:03:08.000
+And you get something very simple
+
+00:03:08.000 --> 00:03:09.000
+Internally
+
+00:03:09.000 --> 00:03:10.000
+Then what will you do?
+
+00:03:10.000 --> 00:03:11.000
+We will use Django
+
+00:03:11.000 --> 00:03:13.000
+So the Flash is fast
+
+00:03:13.000 --> 00:03:14.000
+And there is a micro frame
+
+00:03:14.000 --> 00:03:15.000
+And what is Django?
+
+00:03:15.000 --> 00:03:18.000
+Some things are written in the back end
+
+00:03:18.000 --> 00:03:19.000
+So the code is a bit too much
+
+00:03:19.000 --> 00:03:20.000
+So sometimes it works slow
+
+00:03:20.000 --> 00:03:23.000
+But if you want more control in your hands
+
+00:03:23.000 --> 00:03:25.000
+Then I will say that you use Flash
+
+00:03:25.000 --> 00:03:26.000
+Use Django
+
+00:03:26.000 --> 00:03:28.000
+But if you are a beginner
+
+00:03:28.000 --> 00:03:30.000
+Then you will enjoy doing Django
+
+00:03:30.000 --> 00:03:32.000
+So you can choose one of them
+
+00:03:32.000 --> 00:03:34.000
+The videos on Django will be uploaded very
+soon
+
+00:03:34.000 --> 00:03:36.000
+If you have not subscribed to this channel
+
+00:03:36.000 --> 00:03:37.000
+Then do it
+
+00:03:37.000 --> 00:03:39.000
+If you want to watch Django's videos
+
+00:03:39.000 --> 00:03:40.000
+Hit the bell icon
+
+00:03:40.000 --> 00:03:42.000
+If you want to watch Django's videos
+
+00:03:42.000 --> 00:03:44.000
+Now let's talk about
+
+00:03:44.000 --> 00:03:46.000
+Why should we do web development
+
+00:03:46.000 --> 00:03:47.000
+So what happens is that
+
+00:03:47.000 --> 00:03:49.000
+There are many built-in libraries in
+Python
+
+00:03:49.000 --> 00:03:51.000
+There are many good things
+
+00:03:51.000 --> 00:03:53.000
+Like TensorFlow, TensorFlow Hub
+
+00:03:53.000 --> 00:03:54.000
+There are many other things
+
+00:03:54.000 --> 00:03:56.000
+Which you don't have to write with Scratch
+
+00:03:56.000 --> 00:03:58.000
+You can leverage them automatically
+
+00:03:58.000 --> 00:04:00.000
+So you live in Python
+
+00:04:00.000 --> 00:04:02.000
+And what happens is that
+
+00:04:02.000 --> 00:04:03.000
+Because Python has a programming language
+
+00:04:03.000 --> 00:04:06.000
+So you won't learn the back end
+programming language
+
+00:04:06.000 --> 00:04:08.000
+Like JavaScript
+
+00:04:08.000 --> 00:04:10.000
+Or if you want to learn PHP in the back
+end
+
+00:04:10.000 --> 00:04:12.000
+Then you can learn PHP
+
+00:04:12.000 --> 00:04:13.000
+But if you have learned Python
+
+00:04:13.000 --> 00:04:14.000
+Then why are you doing this
+
+00:04:14.000 --> 00:04:16.000
+Because Python is going very fast
+
+00:04:16.000 --> 00:04:18.000
+So you have to learn only one language
+
+00:04:18.000 --> 00:04:20.000
+And you have to set millions of marks
+
+00:04:20.000 --> 00:04:21.000
+You won't be able to set millions
+
+00:04:21.000 --> 00:04:22.000
+You can set two or three marks
+
+00:04:22.000 --> 00:04:25.000
+So you can keep this kind of mentality
+
+00:04:25.000 --> 00:04:27.000
+Another thing you can do
+
+00:04:27.000 --> 00:04:28.000
+Is that you can make some KPIs
+
+00:04:28.000 --> 00:04:30.000
+What does this mean by any KPIs
+
+00:04:30.000 --> 00:04:32.000
+For example, you have made some program
+
+00:04:32.000 --> 00:04:33.000
+And that program is very good
+
+00:04:33.000 --> 00:04:35.000
+Now you want to make an API
+
+00:04:35.000 --> 00:04:36.000
+What does API mean
+
+00:04:36.000 --> 00:04:38.000
+For example, you want to expose a URL
+
+00:04:38.000 --> 00:04:40.000
+Like API
+
+00:04:40.000 --> 00:04:42.000
+For example, you have made an
+
+00:04:42.000 --> 00:04:44.000
+SC website
+
+00:04:44.000 --> 00:04:46.000
+Which is giving all the data of Indian
+railways
+
+00:04:46.000 --> 00:04:47.000
+So your website is
+
+00:04:47.000 --> 00:04:48.000
+Indianrailways.com
+
+00:04:48.000 --> 00:04:49.000
+Slash
+
+00:04:49.000 --> 00:04:50.000
+Train number
+
+00:04:50.000 --> 00:04:51.000
+Slash
+
+00:04:51.000 --> 00:04:52.000
+And after that
+
+00:04:52.000 --> 00:04:53.000
+Status
+
+00:04:53.000 --> 00:04:54.000
+So by putting that
+
+00:04:54.000 --> 00:04:56.000
+You can give JSON to people
+
+00:04:56.000 --> 00:04:58.000
+And people can use your API
+
+00:04:58.000 --> 00:05:00.000
+And take JSON
+
+00:05:00.000 --> 00:05:02.000
+So here you can use
+
+00:05:02.000 --> 00:05:04.000
+A flask restful
+
+00:05:04.000 --> 00:05:06.000
+Or you can use a flask
+
+00:05:06.000 --> 00:05:07.000
+JSONify name
+
+00:05:07.000 --> 00:05:09.000
+I have told you in these videos
+
+00:05:09.000 --> 00:05:11.000
+You can watch these videos from the
+beginning
+
+00:05:11.000 --> 00:05:12.000
+You will understand it very well
+
+00:05:12.000 --> 00:05:14.000
+The way you have understood Python
+
+00:05:14.000 --> 00:05:16.000
+The way you have commented on it
+
+00:05:16.000 --> 00:05:18.000
+So now that Python
+
+00:05:18.000 --> 00:05:20.000
+Has to be executed in the browser
+
+00:05:20.000 --> 00:05:21.000
+Like I have told you earlier
+
+00:05:21.000 --> 00:05:22.000
+And I have told you in this series
+
+00:05:22.000 --> 00:05:23.000
+In the first video
+
+00:05:23.000 --> 00:05:25.000
+Python is not a language
+
+00:05:25.000 --> 00:05:27.000
+That is executed in the browser
+
+00:05:27.000 --> 00:05:28.000
+Python is executed in the server
+
+00:05:28.000 --> 00:05:30.000
+And it generates HTML, JavaScript, CSS
+
+00:05:30.000 --> 00:05:31.000
+Whatever the problem is
+
+00:05:31.000 --> 00:05:33.000
+And it gives it to the browser
+
+00:05:33.000 --> 00:05:35.000
+And it executes it in the browser
+
+00:05:35.000 --> 00:05:36.000
+Now here
+
+00:05:36.000 --> 00:05:38.000
+Because I am talking about learning
+
+00:05:38.000 --> 00:05:39.000
+I am telling you
+
+00:05:39.000 --> 00:05:40.000
+In web development
+
+00:05:40.000 --> 00:05:41.000
+What to learn
+
+00:05:41.000 --> 00:05:42.000
+What not to learn
+
+00:05:42.000 --> 00:05:43.000
+So I will tell you one more thing
+
+00:05:43.000 --> 00:05:45.000
+If you want to go to mail server
+
+00:05:45.000 --> 00:05:46.000
+Or by any chance
+
+00:05:46.000 --> 00:05:47.000
+Server administration
+
+00:05:47.000 --> 00:05:48.000
+If you want to go to that line
+
+00:05:48.000 --> 00:05:49.000
+Networking
+
+00:05:49.000 --> 00:05:51.000
+So you can watch about mail server
+
+00:05:51.000 --> 00:05:52.000
+Postfix
+
+00:05:52.000 --> 00:05:53.000
+Scorial
+
+00:05:53.000 --> 00:05:54.000
+And if you search on Google
+
+00:05:54.000 --> 00:05:56.000
+You will get more information
+
+00:05:56.000 --> 00:05:57.000
+So guys
+
+00:05:57.000 --> 00:05:58.000
+That's all
+
+00:05:58.000 --> 00:06:00.000
+I hope you liked the video
+
+00:06:00.000 --> 00:06:02.000
+How do you want to use Python
+
+00:06:02.000 --> 00:06:04.000
+Do let me know in the comment section
+
+00:06:04.000 --> 00:06:05.000
+As many people will tell me
+
+00:06:05.000 --> 00:06:06.000
+In the comment section
+
+00:06:06.000 --> 00:06:07.000
+Two things
+
+00:06:07.000 --> 00:06:08.000
+I get to know
+
+00:06:08.000 --> 00:06:09.000
+That you have seen this video
+
+00:06:09.000 --> 00:06:10.000
+And along with that
+
+00:06:10.000 --> 00:06:12.000
+I will give you a heart
+
+00:06:12.000 --> 00:06:13.000
+110% guarantee
+
+00:06:13.000 --> 00:06:14.000
+That I will give you a heart
+
+00:06:14.000 --> 00:06:15.000
+If you have told me in the comment
+
+00:06:15.000 --> 00:06:18.000
+Why do you want to learn Python
+
+00:06:18.000 --> 00:06:19.000
+So
+
+00:06:19.000 --> 00:06:20.000
+Like this video
+
+00:06:20.000 --> 00:06:21.000
+Subscribe to the channel
+
+00:06:21.000 --> 00:06:22.000
+You must have done
+
+00:06:22.000 --> 00:06:23.000
+Thank you so much guys
+
+00:06:23.000 --> 00:06:24.000
+For watching this video
+
+00:06:24.000 --> 00:06:25.000
+And I will see you next time

@@ -1,0 +1,1000 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.000
+In today's video, I will tell you how to
+raise your exception
+
+00:00:04.000 --> 00:00:07.000
+And what is the need to raise your
+exception
+
+00:00:07.000 --> 00:00:09.000
+So watch this video today
+
+00:00:09.000 --> 00:00:12.760
+And we will talk about it
+
+00:00:15.330 --> 00:00:19.330
+So without wasting time, I will make a new
+file in my python tuit
+
+00:00:19.330 --> 00:00:21.330
+And here I will write its name
+
+00:00:21.330 --> 00:00:24.330
+Raise tuit
+
+00:00:24.330 --> 00:00:26.330
+So I will tell you in python
+
+00:00:26.330 --> 00:00:28.330
+We have a keyword called raise
+
+00:00:28.330 --> 00:00:31.330
+So if you write raise in your pacham
+
+00:00:31.330 --> 00:00:33.330
+It will be colored and it will come
+
+00:00:33.330 --> 00:00:35.330
+Now what does it do about this keyword
+
+00:00:35.330 --> 00:00:37.330
+We will talk about it in this video
+
+00:00:37.330 --> 00:00:40.330
+So if you are using try accept
+
+00:00:40.330 --> 00:00:42.330
+Which I have already told you
+
+00:00:42.330 --> 00:00:45.330
+In my videos, I have told you a lot about
+try accept
+
+00:00:45.330 --> 00:00:47.330
+I had told you a basic try accept
+exception ending
+
+00:00:47.330 --> 00:00:49.330
+After that I had told you
+
+00:00:49.330 --> 00:00:51.330
+How to use try accept
+
+00:00:51.330 --> 00:00:53.330
+How to use else
+
+00:00:53.330 --> 00:00:56.330
+So the concept of exception ending was
+cleared
+
+00:00:56.330 --> 00:01:00.330
+But here the statement of raise is very
+important
+
+00:01:00.330 --> 00:01:02.330
+Raise is a built-in keyword in python
+
+00:01:02.330 --> 00:01:04.330
+And suppose I am taking an input
+
+00:01:04.330 --> 00:01:06.330
+I will demonstrate it to you
+
+00:01:06.330 --> 00:01:08.330
+Because the theory is good and practical
+
+00:01:08.330 --> 00:01:10.330
+So what is your name
+
+00:01:10.330 --> 00:01:12.330
+Suppose I ask your name
+
+00:01:12.330 --> 00:01:14.330
+And after that I will see
+
+00:01:14.330 --> 00:01:16.330
+If someone has put a number
+
+00:01:16.330 --> 00:01:18.330
+So I will write if A dot is numeric
+
+00:01:18.330 --> 00:01:20.330
+And suppose after that
+
+00:01:20.330 --> 00:01:22.330
+I have 1000 lines of code here
+
+00:01:22.330 --> 00:01:24.330
+I will write pass here
+
+00:01:24.330 --> 00:01:28.330
+Suppose I have 1000 lines here
+
+00:01:28.330 --> 00:01:32.330
+Which takes me 1 hour
+
+00:01:32.330 --> 00:01:34.330
+Which is a very strange word
+
+00:01:34.330 --> 00:01:36.330
+But suppose it takes 1 hour to run
+
+00:01:36.330 --> 00:01:38.330
+Now I will save one hour
+
+00:01:38.330 --> 00:01:40.330
+I don't want that when the input is not
+correct
+
+00:01:40.330 --> 00:01:42.330
+So what will I do by running 1000 lines
+
+00:01:42.330 --> 00:01:44.330
+So I will stop the program here
+
+00:01:44.330 --> 00:01:46.330
+So that the time of the user is saved
+
+00:01:46.330 --> 00:01:48.330
+And the resources of the user are saved
+
+00:01:48.330 --> 00:01:50.330
+And the load that will come on your server
+
+00:01:50.330 --> 00:01:52.330
+Which you will do in 1000 lines
+
+00:01:52.330 --> 00:01:54.330
+By doing this for 1 hour
+
+00:01:54.330 --> 00:01:56.330
+So what will I do
+
+00:01:56.330 --> 00:01:58.330
+What will I do here
+
+00:01:58.330 --> 00:02:00.330
+When I will tell you that this is a error
+
+00:02:00.330 --> 00:02:02.330
+I don't consider the number
+
+00:02:02.330 --> 00:02:04.330
+So what will I do here
+
+00:02:04.330 --> 00:02:06.330
+I will raise an exception
+
+00:02:06.330 --> 00:02:08.330
+And I will write here that
+
+00:02:08.330 --> 00:02:10.330
+Numbers are not allowed
+
+00:02:10.330 --> 00:02:12.330
+Now I will run it
+
+00:02:12.330 --> 00:02:14.330
+The reason I will run it
+
+00:02:14.330 --> 00:02:16.330
+You see here it is written here
+
+00:02:16.330 --> 00:02:18.330
+I have written 420
+
+00:02:18.330 --> 00:02:20.330
+It is called numbers are not allowed
+
+00:02:20.330 --> 00:02:22.330
+But if I write here
+
+00:02:22.330 --> 00:02:24.330
+Suppose Harry
+
+00:02:24.330 --> 00:02:26.330
+I will write below
+
+00:02:26.330 --> 00:02:28.330
+Print hello
+
+00:02:28.330 --> 00:02:30.330
+Let's use fstring
+
+00:02:30.330 --> 00:02:32.330
+Hello and after that I will write hello
+
+00:02:32.330 --> 00:02:34.330
+Now I will run it
+
+00:02:34.330 --> 00:02:36.330
+If I am writing a number
+
+00:02:36.330 --> 00:02:38.330
+There is an error here
+
+00:02:38.330 --> 00:02:40.330
+But if I am writing my name
+
+00:02:40.330 --> 00:02:42.330
+Then it says hello Harry
+
+00:02:42.330 --> 00:02:44.330
+So what is the benefit here
+
+00:02:44.330 --> 00:02:46.330
+The benefit is that I have stopped my
+program
+
+00:02:46.330 --> 00:02:48.330
+If the input is wrong
+
+00:02:48.330 --> 00:02:50.330
+So I have control
+
+00:02:50.330 --> 00:02:52.330
+That I say
+
+00:02:52.330 --> 00:02:54.330
+Whatever my user is looking at the console
+
+00:02:54.330 --> 00:02:56.330
+I will tell him that it is wrong
+
+00:02:56.330 --> 00:02:58.330
+You don't do this
+
+00:02:58.330 --> 00:03:00.330
+Now I will show you one more thing
+
+00:03:00.330 --> 00:03:02.330
+Let me give you one more example
+
+00:03:02.330 --> 00:03:04.330
+Suppose we have two numbers A and B
+
+00:03:04.330 --> 00:03:06.330
+It takes 10 minutes to calculate A
+
+00:03:06.330 --> 00:03:08.330
+It takes 10 minutes to calculate B
+
+00:03:08.330 --> 00:03:10.330
+It takes more than 10 minutes
+
+00:03:10.330 --> 00:03:12.330
+And it takes 30 seconds to calculate B
+
+00:03:12.330 --> 00:03:14.330
+So it takes 40 seconds
+
+00:03:14.330 --> 00:03:16.330
+It takes time to execute
+
+00:03:16.330 --> 00:03:18.330
+And after that the output
+
+00:03:18.330 --> 00:03:20.330
+A and B both
+
+00:03:20.330 --> 00:03:22.330
+So A is my result
+
+00:03:22.330 --> 00:03:24.330
+Suppose I have taken A
+
+00:03:24.330 --> 00:03:26.330
+And A is my zero
+
+00:03:26.330 --> 00:03:28.330
+So do I want to divide from zero
+
+00:03:28.330 --> 00:03:30.330
+No I don't want to
+
+00:03:30.330 --> 00:03:32.330
+So before calculating B
+
+00:03:32.330 --> 00:03:34.330
+I will raise the zero division error
+
+00:03:34.330 --> 00:03:36.330
+Now what is here
+
+00:03:36.330 --> 00:03:38.330
+There are some built in exceptions
+
+00:03:38.330 --> 00:03:40.330
+One is assertion error
+
+00:03:40.330 --> 00:03:42.330
+Attribute error, EOFR
+
+00:03:42.330 --> 00:03:44.330
+There are many errors
+
+00:03:44.330 --> 00:03:46.330
+Not implemented error
+
+00:03:46.330 --> 00:03:48.330
+Name error, memory error
+
+00:03:48.330 --> 00:03:50.330
+And you will get this if you search
+
+00:03:50.330 --> 00:03:52.330
+Built in exceptions on Google
+
+00:03:52.330 --> 00:03:54.330
+So I want you to see this page
+
+00:03:54.330 --> 00:03:56.330
+But for now I will do control f
+
+00:03:56.330 --> 00:03:58.330
+And I will write zero division error
+
+00:03:58.330 --> 00:04:00.330
+I am looking for zero division error
+
+00:04:00.330 --> 00:04:02.330
+Suppose I am raising zero division error
+
+00:04:02.330 --> 00:04:04.330
+If A equals to equals to zero
+
+00:04:04.330 --> 00:04:06.330
+I will say B is equal to
+
+00:04:06.330 --> 00:04:08.330
+Input and after that
+
+00:04:08.330 --> 00:04:10.330
+How much do you earn
+
+00:04:10.330 --> 00:04:12.330
+And with that
+
+00:04:12.330 --> 00:04:14.330
+If B becomes my zero
+
+00:04:14.330 --> 00:04:16.330
+I will stop the program here
+
+00:04:16.330 --> 00:04:18.330
+If B equals to equals to zero
+
+00:04:18.330 --> 00:04:20.330
+Raise zero division error
+
+00:04:20.330 --> 00:04:22.330
+And I will write here
+
+00:04:22.330 --> 00:04:24.330
+In the error of zero division
+
+00:04:24.330 --> 00:04:26.330
+That B is zero
+
+00:04:26.330 --> 00:04:28.330
+So
+
+00:04:28.330 --> 00:04:30.330
+Stopping the program
+
+00:04:30.330 --> 00:04:32.330
+So now it will be zero
+
+00:04:32.330 --> 00:04:34.330
+So why should I calculate
+
+00:04:34.330 --> 00:04:36.330
+When I know that zero division error
+
+00:04:36.330 --> 00:04:38.330
+Will be raised in the coming time
+
+00:04:38.330 --> 00:04:40.330
+Suppose I am writing here Harry
+
+00:04:40.330 --> 00:04:42.330
+And after that how much do you earn
+
+00:04:42.330 --> 00:04:44.330
+Suppose I write zero here
+
+00:04:44.330 --> 00:04:46.330
+If I have a string
+
+00:04:46.330 --> 00:04:48.330
+I will int it
+
+00:04:48.330 --> 00:04:50.330
+Because I had to typecasting here
+
+00:04:50.330 --> 00:04:52.330
+Now I will write here Harry
+
+00:04:52.330 --> 00:04:54.330
+And here
+
+00:04:54.330 --> 00:04:56.330
+Zero division error
+
+00:04:56.330 --> 00:04:58.330
+I am showing here
+
+00:04:58.330 --> 00:05:00.330
+I can put my custom message in zero
+division error
+
+00:05:00.330 --> 00:05:02.330
+So this syntax you remember
+
+00:05:02.330 --> 00:05:04.330
+If you want to raise a general exception
+
+00:05:04.330 --> 00:05:06.330
+Then you can raise this kind of exception
+
+00:05:06.330 --> 00:05:08.330
+I have a use
+
+00:05:08.330 --> 00:05:10.330
+Which is a very good use
+
+00:05:10.330 --> 00:05:12.330
+Of a raise statement
+
+00:05:12.330 --> 00:05:14.330
+You can raise the error
+
+00:05:14.330 --> 00:05:16.330
+I will give you one more example
+
+00:05:16.330 --> 00:05:18.330
+In try accept
+
+00:05:18.330 --> 00:05:20.330
+Before giving an example
+
+00:05:20.330 --> 00:05:22.330
+You have a task
+
+00:05:22.330 --> 00:05:24.330
+In the comment section below
+
+00:05:24.330 --> 00:05:26.330
+You have to pick two exceptions
+
+00:05:26.330 --> 00:05:28.330
+Pick two built-in exceptions
+
+00:05:28.330 --> 00:05:30.330
+And tell them a practical use
+
+00:05:30.330 --> 00:05:32.330
+Suppose I will read the key error
+
+00:05:32.330 --> 00:05:34.330
+And read the index error
+
+00:05:34.330 --> 00:05:36.330
+And I will write in Hindi
+
+00:05:36.330 --> 00:05:38.330
+I will dash the index error
+
+00:05:38.330 --> 00:05:40.330
+And I will write that when the list is
+small
+
+00:05:40.330 --> 00:05:44.330
+And you are trying to access the next
+element
+
+00:05:44.330 --> 00:05:46.330
+In this way you have to write
+
+00:05:46.330 --> 00:05:48.330
+Two exceptions in the comment
+
+00:05:48.330 --> 00:05:50.330
+And the comment section will be filled
+with exceptions
+
+00:05:50.330 --> 00:05:52.330
+And you will be able to read
+
+00:05:52.330 --> 00:05:54.330
+In Hindi what are the exceptions
+
+00:05:54.330 --> 00:05:56.330
+And I am also very excited for this
+
+00:05:56.330 --> 00:05:58.330
+As many people will comment
+
+00:05:58.330 --> 00:06:00.330
+And with the help of heart
+
+00:06:00.330 --> 00:06:02.330
+Your knowledge will be there
+
+00:06:02.330 --> 00:06:04.330
+And in the coming time
+
+00:06:04.330 --> 00:06:06.330
+When there will be many views
+
+00:06:06.330 --> 00:06:08.330
+And many people have completed this course
+
+00:06:08.330 --> 00:06:10.330
+You will get two exceptions
+
+00:06:10.330 --> 00:06:12.330
+And all exceptions will be covered
+
+00:06:12.330 --> 00:06:14.330
+Think about how exciting it will be
+
+00:06:14.330 --> 00:06:16.330
+I am very excited
+
+00:06:16.330 --> 00:06:18.330
+And I am also seeing how many people
+comment
+
+00:06:18.330 --> 00:06:20.330
+How many people ignore
+
+00:06:20.330 --> 00:06:22.330
+If you ignore this
+
+00:06:22.330 --> 00:06:24.330
+Then this is very wrong
+
+00:06:24.330 --> 00:06:26.330
+You have to pick two exceptions
+
+00:06:26.330 --> 00:06:28.330
+You have to finish your alas
+
+00:06:28.330 --> 00:06:30.330
+And search for built-in exceptions
+
+00:06:30.330 --> 00:06:32.330
+Open this page
+
+00:06:32.330 --> 00:06:34.330
+You have to pick two exceptions
+
+00:06:34.330 --> 00:06:36.330
+Which you will try to write
+
+00:06:36.330 --> 00:06:38.330
+I will write task
+
+00:06:38.330 --> 00:06:40.330
+Write about
+
+00:06:40.330 --> 00:06:42.330
+Built-in exceptions
+
+00:06:42.330 --> 00:06:44.330
+I will comment this
+
+00:06:44.330 --> 00:06:46.330
+I have taken an input
+
+00:06:46.330 --> 00:06:48.330
+I am writing c is equal to input
+
+00:06:48.330 --> 00:06:50.330
+I have taken input from the user
+
+00:06:50.330 --> 00:06:52.330
+Now what I am doing
+
+00:06:52.330 --> 00:06:54.330
+I am trying
+
+00:06:54.330 --> 00:06:56.330
+I have taken c
+
+00:06:56.330 --> 00:06:58.330
+But I am printing a
+
+00:06:58.330 --> 00:07:00.330
+The exception will be raised
+
+00:07:00.330 --> 00:07:02.330
+I will write accept
+
+00:07:02.330 --> 00:07:04.330
+Exception as e
+
+00:07:04.330 --> 00:07:06.330
+I will handle the exception
+
+00:07:06.330 --> 00:07:08.330
+And I will tell you that
+
+00:07:08.330 --> 00:07:10.330
+A is not present
+
+00:07:10.330 --> 00:07:12.330
+But if c is my Harry
+
+00:07:12.330 --> 00:07:14.330
+I will take the entire name
+
+00:07:14.330 --> 00:07:16.330
+So
+
+00:07:16.330 --> 00:07:18.330
+The company which has blocked Harry
+
+00:07:18.330 --> 00:07:20.330
+So what will they do
+
+00:07:20.330 --> 00:07:22.330
+They will raise the error
+
+00:07:22.330 --> 00:07:24.330
+That Harry is not allowed
+
+00:07:24.330 --> 00:07:26.330
+So which error will I raise
+
+00:07:26.330 --> 00:07:28.330
+I will see here
+
+00:07:28.330 --> 00:07:30.330
+The most apt here is value error
+
+00:07:30.330 --> 00:07:32.330
+When value error comes to us
+
+00:07:32.330 --> 00:07:34.330
+The value
+
+00:07:34.330 --> 00:07:36.330
+If there is no app
+
+00:07:36.330 --> 00:07:38.330
+Then we raise the value error
+
+00:07:38.330 --> 00:07:40.330
+If I write
+
+00:07:40.330 --> 00:07:42.330
+If b equals to
+
+00:07:42.330 --> 00:07:44.330
+I will write here Harry
+
+00:07:44.330 --> 00:07:46.330
+Raise value error
+
+00:07:46.330 --> 00:07:48.330
+I will write here
+
+00:07:48.330 --> 00:07:50.330
+Harry is blocked
+
+00:07:50.330 --> 00:07:52.330
+He is not allowed
+
+00:07:52.330 --> 00:07:54.330
+Suppose this company has blocked Harry
+
+00:07:54.330 --> 00:07:56.330
+And
+
+00:07:56.330 --> 00:07:58.330
+c is equal to Harry
+
+00:07:58.330 --> 00:08:00.330
+I am taking c
+
+00:08:00.330 --> 00:08:02.330
+Suppose this exception
+
+00:08:02.330 --> 00:08:04.330
+Suppose I am handling
+
+00:08:04.330 --> 00:08:06.330
+If I go to accept
+
+00:08:06.330 --> 00:08:08.330
+I will handle the exception
+
+00:08:08.330 --> 00:08:10.330
+I will print here
+
+00:08:10.330 --> 00:08:12.330
+A
+
+00:08:12.330 --> 00:08:14.330
+Is not defined
+
+00:08:14.330 --> 00:08:16.330
+Or not A
+
+00:08:16.330 --> 00:08:18.330
+I will write variable is not defined
+
+00:08:18.330 --> 00:08:20.330
+But before that
+
+00:08:20.330 --> 00:08:22.330
+I am checking if c is Harry
+
+00:08:22.330 --> 00:08:24.330
+If c is Harry then I don't want my problem
+
+00:08:24.330 --> 00:08:26.330
+Because Harry is blocked
+
+00:08:26.330 --> 00:08:28.330
+But if Harry is not blocked
+
+00:08:28.330 --> 00:08:30.330
+My examples
+
+00:08:30.330 --> 00:08:32.330
+Sometimes they are funny
+
+00:08:32.330 --> 00:08:34.330
+And sometimes they are weird
+
+00:08:34.330 --> 00:08:36.330
+But the concept
+
+00:08:36.330 --> 00:08:38.330
+Is important
+
+00:08:38.330 --> 00:08:40.330
+For example
+
+00:08:40.330 --> 00:08:42.330
+Because you have talent
+
+00:08:42.330 --> 00:08:44.330
+I don't have the talent to make examples
+
+00:08:44.330 --> 00:08:46.330
+So I will make funny examples
+
+00:08:46.330 --> 00:08:48.330
+I will run it
+
+00:08:48.330 --> 00:08:50.330
+Suppose I write
+
+00:08:50.330 --> 00:08:52.330
+The exception is handled
+
+00:08:52.330 --> 00:08:54.330
+If I write
+
+00:08:54.330 --> 00:08:56.330
+Hindustani
+
+00:08:56.330 --> 00:08:58.330
+Supporter
+
+00:08:58.330 --> 00:09:00.330
+Rohan
+
+00:09:00.330 --> 00:09:02.330
+Das, Deepak, Deva,
+
+00:09:02.330 --> 00:09:04.330
+Rays, Skill, F
+
+00:09:04.330 --> 00:09:06.330
+Suppose I write this
+
+00:09:06.330 --> 00:09:08.330
+But if I write
+
+00:09:08.330 --> 00:09:10.330
+The name of this criminal
+
+00:09:10.330 --> 00:09:12.330
+The name of this criminal is Harry
+
+00:09:12.330 --> 00:09:14.330
+Let's see what is happening here
+
+00:09:14.330 --> 00:09:16.330
+There are many interesting things here
+
+00:09:16.330 --> 00:09:18.330
+I have raised two exceptions
+
+00:09:18.330 --> 00:09:20.330
+I have raised my manual exception
+
+00:09:20.330 --> 00:09:22.330
+Along with that
+
+00:09:22.330 --> 00:09:24.330
+The first exception
+
+00:09:24.330 --> 00:09:26.330
+I have raised it
+
+00:09:26.330 --> 00:09:28.330
+But my name is not defined
+
+00:09:28.330 --> 00:09:30.330
+After that
+
+00:09:30.330 --> 00:09:32.330
+When I tried to handle it
+
+00:09:32.330 --> 00:09:34.330
+I raised this exception
+
+00:09:34.330 --> 00:09:36.330
+So if I want
+
+00:09:36.330 --> 00:09:38.330
+This exception to occur
+
+00:09:38.330 --> 00:09:40.330
+Then I will
+
+00:09:40.330 --> 00:09:42.330
+Raise value error
+
+00:09:42.330 --> 00:09:44.330
+Harry is blocked
+
+00:09:44.330 --> 00:09:46.330
+So what will happen
+
+00:09:46.330 --> 00:09:48.330
+When it was handled
+
+00:09:48.330 --> 00:09:50.330
+The exception was here
+
+00:09:50.330 --> 00:09:52.330
+And the user who is using
+
+00:09:52.330 --> 00:09:54.330
+Appropriate action will be able to take it
+
+00:09:54.330 --> 00:09:56.330
+Guys, I have given you a task in this
+video
+
+00:09:56.330 --> 00:09:58.330
+And I don't want you to ignore this task
+
+00:09:58.330 --> 00:10:00.330
+Because this course is free
+
+00:10:00.330 --> 00:10:02.330
+It doesn't mean that you will not exercise
+
+00:10:02.330 --> 00:10:04.330
+You will not do task
+
+00:10:04.330 --> 00:10:06.330
+Whenever we buy something
+
+00:10:06.330 --> 00:10:08.330
+Or give money for the classroom program
+
+00:10:08.330 --> 00:10:10.330
+Then we do all the tasks
+
+00:10:10.330 --> 00:10:12.330
+But if anything comes free
+
+00:10:12.330 --> 00:10:14.330
+Then we think let's take it for granted
+
+00:10:14.330 --> 00:10:16.330
+But don't do that
+
+00:10:16.330 --> 00:10:18.330
+I have told you two built-in exceptions
+
+00:10:18.330 --> 00:10:20.330
+I have to tell you in the comment section
+
+00:10:20.330 --> 00:10:22.330
+Whatever you want to write
+
+00:10:22.330 --> 00:10:24.330
+But these two built-in exceptions
+
+00:10:24.330 --> 00:10:26.330
+I have to comment on all of them
+
+00:10:26.330 --> 00:10:28.330
+I never emphasize
+
+00:10:28.330 --> 00:10:30.330
+I want you to comment on the exception
+
+00:10:30.330 --> 00:10:32.330
+And I want to see
+
+00:10:32.330 --> 00:10:34.330
+I will give everyone a heart
+
+00:10:34.330 --> 00:10:36.330
+And I will reply
+
+00:10:36.330 --> 00:10:38.330
+If you have any questions
+
+00:10:38.330 --> 00:10:40.330
+Then reply will be given
+
+00:10:40.330 --> 00:10:42.330
+So for now, like this video
+
+00:10:42.330 --> 00:10:44.330
+And our Python programming
+
+00:10:44.330 --> 00:10:46.330
+People have accessed the playlist
+
+00:10:46.330 --> 00:10:48.330
+And it has been 12,000 views in a very
+short time
+
+00:10:48.330 --> 00:10:50.330
+So people are taking advantage of it
+
+00:10:50.330 --> 00:10:52.330
+I am feeling very good
+
+00:10:52.330 --> 00:10:54.330
+And I feel very good when people comment
+
+00:10:54.330 --> 00:10:56.330
+They tell me that
+
+00:10:56.330 --> 00:10:58.330
+They couldn't learn in their coaching
+
+00:10:58.330 --> 00:11:00.330
+They couldn't learn by giving money
+
+00:11:00.330 --> 00:11:02.330
+They couldn't learn from paid courses
+
+00:11:02.330 --> 00:11:04.330
+They are learning in Hindi
+
+00:11:04.330 --> 00:11:06.330
+I feel very good
+
+00:11:06.330 --> 00:11:08.330
+Keep commenting like this
+
+00:11:08.330 --> 00:11:10.330
+You get a lot of motivation
+
+00:11:10.330 --> 00:11:12.330
+To make more videos
+
+00:11:12.330 --> 00:11:14.330
+That's all for now
+
+00:11:14.330 --> 00:11:16.330
+Thank you so much for watching this video

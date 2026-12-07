@@ -1,0 +1,533 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.360
+Guys, today's topic is called Funny Names
+
+00:00:03.360 --> 00:00:06.240
+And we will do some funny names in this
+topic
+
+00:00:06.240 --> 00:00:09.360
+So, let me tell you what is the problem
+statement in this video
+
+00:00:09.360 --> 00:00:13.760
+See, what is the result of your school?
+
+00:00:13.760 --> 00:00:16.560
+So, the result of your school is that
+everyone is not happy
+
+00:00:16.560 --> 00:00:18.640
+Because you are the topper
+
+00:00:18.640 --> 00:00:21.760
+And the other people are not the topper,
+their marks are also less
+
+00:00:21.760 --> 00:00:25.200
+So, you have decided to write a Python
+program
+
+00:00:25.200 --> 00:00:27.040
+Which is to make people laugh
+
+00:00:27.040 --> 00:00:29.040
+Yes, to make people laugh
+
+00:00:29.040 --> 00:00:33.040
+So, here a lot of people ask me which
+series I am going to
+
+00:00:33.040 --> 00:00:36.480
+I am going to the series of Python
+Programming for Absolute Beginners
+
+00:00:36.480 --> 00:00:38.480
+And along with that, I would like to tell
+you
+
+00:00:38.480 --> 00:00:40.480
+And also, please check out the channel
+from many courses
+
+00:00:40.480 --> 00:00:42.480
+And if you like it, then do subscribe
+
+00:00:42.480 --> 00:00:44.480
+Okay, I will move ahead with the video
+
+00:00:44.480 --> 00:00:46.480
+See, the problem content is
+
+00:00:46.480 --> 00:00:50.080
+That we will be given some name
+
+00:00:50.080 --> 00:00:52.880
+And we will jumble them and make them
+funny names
+
+00:00:52.880 --> 00:00:54.880
+For example, someone gave Rohan Das
+
+00:00:54.880 --> 00:00:56.480
+Shubham Agarwal
+
+00:00:56.480 --> 00:00:57.680
+Ritesh Arora
+
+00:00:57.680 --> 00:00:58.640
+Rohan Arora
+
+00:00:58.640 --> 00:00:59.680
+Shubham Das
+
+00:00:59.680 --> 00:01:01.680
+Make some names like this
+
+00:01:01.680 --> 00:01:03.680
+So, you have to do something like this
+
+00:01:03.680 --> 00:01:05.680
+I will write that statement
+
+00:01:05.680 --> 00:01:07.680
+It is result day at school
+
+00:01:07.680 --> 00:01:14.080
+And not everyone is happy
+
+00:01:14.080 --> 00:01:16.080
+Everyone is not happy
+
+00:01:16.080 --> 00:01:18.080
+Okay?
+
+00:01:18.080 --> 00:01:22.080
+You decided to make your friends laugh
+
+00:01:22.080 --> 00:01:28.080
+By jumbling their names
+
+00:01:28.080 --> 00:01:32.080
+Come up with some funny names
+
+00:01:32.080 --> 00:01:34.080
+So, you said to make some funny names
+
+00:01:34.080 --> 00:01:36.080
+And make people laugh
+
+00:01:36.080 --> 00:01:38.080
+So that the people who are not happy
+
+00:01:38.080 --> 00:01:40.080
+Can be happy
+
+00:01:40.080 --> 00:01:42.080
+You are doing a good job
+
+00:01:42.080 --> 00:01:46.080
+Your program should take the
+
+00:01:46.080 --> 00:01:48.080
+Number of names
+
+00:01:48.080 --> 00:01:54.080
+And the names separated by space as input
+
+00:01:54.080 --> 00:02:00.080
+So, the output should be funny names
+
+00:02:00.080 --> 00:02:02.080
+In the same order
+
+00:02:02.080 --> 00:02:06.080
+So, you should have funny names in the
+same order
+
+00:02:06.080 --> 00:02:08.080
+Let me show you an example
+
+00:02:08.080 --> 00:02:12.080
+The input is like this
+
+00:02:12.080 --> 00:02:16.080
+And the number of friends
+
+00:02:16.080 --> 00:02:18.080
+So, you have to tell how many friends
+
+00:02:18.080 --> 00:02:22.080
+And how many people you want to print
+funny names
+
+00:02:22.080 --> 00:02:24.080
+So, I have given 3 names
+
+00:02:24.080 --> 00:02:32.080
+So, enter the name of your friends
+
+00:02:32.080 --> 00:02:34.080
+So, it will tell you to enter the names
+
+00:02:34.080 --> 00:02:35.080
+Okay?
+
+00:02:35.080 --> 00:02:36.080
+Now, you will enter the names
+
+00:02:36.080 --> 00:02:43.100
+Like you did
+
+00:02:43.100 --> 00:02:45.100
+And after that, you have to add the names
+
+00:02:45.100 --> 00:02:47.100
+Because you have given 3 names
+
+00:02:47.100 --> 00:02:49.100
+So, I will add them
+
+00:02:49.100 --> 00:02:51.100
+Okay? So, the output should be like this
+
+00:02:51.100 --> 00:02:54.450
+Okay?
+
+00:02:54.450 --> 00:02:56.450
+Rohan Arora
+
+00:02:56.450 --> 00:02:58.450
+So, Shubham Arora
+
+00:02:58.450 --> 00:03:00.450
+And Rohan Agarwal
+
+00:03:00.450 --> 00:03:03.920
+Okay?
+
+00:03:03.920 --> 00:03:05.920
+So, I did something like this
+
+00:03:05.920 --> 00:03:07.920
+So, Shubham Arora
+
+00:03:07.920 --> 00:03:09.920
+And Ritesh Das
+
+00:03:09.920 --> 00:03:11.920
+And Rohan Agarwal
+
+00:03:11.920 --> 00:03:13.920
+So, you have to jumble it
+
+00:03:13.920 --> 00:03:15.920
+Now, I will post its solution very soon
+
+00:03:15.920 --> 00:03:17.920
+So, you guys wait
+
+00:03:17.920 --> 00:03:19.920
+And its solution will come
+
+00:03:19.920 --> 00:03:21.920
+Because in some comments, they also say
+
+00:03:21.920 --> 00:03:23.920
+Where is the question of your answer
+
+00:03:23.920 --> 00:03:25.920
+Where is the question of your answer
+
+00:03:25.920 --> 00:03:27.920
+So, try it first
+
+00:03:27.920 --> 00:03:29.920
+And the difficulty level will be medium
+
+00:03:29.920 --> 00:03:34.580
+And I want to keep it at 20 points
+
+00:03:34.580 --> 00:03:36.580
+Okay?
+
+00:03:36.580 --> 00:03:38.580
+So, the title of the problem is funny
+names
+
+00:03:38.580 --> 00:03:43.360
+So, I will write it
+
+00:03:43.360 --> 00:03:45.360
+So, if you want me to give you a hint
+
+00:03:45.360 --> 00:03:47.360
+I will give you a little hint
+
+00:03:47.360 --> 00:03:49.360
+I will not give you a big hint
+
+00:03:49.360 --> 00:03:51.360
+Look, you have to do it
+
+00:03:51.360 --> 00:03:53.360
+First, generate a random number
+
+00:03:53.360 --> 00:03:55.360
+Okay?
+
+00:03:55.360 --> 00:03:57.360
+You have to generate a random number
+
+00:03:57.360 --> 00:03:59.360
+You have to do the swapping of Ritesh
+
+00:03:59.360 --> 00:04:01.360
+You have to choose one of these names
+
+00:04:01.360 --> 00:04:03.360
+Which you are going to give
+
+00:04:03.360 --> 00:04:05.360
+So, you have to do the swapping of Ritesh
+
+00:04:05.360 --> 00:04:07.360
+With its second name
+
+00:04:07.360 --> 00:04:09.360
+Then, you have to generate a random number
+
+00:04:09.360 --> 00:04:11.360
+And take the last name
+
+00:04:11.360 --> 00:04:13.360
+But before that, you have to
+
+00:04:13.360 --> 00:04:15.360
+Use the split function
+
+00:04:15.360 --> 00:04:17.360
+Of python
+
+00:04:17.360 --> 00:04:19.360
+What you have to do
+
+00:04:19.360 --> 00:04:21.360
+You have to collect the first name and
+last name
+
+00:04:21.360 --> 00:04:23.360
+So, how you do that
+
+00:04:23.360 --> 00:04:25.360
+You have to see this
+
+00:04:25.360 --> 00:04:27.360
+And also, if you consider someone's name
+
+00:04:27.360 --> 00:04:29.360
+Ritesh Kumar Singh
+
+00:04:29.360 --> 00:04:31.360
+So, how you
+
+00:04:31.360 --> 00:04:33.360
+Will get the first name
+
+00:04:33.360 --> 00:04:35.360
+And get the last name
+
+00:04:35.360 --> 00:04:37.360
+You will have to do some sort of handling
+
+00:04:37.360 --> 00:04:39.360
+So, you can do that
+
+00:04:39.360 --> 00:04:41.360
+So, I will meet you in its solution
+
+00:04:41.360 --> 00:04:43.360
+To solve the exact procedure
+
+00:04:43.360 --> 00:04:45.360
+But I want you to try it
+
+00:04:45.360 --> 00:04:47.360
+And solve it
+
+00:04:47.360 --> 00:04:49.360
+Try not to solve it
+
+00:04:49.360 --> 00:04:51.360
+Because I can guarantee you
+
+00:04:51.360 --> 00:04:53.360
+I can guarantee you 100%
+
+00:04:53.360 --> 00:04:55.360
+That if you have seen the codes
+
+00:04:55.360 --> 00:04:57.360
+For absolute beginners
+
+00:04:57.360 --> 00:04:59.360
+Definitely, you will be able to solve this
+problem
+
+00:04:59.360 --> 00:05:01.360
+I guarantee you
+
+00:05:01.360 --> 00:05:03.360
+If you have completed this course
+
+00:05:03.360 --> 00:05:05.360
+So, I will say that
+
+00:05:05.360 --> 00:05:07.360
+If you have not yet
+
+00:05:07.360 --> 00:05:09.360
+Accessed this playlist
+
+00:05:09.360 --> 00:05:11.360
+And do like this video
+
+00:05:11.360 --> 00:05:13.360
+If you like videos
+
+00:05:13.360 --> 00:05:15.360
+And you want me to meet more courses
+
+00:05:15.360 --> 00:05:17.360
+In other languages
+
+00:05:17.360 --> 00:05:19.360
+Or in python
+
+00:05:19.360 --> 00:05:21.360
+Because if you do not comment
+
+00:05:21.360 --> 00:05:23.360
+Then it is guaranteed that I will not make
+
+00:05:23.360 --> 00:05:25.360
+You will comment
+
+00:05:25.360 --> 00:05:27.360
+I will see it, plan it
+
+00:05:27.360 --> 00:05:29.360
+And soon I will make it
+
+00:05:29.360 --> 00:05:31.360
+So, that is why I say that
+
+00:05:31.360 --> 00:05:33.360
+If you have commented
+
+00:05:33.360 --> 00:05:35.360
+That it will reach me
+
+00:05:35.360 --> 00:05:37.360
+And I will think of making videos
+
+00:05:37.360 --> 00:05:39.360
+So, in this comment, you can tell me
+
+00:05:39.360 --> 00:05:41.360
+Which video to make
+
+00:05:41.360 --> 00:05:43.360
+And do like this video
+
+00:05:43.360 --> 00:05:45.360
+And share this playlist
+
+00:05:45.360 --> 00:05:47.360
+With your friends, WhatsApp, Facebook
+
+00:05:47.360 --> 00:05:49.360
+Where you have contact with the programmer
+
+00:05:49.360 --> 00:05:51.360
+I want you to share this playlist
+
+00:05:51.360 --> 00:05:53.360
+I had made this course
+
+00:05:53.360 --> 00:05:55.360
+I had made this
+
+00:05:55.360 --> 00:05:57.360
+Seeing your comments
+
+00:05:57.360 --> 00:05:59.360
+That many courses are available
+
+00:05:59.360 --> 00:06:01.360
+And all the paid courses are very
+expensive
+
+00:06:01.360 --> 00:06:03.360
+And there is nothing in Hindi
+
+00:06:03.360 --> 00:06:05.360
+Make it in Hindi
+
+00:06:05.360 --> 00:06:07.360
+People used to tell me to make paid
+
+00:06:07.360 --> 00:06:09.360
+But I am writing it for free
+
+00:06:09.360 --> 00:06:11.360
+I said that it is not
+
+00:06:11.360 --> 00:06:13.360
+It is a python basics
+
+00:06:13.360 --> 00:06:15.360
+And I want everyone to reach more people
+
+00:06:15.360 --> 00:06:17.360
+So, I said that it will be uploaded on
+YouTube
+
+00:06:17.360 --> 00:06:19.360
+If you want me to bring more courses
+
+00:06:19.360 --> 00:06:21.360
+Then kindly tell me
+
+00:06:21.360 --> 00:06:23.360
+Share this playlist
+
+00:06:23.360 --> 00:06:25.360
+So, that is it for this video
+
+00:06:25.360 --> 00:06:27.360
+Don't forget to like this video
+
+00:06:27.360 --> 00:06:29.360
+Thank you so much for watching this video
+
+00:06:29.360 --> 00:06:31.360
+I will meet you in its solution
+
+00:06:31.360 --> 00:06:33.360
+I have given in the description below
+
+00:06:33.360 --> 00:06:35.360
+The statement of the problem
+
+00:06:35.360 --> 00:06:37.360
+You can click on the link and go
+
+00:06:37.360 --> 00:06:39.360
+Thank you so much guys
+
+00:06:39.360 --> 00:06:41.360
+And I will see you next time

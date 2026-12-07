@@ -1,0 +1,976 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.380
+What is above you once again guys, today
+we are going to look at problem number 7
+
+00:00:03.380 --> 00:00:07.220
+First of all guys, you guys are liking our
+problem series
+
+00:00:07.220 --> 00:00:10.120
+and it is very good and I will tell you
+why it is good
+
+00:00:10.120 --> 00:00:13.060
+It is not good for me, it is good for you
+guys
+
+00:00:13.060 --> 00:00:15.740
+Because when you start enjoying the
+problem
+
+00:00:15.740 --> 00:00:18.140
+No matter how many people think that this
+series is exciting
+
+00:00:18.140 --> 00:00:19.720
+I am talking for those people
+
+00:00:19.720 --> 00:00:23.240
+Whoever thinks that this series is
+exciting, they have learnt it from python
+
+00:00:23.240 --> 00:00:24.840
+I will tell you why
+
+00:00:24.840 --> 00:00:27.560
+If you are solving a problem and you are
+enjoying it
+
+00:00:27.560 --> 00:00:29.360
+That means you have understood the concept
+
+00:00:29.360 --> 00:00:32.820
+And one more thing I will tell you, the
+more problems you will solve
+
+00:00:32.820 --> 00:00:36.120
+The more you will be able to upgrade your
+skills
+
+00:00:36.120 --> 00:00:38.180
+That is why I am telling you to solve the
+problems
+
+00:00:38.180 --> 00:00:40.100
+That is why I am making this series
+
+00:00:40.100 --> 00:00:43.140
+That is why I am adding python practice
+problems
+
+00:00:43.140 --> 00:00:45.420
+So many of you guys liked it, thank you so
+much
+
+00:00:45.420 --> 00:00:49.060
+Someone also wrote that I did not get any
+good python problem on the internet
+
+00:00:49.060 --> 00:00:52.760
+So I am telling you right, I did not get
+any good python problem on the internet
+
+00:00:52.760 --> 00:00:54.240
+If you know then do let me know
+
+00:00:54.240 --> 00:00:58.880
+And here we will solve the python problems
+in Hindi on the code
+
+00:00:59.080 --> 00:01:01.080
+That is why no good thing can happen
+
+00:01:01.080 --> 00:01:04.360
+And I will tell you again that I am making
+all these problems myself
+
+00:01:04.360 --> 00:01:08.840
+And I am making this by assuming that you
+guys have seen the course
+
+00:01:08.840 --> 00:01:12.000
+So according to this course, if you have
+done the course once
+
+00:01:12.000 --> 00:01:15.099
+And after that you are solving the
+problem, then you should not have any
+
+00:01:15.099 --> 00:01:15.499
+problem
+
+00:01:15.509 --> 00:01:18.436
+But what I am doing is, I am making a
+solution so that you guys do not have any
+
+00:01:18.436 --> 00:01:18.836
+problem
+
+00:01:18.846 --> 00:01:21.360
+So I will do here, I will open my word
+
+00:01:21.360 --> 00:01:24.560
+And here there is python problem 7
+
+00:01:24.560 --> 00:01:27.880
+So I will write python problem 7 and I
+will keep it as 20 points
+
+00:01:27.920 --> 00:01:30.640
+And its difficulty level will be a little
+medium
+
+00:01:30.640 --> 00:01:32.960
+So this time we are updating the
+difficulty level a little bit
+
+00:01:32.960 --> 00:01:38.960
+But according to this, so here I am
+keeping the name search engine
+
+00:01:38.960 --> 00:01:41.760
+It is not that you guys have to make a
+search engine like Google
+
+00:01:41.760 --> 00:01:44.720
+According to this, I am saying again that
+do not be afraid of the name
+
+00:01:44.720 --> 00:01:45.880
+I have not kept anything in the name
+
+00:01:45.880 --> 00:01:48.400
+I keep the name only to bring excitement
+
+00:01:48.400 --> 00:01:51.600
+So now what we will do here is, we will
+write the statement of the problem
+
+00:01:51.600 --> 00:01:55.160
+So I will explain the problem in the first
+language
+
+00:01:55.480 --> 00:01:57.720
+Look, Google search is basically what
+Google does
+
+00:01:57.720 --> 00:02:00.920
+Suppose you are starting a search engine,
+any software is being made
+
+00:02:00.920 --> 00:02:01.760
+So what happens first?
+
+00:02:01.760 --> 00:02:05.360
+First of all, you will make a thing that
+matches word by word
+
+00:02:05.360 --> 00:02:07.200
+The first step will be this
+
+00:02:07.200 --> 00:02:11.853
+Means you do not know anything, you will
+say that I have to bring some pages from
+
+00:02:11.853 --> 00:02:12.400
+the web
+
+00:02:12.400 --> 00:02:13.280
+Take it out well
+
+00:02:13.280 --> 00:02:14.400
+So what will you do?
+
+00:02:14.400 --> 00:02:16.680
+First of all, you will index all the web
+
+00:02:16.680 --> 00:02:19.880
+Once you have indexed the web, I am
+telling you in a very naive way
+
+00:02:19.880 --> 00:02:21.880
+There is no detail in making a search
+engine
+
+00:02:21.880 --> 00:02:23.640
+You have indexed it, what you have done
+
+00:02:23.640 --> 00:02:25.920
+You have made an index with all its
+content
+
+00:02:25.920 --> 00:02:29.640
+After that, you will see that any user has
+typed a word
+
+00:02:29.640 --> 00:02:31.960
+So what does that word match the most?
+
+00:02:31.960 --> 00:02:35.000
+So you take this out and pull out the
+results
+
+00:02:35.000 --> 00:02:36.480
+So if there is nothing, you will get
+something
+
+00:02:36.480 --> 00:02:39.640
+The basic websites that are used to search
+
+00:02:39.640 --> 00:02:41.360
+Including codewithherry.com
+
+00:02:41.360 --> 00:02:44.200
+So if you go to codewithherry.com
+
+00:02:44.200 --> 00:02:45.880
+I am telling you to explain
+
+00:02:45.880 --> 00:02:47.800
+Suppose you have searched on yourself
+
+00:02:47.800 --> 00:02:49.000
+Python, okay?
+
+00:02:49.000 --> 00:02:50.560
+Suppose Python has searched only
+
+00:02:50.560 --> 00:02:51.520
+So what are you doing here?
+
+00:02:51.520 --> 00:02:52.760
+You are matching word by word
+
+00:02:52.760 --> 00:02:55.480
+Now it is not that I cannot make an
+advanced search engine
+
+00:02:55.480 --> 00:02:57.320
+But I did not get the time
+
+00:02:57.320 --> 00:02:58.360
+So what did I do?
+
+00:02:58.360 --> 00:02:59.960
+I said, let's search
+
+00:02:59.960 --> 00:03:01.160
+At least you have written here
+
+00:03:01.160 --> 00:03:03.040
+Flash Python
+
+00:03:03.040 --> 00:03:05.880
+So at least you have not seen the result
+of Flash Python
+
+00:03:05.880 --> 00:03:07.360
+So word by word matching
+
+00:03:07.360 --> 00:03:08.640
+It was not possible for Flash Python
+
+00:03:08.640 --> 00:03:09.760
+So what will you write?
+
+00:03:09.760 --> 00:03:11.560
+So look here, the detail of Flash
+
+00:03:11.560 --> 00:03:14.520
+So this search engine is not always
+successful
+
+00:03:14.520 --> 00:03:17.000
+But for a starter, for a beginner
+
+00:03:17.000 --> 00:03:17.960
+This is a very good problem
+
+00:03:17.960 --> 00:03:19.920
+So let's see what the problem is
+
+00:03:20.000 --> 00:03:24.400
+You are given few sentences
+
+00:03:24.400 --> 00:03:27.400
+Now these sentences are given a lot as a
+list
+
+00:03:27.400 --> 00:03:28.160
+Okay?
+
+00:03:28.160 --> 00:03:30.280
+So I will write it in the bracket
+
+00:03:30.280 --> 00:03:32.280
+List of sentences
+
+00:03:32.280 --> 00:03:35.160
+So you are given a Python list of
+sentences
+
+00:03:35.160 --> 00:03:36.040
+So I will write it here
+
+00:03:36.040 --> 00:03:38.040
+Python list of sentences
+
+00:03:38.040 --> 00:03:39.840
+Python list of sentences
+
+00:03:39.840 --> 00:03:42.200
+Out of these sentences, what you have to
+do?
+
+00:03:42.200 --> 00:03:43.600
+If any user gives input
+
+00:03:43.600 --> 00:03:46.040
+So out of these sentences
+
+00:03:46.080 --> 00:03:49.440
+The words that we will search
+
+00:03:49.440 --> 00:03:50.600
+Any language we will search
+
+00:03:50.600 --> 00:03:52.040
+We have searched Python
+
+00:03:52.040 --> 00:03:56.560
+And in this, we have 7 such questions
+
+00:03:56.560 --> 00:03:58.160
+Sorry, questions are called sentences
+
+00:03:58.160 --> 00:03:59.360
+In which there is Python
+
+00:03:59.360 --> 00:04:02.000
+So you have to pull out all of them
+
+00:04:02.000 --> 00:04:04.760
+In decreasing order of the relevance
+
+00:04:04.760 --> 00:04:05.520
+Okay?
+
+00:04:05.520 --> 00:04:11.000
+You have to pull out the sentences
+
+00:04:11.160 --> 00:04:17.880
+Matching a query inputted by the user
+
+00:04:17.880 --> 00:04:22.990
+So I will write the query as a user
+
+00:04:22.990 --> 00:04:28.150
+Take a sentence
+
+00:04:28.150 --> 00:04:31.710
+As a...
+
+00:04:31.710 --> 00:04:33.190
+Take a string
+
+00:04:33.190 --> 00:04:36.150
+I will write the query string here
+
+00:04:36.150 --> 00:04:37.750
+Take a query string
+
+00:04:37.750 --> 00:04:43.070
+Take a query string as input from the user
+
+00:04:43.630 --> 00:04:46.990
+You have to pull out the sentences
+matching this query
+
+00:04:46.990 --> 00:04:49.510
+Input it by the user
+
+00:04:49.510 --> 00:04:54.670
+In decreasing order of relevance
+
+00:04:54.670 --> 00:04:56.110
+In decreasing order of relevance
+
+00:04:56.110 --> 00:04:56.750
+Okay?
+
+00:04:56.750 --> 00:04:58.030
+Now what we have to do is
+
+00:04:58.030 --> 00:05:03.550
+Suppose someone has given you something
+like this
+
+00:05:03.550 --> 00:05:16.680
+In sentences
+
+00:05:16.680 --> 00:05:23.060
+So what is this relevance?
+
+00:05:23.060 --> 00:05:25.100
+Relevance is defined as
+
+00:05:25.100 --> 00:05:25.820
+It will be wrong to write
+
+00:05:25.820 --> 00:05:27.220
+I will write relevance
+
+00:05:27.220 --> 00:05:32.660
+Here means that the sentence
+
+00:05:32.660 --> 00:05:33.940
+I will work on it
+
+00:05:33.940 --> 00:05:47.700
+Most relevance sentence is the one with
+the maximum number of matching words
+
+00:05:47.700 --> 00:05:49.780
+Okay?
+
+00:05:49.780 --> 00:05:51.140
+I will write it
+
+00:05:51.140 --> 00:05:51.900
+So...
+
+00:05:51.900 --> 00:05:57.465
+Most relevance sentence is the one with
+the maximum number of matching words with
+
+00:05:57.465 --> 00:05:58.260
+the query
+
+00:05:59.220 --> 00:06:02.326
+So most relevance sentence is the one with
+the maximum number of matching words with
+
+00:06:02.326 --> 00:06:02.740
+the query
+
+00:06:02.740 --> 00:06:04.420
+For example, Python is not Python Snake
+
+00:06:04.420 --> 00:06:05.340
+There are two pythons in it
+
+00:06:05.340 --> 00:06:06.780
+So if someone has written Python
+
+00:06:06.780 --> 00:06:08.300
+So first this should come
+
+00:06:08.300 --> 00:06:09.580
+Then this should come
+
+00:06:09.580 --> 00:06:11.020
+Then this should come
+
+00:06:11.020 --> 00:06:13.620
+So here I have made a list of you
+
+00:06:13.620 --> 00:06:16.020
+Suppose the sentence is equal to
+
+00:06:16.020 --> 00:06:16.980
+So...
+
+00:06:16.980 --> 00:06:18.620
+There should be something like this in the
+input
+
+00:06:18.620 --> 00:06:20.700
+I will write it as a user
+
+00:06:20.700 --> 00:06:24.420
+Please input your query string
+
+00:06:24.420 --> 00:06:25.540
+And yes, let me tell you something
+
+00:06:25.540 --> 00:06:27.540
+So the number of sentences can be a big
+string
+
+00:06:27.540 --> 00:06:29.540
+Sorry, the number of lists can be
+
+00:06:29.540 --> 00:06:31.540
+And the query can be as big as it can be
+
+00:06:31.540 --> 00:06:32.900
+Ideally, but...
+
+00:06:32.900 --> 00:06:35.300
+Just assume that the sentence is going to
+be very big
+
+00:06:35.300 --> 00:06:36.500
+Okay?
+
+00:06:36.500 --> 00:06:37.700
+And after that you have to pull
+
+00:06:37.700 --> 00:06:39.460
+So you have to keep in mind the speed
+
+00:06:39.460 --> 00:06:41.660
+If you don't want to put a loop
+
+00:06:41.660 --> 00:06:42.820
+Then slow down your program
+
+00:06:42.820 --> 00:06:43.980
+So that shouldn't happen
+
+00:06:43.980 --> 00:06:45.500
+Keep that in mind
+
+00:06:45.500 --> 00:06:46.300
+Input your query string
+
+00:06:46.300 --> 00:06:48.300
+Suppose you have written Python
+
+00:06:48.300 --> 00:06:50.300
+Suppose you have input Python
+
+00:06:50.300 --> 00:06:52.300
+The user has input Python
+
+00:06:52.300 --> 00:06:53.300
+What should be the output?
+
+00:06:53.300 --> 00:06:57.420
+This should be the output
+
+00:06:57.420 --> 00:07:00.350
+Following
+
+00:07:00.350 --> 00:07:01.110
+What am I doing?
+
+00:07:01.110 --> 00:07:02.670
+Following
+
+00:07:03.790 --> 00:07:05.030
+And search...
+
+00:07:05.030 --> 00:07:08.340
+Or search results
+
+00:07:08.340 --> 00:07:09.220
+Matching
+
+00:07:09.220 --> 00:07:09.900
+I will do one thing
+
+00:07:09.900 --> 00:07:10.700
+I will bring it from Google
+
+00:07:10.700 --> 00:07:12.900
+Suppose I searched the code on Google
+
+00:07:12.900 --> 00:07:14.220
+What happened?
+
+00:07:14.220 --> 00:07:16.060
+Suppose I searched the code on Google
+
+00:07:16.060 --> 00:07:17.660
+What does it say about
+
+00:07:17.660 --> 00:07:18.700
+So many results
+
+00:07:18.700 --> 00:07:20.460
+And I will make this problem more exciting
+
+00:07:20.460 --> 00:07:21.860
+After adding time
+
+00:07:21.860 --> 00:07:23.340
+It will be fun
+
+00:07:23.340 --> 00:07:24.740
+I have got an idea
+
+00:07:24.740 --> 00:07:26.260
+How many results and how many times
+
+00:07:26.260 --> 00:07:27.980
+You have to show it like Google
+
+00:07:27.980 --> 00:07:29.100
+We will do this later
+
+00:07:29.100 --> 00:07:30.540
+There will be a question about it
+
+00:07:30.540 --> 00:07:32.540
+And what am I going to do here?
+
+00:07:32.540 --> 00:07:36.580
+I will not write about three results
+
+00:07:36.580 --> 00:07:39.140
+I will write about three results found
+
+00:07:39.140 --> 00:07:40.540
+You can write something like this
+
+00:07:40.540 --> 00:07:43.540
+So I will do one thing
+
+00:07:43.540 --> 00:07:44.740
+I will enter it in the format
+
+00:07:44.740 --> 00:07:45.940
+I will correct it first
+
+00:07:45.940 --> 00:07:47.460
+So three results found
+
+00:07:47.460 --> 00:07:48.740
+And along with that
+
+00:07:48.740 --> 00:07:52.790
+I will correct it
+
+00:07:52.790 --> 00:07:55.590
+Okay, three results found
+
+00:07:55.590 --> 00:08:03.930
+And after that you have to do something
+like this
+
+00:08:03.930 --> 00:08:05.930
+It should be in the decreasing order
+
+00:08:06.370 --> 00:08:08.370
+You have to keep this in mind
+
+00:08:08.370 --> 00:08:10.370
+And this is good
+
+00:08:10.370 --> 00:08:11.370
+This is not good
+
+00:08:11.370 --> 00:08:12.370
+This is not good
+
+00:08:12.370 --> 00:08:14.370
+Because it is not python
+
+00:08:14.370 --> 00:08:15.370
+So let's do one thing
+
+00:08:15.370 --> 00:08:17.370
+Let's make the query string python
+
+00:08:17.370 --> 00:08:19.370
+So three results will come
+
+00:08:19.370 --> 00:08:21.370
+So this is good
+
+00:08:21.370 --> 00:08:22.890
+Because it will be in that
+
+00:08:22.890 --> 00:08:23.930
+So the number of matching words
+
+00:08:23.930 --> 00:08:24.930
+You have to see
+
+00:08:24.930 --> 00:08:26.930
+And I hope you can do this problem
+
+00:08:26.930 --> 00:08:28.930
+And you will enjoy doing it here
+
+00:08:28.930 --> 00:08:30.930
+And I have told you
+
+00:08:30.930 --> 00:08:32.930
+If you are enjoying
+
+00:08:32.930 --> 00:08:33.930
+It is very good
+
+00:08:33.930 --> 00:08:34.930
+If you are enjoying
+
+00:08:34.930 --> 00:08:36.930
+That you have learnt python correctly
+
+00:08:36.930 --> 00:08:37.930
+Here I will see
+
+00:08:37.930 --> 00:08:38.930
+I have not missed out
+
+00:08:38.930 --> 00:08:40.930
+You are given views and it says a list
+
+00:08:40.930 --> 00:08:42.930
+Take a characteristic as an input from the
+user
+
+00:08:42.930 --> 00:08:43.930
+You have to pull out this
+
+00:08:43.930 --> 00:08:44.930
+And matching this query
+
+00:08:44.930 --> 00:08:46.930
+And put it with the user
+
+00:08:46.930 --> 00:08:48.930
+Most relevant
+
+00:08:48.930 --> 00:08:50.930
+After making
+
+00:08:50.930 --> 00:08:56.580
+The word
+
+00:08:56.580 --> 00:08:57.580
+In the
+
+00:08:57.580 --> 00:09:02.580
+To lower case
+
+00:09:02.580 --> 00:09:04.580
+What you have to do is
+
+00:09:04.580 --> 00:09:06.580
+Convert everything in lower case
+
+00:09:06.580 --> 00:09:08.580
+Because if someone type python in capital
+
+00:09:08.580 --> 00:09:10.580
+Then you have to show it
+
+00:09:10.580 --> 00:09:12.580
+I will tell you
+
+00:09:12.580 --> 00:09:14.580
+If someone says
+
+00:09:14.580 --> 00:09:16.580
+That the word is not matching
+
+00:09:16.580 --> 00:09:18.580
+Capital is python
+
+00:09:18.580 --> 00:09:20.580
+If you are making a search engine
+
+00:09:20.580 --> 00:09:21.580
+You should keep in mind
+
+00:09:21.580 --> 00:09:23.580
+Capital is python
+
+00:09:23.580 --> 00:09:25.580
+So with that
+
+00:09:25.580 --> 00:09:27.580
+I would like to tell you that you will get
+the link
+
+00:09:27.580 --> 00:09:28.580
+In the description
+
+00:09:28.580 --> 00:09:30.580
+Of all these problems
+
+00:09:30.580 --> 00:09:32.580
+And I am putting this code
+
+00:09:32.580 --> 00:09:34.580
+Till now you must have known
+
+00:09:34.580 --> 00:09:36.580
+I am going to make its pdf downloads
+
+00:09:36.580 --> 00:09:38.580
+Available
+
+00:09:38.580 --> 00:09:40.580
+Click on the bell icon
+
+00:09:40.580 --> 00:09:42.580
+I will make a dedicated video
+
+00:09:42.580 --> 00:09:44.580
+Or I will tell you in this series
+
+00:09:44.580 --> 00:09:46.580
+How you can
+
+00:09:46.580 --> 00:09:48.580
+Do all the problems of pdf downloads
+
+00:09:48.580 --> 00:09:50.580
+Ok
+
+00:09:50.580 --> 00:09:51.580
+So here
+
+00:09:51.580 --> 00:09:53.580
+I will fix the formatting
+
+00:09:53.580 --> 00:09:54.580
+What is here is that
+
+00:09:54.580 --> 00:09:55.580
+You have put its pdf download
+
+00:09:55.580 --> 00:09:56.580
+So what can you do
+
+00:09:56.580 --> 00:09:58.580
+You can print out this paper
+
+00:09:58.580 --> 00:09:59.580
+You can print out this paper
+
+00:09:59.580 --> 00:10:00.580
+What are you doing here
+
+00:10:00.580 --> 00:10:02.580
+You can brainstorm here
+
+00:10:02.580 --> 00:10:03.580
+I will do it like this
+
+00:10:03.580 --> 00:10:05.580
+You can scratch it
+
+00:10:05.580 --> 00:10:07.580
+And what can you do after that
+
+00:10:07.580 --> 00:10:09.580
+You can program it
+
+00:10:09.580 --> 00:10:11.580
+In your visual studio code
+
+00:10:11.580 --> 00:10:13.580
+Whatever you use in PyCharm
+
+00:10:13.580 --> 00:10:15.580
+So I hope you have understood
+
+00:10:15.580 --> 00:10:17.580
+I will close it
+
+00:10:17.580 --> 00:10:19.580
+So I will wait for you
+
+00:10:19.580 --> 00:10:21.580
+Write down the solution
+
+00:10:21.580 --> 00:10:23.580
+And like this video
+
+00:10:23.580 --> 00:10:25.580
+So thank you so much guys
+
+00:10:25.580 --> 00:10:26.580
+For watching this video
+
+00:10:26.580 --> 00:10:27.580
+That's all for this video
+
+00:10:27.580 --> 00:10:29.580
+All the people who have shared this series
+
+00:10:29.580 --> 00:10:31.580
+Recently some people have shared
+
+00:10:31.580 --> 00:10:32.580
+Thank you so much
+
+00:10:32.580 --> 00:10:33.580
+I just want to say
+
+00:10:33.580 --> 00:10:35.580
+That you liked this course
+
+00:10:35.580 --> 00:10:36.580
+I will bring more courses like this
+
+00:10:36.580 --> 00:10:38.580
+And you tell me in the comment
+
+00:10:38.580 --> 00:10:40.580
+Which course you want to see after this
+
+00:10:40.580 --> 00:10:42.580
+So if you give any suggestion
+
+00:10:42.580 --> 00:10:44.580
+You share my old course
+
+00:10:44.580 --> 00:10:46.580
+And I know that
+
+00:10:46.580 --> 00:10:48.580
+I will definitely bring new courses for
+you
+
+00:10:48.580 --> 00:10:50.580
+Because if you share it
+
+00:10:50.580 --> 00:10:51.580
+Support it the same way
+
+00:10:51.580 --> 00:10:52.580
+And people will come and see
+
+00:10:52.580 --> 00:10:54.580
+Obviously I will not stop
+
+00:10:54.580 --> 00:10:56.580
+I will also continue to make such courses
+
+00:10:56.580 --> 00:10:58.580
+And every time I will make new courses
+
+00:10:58.580 --> 00:11:00.580
+I will try to bring better for you
+
+00:11:00.580 --> 00:11:02.580
+I will try to bring
+
+00:11:02.580 --> 00:11:04.580
+10 to 5 more good courses
+
+00:11:04.580 --> 00:11:06.580
+I will bring you more learning
+
+00:11:06.580 --> 00:11:08.580
+I will make things easier for you
+
+00:11:08.580 --> 00:11:10.580
+So that's all for now
+
+00:11:10.580 --> 00:11:12.580
+Thank you so much guys for watching this
+video
+
+00:11:12.580 --> 00:11:14.580
+And I will see you next time

@@ -1,0 +1,576 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.364
+So guys, in our last video, we saw the
+dictionary, we solved the question, and I
+
+00:00:04.364 --> 00:00:06.000
+hope you enjoyed it a lot.
+
+00:00:06.000 --> 00:00:08.360
+Now we will talk about the set. What is
+this set?
+
+00:00:08.360 --> 00:00:12.040
+When I was a kid, I took Mathematics in
+11th grade, it was the first chapter set.
+
+00:00:12.040 --> 00:00:15.600
+And we read that this set is a collection
+of well-defined objects.
+
+00:00:15.600 --> 00:00:19.440
+So, from there, I got inspired by a data
+structure in Python, which is called set.
+
+00:00:19.440 --> 00:00:22.240
+And to make it, I won't waste your time.
+
+00:00:22.240 --> 00:00:26.400
+I will make an empty set here, and I will
+print it and show it to you.
+
+00:00:26.400 --> 00:00:29.840
+As soon as I will print it, you will see
+what will be printed here.
+
+00:00:29.840 --> 00:00:33.520
+This is a set, a class set, an empty set
+has been made.
+
+00:00:33.520 --> 00:00:36.880
+Now there are a lot of functions in which
+you can add elements in it,
+
+00:00:36.880 --> 00:00:40.120
+but the easiest way to make it is with the
+help of the list.
+
+00:00:40.120 --> 00:00:41.760
+I will show you how to do that.
+
+00:00:41.760 --> 00:00:43.080
+I will comment it out.
+
+00:00:43.080 --> 00:00:47.200
+I will write here, S from list, I am
+giving you a name like this.
+
+00:00:47.200 --> 00:00:48.800
+You can give any name of the variable.
+
+00:00:48.800 --> 00:00:51.840
+But if you are writing a big program, the
+name of the variable should be meaningful.
+
+00:00:51.840 --> 00:00:53.760
+You have to keep this in mind, okay?
+
+00:00:53.760 --> 00:00:57.120
+I have written S from list is equal to, I
+will write here set,
+
+00:00:57.120 --> 00:00:59.360
+and after writing the set, I will put a
+list in it.
+
+00:00:59.360 --> 00:01:02.040
+Okay, assume that I have put 1, 2, 3, 4.
+
+00:01:02.040 --> 00:01:06.680
+And after that, as soon as I will print S
+from list, what will I do?
+
+00:01:06.680 --> 00:01:07.800
+I will run the program.
+
+00:01:07.800 --> 00:01:09.680
+See what is happening here, 1, 2, 3, 4.
+
+00:01:09.680 --> 00:01:11.040
+This is a set.
+
+00:01:11.040 --> 00:01:13.600
+This is a set, you can print it and see.
+
+00:01:13.600 --> 00:01:18.800
+Print type and S from list, you will do it
+and you will run the program.
+
+00:01:18.800 --> 00:01:19.480
+So what will happen?
+
+00:01:19.480 --> 00:01:21.640
+This is a set, this is a set, okay?
+
+00:01:21.720 --> 00:01:24.120
+So let's do one thing, let's comment on
+these three.
+
+00:01:24.120 --> 00:01:28.000
+I would like to show you one more thing,
+if you make the list on top of it.
+
+00:01:28.000 --> 00:01:30.440
+Suppose L is equal to, write here, okay?
+
+00:01:30.440 --> 00:01:33.200
+And then set L here, even then the same
+thing happens.
+
+00:01:33.200 --> 00:01:36.080
+Because we have stored the list in L, and
+after that we gave it,
+
+00:01:36.080 --> 00:01:37.600
+then the same thing will happen.
+
+00:01:37.600 --> 00:01:41.160
+If you don't understand things, now I will
+tell you the video again.
+
+00:01:41.160 --> 00:01:44.080
+I am taking this video on a medium pace.
+
+00:01:44.080 --> 00:01:47.120
+And I want your 100% attention to the
+video,
+
+00:01:47.120 --> 00:01:49.320
+so that you can learn more in less time.
+
+00:01:49.320 --> 00:01:50.560
+Now what will we do?
+
+00:01:50.560 --> 00:01:52.360
+We will comment on it completely.
+
+00:01:52.360 --> 00:01:55.360
+And we will see that we have made a blank
+set of this name.
+
+00:01:55.360 --> 00:01:57.720
+In that we can add elements like this.
+
+00:01:57.720 --> 00:02:01.200
+So the method of adding elements is S.add.
+
+00:02:01.200 --> 00:02:05.200
+Suppose I have done S.add 1, and then I
+have printed it.
+
+00:02:05.200 --> 00:02:08.240
+I will print S here, and as soon as I run
+it,
+
+00:02:08.240 --> 00:02:10.760
+you will see what happened here, 1 has
+come here.
+
+00:02:10.760 --> 00:02:13.480
+Similarly, if I add one more time here,
+
+00:02:13.480 --> 00:02:15.040
+I am telling you a very important thing
+here,
+
+00:02:15.040 --> 00:02:16.480
+I will add one more time here.
+
+00:02:16.480 --> 00:02:17.200
+Then what will happen?
+
+00:02:17.200 --> 00:02:18.680
+Then only one will remain.
+
+00:02:18.680 --> 00:02:20.080
+This is what we call a set.
+
+00:02:20.080 --> 00:02:21.840
+Why did you make a new data type?
+
+00:02:21.840 --> 00:02:23.800
+You can do this in the list too, Append.
+
+00:02:23.800 --> 00:02:24.840
+But what does a set do?
+
+00:02:24.840 --> 00:02:26.400
+It retains unique values.
+
+00:02:26.400 --> 00:02:27.840
+This is very important.
+
+00:02:27.840 --> 00:02:29.400
+But if I had added two instead of one,
+
+00:02:29.400 --> 00:02:30.360
+then what would have happened?
+
+00:02:30.360 --> 00:02:32.280
+Look here, 1, 2 has come.
+
+00:02:32.280 --> 00:02:33.800
+Now if you have read it in the 11th class,
+
+00:02:33.800 --> 00:02:35.000
+then you must have read a lot of things.
+
+00:02:35.000 --> 00:02:36.800
+Set builder form, Roaster form,
+
+00:02:36.800 --> 00:02:39.560
+Union, Intersection, Symmetric difference,
+
+00:02:39.560 --> 00:02:41.680
+Intersection and so on.
+
+00:02:41.680 --> 00:02:43.640
+You must have read a lot of advanced
+things.
+
+00:02:43.640 --> 00:02:44.560
+But what happens here?
+
+00:02:44.560 --> 00:02:45.600
+Everything is ready.
+
+00:02:45.600 --> 00:02:47.320
+You get all the functions.
+
+00:02:47.320 --> 00:02:50.360
+For example, I have added S here.
+
+00:02:50.360 --> 00:02:53.920
+And if I write S.Union here.
+
+00:02:53.920 --> 00:02:55.200
+And what do I do after that?
+
+00:02:55.200 --> 00:02:56.200
+I write a set here.
+
+00:02:56.200 --> 00:02:57.720
+Suppose I do 1, 2.
+
+00:02:57.720 --> 00:02:58.880
+And I run it.
+
+00:02:58.880 --> 00:03:00.320
+Then you see what happened here.
+
+00:03:00.320 --> 00:03:01.200
+Only 1, 2 remained.
+
+00:03:01.200 --> 00:03:03.040
+Because I had added the same element.
+
+00:03:03.040 --> 00:03:05.480
+But if I add 1, 2, 3 here.
+
+00:03:05.480 --> 00:03:06.320
+Then what will happen?
+
+00:03:06.320 --> 00:03:08.560
+Here my 1, 2, 3 will come.
+
+00:03:08.560 --> 00:03:10.280
+S.Union will be stored.
+
+00:03:10.280 --> 00:03:11.440
+So I can work.
+
+00:03:11.440 --> 00:03:12.760
+S1 is equal to 2.
+
+00:03:12.760 --> 00:03:15.040
+I assign this thing in a new variable.
+
+00:03:15.080 --> 00:03:17.280
+And then when I print both S1 and S1.
+
+00:03:17.280 --> 00:03:18.000
+Then you have to see.
+
+00:03:18.000 --> 00:03:19.440
+Once 1, 2 will be added.
+
+00:03:19.440 --> 00:03:21.320
+And once 1, 2, 3 will be added.
+
+00:03:21.320 --> 00:03:22.560
+So this is a new set.
+
+00:03:22.560 --> 00:03:23.200
+S.Union.
+
+00:03:23.200 --> 00:03:25.160
+Similarly, if I do S.Intersection.
+
+00:03:25.160 --> 00:03:26.000
+Then what will happen?
+
+00:03:26.000 --> 00:03:27.760
+Then it will do S.Intersection.
+
+00:03:27.760 --> 00:03:29.360
+With 1, 2, 3, which is 1, 2.
+
+00:03:29.360 --> 00:03:30.280
+1, 2 is also there.
+
+00:03:30.280 --> 00:03:32.360
+And 1, 2 was also in our S set.
+
+00:03:32.360 --> 00:03:34.640
+So you can see such functions.
+
+00:03:34.640 --> 00:03:37.400
+And in the same way, I will not waste your
+time.
+
+00:03:37.400 --> 00:03:41.200
+By telling this, the length of S is
+printed.
+
+00:03:41.200 --> 00:03:42.720
+Which is 2 here.
+
+00:03:42.720 --> 00:03:45.240
+And then the type of it is known.
+
+00:03:45.240 --> 00:03:46.840
+Min, minimum element comes.
+
+00:03:46.840 --> 00:03:48.520
+Maximum element comes.
+
+00:03:48.520 --> 00:03:51.320
+I will not waste your time on all these
+things.
+
+00:03:51.320 --> 00:03:53.720
+Because you can see all these things from
+the internet.
+
+00:03:53.720 --> 00:03:55.640
+Now you can put other functions here.
+
+00:03:55.640 --> 00:03:56.960
+Like difference.
+
+00:03:56.960 --> 00:03:59.040
+And then there is symmetric difference.
+
+00:03:59.040 --> 00:04:01.360
+Then there is disjoint set.
+
+00:04:01.360 --> 00:04:02.200
+For that, what will you do?
+
+00:04:02.200 --> 00:04:05.160
+S. is disjoint function.
+
+00:04:05.160 --> 00:04:05.840
+We will see.
+
+00:04:05.840 --> 00:04:07.240
+So 2 will return false.
+
+00:04:07.240 --> 00:04:08.760
+So I will have to give another set.
+
+00:04:08.760 --> 00:04:10.280
+S and S1 are talking.
+
+00:04:10.280 --> 00:04:12.080
+So this is not disjoint with S.
+
+00:04:12.080 --> 00:04:13.400
+So what will I have to do here?
+
+00:04:13.400 --> 00:04:14.880
+I will have to print.
+
+00:04:14.880 --> 00:04:17.640
+Print S. is disjoint S1.
+
+00:04:17.640 --> 00:04:18.960
+And what do I do here?
+
+00:04:18.960 --> 00:04:21.840
+I will make S1 a set here.
+
+00:04:21.840 --> 00:04:23.360
+I mean 4, 6.
+
+00:04:23.360 --> 00:04:24.680
+So that it is disjoint.
+
+00:04:24.680 --> 00:04:25.920
+And my true print is done.
+
+00:04:25.920 --> 00:04:27.560
+Now this disjoint is true print.
+
+00:04:27.560 --> 00:04:29.600
+Now if you are in set theory.
+
+00:04:29.600 --> 00:04:31.160
+Then you can see all these functions.
+
+00:04:31.160 --> 00:04:33.160
+But if you are not involved in the set
+theory.
+
+00:04:33.160 --> 00:04:35.800
+In your programming, there is not much set
+theory involved.
+
+00:04:35.800 --> 00:04:37.200
+So don't get too excited.
+
+00:04:37.200 --> 00:04:39.760
+Just see what are the unique values of
+your set.
+
+00:04:39.760 --> 00:04:42.880
+But if you have a mathematician who needs
+a set.
+
+00:04:42.880 --> 00:04:45.720
+And you want to add and remove the values
+from the set.
+
+00:04:45.720 --> 00:04:47.440
+By the way, I didn't tell you to remove.
+
+00:04:47.440 --> 00:04:49.680
+Remove is as easy as writing.
+
+00:04:49.680 --> 00:04:52.000
+S.remove if you do 2.
+
+00:04:52.000 --> 00:04:53.400
+Then it will be removed 2.
+
+00:04:53.400 --> 00:04:55.240
+And after that if you print S, then it
+will be only 1.
+
+00:04:55.240 --> 00:04:56.280
+I will show you this time.
+
+00:04:56.280 --> 00:04:57.400
+I will run and show you.
+
+00:04:57.400 --> 00:04:58.480
+So look, it is only 1.
+
+00:04:58.480 --> 00:05:00.760
+But now I will do control z and disjoint
+it.
+
+00:05:00.760 --> 00:05:02.800
+So that you get it in code.
+
+00:05:02.800 --> 00:05:03.800
+So what can you do?
+
+00:05:03.800 --> 00:05:05.160
+You can see the Venn diagram.
+
+00:05:05.160 --> 00:05:06.280
+Venn diagram check out.
+
+00:05:06.280 --> 00:05:07.760
+If you are in the sets.
+
+00:05:07.760 --> 00:05:11.800
+But if you are not involved in the set
+theory.
+
+00:05:11.800 --> 00:05:13.600
+Then you can skip the set theory.
+
+00:05:13.600 --> 00:05:15.200
+That is why I am not involved in it.
+
+00:05:15.200 --> 00:05:16.880
+I am not involved in the set theory.
+
+00:05:16.880 --> 00:05:18.880
+Guys, another important thing I want to
+tell you.
+
+00:05:18.880 --> 00:05:20.880
+If you have not accessed the playlist.
+
+00:05:20.880 --> 00:05:23.200
+Then watch all these videos through this
+playlist.
+
+00:05:23.200 --> 00:05:24.040
+What will happen to it?
+
+00:05:24.040 --> 00:05:26.040
+That you will have an index on your side.
+
+00:05:26.040 --> 00:05:28.600
+You will see what you have seen.
+
+00:05:28.600 --> 00:05:31.080
+And you will be motivated to watch all the
+videos.
+
+00:05:31.080 --> 00:05:34.280
+You will know how many percent you have
+watched the whole series.
+
+00:05:34.280 --> 00:05:38.200
+So take the link of the playlist in the
+description.
+
+00:05:38.200 --> 00:05:40.520
+And I hope you liked this video.
+
+00:05:40.520 --> 00:05:43.200
+If you liked this video, then like it.
+
+00:05:43.200 --> 00:05:44.720
+And subscribe to this channel.
+
+00:05:44.720 --> 00:05:47.320
+If you want to watch the series of this
+video.
+
+00:05:47.320 --> 00:05:48.800
+The videos of this series.
+
+00:05:48.800 --> 00:05:51.520
+Or the videos made by me.
+
+00:05:51.520 --> 00:05:52.880
+Because these videos are like that.
+
+00:05:52.880 --> 00:05:56.160
+Which don't have much content on your
+YouTube homepage.
+
+00:05:56.160 --> 00:05:58.640
+So I hope you liked this video.
+
+00:05:58.640 --> 00:06:00.160
+And do let me know by commenting.
+
+00:06:00.160 --> 00:06:01.240
+How did you like it?
+
+00:06:01.240 --> 00:06:03.120
+Thank you so much guys for watching this
+video.
+
+00:06:03.120 --> 00:06:04.280
+And I will see you next time.

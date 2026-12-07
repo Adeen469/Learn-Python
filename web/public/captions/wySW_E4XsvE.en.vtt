@@ -1,0 +1,808 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.023
+The two concepts of abstraction and
+encapsulation are very important in
+
+00:00:05.023 --> 00:00:05.480
+programming
+
+00:00:05.480 --> 00:00:10.000
+It is not a big concept but it is very
+important to understand these things
+
+00:00:10.000 --> 00:00:14.400
+If you do programming in Python, then I
+also open my pycham
+
+00:00:14.400 --> 00:00:18.160
+But what is abstraction and encapsulation?
+I will explain it with an example
+
+00:00:18.160 --> 00:00:19.720
+You all must have a computer
+
+00:00:19.720 --> 00:00:23.160
+Suppose you assemble your computer
+
+00:00:23.160 --> 00:00:26.647
+You take the mouse from somewhere else,
+the keyboard from somewhere else, the
+
+00:00:26.647 --> 00:00:27.720
+monitor from somewhere else
+
+00:00:27.720 --> 00:00:31.827
+You take the cable from somewhere else,
+you put the hard disk, some other
+
+00:00:31.827 --> 00:00:33.880
+company's motherboard, some other GPU,
+some other
+
+00:00:33.880 --> 00:00:36.000
+And this is how your computer becomes
+
+00:00:36.000 --> 00:00:39.360
+Now the mouse is a layer of abstraction
+
+00:00:39.360 --> 00:00:43.280
+That is, abstraction means breaking a
+piece of work into pieces
+
+00:00:43.280 --> 00:00:45.920
+Now break it into pieces and give it to
+the mouse
+
+00:00:45.920 --> 00:00:48.320
+The mouse is doing one thing, the keyboard
+is doing its work
+
+00:00:48.320 --> 00:00:50.280
+The keyboard is a layer of abstraction
+
+00:00:50.280 --> 00:00:52.000
+The mouse is a layer of abstraction
+
+00:00:52.000 --> 00:00:54.360
+Along with that, the monitor is a layer of
+abstraction
+
+00:00:54.360 --> 00:00:57.600
+And all these layers form a computer
+
+00:00:57.600 --> 00:01:01.944
+Now it can also be that for some other
+work, this whole computer is a layer of
+
+00:01:01.944 --> 00:01:02.344
+abstraction
+
+00:01:02.354 --> 00:01:06.440
+Let me tell you, suppose we are taking out
+a mission Mars
+
+00:01:06.440 --> 00:01:08.440
+And we are sending someone on Mars
+
+00:01:08.440 --> 00:01:10.680
+There may be a lot of computers in it
+
+00:01:10.680 --> 00:01:12.560
+Every computer is handling different
+things
+
+00:01:12.560 --> 00:01:14.480
+So a whole computer is a layer of
+abstraction
+
+00:01:14.480 --> 00:01:15.800
+Now you come to the keyboard
+
+00:01:15.800 --> 00:01:17.680
+If we break the keyboard from the inside
+
+00:01:17.680 --> 00:01:18.640
+There is a chip
+
+00:01:18.640 --> 00:01:20.520
+There is a button on it
+
+00:01:20.560 --> 00:01:22.440
+After that, there is a wire
+
+00:01:22.440 --> 00:01:25.000
+So all this is a layer of abstraction in
+itself
+
+00:01:25.000 --> 00:01:30.280
+We have to encapsulate in object oriented
+programming to achieve abstraction
+
+00:01:30.280 --> 00:01:34.040
+And encapsulation means to hide the
+details
+
+00:01:34.040 --> 00:01:36.160
+Now assume that you are using the mouse
+
+00:01:36.160 --> 00:01:38.360
+Do you know how it works in it?
+
+00:01:38.360 --> 00:01:39.800
+You may know
+
+00:01:39.800 --> 00:01:42.560
+But a normal user who uses the mouse
+
+00:01:42.560 --> 00:01:44.360
+He will only know that I will move it
+
+00:01:44.360 --> 00:01:47.280
+So my cursor will move
+
+00:01:47.280 --> 00:01:50.320
+And as my cursor moves, I will click
+somewhere
+
+00:01:50.320 --> 00:01:51.320
+And it will open
+
+00:01:51.320 --> 00:01:54.600
+So it has been encapsulated and caught
+
+00:01:54.600 --> 00:01:56.320
+Now the person who uses the computer
+
+00:01:56.320 --> 00:01:58.320
+Some people don't even know what hard disk
+is
+
+00:01:58.320 --> 00:01:59.480
+How it works
+
+00:01:59.480 --> 00:02:00.840
+You may not know
+
+00:02:00.840 --> 00:02:03.080
+If you are a computer nerd, you may know
+
+00:02:03.080 --> 00:02:05.520
+You work in that field, so you may know
+
+00:02:05.520 --> 00:02:08.960
+But a normal person doesn't know what is
+inside the keyboard
+
+00:02:08.960 --> 00:02:10.120
+What is inside the mouse
+
+00:02:10.120 --> 00:02:11.640
+What is inside the monitor
+
+00:02:11.640 --> 00:02:13.040
+What is the function of the GPU
+
+00:02:13.040 --> 00:02:14.560
+What does the GPU do
+
+00:02:14.560 --> 00:02:15.800
+What does the CPU do
+
+00:02:15.800 --> 00:02:18.360
+Why does the GPU want when the CPU is
+already there
+
+00:02:18.360 --> 00:02:22.480
+So we encapsulate all these things
+
+00:02:22.480 --> 00:02:25.160
+So encapsulation means only that much
+
+00:02:25.160 --> 00:02:29.000
+That you want to hide the implementation
+
+00:02:29.000 --> 00:02:32.040
+You eat the mango
+
+00:02:32.040 --> 00:02:34.800
+This is the encapsulation
+
+00:02:34.800 --> 00:02:36.280
+No one will tell you
+
+00:02:36.280 --> 00:02:39.080
+That's why I give you such an example
+
+00:02:39.080 --> 00:02:41.760
+If anyone asks you what is encapsulation
+
+00:02:41.760 --> 00:02:43.200
+So what do you have to say
+
+00:02:43.200 --> 00:02:44.960
+That you eat the mango and eat the mango
+
+00:02:44.960 --> 00:02:46.400
+This is what encapsulation is
+
+00:02:46.400 --> 00:02:48.040
+He will say how are you joking
+
+00:02:48.040 --> 00:02:49.720
+So you make him understand
+
+00:02:49.720 --> 00:02:54.520
+If I am making this function of the
+employee name
+
+00:02:54.520 --> 00:02:57.280
+If I am saying employee.print detail
+
+00:02:57.280 --> 00:02:59.080
+So you should only know that
+
+00:02:59.080 --> 00:03:02.320
+Employee.print detail will print the
+employee's detail
+
+00:03:02.320 --> 00:03:03.360
+How will you do it
+
+00:03:03.360 --> 00:03:04.760
+You don't care
+
+00:03:04.760 --> 00:03:06.800
+You have to make an instance of the
+employee name
+
+00:03:06.800 --> 00:03:09.160
+And run the employee.print detail
+
+00:03:09.160 --> 00:03:10.600
+Or run the print good
+
+00:03:10.600 --> 00:03:12.360
+You have to run any function
+
+00:03:12.360 --> 00:03:14.480
+You don't care what it is
+
+00:03:14.480 --> 00:03:16.680
+How it is working, why it is working
+
+00:03:16.680 --> 00:03:18.680
+If someone has to count the number then he
+can
+
+00:03:18.680 --> 00:03:19.720
+He is free to do that
+
+00:03:19.720 --> 00:03:21.880
+But when we implement the class
+
+00:03:21.880 --> 00:03:22.800
+We catch someone
+
+00:03:22.800 --> 00:03:25.320
+Suppose 2-3 programmers are working
+together
+
+00:03:25.320 --> 00:03:26.520
+Suppose I am
+
+00:03:26.520 --> 00:03:27.480
+I was told that
+
+00:03:27.480 --> 00:03:30.040
+Look, you have to make a program
+
+00:03:30.040 --> 00:03:30.920
+What will you do
+
+00:03:30.920 --> 00:03:32.240
+Suppose you have to make a game
+
+00:03:32.240 --> 00:03:34.200
+You have to handle the player
+
+00:03:34.200 --> 00:03:35.840
+I don't know what you are doing
+
+00:03:35.840 --> 00:03:36.880
+How you are doing
+
+00:03:36.880 --> 00:03:38.920
+You just have to make a player
+
+00:03:38.920 --> 00:03:40.440
+Suppose I am making a game like GTA
+
+00:03:40.440 --> 00:03:41.680
+I made a player
+
+00:03:41.680 --> 00:03:43.240
+If I run the player.run
+
+00:03:43.240 --> 00:03:44.480
+Then the player should be run
+
+00:03:44.480 --> 00:03:46.560
+If I run the player.look
+
+00:03:46.560 --> 00:03:47.560
+Then the player
+
+00:03:47.560 --> 00:03:49.000
+Sorry, not the player
+
+00:03:49.000 --> 00:03:50.200
+Look at the player in the left
+
+00:03:50.200 --> 00:03:53.000
+Along with that, if I run the player.sit
+
+00:03:53.000 --> 00:03:54.040
+Then it will be bad
+
+00:03:54.040 --> 00:03:56.080
+I don't know how to implement it
+
+00:03:56.080 --> 00:03:57.240
+So I have to do it
+
+00:03:57.240 --> 00:03:59.880
+So I will run it
+
+00:03:59.880 --> 00:04:01.320
+I will not run it
+
+00:04:01.320 --> 00:04:02.880
+I will give the code
+
+00:04:02.880 --> 00:04:04.320
+I will give the next code
+
+00:04:04.320 --> 00:04:06.880
+I will say that this is one class player
+
+00:04:06.880 --> 00:04:10.080
+This is the method in this class player
+
+00:04:10.080 --> 00:04:13.680
+And this is the attribute in this class
+player
+
+00:04:13.680 --> 00:04:14.880
+You use it
+
+00:04:14.880 --> 00:04:15.920
+And don't count the number
+
+00:04:16.040 --> 00:04:17.560
+What is implemented in it
+
+00:04:17.560 --> 00:04:18.960
+You don't keep this in mind
+
+00:04:18.960 --> 00:04:20.480
+I have handled all the things
+
+00:04:20.480 --> 00:04:21.880
+I have handled them well
+
+00:04:21.880 --> 00:04:24.000
+All the functions are running in less time
+
+00:04:24.000 --> 00:04:24.920
+You just want
+
+00:04:24.920 --> 00:04:27.480
+You just tell it
+
+00:04:27.480 --> 00:04:29.880
+What to do
+
+00:04:29.880 --> 00:04:31.120
+You just have to
+
+00:04:31.120 --> 00:04:32.480
+Attributes
+
+00:04:32.480 --> 00:04:33.760
+Methods
+
+00:04:33.760 --> 00:04:35.560
+And what is the method
+
+00:04:35.560 --> 00:04:36.320
+How to use it
+
+00:04:36.320 --> 00:04:37.760
+You just have to tell all these things
+
+00:04:37.760 --> 00:04:39.120
+And you have to forward it
+
+00:04:39.120 --> 00:04:40.160
+Now the next player
+
+00:04:40.160 --> 00:04:41.920
+Will make the next layer of abstraction
+
+00:04:41.920 --> 00:04:42.960
+Suppose you have become a player
+
+00:04:42.960 --> 00:04:43.960
+He has a player ready
+
+00:04:43.960 --> 00:04:44.920
+What is inside the player
+
+00:04:44.920 --> 00:04:46.760
+You don't have to worry about it
+
+00:04:46.760 --> 00:04:48.360
+The way the mouse works
+
+00:04:48.360 --> 00:04:49.800
+The keyboard works
+
+00:04:49.800 --> 00:04:51.640
+You don't have to worry about it
+
+00:04:51.640 --> 00:04:52.360
+You just know
+
+00:04:52.360 --> 00:04:53.240
+Put it in the USB port
+
+00:04:53.240 --> 00:04:54.640
+Start
+
+00:04:54.640 --> 00:04:56.800
+Now the next person will assemble the
+computer
+
+00:04:56.800 --> 00:04:57.520
+So in the same way
+
+00:04:57.520 --> 00:04:58.840
+Different classes are made
+
+00:04:58.840 --> 00:05:00.800
+Different programmers are divided
+
+00:05:00.800 --> 00:05:02.280
+And this is why abstraction
+
+00:05:02.280 --> 00:05:05.000
+And the concept of encapsulation is
+important
+
+00:05:05.000 --> 00:05:06.120
+Let me summarize one more time
+
+00:05:06.120 --> 00:05:07.720
+What is abstraction
+
+00:05:07.720 --> 00:05:09.280
+Abstraction means
+
+00:05:09.280 --> 00:05:10.360
+Breaking things in pieces
+
+00:05:10.360 --> 00:05:11.880
+Like I make a player class
+
+00:05:11.880 --> 00:05:13.280
+That is a layer of abstraction
+
+00:05:13.280 --> 00:05:16.160
+After that we will connect the player and
+the city
+
+00:05:16.160 --> 00:05:17.080
+Together
+
+00:05:17.080 --> 00:05:18.880
+So that the player stands in the city
+
+00:05:18.880 --> 00:05:20.240
+That is a layer of abstraction
+
+00:05:20.240 --> 00:05:21.120
+After that
+
+00:05:21.120 --> 00:05:22.640
+The player can be working in 3D
+
+00:05:22.640 --> 00:05:23.920
+For that another class is written
+
+00:05:23.920 --> 00:05:25.040
+Which
+
+00:05:25.040 --> 00:05:26.640
+Will use these two classes
+
+00:05:26.640 --> 00:05:28.120
+So each layer of abstraction
+
+00:05:28.120 --> 00:05:29.280
+Increases
+
+00:05:29.280 --> 00:05:31.120
+So the details below
+
+00:05:31.120 --> 00:05:32.320
+Like the player class
+
+00:05:32.320 --> 00:05:33.040
+His detail
+
+00:05:33.040 --> 00:05:34.960
+His detail will be written by a person
+
+00:05:34.960 --> 00:05:35.760
+After that
+
+00:05:35.760 --> 00:05:36.480
+There is a city class
+
+00:05:36.480 --> 00:05:37.640
+Someone else will write the details of the
+city
+
+00:05:37.640 --> 00:05:38.520
+He will put a tree
+
+00:05:38.520 --> 00:05:40.320
+He will make a road
+
+00:05:40.320 --> 00:05:40.920
+He will do anything
+
+00:05:40.920 --> 00:05:42.040
+I am talking about making a game
+
+00:05:42.040 --> 00:05:42.920
+By the way
+
+00:05:42.960 --> 00:05:44.440
+I am not talking about making a real city
+
+00:05:44.440 --> 00:05:46.440
+So you guys listen to me carefully
+
+00:05:46.440 --> 00:05:47.520
+You will understand
+
+00:05:47.520 --> 00:05:49.200
+And after that I have told you about
+encapsulation
+
+00:05:49.200 --> 00:05:50.400
+Incapsulation means
+
+00:05:50.400 --> 00:05:51.480
+See from the name
+
+00:05:51.480 --> 00:05:53.640
+Incapsulation
+
+00:05:53.640 --> 00:05:55.960
+When you eat capsules
+
+00:05:55.960 --> 00:05:57.080
+Capsules are closed
+
+00:05:57.080 --> 00:05:58.520
+Remember this thing
+
+00:05:59.520 --> 00:06:01.040
+It is encapsulated
+
+00:06:01.040 --> 00:06:02.520
+That is, it is a whole capsule
+
+00:06:02.520 --> 00:06:03.760
+It is closed
+
+00:06:03.760 --> 00:06:04.760
+It just works
+
+00:06:04.760 --> 00:06:06.880
+You don't have to know how it works
+
+00:06:06.880 --> 00:06:08.800
+You just have to eat the capsule
+
+00:06:08.800 --> 00:06:12.680
+You don't have to understand how the
+capsule works
+
+00:06:12.680 --> 00:06:15.080
+So in the same way
+
+00:06:15.080 --> 00:06:16.320
+Incapsulation means
+
+00:06:16.320 --> 00:06:19.920
+Hide the detail of implementation
+
+00:06:19.920 --> 00:06:21.560
+This is the technical definition
+
+00:06:21.560 --> 00:06:24.320
+Hide the details of any implementation
+
+00:06:24.320 --> 00:06:26.440
+That is, the programmer
+
+00:06:26.440 --> 00:06:27.320
+The next programmer
+
+00:06:27.320 --> 00:06:28.560
+Who is going to do the work ahead
+
+00:06:28.560 --> 00:06:29.800
+He doesn't need to bother
+
+00:06:29.800 --> 00:06:31.600
+What functions are in the class employee
+
+00:06:31.600 --> 00:06:33.000
+He will make an instance
+
+00:06:33.000 --> 00:06:33.880
+Directly run
+
+00:06:33.880 --> 00:06:35.520
+Employee.print details
+
+00:06:35.520 --> 00:06:37.160
+Employee.changeleaves
+
+00:06:37.160 --> 00:06:39.200
+If you don't do this with object-oriented
+programming
+
+00:06:39.200 --> 00:06:40.080
+Then what will happen?
+
+00:06:40.080 --> 00:06:40.760
+Then what will happen?
+
+00:06:40.760 --> 00:06:41.680
+He will have to see
+
+00:06:41.680 --> 00:06:42.680
+What to put in
+
+00:06:42.680 --> 00:06:43.880
+What to do
+
+00:06:43.880 --> 00:06:45.320
+Now, if they are making variables
+
+00:06:45.320 --> 00:06:47.240
+Then they have to make global variables in
+the program
+
+00:06:47.240 --> 00:06:49.080
+What is here is that the employee's
+variables
+
+00:06:49.080 --> 00:06:50.080
+Are in the employee class
+
+00:06:50.080 --> 00:06:51.480
+That is, we have submitted
+
+00:06:51.480 --> 00:06:53.120
+We have put everything together
+
+00:06:53.120 --> 00:06:55.200
+All the variables of the employee are made
+
+00:06:55.200 --> 00:06:58.120
+All the methods of the employee are made
+
+00:06:58.120 --> 00:06:59.920
+The class method, static method
+
+00:06:59.920 --> 00:07:01.080
+That is made
+
+00:07:01.080 --> 00:07:03.080
+Along with that, all the constructors are
+made
+
+00:07:03.080 --> 00:07:04.880
+It is possible that you have to do
+something like this
+
+00:07:04.880 --> 00:07:07.080
+Because you have to do it along with the
+class
+
+00:07:07.080 --> 00:07:08.320
+The constructor is there
+
+00:07:08.320 --> 00:07:09.600
+So everything gets ready
+
+00:07:09.600 --> 00:07:12.520
+And that is why the concept of abstraction
+and encapsulation is important
+
+00:07:12.520 --> 00:07:14.280
+I haven't written any code in this video
+
+00:07:14.280 --> 00:07:16.080
+But as soon as I have written the code
+
+00:07:16.080 --> 00:07:17.160
+The code I have written so far
+
+00:07:17.160 --> 00:07:18.920
+And the code I am going to write in the
+future
+
+00:07:18.920 --> 00:07:22.520
+You will get a clear concept of
+encapsulation and abstraction
+
+00:07:22.520 --> 00:07:25.000
+So I hope you have understood this concept
+
+00:07:25.000 --> 00:07:27.200
+And if you haven't understood it
+
+00:07:27.200 --> 00:07:28.600
+By any chance, let me know in the comment
+
+00:07:28.600 --> 00:07:30.200
+I will cover it in the upcoming videos
+
+00:07:30.200 --> 00:07:31.720
+But you guys kindly comment
+
+00:07:31.720 --> 00:07:33.360
+That I will be able to understand
+
+00:07:33.360 --> 00:07:35.360
+What is the response, how do you feel
+
+00:07:35.360 --> 00:07:37.760
+There is nothing that I have told you in a
+hurry
+
+00:07:37.760 --> 00:07:39.520
+And I will try my best
+
+00:07:39.520 --> 00:07:43.440
+To make these videos as easy as, as easy
+to understand
+
+00:07:43.440 --> 00:07:47.040
+So you guys kindly read it
+
+00:07:47.040 --> 00:07:48.480
+Access this playlist
+
+00:07:48.480 --> 00:07:50.080
+Like the videos
+
+00:07:50.080 --> 00:07:52.280
+And my motivation is to upload the videos
+
+00:07:52.280 --> 00:07:54.680
+So thank you so much guys for watching
+this video
+
+00:07:54.680 --> 00:07:56.680
+And I will see you next time

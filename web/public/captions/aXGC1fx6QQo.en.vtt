@@ -1,0 +1,1036 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.000
+Welcome back everybody! In our last video,
+we talked about loops,
+
+00:00:04.000 --> 00:00:08.800
+what we saw, why loops, what for loops and
+why we use loops in general.
+
+00:00:08.800 --> 00:00:12.700
+In today's video, I'll tell you what a
+break and continue statement is.
+
+00:00:12.700 --> 00:00:16.919
+There will be a short video on break and
+continue. We'll talk about it. Keep
+
+00:00:16.919 --> 00:00:17.319
+watching.
+
+00:00:22.200 --> 00:00:25.300
+Sir, I wasted my time. I'll open JetBrains
+and Pyjams.
+
+00:00:25.300 --> 00:00:27.700
+After opening Pyjams, it opens quickly.
+
+00:00:27.700 --> 00:00:30.200
+As soon as it opens, what will I do?
+
+00:00:30.200 --> 00:00:32.700
+I'll make a file in it, but before that,
+I'll tell you.
+
+00:00:32.700 --> 00:00:36.550
+If you don't access the playlist, you'll
+say that you're repeating this bar 10
+
+00:00:36.550 --> 00:00:38.200
+times in the entire video series.
+
+00:00:38.200 --> 00:00:41.500
+So, I'm doing it because it's as important
+as I'm repeating it.
+
+00:00:41.500 --> 00:00:45.000
+You have to open this playlist. You have
+to access this playlist and watch the
+
+00:00:45.000 --> 00:00:45.700
+videos from there.
+
+00:00:45.700 --> 00:00:48.400
+I hope you understood this and its
+importance.
+
+00:00:48.400 --> 00:00:50.400
+Come on, now this loading project is
+happening.
+
+00:00:50.400 --> 00:00:53.778
+And this has been opened in my Pyjantudes
+project. What will I do here by right
+
+00:00:53.778 --> 00:00:54.200
+clicking here?
+
+00:00:54.200 --> 00:00:57.800
+I'll make a new Python file. And I'll name
+it break and continue.
+
+00:00:57.800 --> 00:01:00.800
+Sometimes, you name a Python file. You
+just have to keep one thing in mind.
+
+00:01:00.800 --> 00:01:03.800
+Don't match the Python file's name with
+any module's name.
+
+00:01:03.800 --> 00:01:07.000
+You have to pay attention to this and
+we'll tell you why.
+
+00:01:07.000 --> 00:01:09.300
+Now, what are we going to do here? We'll
+write a while loop.
+
+00:01:09.300 --> 00:01:14.500
+We'll do this because I'm lazy and I
+expect you to be lazy like me.
+
+00:01:14.500 --> 00:01:16.500
+Because programmers are generally lazy.
+
+00:01:16.500 --> 00:01:22.000
+We'll copy an old program message and run
+it and see what we did in this program.
+
+00:01:22.000 --> 00:01:26.845
+We printed from 0 to 44. If we had to
+print from 1 to 44, what would we have
+
+00:01:26.845 --> 00:01:27.245
+done?
+
+00:01:27.255 --> 00:01:30.957
+We would have printed i plus 1 because 0
+plus 1 would have started and 44 plus 1
+
+00:01:30.957 --> 00:01:31.600
+would have ended.
+
+00:01:31.600 --> 00:01:35.600
+These are simple things. And if we want
+all these numbers to come in one line,
+
+00:01:35.600 --> 00:01:40.100
+then what would we do? We'll write here
+and is equal to none.
+
+00:01:40.100 --> 00:01:42.100
+We'll give a space if we want a space.
+
+00:01:42.100 --> 00:01:45.600
+Then we would have come to a line in a
+simple line.
+
+00:01:45.600 --> 00:01:47.100
+A simple line means a straight line.
+
+00:01:47.100 --> 00:01:51.100
+Now what we have to do here is to
+introduce a break statement.
+
+00:01:51.100 --> 00:01:53.100
+And we have to introduce a continue.
+
+00:01:53.100 --> 00:01:56.100
+First of all, I'll introduce a break
+statement.
+
+00:01:56.100 --> 00:01:58.100
+What will I do here? I'll do a while one.
+
+00:01:58.100 --> 00:02:00.100
+Now you'll say, how is this a joke?
+
+00:02:00.100 --> 00:02:01.100
+Or I'll do a while true.
+
+00:02:01.100 --> 00:02:05.100
+A while true and a while one is a while
+loop that always goes on.
+
+00:02:05.100 --> 00:02:08.100
+And it will go on and on and on and on.
+
+00:02:08.100 --> 00:02:10.100
+It will never stop. I'll show you.
+
+00:02:10.100 --> 00:02:12.100
+So, what did I do? I made a mistake.
+
+00:02:12.100 --> 00:02:15.100
+It's okay. I'll run here and stop and
+re-run.
+
+00:02:15.100 --> 00:02:18.100
+And see, it's going on and on.
+
+00:02:18.100 --> 00:02:19.100
+It's going on and on and on.
+
+00:02:19.100 --> 00:02:20.100
+I'll stop it.
+
+00:02:20.100 --> 00:02:23.100
+Or else, it will cross millions and
+millions of Lakhs
+
+00:02:23.100 --> 00:02:25.100
+as many as the subscribers of T-Series
+PewDiePie.
+
+00:02:25.100 --> 00:02:27.100
+Now see, let's do one thing here.
+
+00:02:27.100 --> 00:02:29.100
+We'll put a condition here.
+
+00:02:29.100 --> 00:02:33.100
+We'll write if i equals to equal to 44.
+
+00:02:33.100 --> 00:02:34.100
+Then what should we do?
+
+00:02:34.100 --> 00:02:35.100
+Stop the loop.
+
+00:02:35.100 --> 00:02:38.100
+And the name of this stop the loop is
+break.
+
+00:02:38.100 --> 00:02:40.100
+What is the other name of this stop the
+loop?
+
+00:02:40.100 --> 00:02:42.100
+We call it break with love.
+
+00:02:42.100 --> 00:02:44.100
+Break means break.
+
+00:02:44.100 --> 00:02:46.100
+Break means break the bones.
+
+00:02:46.100 --> 00:02:48.100
+Break means break the loop.
+
+00:02:48.100 --> 00:02:49.100
+Exit the loop.
+
+00:02:49.100 --> 00:02:50.100
+So, what will happen?
+
+00:02:50.100 --> 00:02:52.100
+As soon as the value of 44 remains,
+
+00:02:52.100 --> 00:02:55.100
+it will print 44 plus 1 and break the
+loop.
+
+00:02:55.100 --> 00:02:56.100
+And it will come out.
+
+00:02:56.100 --> 00:02:57.100
+Where it will come?
+
+00:02:57.100 --> 00:02:58.100
+It will come here.
+
+00:02:58.100 --> 00:03:00.100
+Exit the loop.
+
+00:03:00.100 --> 00:03:02.100
+It will come here.
+
+00:03:02.100 --> 00:03:04.100
+Now, what is the use of this break
+statement?
+
+00:03:04.100 --> 00:03:06.100
+The use of this break statement is
+
+00:03:06.100 --> 00:03:08.100
+that we don't have to put a condition in
+the wild.
+
+00:03:08.100 --> 00:03:09.100
+And no matter where in the middle,
+
+00:03:09.100 --> 00:03:11.100
+it is not necessary that there are so many
+lines in the wild loop.
+
+00:03:11.100 --> 00:03:12.100
+There can be many lines.
+
+00:03:12.100 --> 00:03:14.100
+We can put a condition.
+
+00:03:14.100 --> 00:03:16.100
+If this happens, then break.
+
+00:03:16.100 --> 00:03:17.100
+Otherwise, the wild loop will continue.
+
+00:03:17.100 --> 00:03:19.100
+Now, what happens in many places?
+
+00:03:19.100 --> 00:03:21.100
+We want the loop to continue.
+
+00:03:21.100 --> 00:03:22.100
+But what happens?
+
+00:03:22.100 --> 00:03:24.100
+If a condition is not true,
+
+00:03:24.100 --> 00:03:25.100
+then what should we do?
+
+00:03:25.100 --> 00:03:27.100
+Stop that loop there.
+
+00:03:27.100 --> 00:03:29.100
+And put it in its next iteration.
+
+00:03:29.100 --> 00:03:31.100
+That is, ideally, what happens first
+
+00:03:31.100 --> 00:03:33.100
+is that our program enters the wild loop.
+
+00:03:33.100 --> 00:03:35.100
+I will call the program control.
+
+00:03:35.100 --> 00:03:37.100
+Our control will enter the wild loop.
+
+00:03:37.100 --> 00:03:39.100
+It will execute this line.
+
+00:03:39.100 --> 00:03:40.100
+Then it will do this.
+
+00:03:40.100 --> 00:03:41.100
+Then it will do this.
+
+00:03:41.100 --> 00:03:42.100
+Then it will do this.
+
+00:03:42.100 --> 00:03:43.100
+It will be like this.
+
+00:03:43.100 --> 00:03:45.100
+But if I write it continuously,
+
+00:03:45.100 --> 00:03:46.100
+then what will happen?
+
+00:03:46.100 --> 00:03:47.100
+It will enter inside.
+
+00:03:47.100 --> 00:03:49.100
+And when it enters inside,
+
+00:03:49.100 --> 00:03:50.100
+everything will be forgotten below.
+
+00:03:50.100 --> 00:03:51.100
+And it will jump straight from here
+
+00:03:51.100 --> 00:03:53.100
+and come to the next iteration.
+
+00:03:53.100 --> 00:03:54.100
+I will show you by doing it.
+
+00:03:54.100 --> 00:03:55.100
+I will give you an example.
+
+00:03:55.100 --> 00:03:58.100
+Suppose I want to print only that number,
+
+00:03:58.100 --> 00:04:00.100
+which is bigger than 5.
+
+00:04:00.100 --> 00:04:01.100
+Then what will I do?
+
+00:04:01.100 --> 00:04:04.100
+I will write if i plus 1 is greater than 5
+
+00:04:04.100 --> 00:04:06.100
+or less than 5.
+
+00:04:06.100 --> 00:04:07.100
+If it is smaller than 5,
+
+00:04:07.100 --> 00:04:08.100
+then what should I do?
+
+00:04:08.100 --> 00:04:11.100
+Call everything and continue.
+
+00:04:11.100 --> 00:04:13.100
+It means that it will not come below it.
+
+00:04:13.100 --> 00:04:17.100
+But if it is not smaller than i plus 1,
+
+00:04:17.100 --> 00:04:18.100
+that is greater,
+
+00:04:18.100 --> 00:04:19.100
+then it will not work.
+
+00:04:19.100 --> 00:04:21.100
+This means the loop will work.
+
+00:04:21.100 --> 00:04:22.100
+What will happen now?
+
+00:04:22.100 --> 00:04:23.100
+What will happen to us?
+
+00:04:23.100 --> 00:04:24.100
+If it reaches on 24,
+
+00:04:24.100 --> 00:04:26.100
+then it will break.
+
+00:04:26.100 --> 00:04:27.100
+And when it is less than 5,
+
+00:04:27.100 --> 00:04:28.100
+then it will not print.
+
+00:04:28.100 --> 00:04:30.100
+Because from here it will take the dot.
+
+00:04:30.100 --> 00:04:31.100
+I will show you by doing it.
+
+00:04:31.100 --> 00:04:32.100
+Look, what happened?
+
+00:04:32.100 --> 00:04:33.100
+I did it.
+
+00:04:33.100 --> 00:04:34.100
+But what is happening now?
+
+00:04:34.100 --> 00:04:35.100
+There is a problem here.
+
+00:04:35.100 --> 00:04:36.100
+Look, my program is stuck.
+
+00:04:36.100 --> 00:04:37.100
+Why is it stuck?
+
+00:04:37.100 --> 00:04:39.100
+Because i plus 1 was less than 5,
+
+00:04:39.100 --> 00:04:40.100
+it continued.
+
+00:04:40.100 --> 00:04:41.100
+Then it went up.
+
+00:04:41.100 --> 00:04:42.100
+i plus 1 was 5.
+
+00:04:42.100 --> 00:04:43.100
+Then it came.
+
+00:04:43.100 --> 00:04:44.100
+It continued.
+
+00:04:44.100 --> 00:04:45.100
+We are not updating the value of i.
+
+00:04:45.100 --> 00:04:46.100
+So what will I do here?
+
+00:04:46.100 --> 00:04:47.100
+I will update the value of i.
+
+00:04:47.100 --> 00:04:49.100
+As soon as I enter the loop.
+
+00:04:49.100 --> 00:04:51.100
+Or I will enter it.
+
+00:04:51.100 --> 00:04:52.100
+And i is equal to i plus 1.
+
+00:04:52.100 --> 00:04:53.100
+And before breaking it,
+
+00:04:53.100 --> 00:04:55.100
+I will do i is equal to i plus 1.
+
+00:04:55.100 --> 00:04:56.100
+Okay.
+
+00:04:56.100 --> 00:04:57.100
+And here where it was earlier,
+
+00:04:57.100 --> 00:04:58.100
+i is equal to i plus 1.
+
+00:04:58.100 --> 00:04:59.100
+I will leave it like this.
+
+00:04:59.100 --> 00:05:00.100
+What will happen now?
+
+00:05:00.100 --> 00:05:02.100
+If it is true, then it will enter.
+
+00:05:02.100 --> 00:05:03.100
+As soon as it enters,
+
+00:05:03.100 --> 00:05:04.100
+it will check this condition.
+
+00:05:04.100 --> 00:05:05.100
+If it is true,
+
+00:05:05.100 --> 00:05:07.100
+then it will execute only this much
+
+00:05:07.100 --> 00:05:08.100
+and take the dot.
+
+00:05:08.100 --> 00:05:09.100
+Then it will take the dot.
+
+00:05:09.100 --> 00:05:10.100
+Then at some point,
+
+00:05:10.100 --> 00:05:12.100
+the value of i will get so big
+
+00:05:12.100 --> 00:05:13.100
+that this condition will fall.
+
+00:05:13.100 --> 00:05:14.100
+Then it will get the chance
+
+00:05:14.100 --> 00:05:15.100
+to enter below.
+
+00:05:15.100 --> 00:05:16.100
+So I will show you the color.
+
+00:05:16.100 --> 00:05:18.100
+Our program will go perfectly.
+
+00:05:18.100 --> 00:05:20.100
+It is bigger than 5 or 5.
+
+00:05:20.100 --> 00:05:21.100
+So it is printing.
+
+00:05:21.100 --> 00:05:23.100
+And it is printing smaller than 45.
+
+00:05:23.100 --> 00:05:24.100
+Now what happened?
+
+00:05:24.100 --> 00:05:25.100
+I hope you have understood.
+
+00:05:25.100 --> 00:05:27.100
+Continue your break statement.
+
+00:05:27.100 --> 00:05:28.100
+If you have not come,
+
+00:05:28.100 --> 00:05:29.100
+then watch this video again.
+
+00:05:29.100 --> 00:05:31.100
+And I hope you have understood.
+
+00:05:31.100 --> 00:05:32.100
+If I tell you again,
+
+00:05:32.100 --> 00:05:33.100
+the meaning of break is
+
+00:05:33.100 --> 00:05:35.100
+break that loop.
+
+00:05:35.100 --> 00:05:36.100
+Break that loop
+
+00:05:36.100 --> 00:05:37.100
+and get out of it.
+
+00:05:37.100 --> 00:05:38.100
+I mean get out of the loop.
+
+00:05:38.100 --> 00:05:40.100
+But what does continue mean?
+
+00:05:40.100 --> 00:05:41.100
+Continue means that
+
+00:05:41.100 --> 00:05:43.100
+the current iteration is going on.
+
+00:05:43.100 --> 00:05:44.100
+After that,
+
+00:05:44.100 --> 00:05:45.100
+what is written after continue,
+
+00:05:45.100 --> 00:05:46.100
+forget it.
+
+00:05:46.100 --> 00:05:48.100
+And go back to the while loop.
+
+00:05:48.100 --> 00:05:49.100
+Meaning that the work
+
+00:05:49.100 --> 00:05:51.100
+would have been executed.
+
+00:05:51.100 --> 00:05:53.100
+Now it would have been executed
+
+00:05:53.100 --> 00:05:54.100
+only this much.
+
+00:05:54.100 --> 00:05:55.100
+If it reaches the continue,
+
+00:05:55.100 --> 00:05:56.100
+then it will take the dot back.
+
+00:05:56.100 --> 00:05:57.100
+So it will be like this.
+
+00:05:57.100 --> 00:05:58.100
+When it would have returned,
+
+00:05:58.100 --> 00:05:59.100
+it would have returned
+
+00:05:59.100 --> 00:06:01.100
+after executing this much.
+
+00:06:01.100 --> 00:06:02.100
+So I hope you have understood.
+
+00:06:02.100 --> 00:06:04.100
+Time for a quiz.
+
+00:06:04.100 --> 00:06:05.100
+Now you have to write
+
+00:06:05.100 --> 00:06:06.100
+a program
+
+00:06:06.100 --> 00:06:08.100
+which will take input from the user.
+
+00:06:08.100 --> 00:06:09.100
+And it will continue to take it
+
+00:06:09.100 --> 00:06:12.100
+until it is bigger than 100.
+
+00:06:12.100 --> 00:06:14.100
+So you have to take such input
+
+00:06:14.100 --> 00:06:16.100
+that if a person is giving
+
+00:06:16.100 --> 00:06:17.100
+a smaller input than 100,
+
+00:06:17.100 --> 00:06:18.100
+then what will happen?
+
+00:06:18.100 --> 00:06:20.100
+It will continue to go on and on.
+
+00:06:20.100 --> 00:06:22.100
+And as soon as it gives a bigger number
+than 100,
+
+00:06:22.100 --> 00:06:23.100
+then what will be printed?
+
+00:06:23.100 --> 00:06:24.100
+Congratulations,
+
+00:06:24.100 --> 00:06:26.100
+you have printed a bigger number than 100.
+
+00:06:26.100 --> 00:06:27.100
+I hope the question will be clear.
+
+00:06:27.100 --> 00:06:28.100
+You try it.
+
+00:06:28.100 --> 00:06:29.100
+And after that,
+
+00:06:29.100 --> 00:06:31.100
+I will give you its solution in this
+video.
+
+00:06:31.100 --> 00:06:33.100
+Do let me know in the comment section.
+
+00:06:33.100 --> 00:06:34.100
+Post it.
+
+00:06:34.100 --> 00:06:35.100
+And if you have done it,
+
+00:06:35.100 --> 00:06:36.100
+before posing it,
+
+00:06:36.100 --> 00:06:38.100
+do let me know in the comment section.
+
+00:06:38.100 --> 00:06:39.100
+Great.
+
+00:06:39.100 --> 00:06:41.100
+Now I will comment it out
+
+00:06:41.100 --> 00:06:42.100
+and start from here.
+
+00:06:42.100 --> 00:06:43.100
+So first of all,
+
+00:06:43.100 --> 00:06:44.100
+we have to take input.
+
+00:06:44.100 --> 00:06:45.100
+First of all, I will write the while true.
+
+00:06:45.100 --> 00:06:46.100
+And why would I do that?
+
+00:06:46.100 --> 00:06:48.100
+While true and while one is the same
+thing.
+
+00:06:48.100 --> 00:06:49.100
+You can write while true
+
+00:06:49.100 --> 00:06:50.100
+or while one.
+
+00:06:50.100 --> 00:06:51.100
+It will do the same thing.
+
+00:06:51.100 --> 00:06:52.100
+After that,
+
+00:06:52.100 --> 00:06:53.100
+what will I do?
+
+00:06:53.100 --> 00:06:55.100
+I will write INP is equal to input.
+
+00:06:55.100 --> 00:06:57.100
+And what will I write in prompt?
+
+00:06:57.100 --> 00:06:58.100
+I will write
+
+00:06:58.100 --> 00:07:00.100
+enter a number.
+
+00:07:00.100 --> 00:07:01.100
+Okay.
+
+00:07:01.100 --> 00:07:02.100
+Now what will I do after this?
+
+00:07:02.100 --> 00:07:04.100
+I will write a key statement here.
+
+00:07:04.100 --> 00:07:05.100
+I will write if.
+
+00:07:05.100 --> 00:07:06.100
+And I will write input here.
+
+00:07:06.100 --> 00:07:07.100
+Like we have done before.
+
+00:07:07.100 --> 00:07:08.100
+Not input,
+
+00:07:08.100 --> 00:07:09.100
+input input.
+
+00:07:09.100 --> 00:07:11.100
+It will automatically cast a type in
+integer.
+
+00:07:11.100 --> 00:07:12.100
+I will write here
+
+00:07:12.100 --> 00:07:15.100
+if INP is greater than 100.
+
+00:07:15.100 --> 00:07:16.100
+Then what will I do?
+
+00:07:16.100 --> 00:07:17.100
+I will break it.
+
+00:07:17.100 --> 00:07:19.100
+Or else continue.
+
+00:07:19.100 --> 00:07:20.100
+Okay.
+
+00:07:20.100 --> 00:07:21.100
+Else continue.
+
+00:07:21.100 --> 00:07:22.100
+Then it will continue.
+
+00:07:22.100 --> 00:07:23.100
+And before breaking it,
+
+00:07:23.100 --> 00:07:24.100
+what will I print?
+
+00:07:24.100 --> 00:07:25.100
+It will print
+
+00:07:25.100 --> 00:07:26.100
+congrats.
+
+00:07:26.100 --> 00:07:30.100
+You have entered a number
+
+00:07:30.100 --> 00:07:32.100
+greater than 100.
+
+00:07:32.100 --> 00:07:34.100
+So we have to use break and continue.
+
+00:07:34.100 --> 00:07:36.100
+Else statement is redundant.
+
+00:07:36.100 --> 00:07:37.100
+But still,
+
+00:07:37.100 --> 00:07:38.100
+what will we do?
+
+00:07:38.100 --> 00:07:40.100
+We will write here
+
+00:07:40.100 --> 00:07:41.100
+try again.
+
+00:07:41.100 --> 00:07:42.100
+Print try again.
+
+00:07:42.100 --> 00:07:46.660
+And now let's run it and see
+
+00:07:46.660 --> 00:07:47.660
+whether it works or not.
+
+00:07:47.660 --> 00:07:49.660
+He said enter a number.
+
+00:07:49.660 --> 00:07:50.660
+Now what will I do?
+
+00:07:50.660 --> 00:07:51.660
+I wrote 34.
+
+00:07:51.660 --> 00:07:52.660
+So what did I do?
+
+00:07:52.660 --> 00:07:54.660
+I made a mistake in input.
+
+00:07:54.660 --> 00:07:55.660
+Sorry guys.
+
+00:07:55.660 --> 00:07:56.660
+What will I do here?
+
+00:07:56.660 --> 00:07:57.660
+I will write 34 here.
+
+00:07:57.660 --> 00:07:58.660
+I will enter.
+
+00:07:58.660 --> 00:07:59.660
+This is called try again.
+
+00:07:59.660 --> 00:08:00.660
+Then I will write 45.
+
+00:08:00.660 --> 00:08:01.660
+I will enter.
+
+00:08:01.660 --> 00:08:02.660
+Try again.
+
+00:08:02.660 --> 00:08:03.660
+Try again in 56.
+
+00:08:03.660 --> 00:08:04.660
+Try again in 45.
+
+00:08:04.660 --> 00:08:06.660
+Then I will write 333.
+
+00:08:06.660 --> 00:08:07.660
+Then what is this?
+
+00:08:07.660 --> 00:08:08.660
+Congrats.
+
+00:08:08.660 --> 00:08:09.660
+You have entered a number greater than
+100.
+
+00:08:09.660 --> 00:08:11.660
+Now to make this thing a little better,
+
+00:08:11.660 --> 00:08:12.660
+what will I do?
+
+00:08:12.660 --> 00:08:13.660
+I will put a backslash here.
+
+00:08:13.660 --> 00:08:14.660
+And I will put a backslash here.
+
+00:08:14.660 --> 00:08:15.660
+What is backslash?
+
+00:08:15.660 --> 00:08:16.660
+It is a new line character.
+
+00:08:16.660 --> 00:08:17.660
+You said it right.
+
+00:08:17.660 --> 00:08:19.660
+I will put backslash.
+
+00:08:19.660 --> 00:08:20.660
+I will run it.
+
+00:08:20.660 --> 00:08:21.660
+And now I will do it.
+
+00:08:21.660 --> 00:08:23.660
+See it is coming in the new line.
+
+00:08:23.660 --> 00:08:25.660
+45, 34
+
+00:08:25.660 --> 00:08:26.660
+and 100.
+
+00:08:26.660 --> 00:08:27.660
+If I do 100,
+
+00:08:27.660 --> 00:08:28.660
+then what will happen?
+
+00:08:28.660 --> 00:08:29.660
+Then I will have to try again.
+
+00:08:29.660 --> 00:08:30.660
+Because greater than is written.
+
+00:08:30.660 --> 00:08:31.660
+Greater than is not written.
+
+00:08:31.660 --> 00:08:32.660
+So try again.
+
+00:08:32.660 --> 00:08:33.660
+But if I do 100,
+
+00:08:33.660 --> 00:08:34.660
+then what will happen?
+
+00:08:34.660 --> 00:08:35.660
+Congratulations.
+
+00:08:35.660 --> 00:08:36.660
+You have entered a number greater than
+100.
+
+00:08:36.660 --> 00:08:38.660
+So I hope that you will understand.
+
+00:08:38.660 --> 00:08:39.660
+Break and continue statement.
+
+00:08:39.660 --> 00:08:41.660
+And you have done your programs.
+
+00:08:41.660 --> 00:08:43.660
+You must have made comments.
+
+00:08:43.660 --> 00:08:44.660
+And I will read all the comments.
+
+00:08:44.660 --> 00:08:46.660
+After uploading this video.
+
+00:08:46.660 --> 00:08:47.660
+And in the coming videos,
+
+00:08:47.660 --> 00:08:48.660
+we are going to learn a lot.
+
+00:08:48.660 --> 00:08:49.660
+So subscribe to this channel.
+
+00:08:49.660 --> 00:08:50.660
+If you haven't done it yet.
+
+00:08:50.660 --> 00:08:51.660
+And if you like this video,
+
+00:08:51.660 --> 00:08:52.660
+then also like me.
+
+00:08:52.660 --> 00:08:53.660
+So that I get to know that
+
+00:08:53.660 --> 00:08:54.660
+what I am doing,
+
+00:08:54.660 --> 00:08:56.660
+what I am making videos are not good.
+
+00:08:56.660 --> 00:08:58.660
+So thank you so much guys for watching
+this video.
+
+00:08:58.660 --> 00:09:00.660
+And I will see you next time.

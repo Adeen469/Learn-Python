@@ -1,0 +1,519 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.000
+Guys, in the previous videos we talked
+about a lot of things.
+
+00:00:03.000 --> 00:00:08.924
+I would like to tell you that if you have
+not subscribed to Code with Hairy Channel
+
+00:00:08.924 --> 00:00:13.106
+and have not accessed the playlist of
+Python Tutorials for Absolute Beginners,
+
+00:00:13.106 --> 00:00:14.500
+then kindly access it.
+
+00:00:14.500 --> 00:00:19.974
+Guys, I am uploading a lot of videos
+today, so kindly give a like and subscribe
+
+00:00:19.974 --> 00:00:21.000
+to the channel.
+
+00:00:21.000 --> 00:00:25.000
+More than 50% of the people are watching
+this channel without subscribing.
+
+00:00:25.000 --> 00:00:29.000
+I don't want to waste your time, so I will
+open my PyCharm here.
+
+00:00:29.000 --> 00:00:33.000
+I will open PyCharm and make a file named
+lambda.py.
+
+00:00:33.000 --> 00:00:36.000
+Till then you can see my intro.
+
+00:00:37.000 --> 00:00:44.460
+So guys, as you can see that my PyCharm
+has been opened here.
+
+00:00:44.460 --> 00:00:46.460
+Now I will right click here and make a new
+file.
+
+00:00:46.460 --> 00:00:48.460
+I will name it lambda.py.
+
+00:00:48.460 --> 00:00:52.460
+And I will tell you about lambda functions
+in lambda.
+
+00:00:52.460 --> 00:00:58.060
+Now before I tell you about lambda
+functions, I would like to tell you
+
+00:00:58.060 --> 00:00:58.460
+something.
+
+00:00:58.460 --> 00:01:00.460
+Lambda functions are only for convenience.
+
+00:01:00.460 --> 00:01:03.828
+There is nothing like this here that they
+are a very big concept and they cannot
+
+00:01:03.828 --> 00:01:04.460
+work without them.
+
+00:01:04.460 --> 00:01:09.460
+But because many other programmers can use
+this thing in their own programs.
+
+00:01:09.460 --> 00:01:12.460
+So I will tell you about these one liner
+functions.
+
+00:01:12.460 --> 00:01:15.460
+First, let's waste some time on the name.
+
+00:01:15.460 --> 00:01:19.460
+Lambda functions or anonymous functions.
+
+00:01:19.460 --> 00:01:23.460
+So they are called anonymous functions and
+lambda functions.
+
+00:01:23.460 --> 00:01:26.460
+So what is said here is not important.
+
+00:01:26.460 --> 00:01:28.460
+But what they do is very important.
+
+00:01:28.460 --> 00:01:31.460
+So without wasting time, I will show you
+by using them.
+
+00:01:31.460 --> 00:01:35.460
+Look, sometimes I have to write a function
+to add two numbers.
+
+00:01:35.460 --> 00:01:40.417
+So as I have told you, I will write def
+add, a comma b and then I will write
+
+00:01:40.417 --> 00:01:41.460
+return a plus b.
+
+00:01:41.460 --> 00:01:45.460
+But believe me, I need a function to do
+this.
+
+00:01:45.460 --> 00:01:47.460
+But I don't want to make a function.
+
+00:01:47.460 --> 00:01:49.460
+Try to understand what I am saying.
+
+00:01:49.460 --> 00:01:54.460
+I want to not make a function but I will
+make a function with the name minus.
+
+00:01:54.460 --> 00:01:56.460
+I mean I will make a function and not make
+it.
+
+00:01:56.460 --> 00:01:58.460
+So that means lambda.
+
+00:01:58.460 --> 00:02:01.460
+I will explain this thing but let me make
+it now.
+
+00:02:01.460 --> 00:02:09.460
+If I write here minus is equal to and
+after that I write lambda x comma y.
+
+00:02:09.460 --> 00:02:13.460
+And after that I write here with a colon x
+minus y.
+
+00:02:13.460 --> 00:02:15.460
+So this is a lambda function.
+
+00:02:15.460 --> 00:02:18.460
+So this is what I am doing here.
+
+00:02:18.460 --> 00:02:23.460
+Def minus x comma y and after that return
+x minus y.
+
+00:02:23.460 --> 00:02:25.460
+This is the same thing.
+
+00:02:25.460 --> 00:02:28.460
+So with the name minus, this is the same
+thing.
+
+00:02:28.460 --> 00:02:29.460
+And this is the same thing.
+
+00:02:29.460 --> 00:02:31.460
+Lambda does nothing more than this.
+
+00:02:31.460 --> 00:02:33.460
+Lambda is just a one-liner function.
+
+00:02:33.460 --> 00:02:35.460
+That is why it is called anonymous
+function.
+
+00:02:35.460 --> 00:02:38.460
+Now I will show you this thing in action.
+
+00:02:38.460 --> 00:02:43.460
+If I write print minus and here I write a
+comma b.
+
+00:02:44.460 --> 00:02:46.460
+I write 9 comma 4 here.
+
+00:02:46.460 --> 00:02:48.460
+I write 9 comma 4 here.
+
+00:02:48.460 --> 00:02:50.460
+And I will comment out this one.
+
+00:02:50.460 --> 00:02:51.460
+I will comment out this one.
+
+00:02:51.460 --> 00:02:53.460
+So my function will go away.
+
+00:02:53.460 --> 00:02:55.460
+So as you can see here 5 is here.
+
+00:02:55.460 --> 00:02:56.460
+9 out of 4 is 5.
+
+00:02:56.460 --> 00:03:00.460
+But if I uncomment this and comment out
+this one.
+
+00:03:00.460 --> 00:03:01.460
+Now I will go.
+
+00:03:01.460 --> 00:03:03.460
+Even then I have the same thing.
+
+00:03:03.460 --> 00:03:05.460
+As you can see below.
+
+00:03:05.460 --> 00:03:07.460
+So this is a new way to make a function.
+
+00:03:07.460 --> 00:03:09.460
+There is nothing more than this.
+
+00:03:09.460 --> 00:03:11.460
+You must have understood this.
+
+00:03:11.460 --> 00:03:13.460
+So this was a quick video about Lambda
+functions.
+
+00:03:13.460 --> 00:03:15.460
+I hope you have understood this.
+
+00:03:15.460 --> 00:03:19.460
+Now I will teach you to use this Lambda
+with a sort function.
+
+00:03:19.460 --> 00:03:21.460
+So I will comment out everything.
+
+00:03:21.460 --> 00:03:23.460
+And after commenting out everything, I
+will do this too.
+
+00:03:23.460 --> 00:03:24.460
+In fact.
+
+00:03:24.460 --> 00:03:27.460
+And now I will show you one thing.
+
+00:03:27.460 --> 00:03:29.460
+I will make a list here.
+
+00:03:29.460 --> 00:03:31.460
+And I will keep the name A here.
+
+00:03:31.460 --> 00:03:33.460
+In fact, I will make a list of lists here.
+
+00:03:33.460 --> 00:03:35.460
+I will keep 1 comma 4 here.
+
+00:03:35.460 --> 00:03:38.460
+And then I will keep 5 comma 6 here.
+
+00:03:38.460 --> 00:03:40.460
+And I will take another element in this.
+
+00:03:40.460 --> 00:03:42.460
+I will add elements here.
+
+00:03:42.460 --> 00:03:44.460
+I don't want to waste time here.
+
+00:03:44.460 --> 00:03:46.460
+So here we have taken this list of lists.
+
+00:03:46.460 --> 00:03:48.460
+Now I will write A dot sort.
+
+00:03:48.460 --> 00:03:50.460
+A dot sort.
+
+00:03:50.460 --> 00:03:52.460
+After this I will write key is equal to.
+
+00:03:52.460 --> 00:03:54.460
+So here there is a key argument.
+
+00:03:54.460 --> 00:03:56.460
+Which takes a function as input.
+
+00:03:56.460 --> 00:03:58.460
+So if I write A here.
+
+00:03:58.460 --> 00:04:02.460
+Key is equal to A underscore first.
+
+00:04:02.460 --> 00:04:06.460
+So now I will make a function with the
+name A underscore first.
+
+00:04:06.460 --> 00:04:08.460
+I will write def A underscore first.
+
+00:04:08.460 --> 00:04:10.460
+And what does A underscore first do?
+
+00:04:10.460 --> 00:04:12.460
+It takes A.
+
+00:04:12.460 --> 00:04:14.460
+And what does it do after taking A?
+
+00:04:14.460 --> 00:04:16.460
+After taking A.
+
+00:04:16.460 --> 00:04:18.460
+It returns in input.
+
+00:04:18.460 --> 00:04:20.460
+And it returns A1.
+
+00:04:20.460 --> 00:04:22.460
+Now if I run it here.
+
+00:04:22.460 --> 00:04:24.460
+There won't be any print.
+
+00:04:24.460 --> 00:04:26.460
+But if I sort it here and print A.
+
+00:04:26.460 --> 00:04:28.460
+And then run it here.
+
+00:04:28.460 --> 00:04:30.460
+So you can see here.
+
+00:04:30.460 --> 00:04:32.460
+My A has been sorted.
+
+00:04:32.460 --> 00:04:34.460
+1, 5 and 8.
+
+00:04:34.460 --> 00:04:36.460
+So if I zero it here.
+
+00:04:36.460 --> 00:04:38.460
+And I have taken a weird example.
+
+00:04:38.460 --> 00:04:40.460
+It is in increasing order.
+
+00:04:40.460 --> 00:04:42.460
+So A1 is in increasing order.
+
+00:04:42.460 --> 00:04:44.460
+If I run it here.
+
+00:04:44.460 --> 00:04:46.460
+So you can see here.
+
+00:04:46.460 --> 00:04:48.460
+The 6th one came first.
+
+00:04:48.460 --> 00:04:50.460
+And then the 14th and then the 23th one
+came.
+
+00:04:50.460 --> 00:04:52.460
+Because we are sorting with the help of A
+first.
+
+00:04:52.460 --> 00:04:54.460
+We are using A first function.
+
+00:04:54.460 --> 00:04:56.460
+Now what is this function doing?
+
+00:04:56.460 --> 00:04:58.460
+It is returning to us.
+
+00:04:58.460 --> 00:05:00.460
+It is returning to the first index.
+
+00:05:00.460 --> 00:05:02.460
+Now I can replace this A first with a
+lambda function.
+
+00:05:02.460 --> 00:05:04.460
+Although I didn't tell you about the sort
+function.
+
+00:05:04.460 --> 00:05:06.460
+But I will request you.
+
+00:05:06.460 --> 00:05:08.460
+That you explore about the sort function.
+
+00:05:08.460 --> 00:05:10.460
+And after exploring about the sort
+function.
+
+00:05:10.460 --> 00:05:12.460
+You will understand.
+
+00:05:12.460 --> 00:05:14.460
+That the key argument takes a function.
+
+00:05:14.460 --> 00:05:16.460
+And the function which takes it.
+
+00:05:16.460 --> 00:05:18.460
+It should return it.
+
+00:05:18.460 --> 00:05:20.460
+Its first element.
+
+00:05:20.460 --> 00:05:22.460
+The piece which you want to sort.
+
+00:05:22.460 --> 00:05:24.460
+I had to make this function.
+
+00:05:24.460 --> 00:05:26.460
+By not making it.
+
+00:05:26.460 --> 00:05:28.460
+I could have made a lambda function.
+
+00:05:28.460 --> 00:05:30.460
+Now here you may be confused.
+
+00:05:30.460 --> 00:05:32.460
+But I will tell you.
+
+00:05:32.460 --> 00:05:34.460
+Here I will write lambda.
+
+00:05:34.460 --> 00:05:36.460
+And I will write x, x1.
+
+00:05:36.460 --> 00:05:38.460
+That means make a function.
+
+00:05:38.460 --> 00:05:40.460
+Make a function.
+
+00:05:40.460 --> 00:05:42.460
+Which returns
+
+00:05:42.460 --> 00:05:44.460
+x1.
+
+00:05:44.460 --> 00:05:46.460
+If any list is given.
+
+00:05:46.460 --> 00:05:48.460
+The first element of it.
+
+00:05:48.460 --> 00:05:50.460
+The second element of it.
+
+00:05:50.460 --> 00:05:52.460
+Return it.
+
+00:05:52.460 --> 00:05:54.460
+So we have given it as an argument.
+
+00:05:54.460 --> 00:05:56.460
+Now the property of the sort function.
+
+00:05:56.460 --> 00:05:58.460
+That the key is equal to the function.
+
+00:05:58.460 --> 00:06:00.460
+That means the key is equal to the
+function.
+
+00:06:00.460 --> 00:06:02.460
+That means the key is equal to the
+function.
+
+00:06:02.460 --> 00:06:04.460
+So here you are not confused.
+
+00:06:04.460 --> 00:06:06.460
+By chance you don't understand this
+example.
+
+00:06:06.460 --> 00:06:08.460
+So the upper example was solid.
+
+00:06:08.460 --> 00:06:10.460
+You must have understood.
+
+00:06:10.460 --> 00:06:12.460
+Made an add function.
+
+00:06:12.460 --> 00:06:14.460
+Made a minus function.
+
+00:06:14.460 --> 00:06:16.460
+Made a lambda function.
+
+00:06:16.460 --> 00:06:18.460
+Made a lambda function.
+
+00:06:18.460 --> 00:06:20.460
+I hope you will like this video.
+
+00:06:20.460 --> 00:06:22.460
+And you will know what lambda function is.
+
+00:06:22.460 --> 00:06:24.460
+Thank you so much guys for watching this
+video.
+
+00:06:24.460 --> 00:06:26.460
+And I will see you next time.

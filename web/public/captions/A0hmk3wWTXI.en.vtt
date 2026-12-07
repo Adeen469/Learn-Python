@@ -1,0 +1,699 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.000
+So guys, in this video, I will tell you
+about Tri-Accept Exceptional Handling.
+
+00:00:04.000 --> 00:00:08.062
+So you have to watch this video and
+understand what is Tri-Accept Exceptional
+
+00:00:08.062 --> 00:00:09.000
+Handling in Python.
+
+00:00:14.000 --> 00:00:18.412
+So guys, before starting the video, if you
+haven't accessed my playlist, then go to
+
+00:00:18.412 --> 00:00:19.000
+the playlist.
+
+00:00:19.000 --> 00:00:21.000
+This is the playlist of Python Tutorial
+for Absolute Beginners.
+
+00:00:21.000 --> 00:00:22.000
+Kindly access it.
+
+00:00:22.000 --> 00:00:26.000
+What will happen is that all of my videos
+will be syllabus from the start.
+
+00:00:26.000 --> 00:00:29.000
+After that, they will be more useful for
+you.
+
+00:00:29.000 --> 00:00:33.000
+So guys, when I come back, I want to waste
+my time.
+
+00:00:33.000 --> 00:00:35.000
+I will write it in the new.
+
+00:00:35.000 --> 00:00:39.000
+I will go to the Python file and write try
+underscore catch.
+
+00:00:39.000 --> 00:00:40.000
+In fact, there is no catch in it.
+
+00:00:40.000 --> 00:00:41.000
+It is accepted in it.
+
+00:00:41.000 --> 00:00:45.000
+If you are coming from C or C++, then you
+will know what catch is.
+
+00:00:45.000 --> 00:00:47.000
+Although, there is a try except in Python.
+
+00:00:47.000 --> 00:00:49.000
+So we will focus on that.
+
+00:00:49.000 --> 00:00:53.000
+Suppose I am running something like this
+in Python code.
+
+00:00:53.000 --> 00:00:58.000
+I will give you a very good example.
+
+00:00:58.000 --> 00:01:02.000
+Suppose I am saying num1 is equal to
+input.
+
+00:01:02.000 --> 00:01:05.000
+And then num2 is equal to input.
+
+00:01:05.000 --> 00:01:08.000
+I told you that if you are watching my
+videos from the beginning,
+
+00:01:08.000 --> 00:01:12.000
+then I told you that if you write int
+input like this,
+
+00:01:12.000 --> 00:01:14.000
+then whatever will come as a string,
+
+00:01:14.000 --> 00:01:18.000
+look, if you write input, then it will be
+saved as string in num1.
+
+00:01:18.000 --> 00:01:19.000
+Whatever the user will write.
+
+00:01:19.000 --> 00:01:20.000
+But if you write int input,
+
+00:01:20.000 --> 00:01:23.000
+then the user will convert it into
+integer.
+
+00:01:23.000 --> 00:01:25.000
+I will show you by doing it.
+
+00:01:25.000 --> 00:01:27.000
+If I write int input here,
+
+00:01:27.000 --> 00:01:28.000
+then what will happen here?
+
+00:01:28.000 --> 00:01:33.000
+If I write print num1 plus num2.
+
+00:01:33.000 --> 00:01:36.000
+Suppose I run this program.
+
+00:01:36.000 --> 00:01:38.000
+I clicked on debug.
+
+00:01:38.000 --> 00:01:40.000
+Anyways, I click on run.
+
+00:01:40.000 --> 00:01:41.000
+So what will happen here?
+
+00:01:41.000 --> 00:01:43.000
+I will close the debugger.
+
+00:01:43.000 --> 00:01:44.000
+I click on run.
+
+00:01:44.000 --> 00:01:47.000
+I will write and run like stop and rerun.
+
+00:01:47.000 --> 00:01:48.000
+So it is asking for input.
+
+00:01:48.000 --> 00:01:50.000
+I put in num1.
+
+00:01:50.000 --> 00:01:51.000
+I put in already 20.
+
+00:01:51.000 --> 00:01:52.000
+I put in num2.
+
+00:01:52.000 --> 00:01:53.000
+I put in 6.
+
+00:01:53.000 --> 00:01:54.000
+So this will print me 29.
+
+00:01:54.000 --> 00:01:56.000
+As you can see here.
+
+00:01:56.000 --> 00:01:58.000
+To make it better.
+
+00:01:58.000 --> 00:01:59.000
+Let's put in 2 print statements.
+
+00:01:59.000 --> 00:02:01.000
+Otherwise, what will happen here?
+
+00:02:01.000 --> 00:02:03.000
+I will write int1.
+
+00:02:03.000 --> 00:02:05.000
+After that, I will copy this line.
+
+00:02:05.000 --> 00:02:07.000
+After that, I will paste this line here.
+
+00:02:07.000 --> 00:02:09.000
+I will write int 2.
+
+00:02:09.000 --> 00:02:11.000
+Before that,
+
+00:02:11.000 --> 00:02:15.000
+the sum of these 2 numbers
+
+00:02:15.000 --> 00:02:17.000
+This is number 1 plus number 2.
+
+00:02:17.000 --> 00:02:19.000
+So here is an MW mistake.
+
+00:02:19.000 --> 00:02:21.000
+Sometimes I become a hero and I type fast.
+
+00:02:21.000 --> 00:02:22.000
+So this happens.
+
+00:02:22.000 --> 00:02:24.000
+Anyways, I will run it correctly.
+
+00:02:24.000 --> 00:02:25.000
+I put number 1 in number 1.
+
+00:02:25.000 --> 00:02:27.000
+I put number 4 and number 2 in number 2.
+
+00:02:27.000 --> 00:02:29.000
+Then I will get some of these to number 6.
+
+00:02:29.000 --> 00:02:31.000
+So you guys said that it was fun.
+
+00:02:31.000 --> 00:02:33.000
+You made a program with numbers.
+
+00:02:33.000 --> 00:02:34.000
+Now I will show you one thing.
+
+00:02:34.000 --> 00:02:35.000
+If I run it.
+
+00:02:35.000 --> 00:02:37.000
+And what will happen after this?
+
+00:02:37.000 --> 00:02:38.000
+I will write the manual here.
+
+00:02:38.000 --> 00:02:39.000
+R E.
+
+00:02:39.000 --> 00:02:41.000
+I will write R E to number 1.
+
+00:02:41.000 --> 00:02:42.000
+What happened?
+
+00:02:42.000 --> 00:02:43.000
+Error has come.
+
+00:02:43.000 --> 00:02:45.000
+So what will happen here?
+
+00:02:45.000 --> 00:02:46.000
+Error has come here.
+
+00:02:46.000 --> 00:02:47.000
+It is simple.
+
+00:02:47.000 --> 00:02:48.000
+But if I do something like this.
+
+00:02:48.000 --> 00:02:50.000
+Suppose I have done something like this.
+
+00:02:50.000 --> 00:02:51.000
+I have put the input here.
+
+00:02:51.000 --> 00:02:52.000
+I have written the input like this.
+
+00:02:52.000 --> 00:02:54.000
+Now if I write R E.
+
+00:02:54.000 --> 00:02:55.000
+What was the error line here?
+
+00:02:55.000 --> 00:02:56.000
+Be careful.
+
+00:02:56.000 --> 00:02:57.000
+My error came here.
+
+00:02:57.000 --> 00:02:59.000
+It was error when I took the input.
+
+00:02:59.000 --> 00:03:01.000
+But if I do this here.
+
+00:03:01.000 --> 00:03:05.000
+In top number 1 plus in top number 2.
+
+00:03:05.000 --> 00:03:06.000
+Then what will happen?
+
+00:03:06.000 --> 00:03:08.000
+Error will come if I put it wrong.
+
+00:03:08.000 --> 00:03:09.000
+But the error line will change.
+
+00:03:09.000 --> 00:03:10.000
+That line will get number 5.
+
+00:03:10.000 --> 00:03:11.000
+I will show the error.
+
+00:03:11.000 --> 00:03:12.000
+I have written 43.
+
+00:03:12.000 --> 00:03:13.000
+And I have written E.
+
+00:03:13.000 --> 00:03:14.000
+So where is this error coming from?
+
+00:03:14.000 --> 00:03:15.000
+It is coming from this line.
+
+00:03:15.000 --> 00:03:17.000
+It is saying that this is number 1.
+
+00:03:17.000 --> 00:03:18.000
+Okay.
+
+00:03:18.000 --> 00:03:19.000
+But how should I make an int of number 2?
+
+00:03:19.000 --> 00:03:21.000
+You have given E here.
+
+00:03:21.000 --> 00:03:22.000
+How to convert E to number?
+
+00:03:22.000 --> 00:03:24.000
+Can't you convert E to integer?
+
+00:03:24.000 --> 00:03:25.000
+So what will happen?
+
+00:03:25.000 --> 00:03:26.000
+This line will not execute.
+
+00:03:26.000 --> 00:03:28.000
+Now the program will stop.
+
+00:03:28.000 --> 00:03:30.000
+But suppose after this.
+
+00:03:30.000 --> 00:03:31.000
+I have written a program here.
+
+00:03:31.000 --> 00:03:32.000
+Some lines are written here.
+
+00:03:32.000 --> 00:03:33.000
+What does it do?
+
+00:03:33.000 --> 00:03:35.000
+It prints.
+
+00:03:35.000 --> 00:03:37.000
+This line is very important.
+
+00:03:37.000 --> 00:03:39.000
+They execute some important code.
+
+00:03:39.000 --> 00:03:40.000
+They execute some important code.
+
+00:03:40.000 --> 00:03:41.000
+They execute some important code.
+
+00:03:41.000 --> 00:03:43.000
+You just have to print it.
+
+00:03:43.000 --> 00:03:44.000
+You just have to print it.
+
+00:03:44.000 --> 00:03:46.000
+But this was a very important line.
+
+00:03:46.000 --> 00:03:47.000
+So what will happen?
+
+00:03:47.000 --> 00:03:48.000
+I will run it right click.
+
+00:03:48.000 --> 00:03:49.000
+If I put it wrong click.
+
+00:03:49.000 --> 00:03:50.000
+So see.
+
+00:03:50.000 --> 00:03:51.000
+This is where the program stopped.
+
+00:03:51.000 --> 00:03:53.000
+And this line did not print.
+
+00:03:53.000 --> 00:03:54.000
+So what can we do?
+
+00:03:54.000 --> 00:03:57.000
+We have try except exceptional handling.
+
+00:03:57.000 --> 00:03:58.000
+What happens is that
+
+00:03:58.000 --> 00:04:00.000
+Either try to do something like this.
+
+00:04:00.000 --> 00:04:02.000
+If it happens then it is okay.
+
+00:04:02.000 --> 00:04:04.000
+If it happens then leave it.
+
+00:04:04.000 --> 00:04:05.000
+I will show you.
+
+00:04:05.000 --> 00:04:07.000
+If you have seen my videos.
+
+00:04:07.000 --> 00:04:09.000
+I will tell you from the beginning.
+
+00:04:09.000 --> 00:04:11.000
+After printing you can hit an enter.
+
+00:04:11.000 --> 00:04:13.000
+I have told you in my videos.
+
+00:04:13.000 --> 00:04:15.000
+If I write here try.
+
+00:04:15.000 --> 00:04:16.000
+Try is a keyword.
+
+00:04:16.000 --> 00:04:18.000
+I will put colon and hit enter.
+
+00:04:18.000 --> 00:04:19.000
+See I have come here.
+
+00:04:19.000 --> 00:04:21.000
+But because my print is written outside.
+
+00:04:21.000 --> 00:04:23.000
+So I will select it to bring it inside.
+
+00:04:23.000 --> 00:04:24.000
+Then I will press tap.
+
+00:04:24.000 --> 00:04:25.000
+So this will come inside me.
+
+00:04:25.000 --> 00:04:26.000
+Try.
+
+00:04:26.000 --> 00:04:27.000
+So I have come inside try.
+
+00:04:27.000 --> 00:04:29.000
+So I have essentially taught my program.
+
+00:04:29.000 --> 00:04:30.000
+Try to do this.
+
+00:04:30.000 --> 00:04:32.000
+And if it happens then it is very good.
+
+00:04:32.000 --> 00:04:33.000
+But if it does not.
+
+00:04:33.000 --> 00:04:35.000
+So what do we call it except.
+
+00:04:35.000 --> 00:04:36.000
+If it does not.
+
+00:04:36.000 --> 00:04:37.000
+Then what to do.
+
+00:04:37.000 --> 00:04:40.000
+Except exception as E.
+
+00:04:40.000 --> 00:04:42.000
+Now if I write here print E.
+
+00:04:42.000 --> 00:04:43.000
+Then the error that was coming.
+
+00:04:43.000 --> 00:04:45.000
+That will become my print.
+
+00:04:45.000 --> 00:04:46.000
+As a spring.
+
+00:04:46.000 --> 00:04:47.000
+And what will happen after that.
+
+00:04:47.000 --> 00:04:49.000
+My program will go successfully.
+
+00:04:49.000 --> 00:04:50.000
+I will show you.
+
+00:04:50.000 --> 00:04:51.000
+Suppose I run it.
+
+00:04:51.000 --> 00:04:54.000
+Suppose I write WEE.
+
+00:04:54.000 --> 00:04:56.000
+And after that I put number 6.
+
+00:04:56.000 --> 00:04:57.000
+So what happened.
+
+00:04:57.000 --> 00:04:59.000
+It printed the error.
+
+00:04:59.000 --> 00:05:01.000
+How did I catch that error.
+
+00:05:01.000 --> 00:05:02.000
+I have caught that error.
+
+00:05:02.000 --> 00:05:04.000
+I have caught it as E.
+
+00:05:04.000 --> 00:05:05.000
+And I have printed it here.
+
+00:05:05.000 --> 00:05:06.000
+Print E.
+
+00:05:06.000 --> 00:05:07.000
+After that what happened.
+
+00:05:07.000 --> 00:05:08.000
+After printing.
+
+00:05:08.000 --> 00:05:11.000
+I have printed this line is very
+important.
+
+00:05:11.000 --> 00:05:14.000
+Which I wanted to execute.
+
+00:05:14.000 --> 00:05:17.000
+So whether I print the number or not.
+
+00:05:17.000 --> 00:05:18.000
+This line will not matter.
+
+00:05:18.000 --> 00:05:20.000
+This is the biggest use.
+
+00:05:20.000 --> 00:05:22.000
+Try except exception handling.
+
+00:05:22.000 --> 00:05:24.000
+Now if I give this program the input.
+
+00:05:24.000 --> 00:05:25.000
+I will show you once.
+
+00:05:25.000 --> 00:05:26.000
+Then what will happen.
+
+00:05:26.000 --> 00:05:28.000
+Suppose I give it 23 and 3.
+
+00:05:28.000 --> 00:05:29.000
+Then what will happen.
+
+00:05:29.000 --> 00:05:31.000
+Some of these two numbers is 26.
+
+00:05:31.000 --> 00:05:32.000
+And this line is very important.
+
+00:05:32.000 --> 00:05:33.000
+It must have been printed.
+
+00:05:33.000 --> 00:05:34.000
+So this line.
+
+00:05:34.000 --> 00:05:36.000
+After that the code should keep running.
+
+00:05:36.000 --> 00:05:38.000
+Don't throw the program error.
+
+00:05:38.000 --> 00:05:39.000
+To save it.
+
+00:05:39.000 --> 00:05:41.000
+We do try except exception handling.
+
+00:05:41.000 --> 00:05:43.000
+Most of the things we use.
+
+00:05:43.000 --> 00:05:45.000
+When we work with internet connectivity.
+
+00:05:45.000 --> 00:05:47.000
+Suppose we have to download something.
+
+00:05:47.000 --> 00:05:50.000
+Suppose there is no internet in someone's
+computer.
+
+00:05:50.000 --> 00:05:52.000
+Then the poor guy will exit the program.
+
+00:05:52.000 --> 00:05:54.000
+I don't want his program to exit.
+
+00:05:54.000 --> 00:05:55.000
+I want his program to go ahead.
+
+00:05:55.000 --> 00:05:57.000
+And give him an error message.
+
+00:05:57.000 --> 00:05:59.000
+That your internet is bad.
+
+00:05:59.000 --> 00:06:02.000
+And after that his program keeps running.
+
+00:06:02.000 --> 00:06:05.000
+Because we want the program to go ahead.
+
+00:06:05.000 --> 00:06:06.000
+So what we do.
+
+00:06:06.000 --> 00:06:08.000
+We handle this exception.
+
+00:06:08.000 --> 00:06:12.000
+That means we solve the problem here.
+
+00:06:12.000 --> 00:06:14.000
+We dissolve the matter.
+
+00:06:14.000 --> 00:06:16.000
+Not that the program will exit.
+
+00:06:16.000 --> 00:06:17.000
+So we save the program.
+
+00:06:17.000 --> 00:06:19.000
+And dissolve the matter here.
+
+00:06:19.000 --> 00:06:21.000
+If the internet is not running.
+
+00:06:21.000 --> 00:06:22.000
+Then print it.
+
+00:06:22.000 --> 00:06:24.000
+So we use try except to do this.
+
+00:06:24.000 --> 00:06:26.000
+I hope you understand.
+
+00:06:26.000 --> 00:06:27.000
+Try except.
+
+00:06:27.000 --> 00:06:28.000
+You will understand.
+
+00:06:28.000 --> 00:06:29.000
+As keyword.
+
+00:06:29.000 --> 00:06:30.000
+As keyword.
+
+00:06:30.000 --> 00:06:31.000
+I have a file.
+
+00:06:31.000 --> 00:06:32.000
+I will tell you better.
+
+00:06:32.000 --> 00:06:34.000
+So if you don't understand as keyword.
+
+00:06:34.000 --> 00:06:35.000
+Don't worry.
+
+00:06:35.000 --> 00:06:37.000
+I hope you understand.
+
+00:06:37.000 --> 00:06:39.000
+If you like this video.
+
+00:06:39.000 --> 00:06:41.000
+Share this video with your friends.
+
+00:06:41.000 --> 00:06:46.000
+So that more people can get the benefit of
+these videos.
+
+00:06:46.000 --> 00:06:48.000
+Thank you so much for watching this video.
+
+00:06:48.000 --> 00:06:50.000
+And I will see you next time.

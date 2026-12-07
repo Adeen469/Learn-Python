@@ -1,0 +1,211 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:07.529
+What's up everybody, I have decided to
+give you an exercise in the middle of this
+
+00:00:07.529 --> 00:00:08.000
+video.
+
+00:00:08.000 --> 00:00:13.862
+I am going to make a new python file and
+name it Exercise3.py because it is going
+
+00:00:13.862 --> 00:00:18.000
+to be exercise3 and its question is going
+to be super simple.
+
+00:00:18.000 --> 00:00:22.741
+So this is an exercise in which I am
+requesting you for the first time that
+
+00:00:22.741 --> 00:00:26.000
+every person who is watching this video is
+following this series.
+
+00:00:26.000 --> 00:00:34.000
+I want all of you to answer this question.
+
+00:00:34.000 --> 00:00:39.667
+I am announcing this for the first time
+and I know that you all will agree with
+
+00:00:39.667 --> 00:00:40.067
+me.
+
+00:00:40.077 --> 00:00:44.000
+The question is super simple and it is
+that we have to print the pattern.
+
+00:00:44.000 --> 00:00:49.000
+So I will write the pattern printing here
+and write the input and output.
+
+00:00:49.000 --> 00:00:55.857
+First of all let's comment this out and
+zoom in a little so that it is easier for
+
+00:00:55.857 --> 00:00:57.000
+you to see.
+
+00:00:57.000 --> 00:01:06.000
+Here I am going to write the question and
+input will be an integer n.
+
+00:01:06.000 --> 00:01:10.870
+And what you have to do is take the
+integer n and print this star pattern
+
+00:01:10.870 --> 00:01:13.000
+which I am going to print here.
+
+00:01:13.000 --> 00:01:16.000
+Now this star pattern printing is not a
+big deal.
+
+00:01:16.000 --> 00:01:20.038
+Along with that what you have to do is
+take another integer, a boolean variable
+
+00:01:20.038 --> 00:01:23.000
+and it will be true or false in the
+boolean variable.
+
+00:01:23.000 --> 00:01:29.263
+And you have to set the boolean variable
+to true or false according to the input 1
+
+00:01:29.263 --> 00:01:30.000
+or 0.
+
+00:01:30.000 --> 00:01:34.385
+So you have to input the boolean variable
+in the form of 1 and 0 but then you have
+
+00:01:34.385 --> 00:01:36.000
+to typecast it in the boolean variable.
+
+00:01:36.000 --> 00:01:38.000
+So how do you do it?
+
+00:01:38.000 --> 00:01:42.000
+The boolean variable will be either true
+or false.
+
+00:01:42.000 --> 00:01:46.696
+Now it will be true or false and according
+to that if it is true then the pattern
+
+00:01:46.696 --> 00:01:48.000
+will be printed like this.
+
+00:01:48.000 --> 00:01:52.000
+If it is true and if it is false then how
+will it be printed?
+
+00:01:52.000 --> 00:01:53.000
+Then it will be printed upside down.
+
+00:01:53.000 --> 00:01:55.000
+So I hope you understand the question.
+
+00:01:55.000 --> 00:01:57.000
+I will make a pattern once.
+
+00:01:57.000 --> 00:01:59.000
+So if it is false then it will be printed
+like this.
+
+00:01:59.000 --> 00:02:01.000
+First 4, then 3, then 2, then 1.
+
+00:02:01.000 --> 00:02:02.000
+For whom will it be?
+
+00:02:02.000 --> 00:02:04.000
+If it is n of value 4.
+
+00:02:04.000 --> 00:02:07.000
+If it is n of value 5 then I should have 5
+rows here.
+
+00:02:07.000 --> 00:02:10.000
+Along with that if it is n of value 6 then
+I should have 600 rows and so on.
+
+00:02:10.000 --> 00:02:12.000
+I hope the question will be clear.
+
+00:02:12.000 --> 00:02:14.000
+It is a very standard common question.
+
+00:02:14.000 --> 00:02:17.000
+But here I want to see your understanding
+which I have made through this tutorial.
+
+00:02:17.000 --> 00:02:21.000
+Do you understand how to solve these
+things?
+
+00:02:21.000 --> 00:02:25.000
+So I hope that I will get the comments and
+I want you to comment on it very soon.
+
+00:02:25.000 --> 00:02:27.000
+Because this is not a big problem.
+
+00:02:27.000 --> 00:02:30.000
+As soon as you will comment on it, your
+chances will increase.
+
+00:02:30.000 --> 00:02:33.000
+When I will make a solution in the next
+video, I will take everyone's name.
+
+00:02:33.000 --> 00:02:37.000
+So your chances will increase in the name
+feature.
+
+00:02:37.000 --> 00:02:41.000
+So let's make a solution of this and post
+the solution soon.
+
+00:02:41.000 --> 00:02:44.000
+And take care of yourself and watch the
+next video carefully because it is coming.
+
+00:02:44.000 --> 00:02:46.000
+There is no quick correction here.
+
+00:02:46.000 --> 00:02:47.000
+There is no exercise 3 and exercise 4.
+
+00:02:47.000 --> 00:02:48.000
+So I will do the work.
+
+00:02:48.000 --> 00:02:49.000
+I will quickly rename it.
+
+00:02:49.000 --> 00:02:51.000
+I will write exercise 4.
+
+00:02:51.000 --> 00:02:53.000
+I don't know what happened to my memory.
+
+00:02:53.000 --> 00:02:55.000
+My random access memory is getting
+spoiled.
+
+00:02:55.000 --> 00:02:57.000
+So I will take exercise 4 in my memory.
+
+00:02:57.000 --> 00:02:59.000
+I will comment on it too.
+
+00:02:59.000 --> 00:03:01.000
+Thank you so much for watching this video.
+
+00:03:01.000 --> 00:03:03.000
+And I will see you next time.

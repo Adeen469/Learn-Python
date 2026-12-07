@@ -1,0 +1,744 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.000
+Now we will talk about multilevel
+inheritance
+
+00:00:04.000 --> 00:00:09.000
+I have told you in my last video how we
+can do multiple inheritance
+
+00:00:09.000 --> 00:00:15.000
+Multiple inheritance means that one class
+is made and the other class is made
+
+00:00:15.000 --> 00:00:18.000
+Then we made a third class which we made
+with the help of these two classes
+
+00:00:18.000 --> 00:00:21.000
+Here I made two classes called Player and
+Employee
+
+00:00:21.000 --> 00:00:25.000
+And I made a class called Cool Program by
+using Player and Employee
+
+00:00:25.000 --> 00:00:30.294
+Here you can see how Cool Programmer can
+use the methods and attributes of Player
+
+00:00:30.294 --> 00:00:31.000
+and Employee
+
+00:00:31.000 --> 00:00:36.000
+And I also told you that what is the
+benefit of writing Player and Employee
+
+00:00:36.000 --> 00:00:40.000
+What will happen if you write Player and
+Employee
+
+00:00:40.000 --> 00:00:43.000
+And how you can change the constructor
+
+00:00:43.000 --> 00:00:46.000
+In this video, we will talk about
+overriding
+
+00:00:46.000 --> 00:00:49.000
+And we will talk about multilevel
+inheritance
+
+00:00:49.000 --> 00:00:52.000
+So I will make a file named Ups9
+
+00:00:52.000 --> 00:00:54.000
+What I will do in the file named Ups9
+
+00:00:54.000 --> 00:00:57.000
+I will make a class which can look a
+little strange
+
+00:00:57.000 --> 00:01:00.000
+But I might not be able to take a better
+example
+
+00:01:00.000 --> 00:01:02.000
+If I make a class dead
+
+00:01:02.000 --> 00:01:05.000
+Now after making a class dead
+
+00:01:05.000 --> 00:01:07.000
+I will make a class Sun
+
+00:01:07.000 --> 00:01:09.000
+Sorry, it is from a small class
+
+00:01:09.000 --> 00:01:11.000
+Small class SON
+
+00:01:11.000 --> 00:01:14.000
+And after that I made a class dead
+
+00:01:14.000 --> 00:01:16.000
+I made a class Sun
+
+00:01:16.000 --> 00:01:19.000
+And after that I will make another class
+Grand Sun
+
+00:01:19.000 --> 00:01:21.000
+And what I will make Grand Sun
+
+00:01:21.000 --> 00:01:23.000
+Sorry, I will have to write it as capital
+G
+
+00:01:23.000 --> 00:01:25.000
+Grand Sun
+
+00:01:25.000 --> 00:01:27.000
+I am inheriting it from Sun
+
+00:01:27.000 --> 00:01:29.000
+And what I am inheriting from Sun
+
+00:01:29.000 --> 00:01:31.000
+I am inheriting it from Dad
+
+00:01:31.000 --> 00:01:33.000
+So here I have used multilevel inheritance
+
+00:01:33.000 --> 00:01:35.000
+Now here what I have made Grand Sun class
+
+00:01:35.000 --> 00:01:37.000
+That is taking a class dead
+
+00:01:37.000 --> 00:01:39.000
+This is my own dead
+
+00:01:39.000 --> 00:01:41.000
+That means this Sun is taking all this
+class
+
+00:01:41.000 --> 00:01:43.000
+So this class is taking all this class
+
+00:01:43.000 --> 00:01:45.000
+And this is taking all this class
+
+00:01:45.000 --> 00:01:47.000
+So what we have done
+
+00:01:47.000 --> 00:01:49.000
+I have made this class and this class
+
+00:01:49.000 --> 00:01:51.000
+So this is a good example of multilevel
+inheritance
+
+00:01:51.000 --> 00:01:53.000
+Now let's see how it works
+
+00:01:53.000 --> 00:01:55.000
+Suppose your Dad
+
+00:01:55.000 --> 00:01:57.000
+Basketball is equal to
+
+00:01:57.000 --> 00:01:58.000
+1
+
+00:01:58.000 --> 00:02:00.000
+That means he used to play basketball a
+lot
+
+00:02:00.000 --> 00:02:02.000
+Now Sun
+
+00:02:02.000 --> 00:02:04.000
+He was fond of dancing
+
+00:02:04.000 --> 00:02:06.000
+So dance is equal to 1
+
+00:02:06.000 --> 00:02:08.000
+And what he used to do here
+
+00:02:08.000 --> 00:02:10.000
+That he had a method too
+
+00:02:10.000 --> 00:02:12.000
+And what was that method
+
+00:02:12.000 --> 00:02:14.000
+IsDance
+
+00:02:14.000 --> 00:02:16.000
+That method was IsDance
+
+00:02:16.000 --> 00:02:18.000
+And what was that method
+
+00:02:18.000 --> 00:02:20.000
+He used to return an app string
+
+00:02:20.000 --> 00:02:22.000
+Yes I dance
+
+00:02:24.000 --> 00:02:26.000
+Self.dance number of times
+
+00:02:26.000 --> 00:02:28.000
+Self.dance
+
+00:02:28.000 --> 00:02:30.000
+Number of times
+
+00:02:30.000 --> 00:02:32.000
+Now if I
+
+00:02:32.000 --> 00:02:34.000
+Suppose the Grand Sun
+
+00:02:34.000 --> 00:02:36.000
+That was this dance
+
+00:02:36.000 --> 00:02:38.000
+That dance was
+
+00:02:38.000 --> 00:02:40.000
+6 times
+
+00:02:40.000 --> 00:02:42.000
+Now the Grand Sun
+
+00:02:42.000 --> 00:02:44.000
+Can override this method
+
+00:02:44.000 --> 00:02:46.000
+That means
+
+00:02:46.000 --> 00:02:48.000
+What can he do
+
+00:02:48.000 --> 00:02:50.000
+He can make his own version of this method
+
+00:02:50.000 --> 00:02:52.000
+What he will do
+
+00:02:52.000 --> 00:02:54.000
+Self.dance number of times
+
+00:02:54.000 --> 00:02:56.000
+Yes I dance very incredibly
+
+00:02:56.000 --> 00:02:58.000
+Very awesomely
+
+00:02:58.000 --> 00:03:00.000
+He can write something like this
+
+00:03:00.000 --> 00:03:02.000
+And he can do anything
+
+00:03:02.000 --> 00:03:04.000
+And he can write
+
+00:03:04.000 --> 00:03:06.000
+Jackson
+
+00:03:06.000 --> 00:03:08.000
+Suppose he writes something like this
+
+00:03:08.000 --> 00:03:10.000
+It's his wish
+
+00:03:10.000 --> 00:03:12.000
+Now see here
+
+00:03:12.000 --> 00:03:14.000
+Now I will explain this
+
+00:03:14.000 --> 00:03:16.000
+This method was
+
+00:03:16.000 --> 00:03:18.000
+In the Sun
+
+00:03:18.000 --> 00:03:20.000
+But you made a new copy
+
+00:03:20.000 --> 00:03:22.000
+That means it won't be an old version
+
+00:03:22.000 --> 00:03:24.000
+Which version will it be
+
+00:03:24.000 --> 00:03:26.000
+Now this version will be
+
+00:03:26.000 --> 00:03:28.000
+Let's see these things in action
+
+00:03:28.000 --> 00:03:30.000
+Suppose there are 3 people
+
+00:03:30.000 --> 00:03:32.000
+One is Daddy
+
+00:03:32.000 --> 00:03:34.000
+Daddy is the grandfather
+
+00:03:34.000 --> 00:03:36.000
+That means father
+
+00:03:36.000 --> 00:03:38.000
+Whatever you say
+
+00:03:38.000 --> 00:03:40.000
+That is the dad's
+
+00:03:40.000 --> 00:03:42.000
+Then there is Larry
+
+00:03:42.000 --> 00:03:44.000
+And Larry is the son's instance
+
+00:03:44.000 --> 00:03:46.000
+And Harry
+
+00:03:46.000 --> 00:03:48.000
+What is Harry?
+
+00:03:48.000 --> 00:03:50.000
+He is the grandson
+
+00:03:50.000 --> 00:03:52.000
+So this is the grandson's instance
+
+00:03:52.000 --> 00:03:54.000
+Now what will I do here
+
+00:03:54.000 --> 00:03:56.000
+If I print
+
+00:03:56.000 --> 00:03:58.000
+Harry.isDance
+
+00:03:58.000 --> 00:04:00.000
+If I run Harry.isDance
+
+00:04:00.000 --> 00:04:02.000
+Then what will I get
+
+00:04:02.000 --> 00:04:04.000
+Yes I can
+
+00:04:04.000 --> 00:04:06.000
+I can dance very awesomely
+
+00:04:06.000 --> 00:04:08.000
+6 number of times
+
+00:04:08.000 --> 00:04:10.000
+But if I don't overwrite
+
+00:04:10.000 --> 00:04:12.000
+Sorry I don't overwrite
+
+00:04:12.000 --> 00:04:14.000
+If I don't overwrite
+
+00:04:14.000 --> 00:04:16.000
+Then what will I get
+
+00:04:16.000 --> 00:04:18.000
+Which was here
+
+00:04:18.000 --> 00:04:20.000
+In my Sun class
+
+00:04:20.000 --> 00:04:22.000
+Because it will take all the methods and
+attributes
+
+00:04:22.000 --> 00:04:24.000
+Now here is a question for you
+
+00:04:24.000 --> 00:04:26.000
+I am giving you as a quiz
+
+00:04:26.000 --> 00:04:28.000
+You have to pause this video
+
+00:04:28.000 --> 00:04:30.000
+And try to answer it
+
+00:04:30.000 --> 00:04:32.000
+So that I get to know
+
+00:04:32.000 --> 00:04:34.000
+How many of you are solving the quiz
+
+00:04:34.000 --> 00:04:36.000
+Quiz is that if I
+
+00:04:36.000 --> 00:04:38.000
+Print here
+
+00:04:38.000 --> 00:04:40.000
+Harry.basketball
+
+00:04:40.000 --> 00:04:42.000
+What will it get
+
+00:04:42.000 --> 00:04:44.000
+Will it get 1 or not
+
+00:04:44.000 --> 00:04:46.000
+You have to tell me in the comment section
+
+00:04:46.000 --> 00:04:48.000
+Pause the video
+
+00:04:48.000 --> 00:04:50.000
+Come on
+
+00:04:50.000 --> 00:04:52.000
+I hope you have done it
+
+00:04:52.000 --> 00:04:54.000
+And you have guessed it right
+
+00:04:54.000 --> 00:04:56.000
+If I write here
+
+00:04:56.000 --> 00:04:58.000
+Harry.basketball
+
+00:04:58.000 --> 00:05:00.000
+Because it is coming
+
+00:05:00.000 --> 00:05:02.000
+All the attributes of the son
+
+00:05:02.000 --> 00:05:04.000
+With all the attributes of the son
+
+00:05:04.000 --> 00:05:06.000
+So obviously
+
+00:05:06.000 --> 00:05:08.000
+The thing is
+
+00:05:08.000 --> 00:05:10.000
+Harry.basketball will return
+
+00:05:10.000 --> 00:05:12.000
+If I give it 6
+
+00:05:12.000 --> 00:05:14.000
+Will it return
+
+00:05:14.000 --> 00:05:16.000
+But if I write
+
+00:05:16.000 --> 00:05:18.000
+Basketball is equal to
+
+00:05:18.000 --> 00:05:20.000
+Basketball is equal to 9
+
+00:05:20.000 --> 00:05:22.000
+In the Sun class
+
+00:05:22.000 --> 00:05:24.000
+It will take the method of the son
+
+00:05:24.000 --> 00:05:26.000
+Because it will get it here
+
+00:05:26.000 --> 00:05:28.000
+So what will it do
+
+00:05:28.000 --> 00:05:30.000
+It will find in itself
+
+00:05:30.000 --> 00:05:32.000
+That I don't have such attributes
+
+00:05:32.000 --> 00:05:34.000
+If I have such an instance attribute
+
+00:05:34.000 --> 00:05:36.000
+Or a class attribute
+
+00:05:36.000 --> 00:05:38.000
+It will see that
+
+00:05:38.000 --> 00:05:40.000
+If there is such a variable
+
+00:05:40.000 --> 00:05:42.000
+It will print it
+
+00:05:42.000 --> 00:05:44.000
+But if it doesn't get anything there
+
+00:05:44.000 --> 00:05:46.000
+It will start searching inside the diet
+
+00:05:46.000 --> 00:05:48.000
+So here I have told you about multi level
+
+00:05:48.000 --> 00:05:50.000
+I have one more small exercise for you
+
+00:05:50.000 --> 00:05:52.000
+Which you all have to do
+
+00:05:52.000 --> 00:05:54.000
+In the comment section
+
+00:05:54.000 --> 00:05:56.000
+And this is very easy
+
+00:05:56.000 --> 00:05:58.000
+I will not make it a solution
+
+00:05:58.000 --> 00:06:00.000
+But in the comment section
+
+00:06:00.000 --> 00:06:02.000
+Electronic device
+
+00:06:02.000 --> 00:06:04.000
+One will be pocket gadget
+
+00:06:04.000 --> 00:06:06.000
+One will be phone
+
+00:06:06.000 --> 00:06:08.000
+So you all have to make 3 classes
+
+00:06:08.000 --> 00:06:10.000
+Electronic device
+
+00:06:10.000 --> 00:06:12.000
+And you all have to make one
+
+00:06:12.000 --> 00:06:14.000
+For pocket gadget
+
+00:06:14.000 --> 00:06:16.000
+And you all have to make one
+
+00:06:16.000 --> 00:06:18.000
+For phone
+
+00:06:18.000 --> 00:06:20.000
+And this will show multiple inheritance
+
+00:06:20.000 --> 00:06:22.000
+You have to put some variables and methods
+
+00:06:22.000 --> 00:06:24.000
+Which make sense
+
+00:06:24.000 --> 00:06:26.000
+Like you saw me
+
+00:06:26.000 --> 00:06:28.000
+I gave an example
+
+00:06:28.000 --> 00:06:30.000
+And it has other scores
+
+00:06:30.000 --> 00:06:32.000
+6th, it comes to son
+
+00:06:32.000 --> 00:06:34.000
+It comes to grandson
+
+00:06:34.000 --> 00:06:36.000
+And also grandson plays guitar
+
+00:06:36.000 --> 00:06:38.000
+He is equal to ma love one
+
+00:06:38.000 --> 00:06:40.000
+If I will print Harry dot guitar
+
+00:06:40.000 --> 00:06:42.000
+So the guitar will be printed here
+
+00:06:42.000 --> 00:06:44.000
+Which will be worth it
+
+00:06:44.000 --> 00:06:46.000
+If I write
+
+00:06:46.000 --> 00:06:48.000
+diary dot guitar
+
+00:06:48.000 --> 00:06:50.000
+The PyCharm didn't tell
+
+00:06:50.000 --> 00:06:52.000
+The name of the guitar attribute is not in
+daddy
+
+00:06:52.000 --> 00:06:54.000
+Daddy is not that
+
+00:06:54.000 --> 00:06:56.000
+So you have understood
+
+00:06:56.000 --> 00:07:00.660
+First I made a class dead, then I made a
+son, then I made a grandson
+
+00:07:00.660 --> 00:07:06.130
+And all the methods and functions in the
+grandson were his own, along with that he
+
+00:07:06.130 --> 00:07:07.840
+inherited it from his son
+
+00:07:07.840 --> 00:07:12.219
+After that whatever was with the son was
+there, but whatever was with the dad also
+
+00:07:12.219 --> 00:07:13.040
+came to him
+
+00:07:13.040 --> 00:07:17.788
+And what happened is that whatever was
+with the grandson was with the son and
+
+00:07:17.788 --> 00:07:20.320
+what was with the dad was also there
+
+00:07:20.320 --> 00:07:22.520
+So I hope you will understand this
+
+00:07:22.520 --> 00:07:26.774
+So what will happen with the grandson is
+that he will have all the attributes and
+
+00:07:26.774 --> 00:07:27.174
+functions
+
+00:07:27.184 --> 00:07:30.747
+And along with that he will have the son's
+attributes and methods and dad's
+
+00:07:30.747 --> 00:07:32.600
+attributes and methods will also be there
+
+00:07:32.600 --> 00:07:38.150
+But if he has the same method here, then
+he won't find it up there, he will execute
+
+00:07:38.150 --> 00:07:40.000
+or display your attribute and method
+
+00:07:40.000 --> 00:07:44.053
+So I hope you have understood this, you
+must attempt this, you have to make a
+
+00:07:44.053 --> 00:07:44.560
+meaningful class
+
+00:07:44.560 --> 00:07:47.149
+You have to make an electronic device,
+then you have to make a pocket gadget with
+
+00:07:47.149 --> 00:07:48.120
+the help of an electronic device
+
+00:07:48.120 --> 00:07:50.160
+Then you have to make a phone with the
+help of a pocket gadget
+
+00:07:50.160 --> 00:07:53.860
+And you have to put some attributes and
+methods in it, which means you have to
+
+00:07:53.860 --> 00:07:57.560
+make an object and print it out and show
+the methods and attributes that you do
+
+00:07:57.560 --> 00:07:58.920
+I will leave them all on you
+
+00:07:58.920 --> 00:08:02.952
+And I just want to show you a good
+program, which is called Multi-Level
+
+00:08:02.952 --> 00:08:03.352
+Inheritance
+
+00:08:03.362 --> 00:08:07.782
+I will show it well here, so I hope you
+have liked this video, if you haven't
+
+00:08:07.782 --> 00:08:09.920
+accessed this playlist, then do access
+this playlist
+
+00:08:09.920 --> 00:08:11.640
+So that you can watch the videos from the
+beginning
+
+00:08:11.640 --> 00:08:15.480
+And the purpose of my teaching you is that
+it can be complete
+
+00:08:15.600 --> 00:08:19.683
+Because these videos, some people comment
+that how you are telling about the for
+
+00:08:19.683 --> 00:08:22.600
+loops here, you didn't tell this, you
+didn't tell that
+
+00:08:22.600 --> 00:08:26.424
+They haven't accessed this playlist,
+although I have put the number in the
+
+00:08:26.424 --> 00:08:27.600
+videos, here in thumbnail
+
+00:08:27.600 --> 00:08:32.360
+But people still don't understand it, so I
+want you to access this playlist
+
+00:08:32.360 --> 00:08:35.956
+And do like this video, because in the
+previous videos there were no likes, so I
+
+00:08:35.956 --> 00:08:37.080
+want you to like it
+
+00:08:37.080 --> 00:08:39.800
+So I know that you are understanding the
+videos or not
+
+00:08:39.800 --> 00:08:44.200
+If you don't like the videos, then tell me
+what I can do to improve the videos
+
+00:08:44.200 --> 00:08:47.827
+So thank you so much guys for watching
+this video, and I will see you guys next
+
+00:08:47.827 --> 00:08:48.227
+time

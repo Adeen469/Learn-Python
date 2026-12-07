@@ -1,0 +1,702 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.480
+What is up everyone, welcome back to a new
+problem
+
+00:00:03.480 --> 00:00:06.120
+and today's problem is going to be very
+interesting
+
+00:00:06.120 --> 00:00:09.200
+and it will use the concepts of our old
+problem
+
+00:00:09.200 --> 00:00:13.040
+but it's not like you should get the
+solution of the old problem
+
+00:00:13.040 --> 00:00:15.000
+and after that you will solve this problem
+
+00:00:15.000 --> 00:00:16.960
+so let's get started in our sheet
+
+00:00:16.960 --> 00:00:18.800
+and let's start typing this problem
+
+00:00:18.800 --> 00:00:21.360
+the number of the problem is 5
+
+00:00:21.360 --> 00:00:25.360
+and its name is Palindromify string
+
+00:00:25.360 --> 00:00:26.640
+sorry, list
+
+00:00:26.640 --> 00:00:29.920
+Palindromify the list
+
+00:00:29.920 --> 00:00:33.400
+this is not a word in English but I have
+made it
+
+00:00:33.400 --> 00:00:35.280
+and it means I am going to make it
+
+00:00:35.280 --> 00:00:38.600
+so you are given a list
+
+00:00:38.600 --> 00:00:44.280
+which contains some numbers
+
+00:00:44.280 --> 00:00:47.240
+you have given a list, there are some
+numbers in it
+
+00:00:47.240 --> 00:00:52.720
+now what will happen here, you have to
+print the next palindrom
+
+00:00:52.720 --> 00:00:55.320
+but only then you have to print the next
+palindrom
+
+00:00:55.320 --> 00:00:57.840
+if that number is less than 10
+
+00:00:57.920 --> 00:01:04.720
+so here if the number is less than 10
+
+00:01:04.720 --> 00:01:06.760
+let me write it here
+
+00:01:06.760 --> 00:01:14.600
+you have to print a list of next
+palindromes
+
+00:01:14.600 --> 00:01:18.760
+and here I write only if the number is
+less than 10
+
+00:01:18.760 --> 00:01:20.600
+greater than 10
+
+00:01:20.600 --> 00:01:23.400
+if it is greater than 10 then you will
+print the next palindromes
+
+00:01:23.400 --> 00:01:24.440
+otherwise what will happen?
+
+00:01:24.440 --> 00:01:25.760
+otherwise what will you print?
+
+00:01:25.760 --> 00:01:28.480
+otherwise simply you will print that
+number
+
+00:01:28.480 --> 00:01:35.080
+otherwise you will print that number
+
+00:01:35.080 --> 00:01:38.200
+ok, number, number, number
+
+00:01:38.200 --> 00:01:39.600
+NUMBER
+
+00:01:39.600 --> 00:01:41.200
+so this input is mine
+
+00:01:41.200 --> 00:01:43.680
+I have given 1, 3
+
+00:01:43.680 --> 00:01:46.320
+and after that I have given 87
+
+00:01:46.320 --> 00:01:49.280
+and after that I have given 43
+
+00:01:49.280 --> 00:01:50.720
+so now what is here
+
+00:01:50.720 --> 00:01:53.440
+you will print the next palindrom
+
+00:01:53.440 --> 00:01:56.400
+only then you will print when it is
+greater than 10
+
+00:01:56.400 --> 00:02:00.120
+so here it will be less than 1, less than
+10, 6, less than 10
+
+00:02:00.120 --> 00:02:03.320
+so it will be of 87, next palindrom is of
+88, it will be of 43
+
+00:02:03.320 --> 00:02:06.600
+and you have to show the output like this
+
+00:02:06.600 --> 00:02:08.880
+so I hope it will be easy and simple
+
+00:02:08.880 --> 00:02:12.760
+and I want all of you to participate and
+accept the challenge below
+
+00:02:12.760 --> 00:02:16.600
+I am giving a shoutout to everyone
+
+00:02:16.600 --> 00:02:18.920
+so you can't say that I didn't get a
+shoutout
+
+00:02:18.920 --> 00:02:20.960
+because all the people who have commented
+
+00:02:20.960 --> 00:02:22.800
+in the last videos everyone was given a
+shoutout
+
+00:02:22.840 --> 00:02:25.720
+and all the people who solve it or accept
+the challenge
+
+00:02:25.720 --> 00:02:28.480
+I am giving a shoutout
+
+00:02:28.480 --> 00:02:29.880
+I am taking their name
+
+00:02:29.880 --> 00:02:32.360
+and you also solve it
+
+00:02:32.360 --> 00:02:35.440
+because if you are not solving the Python
+program
+
+00:02:35.440 --> 00:02:39.320
+then I don't think you will be able to
+move ahead without practicing
+
+00:02:39.320 --> 00:02:42.200
+so you have to practice
+
+00:02:42.200 --> 00:02:45.160
+a good Python developer and a normal one
+
+00:02:45.160 --> 00:02:47.040
+who is a script kid in Python
+
+00:02:47.040 --> 00:02:48.440
+who knows how to write code
+
+00:02:48.440 --> 00:02:50.320
+there is only this much difference
+
+00:02:50.680 --> 00:02:52.640
+that a good Python developer
+
+00:02:52.640 --> 00:02:56.040
+spends a lot of time programming
+
+00:02:56.040 --> 00:02:59.760
+if you do any work for so many hours
+
+00:02:59.760 --> 00:03:01.840
+I don't know how old you are
+
+00:03:01.840 --> 00:03:03.960
+what do you do in your profession
+
+00:03:03.960 --> 00:03:06.480
+what is your degree, what is it, I don't
+know
+
+00:03:06.480 --> 00:03:10.720
+if you have done one thing a lot
+
+00:03:10.720 --> 00:03:14.760
+one person has done Python programming for
+200 hours
+
+00:03:14.760 --> 00:03:19.000
+and one person has done Python programming
+for 2-3 hours
+
+00:03:19.120 --> 00:03:21.120
+so the one who has written the code for
+200 hours
+
+00:03:21.120 --> 00:03:22.640
+if I give it to him
+
+00:03:22.640 --> 00:03:24.480
+he will be able to do more good things
+
+00:03:24.480 --> 00:03:26.080
+and then he will start seeing you
+
+00:03:26.080 --> 00:03:28.080
+Rehari is very intelligent
+
+00:03:28.080 --> 00:03:30.920
+so all these words are by-products of this
+thing
+
+00:03:30.920 --> 00:03:33.720
+so it is not that he is a good person
+
+00:03:33.720 --> 00:03:36.920
+and he is born by learning
+
+00:03:36.920 --> 00:03:39.240
+he has trained himself
+
+00:03:39.240 --> 00:03:41.520
+and he has trained himself sometimes
+
+00:03:41.520 --> 00:03:44.120
+that's why you are saying that his age is
+very low
+
+00:03:44.120 --> 00:03:45.680
+and he writes such a good code
+
+00:03:45.680 --> 00:03:47.920
+his age is low, that code is good
+
+00:03:47.960 --> 00:03:49.960
+because he has worked hard
+
+00:03:49.960 --> 00:03:51.960
+he has used his time
+
+00:03:51.960 --> 00:03:54.960
+if you are just sleeping and taking your
+time
+
+00:03:54.960 --> 00:03:56.960
+and you are expecting that
+
+00:03:56.960 --> 00:03:58.960
+your age is more than that of a good
+Python programmer
+
+00:03:58.960 --> 00:04:00.960
+if you become good in any work
+
+00:04:00.960 --> 00:04:02.960
+then it won't happen
+
+00:04:02.960 --> 00:04:04.960
+so that's why I have brought this practice
+of Python programming
+
+00:04:04.960 --> 00:04:06.960
+this is the inspiration
+
+00:04:06.960 --> 00:04:08.960
+because you can complete
+
+00:04:08.960 --> 00:04:10.960
+a lot of people have come to the course
+
+00:04:10.960 --> 00:04:12.960
+thank you so much for that
+
+00:04:12.960 --> 00:04:14.960
+and after that there was a gap
+
+00:04:14.960 --> 00:04:16.960
+there are no problems
+
+00:04:17.000 --> 00:04:19.000
+so I said okay
+
+00:04:19.000 --> 00:04:21.000
+I will solve the problem
+
+00:04:21.000 --> 00:04:23.000
+you have to learn
+
+00:04:23.000 --> 00:04:25.000
+you have to learn
+
+00:04:25.000 --> 00:04:27.000
+I will give you a sheet
+
+00:04:27.000 --> 00:04:29.000
+I will give you a type
+
+00:04:29.000 --> 00:04:31.000
+click on the link and solve the problem
+
+00:04:31.000 --> 00:04:33.000
+and post the solution
+
+00:04:33.000 --> 00:04:35.000
+that's it
+
+00:04:35.000 --> 00:04:37.000
+but before that I will say
+
+00:04:37.000 --> 00:04:39.000
+you must write the challenge accepted
+
+00:04:39.000 --> 00:04:41.000
+at least you will get a responsibility
+
+00:04:41.000 --> 00:04:43.000
+that you have to solve it
+
+00:04:43.000 --> 00:04:45.000
+and you will get the problem statement
+
+00:04:45.040 --> 00:04:47.040
+click on the link
+
+00:04:47.040 --> 00:04:49.040
+you can take the problem statement
+
+00:04:49.040 --> 00:04:51.040
+collect the problem statement
+
+00:04:51.040 --> 00:04:53.040
+and make a solution
+
+00:04:53.040 --> 00:04:55.040
+and put it in a folder
+
+00:04:55.040 --> 00:04:57.040
+so that you can revision it later
+
+00:04:57.040 --> 00:04:59.040
+so that you will know
+
+00:04:59.040 --> 00:05:01.040
+that this was the solution
+
+00:05:01.040 --> 00:05:03.040
+that I have solved
+
+00:05:03.040 --> 00:05:05.040
+and as I told you
+
+00:05:05.040 --> 00:05:07.040
+if you are coding
+
+00:05:07.040 --> 00:05:09.040
+then keep writing comments
+
+00:05:09.040 --> 00:05:11.040
+this kind of comments should be in your
+code
+
+00:05:11.040 --> 00:05:13.040
+if not in your code
+
+00:05:13.080 --> 00:05:15.080
+after 6 months
+
+00:05:15.080 --> 00:05:17.080
+then you will see
+
+00:05:17.080 --> 00:05:19.080
+I don't remember
+
+00:05:19.080 --> 00:05:21.080
+so it shouldn't be like that
+
+00:05:21.080 --> 00:05:23.080
+take any repository
+
+00:05:23.080 --> 00:05:25.080
+if I search here
+
+00:05:25.080 --> 00:05:27.080
+tensorflowgithub
+
+00:05:27.080 --> 00:05:29.080
+I will show you a good python repository
+
+00:05:29.080 --> 00:05:31.080
+you can see
+
+00:05:31.080 --> 00:05:33.080
+there will be comments in the code
+
+00:05:33.080 --> 00:05:35.080
+there will be comments
+
+00:05:35.080 --> 00:05:37.080
+whatever
+
+00:05:37.080 --> 00:05:39.080
+now what happens
+
+00:05:39.080 --> 00:05:41.080
+they assume that you are a good python
+developer
+
+00:05:41.120 --> 00:05:43.120
+most of the people who know
+
+00:05:43.120 --> 00:05:45.120
+the comments are starting from the top
+
+00:05:45.120 --> 00:05:47.120
+and everyone who has told
+
+00:05:47.120 --> 00:05:49.120
+that what is good
+
+00:05:49.120 --> 00:05:51.120
+all the comments are written
+
+00:05:51.120 --> 00:05:53.120
+docstrings
+
+00:05:53.120 --> 00:05:55.120
+I have told you all
+
+00:05:55.120 --> 00:05:57.120
+they have written comments
+
+00:05:57.120 --> 00:05:59.120
+setup environment variables
+
+00:05:59.120 --> 00:06:01.120
+everyone has told
+
+00:06:01.120 --> 00:06:03.120
+because they know
+
+00:06:03.120 --> 00:06:05.120
+they will not have to read this code
+
+00:06:05.120 --> 00:06:07.120
+good programmers
+
+00:06:07.120 --> 00:06:09.120
+write their own code
+
+00:06:09.160 --> 00:06:11.160
+and the legendary programmers
+
+00:06:11.160 --> 00:06:13.160
+who are very successful
+
+00:06:13.160 --> 00:06:15.160
+and good programmers
+
+00:06:15.160 --> 00:06:17.160
+they write code for others
+
+00:06:17.160 --> 00:06:19.160
+so if someone else comes in your code
+
+00:06:19.160 --> 00:06:21.160
+then you don't have to ask questions
+
+00:06:21.160 --> 00:06:23.160
+what is this Harry
+
+00:06:23.160 --> 00:06:25.160
+what is this Shubham
+
+00:06:25.160 --> 00:06:27.160
+no he won't ask
+
+00:06:27.160 --> 00:06:29.160
+you will write your code
+
+00:06:29.160 --> 00:06:31.160
+but you don't have to comment
+
+00:06:31.160 --> 00:06:33.160
+you don't have to write
+
+00:06:33.160 --> 00:06:35.160
+print the list
+
+00:06:35.160 --> 00:06:37.160
+print your list is my list
+
+00:06:37.200 --> 00:06:39.200
+I am not making too much information
+
+00:06:39.200 --> 00:06:41.200
+I am not adding any information
+
+00:06:41.200 --> 00:06:43.200
+I am making a lot of space
+
+00:06:43.200 --> 00:06:45.200
+because I can see
+
+00:06:45.200 --> 00:06:47.200
+what you will describe in my list
+
+00:06:47.200 --> 00:06:49.200
+why are you describing
+
+00:06:49.200 --> 00:06:51.200
+don't tell me what I can see
+
+00:06:51.200 --> 00:06:53.200
+as I have written
+
+00:06:53.200 --> 00:06:55.200
+initialize a blank list
+
+00:06:55.200 --> 00:06:57.200
+but because
+
+00:06:57.200 --> 00:06:59.200
+it is basic
+
+00:06:59.200 --> 00:07:01.200
+so I have told you
+
+00:07:01.200 --> 00:07:03.200
+I have written a comment
+
+00:07:03.200 --> 00:07:05.200
+I want to teach you
+
+00:07:05.240 --> 00:07:07.240
+you will write a software of this level
+
+00:07:07.240 --> 00:07:09.240
+so don't overcomment
+
+00:07:09.240 --> 00:07:11.240
+but before overcomment
+
+00:07:11.240 --> 00:07:13.240
+because most people are lazy
+
+00:07:13.240 --> 00:07:15.240
+and they don't write
+
+00:07:15.240 --> 00:07:17.240
+so you won't go to overcomment
+
+00:07:17.240 --> 00:07:19.240
+there are very few chances
+
+00:07:19.240 --> 00:07:21.240
+that you will overcomment
+
+00:07:21.240 --> 00:07:23.240
+so I am telling you
+
+00:07:23.240 --> 00:07:25.240
+write a basic comment
+
+00:07:25.240 --> 00:07:27.240
+and make a repository
+
+00:07:27.240 --> 00:07:29.240
+of your program
+
+00:07:29.240 --> 00:07:31.240
+organize it
+
+00:07:31.240 --> 00:07:33.240
+like Harry's Python programming tutorials
+
+00:07:33.280 --> 00:07:35.280
+their exercises
+
+00:07:35.280 --> 00:07:37.280
+make a repository
+
+00:07:37.280 --> 00:07:39.280
+Python programming quizzes
+
+00:07:39.280 --> 00:07:41.280
+make a repository
+
+00:07:41.280 --> 00:07:43.280
+if you don't want to show your code
+
+00:07:43.280 --> 00:07:45.280
+do it privately
+
+00:07:45.280 --> 00:07:47.280
+if you do it privately
+
+00:07:47.280 --> 00:07:49.280
+then no one will be able to see the
+repository
+
+00:07:49.280 --> 00:07:51.280
+of free air
+
+00:07:51.280 --> 00:07:53.280
+so it shouldn't be an excuse
+
+00:07:53.280 --> 00:07:55.280
+because we are so lazy
+
+00:07:55.280 --> 00:07:57.280
+that we don't go and do it
+
+00:07:57.280 --> 00:07:59.280
+so I will tell you
+
+00:07:59.280 --> 00:08:01.280
+make a repository
+
+00:08:01.320 --> 00:08:03.320
+if you feel embarrassed
+
+00:08:03.320 --> 00:08:05.320
+then do it privately
+
+00:08:05.320 --> 00:08:07.320
+and the repository is free
+
+00:08:07.320 --> 00:08:09.320
+so use it
+
+00:08:09.320 --> 00:08:11.320
+so this is it
+
+00:08:11.320 --> 00:08:13.320
+many of you ask me
+
+00:08:13.320 --> 00:08:15.320
+so I want to tell you
+
+00:08:15.320 --> 00:08:17.320
+and comment
+
+00:08:17.320 --> 00:08:19.320
+if you have any other issue
+
+00:08:19.320 --> 00:08:21.320
+I will talk about it
+
+00:08:21.320 --> 00:08:23.320
+write down the challenge
+
+00:08:23.320 --> 00:08:25.320
+and like this video
+
+00:08:25.320 --> 00:08:27.320
+I will keep bringing more videos
+
+00:08:27.320 --> 00:08:29.320
+so that's all for this video
+
+00:08:29.360 --> 00:08:31.360
+thank you so much for watching
+
+00:08:31.360 --> 00:08:33.360
+and I will see you next time

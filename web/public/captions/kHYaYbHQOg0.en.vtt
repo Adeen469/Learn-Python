@@ -1,0 +1,463 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.000
+So guys, I've just finished my meal.
+
+00:00:02.000 --> 00:00:06.000
+After finishing my meal, I thought of
+making an exercise video.
+
+00:00:06.000 --> 00:00:08.000
+I'll give you guys an exercise.
+
+00:00:08.000 --> 00:00:10.000
+And that will be Exercise 6 this time.
+
+00:00:10.000 --> 00:00:12.000
+And I'll make a python file.
+
+00:00:12.000 --> 00:00:14.000
+I'll name it Exercise 6.
+
+00:00:14.000 --> 00:00:16.000
+And in Exercise 6,
+
+00:00:16.000 --> 00:00:18.000
+I want to give you guys a game.
+
+00:00:18.000 --> 00:00:20.000
+Yes, you guys have heard it right.
+
+00:00:20.000 --> 00:00:22.000
+The name of the game is Snake Water Gun.
+
+00:00:22.000 --> 00:00:24.000
+The people around us,
+
+00:00:24.000 --> 00:00:28.000
+and the people who are sitting down to cut
+their hair.
+
+00:00:28.000 --> 00:00:30.000
+There is no one here.
+
+00:00:30.000 --> 00:00:32.000
+People used to play this game in
+childhood.
+
+00:00:32.000 --> 00:00:34.000
+Snake Water Gun.
+
+00:00:34.000 --> 00:00:38.000
+If you guys come to the 1% of the game,
+
+00:00:38.000 --> 00:00:40.000
+then you know what this game is.
+
+00:00:40.000 --> 00:00:42.000
+But if you come to the 1% of the game,
+
+00:00:42.000 --> 00:00:44.000
+and you don't know what Snake Water Gun
+is,
+
+00:00:44.000 --> 00:00:48.000
+then it is called Snake Water Gun.
+
+00:00:48.000 --> 00:00:50.000
+And as the name of the game is Snake Water
+Gun,
+
+00:00:50.000 --> 00:00:52.000
+what happens is that
+
+00:00:52.000 --> 00:00:54.000
+a person can either make a snake,
+
+00:00:54.000 --> 00:00:56.000
+or make water,
+
+00:00:56.000 --> 00:00:58.000
+or make a gun.
+
+00:00:58.000 --> 00:01:00.000
+To make a snake,
+
+00:01:00.000 --> 00:01:02.000
+he makes a hole in his hand.
+
+00:01:02.000 --> 00:01:04.000
+I hope you guys know how to make a snake.
+
+00:01:04.000 --> 00:01:06.000
+For water,
+
+00:01:06.000 --> 00:01:08.000
+he makes a hole in his hand.
+
+00:01:08.000 --> 00:01:10.000
+And for gun,
+
+00:01:10.000 --> 00:01:12.000
+how to make a gun?
+
+00:01:12.000 --> 00:01:14.000
+Now what happens is,
+
+00:01:14.000 --> 00:01:16.000
+if you make a snake,
+
+00:01:16.000 --> 00:01:18.000
+and the next person makes water,
+
+00:01:18.000 --> 00:01:20.000
+then the snake drinks water,
+
+00:01:20.000 --> 00:01:22.000
+and the snake wins.
+
+00:01:22.000 --> 00:01:24.000
+If you make water,
+
+00:01:24.000 --> 00:01:26.000
+if you make a snake,
+
+00:01:26.000 --> 00:01:28.000
+and the next person makes a gun,
+
+00:01:28.000 --> 00:01:30.000
+then the next person will kill your snake.
+
+00:01:30.000 --> 00:01:32.000
+So like this,
+
+00:01:32.000 --> 00:01:34.000
+I have told you who will win.
+
+00:01:34.000 --> 00:01:36.000
+Now what you have to do is,
+
+00:01:36.000 --> 00:01:38.000
+write a Python program.
+
+00:01:38.000 --> 00:01:40.000
+And what you have to do in that Python
+program,
+
+00:01:40.000 --> 00:01:42.000
+is to use a random function.
+
+00:01:42.000 --> 00:01:44.000
+I had told you about Random.Choice
+function.
+
+00:01:44.000 --> 00:01:46.000
+If you haven't seen this video,
+
+00:01:46.000 --> 00:01:48.000
+then that video is here,
+
+00:01:48.000 --> 00:01:50.000
+it is in this playlist.
+
+00:01:50.000 --> 00:01:52.000
+I have told you to use a random module.
+
+00:01:52.000 --> 00:01:54.000
+What is there?
+
+00:01:54.000 --> 00:01:56.000
+Using Random.Choice,
+
+00:01:56.000 --> 00:01:58.000
+what you have to do is,
+
+00:01:58.000 --> 00:02:00.000
+choose any of the snake water gun,
+
+00:02:00.000 --> 00:02:02.000
+and don't have to print it.
+
+00:02:02.000 --> 00:02:04.000
+It will be in that program.
+
+00:02:04.000 --> 00:02:06.000
+Then the program will ask you,
+
+00:02:06.000 --> 00:02:08.000
+what do you want to do?
+
+00:02:08.000 --> 00:02:10.000
+Snake, water, or gun?
+
+00:02:10.000 --> 00:02:12.000
+Then you have to choose SW or G in your
+keyboard.
+
+00:02:12.000 --> 00:02:14.000
+As soon as you enter the medicine,
+
+00:02:14.000 --> 00:02:16.000
+you will get it displayed.
+
+00:02:16.000 --> 00:02:18.000
+Who will win?
+
+00:02:18.000 --> 00:02:20.000
+If you make a snake,
+
+00:02:20.000 --> 00:02:22.000
+that is, if the computer makes water,
+
+00:02:22.000 --> 00:02:24.000
+then he will win.
+
+00:02:24.000 --> 00:02:26.000
+Who will win? You will win.
+
+00:02:26.000 --> 00:02:28.000
+How will you win? You will drink water.
+
+00:02:28.000 --> 00:02:30.000
+If you make a gun,
+
+00:02:30.000 --> 00:02:32.000
+then the snake will break it,
+
+00:02:32.000 --> 00:02:34.000
+so you will lose.
+
+00:02:34.000 --> 00:02:36.000
+Now this is how the game will go.
+
+00:02:36.000 --> 00:02:38.000
+And you have to put this game in a while
+loop.
+
+00:02:38.000 --> 00:02:40.000
+You can also put it in a for loop.
+
+00:02:40.000 --> 00:02:42.000
+But it is better to put it in a while
+loop.
+
+00:02:42.000 --> 00:02:44.000
+You have to play this game 10 times.
+
+00:02:44.000 --> 00:02:46.000
+And out of those 10 times,
+
+00:02:46.000 --> 00:02:48.000
+the one who wins the most,
+
+00:02:48.000 --> 00:02:50.000
+will be the winner.
+
+00:02:50.000 --> 00:02:52.000
+And how many times you win,
+
+00:02:52.000 --> 00:02:54.000
+how many times the computer wins.
+
+00:02:54.000 --> 00:02:56.000
+And you have to print it down.
+
+00:02:56.000 --> 00:02:58.000
+And according to that,
+
+00:02:58.000 --> 00:03:00.000
+you have to play this game.
+
+00:03:00.000 --> 00:03:02.000
+I hope you understand the program.
+
+00:03:02.000 --> 00:03:04.000
+Here I just write,
+
+00:03:04.000 --> 00:03:06.000
+Snake, water, gun.
+
+00:03:06.000 --> 00:03:08.000
+And what do you want to do?
+
+00:03:08.000 --> 00:03:10.000
+I will repeat it once more.
+
+00:03:10.000 --> 00:03:12.000
+You have to make a program.
+
+00:03:12.000 --> 00:03:14.000
+You have to play this game 10 times.
+
+00:03:14.000 --> 00:03:16.000
+So you have to put it in a while,
+
+00:03:16.000 --> 00:03:18.000
+Snake, water, gun.
+
+00:03:18.000 --> 00:03:20.000
+You have to choose one.
+
+00:03:20.000 --> 00:03:22.000
+You have to store it in a variable.
+
+00:03:22.000 --> 00:03:24.000
+What do you have to do after that?
+
+00:03:24.000 --> 00:03:26.000
+You have to take input from English.
+
+00:03:26.000 --> 00:03:28.000
+S means whatever program you are playing.
+
+00:03:28.000 --> 00:03:30.000
+S, W and G.
+
+00:03:30.000 --> 00:03:32.000
+Snake, water or gun.
+
+00:03:32.000 --> 00:03:34.000
+If he chooses Snake,
+
+00:03:34.000 --> 00:03:36.000
+then according to the rules of the game,
+
+00:03:36.000 --> 00:03:38.000
+you or the computer,
+
+00:03:38.000 --> 00:03:40.000
+either of them will get a point.
+
+00:03:40.000 --> 00:03:42.000
+If you have made Snake,
+
+00:03:42.000 --> 00:03:44.000
+CPU has made water,
+
+00:03:44.000 --> 00:03:46.000
+then the computer will be zero.
+
+00:03:46.000 --> 00:03:48.000
+So according to this, you have to score.
+
+00:03:48.000 --> 00:03:50.000
+And as soon as you get out of the while
+loop,
+
+00:03:50.000 --> 00:03:52.000
+the score that will be the most,
+
+00:03:52.000 --> 00:03:54.000
+will win and display on the scores.
+
+00:03:54.000 --> 00:03:56.000
+So I hope the game will be clear.
+
+00:03:56.000 --> 00:03:58.000
+This is our first game,
+
+00:03:58.000 --> 00:04:00.000
+which we are making in the Python
+programming series.
+
+00:04:00.000 --> 00:04:02.000
+Congratulations, guys.
+
+00:04:02.000 --> 00:04:04.000
+We have made the first game in Python
+programming.
+
+00:04:04.000 --> 00:04:06.000
+And I hope you have enjoyed it.
+
+00:04:06.000 --> 00:04:08.000
+And you have increased the excitement
+level.
+
+00:04:08.000 --> 00:04:10.000
+If you have increased the excitement
+level,
+
+00:04:10.000 --> 00:04:12.000
+then do let me know.
+
+00:04:12.000 --> 00:04:14.000
+And fill in the comment section.
+
+00:04:14.000 --> 00:04:16.000
+I will try to quickly
+
+00:04:16.000 --> 00:04:18.000
+make you a solution.
+
+00:04:18.000 --> 00:04:20.000
+And you also try to write
+
+00:04:20.000 --> 00:04:22.000
+the solution of this program as soon as
+possible.
+
+00:04:22.000 --> 00:04:24.000
+Because this program is not that
+difficult.
+
+00:04:24.000 --> 00:04:26.000
+This program is not at all difficult.
+
+00:04:26.000 --> 00:04:28.000
+In fact, I have already told
+
+00:04:28.000 --> 00:04:30.000
+everything in the Python modules.
+
+00:04:30.000 --> 00:04:32.000
+So it will be easier for you.
+
+00:04:32.000 --> 00:04:34.000
+So do the challenge.
+
+00:04:34.000 --> 00:04:36.000
+Accept the challenge.
+
+00:04:36.000 --> 00:04:38.000
+Press the like button below.
+
+00:04:38.000 --> 00:04:40.000
+And if you have pressed the like button,
+
+00:04:40.000 --> 00:04:42.000
+then you have accepted the challenge.
+
+00:04:42.000 --> 00:04:44.000
+Now you have to go ahead and write
+
+00:04:44.000 --> 00:04:46.000
+the program and show me.
+
+00:04:46.000 --> 00:04:48.000
+And then it is my job to make it a
+solution.
+
+00:04:48.000 --> 00:04:50.000
+And make the name of that person
+
+00:04:50.000 --> 00:04:52.000
+the first solver of this program.
+
+00:04:52.000 --> 00:04:54.000
+Like I always do.
+
+00:04:54.000 --> 00:04:56.000
+So I want you to make
+
+00:04:56.000 --> 00:04:58.000
+the first solver you are watching.
+
+00:04:58.000 --> 00:05:00.000
+Thank you so much, guys, for watching this
+video.
+
+00:05:00.000 --> 00:05:02.000
+And I will see you next time.

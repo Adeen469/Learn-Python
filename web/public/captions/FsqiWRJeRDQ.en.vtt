@@ -1,0 +1,443 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.107
+What's up everybody, welcome to a new
+episode of Python Tutorial for Absolute
+
+00:00:05.107 --> 00:00:05.507
+Beginners.
+
+00:00:05.517 --> 00:00:11.700
+I'll be here to write a new Python file
+and its name will be Shorthand.
+
+00:00:11.700 --> 00:00:13.900
+I'll tell you what I'm going to tell you
+in this video.
+
+00:00:13.900 --> 00:00:16.700
+We'll talk about Shorthand if else.
+
+00:00:16.700 --> 00:00:19.200
+I told you about Eiffel statements.
+
+00:00:19.200 --> 00:00:23.400
+In that, I told you how Eiffel works and
+how we can make decisions.
+
+00:00:23.400 --> 00:00:28.400
+If our program is not in one situation,
+then it will be in the next one.
+
+00:00:28.400 --> 00:00:31.900
+I'll tell you how the program works.
+
+00:00:31.900 --> 00:00:36.900
+Now I'll tell you how to write the same
+thing in the same line.
+
+00:00:36.900 --> 00:00:40.400
+I know I have a number and I'm doing an
+input.
+
+00:00:40.400 --> 00:00:45.400
+I'm telling the user to enter A.
+
+00:00:45.400 --> 00:00:47.400
+I'm using the backslash to enter a new
+line.
+
+00:00:47.400 --> 00:00:49.900
+Now I'll say enter B.
+
+00:00:49.900 --> 00:00:53.400
+I'm taking two numbers, one A and one B
+from the user.
+
+00:00:53.400 --> 00:00:58.400
+Now I'll write A if A is greater than B.
+
+00:00:58.400 --> 00:01:04.400
+And here I'll write print A is bigger than
+B.
+
+00:01:04.400 --> 00:01:10.030
+And I'll write A is bigger than B.
+
+00:01:10.030 --> 00:01:12.530
+Now I'll write right click and run it.
+
+00:01:12.530 --> 00:01:13.530
+And it says enter A.
+
+00:01:13.530 --> 00:01:17.530
+I'll write 4 and it says A is bigger than
+B.
+
+00:01:17.530 --> 00:01:20.530
+So I've told you how Shorthand if works.
+
+00:01:20.530 --> 00:01:22.530
+Now these are the one-liners.
+
+00:01:22.530 --> 00:01:24.530
+I'll tell you one thing about them.
+
+00:01:24.530 --> 00:01:28.530
+When I was making videos, people commented
+that you can do it like this.
+
+00:01:28.530 --> 00:01:29.530
+You can do it like this.
+
+00:01:29.530 --> 00:01:31.530
+When one-liners showed that it can be like
+this.
+
+00:01:31.530 --> 00:01:33.530
+Look, I did it in one line.
+
+00:01:33.530 --> 00:01:35.530
+The whole program that you wrote in 8
+lines.
+
+00:01:35.530 --> 00:01:36.530
+There are two things.
+
+00:01:36.530 --> 00:01:37.530
+One is readability.
+
+00:01:37.530 --> 00:01:39.530
+That is how easy you can read your code.
+
+00:01:39.530 --> 00:01:42.530
+The other thing is to make the program
+smaller.
+
+00:01:42.530 --> 00:01:44.530
+There is nothing to make the program
+smaller.
+
+00:01:44.530 --> 00:01:47.530
+The size of the program is in KB.
+
+00:01:47.530 --> 00:01:49.530
+So you are not saving the disk space.
+
+00:01:49.530 --> 00:01:52.530
+If you are making a video, then you are
+making the disk space.
+
+00:01:52.530 --> 00:01:54.530
+If the program is not that complex,
+
+00:01:54.530 --> 00:01:56.530
+then you can use one-liners.
+
+00:01:56.530 --> 00:02:01.530
+And if the programmers working with you
+are experienced,
+
+00:02:01.530 --> 00:02:03.530
+then they will also understand.
+
+00:02:03.530 --> 00:02:05.530
+Otherwise, their productivity will be
+reduced.
+
+00:02:05.530 --> 00:02:07.530
+You are the king of Python.
+
+00:02:07.530 --> 00:02:08.530
+And who are you working with?
+
+00:02:08.530 --> 00:02:12.530
+You are working with a person of Python
+who doesn't have much experience.
+
+00:02:12.530 --> 00:02:13.530
+So what will he do?
+
+00:02:13.530 --> 00:02:14.530
+He will put it on this line.
+
+00:02:14.530 --> 00:02:15.530
+He will say, what did you write?
+
+00:02:15.530 --> 00:02:16.530
+A is greater than B.
+
+00:02:16.530 --> 00:02:17.530
+Print A is bigger than B.
+
+00:02:17.530 --> 00:02:19.530
+If you will write it like this.
+
+00:02:19.530 --> 00:02:21.530
+I could have written it like this.
+
+00:02:21.530 --> 00:02:22.530
+I could have written it like this.
+
+00:02:22.530 --> 00:02:23.530
+The same thing happens.
+
+00:02:23.530 --> 00:02:24.530
+How many lines did I save?
+
+00:02:24.530 --> 00:02:26.530
+I saved some characters here.
+
+00:02:26.530 --> 00:02:28.530
+But I ate the readability here.
+
+00:02:28.530 --> 00:02:31.530
+So if you want to make the code readable.
+
+00:02:31.530 --> 00:02:33.530
+And you want to write in less lines.
+
+00:02:33.530 --> 00:02:34.530
+This is a trade-off.
+
+00:02:34.530 --> 00:02:37.530
+I am not saying that you always want to
+write in more lines.
+
+00:02:37.530 --> 00:02:39.530
+Sometimes it will be more beneficial.
+
+00:02:39.530 --> 00:02:41.530
+And sometimes you want to write in more
+lines.
+
+00:02:41.530 --> 00:02:43.530
+So the one-liners are not good.
+
+00:02:43.530 --> 00:02:45.530
+My goal is to say this.
+
+00:02:45.530 --> 00:02:48.530
+Suppose there is an else in this if.
+
+00:02:48.530 --> 00:02:49.530
+I say something like this.
+
+00:02:49.530 --> 00:02:51.530
+A is bigger than B.
+
+00:02:51.530 --> 00:02:52.530
+If B is bigger than A.
+
+00:02:52.530 --> 00:02:54.530
+Then I write B is bigger than A.
+
+00:02:54.530 --> 00:02:55.530
+So what would I do?
+
+00:02:55.530 --> 00:02:56.530
+I will comment this.
+
+00:02:56.530 --> 00:02:58.530
+I would write print.
+
+00:02:58.530 --> 00:03:02.530
+And I would write B is bigger than A.
+
+00:03:02.530 --> 00:03:03.530
+I will write this.
+
+00:03:03.530 --> 00:03:06.530
+And I will write if A is greater than B.
+
+00:03:06.530 --> 00:03:08.530
+Then I will write else.
+
+00:03:08.530 --> 00:03:09.530
+Print.
+
+00:03:09.530 --> 00:03:10.530
+And I will write this.
+
+00:03:10.530 --> 00:03:12.530
+I will write A is bigger than A.
+
+00:03:12.530 --> 00:03:14.530
+I will write A is bigger than A.
+
+00:03:14.530 --> 00:03:15.530
+I will write this.
+
+00:03:15.530 --> 00:03:16.530
+I will write this.
+
+00:03:16.530 --> 00:03:17.530
+So what will happen?
+
+00:03:17.530 --> 00:03:18.530
+A will be 4.
+
+00:03:18.530 --> 00:03:19.530
+B will be 6.
+
+00:03:19.530 --> 00:03:20.530
+A is bigger than B.
+
+00:03:20.530 --> 00:03:21.530
+Which is wrong.
+
+00:03:21.530 --> 00:03:23.530
+So what is here?
+
+00:03:23.530 --> 00:03:25.530
+I have put the wrong statement.
+
+00:03:25.530 --> 00:03:26.530
+I want to write less than B.
+
+00:03:26.530 --> 00:03:27.530
+Why?
+
+00:03:27.530 --> 00:03:28.530
+Because if A is less than B.
+
+00:03:28.530 --> 00:03:29.530
+Then this will be printed.
+
+00:03:29.530 --> 00:03:30.530
+B will be bigger than A.
+
+00:03:30.530 --> 00:03:31.530
+Otherwise it will be printed.
+
+00:03:31.530 --> 00:03:32.530
+Now I will show the program.
+
+00:03:32.530 --> 00:03:33.530
+It will work properly.
+
+00:03:33.530 --> 00:03:34.530
+So enter A is 5.
+
+00:03:34.530 --> 00:03:35.530
+Enter B is 4.
+
+00:03:35.530 --> 00:03:36.530
+A is bigger than B.
+
+00:03:36.530 --> 00:03:37.530
+What will I do now?
+
+00:03:37.530 --> 00:03:39.530
+I will print a small number first.
+
+00:03:39.530 --> 00:03:40.530
+I will print a small number first.
+
+00:03:40.530 --> 00:03:41.530
+I will print a big number here.
+
+00:03:41.530 --> 00:03:42.530
+It says B is bigger than A.
+
+00:03:42.530 --> 00:03:43.530
+I will zoom it out.
+
+00:03:43.530 --> 00:03:45.530
+So this is my short and detailed
+statement.
+
+00:03:45.530 --> 00:03:47.530
+You can use it in your programs.
+
+00:03:47.530 --> 00:03:49.530
+Although I have made this video.
+
+00:03:49.530 --> 00:03:51.530
+If you see this kind of statement.
+
+00:03:51.530 --> 00:03:52.530
+Then you will not say this.
+
+00:03:52.530 --> 00:03:53.530
+I have not studied this.
+
+00:03:53.530 --> 00:03:54.530
+If you are not using it.
+
+00:03:54.530 --> 00:03:56.530
+Then someone will use it.
+
+00:03:56.530 --> 00:03:57.530
+You will read someone's grid up code.
+
+00:03:57.530 --> 00:03:59.530
+Or you are working with someone.
+
+00:03:59.530 --> 00:04:00.530
+In some company.
+
+00:04:00.530 --> 00:04:01.530
+Or in some project.
+
+00:04:01.530 --> 00:04:02.530
+Or in college.
+
+00:04:02.530 --> 00:04:04.530
+If you have written this line.
+
+00:04:04.530 --> 00:04:05.530
+What is this?
+
+00:04:05.530 --> 00:04:06.530
+So it should not be like this.
+
+00:04:06.530 --> 00:04:07.530
+That is why I have made this video.
+
+00:04:07.530 --> 00:04:09.530
+So I hope you liked the video.
+
+00:04:09.530 --> 00:04:11.530
+You will get to learn a lot from this
+video.
+
+00:04:11.530 --> 00:04:13.530
+If you like this video.
+
+00:04:13.530 --> 00:04:15.530
+And if you did not access my playlist.
+
+00:04:15.530 --> 00:04:17.530
+Then you can access my playlist.
+
+00:04:17.530 --> 00:04:19.530
+From the beginning of this video.
+
+00:04:19.530 --> 00:04:21.530
+You will get to know all these videos.
+
+00:04:21.530 --> 00:04:23.530
+You will click on play all.
+
+00:04:23.530 --> 00:04:25.530
+Then you will get to know all these
+videos.
+
+00:04:25.530 --> 00:04:27.530
+If you like this video.
+
+00:04:27.530 --> 00:04:29.530
+Then you can share it with your friends.
+
+00:04:29.530 --> 00:04:31.530
+So that I can make more videos for you.
+
+00:04:31.530 --> 00:04:33.530
+Thank you so much guys for watching this
+video.
+
+00:04:33.530 --> 00:04:35.530
+And I will see you next time.

@@ -1,0 +1,383 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.571
+So guys here is the time to make an
+exercise and exercise means that you will
+
+00:00:04.571 --> 00:00:06.000
+have to solve the question
+
+00:00:06.000 --> 00:00:12.000
+So let's do it, let's go to Python file
+and make a program named EX9
+
+00:00:12.000 --> 00:00:16.000
+Now this exercise is very interesting and
+you will also enjoy it
+
+00:00:16.000 --> 00:00:19.000
+That what is this exercise and you will
+also enjoy it
+
+00:00:19.000 --> 00:00:21.000
+The name of this exercise is, read the
+newspaper and listen
+
+00:00:21.000 --> 00:00:27.588
+Yes, you all have heard it, the name of
+this question is, read the newspaper and
+
+00:00:27.588 --> 00:00:28.000
+listen
+
+00:00:28.000 --> 00:00:32.000
+The exercise is an exercise that will give
+you daily news
+
+00:00:32.000 --> 00:00:37.000
+Now I want to introduce you to a website
+called newsapi.org
+
+00:00:37.000 --> 00:00:40.000
+This is a free news API, you have to make
+an account on it
+
+00:00:40.000 --> 00:00:44.000
+You get an API, like I got an API, but
+this API won't work
+
+00:00:44.000 --> 00:00:48.000
+I will cut this video after making this
+API
+
+00:00:48.000 --> 00:00:51.000
+So you all go to this website and make
+your own account
+
+00:00:51.000 --> 00:00:54.000
+And what will happen with that, then it's
+documentation
+
+00:00:54.000 --> 00:00:58.000
+If you spend a little time, then it will
+be clear, it will be clear
+
+00:00:58.000 --> 00:01:00.000
+There won't be any problem
+
+00:01:00.000 --> 00:01:05.333
+I will tell you why, because everything is
+told on it, like which sources you can
+
+00:01:05.333 --> 00:01:06.000
+take information
+
+00:01:06.000 --> 00:01:09.000
+What to do, what time of India is also
+there
+
+00:01:09.000 --> 00:01:12.000
+So I want you to take out good headlines
+
+00:01:12.000 --> 00:01:16.000
+For your India or wherever you are, take
+out the most relevant headline
+
+00:01:16.000 --> 00:01:19.000
+What you have to do is to read it
+programmatically
+
+00:01:19.000 --> 00:01:23.000
+So guys, what you have to do is to bring
+news from the news API
+
+00:01:23.000 --> 00:01:29.000
+And what you have to do after that is to
+install the 5in32 model
+
+00:01:29.000 --> 00:01:34.000
+You can see how I installed the 5in32
+package
+
+00:01:34.000 --> 00:01:37.000
+What you will do first is to install this
+package
+
+00:01:37.000 --> 00:01:41.000
+And after installing this package, I will
+give you a program
+
+00:01:41.000 --> 00:01:46.000
+As I will give you a program, you will see
+how I can do anything
+
+00:01:46.000 --> 00:01:49.000
+Suppose I am saying here, how are you
+
+00:01:49.000 --> 00:01:52.000
+And after that, as soon as I run it, you
+will see
+
+00:01:52.000 --> 00:01:54.000
+He is saying how are you
+
+00:01:54.000 --> 00:01:56.000
+So you can call it anything
+
+00:01:56.000 --> 00:02:00.000
+So I will prepare a function called speak
+for you
+
+00:02:00.000 --> 00:02:03.000
+Which takes an str as an input
+
+00:02:03.000 --> 00:02:06.000
+And what I do here, I give it str
+
+00:02:06.000 --> 00:02:09.000
+And what you will do, you will be able to
+use it directly
+
+00:02:09.000 --> 00:02:11.000
+I will write it as main
+
+00:02:11.000 --> 00:02:14.000
+And here I write speak
+
+00:02:14.000 --> 00:02:16.000
+And after that I write here
+
+00:02:16.000 --> 00:02:18.000
+How are you
+
+00:02:18.000 --> 00:02:20.000
+So it will be a little strange
+
+00:02:20.000 --> 00:02:22.000
+But because the news will be in English,
+you will get it well
+
+00:02:22.000 --> 00:02:24.000
+I have done something wrong here
+
+00:02:24.000 --> 00:02:27.000
+So I have done something wrong here, I
+have not installed the colon
+
+00:02:27.000 --> 00:02:29.000
+It's okay, it's okay
+
+00:02:29.000 --> 00:02:30.000
+How are you
+
+00:02:30.000 --> 00:02:32.000
+Now let's write in English
+
+00:02:32.000 --> 00:02:35.000
+Seriously, you are the best
+
+00:02:35.000 --> 00:02:37.000
+My friend
+
+00:02:37.000 --> 00:02:40.000
+So I will run it right away
+
+00:02:40.000 --> 00:02:42.000
+So you are the best
+
+00:02:42.000 --> 00:02:44.000
+So what you have to do directly with
+Python
+
+00:02:44.000 --> 00:02:46.000
+You have to install Python 32
+
+00:02:46.000 --> 00:02:48.000
+And you have to use this code as it is
+
+00:02:48.000 --> 00:02:50.000
+You don't have to worry about it
+
+00:02:50.000 --> 00:02:52.000
+After that what you have to do
+
+00:02:52.000 --> 00:02:54.000
+You have to get some top 10 relevant news
+from the news api
+
+00:02:54.000 --> 00:02:56.000
+And as soon as I run it
+
+00:02:56.000 --> 00:02:59.000
+I will get the fresh news of today
+
+00:02:59.000 --> 00:03:00.000
+You will get something like this
+
+00:03:00.000 --> 00:03:01.000
+The first news is
+
+00:03:01.000 --> 00:03:02.000
+And after that you will say
+
+00:03:02.000 --> 00:03:03.000
+Second news is
+
+00:03:03.000 --> 00:03:05.000
+And the third news is
+
+00:03:05.000 --> 00:03:06.000
+This is the exercise
+
+00:03:06.000 --> 00:03:08.000
+I hope you have understood the question
+
+00:03:08.000 --> 00:03:10.000
+I will explain it to you again
+
+00:03:10.000 --> 00:03:12.000
+By using newsapi.org
+
+00:03:12.000 --> 00:03:16.000
+You have to know the most relevant news of
+your area
+
+00:03:16.000 --> 00:03:17.000
+This is your job
+
+00:03:17.000 --> 00:03:18.000
+You have to read the documentation
+
+00:03:18.000 --> 00:03:19.000
+And choose what you choose
+
+00:03:19.000 --> 00:03:20.000
+What you do
+
+00:03:20.000 --> 00:03:23.000
+You have to do everything carefully
+
+00:03:23.000 --> 00:03:25.000
+So now I hope that you will be completely
+clear
+
+00:03:25.000 --> 00:03:26.000
+How to get it out
+
+00:03:26.000 --> 00:03:28.000
+I will tell you one more time
+
+00:03:28.000 --> 00:03:30.000
+First of all what you have to do
+
+00:03:30.000 --> 00:03:33.000
+First of all you have to make a account on
+newsapi.org
+
+00:03:33.000 --> 00:03:35.000
+So that you get your api
+
+00:03:35.000 --> 00:03:37.000
+As soon as you get your api
+
+00:03:37.000 --> 00:03:38.000
+Then what you have to do
+
+00:03:38.000 --> 00:03:39.000
+By using the api
+
+00:03:39.000 --> 00:03:41.000
+You have to get top 10 news
+
+00:03:41.000 --> 00:03:43.000
+For that you will have to parse the JSON
+
+00:03:43.000 --> 00:03:45.000
+I leave all the work on you
+
+00:03:45.000 --> 00:03:48.000
+So I have told you about the JSON module
+
+00:03:48.000 --> 00:03:49.000
+You have to use it
+
+00:03:49.000 --> 00:03:52.000
+And after parsing all this JSON
+
+00:03:52.000 --> 00:03:54.000
+You have to read the top 10 news
+
+00:03:54.000 --> 00:03:56.000
+So you will find the JSON module
+
+00:03:56.000 --> 00:03:58.000
+And you will find the request module
+
+00:03:58.000 --> 00:03:59.000
+By using these two
+
+00:03:59.000 --> 00:04:00.000
+You have to make a newsreader
+
+00:04:00.000 --> 00:04:02.000
+The top 10 news which you have to tell
+
+00:04:02.000 --> 00:04:04.000
+Not that I am running it every day
+
+00:04:04.000 --> 00:04:05.000
+Different news
+
+00:04:05.000 --> 00:04:06.000
+Sorry same news is telling
+
+00:04:06.000 --> 00:04:07.000
+If I run it every day
+
+00:04:07.000 --> 00:04:08.000
+Different news is telling
+
+00:04:08.000 --> 00:04:09.000
+I know the fresh news
+
+00:04:09.000 --> 00:04:10.000
+I don't know the bad news
+
+00:04:10.000 --> 00:04:12.000
+So for now in this video
+
+00:04:12.000 --> 00:04:14.000
+Like this video
+
+00:04:14.000 --> 00:04:16.000
+And all the people who will comment on
+this video
+
+00:04:16.000 --> 00:04:18.000
+And will ask me for a heart
+
+00:04:18.000 --> 00:04:19.000
+Give me a heart
+
+00:04:19.000 --> 00:04:20.000
+This is written in the comment
+
+00:04:20.000 --> 00:04:22.000
+So I will give my heart to everyone
+
+00:04:22.000 --> 00:04:23.000
+So in this video
+
+00:04:23.000 --> 00:04:25.000
+Anyone who will comment will get a heart
+
+00:04:25.000 --> 00:04:26.000
+So thank you so much guys
+
+00:04:26.000 --> 00:04:27.000
+For watching this video
+
+00:04:27.000 --> 00:04:29.000
+And I will see you next time

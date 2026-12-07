@@ -1,0 +1,724 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.628
+Guys, we do the decoration on Tewaharu and
+we use it in the decorators in which we
+
+00:00:05.628 --> 00:00:09.600
+bring a lot of things like lights and we
+decorate our homes.
+
+00:00:09.600 --> 00:00:16.642
+But when it comes to decorators in Python,
+we call them decorators who modify the
+
+00:00:16.642 --> 00:00:18.520
+functionality of the function.
+
+00:00:18.520 --> 00:00:23.410
+Now what are these decorators and how to
+use them in this video, I will tell you in
+
+00:00:23.410 --> 00:00:25.040
+this video. Let's roll the intro.
+
+00:00:25.040 --> 00:00:33.180
+So guys, I hope you have seen this series
+and are watching from the top and while
+
+00:00:33.180 --> 00:00:37.490
+using this, I will make a new program
+here.
+
+00:00:37.490 --> 00:00:43.290
+I will write the name of it as DECORATORS.
+
+00:00:43.290 --> 00:00:48.256
+Now what I will do here is I will make a
+function. I will put the name of it as
+
+00:00:48.256 --> 00:00:50.490
+FUNCTION1 and let's do one thing in this
+function.
+
+00:00:50.690 --> 00:00:56.490
+Let's print, subscribe now, which all of
+you have done.
+
+00:00:56.490 --> 00:01:01.968
+Now what I will do here is as soon as I
+have written subscribe now, I will write
+
+00:01:01.968 --> 00:01:03.490
+FUNC2 is equal to FUNC1.
+
+00:01:03.490 --> 00:01:07.490
+I will write FUNC2 is equal to FUNC1.
+
+00:01:07.490 --> 00:01:14.490
+I will not call the function. When I put
+parenthesis, then the function is called.
+
+00:01:14.490 --> 00:01:18.490
+But I will not call this parenthesis. I
+will just assign it to function2.
+
+00:01:18.490 --> 00:01:24.823
+And what will happen by doing this is that
+if I write FUNC2 here and run it, then you
+
+00:01:24.823 --> 00:01:27.490
+will see that subscribe now will be
+printed.
+
+00:01:27.490 --> 00:01:31.490
+I will right click and run. I will click
+on DECORATORS.
+
+00:01:31.490 --> 00:01:37.490
+Now if you know that before doing this, I
+have deleted function1.
+
+00:01:37.490 --> 00:01:42.490
+Then what is FUNC2? It will run. I have to
+tell you this.
+
+00:01:42.490 --> 00:01:48.490
+And I have written DEF2. I have written
+DEF. I don't understand.
+
+00:01:48.490 --> 00:01:52.490
+Sorry, I have to write DEF. I have written
+DEF function here.
+
+00:01:52.490 --> 00:01:56.490
+Then what is the output? Will it come or
+not? Let's take this as a quiz.
+
+00:01:56.490 --> 00:02:01.196
+I will wait for you for this video. And
+you have paused this video and asked
+
+00:02:01.196 --> 00:02:01.596
+yourself.
+
+00:02:01.606 --> 00:02:04.490
+Have you subscribed now? Yes or no?
+
+00:02:04.490 --> 00:02:08.490
+I think you have figured it out. So
+subscribe now.
+
+00:02:08.490 --> 00:02:11.490
+It will be printed because FUNC2 has
+become another copy.
+
+00:02:11.490 --> 00:02:15.490
+As soon as I will DECORATORS, you will see
+that subscribe now is printed.
+
+00:02:15.490 --> 00:02:19.490
+I have already told you all these things.
+I am just doing a revision.
+
+00:02:19.490 --> 00:02:25.490
+If I delete function2, then my function2
+is already safe.
+
+00:02:25.490 --> 00:02:29.490
+So this is our function.
+
+00:02:29.490 --> 00:02:34.490
+Now what I am going to do here is that I
+will make a function in function.
+
+00:02:34.490 --> 00:02:38.490
+Let me comment on the function. I will
+come down a little.
+
+00:02:38.490 --> 00:02:44.490
+And I am writing DEF FUNC RETURNER.
+
+00:02:44.490 --> 00:02:48.490
+That is the function that returns. I will
+write FUNC RET.
+
+00:02:48.490 --> 00:02:52.490
+And it takes a number. And if the number
+is equal to equal to zero,
+
+00:02:52.490 --> 00:02:57.490
+then it returns our PRINT function. So I
+will write return PRINT.
+
+00:02:57.490 --> 00:03:02.490
+Or else what do I do? And I will write NUM
+equal to equal to 1.
+
+00:03:02.490 --> 00:03:06.490
+I will put a column here. I have not put a
+column here.
+
+00:03:06.490 --> 00:03:11.490
+I will write RETURN END. So if the value
+of NUM is zero, then it will return.
+
+00:03:11.490 --> 00:03:14.490
+PRINT or NUM will return. PRINT and NUM
+are both our functions.
+
+00:03:14.490 --> 00:03:17.490
+What will I write here? I will write here.
+
+00:03:17.490 --> 00:03:21.490
+I will call in fact FUNC RET. And I will
+give one argument.
+
+00:03:21.490 --> 00:03:24.490
+And I will write A is equal to FUNC RET.
+
+00:03:24.490 --> 00:03:28.490
+Now if I write PRINT A here. I will write
+PRINT A here.
+
+00:03:28.490 --> 00:03:31.490
+And as soon as I write PRINT A here, I
+will run it.
+
+00:03:31.490 --> 00:03:35.490
+Look here. It says CLASS END. But if I
+write zero here,
+
+00:03:35.490 --> 00:03:39.490
+then it will return our built-in function
+PRINT.
+
+00:03:39.490 --> 00:03:42.490
+So PRINT is a function. I will do one
+thing.
+
+00:03:42.490 --> 00:03:46.490
+I will use SUM function here. And if I do
+one here,
+
+00:03:46.490 --> 00:03:50.490
+then what will it do? It will return our
+built-in function SUM.
+
+00:03:50.490 --> 00:03:53.490
+So I am returning two different types of
+built-in functions.
+
+00:03:53.490 --> 00:03:56.490
+If the value of NUM is zero or the value
+of NUM is one.
+
+00:03:56.490 --> 00:04:00.490
+So guys if I pass one here, then SUM is
+returning.
+
+00:04:00.490 --> 00:04:03.490
+And if I pass zero here, PRINT is
+returning.
+
+00:04:03.490 --> 00:04:07.490
+So we understand that we can return a
+function through a function.
+
+00:04:07.490 --> 00:04:10.490
+And along with this, I want to show you a
+function.
+
+00:04:10.490 --> 00:04:12.490
+We can give such an argument.
+
+00:04:12.490 --> 00:04:16.490
+For example, I will write DEF EXECUTER.
+
+00:04:16.490 --> 00:04:19.490
+After writing EXECUTER, I will write FUNC
+here.
+
+00:04:19.490 --> 00:04:24.490
+And what will I do here? In this function,
+I will execute FUNC.
+
+00:04:24.490 --> 00:04:26.490
+Now if I run EXECUTER, I will write PRINT.
+
+00:04:26.490 --> 00:04:28.490
+I will show you.
+
+00:04:28.490 --> 00:04:31.490
+EXECUTER and after that I will write
+PRINT.
+
+00:04:31.490 --> 00:04:34.490
+Then you see as soon as I run it.
+
+00:04:34.490 --> 00:04:37.490
+I will do one thing. I will write FUNC in
+this.
+
+00:04:37.490 --> 00:04:41.490
+And as soon as I run it, you see here
+PRINT is done.
+
+00:04:41.490 --> 00:04:45.490
+But if I write SUM here, then obviously
+the SUM will not work here.
+
+00:04:45.490 --> 00:04:48.490
+SUM takes the integer list.
+
+00:04:48.490 --> 00:04:50.490
+SUM will not work here.
+
+00:04:50.490 --> 00:04:56.490
+So here I have told you that we can put
+function in function as an argument.
+
+00:04:56.490 --> 00:04:59.490
+And we can also return functions through
+function.
+
+00:04:59.490 --> 00:05:03.490
+So I hope that these two things will be
+clear to you.
+
+00:05:03.490 --> 00:05:05.490
+Now the concept of decorators comes here.
+
+00:05:05.490 --> 00:05:07.490
+Now what are decorators?
+
+00:05:07.490 --> 00:05:09.490
+Now I will comment it and come down.
+
+00:05:09.490 --> 00:05:12.490
+And here I will write DEF DECK 1.
+
+00:05:12.490 --> 00:05:15.490
+Suppose I am making a function with the
+name DECK 1.
+
+00:05:15.490 --> 00:05:17.490
+I think I can give the function as DECK 1.
+
+00:05:17.490 --> 00:05:21.490
+And I am taking the function of the name
+FUNC as an argument.
+
+00:05:21.490 --> 00:05:26.490
+I say that I will make another function in
+this.
+
+00:05:26.490 --> 00:05:31.490
+I will write DEF and I will write now
+EXEC.
+
+00:05:31.490 --> 00:05:34.490
+That is now execute. Now execute.
+
+00:05:34.490 --> 00:05:39.490
+After that I will write PRINT and after
+that I will write EXECUTING.
+
+00:05:39.490 --> 00:05:42.490
+Now I will put it like this.
+
+00:05:42.490 --> 00:05:45.490
+After DEF and after that I will call FUNC
+1.
+
+00:05:45.490 --> 00:05:49.490
+And after that I will print that FUNC 1
+executed.
+
+00:05:49.490 --> 00:05:52.490
+So I will write EXECUTED.
+
+00:05:52.490 --> 00:05:55.490
+And now I will return now EXEC.
+
+00:05:55.490 --> 00:05:58.490
+So I will return now EXEC.
+
+00:05:58.490 --> 00:06:00.490
+That is I will return this function.
+
+00:06:00.490 --> 00:06:02.490
+Now let me tell you what is going on here.
+
+00:06:02.490 --> 00:06:04.490
+I made a function called DECK 1.
+
+00:06:04.490 --> 00:06:06.490
+I will give it any function.
+
+00:06:06.490 --> 00:06:09.490
+Before that and after that it will be
+printed.
+
+00:06:09.490 --> 00:06:12.490
+Now I am printing here but anything can
+happen.
+
+00:06:12.490 --> 00:06:14.490
+You can print here.
+
+00:06:14.490 --> 00:06:16.490
+You can do some numbers here.
+
+00:06:16.490 --> 00:06:18.490
+You can do some calculations here.
+
+00:06:18.490 --> 00:06:20.490
+You can do whatever you want.
+
+00:06:20.490 --> 00:06:22.490
+But before that I am doing something.
+
+00:06:22.490 --> 00:06:25.490
+You can remotely connect a server.
+
+00:06:25.490 --> 00:06:26.490
+You can do anything.
+
+00:06:26.490 --> 00:06:28.490
+This is your wish.
+
+00:06:28.490 --> 00:06:31.490
+Here I have written two simple print
+statements to show you.
+
+00:06:31.490 --> 00:06:34.490
+Now here I will make a new function.
+
+00:06:34.490 --> 00:06:36.490
+Here I will write who is Harry.
+
+00:06:36.490 --> 00:06:39.490
+Suppose I write DEF who is Harry.
+
+00:06:39.490 --> 00:06:41.490
+It is a very strange function.
+
+00:06:41.490 --> 00:06:43.490
+But what does this function do?
+
+00:06:43.490 --> 00:06:44.490
+It doesn't do anything.
+
+00:06:44.490 --> 00:06:48.490
+It prints Harry is a good boy.
+
+00:06:48.490 --> 00:06:50.490
+So this will return Harry is a good boy.
+
+00:06:50.490 --> 00:06:53.490
+Now if I execute who is Harry.
+
+00:06:53.490 --> 00:06:55.490
+I will write who is Harry.
+
+00:06:55.490 --> 00:06:56.490
+Who is Harry.
+
+00:06:56.490 --> 00:06:58.490
+And I will execute it.
+
+00:06:58.490 --> 00:06:59.490
+And I will run it and show you.
+
+00:06:59.490 --> 00:07:01.490
+So you will see what will happen here.
+
+00:07:01.490 --> 00:07:03.490
+Harry is a good boy.
+
+00:07:03.490 --> 00:07:05.490
+There is nothing new.
+
+00:07:05.490 --> 00:07:07.490
+But if I change who is Harry.
+
+00:07:07.490 --> 00:07:09.490
+Listen to me carefully.
+
+00:07:09.490 --> 00:07:11.490
+And what should I do after changing who is
+Harry.
+
+00:07:11.490 --> 00:07:13.490
+I will enter in deck 1.
+
+00:07:13.490 --> 00:07:17.490
+I will say now Harry is deck 1 of who is
+Harry.
+
+00:07:17.490 --> 00:07:19.490
+Now who is Harry, who is Harry is not
+here.
+
+00:07:19.490 --> 00:07:22.490
+Now he will return whatever.
+
+00:07:22.490 --> 00:07:23.490
+And what will he return?
+
+00:07:23.490 --> 00:07:25.490
+No exec will return after doing this.
+
+00:07:25.490 --> 00:07:27.490
+After that if I run who is Harry.
+
+00:07:27.490 --> 00:07:29.490
+Then you will see what will happen here.
+
+00:07:29.490 --> 00:07:30.490
+As expected.
+
+00:07:30.490 --> 00:07:32.490
+Executing now will be written.
+
+00:07:32.490 --> 00:07:34.490
+My function will work.
+
+00:07:34.490 --> 00:07:36.490
+Then executed will be written.
+
+00:07:36.490 --> 00:07:38.490
+So I hope you have understood this.
+
+00:07:38.490 --> 00:07:40.490
+This is the decorator.
+
+00:07:40.490 --> 00:07:42.490
+Now you will see that add the rate.
+
+00:07:42.490 --> 00:07:44.490
+You have not written it.
+
+00:07:44.490 --> 00:07:48.490
+So this line I have also commented.
+
+00:07:48.490 --> 00:07:50.490
+There is another way to write this.
+
+00:07:50.490 --> 00:07:52.490
+I will not write this.
+
+00:07:52.490 --> 00:07:54.490
+If I write add the rate on this function.
+
+00:07:54.490 --> 00:07:56.490
+And here I will write deck 1.
+
+00:07:56.490 --> 00:07:58.490
+So this is a decorator.
+
+00:07:58.490 --> 00:08:00.490
+Now I will run who is Harry.
+
+00:08:00.490 --> 00:08:01.490
+Executing now.
+
+00:08:01.490 --> 00:08:02.490
+Good boy.
+
+00:08:02.490 --> 00:08:04.490
+And executed here.
+
+00:08:04.490 --> 00:08:07.490
+So I hope you have understood the
+decorator.
+
+00:08:07.490 --> 00:08:09.490
+I will sum up one more for you.
+
+00:08:09.490 --> 00:08:12.490
+I have already revised the concept of
+functions.
+
+00:08:12.490 --> 00:08:15.490
+But I will take the concept of decorator
+from there.
+
+00:08:15.490 --> 00:08:17.490
+What happened here?
+
+00:08:17.490 --> 00:08:19.490
+I made a function called deck 1.
+
+00:08:19.490 --> 00:08:22.490
+The one who took a function as an
+argument.
+
+00:08:22.490 --> 00:08:24.490
+There was a function in it.
+
+00:08:24.490 --> 00:08:26.490
+What did it do?
+
+00:08:26.490 --> 00:08:29.490
+That function used to print execution now.
+
+00:08:29.490 --> 00:08:32.490
+That was what I had selected.
+
+00:08:32.490 --> 00:08:35.490
+Then it executed the function.
+
+00:08:35.490 --> 00:08:37.490
+Which was taken by deck 1.
+
+00:08:37.490 --> 00:08:39.490
+Then it executed print.
+
+00:08:39.490 --> 00:08:41.490
+And what did it return?
+
+00:08:41.490 --> 00:08:42.490
+This function.
+
+00:08:42.490 --> 00:08:45.490
+Now it returns the exact function.
+
+00:08:45.490 --> 00:08:47.490
+So what will happen?
+
+00:08:47.490 --> 00:08:49.490
+If any function is given in deck 1.
+
+00:08:49.490 --> 00:08:51.490
+Then that function was not there.
+
+00:08:51.490 --> 00:08:54.490
+That function has become this line.
+
+00:08:54.490 --> 00:08:56.490
+Then that function and this line.
+
+00:08:56.490 --> 00:08:58.490
+This symbol is that.
+
+00:08:58.490 --> 00:09:00.490
+There is nothing more than this.
+
+00:09:00.490 --> 00:09:01.490
+Now what is here?
+
+00:09:01.490 --> 00:09:03.490
+Def who is Harry.
+
+00:09:03.490 --> 00:09:04.490
+There is a function.
+
+00:09:04.490 --> 00:09:06.490
+I wrote print Harry is a good boy.
+
+00:09:06.490 --> 00:09:07.490
+I have put a decorator.
+
+00:09:07.490 --> 00:09:09.490
+This is short form of doing this in
+python.
+
+00:09:09.490 --> 00:09:11.490
+If I had not put this.
+
+00:09:11.490 --> 00:09:13.490
+Even then it would have been the same.
+
+00:09:13.490 --> 00:09:14.490
+As I have shown you.
+
+00:09:14.490 --> 00:09:16.490
+So who is Harry is equal to deck 1.
+
+00:09:16.490 --> 00:09:18.490
+Instead of writing who is Harry.
+
+00:09:18.490 --> 00:09:20.490
+I can only write on this deck 1.
+
+00:09:20.490 --> 00:09:21.490
+What will happen?
+
+00:09:21.490 --> 00:09:23.490
+This who is Harry part.
+
+00:09:23.490 --> 00:09:25.490
+Executing now and executed part.
+
+00:09:25.490 --> 00:09:27.490
+There will be a sandwich between it.
+
+00:09:27.490 --> 00:09:30.490
+After executing now and executed.
+
+00:09:30.490 --> 00:09:31.490
+It will run first.
+
+00:09:31.490 --> 00:09:32.490
+This is funk 1.
+
+00:09:32.490 --> 00:09:34.490
+I will put this decorator in any function.
+
+00:09:34.490 --> 00:09:35.490
+When do we do this?
+
+00:09:35.490 --> 00:09:36.490
+What is their use?
+
+00:09:36.490 --> 00:09:38.490
+Their use is that when I want to do one
+thing with 10 functions.
+
+00:09:38.490 --> 00:09:40.490
+I will make it a decorator.
+
+00:09:40.490 --> 00:09:41.490
+I will make a blueprint.
+
+00:09:41.490 --> 00:09:44.490
+And I will use it like this.
+
+00:09:44.490 --> 00:09:46.490
+What will happen to it?
+
+00:09:46.490 --> 00:09:47.490
+It will not be easy.
+
+00:09:47.490 --> 00:09:50.490
+And I hope you understand the decorator
+concept.
+
+00:09:50.490 --> 00:09:53.490
+If you have not accessed my python
+programming series.
+
+00:09:53.490 --> 00:09:56.490
+Kindly access my python programming
+series.
+
+00:09:56.490 --> 00:09:58.490
+And if you have not subscribed to this
+channel.
+
+00:09:58.490 --> 00:10:00.490
+Hit the subscribe button and hit the bell
+icon.
+
+00:10:00.490 --> 00:10:02.490
+If you want to complete this course.
+
+00:10:02.490 --> 00:10:04.490
+Thank you so much for watching this video.
+
+00:10:04.490 --> 00:10:06.490
+And I will see you next time.

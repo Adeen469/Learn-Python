@@ -1,0 +1,969 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.517
+In my previous videos, you might have seen
+a lot of things, but this video is a
+
+00:00:03.517 --> 00:00:06.000
+little bit special, I will tell you how
+the operator is overloading.
+
+00:00:06.000 --> 00:00:09.600
+And what are the Dunder methods? What are
+the special methods?
+
+00:00:09.600 --> 00:00:15.360
+I will tell you everything here, all the
+knowledge will be given to you, but let's
+
+00:00:15.360 --> 00:00:18.600
+make a file here, in the name of Ups14.py.
+
+00:00:18.600 --> 00:00:21.600
+Now what will I do here? I will tell you
+what is the special method.
+
+00:00:21.600 --> 00:00:27.078
+First of all, let's copy and get a good
+class. I am in search of a good class,
+
+00:00:27.078 --> 00:00:28.600
+which I have made before.
+
+00:00:28.600 --> 00:00:31.600
+And I am not able to find it, I have not
+yet found a good class.
+
+00:00:31.600 --> 00:00:35.600
+I had made an employee class, I want to
+copy it, and I have found my class.
+
+00:00:35.600 --> 00:00:39.600
+And I have made Ups13, Ups14.py, and I am
+copying it here.
+
+00:00:39.600 --> 00:00:43.767
+So here I have a class, it has a number of
+leaves, it is a class method, it is a
+
+00:00:43.767 --> 00:00:44.600
+method named in it.
+
+00:00:44.600 --> 00:00:46.600
+Let's talk about the special method of
+Dunder methods.
+
+00:00:46.600 --> 00:00:51.183
+The methods that start with underscore
+underscore and end with underscore
+
+00:00:51.183 --> 00:00:51.600
+underscore.
+
+00:00:51.600 --> 00:00:54.600
+These are the methods called in it, it is
+called Dunder in it.
+
+00:00:54.600 --> 00:00:57.600
+And Dunder in it is a special method, why
+is it a special method?
+
+00:00:57.600 --> 00:01:01.600
+Because it is a constructor, whatever
+argument you give it, it will run.
+
+00:01:01.600 --> 00:01:05.600
+This function will run completely whenever
+it is becoming an object.
+
+00:01:05.600 --> 00:01:09.850
+So whenever I will make a new object of
+the employee class, I am making it with
+
+00:01:09.850 --> 00:01:10.600
+the name EMP1.
+
+00:01:10.600 --> 00:01:15.322
+And I am writing an employee here, so I
+will simply write its name, I have written
+
+00:01:15.322 --> 00:01:15.722
+Harry,
+
+00:01:15.732 --> 00:01:19.600
+and after that I will write its salary,
+and after that I can write its role.
+
+00:01:19.600 --> 00:01:24.600
+So here I am writing the programmer, and
+employee Harry, 3545 programmer.
+
+00:01:24.600 --> 00:01:26.600
+So what will happen when I will run it?
+
+00:01:26.600 --> 00:01:30.600
+So here it will give me an employee name
+as an object, EMP1.
+
+00:01:30.600 --> 00:01:33.600
+Now let's talk about Operator Overloading.
+
+00:01:33.600 --> 00:01:36.600
+Suppose I make one more, here I press
+control D,
+
+00:01:36.600 --> 00:01:38.600
+the line is replicated from control D.
+
+00:01:38.600 --> 00:01:42.600
+I make employee 2 and name it Rohan.
+
+00:01:42.600 --> 00:01:47.600
+And after keeping Rohan, here we keep 85,
+and it is not a programmer,
+
+00:01:47.600 --> 00:01:49.600
+but it is a cleaner.
+
+00:01:49.600 --> 00:01:51.600
+What does a cleaner do? He cleans it.
+
+00:01:51.600 --> 00:01:54.600
+And he cleans it, here we have a employee
+named Rohan.
+
+00:01:54.600 --> 00:01:56.600
+Now that his salary is only 55.
+
+00:01:56.600 --> 00:02:00.600
+Now we are programming Harry, so we get
+345 rupees, Rohan gets 85 rupees.
+
+00:02:00.600 --> 00:02:04.600
+Now if I run it, then I will not get any
+error as you have seen.
+
+00:02:04.600 --> 00:02:08.600
+But if I give you a little bit of a mock,
+
+00:02:08.600 --> 00:02:11.600
+EMP1 plus EMP2, then what will happen?
+
+00:02:11.600 --> 00:02:14.600
+I will be scared that my class will look
+like this.
+
+00:02:14.600 --> 00:02:16.600
+I will show you, it will look like this.
+
+00:02:16.600 --> 00:02:18.600
+He is saying, what are you doing?
+
+00:02:18.600 --> 00:02:20.600
+What should I do with these two employees?
+
+00:02:20.600 --> 00:02:24.600
+Should I collect their salary or what
+should I collect?
+
+00:02:24.600 --> 00:02:27.600
+I don't understand what to collect, what
+to collect, what not to collect.
+
+00:02:27.600 --> 00:02:29.600
+What happens for this?
+
+00:02:29.600 --> 00:02:31.600
+When you collect any two objects,
+
+00:02:31.600 --> 00:02:36.600
+then that Dunder Add method runs behind
+the scenes.
+
+00:02:36.600 --> 00:02:41.600
+If I make a method, underscore underscore
+add,
+
+00:02:41.600 --> 00:02:43.600
+one self and one other.
+
+00:02:43.600 --> 00:02:49.600
+And I will do return, I will do self dot
+salary plus other dot salary.
+
+00:02:49.600 --> 00:02:51.600
+And now what should I do after this?
+
+00:02:51.600 --> 00:02:53.600
+I will run it, I will run it right now.
+
+00:02:53.600 --> 00:02:55.600
+Then look, it has returned 430.
+
+00:02:55.600 --> 00:02:57.600
+Now what is 430?
+
+00:02:57.600 --> 00:02:59.600
+430 is 345 and 45.
+
+00:02:59.600 --> 00:03:03.600
+If I give this 45, then you will see that
+it will run 350.
+
+00:03:03.600 --> 00:03:07.600
+But the thing here is that this is a
+special method.
+
+00:03:07.600 --> 00:03:10.600
+underscore underscore add is a special
+method.
+
+00:03:10.600 --> 00:03:12.600
+And we call it Dunder Add.
+
+00:03:12.600 --> 00:03:15.600
+And it is helping us in overloading the
+operator.
+
+00:03:15.600 --> 00:03:17.600
+This is what you are seeing here.
+
+00:03:17.600 --> 00:03:21.600
+Now every method, special method and
+Dunder method,
+
+00:03:21.600 --> 00:03:23.600
+it is not necessary to overload the
+operator.
+
+00:03:23.600 --> 00:03:25.600
+It is not always necessary.
+
+00:03:25.600 --> 00:03:27.600
+I will give you an example of STR and
+RDPR.
+
+00:03:27.600 --> 00:03:29.600
+But we saw an initDunder method here.
+
+00:03:29.600 --> 00:03:32.600
+And we saw the way of overloading an
+operator.
+
+00:03:32.600 --> 00:03:35.600
+We have overrided this method.
+
+00:03:35.600 --> 00:03:37.600
+In fact, we made it overrided.
+
+00:03:37.600 --> 00:03:39.600
+First, it was not defined.
+
+00:03:39.600 --> 00:03:41.600
+Then we made it.
+
+00:03:41.600 --> 00:03:43.600
+If I comment it here, I will run it.
+
+00:03:43.600 --> 00:03:47.600
+So look here, it says unsupported operant
+types for plus employee and employee.
+
+00:03:47.600 --> 00:03:49.600
+It doesn't support these two objects.
+
+00:03:49.600 --> 00:03:52.600
+But if I make it once and run it,
+
+00:03:52.600 --> 00:03:54.600
+then it is giving me an appropriate
+result.
+
+00:03:54.600 --> 00:03:57.600
+It is giving me their salary by adding
+them.
+
+00:03:57.600 --> 00:04:02.600
+Now believe me, it is possible that you
+can add overrides in its subclasses.
+
+00:04:02.600 --> 00:04:03.600
+You can do that too.
+
+00:04:03.600 --> 00:04:06.600
+Now here I will point out one place in
+documentation.
+
+00:04:06.600 --> 00:04:09.600
+It tells you which function you have to
+consider.
+
+00:04:09.600 --> 00:04:12.600
+For example, I want to overwrite the true
+division operator here.
+
+00:04:12.600 --> 00:04:16.600
+I will write here def underscore
+underscore true div.
+
+00:04:16.600 --> 00:04:17.600
+And what should I do here?
+
+00:04:17.600 --> 00:04:20.600
+Suppose I am doing return 756.
+
+00:04:20.600 --> 00:04:21.600
+I mean, it is a very strange thing.
+
+00:04:21.600 --> 00:04:23.600
+But I am returning it in 756.
+
+00:04:23.600 --> 00:04:25.600
+So I will do employee 1 divided by
+employee 2.
+
+00:04:25.600 --> 00:04:26.600
+So it will return 756.
+
+00:04:26.600 --> 00:04:28.600
+Although it is a very strange thing.
+
+00:04:28.600 --> 00:04:29.600
+Why am I returning 756?
+
+00:04:29.600 --> 00:04:30.600
+There is no sense here.
+
+00:04:30.600 --> 00:04:31.600
+But what can you do?
+
+00:04:31.600 --> 00:04:33.600
+You can handle it according to yourself.
+
+00:04:33.600 --> 00:04:36.600
+Now I will return salve dot salary divided
+by...
+
+00:04:36.600 --> 00:04:39.600
+I have written 756 because of alas.
+
+00:04:39.600 --> 00:04:41.600
+I am writing salve dot salary divided by
+salve.
+
+00:04:41.600 --> 00:04:43.600
+And here it is 69.
+
+00:04:43.600 --> 00:04:45.600
+It runs perfectly.
+
+00:04:45.600 --> 00:04:47.600
+If I give it 556, you can see here
+
+00:04:47.600 --> 00:04:49.600
+another floating point number is coming.
+
+00:04:49.600 --> 00:04:51.600
+So if I consider it as 5,
+
+00:04:51.600 --> 00:04:54.600
+and if I give it 556, it is getting 0
+points.
+
+00:04:54.600 --> 00:04:57.600
+So this is our true division operator.
+
+00:04:57.600 --> 00:04:58.600
+What does it do?
+
+00:04:58.600 --> 00:05:01.600
+It overloads the slash operator.
+
+00:05:01.600 --> 00:05:05.600
+So this is our operator overloading.
+
+00:05:05.600 --> 00:05:08.600
+So if you look at the mapping operator to
+function,
+
+00:05:08.600 --> 00:05:10.600
+I will give the link of this
+documentation.
+
+00:05:10.600 --> 00:05:12.600
+If you search that mapping operators to
+function,
+
+00:05:12.600 --> 00:05:13.600
+I will do the work.
+
+00:05:13.600 --> 00:05:14.600
+I will not give the link of this page.
+
+00:05:14.600 --> 00:05:15.600
+You simply have to search this.
+
+00:05:15.600 --> 00:05:17.600
+Mapping operators to functions.
+
+00:05:17.600 --> 00:05:18.600
+You will search it on Google.
+
+00:05:18.600 --> 00:05:20.600
+This page should be the first one.
+
+00:05:20.600 --> 00:05:21.600
+From Python documentation.
+
+00:05:21.600 --> 00:05:23.600
+See, this is the first page.
+
+00:05:23.600 --> 00:05:25.600
+You can come down here.
+
+00:05:25.600 --> 00:05:27.600
+You can use all of these.
+
+00:05:27.600 --> 00:05:30.600
+You have to override the method here.
+
+00:05:30.600 --> 00:05:32.600
+To override which operator.
+
+00:05:32.600 --> 00:05:34.600
+You have to define which function.
+
+00:05:34.600 --> 00:05:35.600
+You will get to know this.
+
+00:05:35.600 --> 00:05:39.600
+If you want to do A+, you have to write a
+special add method.
+
+00:05:39.600 --> 00:05:44.600
+You have to write a float if you want to
+overload this operator.
+
+00:05:44.600 --> 00:05:48.600
+So operator overloading is a very
+important concept.
+
+00:05:48.600 --> 00:05:51.600
+And we have achieved this with some
+special methods.
+
+00:05:51.600 --> 00:05:54.600
+Now let's come to our Dunder methods.
+
+00:05:54.600 --> 00:05:56.600
+Although you have to search Dunder
+methods.
+
+00:05:56.600 --> 00:05:58.600
+And you will see which Dunder methods are
+there.
+
+00:05:58.600 --> 00:06:00.600
+And you will get to know which Dunder
+methods are there.
+
+00:06:00.600 --> 00:06:02.600
+And you can implement them.
+
+00:06:02.600 --> 00:06:04.600
+But what will I do here?
+
+00:06:04.600 --> 00:06:07.600
+I will tell you about REPR and STR.
+
+00:06:07.600 --> 00:06:10.600
+Suppose I print here.
+
+00:06:10.600 --> 00:06:11.600
+I will do a work.
+
+00:06:11.600 --> 00:06:13.600
+I will remove one employee here.
+
+00:06:13.600 --> 00:06:15.600
+I will keep only one employee here.
+
+00:06:15.600 --> 00:06:16.600
+If I do EMP1 here.
+
+00:06:16.600 --> 00:06:18.600
+Print EMP1.
+
+00:06:18.600 --> 00:06:19.600
+And run it.
+
+00:06:19.600 --> 00:06:20.600
+Then you will see.
+
+00:06:20.600 --> 00:06:21.600
+This is a very bad thing here.
+
+00:06:21.600 --> 00:06:23.600
+Main.employeeObject.
+
+00:06:23.600 --> 00:06:24.600
+This is this.
+
+00:06:24.600 --> 00:06:27.600
+If I want it to look a little beautiful.
+
+00:06:27.600 --> 00:06:28.600
+Then what will I do?
+
+00:06:28.600 --> 00:06:30.600
+I will make an REPR method here.
+
+00:06:30.600 --> 00:06:33.600
+So I will write def REPR here.
+
+00:06:33.600 --> 00:06:35.600
+And suppose I will print here.
+
+00:06:35.600 --> 00:06:37.600
+Self.
+
+00:06:37.600 --> 00:06:38.600
+I will not print.
+
+00:06:38.600 --> 00:06:39.600
+In fact I will return.
+
+00:06:39.600 --> 00:06:40.600
+I will return.
+
+00:06:40.600 --> 00:06:41.600
+Self.
+
+00:06:41.600 --> 00:06:44.600
+Suppose I am returning it to print detail.
+
+00:06:44.600 --> 00:06:45.600
+What does print detail do?
+
+00:06:45.600 --> 00:06:47.600
+It returns f string.
+
+00:06:47.600 --> 00:06:48.600
+So if I print it.
+
+00:06:48.600 --> 00:06:49.600
+Then you will see.
+
+00:06:49.600 --> 00:06:50.600
+Name is Harry.
+
+00:06:50.600 --> 00:06:51.600
+Cell Race.
+
+00:06:51.600 --> 00:06:52.600
+345.
+
+00:06:52.600 --> 00:06:53.600
+Rollist Programmer.
+
+00:06:53.600 --> 00:06:54.600
+So I did simply this return.
+
+00:06:54.600 --> 00:06:56.600
+I will replace it like this.
+
+00:06:56.600 --> 00:06:59.600
+So when I will print here.
+
+00:06:59.600 --> 00:07:00.600
+Then what will I do?
+
+00:07:00.600 --> 00:07:02.600
+REPR will show me.
+
+00:07:02.600 --> 00:07:04.600
+So here I will run it.
+
+00:07:04.600 --> 00:07:06.600
+Now suppose what I will do here.
+
+00:07:06.600 --> 00:07:11.600
+If I tell you the difference between REPR
+and STR.
+
+00:07:11.600 --> 00:07:13.600
+I have written anything in REPR.
+
+00:07:13.600 --> 00:07:15.600
+But generally we write REPR.
+
+00:07:15.600 --> 00:07:17.600
+We write something like this.
+
+00:07:17.600 --> 00:07:21.600
+How we will have to put syntax to make it.
+
+00:07:21.600 --> 00:07:23.600
+So we write something like this.
+
+00:07:23.600 --> 00:07:24.600
+I will show you.
+
+00:07:24.600 --> 00:07:25.600
+Employee.
+
+00:07:25.600 --> 00:07:27.600
+After that we open a bracket.
+
+00:07:27.600 --> 00:07:30.600
+Suppose I write it like this.
+
+00:07:30.600 --> 00:07:32.600
+I will write it here.
+
+00:07:32.600 --> 00:07:33.600
+Self.
+
+00:07:33.600 --> 00:07:34.600
+I will name it.
+
+00:07:34.600 --> 00:07:36.600
+And then what I will do here.
+
+00:07:36.600 --> 00:07:37.600
+I had closed this bracket.
+
+00:07:37.600 --> 00:07:39.600
+I will close this bracket.
+
+00:07:39.600 --> 00:07:40.600
+After closing this bracket.
+
+00:07:40.600 --> 00:07:42.600
+I have put it in the wrong place.
+
+00:07:42.600 --> 00:07:44.600
+I will fix it.
+
+00:07:44.600 --> 00:07:46.600
+So here I have set self.
+
+00:07:46.600 --> 00:07:48.600
+I have put a colon here.
+
+00:07:48.600 --> 00:07:49.600
+I will have to fix it.
+
+00:07:49.600 --> 00:07:51.600
+So I am making an app string here.
+
+00:07:51.600 --> 00:07:52.600
+I have written employee.
+
+00:07:52.600 --> 00:07:53.600
+This is written.
+
+00:07:53.600 --> 00:07:54.600
+Comma.
+
+00:07:54.600 --> 00:07:55.600
+What I will do here.
+
+00:07:55.600 --> 00:07:56.600
+I will make a variable here.
+
+00:07:56.600 --> 00:07:57.600
+I will write here.
+
+00:07:57.600 --> 00:07:58.600
+Self.salary.
+
+00:07:58.600 --> 00:08:00.600
+And then what I will do here.
+
+00:08:00.600 --> 00:08:01.600
+I will put comma here.
+
+00:08:01.600 --> 00:08:02.600
+If I put comma here.
+
+00:08:02.600 --> 00:08:04.600
+I will put double quote here.
+
+00:08:04.600 --> 00:08:06.600
+Or I will not put double quote here.
+
+00:08:06.600 --> 00:08:07.600
+Let's do this.
+
+00:08:07.600 --> 00:08:08.600
+Let's write it like this.
+
+00:08:08.600 --> 00:08:09.600
+Self.
+
+00:08:09.600 --> 00:08:10.600
+I will write a variable here.
+
+00:08:10.600 --> 00:08:11.600
+I will do it once.
+
+00:08:11.600 --> 00:08:12.600
+If it is wrong.
+
+00:08:12.600 --> 00:08:13.600
+I will see what I have to do.
+
+00:08:13.600 --> 00:08:14.600
+Self.
+
+00:08:14.600 --> 00:08:15.600
+Here.
+
+00:08:15.600 --> 00:08:17.600
+Our third argument was.
+
+00:08:17.600 --> 00:08:18.600
+Role.
+
+00:08:18.600 --> 00:08:19.600
+Role.
+
+00:08:19.600 --> 00:08:20.600
+If I print it.
+
+00:08:20.600 --> 00:08:22.600
+Then you will see what REPR will do.
+
+00:08:22.600 --> 00:08:23.600
+It will return.
+
+00:08:23.600 --> 00:08:24.600
+You will see here.
+
+00:08:24.600 --> 00:08:25.600
+This is employee.
+
+00:08:25.600 --> 00:08:26.600
+Harry 345.
+
+00:08:26.600 --> 00:08:27.600
+The programmer is returning.
+
+00:08:27.600 --> 00:08:30.600
+But I want this Harry string to be like
+this.
+
+00:08:30.600 --> 00:08:32.600
+And the role is also like this.
+
+00:08:32.600 --> 00:08:34.600
+And the salary is an integer.
+
+00:08:34.600 --> 00:08:37.600
+So REPR generally we use it like this.
+
+00:08:37.600 --> 00:08:43.600
+And we use str method to summarize the
+object.
+
+00:08:43.600 --> 00:08:45.600
+So what I will do here.
+
+00:08:45.600 --> 00:08:46.600
+I will write.
+
+00:08:46.600 --> 00:08:47.600
+Self.
+
+00:08:47.600 --> 00:08:49.600
+I will show you a very interesting thing.
+
+00:08:49.600 --> 00:08:51.600
+But I will copy it like this.
+
+00:08:51.600 --> 00:08:52.600
+And paste it.
+
+00:08:52.600 --> 00:08:54.600
+Now listen to me carefully.
+
+00:08:54.600 --> 00:08:56.600
+Now because there is a str method here.
+
+00:08:56.600 --> 00:08:57.600
+So what will happen.
+
+00:08:57.600 --> 00:08:59.600
+Whenever I print the employee.
+
+00:08:59.600 --> 00:09:01.600
+So he prefers to print str first.
+
+00:09:01.600 --> 00:09:02.600
+So I will run it too.
+
+00:09:02.600 --> 00:09:04.600
+See this will run the str method.
+
+00:09:04.600 --> 00:09:06.600
+And it will not run the REPR method.
+
+00:09:06.600 --> 00:09:09.600
+And if I write str here.
+
+00:09:09.600 --> 00:09:11.600
+Then obviously it will run the str only.
+
+00:09:11.600 --> 00:09:15.600
+But until I call REPR.
+
+00:09:15.600 --> 00:09:18.600
+I will not call it like this.
+
+00:09:18.600 --> 00:09:20.600
+I will not call REPR.
+
+00:09:20.600 --> 00:09:22.600
+Until then it will not show me this.
+
+00:09:22.600 --> 00:09:24.600
+So if str is not present.
+
+00:09:24.600 --> 00:09:26.600
+So it will show REPR even when printing.
+
+00:09:26.600 --> 00:09:28.600
+And it will show REPR even when str is
+done.
+
+00:09:28.600 --> 00:09:30.600
+If I do str like this.
+
+00:09:30.600 --> 00:09:32.600
+And here I will do str.
+
+00:09:32.600 --> 00:09:34.600
+And I will print it.
+
+00:09:34.600 --> 00:09:37.600
+See here it is showing REPR even when str
+is done.
+
+00:09:37.600 --> 00:09:39.600
+Because str was not present.
+
+00:09:39.600 --> 00:09:41.600
+But as soon as str is available.
+
+00:09:41.600 --> 00:09:43.600
+As soon as str is available.
+
+00:09:43.600 --> 00:09:45.600
+Then str will show itself.
+
+00:09:45.600 --> 00:09:46.600
+As you can see here.
+
+00:09:46.600 --> 00:09:48.600
+If you have no chance to buy.
+
+00:09:48.600 --> 00:09:50.600
+If you are not confused.
+
+00:09:50.600 --> 00:09:52.600
+Then watch this video 2-3 times.
+
+00:09:52.600 --> 00:09:54.600
+If you are not understanding.
+
+00:09:54.600 --> 00:09:56.600
+Then watch it 2-3 times.
+
+00:09:56.600 --> 00:09:58.600
+Your understanding will increase.
+
+00:09:58.600 --> 00:10:00.600
+If you do not have any chance.
+
+00:10:00.600 --> 00:10:02.600
+If you do not get this page.
+
+00:10:02.600 --> 00:10:04.600
+I will put the link in the description.
+
+00:10:04.600 --> 00:10:06.600
+You will get mapping operators to search
+for functions.
+
+00:10:06.600 --> 00:10:08.600
+And you will get this on Google.
+
+00:10:08.600 --> 00:10:10.600
+I have searched for mapping operators.
+
+00:10:10.600 --> 00:10:12.600
+And I have shown you.
+
+00:10:12.600 --> 00:10:14.600
+This page is coming here.
+
+00:10:14.600 --> 00:10:16.600
+So you will map the operator.
+
+00:10:16.600 --> 00:10:18.600
+I am giving you a quiz.
+
+00:10:18.600 --> 00:10:20.600
+And I want you to put the answer in the
+comment section.
+
+00:10:20.600 --> 00:10:22.600
+The quiz is.
+
+00:10:22.600 --> 00:10:24.600
+You have to pick any of these 3 functions.
+
+00:10:24.600 --> 00:10:26.600
+And you have to override them.
+
+00:10:26.600 --> 00:10:28.600
+And make this class.
+
+00:10:28.600 --> 00:10:30.600
+It is not necessary that you have made an
+employee class.
+
+00:10:30.600 --> 00:10:32.600
+You can write a simple class.
+
+00:10:32.600 --> 00:10:34.600
+But you have to overload 3 special
+methods.
+
+00:10:34.600 --> 00:10:36.600
+And overload 3 operators.
+
+00:10:36.600 --> 00:10:38.600
+You have to overload operators.
+
+00:10:38.600 --> 00:10:40.600
+So that is all for now.
+
+00:10:40.600 --> 00:10:42.600
+If you like this video.
+
+00:10:42.600 --> 00:10:44.600
+Then press the like button.
+
+00:10:44.600 --> 00:10:46.600
+And follow this series.
+
+00:10:46.600 --> 00:10:48.600
+So thank you so much for watching this
+video.
+
+00:10:48.600 --> 00:10:50.600
+And I will see you next time.

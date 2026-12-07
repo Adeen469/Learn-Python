@@ -1,0 +1,495 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.000
+So guys, it's time for an exercise.
+
+00:00:02.000 --> 00:00:05.620
+I want you to solve this exercise and tell
+me in the comment section
+
+00:00:05.620 --> 00:00:07.620
+so that I can name you in the comment
+section.
+
+00:00:07.620 --> 00:00:08.620
+Let's quickly make it.
+
+00:00:08.620 --> 00:00:13.966
+Right click on the Python Tuts and do a
+file whose name will be EX5 i.e.
+
+00:00:13.966 --> 00:00:14.366
+exercise5.py
+
+00:00:14.376 --> 00:00:19.300
+and in this exercise5, I am going to give
+you a health management system.
+
+00:00:19.300 --> 00:00:21.580
+Now you will say, how do we make a health
+management system?
+
+00:00:21.580 --> 00:00:23.180
+I will explain it to you using it.
+
+00:00:23.180 --> 00:00:25.680
+Let me write a health management system
+first.
+
+00:00:25.680 --> 00:00:26.380
+Good.
+
+00:00:26.380 --> 00:00:27.580
+Now I am going to do it here.
+
+00:00:27.580 --> 00:00:28.580
+Now listen to me.
+
+00:00:28.580 --> 00:00:32.060
+You are a fitness trainer and
+nutritionist.
+
+00:00:32.060 --> 00:00:33.060
+Now what are you doing?
+
+00:00:33.060 --> 00:00:37.580
+You have a lot of clients who come to you
+to lose your weight or to build muscles.
+
+00:00:37.580 --> 00:00:41.580
+Or you come to you to solve some other
+problems.
+
+00:00:41.580 --> 00:00:44.580
+For example, there is a problem in the
+spine, there is a problem in the leg,
+
+00:00:44.580 --> 00:00:46.580
+they all come for problems.
+
+00:00:46.580 --> 00:00:47.580
+What do you do?
+
+00:00:47.580 --> 00:00:49.580
+You design a diet for them.
+
+00:00:49.580 --> 00:00:51.580
+Now you design a diet for them.
+
+00:00:51.580 --> 00:00:53.580
+What are they going to eat in the morning
+and in the evening?
+
+00:00:53.580 --> 00:00:54.580
+They design it.
+
+00:00:54.580 --> 00:00:56.580
+And secondly, you design exercise for
+them.
+
+00:00:56.580 --> 00:00:58.580
+So you have three clients here.
+
+00:00:58.580 --> 00:01:02.580
+And the name of these clients is Harry,
+Rohan and Hamad.
+
+00:01:02.580 --> 00:01:06.580
+So Rohan, Harry and Hamad, you have to
+manage these three.
+
+00:01:06.580 --> 00:01:07.580
+What are they eating?
+
+00:01:07.580 --> 00:01:09.580
+And what exercises are they doing?
+
+00:01:09.580 --> 00:01:10.580
+What do you have to do?
+
+00:01:10.580 --> 00:01:11.580
+You have to make three files.
+
+00:01:11.580 --> 00:01:14.580
+You have to make three files to log their
+food.
+
+00:01:14.580 --> 00:01:15.580
+You have to log their exercise.
+
+00:01:15.580 --> 00:01:17.580
+So you have to make total six files.
+
+00:01:17.580 --> 00:01:19.580
+I will write total six files.
+
+00:01:19.580 --> 00:01:21.580
+Now you will make six files.
+
+00:01:21.580 --> 00:01:24.580
+And you will write a function in these six
+files.
+
+00:01:24.580 --> 00:01:29.580
+Write a function that takes that when
+executed.
+
+00:01:29.580 --> 00:01:32.580
+Takes as input client name.
+
+00:01:32.580 --> 00:01:34.580
+You will input the client name.
+
+00:01:34.580 --> 00:01:38.580
+That is, the input in the variable, you
+will ask the question here.
+
+00:01:38.580 --> 00:01:39.580
+Which client do you want to write?
+
+00:01:39.580 --> 00:01:41.580
+Suppose that I have written something for
+Rohan.
+
+00:01:41.580 --> 00:01:44.580
+Press one for Rohan, two for Harry, three
+for Hamad.
+
+00:01:44.580 --> 00:01:46.580
+Suppose that I have chosen Rohan.
+
+00:01:46.580 --> 00:01:48.580
+So he will tell you Rohan, what do you
+want to log?
+
+00:01:48.580 --> 00:01:49.580
+What do you want to log exercise diet?
+
+00:01:49.580 --> 00:01:51.580
+Suppose that I have written one for
+exercise, two for diet.
+
+00:01:51.580 --> 00:01:52.580
+So I have pressed two.
+
+00:01:52.580 --> 00:01:56.580
+Now whatever I will write, it will be
+printed.
+
+00:01:56.580 --> 00:01:58.580
+But it will not be that easy.
+
+00:01:58.580 --> 00:02:00.580
+I am making a function here.
+
+00:02:00.580 --> 00:02:02.580
+Whose name is GetDate.
+
+00:02:02.580 --> 00:02:04.580
+I am making this function for you.
+
+00:02:04.580 --> 00:02:07.580
+So you don't have to ask me how I did
+this.
+
+00:02:07.580 --> 00:02:12.580
+What you have to do is to use this
+function.
+
+00:02:12.580 --> 00:02:16.580
+And after using this function, you have to
+take time.
+
+00:02:16.580 --> 00:02:18.580
+This will return you time.
+
+00:02:18.580 --> 00:02:20.580
+So you have to take time from it.
+
+00:02:20.580 --> 00:02:22.580
+And after taking time, what do you have to
+do?
+
+00:02:22.580 --> 00:02:26.580
+Suppose that I have inputted three rotis.
+
+00:02:26.580 --> 00:02:29.580
+So what will happen?
+
+00:02:29.580 --> 00:02:32.580
+Print that and then print this time.
+
+00:02:32.580 --> 00:02:34.580
+Or first you print time, then it will be
+better.
+
+00:02:34.580 --> 00:02:37.580
+First print time in this kind of brackets.
+
+00:02:37.580 --> 00:02:39.580
+And print time stamp.
+
+00:02:39.580 --> 00:02:40.580
+See the space.
+
+00:02:40.580 --> 00:02:43.580
+Suppose that I have eaten chicken and then
+I have eaten roti.
+
+00:02:43.580 --> 00:02:44.580
+I have eaten something like this.
+
+00:02:44.580 --> 00:02:47.580
+So here time comes, whatever function
+returns, then chicken roti comes.
+
+00:02:47.580 --> 00:02:49.580
+And print a new line character.
+
+00:02:49.580 --> 00:02:50.580
+So that the file is clean.
+
+00:02:50.580 --> 00:02:53.580
+In this way, you will manage one program.
+
+00:02:53.580 --> 00:02:55.580
+Write one program in those six files.
+
+00:02:55.580 --> 00:02:58.580
+And it will be easy for you to make a
+health management system.
+
+00:02:58.580 --> 00:03:01.580
+So next time you have to lock someone's
+food.
+
+00:03:01.580 --> 00:03:02.580
+So what will you do?
+
+00:03:02.580 --> 00:03:03.580
+You will run that Python program.
+
+00:03:03.580 --> 00:03:04.580
+What will that Python program do?
+
+00:03:04.580 --> 00:03:06.580
+It will ask you whose diet you have to do.
+
+00:03:06.580 --> 00:03:08.580
+One for Harry, two for Rohan, three for
+Ahmad.
+
+00:03:08.580 --> 00:03:09.580
+You can make anything.
+
+00:03:09.580 --> 00:03:10.580
+You can do one for Rohan.
+
+00:03:10.580 --> 00:03:11.580
+You can do one for Ahmad too.
+
+00:03:11.580 --> 00:03:13.580
+After that, suppose it was two for Rohan.
+
+00:03:13.580 --> 00:03:14.580
+So I pressed two.
+
+00:03:14.580 --> 00:03:15.580
+So what do you want to lock?
+
+00:03:15.580 --> 00:03:17.580
+Do you want to lock diet or exercise?
+
+00:03:17.580 --> 00:03:19.580
+Suppose there is a diet from two and
+exercise from one.
+
+00:03:19.580 --> 00:03:20.580
+So I will press one.
+
+00:03:20.580 --> 00:03:22.580
+So he will say what did Rohan put?
+
+00:03:22.580 --> 00:03:25.580
+So suppose Rohan put seated shoulder
+press.
+
+00:03:25.580 --> 00:03:29.580
+Or suppose Rohan put cable crossover.
+
+00:03:29.580 --> 00:03:32.580
+It is a very good exercise for your chest.
+
+00:03:32.580 --> 00:03:34.580
+So anyway, we will not talk about exercise
+right now.
+
+00:03:34.580 --> 00:03:36.580
+So what will happen is that you have to
+write this.
+
+00:03:36.580 --> 00:03:39.580
+And a time stamp should come here before
+that.
+
+00:03:39.580 --> 00:03:43.580
+So next time I will have to see what Rohan
+put.
+
+00:03:43.580 --> 00:03:45.580
+Then I need a function for that too.
+
+00:03:45.580 --> 00:03:48.580
+So I want you to write a function for that
+too.
+
+00:03:48.580 --> 00:03:53.580
+So you have to write another function to
+retrieve exercise or food offer.
+
+00:03:53.580 --> 00:03:55.580
+So I hope you have understood the
+question.
+
+00:03:55.580 --> 00:03:58.580
+You have to write a function which is to
+write those files.
+
+00:03:58.580 --> 00:04:00.580
+You have to write that the person did
+exercise.
+
+00:04:00.580 --> 00:04:01.580
+So what did the person do?
+
+00:04:01.580 --> 00:04:02.580
+What did the person eat?
+
+00:04:02.580 --> 00:04:04.580
+And after that if you want to retrieve,
+
+00:04:04.580 --> 00:04:06.580
+then ask the question of whose diet you
+have to retrieve.
+
+00:04:06.580 --> 00:04:09.580
+So the first question you will ask when
+running the program.
+
+00:04:09.580 --> 00:04:12.580
+Do you want to lock or retrieve?
+
+00:04:12.580 --> 00:04:15.580
+Then you will know which lock you want to
+retrieve.
+
+00:04:15.580 --> 00:04:17.580
+Harry, Rohan or Hamad.
+
+00:04:17.580 --> 00:04:19.580
+After that you will know which lock you
+want to retrieve.
+
+00:04:19.580 --> 00:04:20.580
+So I will give you one push.
+
+00:04:20.580 --> 00:04:22.580
+If you will give one push, then you will
+ask me what do you want to lock.
+
+00:04:22.580 --> 00:04:23.580
+Exercise or diet.
+
+00:04:23.580 --> 00:04:25.580
+Suppose you have given one push for
+exercise.
+
+00:04:25.580 --> 00:04:27.580
+Then I will write here.
+
+00:04:27.580 --> 00:04:30.580
+I will hit enter and there should be a
+message display.
+
+00:04:30.580 --> 00:04:32.580
+That you have successfully written it.
+
+00:04:32.580 --> 00:04:33.580
+So this is a project for you.
+
+00:04:33.580 --> 00:04:34.580
+It is a very good project.
+
+00:04:34.580 --> 00:04:36.580
+As far as I have learnt, it is going to
+work.
+
+00:04:36.580 --> 00:04:38.580
+And this is a good use case.
+
+00:04:38.580 --> 00:04:39.580
+This is a very useful thing.
+
+00:04:39.580 --> 00:04:41.580
+And you can make this thing for yourself
+too.
+
+00:04:41.580 --> 00:04:43.580
+Suppose you have to make your progress
+system.
+
+00:04:43.580 --> 00:04:45.580
+What have you read in whose subject.
+
+00:04:45.580 --> 00:04:47.580
+So you can make all those things that way.
+
+00:04:47.580 --> 00:04:49.580
+So I want to give the answer of this
+question to everyone.
+
+00:04:49.580 --> 00:04:51.580
+And this is a very interesting thing.
+
+00:04:51.580 --> 00:04:52.580
+So make it for everyone.
+
+00:04:52.580 --> 00:04:53.580
+Make it for everyone.
+
+00:04:53.580 --> 00:04:56.580
+And if you have not accessed my python
+playlist.
+
+00:04:56.580 --> 00:04:57.580
+Then access it.
+
+00:04:57.580 --> 00:04:59.580
+See all their videos.
+
+00:04:59.580 --> 00:05:01.580
+If you are watching this video directly.
+
+00:05:01.580 --> 00:05:03.580
+After watching all these videos, you will
+understand
+
+00:05:03.580 --> 00:05:05.580
+how to make this.
+
+00:05:05.580 --> 00:05:08.580
+So I hope you will give your response
+soon.
+
+00:05:08.580 --> 00:05:11.580
+And I will also post a solution video
+soon.
+
+00:05:11.580 --> 00:05:13.580
+Thank you so much guys for watching this
+video.
+
+00:05:13.580 --> 00:05:15.580
+And I will see you next time.

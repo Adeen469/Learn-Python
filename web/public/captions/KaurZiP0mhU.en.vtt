@@ -1,0 +1,1051 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.011
+What is up everybody, you must be eating
+pickle, some eat it with rice, some eat it
+
+00:00:05.011 --> 00:00:05.600
+with roti
+
+00:00:05.600 --> 00:00:08.800
+and some are so shameless that they put it
+in their mouth and eat it
+
+00:00:08.800 --> 00:00:15.600
+So, pickle and pickle modules are similar
+to each other, let's talk about it first
+
+00:00:15.600 --> 00:00:19.600
+So, what I will do here is I will show you
+the intros and then we will come back
+
+00:00:24.530 --> 00:00:29.441
+So guys, time, we save a new file in
+everyone's life, which we will keep in the
+
+00:00:29.441 --> 00:00:29.841
+name
+
+00:00:29.851 --> 00:00:35.330
+PickleTuit.py and I will first import it
+in PickleTuit.py
+
+00:00:35.330 --> 00:00:40.130
+Pickle is a built-in module, so you don't
+have to install it
+
+00:00:40.130 --> 00:00:49.730
+So, I have imported pickle and I will tell
+you what is the similarity and differences
+
+00:00:49.730 --> 00:00:52.130
+between pickle and pickle
+
+00:00:52.130 --> 00:00:56.130
+The differences are clear, this is a
+software pickle, it is a food pickle, you
+
+00:00:56.130 --> 00:00:56.930
+can't eat it
+
+00:00:56.930 --> 00:00:58.930
+Let's talk about the similarities
+
+00:00:58.930 --> 00:01:02.130
+The similarities are, what is pickle?
+
+00:01:02.130 --> 00:01:05.730
+Pickle is a thing that you can keep and
+take care of
+
+00:01:05.730 --> 00:01:09.330
+and whenever you want to use it, you can
+do it
+
+00:01:09.330 --> 00:01:14.130
+The process of pickling is that of
+preserving and keeping
+
+00:01:14.130 --> 00:01:16.930
+So, if you agree with Python that I have
+an object
+
+00:01:16.930 --> 00:01:20.130
+Now, Python object, I have told you about
+Plastic Classes and Objects
+
+00:01:20.130 --> 00:01:24.930
+If you have not accessed my series by any
+mistake, then everybody must have done it
+
+00:01:24.930 --> 00:01:26.930
+Views daily are increasing in this series
+
+00:01:26.930 --> 00:01:30.930
+I want you to take advantage of it and
+start watching it
+
+00:01:30.930 --> 00:01:34.930
+Now, 99% of you must have watched all the
+videos of the Updatero Indie Program
+
+00:01:34.930 --> 00:01:36.930
+Now, I trust you all
+
+00:01:36.930 --> 00:01:40.930
+I am taking this estimate from the
+comments and the views
+
+00:01:40.930 --> 00:01:44.930
+Now, everything has an object in Python
+
+00:01:44.930 --> 00:01:48.930
+Now, whether you make a list or believe
+it, you have done a work
+
+00:01:48.930 --> 00:01:52.930
+and you have to do that work for 5 minutes
+
+00:01:52.930 --> 00:01:56.930
+You have to download data, parse it, split
+it
+
+00:01:56.930 --> 00:02:00.930
+You have to put more pre-processing
+
+00:02:00.930 --> 00:02:02.930
+You have made a list in the end
+
+00:02:02.930 --> 00:02:06.930
+That is, your 5 minutes of time
+
+00:02:06.930 --> 00:02:10.930
+You have to download the list and do
+everything
+
+00:02:10.930 --> 00:02:12.930
+Now, you have to do it frequently
+
+00:02:12.930 --> 00:02:14.930
+So, what can you do? You can store the
+list like this
+
+00:02:14.930 --> 00:02:16.930
+That is, you can lock the Python object
+like this
+
+00:02:16.930 --> 00:02:18.930
+You can store it in a box
+
+00:02:18.930 --> 00:02:20.930
+And this is how pickle works
+
+00:02:20.930 --> 00:02:24.930
+So, I will make a list of cards
+
+00:02:24.930 --> 00:02:28.930
+And here, we will write the names of the
+famous brands
+
+00:02:28.930 --> 00:02:30.930
+Now, I am taking a simple example
+
+00:02:30.930 --> 00:02:34.930
+But now, we will assume that we have to
+preserve this list
+
+00:02:34.930 --> 00:02:38.930
+That is, we have to put this list in such
+a file
+
+00:02:38.930 --> 00:02:41.930
+Now, I will show you what this means
+
+00:02:41.930 --> 00:02:43.930
+I will take Maruti Suzuki here
+
+00:02:43.930 --> 00:02:46.930
+And another brand that you may not have
+the money to buy
+
+00:02:46.930 --> 00:02:49.930
+Is Herity Suzuki
+
+00:02:49.930 --> 00:02:51.930
+So, this brand is very famous
+
+00:02:51.930 --> 00:02:53.930
+Now, what we will do here is
+
+00:02:53.930 --> 00:02:55.930
+We will choose a file first
+
+00:02:55.930 --> 00:02:57.930
+When we are picking our object
+
+00:02:57.930 --> 00:03:01.930
+Now, I will store this list in a file
+
+00:03:01.930 --> 00:03:04.930
+And I will read that file with the help of
+this module
+
+00:03:04.930 --> 00:03:06.930
+And I will get this object directly
+
+00:03:06.930 --> 00:03:08.930
+Now, it is not necessary that this object
+is the list
+
+00:03:08.930 --> 00:03:10.930
+It could be any other object
+
+00:03:10.930 --> 00:03:11.930
+It could be double
+
+00:03:11.930 --> 00:03:14.930
+It could be any other custom class object
+
+00:03:14.930 --> 00:03:17.930
+It could be any other Python object
+
+00:03:17.930 --> 00:03:19.930
+Now, what I will do here is
+
+00:03:19.930 --> 00:03:21.930
+I will take the name of a file
+
+00:03:21.930 --> 00:03:23.930
+And I will take the name of the file here
+
+00:03:23.930 --> 00:03:25.930
+MyCard.pkl
+
+00:03:25.930 --> 00:03:28.930
+So, MyCard.pkl is a pickle
+
+00:03:28.930 --> 00:03:30.930
+I have not made that yet
+
+00:03:30.930 --> 00:03:32.930
+What I will do is, with the help of this
+module
+
+00:03:32.930 --> 00:03:34.930
+I will pack this list in this file
+
+00:03:34.930 --> 00:03:36.930
+See, how I do it
+
+00:03:36.930 --> 00:03:37.930
+So, I will write here
+
+00:03:37.930 --> 00:03:39.930
+File OBJ is equal to
+
+00:03:39.930 --> 00:03:41.930
+And I will open the file
+
+00:03:41.930 --> 00:03:43.930
+I have told you all these things
+
+00:03:43.930 --> 00:03:45.930
+So, you will be fast
+
+00:03:46.930 --> 00:03:48.930
+So, I will write WB
+
+00:03:48.930 --> 00:03:50.930
+Because it is a binary file format
+
+00:03:50.930 --> 00:03:51.930
+So, you have to remember this
+
+00:03:51.930 --> 00:03:52.930
+You have to write WB
+
+00:03:52.930 --> 00:03:54.930
+And after this, you have to simply
+
+00:03:54.930 --> 00:03:56.930
+Put Pickle.dump
+
+00:03:56.930 --> 00:03:58.930
+And after putting Pickle.dump
+
+00:03:58.930 --> 00:04:00.930
+Put cars and file OBJ
+
+00:04:00.930 --> 00:04:02.930
+So, the dump function
+
+00:04:02.930 --> 00:04:03.930
+It takes two arguments
+
+00:04:03.930 --> 00:04:04.930
+The first one is the object
+
+00:04:04.930 --> 00:04:06.930
+Which you want to pack
+
+00:04:06.930 --> 00:04:08.930
+And the next one is the file object
+
+00:04:08.930 --> 00:04:09.930
+Remember this
+
+00:04:09.930 --> 00:04:10.930
+It does not take the file
+
+00:04:10.930 --> 00:04:11.930
+It takes the file object
+
+00:04:11.930 --> 00:04:12.930
+So, you have to make the file object
+
+00:04:12.930 --> 00:04:14.930
+After that, you have to give the argument
+
+00:04:14.930 --> 00:04:16.930
+Now, I can use the context manager
+
+00:04:16.930 --> 00:04:18.930
+I can do it with or with
+
+00:04:18.930 --> 00:04:19.930
+But I am not doing it with
+
+00:04:19.930 --> 00:04:20.930
+I will close it manually
+
+00:04:20.930 --> 00:04:21.930
+No problem
+
+00:04:21.930 --> 00:04:22.930
+It works sometimes
+
+00:04:22.930 --> 00:04:23.930
+You should do it like this
+
+00:04:23.930 --> 00:04:25.930
+So, as soon as I run this program
+
+00:04:25.930 --> 00:04:28.930
+I will get a file named MyCard.pkl
+
+00:04:28.930 --> 00:04:31.930
+So, I have told you all these things
+
+00:04:31.930 --> 00:04:32.930
+I have told you all these things
+
+00:04:32.930 --> 00:04:34.930
+I will write it in the comments
+
+00:04:34.930 --> 00:04:36.930
+Pickling
+
+00:04:36.930 --> 00:04:38.930
+So, we are doing Pickle
+
+00:04:38.930 --> 00:04:41.930
+Pickling a Python object
+
+00:04:41.930 --> 00:04:42.930
+Now, you will write
+
+00:04:42.930 --> 00:04:43.930
+I will run it like this
+
+00:04:43.930 --> 00:04:44.930
+You will see
+
+00:04:44.930 --> 00:04:46.930
+Make a file here
+
+00:04:46.930 --> 00:04:48.930
+If you have not seen it
+
+00:04:48.930 --> 00:04:50.930
+You can watch the video
+
+00:04:50.930 --> 00:04:52.930
+There is a big file here
+
+00:04:52.930 --> 00:04:54.930
+That file is MyCards
+
+00:04:54.930 --> 00:04:55.930
+Let's search it
+
+00:04:55.930 --> 00:04:56.930
+MyCard.pkl
+
+00:04:56.930 --> 00:04:58.930
+If I try to open it
+
+00:04:58.930 --> 00:04:59.930
+It will say
+
+00:04:59.930 --> 00:05:01.930
+This is a binary file format
+
+00:05:01.930 --> 00:05:02.930
+It will not work
+
+00:05:02.930 --> 00:05:03.930
+I mean
+
+00:05:03.930 --> 00:05:04.930
+Do not try
+
+00:05:04.930 --> 00:05:07.930
+You cannot read binary files in text
+format
+
+00:05:07.930 --> 00:05:08.930
+You can do it
+
+00:05:08.930 --> 00:05:09.930
+But you cannot clearly
+
+00:05:09.930 --> 00:05:11.930
+They are not meant to be read
+
+00:05:11.930 --> 00:05:12.930
+As text files
+
+00:05:12.930 --> 00:05:15.930
+So, you should not read it as text file
+
+00:05:15.930 --> 00:05:17.930
+You should read it
+
+00:05:17.930 --> 00:05:18.930
+From this module
+
+00:05:18.930 --> 00:05:19.930
+Pickle modules
+
+00:05:19.930 --> 00:05:20.930
+So, what I will do now
+
+00:05:20.930 --> 00:05:22.930
+The code I have written to do Pickle
+
+00:05:22.930 --> 00:05:23.930
+I will do it in the comments
+
+00:05:23.930 --> 00:05:25.930
+Because our Pickle is ready
+
+00:05:25.930 --> 00:05:26.930
+Now, I will tell you
+
+00:05:26.930 --> 00:05:28.930
+Once you have picked an object
+
+00:05:28.930 --> 00:05:30.930
+Then, how you will do it
+
+00:05:30.930 --> 00:05:31.930
+D Pickle
+
+00:05:31.930 --> 00:05:32.930
+I mean
+
+00:05:32.930 --> 00:05:34.930
+How you will get it
+
+00:05:34.930 --> 00:05:36.930
+So, I have not imported Pickle
+
+00:05:36.930 --> 00:05:37.930
+Comment out good
+
+00:05:37.930 --> 00:05:38.930
+I will write
+
+00:05:38.930 --> 00:05:40.930
+File is equal to
+
+00:05:40.930 --> 00:05:42.930
+MyCard.pkl
+
+00:05:42.930 --> 00:05:44.930
+I forgot it
+
+00:05:44.930 --> 00:05:45.930
+Seriously
+
+00:05:45.930 --> 00:05:47.930
+MyCard.pkl
+
+00:05:47.930 --> 00:05:49.930
+MyCard.pkl
+
+00:05:49.930 --> 00:05:51.930
+This was the name of my file
+
+00:05:51.930 --> 00:05:52.930
+Now, what I will do here
+
+00:05:52.930 --> 00:05:53.930
+I will make a file object
+
+00:05:53.930 --> 00:05:54.930
+And I will say
+
+00:05:54.930 --> 00:05:55.930
+File object is equal to
+
+00:05:55.930 --> 00:05:56.930
+Open
+
+00:05:56.930 --> 00:05:57.930
+What I will do this time
+
+00:05:57.930 --> 00:05:58.930
+I will open the file
+
+00:05:58.930 --> 00:06:00.930
+ReadBinary
+
+00:06:00.930 --> 00:06:01.930
+After that
+
+00:06:01.930 --> 00:06:02.930
+I will write
+
+00:06:02.930 --> 00:06:04.930
+MyCard is equal to
+
+00:06:04.930 --> 00:06:06.930
+Pickle.load
+
+00:06:06.930 --> 00:06:08.930
+Pickle has a load function
+
+00:06:08.930 --> 00:06:10.930
+Which takes a file object
+
+00:06:10.930 --> 00:06:11.930
+As an argument
+
+00:06:11.930 --> 00:06:12.930
+And what I will do
+
+00:06:12.930 --> 00:06:14.930
+I will return that object
+
+00:06:14.930 --> 00:06:16.930
+So, if I print
+
+00:06:16.930 --> 00:06:17.930
+MyCard
+
+00:06:17.930 --> 00:06:18.930
+And after that
+
+00:06:18.930 --> 00:06:19.930
+I have commented
+
+00:06:19.930 --> 00:06:21.930
+Simply, I am reading this Pickle
+
+00:06:21.930 --> 00:06:22.930
+This code is commented
+
+00:06:22.930 --> 00:06:24.930
+So, don't believe it
+
+00:06:24.930 --> 00:06:25.930
+It is not in this file
+
+00:06:25.930 --> 00:06:26.930
+From here
+
+00:06:26.930 --> 00:06:28.930
+My controller will read it
+
+00:06:28.930 --> 00:06:29.930
+I will run it
+
+00:06:29.930 --> 00:06:30.930
+You see
+
+00:06:30.930 --> 00:06:32.930
+All my list
+
+00:06:32.930 --> 00:06:33.930
+I got it
+
+00:06:33.930 --> 00:06:34.930
+I will write
+
+00:06:34.930 --> 00:06:35.930
+Print
+
+00:06:35.930 --> 00:06:36.930
+And after that
+
+00:06:36.930 --> 00:06:37.930
+I will type
+
+00:06:37.930 --> 00:06:38.930
+MyCard
+
+00:06:38.930 --> 00:06:39.930
+Even then
+
+00:06:39.930 --> 00:06:40.930
+You will see
+
+00:06:40.930 --> 00:06:41.930
+This will tell me
+
+00:06:41.930 --> 00:06:42.930
+That this is a list
+
+00:06:42.930 --> 00:06:44.930
+This type
+
+00:06:44.930 --> 00:06:45.930
+Is also intact
+
+00:06:45.930 --> 00:06:46.930
+So, here
+
+00:06:46.930 --> 00:06:47.930
+You will see
+
+00:06:47.930 --> 00:06:48.930
+That you can pack
+
+00:06:48.930 --> 00:06:50.930
+Any object
+
+00:06:50.930 --> 00:06:52.930
+And this is
+
+00:06:52.930 --> 00:06:53.930
+A very important
+
+00:06:53.930 --> 00:06:54.930
+Module
+
+00:06:54.930 --> 00:06:55.930
+So, I hope
+
+00:06:55.930 --> 00:06:56.930
+You have understood
+
+00:06:56.930 --> 00:06:57.930
+Why you will do Pickle
+
+00:06:57.930 --> 00:06:58.930
+When and how
+
+00:06:58.930 --> 00:06:59.930
+You will do
+
+00:06:59.930 --> 00:07:00.930
+What happens here
+
+00:07:00.930 --> 00:07:01.930
+Sometimes
+
+00:07:01.930 --> 00:07:02.930
+People start to
+
+00:07:02.930 --> 00:07:03.930
+Pickle
+
+00:07:03.930 --> 00:07:04.930
+The module
+
+00:07:04.930 --> 00:07:05.930
+And there is some criticism
+
+00:07:05.930 --> 00:07:06.930
+About Pickle
+
+00:07:06.930 --> 00:07:07.930
+That you will have to read it online
+
+00:07:07.930 --> 00:07:09.930
+That why Pickle is not considered good
+
+00:07:09.930 --> 00:07:10.930
+Sometimes
+
+00:07:10.930 --> 00:07:12.930
+It is considered as a security threat
+
+00:07:12.930 --> 00:07:13.930
+That if in Pickle
+
+00:07:13.930 --> 00:07:15.930
+Without knowing about the object
+
+00:07:15.930 --> 00:07:17.930
+If you unpacked the object
+
+00:07:17.930 --> 00:07:19.930
+Then it can be hacked
+
+00:07:19.930 --> 00:07:20.930
+And along with that
+
+00:07:20.930 --> 00:07:21.930
+People say
+
+00:07:21.930 --> 00:07:22.930
+That Pickle
+
+00:07:22.930 --> 00:07:23.930
+Is not a good thing
+
+00:07:23.930 --> 00:07:24.930
+Because
+
+00:07:24.930 --> 00:07:25.930
+Sometimes
+
+00:07:25.930 --> 00:07:27.930
+There is a problem in reading
+
+00:07:27.930 --> 00:07:28.930
+There are complaints like this
+
+00:07:28.930 --> 00:07:29.930
+And according to me
+
+00:07:29.930 --> 00:07:30.930
+If you
+
+00:07:30.930 --> 00:07:32.930
+You have to query from database
+
+00:07:32.930 --> 00:07:33.930
+It will be better
+
+00:07:33.930 --> 00:07:34.930
+If you can do it
+
+00:07:34.930 --> 00:07:35.930
+But
+
+00:07:35.930 --> 00:07:36.930
+If you want to do Pickle
+
+00:07:36.930 --> 00:07:37.930
+To store the data
+
+00:07:37.930 --> 00:07:38.930
+So
+
+00:07:38.930 --> 00:07:40.930
+The big thing to say is
+
+00:07:40.930 --> 00:07:41.930
+That you
+
+00:07:41.930 --> 00:07:43.930
+Do your software testing
+
+00:07:43.930 --> 00:07:45.930
+Make sure
+
+00:07:45.930 --> 00:07:46.930
+That your Pickle
+
+00:07:46.930 --> 00:07:47.930
+Is working properly
+
+00:07:47.930 --> 00:07:48.930
+After that
+
+00:07:48.930 --> 00:07:49.930
+Use it
+
+00:07:49.930 --> 00:07:50.930
+You will see
+
+00:07:50.930 --> 00:07:51.930
+That the version of Python
+
+00:07:51.930 --> 00:07:52.930
+Is not changing
+
+00:07:52.930 --> 00:07:53.930
+In another Pickle
+
+00:07:53.930 --> 00:07:54.930
+That means
+
+00:07:54.930 --> 00:07:55.930
+You are making one Pickle
+
+00:07:55.930 --> 00:07:56.930
+And reading the other
+
+00:07:56.930 --> 00:07:57.930
+You are making
+
+00:07:57.930 --> 00:07:58.930
+A Python
+
+00:07:58.930 --> 00:07:59.930
+3.2
+
+00:07:59.930 --> 00:08:00.930
+3.3
+
+00:08:00.930 --> 00:08:01.930
+3.4
+
+00:08:01.930 --> 00:08:02.930
+Any version
+
+00:08:02.930 --> 00:08:03.930
+And what are you doing after that
+
+00:08:03.930 --> 00:08:04.930
+You are reading it
+
+00:08:04.930 --> 00:08:05.930
+From Python 3.7
+
+00:08:05.930 --> 00:08:07.930
+So this will be a big problem
+
+00:08:07.930 --> 00:08:08.930
+And you should not do this
+
+00:08:08.930 --> 00:08:09.930
+So
+
+00:08:09.930 --> 00:08:11.930
+I hope you have understood this video
+
+00:08:11.930 --> 00:08:13.930
+I have a small question for you
+
+00:08:13.930 --> 00:08:14.930
+And the question is
+
+00:08:14.930 --> 00:08:15.930
+That if I write
+
+00:08:15.930 --> 00:08:16.930
+Pickle.Load
+
+00:08:16.930 --> 00:08:17.930
+So here
+
+00:08:17.930 --> 00:08:18.930
+There are two functions
+
+00:08:18.930 --> 00:08:19.930
+So there are loads and loads
+
+00:08:19.930 --> 00:08:20.930
+You have to tell me
+
+00:08:20.930 --> 00:08:22.930
+What does Pickle.Loads do
+
+00:08:22.930 --> 00:08:23.930
+And
+
+00:08:23.930 --> 00:08:24.930
+You have to tell me
+
+00:08:24.930 --> 00:08:25.930
+That you are the first person
+
+00:08:25.930 --> 00:08:26.930
+Who commented
+
+00:08:26.930 --> 00:08:27.930
+And you have to explain me
+
+00:08:27.930 --> 00:08:28.930
+In Hindi
+
+00:08:28.930 --> 00:08:29.930
+And as many people
+
+00:08:29.930 --> 00:08:30.930
+Will comment
+
+00:08:30.930 --> 00:08:31.930
+They will tell me
+
+00:08:31.930 --> 00:08:32.930
+What is Pickle.Loads
+
+00:08:32.930 --> 00:08:33.930
+Or
+
+00:08:33.930 --> 00:08:34.930
+What do they think
+
+00:08:34.930 --> 00:08:35.930
+But if you do Google search
+
+00:08:35.930 --> 00:08:36.930
+That will also work
+
+00:08:36.930 --> 00:08:37.930
+Now read on Google
+
+00:08:37.930 --> 00:08:38.930
+See
+
+00:08:38.930 --> 00:08:40.930
+Read in the documentation of Pickle
+
+00:08:40.930 --> 00:08:41.930
+Read and tell me
+
+00:08:41.930 --> 00:08:42.930
+In the comment section below
+
+00:08:42.930 --> 00:08:43.930
+What are Pickle.Loads
+
+00:08:43.930 --> 00:08:44.930
+Guys
+
+00:08:44.930 --> 00:08:46.930
+If you catch the laziness
+
+00:08:46.930 --> 00:08:47.930
+You will never see it
+
+00:08:47.930 --> 00:08:48.930
+I will say
+
+00:08:48.930 --> 00:08:49.930
+Open the new tab
+
+00:08:49.930 --> 00:08:50.930
+And come back
+
+00:08:50.930 --> 00:08:51.930
+And comment
+
+00:08:51.930 --> 00:08:52.930
+And you will benefit a lot
+
+00:08:52.930 --> 00:08:54.930
+And I will give you a heart
+
+00:08:54.930 --> 00:08:55.930
+As many people will comment
+
+00:08:55.930 --> 00:08:56.930
+Everyone will get a heart
+
+00:08:56.930 --> 00:08:57.930
+And the first one
+
+00:08:57.930 --> 00:08:58.930
+Will tell me
+
+00:08:58.930 --> 00:08:59.930
+What does Loads do
+
+00:08:59.930 --> 00:09:01.930
+I will comment on it
+
+00:09:01.930 --> 00:09:02.930
+That you are the winner
+
+00:09:02.930 --> 00:09:03.930
+So
+
+00:09:03.930 --> 00:09:05.930
+I want you to remember
+
+00:09:05.930 --> 00:09:07.930
+That you are the first person
+
+00:09:07.930 --> 00:09:08.930
+Who commented
+
+00:09:08.930 --> 00:09:09.930
+See below
+
+00:09:09.930 --> 00:09:10.930
+Don't cheat
+
+00:09:10.930 --> 00:09:11.930
+If no one has commented
+
+00:09:11.930 --> 00:09:12.930
+About Loads
+
+00:09:12.930 --> 00:09:13.930
+Then you will comment
+
+00:09:13.930 --> 00:09:15.930
+I am the first person
+
+00:09:15.930 --> 00:09:16.930
+And I am trying to win
+
+00:09:16.930 --> 00:09:17.930
+So I will like your comment
+
+00:09:17.930 --> 00:09:18.930
+And give it a heart
+
+00:09:18.930 --> 00:09:20.930
+And I will reply to you
+
+00:09:20.930 --> 00:09:21.930
+That you are the winner
+
+00:09:21.930 --> 00:09:22.930
+With your name
+
+00:09:22.930 --> 00:09:24.930
+So do like this video
+
+00:09:24.930 --> 00:09:25.930
+And subscribe to this channel
+
+00:09:25.930 --> 00:09:26.930
+If you have not done
+
+00:09:26.930 --> 00:09:27.930
+What you have done
+
+00:09:27.930 --> 00:09:28.930
+Till now
+
+00:09:28.930 --> 00:09:30.930
+If you are following this course
+
+00:09:30.930 --> 00:09:32.930
+You must have hit the bell icon
+
+00:09:32.930 --> 00:09:33.930
+So there is no need to say
+
+00:09:33.930 --> 00:09:34.930
+So thank you so much guys
+
+00:09:34.930 --> 00:09:35.930
+For watching this video
+
+00:09:35.930 --> 00:09:37.930
+And I will see you next time
+
+00:09:37.930 --> 00:09:38.930
+I am waiting for your comment

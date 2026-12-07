@@ -1,0 +1,333 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.000
+So guys, it's time for one more exercise
+and I'm going to give you a question.
+
+00:00:04.000 --> 00:00:07.789
+What you have to do is, first of all, I'll
+make a program with the name of Exercise
+
+00:00:07.789 --> 00:00:08.189
+2.
+
+00:00:08.199 --> 00:00:12.000
+And rightly, I'll make it with the name of
+Exercise 2, Python file.
+
+00:00:12.000 --> 00:00:15.000
+Exercise 2.
+
+00:00:15.000 --> 00:00:18.000
+And what I'm going to do here too, I'll
+write it here.
+
+00:00:18.000 --> 00:00:19.000
+Exercise 2.
+
+00:00:19.000 --> 00:00:20.000
+And I'll comment it here too.
+
+00:00:20.000 --> 00:00:22.000
+What do you have to do in this exercise?
+
+00:00:22.000 --> 00:00:24.000
+What you have to do here is that
+
+00:00:24.000 --> 00:00:28.000
+there is a person who has made the process
+of cheating in the exam.
+
+00:00:28.000 --> 00:00:30.000
+He has made the process of cheating.
+
+00:00:30.000 --> 00:00:32.000
+He says that he will use a calculator.
+
+00:00:32.000 --> 00:00:34.000
+What are you? You are everyone's father.
+
+00:00:34.000 --> 00:00:36.000
+What did you say? You are an instructor.
+You are an invigilator.
+
+00:00:36.000 --> 00:00:37.000
+You have seen this.
+
+00:00:37.000 --> 00:00:39.000
+So he heard two people talking.
+
+00:00:39.000 --> 00:00:41.000
+And two people are talking.
+
+00:00:41.000 --> 00:00:43.000
+He said that he will do a work.
+
+00:00:43.000 --> 00:00:45.000
+So I will give you a Python program which
+will work like a calculator.
+
+00:00:45.000 --> 00:00:48.000
+What you have to do is, you have to make
+that calculator faulty.
+
+00:00:48.000 --> 00:00:50.000
+The name of this exercise is faulty
+calculator.
+
+00:00:50.000 --> 00:00:51.000
+I'll write it here.
+
+00:00:51.000 --> 00:00:54.000
+What you have to do is, you have to design
+a calculator
+
+00:00:54.000 --> 00:00:57.000
+which will leave two or three computations
+and correct all the computations.
+
+00:00:57.000 --> 00:01:00.000
+For example, if he is doing 45 multiplied
+by 3
+
+00:01:00.000 --> 00:01:02.000
+then he will give the wrong answer.
+
+00:01:02.000 --> 00:01:05.000
+And if he is doing 56 plus 9
+
+00:01:05.000 --> 00:01:07.000
+then he will give the wrong answer.
+
+00:01:07.000 --> 00:01:11.000
+And if he has to do 56 divided by 6
+
+00:01:11.000 --> 00:01:13.000
+then he will give the wrong answer.
+
+00:01:13.000 --> 00:01:15.000
+He will leave these four calculations
+
+00:01:15.000 --> 00:01:17.000
+and do whatever calculation he will do.
+
+00:01:17.000 --> 00:01:18.000
+He will do the right thing.
+
+00:01:18.000 --> 00:01:20.000
+So you have to design a program
+
+00:01:20.000 --> 00:01:23.000
+which will take input from the user.
+
+00:01:23.000 --> 00:01:26.000
+Which operator do you want to use?
+
+00:01:26.000 --> 00:01:28.000
+After that take that input.
+
+00:01:28.000 --> 00:01:31.000
+You want to put that operator on your
+number 2 engine.
+
+00:01:31.000 --> 00:01:33.000
+Once you have taken these two things
+
+00:01:33.000 --> 00:01:35.000
+after that what you have to do is
+
+00:01:35.000 --> 00:01:37.000
+you have to print the answer.
+
+00:01:37.000 --> 00:01:39.000
+All those answers should be correct
+
+00:01:39.000 --> 00:01:42.000
+but that answer should be wrong for these
+three calculations.
+
+00:01:42.000 --> 00:01:43.000
+Why?
+
+00:01:43.000 --> 00:01:46.000
+Because these three calculations are given
+in the exam.
+
+00:01:46.000 --> 00:01:48.000
+And whatever calculator you use
+
+00:01:48.000 --> 00:01:50.000
+and want to cheat
+
+00:01:50.000 --> 00:01:52.000
+the answer should be wrong and it should
+be caught.
+
+00:01:52.000 --> 00:01:54.000
+So the name of this calculator is faulty
+calculator.
+
+00:01:54.000 --> 00:01:56.000
+I have made this problem myself.
+
+00:01:56.000 --> 00:01:58.000
+You won't find it anywhere.
+
+00:01:58.000 --> 00:02:00.000
+And the exercise I am going to give
+
+00:02:00.000 --> 00:02:02.000
+I will design all these problems
+
+00:02:02.000 --> 00:02:04.000
+with Indian context
+
+00:02:04.000 --> 00:02:06.000
+with Hindi context.
+
+00:02:06.000 --> 00:02:08.000
+You have seen my old exercise.
+
+00:02:08.000 --> 00:02:10.000
+It was also my dictionary.
+
+00:02:10.000 --> 00:02:12.000
+So I will write its statement.
+
+00:02:12.000 --> 00:02:14.000
+Design a calculator
+
+00:02:14.000 --> 00:02:16.000
+which will correctly
+
+00:02:16.000 --> 00:02:18.000
+solve all the problems
+
+00:02:18.000 --> 00:02:20.000
+except
+
+00:02:20.000 --> 00:02:22.000
+the following one.
+
+00:02:22.000 --> 00:02:24.000
+What will be the following one?
+
+00:02:24.000 --> 00:02:26.000
+I will copy and paste it.
+
+00:02:26.000 --> 00:02:28.000
+Your program
+
+00:02:28.000 --> 00:02:30.000
+should
+
+00:02:30.000 --> 00:02:32.000
+take operator
+
+00:02:32.000 --> 00:02:34.000
+and the two numbers
+
+00:02:34.000 --> 00:02:36.000
+as input from the user
+
+00:02:36.000 --> 00:02:38.000
+and then
+
+00:02:38.000 --> 00:02:40.000
+return the result.
+
+00:02:40.000 --> 00:02:42.000
+That result can be faulty or not.
+
+00:02:42.000 --> 00:02:44.000
+If it is one of these then it will be
+faulty.
+
+00:02:44.000 --> 00:02:46.000
+And if it is a normal result
+
+00:02:46.000 --> 00:02:48.000
+then it will be correct.
+
+00:02:48.000 --> 00:02:50.000
+For example if a person checks 1 plus 2
+
+00:02:50.000 --> 00:02:52.000
+then he will solve his problem.
+
+00:02:52.000 --> 00:02:54.000
+So what will happen?
+
+00:02:54.000 --> 00:02:56.000
+He will get to know.
+
+00:02:56.000 --> 00:02:58.000
+I hope you have understood this problem.
+
+00:02:58.000 --> 00:03:00.000
+Let's see who gives the answer first.
+
+00:03:00.000 --> 00:03:02.000
+Which is the best program?
+
+00:03:02.000 --> 00:03:04.000
+This is the main competition.
+
+00:03:04.000 --> 00:03:06.000
+Not everyone will write a program.
+
+00:03:06.000 --> 00:03:08.000
+Someone will use it.
+
+00:03:08.000 --> 00:03:10.000
+Someone will do something.
+
+00:03:10.000 --> 00:03:12.000
+But there will be a program
+
+00:03:12.000 --> 00:03:14.000
+that will be fun.
+
+00:03:14.000 --> 00:03:16.000
+So I hope you will make a program.
+
+00:03:16.000 --> 00:03:18.000
+And I will shout out in its solution.
+
+00:03:18.000 --> 00:03:20.000
+Now you can solve it.
+
+00:03:20.000 --> 00:03:22.000
+And if you want
+
+00:03:22.000 --> 00:03:24.000
+then you can print out a screenshot.
+
+00:03:24.000 --> 00:03:26.000
+You can also write your notes.
+
+00:03:26.000 --> 00:03:28.000
+I want to design this curriculum
+
+00:03:28.000 --> 00:03:30.000
+so that you can become a hero from zero.
+
+00:03:30.000 --> 00:03:32.000
+So keep following it.
+
+00:03:32.000 --> 00:03:34.000
+If you like the problem then please
+
+00:03:34.000 --> 00:03:36.000
+give a thumbs up.
+
+00:03:36.000 --> 00:03:38.000
+And I will meet you in its solution.
+
+00:03:38.000 --> 00:03:40.000
+Thank you so much for watching this video.
+
+00:03:40.000 --> 00:03:42.000
+And I will see you next time.

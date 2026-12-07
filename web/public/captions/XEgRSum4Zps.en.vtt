@@ -1,0 +1,367 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.120
+So guys, it's time for an exercise and
+this exercise is going to be a little
+
+00:00:05.120 --> 00:00:07.360
+difficult but it's going to be fun.
+
+00:00:07.360 --> 00:00:12.120
+So keep watching this video and we are
+going to move on to the next exercise.
+
+00:00:17.120 --> 00:00:20.720
+So guys, without wasting the time, I'm
+going to make a python pile here.
+
+00:00:20.720 --> 00:00:28.331
+I'm going to name it EX10.py and I'm going
+to give you the exercise number 10 here on
+
+00:00:28.331 --> 00:00:29.600
+the pickle model.
+
+00:00:29.600 --> 00:00:33.999
+So guys, what you have to do is you have
+to go to UCI machine learning repository
+
+00:00:33.999 --> 00:00:37.880
+and some of you will say, what is this,
+what is this, I'll tell you.
+
+00:00:37.880 --> 00:00:42.360
+You have to search UCI ML repository and
+after searching, you have to open it and
+
+00:00:42.360 --> 00:00:44.600
+you have to go to the data sets.
+
+00:00:44.600 --> 00:00:50.000
+After going to the data sets, you have to
+open the most popular data set Iris here.
+
+00:00:50.000 --> 00:00:52.720
+I'll tell you what is in Iris data set.
+
+00:00:52.720 --> 00:00:57.320
+There is sepal length, sepal width, petal
+length, petal width and there is a class.
+
+00:00:57.400 --> 00:00:59.800
+What are these four things, I'll tell you.
+
+00:00:59.800 --> 00:01:02.800
+These are the things that our leaves use
+to learn machine learning.
+
+00:01:02.800 --> 00:01:06.320
+You don't have to worry much about what ML
+is, how do you learn machine learning,
+
+00:01:06.320 --> 00:01:07.200
+what do you do.
+
+00:01:07.200 --> 00:01:11.200
+You just have to take this file, iris.data
+and iris.names.
+
+00:01:11.200 --> 00:01:14.400
+So you just have to take iris.data, not
+iris.name.
+
+00:01:14.400 --> 00:01:17.480
+Here, there is a description about it that
+you can read it.
+
+00:01:17.480 --> 00:01:21.000
+But you have to go to this file, this file
+called iris.data.
+
+00:01:21.000 --> 00:01:25.023
+What you have to do first, I'm telling you
+and if you haven't done the exact
+
+00:01:25.023 --> 00:01:26.280
+procedure, you will be disqualified.
+
+00:01:26.280 --> 00:01:28.280
+So what you have to do is exactly what you
+have to do.
+
+00:01:28.280 --> 00:01:30.280
+First of all, you have to take this link.
+
+00:01:30.280 --> 00:01:35.280
+With this link, you have to download it
+and save it in a text file.
+
+00:01:35.280 --> 00:01:39.060
+After that, what you have to do is after
+saving it in a text file, you have to
+
+00:01:39.060 --> 00:01:39.480
+parsing it.
+
+00:01:39.480 --> 00:01:43.480
+How you will split it, how you will divide
+it into new lines, we will use read lines.
+
+00:01:43.480 --> 00:01:45.480
+You can do whatever you want to do.
+
+00:01:45.480 --> 00:01:48.000
+I want a list of lists.
+
+00:01:48.000 --> 00:01:51.000
+For example, you made a list.
+
+00:01:51.000 --> 00:01:53.000
+One element of that list will be this.
+
+00:01:53.000 --> 00:01:55.000
+The next element will be this.
+
+00:01:55.000 --> 00:01:56.000
+The next element will be this.
+
+00:01:56.000 --> 00:01:57.000
+The next element will be this.
+
+00:01:57.000 --> 00:01:59.000
+And you have to pickle it.
+
+00:01:59.000 --> 00:02:04.000
+And you have to write the code to read the
+pickle.
+
+00:02:04.000 --> 00:02:06.000
+So you can make two different files here.
+
+00:02:06.000 --> 00:02:08.000
+In one file, you can make it in the
+comment section.
+
+00:02:08.000 --> 00:02:11.000
+Like I told you in my pickle video, I
+wrote two different things.
+
+00:02:11.000 --> 00:02:13.000
+One, I wrote the pickle.
+
+00:02:13.000 --> 00:02:15.000
+One, I read it.
+
+00:02:15.000 --> 00:02:16.000
+You can do that.
+
+00:02:16.000 --> 00:02:18.000
+Or you can make two different files.
+
+00:02:18.000 --> 00:02:19.000
+I don't have any problem.
+
+00:02:19.000 --> 00:02:20.000
+So you have to do it.
+
+00:02:20.000 --> 00:02:22.000
+I have already told you.
+
+00:02:22.000 --> 00:02:24.000
+You have to make a list of lists.
+
+00:02:24.000 --> 00:02:26.000
+And you have to read the pickle.
+
+00:02:26.000 --> 00:02:28.000
+And this is a very simple task.
+
+00:02:28.000 --> 00:02:30.000
+You have to download it from the request
+module.
+
+00:02:30.000 --> 00:02:32.000
+And I have told that in my video.
+
+00:02:32.000 --> 00:02:34.000
+So this will be a good exercise.
+
+00:02:34.000 --> 00:02:37.000
+By mixing the request module and the
+pickle module.
+
+00:02:37.000 --> 00:02:39.000
+So I will do it today.
+
+00:02:39.000 --> 00:02:40.000
+I understood the questions.
+
+00:02:40.000 --> 00:02:42.000
+I am not writing much here.
+
+00:02:42.000 --> 00:02:44.000
+You have to write a pickle.
+
+00:02:44.000 --> 00:02:46.000
+I will write it now.
+
+00:02:46.000 --> 00:02:47.000
+Choose the request.
+
+00:02:47.000 --> 00:02:49.000
+And I am not going to give this link.
+
+00:02:49.000 --> 00:02:50.000
+Why I am not going to give it?
+
+00:02:50.000 --> 00:02:52.000
+Because I want you to search Google and
+go.
+
+00:02:52.000 --> 00:02:53.000
+You can reach there.
+
+00:02:53.000 --> 00:02:55.000
+I had gone to Google.
+
+00:02:55.000 --> 00:02:59.000
+And after that you have to download the
+request module.
+
+00:02:59.000 --> 00:03:02.000
+IRIS data set.
+
+00:03:02.000 --> 00:03:05.000
+Now you have to use the request module.
+
+00:03:05.000 --> 00:03:07.000
+Download the IRIS data set.
+
+00:03:07.000 --> 00:03:08.000
+So the question is completely clear.
+
+00:03:08.000 --> 00:03:11.000
+I want how many people accept this
+channel.
+
+00:03:11.000 --> 00:03:13.000
+That's what I know in the comment section.
+
+00:03:13.000 --> 00:03:16.000
+After that you can post the code and give
+it to me
+
+00:03:16.000 --> 00:03:19.000
+But now at least tell me how many people
+are going to give the code
+
+00:03:19.000 --> 00:03:22.000
+Because when I made a healthy programmer
+exercise
+
+00:03:22.000 --> 00:03:24.000
+There was very little solution to that
+
+00:03:24.000 --> 00:03:27.000
+And now when there are about 80-80 videos
+
+00:03:27.000 --> 00:03:30.000
+People are doing back off exercises
+
+00:03:30.000 --> 00:03:31.000
+That won't work
+
+00:03:31.000 --> 00:03:34.000
+If I am making questions for you guys
+
+00:03:34.000 --> 00:03:36.000
+I am making videos and codes for you guys
+
+00:03:36.000 --> 00:03:38.000
+I want you guys to have input
+
+00:03:38.000 --> 00:03:40.000
+I am directly interacting with you
+
+00:03:40.000 --> 00:03:42.000
+I am giving you a shout out
+
+00:03:42.000 --> 00:03:44.000
+So at least let me know by commenting
+
+00:03:44.000 --> 00:03:46.000
+Or you guys accept that challenge
+
+00:03:46.000 --> 00:03:48.000
+You accept that challenge and after that
+
+00:03:48.000 --> 00:03:50.000
+You work hard and take as much time as you
+can
+
+00:03:50.000 --> 00:03:52.000
+Post your comment
+
+00:03:52.000 --> 00:03:54.000
+And tell me your solution
+
+00:03:54.000 --> 00:03:56.000
+And what is your approach
+
+00:03:56.000 --> 00:03:59.000
+And I will always give my heart to all the
+people who will comment
+
+00:03:59.000 --> 00:04:01.000
+Just write to them that give me your heart
+
+00:04:01.000 --> 00:04:03.000
+Give me your heart and remind me
+
+00:04:03.000 --> 00:04:05.000
+If you don't remember I will give you my
+heart
+
+00:04:05.000 --> 00:04:07.000
+If you guys post your solution
+
+00:04:07.000 --> 00:04:09.000
+I will be waiting for your comment
+
+00:04:09.000 --> 00:04:11.000
+If you guys like this video
+
+00:04:11.000 --> 00:04:13.000
+If you guys like my strategy
+
+00:04:13.000 --> 00:04:15.000
+The way I am making questions
+
+00:04:15.000 --> 00:04:17.000
+Mix different modules
+
+00:04:17.000 --> 00:04:19.000
+So do like this video
+
+00:04:19.000 --> 00:04:21.000
+And I will check the likes
+
+00:04:21.000 --> 00:04:23.000
+And I will see how many people
+
+00:04:23.000 --> 00:04:25.000
+Are appreciating this
+
+00:04:25.000 --> 00:04:27.000
+So kindly like this video
+
+00:04:27.000 --> 00:04:29.000
+So that's all for now
+
+00:04:29.000 --> 00:04:31.000
+Thank you so much for watching this video
+
+00:04:31.000 --> 00:04:33.000
+And I will see you next time

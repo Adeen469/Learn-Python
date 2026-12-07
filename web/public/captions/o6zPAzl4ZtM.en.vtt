@@ -1,0 +1,1009 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.579
+In my previous videos, I have learned a
+lot of things and we have seen a lot of
+
+00:00:04.579 --> 00:00:06.360
+things from the beginning to the end.
+
+00:00:06.360 --> 00:00:10.200
+Now here I am going to tell you one thing,
+but we are starting object oriented
+
+00:00:10.200 --> 00:00:10.600
+programming.
+
+00:00:10.610 --> 00:00:14.184
+And the concept of object oriented
+programming is very important, whether it
+
+00:00:14.184 --> 00:00:15.120
+is any language.
+
+00:00:15.120 --> 00:00:19.183
+If you want to master Python, then you
+should definitely learn object oriented
+
+00:00:19.183 --> 00:00:20.120
+programming in Python.
+
+00:00:20.120 --> 00:00:25.609
+Now what happens is that Python is a
+multi-paradigm language, that is, it
+
+00:00:25.609 --> 00:00:27.720
+supports different types of techniques,
+
+00:00:27.720 --> 00:00:32.140
+different types of approaches. Now there
+is an approach like this, object oriented
+
+00:00:32.140 --> 00:00:32.540
+programming.
+
+00:00:32.550 --> 00:00:35.905
+Now what is object oriented programming?
+First of all, I would like to share with
+
+00:00:35.905 --> 00:00:37.960
+you that object oriented programming is
+not a magic.
+
+00:00:37.960 --> 00:00:40.882
+Object oriented programming is nothing
+like that. If you do not have object
+
+00:00:40.882 --> 00:00:42.680
+oriented programming, then you can do one
+thing.
+
+00:00:42.680 --> 00:00:47.142
+And if object oriented programming exists,
+then you cannot do that. This is just a
+
+00:00:47.142 --> 00:00:47.542
+way.
+
+00:00:47.552 --> 00:00:51.861
+Like we behave with respect somewhere. If
+we do not behave with respect, then the
+
+00:00:51.861 --> 00:00:53.040
+work will go on.
+
+00:00:53.040 --> 00:00:55.720
+But we say that we should behave with
+respect somewhere.
+
+00:00:55.720 --> 00:00:59.920
+We should not behave with respect, and we
+should not behave with respect. This is
+
+00:00:59.920 --> 00:01:00.480
+very important.
+
+00:01:00.480 --> 00:01:04.120
+Similarly, object oriented programming is
+also a way to organize things.
+
+00:01:04.120 --> 00:01:07.720
+Now what happens is that I will not tell
+you this until you understand it.
+
+00:01:07.720 --> 00:01:12.520
+So here I will open my Python, and along
+with that, I will tell you what happens.
+
+00:01:12.520 --> 00:01:15.491
+Now see, if you are listening for the
+first time about object oriented
+
+00:01:15.491 --> 00:01:15.891
+programming,
+
+00:01:15.901 --> 00:01:18.600
+and it is possible that you have already
+heard it and have never understood it,
+
+00:01:18.600 --> 00:01:19.560
+then also it is okay.
+
+00:01:19.560 --> 00:01:20.640
+Now listen to me.
+
+00:01:20.640 --> 00:01:23.320
+What is the way to do object oriented
+programming?
+
+00:01:24.320 --> 00:01:26.320
+Now what does this mean?
+
+00:01:26.320 --> 00:01:30.320
+This means that programming like this is
+where objects are made.
+
+00:01:30.320 --> 00:01:31.320
+Now what are objects?
+
+00:01:31.320 --> 00:01:34.320
+Objects are derived from a template called
+class.
+
+00:01:34.320 --> 00:01:38.320
+Suppose I am a YouTuber and I make videos
+on YouTube.
+
+00:01:38.320 --> 00:01:41.320
+Shahrukh Khan makes movies.
+
+00:01:41.320 --> 00:01:44.320
+He makes his films. He is very rich.
+
+00:01:44.320 --> 00:01:47.320
+And Tom Cruise makes movies in Hollywood.
+
+00:01:48.320 --> 00:01:50.320
+He sings songs in English.
+
+00:01:50.320 --> 00:01:55.320
+And Shreya Ghoshal sings songs in Hindi.
+
+00:01:55.320 --> 00:01:57.320
+So different types of people have
+different roles.
+
+00:01:57.320 --> 00:01:59.320
+Now how many songs Shreya Ghoshal has
+sung.
+
+00:01:59.320 --> 00:02:02.320
+We should make a function that returns
+this.
+
+00:02:02.320 --> 00:02:04.320
+How many songs Shreya Ghoshal has sung.
+
+00:02:04.320 --> 00:02:06.320
+I want that function to run only on Shreya
+Ghoshal.
+
+00:02:06.320 --> 00:02:10.320
+So I will make Shreya Ghoshal a template
+called an Indian singer.
+
+00:02:10.320 --> 00:02:13.320
+Whatever things are in it, age, where does
+it stay in India.
+
+00:02:13.320 --> 00:02:16.320
+And then there are some things that are in
+India.
+
+00:02:16.320 --> 00:02:17.320
+Those things.
+
+00:02:17.320 --> 00:02:20.320
+And that thing may not be relevant for
+Katy Perry.
+
+00:02:20.320 --> 00:02:22.320
+Now you will feel that what am I saying.
+
+00:02:22.320 --> 00:02:24.320
+So I will make a file here.
+
+00:02:24.320 --> 00:02:25.320
+A new Python file.
+
+00:02:25.320 --> 00:02:27.320
+I will keep the name here Ups1.
+
+00:02:27.320 --> 00:02:31.320
+Ups means object oriented programming.
+
+00:02:31.320 --> 00:02:34.320
+And after that I will make it Ups1.
+
+00:02:34.320 --> 00:02:35.320
+It will work.
+
+00:02:35.320 --> 00:02:36.320
+I have made it Ups1.
+
+00:02:36.320 --> 00:02:38.320
+It is the introduction of Ups.
+
+00:02:38.320 --> 00:02:41.320
+What happens in Ups is that we make
+classes.
+
+00:02:41.320 --> 00:02:43.320
+Which is a template.
+
+00:02:43.320 --> 00:02:45.320
+Now I will explain this correctly.
+
+00:02:45.320 --> 00:02:47.320
+Template means that we already have
+something written.
+
+00:02:47.320 --> 00:02:50.320
+Now assume that you work in a bank.
+
+00:02:50.320 --> 00:02:53.320
+There you have to tell people how much
+their money is spent.
+
+00:02:53.320 --> 00:02:55.320
+What is their name, what is their account
+number.
+
+00:02:55.320 --> 00:02:57.320
+Will you make a whole document from the
+beginning.
+
+00:02:57.320 --> 00:02:59.320
+Will you write a letter from the
+beginning.
+
+00:02:59.320 --> 00:03:00.320
+No. You will have a template.
+
+00:03:00.320 --> 00:03:02.320
+You will put their name, their amount.
+
+00:03:02.320 --> 00:03:03.320
+You will put other things.
+
+00:03:03.320 --> 00:03:05.320
+You will print it and hold it.
+
+00:03:05.320 --> 00:03:07.320
+Similarly, the next customer will come
+along with it.
+
+00:03:07.320 --> 00:03:08.320
+So what did you do.
+
+00:03:08.320 --> 00:03:11.320
+You did not prepare anything.
+
+00:03:11.320 --> 00:03:13.320
+You added things in it.
+
+00:03:13.320 --> 00:03:14.320
+And what do you have to add.
+
+00:03:14.320 --> 00:03:15.320
+You also knew this.
+
+00:03:15.320 --> 00:03:18.320
+Like I will write in the letter that I am
+Shreemati.
+
+00:03:18.320 --> 00:03:21.320
+I promise to take this amount.
+
+00:03:21.320 --> 00:03:23.320
+I am saying weird things.
+
+00:03:23.320 --> 00:03:25.320
+But assume that it is written in a letter.
+
+00:03:25.320 --> 00:03:27.320
+I am writing a letter of a holiday.
+
+00:03:27.320 --> 00:03:29.320
+That I want a holiday from this day.
+
+00:03:29.320 --> 00:03:30.320
+This is the reason.
+
+00:03:30.320 --> 00:03:32.320
+I am leaving the reason in it.
+
+00:03:32.320 --> 00:03:34.320
+It is a template.
+
+00:03:34.320 --> 00:03:35.320
+What can I do with it.
+
+00:03:35.320 --> 00:03:36.320
+Anyone can make a new letter.
+
+00:03:36.320 --> 00:03:39.320
+I will put names, dates, names, names,
+everything.
+
+00:03:39.320 --> 00:03:41.320
+I will print out everything.
+
+00:03:41.320 --> 00:03:43.320
+I will not have to write this again and
+again.
+
+00:03:43.320 --> 00:03:45.320
+Dinaank, Savinanyveda.
+
+00:03:45.320 --> 00:03:46.320
+I will not have to write all this.
+
+00:03:46.320 --> 00:03:48.320
+I am writing in Hindi.
+
+00:03:48.320 --> 00:03:49.320
+If I am writing a letter in English.
+
+00:03:49.320 --> 00:03:51.320
+Then thanks and regards are written in the
+end.
+
+00:03:51.320 --> 00:03:53.320
+Or I will be highly obliged to write in
+the end.
+
+00:03:53.320 --> 00:03:55.320
+All those things I already have.
+
+00:03:55.320 --> 00:03:56.320
+So it is a template.
+
+00:03:56.320 --> 00:03:58.320
+Now what is the object.
+
+00:03:58.320 --> 00:04:00.320
+The object is the letter that I wrote.
+
+00:04:00.320 --> 00:04:01.320
+That particular letter.
+
+00:04:01.320 --> 00:04:03.320
+Suppose I want to write a letter.
+
+00:04:03.320 --> 00:04:05.320
+Suppose I want to go somewhere for
+marriage.
+
+00:04:05.320 --> 00:04:07.320
+And I want a holiday in school.
+
+00:04:07.320 --> 00:04:08.320
+So what will I do?
+
+00:04:08.320 --> 00:04:09.320
+I will take the template of the letter.
+
+00:04:09.320 --> 00:04:10.320
+I will fill it in the letter.
+
+00:04:10.320 --> 00:04:12.320
+I have to go for marriage.
+
+00:04:12.320 --> 00:04:13.320
+Not for my marriage.
+
+00:04:13.320 --> 00:04:14.320
+For someone else's marriage.
+
+00:04:14.320 --> 00:04:15.320
+No one gets married in school.
+
+00:04:15.320 --> 00:04:18.320
+After that you have to write in it.
+
+00:04:18.320 --> 00:04:20.320
+That you have to go to this date.
+
+00:04:20.320 --> 00:04:22.320
+And after that you have to write in it.
+
+00:04:22.320 --> 00:04:23.320
+From date to date.
+
+00:04:23.320 --> 00:04:24.320
+You want a holiday.
+
+00:04:24.320 --> 00:04:25.320
+And all that is written.
+
+00:04:25.320 --> 00:04:27.320
+The letter that you have prepared.
+
+00:04:27.320 --> 00:04:29.320
+That is your object.
+
+00:04:29.320 --> 00:04:32.320
+We call it an instance of the class.
+
+00:04:32.320 --> 00:04:36.320
+That is an instance of the class.
+
+00:04:36.320 --> 00:04:39.320
+That letter that I got from the class.
+
+00:04:39.320 --> 00:04:41.320
+I hope you have understood.
+
+00:04:41.320 --> 00:04:42.320
+Why do we make the class?
+
+00:04:42.320 --> 00:04:44.320
+What are the objects?
+
+00:04:44.320 --> 00:04:45.320
+Now why do we make the class?
+
+00:04:45.320 --> 00:04:46.320
+I did not tell you correctly.
+
+00:04:46.320 --> 00:04:48.320
+The object oriented programming.
+
+00:04:48.320 --> 00:04:49.320
+We use the concept of dry.
+
+00:04:49.320 --> 00:04:53.320
+And dry means do not repeat yourself.
+
+00:04:53.320 --> 00:04:54.320
+Now what does this mean?
+
+00:04:54.320 --> 00:04:56.320
+Look, until you do this.
+
+00:04:56.320 --> 00:04:57.320
+You will not understand.
+
+00:04:57.320 --> 00:04:59.320
+But still I will tell you what happens.
+
+00:04:59.320 --> 00:05:01.320
+Suppose there is a function written.
+
+00:05:01.320 --> 00:05:04.320
+Suppose there is one thing in every
+letter.
+
+00:05:04.320 --> 00:05:07.320
+That how many pages can be of maximum.
+
+00:05:07.320 --> 00:05:09.320
+Now you have to write this thing again and
+again.
+
+00:05:09.320 --> 00:05:10.320
+If you have not made a template.
+
+00:05:10.320 --> 00:05:12.320
+But if you have made a template.
+
+00:05:12.320 --> 00:05:14.320
+Then you have to pick up the template.
+
+00:05:14.320 --> 00:05:15.320
+And fill it.
+
+00:05:15.320 --> 00:05:16.320
+So what do we do by making an object?
+
+00:05:16.320 --> 00:05:17.320
+We fill the template.
+
+00:05:17.320 --> 00:05:20.320
+So what happens is that we do not repeat
+ourselves.
+
+00:05:20.320 --> 00:05:21.320
+And save time.
+
+00:05:21.320 --> 00:05:23.320
+So time, money and effort.
+
+00:05:23.320 --> 00:05:24.320
+These three things are saved.
+
+00:05:24.320 --> 00:05:25.320
+If we do object oriented programming.
+
+00:05:25.320 --> 00:05:26.320
+Why does money save?
+
+00:05:26.320 --> 00:05:28.320
+Look, time is money.
+
+00:05:28.320 --> 00:05:29.320
+So it saves like this.
+
+00:05:29.320 --> 00:05:30.320
+There are many other ways.
+
+00:05:30.320 --> 00:05:32.320
+In which you can argue.
+
+00:05:32.320 --> 00:05:33.320
+Why money saves?
+
+00:05:33.320 --> 00:05:34.320
+Why time saves?
+
+00:05:34.320 --> 00:05:35.320
+Effort saves?
+
+00:05:35.320 --> 00:05:37.320
+You are going to see in the coming videos.
+
+00:05:37.320 --> 00:05:38.320
+So this is our class.
+
+00:05:38.320 --> 00:05:40.320
+Why do we make an answer?
+
+00:05:40.320 --> 00:05:42.320
+Now there is one more reason.
+
+00:05:42.320 --> 00:05:43.320
+That we make a class.
+
+00:05:43.320 --> 00:05:47.320
+That is that we want to restrict the
+functions.
+
+00:05:47.320 --> 00:05:50.320
+Suppose I want to make a function here.
+
+00:05:50.320 --> 00:05:53.320
+Which is only for film stars class.
+
+00:05:53.320 --> 00:05:56.320
+I will write get number of films.
+
+00:05:56.320 --> 00:05:59.320
+That how many films he has made in his
+history.
+
+00:05:59.320 --> 00:06:02.320
+Now suppose I am running this function for
+SRK.
+
+00:06:02.320 --> 00:06:04.320
+So what will happen for SRK?
+
+00:06:04.320 --> 00:06:05.320
+This function will run.
+
+00:06:05.320 --> 00:06:06.320
+He will tell you how many films he has
+made.
+
+00:06:06.320 --> 00:06:07.320
+Ritik has done so many films.
+
+00:06:07.320 --> 00:06:08.320
+Salman has done so many films.
+
+00:06:08.320 --> 00:06:10.320
+Dilip Kumar has done so many films.
+
+00:06:10.320 --> 00:06:11.320
+Kader Khan has done so many films.
+
+00:06:11.320 --> 00:06:12.320
+Govinda has done so many films.
+
+00:06:12.320 --> 00:06:13.320
+Everything will come here.
+
+00:06:13.320 --> 00:06:15.320
+But if I put Mr. Harry here.
+
+00:06:15.320 --> 00:06:16.320
+Then what will happen here?
+
+00:06:16.320 --> 00:06:18.320
+Either zero will come here.
+
+00:06:18.320 --> 00:06:20.320
+Or suppose I put someone else.
+
+00:06:20.320 --> 00:06:21.320
+Suppose I put table here.
+
+00:06:21.320 --> 00:06:23.320
+Table has done so many films.
+
+00:06:23.320 --> 00:06:24.320
+This will become very strange.
+
+00:06:24.320 --> 00:06:26.320
+How can a table film be done?
+
+00:06:26.320 --> 00:06:29.320
+So we have given invalid input here.
+
+00:06:29.320 --> 00:06:33.320
+I want this function to run only for my
+Shah Rukh Khan.
+
+00:06:33.320 --> 00:06:36.320
+Or for that person who is a film star.
+
+00:06:36.320 --> 00:06:37.320
+Not even for YouTubers.
+
+00:06:37.320 --> 00:06:39.320
+Because even YouTubers don't make films.
+
+00:06:39.320 --> 00:06:40.320
+They don't make movies.
+
+00:06:40.320 --> 00:06:41.320
+They also put videos.
+
+00:06:41.320 --> 00:06:44.320
+So I want this function to restrict its
+access.
+
+00:06:44.320 --> 00:06:45.320
+So what will I do?
+
+00:06:45.320 --> 00:06:46.320
+I will make a class.
+
+00:06:46.320 --> 00:06:48.320
+I will put a function in the class.
+
+00:06:48.320 --> 00:06:49.320
+Get number of films.
+
+00:06:49.320 --> 00:06:52.320
+And I will put the class in which the
+class needs it.
+
+00:06:52.320 --> 00:06:55.320
+So you have come to know why we do object
+oriented programming.
+
+00:06:55.320 --> 00:06:58.320
+And why we use classes object.
+
+00:06:58.320 --> 00:07:00.320
+What I have told you here are just things.
+
+00:07:00.320 --> 00:07:01.320
+Just tell me.
+
+00:07:01.320 --> 00:07:03.320
+I have not shown you the code yet.
+
+00:07:03.320 --> 00:07:05.320
+So in the coming videos we will write
+code.
+
+00:07:05.320 --> 00:07:06.320
+And we will explore the whole.
+
+00:07:06.320 --> 00:07:09.320
+But I am repeating it again and again.
+
+00:07:09.320 --> 00:07:11.320
+Do not repeat the principle of yourself.
+
+00:07:11.320 --> 00:07:12.320
+I am violating it.
+
+00:07:12.320 --> 00:07:15.320
+But I will violate this principle here.
+
+00:07:15.320 --> 00:07:17.320
+I will tell you again that this is very
+important.
+
+00:07:17.320 --> 00:07:19.320
+I told you in the beginning of the video.
+
+00:07:19.320 --> 00:07:20.320
+This is very important.
+
+00:07:20.320 --> 00:07:21.320
+I will say it again.
+
+00:07:21.320 --> 00:07:22.320
+And I will keep saying it.
+
+00:07:22.320 --> 00:07:23.320
+Because what we have to do?
+
+00:07:23.320 --> 00:07:25.320
+Sometimes we have to repeat things.
+
+00:07:25.320 --> 00:07:26.320
+We are not a machine.
+
+00:07:26.320 --> 00:07:28.320
+For a machine, do not repeat yourself.
+
+00:07:28.320 --> 00:07:31.320
+If you repeat things as much as you see in
+the videos.
+
+00:07:31.320 --> 00:07:33.320
+Then you will get to learn new things.
+
+00:07:33.320 --> 00:07:35.320
+That is why I say that you do access to my
+playlist.
+
+00:07:35.320 --> 00:07:37.320
+Many people have taken advantage of it.
+
+00:07:37.320 --> 00:07:38.320
+In very short time.
+
+00:07:38.320 --> 00:07:40.320
+I did not have much time.
+
+00:07:40.320 --> 00:07:41.320
+Maybe not even a month.
+
+00:07:41.320 --> 00:07:42.320
+I have started the series.
+
+00:07:42.320 --> 00:07:45.320
+And if people have taken advantage of it.
+
+00:07:45.320 --> 00:07:46.320
+You also take advantage of it.
+
+00:07:46.320 --> 00:07:47.320
+See.
+
+00:07:47.320 --> 00:07:48.320
+Submit the exercise.
+
+00:07:48.320 --> 00:07:49.320
+And it is free.
+
+00:07:49.320 --> 00:07:50.320
+So there is no tension.
+
+00:07:50.320 --> 00:07:51.320
+There is no tension.
+
+00:07:51.320 --> 00:07:52.320
+And it will always be with you.
+
+00:07:52.320 --> 00:07:53.320
+It is not like a year's validity.
+
+00:07:53.320 --> 00:07:54.320
+A year's validity.
+
+00:07:54.320 --> 00:07:55.320
+A year's validity.
+
+00:07:55.320 --> 00:07:56.320
+A month's validity.
+
+00:07:56.320 --> 00:07:57.320
+There is no validity.
+
+00:07:57.320 --> 00:07:58.320
+Your videos.
+
+00:07:58.320 --> 00:07:59.320
+Your own videos.
+
+00:07:59.320 --> 00:08:00.320
+Your own channel.
+
+00:08:00.320 --> 00:08:01.320
+You see.
+
+00:08:01.320 --> 00:08:02.320
+In the coming videos.
+
+00:08:02.320 --> 00:08:03.320
+As I told you.
+
+00:08:03.320 --> 00:08:04.320
+There is a class here.
+
+00:08:04.320 --> 00:08:06.320
+If I talk about this movie.
+
+00:08:06.320 --> 00:08:07.320
+Let me give you an example.
+
+00:08:07.320 --> 00:08:08.320
+It is related to the class.
+
+00:08:08.320 --> 00:08:10.320
+It is a movie.
+
+00:08:10.320 --> 00:08:11.320
+If it is a movie script.
+
+00:08:11.320 --> 00:08:13.320
+That is the template of the class.
+
+00:08:13.320 --> 00:08:15.320
+So what will be our object?
+
+00:08:15.320 --> 00:08:16.320
+The shooting of the movie.
+
+00:08:16.320 --> 00:08:17.320
+That is the video.
+
+00:08:17.320 --> 00:08:18.320
+For example, I have written here.
+
+00:08:18.320 --> 00:08:19.320
+There is a movie.
+
+00:08:19.320 --> 00:08:20.320
+There is a movie.
+
+00:08:20.320 --> 00:08:21.320
+Shah Rukh Khan.
+
+00:08:21.320 --> 00:08:22.320
+That is Bona.
+
+00:08:22.320 --> 00:08:23.320
+And after that.
+
+00:08:23.320 --> 00:08:24.320
+His name is Bahuha Singh.
+
+00:08:24.320 --> 00:08:25.320
+I have written the story.
+
+00:08:25.320 --> 00:08:27.320
+But now Shah Rukh Khan is not acting.
+
+00:08:27.320 --> 00:08:29.320
+So I have just written the template.
+
+00:08:29.320 --> 00:08:31.320
+Now as soon as I make the movie.
+
+00:08:31.320 --> 00:08:33.320
+When the video is ready.
+
+00:08:33.320 --> 00:08:34.320
+What will happen?
+
+00:08:34.320 --> 00:08:35.320
+It will be an object.
+
+00:08:35.320 --> 00:08:36.320
+It will be an instance.
+
+00:08:36.320 --> 00:08:38.320
+And if I make it with Ritik.
+
+00:08:38.320 --> 00:08:39.320
+You do the acting of Bahuha Singh.
+
+00:08:39.320 --> 00:08:40.320
+Then what will happen?
+
+00:08:40.320 --> 00:08:41.320
+Then what will Ritik do?
+
+00:08:41.320 --> 00:08:42.320
+It will be another instance.
+
+00:08:42.320 --> 00:08:43.320
+Of this class.
+
+00:08:43.320 --> 00:08:44.320
+Which class?
+
+00:08:44.320 --> 00:08:45.320
+Zero class.
+
+00:08:45.320 --> 00:08:46.320
+So in the coming time.
+
+00:08:46.320 --> 00:08:48.320
+I will give you good examples.
+
+00:08:48.320 --> 00:08:49.320
+I will explain you.
+
+00:08:49.320 --> 00:08:51.320
+What you have to do till now.
+
+00:08:51.320 --> 00:08:53.320
+That you have to access this playlist.
+
+00:08:53.320 --> 00:08:55.320
+This playlist should be in your hands.
+
+00:08:55.320 --> 00:08:57.320
+You should know that this is the playlist
+video.
+
+00:08:57.320 --> 00:08:58.320
+And what you have to do.
+
+00:08:58.320 --> 00:08:59.320
+All these videos.
+
+00:08:59.320 --> 00:09:01.320
+If you have missed any concept.
+
+00:09:01.320 --> 00:09:02.320
+Then watch it.
+
+00:09:02.320 --> 00:09:03.320
+Revise it once.
+
+00:09:03.320 --> 00:09:04.320
+And I will say.
+
+00:09:04.320 --> 00:09:05.320
+Keep taking notes.
+
+00:09:05.320 --> 00:09:06.320
+If you take notes.
+
+00:09:06.320 --> 00:09:07.320
+It will benefit you.
+
+00:09:07.320 --> 00:09:08.320
+If you like any video.
+
+00:09:08.320 --> 00:09:09.320
+If you want a deep dive.
+
+00:09:09.320 --> 00:09:10.320
+Such good videos.
+
+00:09:10.320 --> 00:09:11.320
+If you want more in another language.
+
+00:09:11.320 --> 00:09:12.320
+Do like this video.
+
+00:09:12.320 --> 00:09:13.320
+The likes will come.
+
+00:09:13.320 --> 00:09:14.320
+As soon as possible.
+
+00:09:14.320 --> 00:09:15.320
+As soon as possible.
+
+00:09:15.320 --> 00:09:17.320
+And I will give you good videos in the
+coming time.
+
+00:09:17.320 --> 00:09:20.320
+And if you have subscribed the channel.
+
+00:09:20.320 --> 00:09:21.320
+If you have subscribed it.
+
+00:09:21.320 --> 00:09:22.320
+Then do click on the bell icon.
+
+00:09:22.320 --> 00:09:24.320
+So that you get the notification.
+
+00:09:24.320 --> 00:09:25.320
+Whenever there are videos.
+
+00:09:25.320 --> 00:09:27.320
+So thank you so much guys.
+
+00:09:27.320 --> 00:09:28.320
+For watching this video.
+
+00:09:28.320 --> 00:09:29.320
+And I will see you next time.

@@ -1,0 +1,884 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.280
+In my last video, I told you how we can
+make class methods
+
+00:00:04.280 --> 00:00:09.682
+In today's video, I will tell you how you
+can use the class method as an alternative
+
+00:00:09.682 --> 00:00:10.082
+constructor
+
+00:00:10.092 --> 00:00:13.160
+How you can make an instance using the
+class method
+
+00:00:13.160 --> 00:00:16.320
+So what I will do here is, I will make a
+new file of the waste of time
+
+00:00:16.320 --> 00:00:18.000
+And I will keep its name here
+
+00:00:18.000 --> 00:00:22.720
+Oops, what I will do in Ops 5, I will copy
+and paste the Ops 4
+
+00:00:22.720 --> 00:00:26.600
+Now, what I am going to do here is, I have
+made a function of changeleaves here
+
+00:00:26.600 --> 00:00:28.080
+Which changes leaves
+
+00:00:28.080 --> 00:00:32.480
+Now, if I do Rohan.changeleaves, 34, then
+the leaves of Harry are also changed
+
+00:00:32.480 --> 00:00:36.880
+This is what we saw, because this class
+attribute is changing
+
+00:00:36.880 --> 00:00:40.240
+This is not changing the attribute of
+instance, guys
+
+00:00:40.240 --> 00:00:41.920
+This is changing the class variables
+
+00:00:41.920 --> 00:00:45.840
+So I told you in the playlist of instance
+and class variables
+
+00:00:45.840 --> 00:00:48.920
+If you have not done the playlist, then
+kindly go and access it
+
+00:00:48.920 --> 00:00:50.000
+The link is in the description
+
+00:00:50.000 --> 00:00:54.162
+Now, I will tell you why you can use the
+class methods as an alternative
+
+00:00:54.162 --> 00:00:54.562
+constructor
+
+00:00:54.572 --> 00:00:55.760
+And what does this mean?
+
+00:00:55.760 --> 00:00:59.520
+This is such a dangerous and unethical
+class method as an alternative constructor
+
+00:00:59.520 --> 00:01:00.520
+People will be scared
+
+00:01:00.520 --> 00:01:02.760
+Because I am not making videos to scare
+you
+
+00:01:02.760 --> 00:01:04.240
+I am making videos to make you understand
+
+00:01:04.240 --> 00:01:06.640
+So what I will do here is, first of all,
+you have to make a class method
+
+00:01:06.640 --> 00:01:08.560
+Like you must have guessed
+
+00:01:08.560 --> 00:01:10.720
+So I will write a class method here first
+
+00:01:10.720 --> 00:01:12.120
+Now I will write here
+
+00:01:12.120 --> 00:01:13.840
+Look, if I ask you a question
+
+00:01:13.840 --> 00:01:15.880
+How good it is
+
+00:01:15.880 --> 00:01:19.360
+If I write here, there is a method called
+fromSTR
+
+00:01:19.360 --> 00:01:21.600
+Which is if you take a class as an input
+
+00:01:21.600 --> 00:01:23.560
+And take a string as an input
+
+00:01:23.600 --> 00:01:25.920
+And make a whole object from that string
+
+00:01:25.920 --> 00:01:27.920
+How did you understand this, Hari?
+
+00:01:27.920 --> 00:01:29.840
+I will write a class here
+
+00:01:29.840 --> 00:01:32.040
+I will explain to you what I mean
+
+00:01:32.040 --> 00:01:35.000
+When I have to make this, employee
+
+00:01:35.000 --> 00:01:37.800
+Hari, 255 instructor, I have to write like
+this
+
+00:01:37.800 --> 00:01:40.680
+So what I have to do is, I have to give
+three parameters separately
+
+00:01:40.680 --> 00:01:42.560
+And this is a little pain
+
+00:01:42.560 --> 00:01:45.200
+If I want to make an object
+
+00:01:45.200 --> 00:01:47.120
+I want to make it
+
+00:01:47.120 --> 00:01:50.280
+I don't even know the name
+
+00:01:50.280 --> 00:01:51.640
+I will do one
+
+00:01:51.680 --> 00:01:53.880
+I will make the variable called Karan
+
+00:01:53.880 --> 00:01:55.520
+If I write here
+
+00:01:55.520 --> 00:01:57.120
+Karan is equal to employee
+
+00:01:57.120 --> 00:01:59.480
+So I will have to give Karan, 200 rupees
+
+00:01:59.480 --> 00:02:02.480
+And consider it as an instructor
+
+00:02:02.480 --> 00:02:04.440
+If I want to do something like this
+
+00:02:04.440 --> 00:02:07.840
+That I write Karan, dash, write 480
+
+00:02:07.840 --> 00:02:09.120
+Write 480
+
+00:02:09.120 --> 00:02:10.920
+And write student
+
+00:02:10.920 --> 00:02:13.280
+So this string will pass by itself
+
+00:02:13.280 --> 00:02:13.880
+How good it will be
+
+00:02:13.880 --> 00:02:16.600
+But if I change the code here, the code in
+it
+
+00:02:16.600 --> 00:02:17.160
+Then what will happen?
+
+00:02:17.160 --> 00:02:18.480
+This code will stop working
+
+00:02:18.480 --> 00:02:19.800
+Hari and Rohan will come
+
+00:02:19.840 --> 00:02:21.520
+If I run it now
+
+00:02:21.520 --> 00:02:22.920
+Then it will obviously error
+
+00:02:22.920 --> 00:02:26.520
+It will say how you didn't give this
+argument to the unit
+
+00:02:26.520 --> 00:02:27.440
+So what is here?
+
+00:02:27.440 --> 00:02:28.240
+There is a little mess
+
+00:02:28.240 --> 00:02:29.920
+Now see how I will fix this mess
+
+00:02:29.920 --> 00:02:31.240
+What will I do?
+
+00:02:31.240 --> 00:02:33.760
+I will write this
+
+00:02:33.760 --> 00:02:37.360
+Employee.fromstr
+
+00:02:37.360 --> 00:02:39.560
+And after that what will I do in fromstr
+
+00:02:39.560 --> 00:02:40.960
+I will pass this
+
+00:02:40.960 --> 00:02:42.320
+Now what will you do from str?
+
+00:02:42.320 --> 00:02:43.080
+It will take it
+
+00:02:43.080 --> 00:02:45.480
+Do I need an instance here?
+
+00:02:45.480 --> 00:02:46.360
+Do I need an instance?
+
+00:02:46.360 --> 00:02:49.000
+Obviously, I don't need an instance here
+
+00:02:49.000 --> 00:02:55.560
+I just need to return my class methods
+here
+
+00:02:55.560 --> 00:02:57.840
+Second thing is, I will set the variables
+of the instance
+
+00:02:57.840 --> 00:02:59.200
+So I need a string
+
+00:02:59.200 --> 00:03:00.960
+So I made a class method
+
+00:03:00.960 --> 00:03:02.520
+I made a class method and this string came
+here
+
+00:03:02.520 --> 00:03:03.520
+So what will I do here?
+
+00:03:03.520 --> 00:03:04.320
+I will write here
+
+00:03:04.320 --> 00:03:06.080
+First I will split the string
+
+00:03:06.080 --> 00:03:10.640
+I write params is equal to string.split
+
+00:03:10.640 --> 00:03:12.280
+First I will write more code
+
+00:03:12.280 --> 00:03:13.880
+I will write more code and explain
+
+00:03:13.880 --> 00:03:15.040
+After that what will I do here?
+
+00:03:15.040 --> 00:03:17.720
+I will tell you how
+
+00:03:17.840 --> 00:03:19.360
+This code can be shorted
+
+00:03:19.360 --> 00:03:20.440
+I can write one line as
+
+00:03:20.440 --> 00:03:21.760
+But I will not write one line as
+
+00:03:21.760 --> 00:03:22.920
+I will simplify it
+
+00:03:22.920 --> 00:03:23.760
+What will be params?
+
+00:03:23.760 --> 00:03:24.920
+There will be a list
+
+00:03:24.920 --> 00:03:26.240
+What will be the first item?
+
+00:03:26.240 --> 00:03:27.960
+Second item will be
+
+00:03:27.960 --> 00:03:28.920
+480
+
+00:03:28.920 --> 00:03:29.920
+Third item will be student
+
+00:03:29.920 --> 00:03:32.520
+If you don't know how to split
+
+00:03:32.520 --> 00:03:34.280
+I have told you in my old videos
+
+00:03:34.280 --> 00:03:36.080
+And if you haven't seen the videos
+
+00:03:36.080 --> 00:03:38.160
+I will tell you how to split
+
+00:03:38.160 --> 00:03:38.880
+What does split do?
+
+00:03:38.880 --> 00:03:40.880
+If I gave this string to split
+
+00:03:40.880 --> 00:03:42.880
+If I have made string.split dash
+
+00:03:42.880 --> 00:03:44.240
+It will split from dash
+
+00:03:44.240 --> 00:03:46.800
+And it will return a list
+
+00:03:46.880 --> 00:03:48.240
+The first item will be Karan
+
+00:03:48.240 --> 00:03:49.360
+Second item will be 480
+
+00:03:49.360 --> 00:03:50.080
+Third item will be student
+
+00:03:50.080 --> 00:03:52.280
+If you don't know how to split
+
+00:03:52.280 --> 00:03:54.160
+I will give the link in the description
+
+00:03:54.160 --> 00:03:55.680
+In which I have told you about the split
+
+00:03:55.680 --> 00:03:57.360
+And you will understand
+
+00:03:57.360 --> 00:03:58.640
+But for now you can assume
+
+00:03:58.640 --> 00:03:59.920
+What will split do?
+
+00:03:59.920 --> 00:04:01.160
+Karan will be 480
+
+00:04:01.160 --> 00:04:02.520
+And it will make a list of students
+
+00:04:02.520 --> 00:04:03.560
+The first item will be Karan
+
+00:04:03.560 --> 00:04:04.400
+Second item will be 480
+
+00:04:04.400 --> 00:04:05.400
+Third item will be student
+
+00:04:05.400 --> 00:04:06.520
+Now I got the list
+
+00:04:06.520 --> 00:04:07.200
+Now what will I do?
+
+00:04:07.200 --> 00:04:08.000
+I will write here
+
+00:04:08.000 --> 00:04:09.480
+Return
+
+00:04:09.480 --> 00:04:11.640
+Return is CLS
+
+00:04:11.640 --> 00:04:12.920
+What is the first argument of CLS?
+
+00:04:12.920 --> 00:04:13.960
+What is the meaning of CLS?
+
+00:04:13.960 --> 00:04:14.840
+It is an employee
+
+00:04:14.840 --> 00:04:16.280
+But CLS means employee
+
+00:04:16.280 --> 00:04:17.000
+First I will give this
+
+00:04:17.000 --> 00:04:17.720
+Second I will give this
+
+00:04:17.720 --> 00:04:18.320
+Third I will give this
+
+00:04:18.320 --> 00:04:19.000
+What will I do here?
+
+00:04:19.000 --> 00:04:19.920
+I will write here
+
+00:04:19.920 --> 00:04:21.440
+Params 0
+
+00:04:21.440 --> 00:04:22.360
+Then I will give it
+
+00:04:22.360 --> 00:04:24.040
+Params 1
+
+00:04:24.040 --> 00:04:25.360
+I will give Params 1
+
+00:04:25.360 --> 00:04:27.160
+And after that I will give it here
+
+00:04:27.160 --> 00:04:29.160
+Params 2
+
+00:04:29.160 --> 00:04:30.360
+Now I will run it
+
+00:04:30.360 --> 00:04:33.040
+And here Karan's object will become
+
+00:04:33.040 --> 00:04:35.320
+Now if I print here
+
+00:04:35.320 --> 00:04:37.440
+I will print here Karan.salary
+
+00:04:37.440 --> 00:04:38.800
+And after that I will run it
+
+00:04:38.800 --> 00:04:39.600
+Then you will see here
+
+00:04:39.600 --> 00:04:41.320
+Karan's salary has been printed for 480
+
+00:04:41.320 --> 00:04:42.200
+Let's do this
+
+00:04:42.200 --> 00:04:45.000
+Let's comment on the number of leaves
+
+00:04:45.000 --> 00:04:47.000
+Karan's salary has been printed here
+
+00:04:47.000 --> 00:04:49.000
+So I passed this string
+
+00:04:49.000 --> 00:04:52.040
+I passed it from str
+
+00:04:52.040 --> 00:04:55.480
+And like this I parsed
+
+00:04:55.480 --> 00:04:57.000
+Parse
+
+00:04:57.000 --> 00:04:58.440
+I parsed it like this
+
+00:04:58.440 --> 00:05:00.640
+That I got an object
+
+00:05:00.640 --> 00:05:02.640
+And I made that object equal to Karan
+
+00:05:02.640 --> 00:05:06.200
+So I used it as an alternative constructor
+
+00:05:06.200 --> 00:05:10.400
+A constructor who takes only one string
+instead of taking three arguments
+
+00:05:10.400 --> 00:05:12.080
+And splits it himself
+
+00:05:12.080 --> 00:05:13.640
+And returns the object
+
+00:05:13.640 --> 00:05:15.320
+Now as I promised you
+
+00:05:15.320 --> 00:05:16.680
+I will tell you one liner
+
+00:05:16.680 --> 00:05:18.120
+What will be one liner here?
+
+00:05:18.120 --> 00:05:19.200
+Now what is happening is
+
+00:05:19.200 --> 00:05:21.200
+Params is equal to a string
+
+00:05:21.200 --> 00:05:21.680
+Sorry
+
+00:05:21.680 --> 00:05:24.160
+Params is equal to a list
+
+00:05:24.160 --> 00:05:25.000
+So what will be Params?
+
+00:05:25.000 --> 00:05:25.720
+It will be a list
+
+00:05:25.720 --> 00:05:26.520
+Which will be the first item
+
+00:05:26.520 --> 00:05:27.240
+Karan will be the second
+
+00:05:27.240 --> 00:05:27.800
+It will be 480
+
+00:05:27.800 --> 00:05:28.840
+It will be the third student
+
+00:05:28.840 --> 00:05:29.960
+To prove this
+
+00:05:29.960 --> 00:05:32.360
+And to explain the split function
+
+00:05:32.360 --> 00:05:34.120
+I will show you here
+
+00:05:34.120 --> 00:05:36.280
+I will print Params
+
+00:05:36.280 --> 00:05:37.680
+If I print Params here
+
+00:05:37.680 --> 00:05:39.120
+Then you will see a list will be printed
+
+00:05:39.120 --> 00:05:40.160
+So see a list will be printed
+
+00:05:40.160 --> 00:05:41.160
+This is Karan 480 student
+
+00:05:41.160 --> 00:05:42.600
+So how does the split function work?
+
+00:05:42.600 --> 00:05:43.800
+You must have known
+
+00:05:43.800 --> 00:05:44.840
+Where the dash is
+
+00:05:44.840 --> 00:05:46.640
+It will split from there
+
+00:05:46.640 --> 00:05:49.040
+And this and this
+
+00:05:49.040 --> 00:05:51.040
+Karan 480 student
+
+00:05:51.040 --> 00:05:52.840
+Will put it in the list
+
+00:05:52.840 --> 00:05:54.040
+Now as I promised you
+
+00:05:54.040 --> 00:05:54.840
+I will tell you one liner
+
+00:05:54.840 --> 00:05:56.240
+What will I tell you in one liner?
+
+00:05:56.240 --> 00:05:57.440
+I will return it
+
+00:05:57.440 --> 00:05:58.840
+Now I told you about star arcs
+
+00:05:58.840 --> 00:06:00.520
+And star star quarks
+
+00:06:00.520 --> 00:06:02.280
+If you have not seen this video
+
+00:06:02.280 --> 00:06:03.720
+You must remember
+
+00:06:03.720 --> 00:06:04.560
+What can I do?
+
+00:06:04.560 --> 00:06:05.640
+I can pack it
+
+00:06:05.640 --> 00:06:06.440
+As an argument
+
+00:06:06.440 --> 00:06:07.360
+I can pass all three
+
+00:06:07.360 --> 00:06:08.560
+And what will I write for that?
+
+00:06:08.560 --> 00:06:09.760
+I will write here
+
+00:06:09.760 --> 00:06:12.280
+Return CLS
+
+00:06:12.320 --> 00:06:14.120
+And I will put a star
+
+00:06:14.120 --> 00:06:15.840
+And guys you will have to promise
+
+00:06:15.840 --> 00:06:16.640
+If you have fun
+
+00:06:16.640 --> 00:06:17.920
+You will become a Tali
+
+00:06:17.920 --> 00:06:19.600
+And you will like this video
+
+00:06:19.600 --> 00:06:21.200
+Because I am not going to listen to Tali
+
+00:06:21.200 --> 00:06:22.400
+I will see in the like
+
+00:06:22.400 --> 00:06:24.920
+I will return CLS star
+
+00:06:24.920 --> 00:06:25.920
+String
+
+00:06:25.920 --> 00:06:27.440
+Sorry not string
+
+00:06:27.440 --> 00:06:28.040
+Yes
+
+00:06:28.040 --> 00:06:29.920
+String dot
+
+00:06:29.920 --> 00:06:31.280
+Split
+
+00:06:31.280 --> 00:06:31.840
+This
+
+00:06:31.840 --> 00:06:33.920
+I mean if I put star in this list
+
+00:06:33.920 --> 00:06:34.320
+Then what will happen?
+
+00:06:34.330 --> 00:06:36.040
+This will pass as an argument
+
+00:06:36.040 --> 00:06:37.520
+I will run it
+
+00:06:37.520 --> 00:06:38.200
+So see here
+
+00:06:38.200 --> 00:06:40.160
+Karan 480 student
+
+00:06:40.160 --> 00:06:41.200
+Karan dot
+
+00:06:41.200 --> 00:06:43.000
+If I do number of leaves
+
+00:06:43.000 --> 00:06:45.320
+Then this will be the number of leaves
+
+00:06:45.320 --> 00:06:46.840
+So this object is exactly the same
+
+00:06:46.840 --> 00:06:48.800
+Like I made this Harry and Rohan object
+
+00:06:48.800 --> 00:06:49.800
+So guys you have fun
+
+00:06:49.800 --> 00:06:51.000
+Do like this video
+
+00:06:51.000 --> 00:06:52.200
+And now you will know
+
+00:06:52.200 --> 00:06:54.000
+How to use the class methods
+
+00:06:54.000 --> 00:06:55.200
+Like alternative construct
+
+00:06:55.200 --> 00:06:56.400
+If you want to
+
+00:06:56.400 --> 00:06:58.680
+Split some string in some other way
+
+00:06:58.680 --> 00:07:00.520
+You have data like Karan
+
+00:07:00.520 --> 00:07:01.680
+Slash
+
+00:07:01.680 --> 00:07:03.400
+480 slash student
+
+00:07:03.400 --> 00:07:04.680
+So you can make a new
+
+00:07:04.680 --> 00:07:06.120
+Alternative constructor
+
+00:07:06.120 --> 00:07:07.920
+You can write from slashes
+
+00:07:07.920 --> 00:07:09.720
+Now I should write from dash
+
+00:07:09.720 --> 00:07:10.720
+From st
+
+00:07:10.760 --> 00:07:11.720
+From dash
+
+00:07:11.720 --> 00:07:12.440
+I should write it
+
+00:07:12.440 --> 00:07:14.240
+Because I am doing it with the help of
+dash
+
+00:07:15.360 --> 00:07:15.960
+Now if you believe
+
+00:07:15.960 --> 00:07:16.840
+Slash in terms of data
+
+00:07:16.840 --> 00:07:18.000
+Now when do we use this
+
+00:07:18.000 --> 00:07:19.200
+I will clear it once
+
+00:07:19.200 --> 00:07:21.000
+See we use such things
+
+00:07:21.000 --> 00:07:21.520
+When believe me
+
+00:07:21.520 --> 00:07:23.120
+I have data in text file
+
+00:07:23.120 --> 00:07:24.080
+And it is in this form
+
+00:07:24.080 --> 00:07:25.280
+Karan 480 student
+
+00:07:25.280 --> 00:07:26.880
+And the whole data
+
+00:07:26.880 --> 00:07:29.400
+I have 50, 60, 80 million people
+
+00:07:29.400 --> 00:07:30.200
+And what I have to do
+
+00:07:30.200 --> 00:07:32.160
+I will do split split function again and
+again
+
+00:07:32.160 --> 00:07:34.560
+So my efficiency will be a little bad
+
+00:07:34.560 --> 00:07:35.360
+And the second thing is
+
+00:07:35.360 --> 00:07:36.880
+That it will not be Pythonic
+
+00:07:36.880 --> 00:07:38.840
+And the way I have told you
+
+00:07:38.840 --> 00:07:40.040
+Object 20 programming
+
+00:07:40.040 --> 00:07:42.600
+It is aimed at increasing code reusability
+
+00:07:42.600 --> 00:07:45.560
+And making things understandable
+
+00:07:45.560 --> 00:07:47.160
+Making things like this
+
+00:07:47.160 --> 00:07:49.000
+See what is happening
+
+00:07:49.000 --> 00:07:51.720
+So to implement those things
+
+00:07:51.720 --> 00:07:53.320
+We use object 20 programming
+
+00:07:53.320 --> 00:07:54.720
+And here like this
+
+00:07:54.720 --> 00:07:56.080
+Class methods
+
+00:07:56.080 --> 00:07:58.200
+If used like Alternative constructor
+
+00:07:58.200 --> 00:07:59.840
+So it is very useful
+
+00:07:59.840 --> 00:08:00.320
+So guys
+
+00:08:00.320 --> 00:08:01.920
+If you have not subscribed to this channel
+
+00:08:01.920 --> 00:08:02.800
+And have not accessed the playlist
+
+00:08:02.800 --> 00:08:03.680
+Then you can access it
+
+00:08:03.680 --> 00:08:04.640
+Like the video
+
+00:08:04.640 --> 00:08:05.800
+You must have already done
+
+00:08:05.800 --> 00:08:06.920
+So thank you so much guys
+
+00:08:06.920 --> 00:08:08.000
+For watching this video
+
+00:08:08.000 --> 00:08:09.960
+And I will see you next time

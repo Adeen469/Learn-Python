@@ -1,0 +1,497 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:09.474
+Now many of you will ask me to use the
+method of the class when you need instance
+
+00:00:09.474 --> 00:00:10.000
+variables.
+
+00:00:10.000 --> 00:00:15.625
+The normal method that we use in the class
+automatically takes the self as an
+
+00:00:15.625 --> 00:00:16.025
+argument.
+
+00:00:16.035 --> 00:00:20.474
+Like I have shown you here, self is taken
+by the constructor, self is taken by the
+
+00:00:20.474 --> 00:00:21.000
+print details.
+
+00:00:21.000 --> 00:00:24.778
+But if you don't want a self, you just
+need a class, then you make a class
+
+00:00:24.778 --> 00:00:25.178
+period.
+
+00:00:25.188 --> 00:00:31.222
+And if you want to use a simple method,
+then you just need instance variables or
+
+00:00:31.222 --> 00:00:32.000
+class variables.
+
+00:00:32.000 --> 00:00:34.000
+So keep watching this video.
+
+00:00:34.000 --> 00:00:37.000
+I am telling you that I am not going to
+write your time list here.
+
+00:00:37.000 --> 00:00:40.000
+I am going to write up6 here.
+
+00:00:40.000 --> 00:00:42.000
+And I am going to tell you about up6.
+
+00:00:42.000 --> 00:00:44.000
+Let's copy it first.
+
+00:00:44.000 --> 00:00:47.000
+I am not going to write it, I am going to
+paste it with Ctrl V.
+
+00:00:47.000 --> 00:00:52.000
+Now I am going to tell you that I am going
+to erase the three comments here.
+
+00:00:52.000 --> 00:00:54.000
+I am going to set the code here.
+
+00:00:54.000 --> 00:00:56.000
+I am going to remove it here too.
+
+00:00:56.000 --> 00:01:01.000
+Now many of you will ask me to use an
+instance variable or a class method.
+
+00:01:01.000 --> 00:01:03.000
+I just need a method like this.
+
+00:01:03.000 --> 00:01:05.000
+I have to keep it in the class.
+
+00:01:05.000 --> 00:01:09.444
+If you want to print something and then
+you want to print something, then you need
+
+00:01:09.444 --> 00:01:10.000
+a method.
+
+00:01:10.000 --> 00:01:13.000
+Suppose you need a method that only
+prints.
+
+00:01:13.000 --> 00:01:14.000
+This is a good thing.
+
+00:01:14.000 --> 00:01:16.000
+So what you will do is you will make
+static methods.
+
+00:01:16.000 --> 00:01:20.000
+And you will have to make a decorator like
+static methods class method.
+
+00:01:20.000 --> 00:01:21.000
+Which is called static method.
+
+00:01:21.000 --> 00:01:24.000
+So after writing static method, as soon as
+you make a method,
+
+00:01:24.000 --> 00:01:28.000
+Suppose you want to print, I am making it
+in a function called print good.
+
+00:01:28.000 --> 00:01:30.000
+And I am going to give you a string here.
+
+00:01:30.000 --> 00:01:32.000
+So what I am going to do is I am going to
+print here.
+
+00:01:32.000 --> 00:01:33.000
+Sorry guys.
+
+00:01:33.000 --> 00:01:34.000
+I am going to correct this.
+
+00:01:34.000 --> 00:01:39.000
+And I am going to print this in colon.
+
+00:01:39.000 --> 00:01:41.000
+This is good.
+
+00:01:41.000 --> 00:01:43.000
+And then what can I do here?
+
+00:01:43.000 --> 00:01:45.000
+I can do plus str here.
+
+00:01:45.000 --> 00:01:47.000
+I can do plus string here.
+
+00:01:47.000 --> 00:01:50.000
+Or it can be that I will take something in
+an argument.
+
+00:01:50.000 --> 00:01:52.000
+It is just a function that this is good to
+print.
+
+00:01:52.000 --> 00:01:54.000
+So if you want to make a function like
+this,
+
+00:01:54.000 --> 00:01:57.000
+Which doesn't take self as an argument or
+class as an argument.
+
+00:01:57.000 --> 00:01:58.000
+What should you do?
+
+00:01:58.000 --> 00:02:00.000
+Just do something yourself.
+
+00:02:00.000 --> 00:02:02.000
+Like we have a function outside the class.
+
+00:02:02.000 --> 00:02:03.000
+We want to do that.
+
+00:02:03.000 --> 00:02:05.000
+So we can do it with the help of static
+method.
+
+00:02:05.000 --> 00:02:07.000
+Now you will ask why we put it in the
+class.
+
+00:02:07.000 --> 00:02:09.000
+So to put it in this class,
+
+00:02:09.000 --> 00:02:14.000
+The use is that sometimes you want to run
+it on your object.
+
+00:02:14.000 --> 00:02:18.000
+You want me to run this function on my
+employee object.
+
+00:02:18.000 --> 00:02:20.000
+This function is not for anyone else.
+
+00:02:20.000 --> 00:02:22.000
+Then what we will do is we will pack it in
+the class.
+
+00:02:22.000 --> 00:02:25.000
+And you will get the benefit of packing it
+in the class.
+
+00:02:25.000 --> 00:02:27.000
+Now if I run it here.
+
+00:02:27.000 --> 00:02:29.000
+I will do current.from-
+
+00:02:29.000 --> 00:02:30.000
+I will show you.
+
+00:02:30.000 --> 00:02:32.000
+I will not do current.from-
+
+00:02:32.000 --> 00:02:33.000
+Sorry.
+
+00:02:33.000 --> 00:02:34.000
+I have written the name of the wrong
+function.
+
+00:02:34.000 --> 00:02:36.000
+I will do current.print good.
+
+00:02:36.000 --> 00:02:38.000
+I will run current.print good.
+
+00:02:38.000 --> 00:02:40.000
+I will give an argument in this.
+
+00:02:40.000 --> 00:02:41.000
+Harry.
+
+00:02:41.000 --> 00:02:42.000
+Then what will happen?
+
+00:02:42.000 --> 00:02:43.000
+This is good.Harry will print.
+
+00:02:43.000 --> 00:02:44.000
+As you can see.
+
+00:02:44.000 --> 00:02:46.000
+Now why did you print none here?
+
+00:02:46.000 --> 00:02:49.000
+None was printed because print good did
+not return anything.
+
+00:02:49.000 --> 00:02:51.000
+If I return print good.
+
+00:02:51.000 --> 00:02:53.000
+Because what I have done here in print.
+
+00:02:53.000 --> 00:02:55.000
+It is written current.print good.Harry.
+
+00:02:55.000 --> 00:02:57.000
+Now whatever its value will print.
+
+00:02:57.000 --> 00:02:59.000
+Now when current.print good runs.
+
+00:02:59.000 --> 00:03:01.000
+Then this print statement will be
+executed.
+
+00:03:01.000 --> 00:03:02.000
+No one can stop it.
+
+00:03:02.000 --> 00:03:04.000
+But whatever its return value is.
+
+00:03:04.000 --> 00:03:06.000
+It will be printed here.
+
+00:03:06.000 --> 00:03:08.000
+Because its return value is not there.
+
+00:03:08.000 --> 00:03:09.000
+So here it is printed here.
+
+00:03:09.000 --> 00:03:11.000
+If I write return here.
+
+00:03:11.000 --> 00:03:13.000
+And then run it.
+
+00:03:13.000 --> 00:03:15.000
+See here it is printed here.
+
+00:03:15.000 --> 00:03:17.000
+If I return here.
+
+00:03:17.000 --> 00:03:18.000
+89.
+
+00:03:18.000 --> 00:03:19.000
+Then what will happen here?
+
+00:03:19.000 --> 00:03:20.000
+I will run it.
+
+00:03:20.000 --> 00:03:22.000
+Then 89 is printed here.
+
+00:03:22.000 --> 00:03:24.000
+So what does return value do here?
+
+00:03:24.000 --> 00:03:27.000
+It tells you what its value will be.
+
+00:03:27.000 --> 00:03:29.000
+If I assign it a variable.
+
+00:03:29.000 --> 00:03:31.000
+The value of the variable will be 89.
+
+00:03:31.000 --> 00:03:33.000
+It will be its return value.
+
+00:03:33.000 --> 00:03:35.000
+So it is very important to understand
+this.
+
+00:03:35.000 --> 00:03:37.000
+I want to return something from this.
+
+00:03:37.000 --> 00:03:39.000
+So the default return value is returning.
+
+00:03:39.000 --> 00:03:41.000
+But I don't want to return something.
+
+00:03:41.000 --> 00:03:43.000
+I just want to see this after running
+current.print good.
+
+00:03:43.000 --> 00:03:45.000
+So this is our static method.
+
+00:03:45.000 --> 00:03:47.000
+Now some of you will say.
+
+00:03:47.000 --> 00:03:49.000
+Take self and don't use yourself.
+
+00:03:49.000 --> 00:03:51.000
+So guys whenever you are doing something.
+
+00:03:51.000 --> 00:03:53.000
+So if you want efficiency.
+
+00:03:53.000 --> 00:03:55.000
+If you want speed.
+
+00:03:55.000 --> 00:03:57.000
+Then what will you have to do?
+
+00:03:57.000 --> 00:03:59.000
+You just have to use that which is
+required.
+
+00:03:59.000 --> 00:04:01.000
+And to do this.
+
+00:04:01.000 --> 00:04:03.000
+We can use the static method.
+
+00:04:03.000 --> 00:04:05.000
+Now if you have not made a static method.
+
+00:04:05.000 --> 00:04:07.000
+You have made a method of instance.
+
+00:04:07.000 --> 00:04:09.000
+And ignore yourself in it.
+
+00:04:09.000 --> 00:04:11.000
+Then what will happen?
+
+00:04:11.000 --> 00:04:13.000
+Self argument will pass.
+
+00:04:13.000 --> 00:04:15.000
+The instance will pass.
+
+00:04:15.000 --> 00:04:17.000
+Then it will work.
+
+00:04:17.000 --> 00:04:19.000
+And obviously you don't want to do this.
+
+00:04:19.000 --> 00:04:21.000
+So to increase efficiency.
+
+00:04:21.000 --> 00:04:23.000
+And to keep things precise.
+
+00:04:23.000 --> 00:04:25.000
+Just use as much resources as you want.
+
+00:04:25.000 --> 00:04:27.000
+So now you have made a static method.
+
+00:04:27.000 --> 00:04:29.000
+So you can use it in some instance.
+
+00:04:29.000 --> 00:04:31.000
+Like I have done current.print good.
+
+00:04:31.000 --> 00:04:33.000
+Or you can use it as a class.
+
+00:04:33.000 --> 00:04:35.000
+If I write employee.print good.
+
+00:04:35.000 --> 00:04:37.000
+Then this is good handy.
+
+00:04:37.000 --> 00:04:39.000
+If I show you Rohan instead of handy.
+
+00:04:39.000 --> 00:04:41.000
+If I show you Rohan.
+
+00:04:41.000 --> 00:04:43.000
+And then run it.
+
+00:04:43.000 --> 00:04:45.000
+So this is good Rohan.
+
+00:04:45.000 --> 00:04:47.000
+You can give it any input.
+
+00:04:47.000 --> 00:04:49.000
+And you can use the function.
+
+00:04:49.000 --> 00:04:51.000
+So I hope you have understood the static
+methods.
+
+00:04:51.000 --> 00:04:53.000
+You can like this video.
+
+00:04:53.000 --> 00:04:55.000
+If you are understanding object-oriented
+programming.
+
+00:04:55.000 --> 00:04:57.000
+And you will find the source code in the
+description.
+
+00:04:57.000 --> 00:04:59.000
+You can click on the link.
+
+00:04:59.000 --> 00:05:01.000
+In this comment you can check out below.
+
+00:05:01.000 --> 00:05:03.000
+You will find the source code.
+
+00:05:03.000 --> 00:05:05.000
+And if you haven't accessed this playlist.
+
+00:05:05.000 --> 00:05:07.000
+I am coming back to you.
+
+00:05:07.000 --> 00:05:09.000
+And I am telling you.
+
+00:05:09.000 --> 00:05:11.000
+Because if you haven't accessed this
+playlist.
+
+00:05:11.000 --> 00:05:13.000
+And if you are watching this video.
+
+00:05:13.000 --> 00:05:15.000
+Then you will benefit a lot.
+
+00:05:15.000 --> 00:05:17.000
+So watch this course from start to finish.
+
+00:05:17.000 --> 00:05:19.000
+So you will see it step by step.
+
+00:05:19.000 --> 00:05:21.000
+Not that you will watch the video in
+between.
+
+00:05:21.000 --> 00:05:23.000
+So that's all for now.
+
+00:05:23.000 --> 00:05:25.000
+Thank you so much guys for watching this
+video.
+
+00:05:25.000 --> 00:05:27.000
+And I will see you next time.

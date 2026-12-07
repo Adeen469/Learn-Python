@@ -1,0 +1,653 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.000
+In my last video, we talked about how to
+write a new file,
+
+00:00:04.000 --> 00:00:06.000
+I did a new exercise, along with that,
+
+00:00:06.000 --> 00:00:10.000
+a lot of things happened and you guys gave
+your answers.
+
+00:00:10.000 --> 00:00:12.000
+I will quickly make a solution for it,
+
+00:00:12.000 --> 00:00:15.000
+but what I will do now is, I will go to
+new,
+
+00:00:15.000 --> 00:00:19.000
+I will go to python file and I will write
+more on files
+
+00:00:19.000 --> 00:00:21.000
+and enter here and make a new python file.
+
+00:00:21.000 --> 00:00:24.000
+I will zoom in a little so that you can
+see clearly.
+
+00:00:24.000 --> 00:00:28.000
+I have told you in writing to a file that
+you can write.
+
+00:00:28.000 --> 00:00:32.000
+In the reading video, I told you how to
+read the file
+
+00:00:32.000 --> 00:00:34.000
+and there I have told you a lot of things.
+
+00:00:34.000 --> 00:00:37.000
+For example, in the file reading program,
+if we go here
+
+00:00:37.000 --> 00:00:40.000
+and we see that file reading program,
+
+00:00:40.000 --> 00:00:43.000
+you will see that in the file reading
+program,
+
+00:00:43.000 --> 00:00:45.000
+I told you how to read the line.
+
+00:00:45.000 --> 00:00:47.000
+Now I have read Harry.txt.
+
+00:00:47.000 --> 00:00:49.000
+Harry.txt looks something like this.
+
+00:00:49.000 --> 00:00:51.000
+Suppose I add something else in Harry.txt.
+
+00:00:51.000 --> 00:00:56.000
+More line, one more line.
+
+00:00:56.000 --> 00:00:59.000
+I have added two more lines in this.
+
+00:00:59.000 --> 00:01:00.000
+Now what am I going to do here?
+
+00:01:00.000 --> 00:01:02.000
+I will read the functions of more on
+files.
+
+00:01:02.000 --> 00:01:04.000
+I will write here f is equal to,
+
+00:01:04.000 --> 00:01:08.000
+I don't know why I am not showing the
+solution.
+
+00:01:08.000 --> 00:01:12.000
+Harry.txt and after that what will I do
+here?
+
+00:01:12.000 --> 00:01:13.000
+I will print.
+
+00:01:13.000 --> 00:01:15.000
+This is a little slow.
+
+00:01:15.000 --> 00:01:16.000
+I don't know why.
+
+00:01:16.000 --> 00:01:17.000
+f.readline.
+
+00:01:17.000 --> 00:01:19.000
+Readline is not readline.
+
+00:01:19.000 --> 00:01:21.000
+Now if I run this program,
+
+00:01:21.000 --> 00:01:23.000
+if you have seen in the previous video,
+
+00:01:23.000 --> 00:01:24.000
+this will read one line.
+
+00:01:24.000 --> 00:01:26.000
+And if I run it again,
+
+00:01:26.000 --> 00:01:28.000
+this is the one who read the function.
+
+00:01:28.000 --> 00:01:29.000
+Now you see this more line,
+
+00:01:29.000 --> 00:01:31.000
+he has read the other line.
+
+00:01:31.000 --> 00:01:32.000
+So if I want,
+
+00:01:32.000 --> 00:01:33.000
+now I am going to do this,
+
+00:01:33.000 --> 00:01:34.000
+I am going to do this,
+
+00:01:34.000 --> 00:01:35.000
+there is a big file.
+
+00:01:35.000 --> 00:01:36.000
+Along with that,
+
+00:01:36.000 --> 00:01:37.000
+if I do this work,
+
+00:01:37.000 --> 00:01:40.000
+then our file pointer or file handle,
+
+00:01:40.000 --> 00:01:41.000
+which is called f,
+
+00:01:41.000 --> 00:01:43.000
+which returns our open function.
+
+00:01:43.000 --> 00:01:44.000
+It is getting updated.
+
+00:01:44.000 --> 00:01:45.000
+It is getting updated.
+
+00:01:45.000 --> 00:01:46.000
+So where is it now?
+
+00:01:46.000 --> 00:01:47.000
+Where is it now?
+
+00:01:47.000 --> 00:01:48.000
+I have to know this.
+
+00:01:48.000 --> 00:01:49.000
+So how will I do it?
+
+00:01:49.000 --> 00:01:50.000
+So there is a function for it.
+
+00:01:50.000 --> 00:01:52.000
+And it is f.txt.
+
+00:01:52.000 --> 00:01:54.000
+It tells us where your file pointer is.
+
+00:01:54.000 --> 00:01:55.000
+So I will do one thing.
+
+00:01:55.000 --> 00:01:57.000
+I will run f.txt here three times.
+
+00:01:57.000 --> 00:01:59.000
+Before calling the readline,
+
+00:01:59.000 --> 00:02:01.000
+first after calling the readline,
+
+00:02:01.000 --> 00:02:03.000
+then after calling the readline.
+
+00:02:03.000 --> 00:02:05.000
+So as soon as I run it,
+
+00:02:05.000 --> 00:02:07.000
+see this is on the 0th character.
+
+00:02:07.000 --> 00:02:08.000
+It came here,
+
+00:02:08.000 --> 00:02:09.000
+then it came on the 29 character.
+
+00:02:09.000 --> 00:02:10.000
+Because it has printed all this.
+
+00:02:10.000 --> 00:02:12.000
+Now this is my file pointer,
+
+00:02:12.000 --> 00:02:13.000
+then the file handle,
+
+00:02:13.000 --> 00:02:14.000
+whatever you can call it,
+
+00:02:14.000 --> 00:02:15.000
+it has been updated.
+
+00:02:15.000 --> 00:02:16.000
+Then it has come to 40.
+
+00:02:16.000 --> 00:02:18.000
+So this function sometimes
+
+00:02:18.000 --> 00:02:20.000
+becomes very handy for us.
+
+00:02:20.000 --> 00:02:21.000
+If we want to know,
+
+00:02:21.000 --> 00:02:23.000
+where is our file pointer.
+
+00:02:23.000 --> 00:02:24.000
+Now sometimes,
+
+00:02:24.000 --> 00:02:26.000
+we want to reset our file pointer.
+
+00:02:26.000 --> 00:02:27.000
+Suppose,
+
+00:02:27.000 --> 00:02:29.000
+I want to print this Harry again.
+
+00:02:29.000 --> 00:02:30.000
+In the readline,
+
+00:02:30.000 --> 00:02:32.000
+it should print the first line again.
+
+00:02:32.000 --> 00:02:33.000
+So I will do one thing.
+
+00:02:33.000 --> 00:02:35.000
+I will remove the telefunctions like this.
+
+00:02:35.000 --> 00:02:37.000
+And I just wanted to show you.
+
+00:02:37.000 --> 00:02:38.000
+Now suppose,
+
+00:02:38.000 --> 00:02:40.000
+instead of this telefunction,
+
+00:02:40.000 --> 00:02:41.000
+I want to write something like this.
+
+00:02:41.000 --> 00:02:42.000
+I want to do something like this.
+
+00:02:42.000 --> 00:02:44.000
+I will reset my file pointer on the first
+line.
+
+00:02:44.000 --> 00:02:46.000
+So the function is f.txt.
+
+00:02:46.000 --> 00:02:47.000
+What does f.txt do?
+
+00:02:47.000 --> 00:02:49.000
+It resets our file pointer.
+
+00:02:49.000 --> 00:02:51.000
+It resets it again.
+
+00:02:51.000 --> 00:02:52.000
+At that position,
+
+00:02:52.000 --> 00:02:53.000
+which we input it.
+
+00:02:53.000 --> 00:02:54.000
+Suppose,
+
+00:02:54.000 --> 00:02:55.000
+I have given it 10.
+
+00:02:55.000 --> 00:02:56.000
+So it will bring it to 10.
+
+00:02:56.000 --> 00:02:57.000
+Okay,
+
+00:02:57.000 --> 00:02:58.000
+I will write it in some way.
+
+00:02:58.000 --> 00:03:00.000
+I have put another bracket inside.
+
+00:03:00.000 --> 00:03:02.000
+So I will write it like this.
+
+00:03:02.000 --> 00:03:03.000
+f.seq10
+
+00:03:03.000 --> 00:03:05.000
+And if I write it as 0,
+
+00:03:05.000 --> 00:03:06.000
+then you will see what will happen here.
+
+00:03:06.000 --> 00:03:07.000
+I will run it.
+
+00:03:07.000 --> 00:03:08.000
+First it is printed.
+
+00:03:08.000 --> 00:03:09.000
+It is very good on Harry.
+
+00:03:09.000 --> 00:03:11.000
+It has a very good print on Harry again.
+
+00:03:11.000 --> 00:03:13.000
+Because it resets it again.
+
+00:03:13.000 --> 00:03:15.000
+You will feel this video
+
+00:03:15.000 --> 00:03:17.000
+is going to a higher level.
+
+00:03:17.000 --> 00:03:18.000
+But it is not going to a higher level.
+
+00:03:18.000 --> 00:03:19.000
+You have to do it.
+
+00:03:19.000 --> 00:03:21.000
+You just have to see it.
+
+00:03:21.000 --> 00:03:23.000
+These two functions are very important.
+
+00:03:23.000 --> 00:03:25.000
+Now here I am making a mistake.
+
+00:03:25.000 --> 00:03:26.000
+In this program.
+
+00:03:26.000 --> 00:03:28.000
+I am making a very basic mistake.
+
+00:03:28.000 --> 00:03:29.000
+Once it is a basic mistake.
+
+00:03:29.000 --> 00:03:30.000
+What will I do?
+
+00:03:30.000 --> 00:03:32.000
+I will put that basic mistake in pinned
+comment.
+
+00:03:32.000 --> 00:03:34.000
+But what do you have to do?
+
+00:03:34.000 --> 00:03:35.000
+For your understanding,
+
+00:03:35.000 --> 00:03:37.000
+I have to tell that basic mistake in the
+comment section.
+
+00:03:37.000 --> 00:03:39.000
+I will put that mistake in pinned comment
+
+00:03:39.000 --> 00:03:40.000
+after a few days.
+
+00:03:40.000 --> 00:03:42.000
+That what was that mistake that I was
+doing.
+
+00:03:42.000 --> 00:03:44.000
+So I want you to tell in the comment
+section.
+
+00:03:44.000 --> 00:03:46.000
+That it is a very basic mistake.
+
+00:03:46.000 --> 00:03:47.000
+It is not a technical mistake.
+
+00:03:47.000 --> 00:03:48.000
+What I have told in this video.
+
+00:03:48.000 --> 00:03:50.000
+The information given is absolutely
+correct.
+
+00:03:50.000 --> 00:03:52.000
+But it is a very minor mistake.
+
+00:03:52.000 --> 00:03:55.000
+Which I was thinking to tell you.
+
+00:03:55.000 --> 00:03:57.000
+Now if you are watching this video.
+
+00:03:57.000 --> 00:03:59.000
+I will keep it as a quiz.
+
+00:03:59.000 --> 00:04:01.000
+So what is the mistake that we are doing?
+
+00:04:01.000 --> 00:04:02.000
+You have to tell.
+
+00:04:02.000 --> 00:04:03.000
+Pause the video.
+
+00:04:03.000 --> 00:04:04.000
+Think about it.
+
+00:04:04.000 --> 00:04:05.000
+And try to answer it yourself.
+
+00:04:05.000 --> 00:04:07.000
+Now I will tell you in this video.
+
+00:04:07.000 --> 00:04:08.000
+I leave pinned comment.
+
+00:04:08.000 --> 00:04:09.000
+Because in pinned comment.
+
+00:04:09.000 --> 00:04:11.000
+It happens that if you are watching this
+video.
+
+00:04:11.000 --> 00:04:12.000
+If you are watching this video.
+
+00:04:12.000 --> 00:04:13.000
+Then it can be a problem.
+
+00:04:13.000 --> 00:04:15.000
+You cannot access the comment.
+
+00:04:15.000 --> 00:04:16.000
+Anything can happen.
+
+00:04:16.000 --> 00:04:17.000
+So I will tell you what is the mistake.
+
+00:04:17.000 --> 00:04:18.000
+I have opened the file.
+
+00:04:18.000 --> 00:04:19.000
+But I did not close the file.
+
+00:04:19.000 --> 00:04:20.000
+Now you have seen.
+
+00:04:20.000 --> 00:04:21.000
+Everything went normally.
+
+00:04:21.000 --> 00:04:24.000
+But it is a very good practice to close
+the file.
+
+00:04:24.000 --> 00:04:27.000
+And you should close the file.
+
+00:04:27.000 --> 00:04:30.000
+Now this was our program to close.
+
+00:04:30.000 --> 00:04:32.000
+And this was our seek function.
+
+00:04:32.000 --> 00:04:34.000
+Now I do not need to do the seek function.
+
+00:04:34.000 --> 00:04:35.000
+I will do 0.
+
+00:04:35.000 --> 00:04:36.000
+I will do 10.
+
+00:04:36.000 --> 00:04:37.000
+Then it will read my 10th character next
+time.
+
+00:04:37.000 --> 00:04:38.000
+It is very good.
+
+00:04:38.000 --> 00:04:39.000
+It read.
+
+00:04:39.000 --> 00:04:40.000
+In fact it read from space.
+
+00:04:40.000 --> 00:04:41.000
+Space was also very good.
+
+00:04:41.000 --> 00:04:42.000
+And if I do 11.
+
+00:04:42.000 --> 00:04:44.000
+Then it will read very good.
+
+00:04:44.000 --> 00:04:46.000
+So where to start reading the file.
+
+00:04:46.000 --> 00:04:48.000
+It does f.seek.
+
+00:04:48.000 --> 00:04:50.000
+Now initially when the file is opened.
+
+00:04:50.000 --> 00:04:52.000
+Then you will read f.tel.
+
+00:04:52.000 --> 00:04:53.000
+So what will happen?
+
+00:04:53.000 --> 00:04:54.000
+You will get 0.
+
+00:04:54.000 --> 00:04:55.000
+As you have seen here.
+
+00:04:55.000 --> 00:04:56.000
+We will do f.tel.
+
+00:04:56.000 --> 00:04:58.000
+So here you are printing 0.
+
+00:04:58.000 --> 00:05:00.000
+That means the file pointer is 0.
+
+00:05:00.000 --> 00:05:02.000
+Now if I do f.seek 11 here.
+
+00:05:02.000 --> 00:05:03.000
+Then what will you print f.tel.
+
+00:05:03.000 --> 00:05:05.000
+Obviously it will print 11.
+
+00:05:05.000 --> 00:05:06.000
+Because f.seek does.
+
+00:05:06.000 --> 00:05:08.000
+It takes the file pointer to that
+position.
+
+00:05:08.000 --> 00:05:10.000
+And f.tel tells where the file pointer is.
+
+00:05:10.000 --> 00:05:12.000
+Which character is running.
+
+00:05:12.000 --> 00:05:14.000
+So this video will be understood.
+
+00:05:14.000 --> 00:05:15.000
+I hope everyone.
+
+00:05:15.000 --> 00:05:18.000
+If you have not accessed the play list of
+python programming yet.
+
+00:05:18.000 --> 00:05:20.000
+If you haven't done it yet.
+
+00:05:20.000 --> 00:05:22.000
+I don't think there will be any such
+thing.
+
+00:05:22.000 --> 00:05:24.000
+That you are watching this video without
+watching the play list.
+
+00:05:24.000 --> 00:05:25.000
+If you haven't done it yet.
+
+00:05:25.000 --> 00:05:26.000
+Then go to the description.
+
+00:05:26.000 --> 00:05:27.000
+Take the link of this play list.
+
+00:05:27.000 --> 00:05:29.000
+And put the play list on the side.
+
+00:05:29.000 --> 00:05:30.000
+Play the whole play list well.
+
+00:05:30.000 --> 00:05:31.000
+What will happen?
+
+00:05:31.000 --> 00:05:33.000
+You will be able to watch all the videos.
+
+00:05:33.000 --> 00:05:34.000
+And the slave is with you.
+
+00:05:34.000 --> 00:05:35.000
+So studies are good.
+
+00:05:35.000 --> 00:05:36.000
+You can make good plans.
+
+00:05:36.000 --> 00:05:37.000
+So I say.
+
+00:05:37.000 --> 00:05:39.000
+Keep the play list on the side.
+
+00:05:39.000 --> 00:05:40.000
+Like this.
+
+00:05:40.000 --> 00:05:41.000
+And watch these videos.
+
+00:05:41.000 --> 00:05:43.000
+So I hope this video will be helpful.
+
+00:05:43.000 --> 00:05:45.000
+Thank you so much guys for watching this
+video.
+
+00:05:45.000 --> 00:05:47.000
+And I'll see you next time.

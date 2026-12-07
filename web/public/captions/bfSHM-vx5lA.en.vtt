@@ -1,0 +1,381 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.262
+Guys, in our last video, we will show you
+how to use PIP and how to download
+
+00:00:05.262 --> 00:00:06.500
+packages from the internet
+
+00:00:06.500 --> 00:00:09.500
+and how to use built-in packages.
+
+00:00:09.500 --> 00:00:14.833
+In this video, I will show you my first
+Python program because the main topic of
+
+00:00:14.833 --> 00:00:17.500
+this tutorial is how to write good
+programs.
+
+00:00:17.500 --> 00:00:22.000
+So today, I will tell you about Let's Roll
+the Intro.
+
+00:00:23.000 --> 00:00:31.905
+So without any delay, guys, we will write
+our first program and I will take you guys
+
+00:00:31.905 --> 00:00:34.000
+to our computer screen.
+
+00:00:34.000 --> 00:00:39.000
+So guys, I am here in my computer screen
+and we will write our first program here.
+
+00:00:39.000 --> 00:00:42.000
+For this, you will have to come inside
+your pyjams.
+
+00:00:42.000 --> 00:00:47.000
+As I have made you guys the main.py file,
+you can write it here.
+
+00:00:47.000 --> 00:00:51.000
+So if you don't know how I made this file,
+I wrote it on my first program.
+
+00:00:51.000 --> 00:00:55.000
+I clicked on New and I clicked on Python
+file.
+
+00:00:55.000 --> 00:00:58.600
+After that, I gave you the name of the
+file. If I write you Harry, then you will
+
+00:00:58.600 --> 00:01:00.000
+see that the second file is Harry.py.
+
+00:01:00.000 --> 00:01:04.909
+One thing you have to keep in mind is that
+the name of your file should not match
+
+00:01:04.909 --> 00:01:06.000
+with any module name.
+
+00:01:06.000 --> 00:01:12.000
+For example, you guys should not choose a
+name like Pandas, Flasks, Eskelearn.
+
+00:01:12.000 --> 00:01:16.000
+If you use that module in that, then you
+will have a lot of problems.
+
+00:01:16.000 --> 00:01:20.000
+I will tell you why. But for now, you guys
+keep the name very unique.
+
+00:01:20.000 --> 00:01:24.706
+You give Harry 111122, but don't give any
+name that you think can be any Python
+
+00:01:24.706 --> 00:01:25.106
+module.
+
+00:01:25.116 --> 00:01:28.000
+And you are going to use that Python
+module.
+
+00:01:28.000 --> 00:01:31.000
+Okay, now I will write a little code in
+this Harry.py.
+
+00:01:31.000 --> 00:01:34.000
+So we always have a rule. I don't know who
+made it.
+
+00:01:34.000 --> 00:01:39.000
+If you do programming in Python or any
+language, then you have to print it first.
+
+00:01:39.000 --> 00:01:42.000
+So in Python, it is very easy.
+
+00:01:42.000 --> 00:01:45.750
+In other languages, it is a little
+difficult. But if I write print here, then
+
+00:01:45.750 --> 00:01:46.150
+look,
+
+00:01:46.160 --> 00:01:48.000
+he gave me a suggestion here.
+
+00:01:48.000 --> 00:01:50.000
+Look, the print is coming down. I will hit
+enter.
+
+00:01:50.000 --> 00:01:54.000
+Look, he gave me a copy of it. Now I will
+put colon.
+
+00:01:54.000 --> 00:01:57.000
+That is, I am writing in our print.
+
+00:01:57.000 --> 00:01:59.000
+That is a string. I will talk about it
+later.
+
+00:01:59.000 --> 00:02:01.000
+I will just follow you now.
+
+00:02:01.000 --> 00:02:04.000
+All you have to write is hello world.
+
+00:02:04.000 --> 00:02:08.000
+If you do not write these codes, then you
+will get an error.
+
+00:02:08.000 --> 00:02:10.000
+Now I will right click and click run.
+
+00:02:10.000 --> 00:02:12.000
+This will make my current program run.
+
+00:02:12.000 --> 00:02:15.000
+This is the way to run the program in
+Python.
+
+00:02:15.000 --> 00:02:18.000
+And the output of this program will come
+here.
+
+00:02:18.000 --> 00:02:21.000
+That is, whatever I will do here, it will
+come here.
+
+00:02:21.000 --> 00:02:23.000
+I will write hello world.
+
+00:02:23.000 --> 00:02:25.000
+After this, I will write hello world 6.
+
+00:02:25.000 --> 00:02:27.000
+And I will run it again.
+
+00:02:27.000 --> 00:02:29.000
+So look, hello world 6 has come.
+
+00:02:29.000 --> 00:02:32.000
+And if I don't write these codes, then I
+will do it.
+
+00:02:32.000 --> 00:02:34.000
+I will tell you that there will be an
+error here.
+
+00:02:34.000 --> 00:02:36.000
+And this error is because of us.
+
+00:02:36.000 --> 00:02:38.000
+Because hello world 6 is what he was
+expecting.
+
+00:02:38.000 --> 00:02:40.000
+A string. And here he did not know what he
+gave.
+
+00:02:40.000 --> 00:02:42.000
+He gave hello space word.
+
+00:02:42.000 --> 00:02:44.000
+Now I will tell you why this error came
+exactly.
+
+00:02:44.000 --> 00:02:48.000
+But for now, understand that if you want
+to print anything,
+
+00:02:48.000 --> 00:02:50.000
+then it will come in two double quotes.
+
+00:02:50.000 --> 00:02:52.000
+Otherwise, it will not print.
+
+00:02:52.000 --> 00:02:55.000
+Now, as I showed you the modules in my
+previous video.
+
+00:02:55.000 --> 00:02:57.000
+You can also import modules here.
+
+00:02:57.000 --> 00:02:59.000
+For example, if I installed the Flash
+module.
+
+00:02:59.000 --> 00:03:01.000
+If you are watching this series of videos.
+
+00:03:01.000 --> 00:03:03.000
+So look, I installed the Flash here.
+
+00:03:03.000 --> 00:03:05.000
+With the help of the PIP install.
+
+00:03:05.000 --> 00:03:07.000
+And look, when I am writing the import
+Flash, there is no error here.
+
+00:03:07.000 --> 00:03:09.000
+But if I write the import pandas here.
+
+00:03:09.000 --> 00:03:11.000
+So you can see that the red line has come
+down here.
+
+00:03:11.000 --> 00:03:13.000
+That is, pandas is not installed.
+
+00:03:13.000 --> 00:03:15.000
+So using pyjams is the benefit.
+
+00:03:15.000 --> 00:03:17.000
+It makes it much easier.
+
+00:03:17.000 --> 00:03:19.000
+Here I can run my program.
+
+00:03:19.000 --> 00:03:21.000
+And I can write multiple lines in my
+program.
+
+00:03:21.000 --> 00:03:26.000
+But this command line interpreter of
+python is a little difficult to use.
+
+00:03:26.000 --> 00:03:28.000
+So you try to use pyjams.
+
+00:03:28.000 --> 00:03:30.000
+Now different people will tell you
+different things.
+
+00:03:30.000 --> 00:03:32.000
+Someone will say, install VS Code.
+
+00:03:32.000 --> 00:03:35.000
+Someone will say, install Visual Studio
+ID.
+
+00:03:35.000 --> 00:03:37.000
+Someone will say, put sublime text.
+
+00:03:37.000 --> 00:03:39.000
+Someone will take the name of something
+else.
+
+00:03:39.000 --> 00:03:40.000
+Someone will say, put item.
+
+00:03:40.000 --> 00:03:42.000
+But here I want to tell you one thing.
+
+00:03:42.000 --> 00:03:44.000
+You start from pyjams.
+
+00:03:44.000 --> 00:03:46.000
+And once you come, you understand how
+things work.
+
+00:03:46.000 --> 00:03:49.000
+After that, you try all the things
+yourself.
+
+00:03:49.000 --> 00:03:51.000
+And use whatever you like.
+
+00:03:51.000 --> 00:03:54.000
+For now, you try to stick in pyjams.
+
+00:03:54.000 --> 00:03:56.000
+Because I am going to use pyjams in this
+video tutorial.
+
+00:03:56.000 --> 00:03:58.000
+And once this video tutorial is over.
+
+00:03:58.000 --> 00:04:00.000
+All the videos are over.
+
+00:04:00.000 --> 00:04:01.000
+You can watch it.
+
+00:04:01.000 --> 00:04:03.000
+After that, you have the option to try
+anything.
+
+00:04:03.000 --> 00:04:07.000
+So guys, I hope you have understood the
+first problem.
+
+00:04:07.000 --> 00:04:09.000
+And you will be able to follow along with
+me.
+
+00:04:09.000 --> 00:04:12.000
+If no one is able to follow, then do let
+me know in the comment section.
+
+00:04:12.000 --> 00:04:15.000
+And if you liked this video, then like it.
+
+00:04:15.000 --> 00:04:16.000
+Like it guys.
+
+00:04:16.000 --> 00:04:17.000
+Because it is very important.
+
+00:04:17.000 --> 00:04:20.000
+Because you like it as much as you support
+it.
+
+00:04:20.000 --> 00:04:22.000
+I will be able to bring it for you in
+free.
+
+00:04:22.000 --> 00:04:24.000
+And guys, if you don't want to lose this
+playlist.
+
+00:04:24.000 --> 00:04:26.000
+Then you can subscribe to this channel.
+
+00:04:26.000 --> 00:04:28.000
+Because if you have subscribed to this
+channel.
+
+00:04:28.000 --> 00:04:30.000
+And haven't hit the bell yet.
+
+00:04:30.000 --> 00:04:32.000
+Then you can lose this series of yours.
+
+00:04:32.000 --> 00:04:35.000
+And I don't want you to watch the whole
+series.
+
+00:04:35.000 --> 00:04:37.000
+I want you to watch the whole series.
+
+00:04:37.000 --> 00:04:40.000
+And I will teach you everything that I
+want to teach you.
+
+00:04:40.000 --> 00:04:42.000
+So thank you so much guys for watching
+this video.
+
+00:04:42.000 --> 00:04:44.000
+And I will see you next time.

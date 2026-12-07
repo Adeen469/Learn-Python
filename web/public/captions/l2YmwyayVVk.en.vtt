@@ -1,0 +1,704 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.000
+In my last video, I have told you a lot of
+things about object-oriented programming
+
+00:00:05.000 --> 00:00:09.000
+What I am going to do today is to write a
+code for my object-oriented programming
+
+00:00:09.000 --> 00:00:13.000
+I am going to write a new Python file
+here, Ups1.py
+
+00:00:13.000 --> 00:00:16.000
+Ups1 means the first tutorial of our
+object-oriented programming
+
+00:00:16.000 --> 00:00:18.000
+I am going to write a class for it
+
+00:00:18.000 --> 00:00:23.000
+But in my last video, I told you about the
+class, why, how and why
+
+00:00:23.000 --> 00:00:26.000
+Why should we reduce the repeatability
+
+00:00:26.000 --> 00:00:29.000
+We organize the code more than that
+
+00:00:29.000 --> 00:00:31.000
+If you don't understand why we make
+classes
+
+00:00:31.000 --> 00:00:33.000
+Then I will ask you a question in this
+video
+
+00:00:33.000 --> 00:00:37.000
+And after that I can guarantee you 110%
+that you will understand what class is
+
+00:00:37.000 --> 00:00:39.000
+If you have heard it correctly
+
+00:00:39.000 --> 00:00:42.000
+So I know that I am making a class here
+called student
+
+00:00:42.000 --> 00:00:44.000
+I am just making a class here
+
+00:00:44.000 --> 00:00:46.000
+And I will write a pass here
+
+00:00:46.000 --> 00:00:48.000
+I told you about the pass in my last video
+
+00:00:48.000 --> 00:00:50.000
+In the videos
+
+00:00:50.000 --> 00:00:52.000
+I told you in these videos what is the
+pass
+
+00:00:52.000 --> 00:00:55.000
+I told you here when I was telling you the
+for and while loop
+
+00:00:55.000 --> 00:00:57.000
+So I told you what is the pass
+
+00:00:57.000 --> 00:00:59.000
+If I don't write the pass, then the error
+will be thrown
+
+00:00:59.000 --> 00:01:01.000
+It will say write something in front of it
+
+00:01:01.000 --> 00:01:03.000
+But the pass means nothing
+
+00:01:03.000 --> 00:01:05.000
+If I want something, then I can write the
+pass
+
+00:01:05.000 --> 00:01:07.000
+So this is my pass
+
+00:01:07.000 --> 00:01:09.000
+Now what I will do here, I have made a
+class named student
+
+00:01:09.000 --> 00:01:11.000
+I have not made a template in the class
+
+00:01:11.000 --> 00:01:13.000
+I have made a blank template
+
+00:01:13.000 --> 00:01:14.000
+I can do that too
+
+00:01:14.000 --> 00:01:16.000
+Although generally we will not do that
+
+00:01:16.000 --> 00:01:18.000
+We will write something in the class
+
+00:01:18.000 --> 00:01:20.000
+Now what I will do here, I have made two
+students
+
+00:01:20.000 --> 00:01:21.000
+One is Harry
+
+00:01:21.000 --> 00:01:22.000
+And I will make
+
+00:01:22.000 --> 00:01:24.000
+I want to derive from this template
+
+00:01:24.000 --> 00:01:26.000
+So I will write Harry is equal to student
+
+00:01:26.000 --> 00:01:27.000
+Something like this
+
+00:01:27.000 --> 00:01:29.000
+And another student is Larry
+
+00:01:29.000 --> 00:01:31.000
+I will write Larry is equal to student
+
+00:01:31.000 --> 00:01:32.000
+Something like this
+
+00:01:32.000 --> 00:01:34.000
+Now I have made these two different
+objects
+
+00:01:34.000 --> 00:01:36.000
+I will derive from this class
+
+00:01:36.000 --> 00:01:37.000
+I want to tell you again
+
+00:01:37.000 --> 00:01:40.000
+That my class will not always be empty
+
+00:01:40.000 --> 00:01:41.000
+There will be something in it
+
+00:01:41.000 --> 00:01:42.000
+There will be a template in it
+
+00:01:42.000 --> 00:01:44.000
+There will be a blueprint in it
+
+00:01:44.000 --> 00:01:46.000
+There will be some things in it
+
+00:01:46.000 --> 00:01:49.000
+Which will make my work easier
+
+00:01:49.000 --> 00:01:50.000
+But what I will do here
+
+00:01:50.000 --> 00:01:51.000
+I am making it empty
+
+00:01:51.000 --> 00:01:52.000
+I am showing it to you
+
+00:01:52.000 --> 00:01:54.000
+Because this is our first class
+
+00:01:55.000 --> 00:01:56.000
+I have asked you the question
+
+00:01:56.000 --> 00:01:58.000
+Is Harry and Larry two different things?
+
+00:01:58.000 --> 00:02:00.000
+I have also made it equal to student
+
+00:02:00.000 --> 00:02:01.000
+I have also made it equal to student
+
+00:02:01.000 --> 00:02:02.000
+So are they two different things?
+
+00:02:02.000 --> 00:02:03.000
+Obviously not
+
+00:02:04.000 --> 00:02:05.000
+They are two different things
+
+00:02:05.000 --> 00:02:07.000
+We can print these things
+
+00:02:07.000 --> 00:02:08.000
+And find out
+
+00:02:08.000 --> 00:02:09.000
+If I write Harry here
+
+00:02:09.000 --> 00:02:11.000
+And after that I write lambda
+
+00:02:11.000 --> 00:02:12.000
+I write Larry
+
+00:02:12.000 --> 00:02:14.000
+And after that I run it
+
+00:02:14.000 --> 00:02:16.000
+I am printing Harry and Larry
+
+00:02:16.000 --> 00:02:17.000
+So look at this
+
+00:02:17.000 --> 00:02:18.000
+On a different memory location
+
+00:02:18.000 --> 00:02:20.000
+There are two objects of the student
+
+00:02:20.000 --> 00:02:22.000
+The main.student object here
+
+00:02:22.000 --> 00:02:24.000
+And a main.student object here
+
+00:02:24.000 --> 00:02:25.000
+That is
+
+00:02:25.000 --> 00:02:27.000
+There are two different objects
+
+00:02:27.000 --> 00:02:29.000
+This is completely clear
+
+00:02:29.000 --> 00:02:31.000
+I had to clear this first
+
+00:02:31.000 --> 00:02:33.000
+After that I made the instance variables
+
+00:02:33.000 --> 00:02:34.000
+of Harry and Larry
+
+00:02:34.000 --> 00:02:35.000
+So what is this?
+
+00:02:35.000 --> 00:02:37.000
+I have used these new things
+
+00:02:37.000 --> 00:02:40.000
+I will add variables in Harry and Larry
+
+00:02:40.000 --> 00:02:41.000
+Suppose I write here
+
+00:02:41.000 --> 00:02:45.000
+Harry.name is equal to Harry
+
+00:02:45.000 --> 00:02:47.000
+And after that I write
+
+00:02:47.000 --> 00:02:50.000
+Harry.student's salary
+
+00:02:50.000 --> 00:02:51.000
+It is not a salary
+
+00:02:51.000 --> 00:02:52.000
+It is standard
+
+00:02:52.000 --> 00:02:53.000
+It is equal to
+
+00:02:53.000 --> 00:02:54.000
+12
+
+00:02:54.000 --> 00:02:55.000
+It is read in 12 times
+
+00:02:55.000 --> 00:02:57.000
+And after that I write
+
+00:02:57.000 --> 00:02:59.000
+Harry.section
+
+00:02:59.000 --> 00:03:00.000
+It is equal to
+
+00:03:00.000 --> 00:03:02.000
+I have one
+
+00:03:02.000 --> 00:03:03.000
+I keep it like this
+
+00:03:03.000 --> 00:03:05.000
+Now I have added
+
+00:03:05.000 --> 00:03:07.000
+Name, standard and section
+
+00:03:07.000 --> 00:03:09.000
+I have added these three
+
+00:03:09.000 --> 00:03:10.000
+I will run it like this
+
+00:03:10.000 --> 00:03:11.000
+It will run
+
+00:03:11.000 --> 00:03:13.000
+But the most important thing is
+
+00:03:13.000 --> 00:03:15.000
+If I print Harry.name
+
+00:03:15.000 --> 00:03:17.000
+And run it
+
+00:03:17.000 --> 00:03:18.000
+Will I get Harry's name?
+
+00:03:18.000 --> 00:03:20.000
+I have already got Harry's name
+
+00:03:20.000 --> 00:03:21.000
+Along with that
+
+00:03:21.000 --> 00:03:23.000
+If I repeat it with STD
+
+00:03:23.000 --> 00:03:25.000
+I can repeat it with STD
+
+00:03:25.000 --> 00:03:27.000
+I have got 12
+
+00:03:27.000 --> 00:03:28.000
+Along with that
+
+00:03:28.000 --> 00:03:29.000
+Harry.section
+
+00:03:29.000 --> 00:03:30.000
+If I write here
+
+00:03:30.000 --> 00:03:32.000
+I will get Harry's section
+
+00:03:32.000 --> 00:03:33.000
+I will write it
+
+00:03:33.000 --> 00:03:34.000
+I will run it
+
+00:03:34.000 --> 00:03:35.000
+You have seen
+
+00:03:35.000 --> 00:03:37.000
+I have given some variables
+
+00:03:37.000 --> 00:03:38.000
+in this instance
+
+00:03:38.000 --> 00:03:40.000
+I could have done this with Larry
+
+00:03:40.000 --> 00:03:41.000
+There is no need
+
+00:03:41.000 --> 00:03:43.000
+I have given these three variables to
+Larry
+
+00:03:43.000 --> 00:03:46.000
+Larry.std is equal to
+
+00:03:46.000 --> 00:03:48.000
+I can write it in Larry9 class
+
+00:03:48.000 --> 00:03:50.000
+And after that I can print
+
+00:03:50.000 --> 00:03:51.000
+Harry.section
+
+00:03:51.000 --> 00:03:53.000
+And Larry.std
+
+00:03:53.000 --> 00:03:55.000
+I will do Larry.std
+
+00:03:55.000 --> 00:03:57.000
+I will write it and run it
+
+00:03:57.000 --> 00:03:58.000
+And after that I will print it
+
+00:03:58.000 --> 00:03:59.000
+It has got 9
+
+00:03:59.000 --> 00:04:00.000
+Now if you believe
+
+00:04:00.000 --> 00:04:02.000
+Instead of Larry.std
+
+00:04:02.000 --> 00:04:03.000
+I will name Larry
+
+00:04:03.000 --> 00:04:04.000
+Which I have not given
+
+00:04:04.000 --> 00:04:05.000
+And after that I will write it
+
+00:04:05.000 --> 00:04:06.000
+And run it
+
+00:04:06.000 --> 00:04:07.000
+Obviously
+
+00:04:07.000 --> 00:04:09.000
+It will throw an error here
+
+00:04:09.000 --> 00:04:10.000
+It will say
+
+00:04:10.000 --> 00:04:11.000
+It is not the name of the student object
+
+00:04:11.000 --> 00:04:13.000
+Because I have not named Larry
+
+00:04:13.000 --> 00:04:14.000
+But generally
+
+00:04:14.000 --> 00:04:15.000
+What we do here
+
+00:04:15.000 --> 00:04:17.000
+We make a template in our class
+
+00:04:17.000 --> 00:04:18.000
+We make a template
+
+00:04:18.000 --> 00:04:19.000
+We put it in me
+
+00:04:19.000 --> 00:04:20.000
+What should be in it
+
+00:04:20.000 --> 00:04:22.000
+Like name, standard, section
+
+00:04:22.000 --> 00:04:24.000
+What are the subjects
+
+00:04:24.000 --> 00:04:25.000
+Suppose I write here
+
+00:04:25.000 --> 00:04:28.000
+Larry.subject
+
+00:04:28.000 --> 00:04:29.000
+And after that
+
+00:04:29.000 --> 00:04:30.000
+I will make a list here
+
+00:04:30.000 --> 00:04:31.000
+And I will write here
+
+00:04:31.000 --> 00:04:32.000
+Hindi
+
+00:04:32.000 --> 00:04:33.000
+And after that
+
+00:04:33.000 --> 00:04:34.000
+I will write here
+
+00:04:34.000 --> 00:04:35.000
+Physics
+
+00:04:35.000 --> 00:04:36.000
+And after that
+
+00:04:36.000 --> 00:04:38.000
+I will print Larry.subject
+
+00:04:38.000 --> 00:04:39.000
+Subject
+
+00:04:39.000 --> 00:04:40.000
+So there will be a list
+
+00:04:40.000 --> 00:04:41.000
+So it is not that
+
+00:04:41.000 --> 00:04:42.000
+I have to keep everything stringy
+
+00:04:42.000 --> 00:04:43.000
+I can also write a list
+
+00:04:43.000 --> 00:04:45.000
+I can also keep the instance variables
+
+00:04:45.000 --> 00:04:46.000
+I can also keep the integers
+
+00:04:46.000 --> 00:04:47.000
+I can also keep the floating point numbers
+
+00:04:47.000 --> 00:04:48.000
+I can keep everything
+
+00:04:48.000 --> 00:04:50.000
+So this was my
+
+00:04:50.000 --> 00:04:52.000
+Simple student object
+
+00:04:52.000 --> 00:04:54.000
+And two of my student objects
+
+00:04:54.000 --> 00:04:55.000
+I made an instance
+
+00:04:55.000 --> 00:04:56.000
+One was my
+
+00:04:56.000 --> 00:04:58.000
+My Harry instance
+
+00:04:58.000 --> 00:04:59.000
+There was Larry
+
+00:04:59.000 --> 00:05:00.000
+Both of the students
+
+00:05:00.000 --> 00:05:01.000
+Derived in the class
+
+00:05:01.000 --> 00:05:02.000
+Those were the instances
+
+00:05:02.000 --> 00:05:03.000
+After that
+
+00:05:03.000 --> 00:05:04.000
+What we did
+
+00:05:04.000 --> 00:05:05.000
+Standard and section
+
+00:05:05.000 --> 00:05:07.000
+Initialized some instance variables
+
+00:05:07.000 --> 00:05:08.000
+Some values
+
+00:05:08.000 --> 00:05:09.000
+And after that
+
+00:05:09.000 --> 00:05:10.000
+What I did
+
+00:05:10.000 --> 00:05:11.000
+I printed them
+
+00:05:11.000 --> 00:05:12.000
+I hope
+
+00:05:12.000 --> 00:05:13.000
+You have understood
+
+00:05:13.000 --> 00:05:14.000
+My tutorial
+
+00:05:14.000 --> 00:05:15.000
+You will know
+
+00:05:15.000 --> 00:05:16.000
+How to make a class
+
+00:05:16.000 --> 00:05:17.000
+In the coming time
+
+00:05:17.000 --> 00:05:18.000
+I will tell you
+
+00:05:18.000 --> 00:05:19.000
+What are the constructors
+
+00:05:19.000 --> 00:05:20.000
+And
+
+00:05:20.000 --> 00:05:21.000
+One more thing
+
+00:05:21.000 --> 00:05:22.000
+I will tell you
+
+00:05:22.000 --> 00:05:24.000
+How to print them
+
+00:05:24.000 --> 00:05:25.000
+How to print them beautifully
+
+00:05:25.000 --> 00:05:26.000
+There are many things
+
+00:05:26.000 --> 00:05:27.000
+In Obligatory programming
+
+00:05:27.000 --> 00:05:28.000
+I will request you
+
+00:05:28.000 --> 00:05:29.000
+That if you
+
+00:05:29.000 --> 00:05:30.000
+Have not done this playlist
+
+00:05:30.000 --> 00:05:31.000
+Kindly
+
+00:05:31.000 --> 00:05:32.000
+Python Tutorial for Absolute Beginners
+
+00:05:32.000 --> 00:05:33.000
+Do access the playlist
+
+00:05:33.000 --> 00:05:34.000
+of Hindi
+
+00:05:34.000 --> 00:05:35.000
+What will happen to that
+
+00:05:35.000 --> 00:05:36.000
+You will see
+
+00:05:36.000 --> 00:05:37.000
+All the videos
+
+00:05:37.000 --> 00:05:38.000
+And you will be able to see
+
+00:05:38.000 --> 00:05:39.000
+Step by step
+
+00:05:39.000 --> 00:05:40.000
+Like the video
+
+00:05:40.000 --> 00:05:41.000
+If it has benefited you
+
+00:05:41.000 --> 00:05:42.000
+And if you
+
+00:05:42.000 --> 00:05:44.000
+Want to see more videos
+
+00:05:44.000 --> 00:05:45.000
+Like this
+
+00:05:45.000 --> 00:05:46.000
+So you
+
+00:05:46.000 --> 00:05:47.000
+Subscribe to this channel
+
+00:05:47.000 --> 00:05:48.000
+Hit the bell icon
+
+00:05:48.000 --> 00:05:49.000
+So that all the videos
+
+00:05:49.000 --> 00:05:50.000
+Are reached
+
+00:05:50.000 --> 00:05:51.000
+Thank you so much
+
+00:05:51.000 --> 00:05:52.000
+Guys for watching this video
+
+00:05:52.000 --> 00:05:53.000
+And I will see you
+
+00:05:53.000 --> 00:05:54.000
+Next time

@@ -1,0 +1,574 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.374
+Guys, in the last video we have seen a lot
+of things, if you have not accessed my
+
+00:00:04.374 --> 00:00:07.776
+python programming playlist then go to the
+description and put this playlist on the
+
+00:00:07.776 --> 00:00:09.720
+side and see what will happen to it.
+
+00:00:09.720 --> 00:00:14.744
+You will benefit a lot from it. In this
+video I will tell you how you can write a
+
+00:00:14.744 --> 00:00:19.504
+file and what are the ways in which you
+can write, what is the app and mode, I
+
+00:00:19.504 --> 00:00:23.736
+will tell you everything and I will tell
+you step by step, so let's start this
+
+00:00:23.736 --> 00:00:24.136
+video.
+
+00:00:28.100 --> 00:00:32.507
+Guys, in this playlist we have seen a lot
+of things, so if you have not subscribed
+
+00:00:32.507 --> 00:00:35.100
+to this channel yet then do subscribe to
+this channel.
+
+00:00:35.100 --> 00:00:38.500
+What will happen is that this channel will
+not be lost from your YouTube and you will
+
+00:00:38.500 --> 00:00:42.100
+get it back and you will be able to learn
+in the same way as you are learning.
+
+00:00:42.100 --> 00:00:45.100
+Because if you go from track then there
+can be a lot of problems.
+
+00:00:45.100 --> 00:00:49.100
+I come to Pyjama and make a new file and I
+am going to name it here.
+
+00:00:49.100 --> 00:00:51.100
+FileWrite.py.
+
+00:00:51.100 --> 00:00:54.656
+In the previous file, I had named it
+FileWriting, but in that I had told you
+
+00:00:54.656 --> 00:00:55.100
+the reading.
+
+00:00:55.100 --> 00:00:59.100
+So you have ignored the mistakes like
+this. I hope you have done it.
+
+00:00:59.100 --> 00:01:03.100
+I should have named it FileWriting. But it
+doesn't matter, I will rename it.
+
+00:01:03.100 --> 00:01:06.100
+In this video we will learn how to write a
+file.
+
+00:01:06.100 --> 00:01:09.100
+First of all, I want to talk about basic
+writing.
+
+00:01:09.100 --> 00:01:15.050
+If there is a file that you want to make
+and it is called FileHandle, some people
+
+00:01:15.050 --> 00:01:16.100
+call it FilePointer.
+
+00:01:16.100 --> 00:01:21.100
+And the pointer of the C++ is not exactly
+that pointer.
+
+00:01:21.100 --> 00:01:24.100
+So you don't get confused. This file is
+called FileHandle.
+
+00:01:24.100 --> 00:01:27.100
+The one that returns the open is that one.
+
+00:01:27.100 --> 00:01:33.100
+Suppose I write f is equal to open and
+Harry double r y is dot txt.
+
+00:01:33.100 --> 00:01:36.100
+And that's all I had told you.
+
+00:01:36.100 --> 00:01:38.100
+The default mode is read in text.
+
+00:01:38.100 --> 00:01:40.100
+That's why I have to mention the right
+mode here.
+
+00:01:40.100 --> 00:01:43.100
+Now the right and the default will be
+text.
+
+00:01:44.100 --> 00:01:48.100
+Now I will write f dot write here.
+
+00:01:48.100 --> 00:01:52.100
+Harry is very good.
+
+00:01:52.100 --> 00:01:58.100
+And after this I had told you that if you
+have opened the file by mistake,
+
+00:01:58.100 --> 00:02:02.100
+intentionally, then you will have to close
+it by mistake.
+
+00:02:02.100 --> 00:02:06.100
+Because all the resources that are tied up
+with the file will be free.
+
+00:02:06.100 --> 00:02:07.100
+And this is a good practice.
+
+00:02:07.100 --> 00:02:10.833
+Although the garbage collector of Python
+is one that takes care of all these
+
+00:02:10.833 --> 00:02:11.233
+things.
+
+00:02:11.243 --> 00:02:13.100
+But we don't have to go to all those
+things.
+
+00:02:13.100 --> 00:02:15.100
+We have to follow the basic things.
+
+00:02:15.100 --> 00:02:18.100
+And as soon as I tell you the good
+practices, I have to follow them.
+
+00:02:18.100 --> 00:02:22.100
+If I run it correctly, then you will see
+that it has become Harry dot txt.
+
+00:02:22.100 --> 00:02:25.100
+I don't know if it was made or not.
+
+00:02:25.100 --> 00:02:29.100
+But if it was made, then the content will
+be replaced.
+
+00:02:29.100 --> 00:02:31.100
+And if it is made, then it is very good.
+
+00:02:31.100 --> 00:02:34.100
+If I make Harry 2 dot txt, then it will
+become a new file.
+
+00:02:34.100 --> 00:02:35.100
+I will show you here.
+
+00:02:35.100 --> 00:02:38.100
+As you can see, it is still made Harry 2
+dot txt.
+
+00:02:38.100 --> 00:02:40.100
+And this content is also in it.
+
+00:02:40.100 --> 00:02:44.100
+Suppose I want to write something else in
+the next line of Harry 2 dot txt.
+
+00:02:44.100 --> 00:02:45.100
+Then what will I do?
+
+00:02:45.100 --> 00:02:46.100
+Now Harry 2 dot txt is made.
+
+00:02:46.100 --> 00:02:48.100
+I will run this program as many times as
+possible.
+
+00:02:48.100 --> 00:02:49.100
+What will happen next?
+
+00:02:49.100 --> 00:02:51.100
+The content of Harry 2 dot txt is empty.
+
+00:02:51.100 --> 00:02:54.100
+In that, what I have written here is very
+good.
+
+00:02:54.100 --> 00:02:56.100
+It will be printed.
+
+00:02:56.100 --> 00:03:00.100
+But generally, what we want is to append
+in the file.
+
+00:03:00.100 --> 00:03:03.100
+In most of the cases, if you don't know
+the meaning of append,
+
+00:03:03.100 --> 00:03:06.100
+then you have to join any text at the end
+of a file.
+
+00:03:06.100 --> 00:03:11.100
+Suppose I write, I want to join any Harry
+2 dot txt at the end of it.
+
+00:03:11.100 --> 00:03:12.100
+Whatever I am writing here.
+
+00:03:12.100 --> 00:03:13.100
+So what will I do?
+
+00:03:13.100 --> 00:03:15.100
+I will open it in append mode.
+
+00:03:15.100 --> 00:03:16.100
+And I will have to write for that.
+
+00:03:16.100 --> 00:03:19.100
+Now if I run it, then you see it is here.
+
+00:03:19.100 --> 00:03:20.100
+Harry is very good.
+
+00:03:20.100 --> 00:03:22.100
+After that, another Harry is very good.
+
+00:03:22.100 --> 00:03:24.100
+And I will keep running it as many times
+as possible.
+
+00:03:24.100 --> 00:03:25.100
+This is here.
+
+00:03:25.100 --> 00:03:26.100
+Harry is very good.
+
+00:03:26.100 --> 00:03:27.100
+It will be appended.
+
+00:03:27.100 --> 00:03:28.100
+It will be.
+
+00:03:28.100 --> 00:03:32.100
+If I put a backslash and a new line
+character after Harry is very good.
+
+00:03:32.100 --> 00:03:34.100
+Then what will he print in the next line?
+
+00:03:34.100 --> 00:03:36.100
+As you can see here, I have printed a new
+line character.
+
+00:03:36.100 --> 00:03:38.100
+If it will be printed next time, then look
+here.
+
+00:03:38.100 --> 00:03:39.100
+Harry is very good.
+
+00:03:39.100 --> 00:03:40.100
+And someone has printed a new line
+character.
+
+00:03:40.100 --> 00:03:42.100
+If it will be printed next time, then it
+will be printed in the new line.
+
+00:03:42.100 --> 00:03:45.100
+So you can handle it like this.
+
+00:03:45.100 --> 00:03:47.100
+If you want to handle it in a new line.
+
+00:03:47.100 --> 00:03:50.100
+Now what we are going to talk about here
+is that
+
+00:03:50.100 --> 00:03:53.100
+if we want its return value,
+
+00:03:53.100 --> 00:03:56.100
+if we want how many characters we have
+written,
+
+00:03:56.100 --> 00:03:57.100
+then what will we do?
+
+00:03:57.100 --> 00:03:58.100
+It is very simple.
+
+00:03:58.100 --> 00:04:00.100
+You people do a is equal to a.
+
+00:04:00.100 --> 00:04:02.100
+And after that you will print if a is
+equal to a.
+
+00:04:02.100 --> 00:04:06.100
+So the number of characters who have
+written in the file will show us.
+
+00:04:06.100 --> 00:04:08.100
+As you can see here it is 28.
+
+00:04:08.100 --> 00:04:10.100
+This returns how many characters you have
+written in the file.
+
+00:04:10.100 --> 00:04:12.100
+Now if you know I will open it in the
+right mode.
+
+00:04:12.100 --> 00:04:13.100
+So what will happen?
+
+00:04:13.100 --> 00:04:17.100
+The content of it will be purified and
+this file will not be made.
+
+00:04:17.100 --> 00:04:20.865
+In that case, I will see how many
+characters have written in it as a return
+
+00:04:20.865 --> 00:04:21.265
+value.
+
+00:04:21.275 --> 00:04:23.100
+Now my file will be empty.
+
+00:04:23.100 --> 00:04:24.100
+Harry will be very good.
+
+00:04:24.100 --> 00:04:26.100
+Because I have opened it in the right
+mode.
+
+00:04:26.100 --> 00:04:28.100
+The right mode means that whatever is in
+the file,
+
+00:04:28.100 --> 00:04:29.100
+clean it.
+
+00:04:29.100 --> 00:04:31.100
+And whatever is being written, keep it.
+
+00:04:31.100 --> 00:04:34.100
+But append mode means that whatever is in
+the file,
+
+00:04:34.100 --> 00:04:35.100
+keep it.
+
+00:04:35.100 --> 00:04:36.100
+And after that, leave it.
+
+00:04:36.100 --> 00:04:39.100
+So this right mode and append mode I hope
+you understand.
+
+00:04:39.100 --> 00:04:42.100
+And you will also understand that the
+number of characters
+
+00:04:42.100 --> 00:04:44.100
+returns our f.write function.
+
+00:04:44.100 --> 00:04:49.100
+Now let's talk about how we can open any
+file for read and write.
+
+00:04:49.100 --> 00:04:51.100
+Now if I have to open read and write for
+both,
+
+00:04:51.100 --> 00:04:52.100
+then what will I do?
+
+00:04:52.100 --> 00:04:53.100
+Then there is a mode for that.
+
+00:04:53.100 --> 00:04:55.100
+I will comment it out.
+
+00:04:55.100 --> 00:04:58.100
+I will paste this code and copy it and
+paste it here.
+
+00:04:58.100 --> 00:04:59.100
+And I will open it in append mode.
+
+00:04:59.100 --> 00:05:01.100
+And I will change the name of the files
+here.
+
+00:05:01.100 --> 00:05:03.100
+Harry.txt, i2.txt.
+
+00:05:03.100 --> 00:05:04.100
+What will happen to that?
+
+00:05:04.100 --> 00:05:07.100
+Whenever I will give you a code, then you
+will be able to run it well.
+
+00:05:07.100 --> 00:05:08.100
+Now what will I do here?
+
+00:05:08.100 --> 00:05:11.100
+Here I will write about R plus mode.
+
+00:05:11.100 --> 00:05:13.100
+So I will write a work here.
+
+00:05:13.100 --> 00:05:16.100
+Handle, read and write both.
+
+00:05:16.100 --> 00:05:17.100
+Okay, let's zoom in a little.
+
+00:05:17.100 --> 00:05:19.100
+Because you can't see that I haven't
+zoomed in.
+
+00:05:19.100 --> 00:05:21.100
+Handle, read and write both I have written
+here.
+
+00:05:21.100 --> 00:05:23.100
+After that I will write here.
+
+00:05:23.100 --> 00:05:25.100
+f is equal to open.
+
+00:05:25.100 --> 00:05:28.100
+And let's say I have opened Harry 2.
+
+00:05:28.100 --> 00:05:29.100
+Let's say open.
+
+00:05:29.100 --> 00:05:31.100
+And what will I do here?
+
+00:05:31.100 --> 00:05:33.100
+I will specify its mode R plus.
+
+00:05:33.100 --> 00:05:34.100
+Now what is R plus?
+
+00:05:34.100 --> 00:05:37.100
+R plus is that you want to read the file
+
+00:05:37.100 --> 00:05:38.100
+and you want to write in it.
+
+00:05:38.100 --> 00:05:40.100
+I mean that you want to open it in both
+the modes.
+
+00:05:40.100 --> 00:05:42.100
+Now what will happen if you do this?
+
+00:05:42.100 --> 00:05:44.100
+If you do this and after that,
+
+00:05:44.100 --> 00:05:47.100
+let's say you printed F dot read.
+
+00:05:47.100 --> 00:05:49.100
+Then what will you return?
+
+00:05:49.100 --> 00:05:51.100
+This will return the content of this file.
+
+00:05:51.100 --> 00:05:53.100
+Now it says that there is no file named
+Harry 2.
+
+00:05:53.100 --> 00:05:56.100
+Because my file name is Harry2.txt.
+
+00:05:56.100 --> 00:05:58.100
+I will run in it right click.
+
+00:05:58.100 --> 00:06:00.100
+And it says that Harry is very good.
+
+00:06:00.100 --> 00:06:02.100
+Because my Harry is very good in this.
+
+00:06:02.100 --> 00:06:04.100
+Now I think after reading it,
+
+00:06:04.100 --> 00:06:06.100
+I should have written thank you.
+
+00:06:06.100 --> 00:06:07.100
+Then what will I do here?
+
+00:06:07.100 --> 00:06:09.100
+I will write f dot write.
+
+00:06:09.100 --> 00:06:11.100
+And after that I will write thank you.
+
+00:06:11.100 --> 00:06:12.100
+And now you see after that,
+
+00:06:12.100 --> 00:06:13.100
+as soon as I will run it,
+
+00:06:13.100 --> 00:06:15.100
+it will run successfully.
+
+00:06:15.100 --> 00:06:16.100
+Now I will open the file and see.
+
+00:06:16.100 --> 00:06:17.100
+See here thank you is here.
+
+00:06:17.100 --> 00:06:19.100
+So I can open the file once
+
+00:06:19.100 --> 00:06:20.100
+and read and write both.
+
+00:06:20.100 --> 00:06:21.100
+So I have to do this.
+
+00:06:21.100 --> 00:06:23.100
+So I will use this function.
+
+00:06:23.100 --> 00:06:25.100
+So this was our read and write mode.
+
+00:06:25.100 --> 00:06:26.100
+I hope you like this video.
+
+00:06:26.100 --> 00:06:27.100
+If you like it,
+
+00:06:27.100 --> 00:06:28.100
+then like it.
+
+00:06:28.100 --> 00:06:29.100
+Subscribe to the channel.
+
+00:06:29.100 --> 00:06:31.100
+Thank you so much for watching this video.
+
+00:06:31.100 --> 00:06:33.100
+And I will see you next time.

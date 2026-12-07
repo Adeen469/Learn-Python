@@ -1,0 +1,863 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.400
+In the last video, we talked about a lot
+of things.
+
+00:00:02.400 --> 00:00:06.200
+In today's video, I will tell you about
+the request module.
+
+00:00:06.200 --> 00:00:11.427
+The speciality of the request module is
+that you have to watch this video
+
+00:00:11.427 --> 00:00:11.827
+completely
+
+00:00:11.837 --> 00:00:15.400
+and you won't have any questions about the
+request module.
+
+00:00:20.440 --> 00:00:23.640
+So guys, if you haven't accessed my
+playlist,
+
+00:00:23.640 --> 00:00:24.840
+then kindly access it.
+
+00:00:24.840 --> 00:00:27.440
+Because I have designed this course.
+
+00:00:27.440 --> 00:00:29.240
+If you see all these lectures from the
+beginning,
+
+00:00:29.240 --> 00:00:30.840
+then you will benefit the most.
+
+00:00:30.840 --> 00:00:32.640
+So now let's create a new file here.
+
+00:00:32.640 --> 00:00:33.840
+I will name it.
+
+00:00:33.840 --> 00:00:35.640
+I won't name it request.
+
+00:00:35.640 --> 00:00:36.640
+I will name it req.
+
+00:00:36.640 --> 00:00:37.840
+Because this is the name of the request
+module.
+
+00:00:37.840 --> 00:00:41.240
+And the name of the module should not be
+like the name of the file.
+
+00:00:41.240 --> 00:00:44.240
+So guys, if I write here import requests.
+
+00:00:44.240 --> 00:00:46.040
+So to use the request module,
+
+00:00:46.040 --> 00:00:47.840
+first of all, you have to import it.
+
+00:00:47.840 --> 00:00:49.440
+And after importing,
+
+00:00:49.440 --> 00:00:52.240
+I will tell you here that what this
+request module does.
+
+00:00:52.240 --> 00:00:55.440
+So if I come to the internet right now and
+search here,
+
+00:00:55.440 --> 00:01:00.040
+request for humans.
+
+00:01:00.040 --> 00:01:04.240
+So what this module will do is that our
+documentation will come out.
+
+00:01:04.240 --> 00:01:06.240
+In this documentation, they have told a
+lot of things.
+
+00:01:06.240 --> 00:01:07.840
+They have told what the module does.
+
+00:01:07.840 --> 00:01:09.040
+I will tell you.
+
+00:01:09.040 --> 00:01:10.640
+Whenever we work on the internet,
+
+00:01:10.640 --> 00:01:12.840
+then we want to send HTTP requests.
+
+00:01:12.840 --> 00:01:16.640
+And if we want to do this work
+programmatically in our Python program,
+
+00:01:16.640 --> 00:01:21.840
+then what we want is that we can send such
+requests in the middle of our program.
+
+00:01:21.840 --> 00:01:23.640
+And then there are many types of requests.
+
+00:01:23.640 --> 00:01:26.240
+Get, Post, Port, Head, Delete.
+
+00:01:26.240 --> 00:01:28.640
+And after that there are many options like
+this.
+
+00:01:28.640 --> 00:01:30.640
+So these are the things that I will not go
+into here.
+
+00:01:30.640 --> 00:01:33.640
+I will tell you about the get or post
+request.
+
+00:01:33.640 --> 00:01:37.040
+And I will tell you how to take the get
+request and what happens.
+
+00:01:37.040 --> 00:01:39.040
+Look, if I want to take the get request,
+
+00:01:39.040 --> 00:01:42.040
+the main meaning of the get request is
+that
+
+00:01:42.040 --> 00:01:46.040
+I enter into any URL and take its content.
+
+00:01:46.040 --> 00:01:47.540
+Which means if I write here,
+
+00:01:47.540 --> 00:01:49.540
+r is equal to request.get
+
+00:01:49.540 --> 00:01:51.540
+and after that I give the URL,
+
+00:01:51.540 --> 00:01:53.040
+whether it is this URL or not.
+
+00:01:53.040 --> 00:01:54.540
+I can give this URL as well.
+
+00:01:54.540 --> 00:01:57.040
+But I am also going to give you a very
+good example.
+
+00:01:57.140 --> 00:02:00.140
+And that is financialmodelingprep.com.
+
+00:02:00.140 --> 00:02:05.140
+So financialmodelingprep.com is a very
+good website
+
+00:02:05.140 --> 00:02:08.640
+which tells us about the stock prices and
+their API.
+
+00:02:08.640 --> 00:02:10.640
+If you click on the API below,
+
+00:02:10.640 --> 00:02:13.640
+then they get free API, you will get the
+stock price.
+
+00:02:13.640 --> 00:02:15.640
+And it is very special here.
+
+00:02:15.640 --> 00:02:17.640
+You don't have to do anything like this.
+
+00:02:17.640 --> 00:02:20.640
+You need authentication or a token.
+
+00:02:20.640 --> 00:02:23.640
+Simply copy it and paste it in your
+program.
+
+00:02:23.640 --> 00:02:25.640
+And after pasting it, I will enter.
+
+00:02:25.640 --> 00:02:27.640
+If I print here,
+
+00:02:27.640 --> 00:02:29.640
+r.text, then the content in it
+
+00:02:29.640 --> 00:02:31.640
+will be in the text like this.
+
+00:02:31.640 --> 00:02:33.640
+As you can see.
+
+00:02:33.640 --> 00:02:37.640
+Now let me tell you why PrePri came here.
+
+00:02:37.640 --> 00:02:39.640
+I will go to its view page source.
+
+00:02:39.640 --> 00:02:41.640
+PrePri is written here.
+
+00:02:41.640 --> 00:02:43.640
+So it is coming like this.
+
+00:02:43.640 --> 00:02:45.640
+And you will get the source of it.
+
+00:02:45.640 --> 00:02:47.640
+If you add a random URL,
+
+00:02:47.640 --> 00:02:49.640
+then you will get HTML content.
+
+00:02:49.640 --> 00:02:51.640
+So if you try all those things.
+
+00:02:51.640 --> 00:02:53.640
+And with this,
+
+00:02:53.640 --> 00:02:56.640
+if I read the documentation here.
+
+00:02:56.640 --> 00:02:58.640
+And I will change it.
+
+00:02:58.640 --> 00:03:00.640
+Whatever they have given.
+
+00:03:00.640 --> 00:03:02.640
+Apple or whatever I want to take.
+
+00:03:02.640 --> 00:03:04.640
+I can change it by looking at the code.
+
+00:03:04.640 --> 00:03:06.640
+So that is not a big challenge.
+
+00:03:06.640 --> 00:03:08.640
+This is the second thing.
+
+00:03:08.640 --> 00:03:10.640
+Now I will come back.
+
+00:03:10.640 --> 00:03:14.640
+And I will tell you what is the request
+with it.
+
+00:03:14.640 --> 00:03:16.640
+This is our post request.
+
+00:03:16.640 --> 00:03:18.640
+Post request is very important.
+
+00:03:18.640 --> 00:03:21.640
+Because post request is generally not
+cash.
+
+00:03:21.640 --> 00:03:23.640
+Now I will not enter web development.
+
+00:03:23.640 --> 00:03:25.640
+Because I have made a separate series of
+web development.
+
+00:03:25.640 --> 00:03:27.640
+And I will tell you in the coming videos.
+
+00:03:27.640 --> 00:03:29.640
+How you will go there after this series.
+
+00:03:29.640 --> 00:03:31.640
+This series will be over.
+
+00:03:31.640 --> 00:03:33.640
+But now I will tell you.
+
+00:03:33.640 --> 00:03:35.640
+The basic thing that I am telling you.
+
+00:03:35.640 --> 00:03:38.640
+Get request simply is that you want to
+bring content from a URL.
+
+00:03:38.640 --> 00:03:40.640
+That is a get request.
+
+00:03:40.640 --> 00:03:42.640
+But post request is a special kind of
+request.
+
+00:03:42.640 --> 00:03:44.640
+Whose KPI is an endpoint.
+
+00:03:44.640 --> 00:03:47.640
+And along with that you have to send some
+data.
+
+00:03:47.640 --> 00:03:49.640
+Along with that.
+
+00:03:49.640 --> 00:03:51.640
+Our end point is something URL.
+
+00:03:51.640 --> 00:03:54.640
+So here I have to send post request.
+
+00:03:54.640 --> 00:03:56.640
+So I can write here.
+
+00:03:56.640 --> 00:03:58.640
+I have written URL is equal to.
+
+00:03:58.640 --> 00:04:00.640
+My URL is
+
+00:04:00.640 --> 00:04:04.640
+www.something.com
+
+00:04:04.640 --> 00:04:06.640
+Along with that I will write data.
+
+00:04:06.640 --> 00:04:07.640
+What will happen in data?
+
+00:04:07.640 --> 00:04:09.640
+My data will be dictionary.
+
+00:04:09.640 --> 00:04:11.640
+And what will I write in that dictionary?
+
+00:04:11.640 --> 00:04:12.640
+I will put it in that dictionary.
+
+00:04:12.640 --> 00:04:14.640
+P1 is my point 1.
+
+00:04:14.640 --> 00:04:16.640
+Which is 4.
+
+00:04:16.640 --> 00:04:18.640
+And then I want to send it.
+
+00:04:18.640 --> 00:04:20.640
+P1 is my point 8.
+
+00:04:20.640 --> 00:04:22.640
+And here I will put com obviously.
+
+00:04:22.640 --> 00:04:24.640
+I want to send all the parameters.
+
+00:04:24.640 --> 00:04:26.640
+Parameter 1, Parameter 2.
+
+00:04:26.640 --> 00:04:27.640
+What will I do after this?
+
+00:04:27.640 --> 00:04:28.640
+I can write here.
+
+00:04:28.640 --> 00:04:30.640
+R2 is equal to
+
+00:04:30.640 --> 00:04:31.640
+request.post.
+
+00:04:31.640 --> 00:04:33.640
+And after that I will give URL.
+
+00:04:33.640 --> 00:04:34.640
+I will give URL.
+
+00:04:34.640 --> 00:04:35.640
+My URL is my variable.
+
+00:04:35.640 --> 00:04:37.640
+So I will write URL.
+
+00:04:37.640 --> 00:04:39.640
+And after that I will give data.
+
+00:04:39.640 --> 00:04:41.640
+And I will write it like this.
+
+00:04:41.640 --> 00:04:43.640
+I will say URL is equal to URL.
+
+00:04:43.640 --> 00:04:46.640
+And data is equal to data.
+
+00:04:46.640 --> 00:04:49.640
+Because the URL and data is this function.
+
+00:04:49.640 --> 00:04:51.640
+The post function is taking it.
+
+00:04:51.640 --> 00:04:53.640
+So data is equal to data.
+
+00:04:53.640 --> 00:04:55.640
+And what will I get if I do this?
+
+00:04:55.640 --> 00:04:56.640
+I will get a response.
+
+00:04:56.640 --> 00:04:58.640
+And what will I do to get a response?
+
+00:04:58.640 --> 00:04:59.640
+I will take the same response.
+
+00:04:59.640 --> 00:05:01.640
+As I took the help of get request.
+
+00:05:01.640 --> 00:05:03.640
+So here I wrote
+
+00:05:03.640 --> 00:05:05.640
+r.text here.
+
+00:05:05.640 --> 00:05:07.640
+Now I want to know the status code.
+
+00:05:07.640 --> 00:05:08.640
+What status code?
+
+00:05:08.640 --> 00:05:10.640
+I will not tell much about the status code
+here.
+
+00:05:10.640 --> 00:05:12.640
+You can go to Google.
+
+00:05:12.640 --> 00:05:14.640
+You can write there.
+
+00:05:14.640 --> 00:05:16.640
+Http status code.
+
+00:05:16.640 --> 00:05:18.640
+And as you will write it.
+
+00:05:18.640 --> 00:05:19.640
+You will get it.
+
+00:05:19.640 --> 00:05:21.640
+We will do different status codes.
+
+00:05:21.640 --> 00:05:23.640
+What is the status code of success.
+
+00:05:23.640 --> 00:05:26.640
+And 200 means request is ok.
+
+00:05:26.640 --> 00:05:28.640
+201 means request is complete.
+
+00:05:28.640 --> 00:05:29.640
+And new resource is created.
+
+00:05:29.640 --> 00:05:31.640
+These are all the codes.
+
+00:05:31.640 --> 00:05:32.640
+You can see.
+
+00:05:32.640 --> 00:05:33.640
+You will get a very good website.
+
+00:05:33.640 --> 00:05:35.640
+You will come out when you will search on
+Google.
+
+00:05:35.640 --> 00:05:37.640
+So here if I print its status code.
+
+00:05:37.640 --> 00:05:38.640
+I will run it.
+
+00:05:38.640 --> 00:05:39.640
+So you will see here.
+
+00:05:39.640 --> 00:05:40.640
+Here it is coming like this.
+
+00:05:40.640 --> 00:05:41.640
+Because it doesn't have any meaning.
+
+00:05:41.640 --> 00:05:43.640
+So I have commented it.
+
+00:05:43.640 --> 00:05:44.640
+If I run the status code.
+
+00:05:44.640 --> 00:05:45.640
+Then my status code will be printed.
+
+00:05:45.640 --> 00:05:46.640
+But before that.
+
+00:05:46.640 --> 00:05:47.640
+You will get request.
+
+00:05:47.640 --> 00:05:49.640
+Here status code is 200.
+
+00:05:49.640 --> 00:05:51.640
+So status code 200 means
+
+00:05:51.640 --> 00:05:52.640
+request was ok.
+
+00:05:52.640 --> 00:05:53.640
+Everything was correct.
+
+00:05:53.640 --> 00:05:55.640
+So I want you to explore
+
+00:05:55.640 --> 00:05:57.640
+the request model in the same way.
+
+00:05:57.640 --> 00:05:58.640
+Now there is a put request.
+
+00:05:58.640 --> 00:06:00.640
+If you work with elastic search.
+
+00:06:00.640 --> 00:06:02.640
+Which you might not do.
+
+00:06:02.640 --> 00:06:03.640
+If this is your first program.
+
+00:06:03.640 --> 00:06:04.640
+So I will tell you.
+
+00:06:04.640 --> 00:06:05.640
+Don't worry.
+
+00:06:05.640 --> 00:06:07.640
+You should know that
+
+00:06:07.640 --> 00:06:09.640
+there is a module called request.
+
+00:06:09.640 --> 00:06:11.640
+How do you do request.
+
+00:06:11.640 --> 00:06:12.640
+How do you do request.
+
+00:06:12.640 --> 00:06:14.640
+If someone asks you to send
+
+00:06:14.640 --> 00:06:16.640
+my end point to this data
+
+00:06:16.640 --> 00:06:17.640
+and I will send the response.
+
+00:06:17.640 --> 00:06:18.640
+Now how do you do this
+
+00:06:18.640 --> 00:06:19.640
+post request.
+
+00:06:19.640 --> 00:06:20.640
+Now what happens.
+
+00:06:20.640 --> 00:06:21.640
+There is a limit in get request.
+
+00:06:21.640 --> 00:06:22.640
+Now there is a URL.
+
+00:06:22.640 --> 00:06:23.640
+Get request.
+
+00:06:23.640 --> 00:06:24.640
+And that URL browser
+
+00:06:24.640 --> 00:06:25.640
+also saves in its history.
+
+00:06:25.640 --> 00:06:26.640
+If you want the browser
+
+00:06:26.640 --> 00:06:27.640
+not to save in its history.
+
+00:06:27.640 --> 00:06:28.640
+URL.
+
+00:06:28.640 --> 00:06:29.640
+Then you use
+
+00:06:29.640 --> 00:06:30.640
+post request.
+
+00:06:30.640 --> 00:06:31.640
+Because in that
+
+00:06:31.640 --> 00:06:32.640
+there are passwords or
+
+00:06:32.640 --> 00:06:33.640
+such things.
+
+00:06:33.640 --> 00:06:34.640
+You can't send it in URL.
+
+00:06:34.640 --> 00:06:35.640
+Because of get request.
+
+00:06:35.640 --> 00:06:36.640
+So we send it
+
+00:06:36.640 --> 00:06:38.640
+because of post request.
+
+00:06:38.640 --> 00:06:39.640
+Now what happens here.
+
+00:06:39.640 --> 00:06:40.640
+There is a URL endpoint.
+
+00:06:40.640 --> 00:06:41.640
+There is data.
+
+00:06:41.640 --> 00:06:42.640
+The parameters of the data
+
+00:06:42.640 --> 00:06:44.640
+go to the server.
+
+00:06:44.640 --> 00:06:46.640
+The IP which is pointing to the
+
+00:06:46.640 --> 00:06:47.640
+IP which is pointing to the server
+
+00:06:47.640 --> 00:06:48.640
+goes there.
+
+00:06:48.640 --> 00:06:49.640
+And it hits the server.
+
+00:06:49.640 --> 00:06:51.640
+And after hitting the server
+
+00:06:51.640 --> 00:06:52.640
+what happens is that
+
+00:06:52.640 --> 00:06:53.640
+it sends a response.
+
+00:06:53.640 --> 00:06:55.640
+Suppose Facebook.com.
+
+00:06:55.640 --> 00:06:56.640
+You have given your user ID
+
+00:06:56.640 --> 00:06:57.640
+and password to Facebook.com.
+
+00:06:57.640 --> 00:06:58.640
+What will you do.
+
+00:06:58.640 --> 00:06:59.640
+It will validate it.
+
+00:06:59.640 --> 00:07:00.640
+That there is no
+
+00:07:00.640 --> 00:07:01.640
+email ID or password
+
+00:07:01.640 --> 00:07:02.640
+in your database.
+
+00:07:02.640 --> 00:07:04.640
+All this will be in the back end.
+
+00:07:04.640 --> 00:07:05.640
+And you send the data
+
+00:07:05.640 --> 00:07:06.640
+with post request.
+
+00:07:06.640 --> 00:07:07.640
+After that there will be a
+
+00:07:07.640 --> 00:07:08.640
+response back to the slot.
+
+00:07:08.640 --> 00:07:09.640
+And what will be the response.
+
+00:07:09.640 --> 00:07:10.640
+The response request.
+
+00:07:10.640 --> 00:07:12.640
+You can take it from
+
+00:07:12.640 --> 00:07:13.640
+your bison program
+
+00:07:13.640 --> 00:07:14.640
+request.post.
+
+00:07:14.640 --> 00:07:15.640
+Because of this.
+
+00:07:15.640 --> 00:07:16.640
+So I want you to
+
+00:07:16.640 --> 00:07:17.640
+explore it yourself.
+
+00:07:17.640 --> 00:07:19.640
+And read the documentation
+
+00:07:19.640 --> 00:07:21.640
+of this request.
+
+00:07:21.640 --> 00:07:23.640
+If you want to see more of it.
+
+00:07:23.640 --> 00:07:25.640
+Because it is a very interesting
+
+00:07:25.640 --> 00:07:26.640
+module.
+
+00:07:26.640 --> 00:07:27.640
+And I want you to know
+
+00:07:27.640 --> 00:07:28.640
+more about it.
+
+00:07:28.640 --> 00:07:30.640
+Now here I want to
+
+00:07:30.640 --> 00:07:32.640
+give you a small task.
+
+00:07:32.640 --> 00:07:33.640
+That task is
+
+00:07:33.640 --> 00:07:34.640
+that you search
+
+00:07:34.640 --> 00:07:36.640
+any free API
+
+00:07:36.640 --> 00:07:37.640
+and send a post request
+
+00:07:37.640 --> 00:07:39.640
+and make a program.
+
+00:07:39.640 --> 00:07:40.640
+You will send a post request.
+
+00:07:40.640 --> 00:07:41.640
+If you don't
+
+00:07:41.640 --> 00:07:42.640
+want to share your API.
+
+00:07:42.640 --> 00:07:43.640
+Then you can
+
+00:07:43.640 --> 00:07:44.640
+put the API is equal to
+
+00:07:44.640 --> 00:07:45.640
+XXX.
+
+00:07:45.640 --> 00:07:46.640
+So I will understand
+
+00:07:46.640 --> 00:07:47.640
+that your API
+
+00:07:47.640 --> 00:07:48.640
+was here.
+
+00:07:48.640 --> 00:07:49.640
+And you do something
+
+00:07:49.640 --> 00:07:50.640
+and write it in your computer.
+
+00:07:50.640 --> 00:07:51.640
+Tell me in the comment section
+
+00:07:51.640 --> 00:07:52.640
+too.
+
+00:07:52.640 --> 00:07:53.640
+That you are not
+
+00:07:53.640 --> 00:07:54.640
+shocked to make a
+
+00:07:54.640 --> 00:07:55.640
+program like this.
+
+00:07:55.640 --> 00:07:56.640
+If you are.
+
+00:07:56.640 --> 00:07:57.640
+Then tell me.
+
+00:07:57.640 --> 00:07:58.640
+And all the people who
+
+00:07:58.640 --> 00:07:59.640
+will comment.
+
+00:07:59.640 --> 00:08:00.640
+I will give you a heart.
+
+00:08:00.640 --> 00:08:01.640
+So if you
+
+00:08:01.640 --> 00:08:02.640
+haven't done python programming
+
+00:08:02.640 --> 00:08:03.640
+yet.
+
+00:08:03.640 --> 00:08:04.640
+Then do it.
+
+00:08:04.640 --> 00:08:05.640
+And that's all in this video.
+
+00:08:05.640 --> 00:08:06.640
+Thank you so much guys
+
+00:08:06.640 --> 00:08:07.640
+for watching this video.
+
+00:08:07.640 --> 00:08:08.640
+And I will see you next time.

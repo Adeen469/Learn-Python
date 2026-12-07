@@ -1,0 +1,500 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.500
+So guys, it's time to make an exercise,
+which means you have to solve it
+
+00:00:05.500 --> 00:00:08.900
+So I will do exercise 8.p when I make a
+file
+
+00:00:08.900 --> 00:00:13.400
+So I will write ex8 and then I will give
+an interval, Python file will
+
+00:00:13.400 --> 00:00:14.300
+automatically be made
+
+00:00:14.300 --> 00:00:17.700
+Now here the name of this exercise is very
+interesting, its name is
+
+00:00:17.700 --> 00:00:22.800
+Oh soldier, pre-tify my folder
+
+00:00:22.800 --> 00:00:25.100
+Now what does this mean, what is written
+here
+
+00:00:25.100 --> 00:00:27.300
+I will tell you the problem statement
+
+00:00:27.300 --> 00:00:30.600
+The problem statement is that you have a
+folder
+
+00:00:30.600 --> 00:00:32.600
+The path of that folder is given to you
+
+00:00:32.600 --> 00:00:34.600
+So the path of the folder is given to you
+
+00:00:34.600 --> 00:00:37.100
+You have to take the path of that folder
+as input
+
+00:00:37.100 --> 00:00:38.600
+You have to make a function
+
+00:00:38.600 --> 00:00:40.100
+What will that function do?
+
+00:00:40.100 --> 00:00:43.300
+The path of that folder will take as
+input, full path will take as string input
+
+00:00:43.300 --> 00:00:47.300
+After taking the string input, it will
+look at all its files
+
+00:00:47.300 --> 00:00:50.300
+Along with that, you have to give an input
+path
+
+00:00:50.300 --> 00:00:53.300
+One file, dictionary file
+
+00:00:53.300 --> 00:00:57.987
+Dictionary file means that there will be
+those words that you don't have to play
+
+00:00:57.987 --> 00:00:58.387
+with
+
+00:00:58.397 --> 00:01:00.300
+You don't have to change that word
+
+00:01:00.300 --> 00:01:02.300
+And there will be one more thing in the
+input
+
+00:01:02.300 --> 00:01:05.300
+And there will be one file format
+
+00:01:05.300 --> 00:01:09.300
+Like I give you an example, what I have
+done here
+
+00:01:09.300 --> 00:01:10.300
+There will be one file format
+
+00:01:10.300 --> 00:01:12.300
+I will explain you the problem statement
+properly
+
+00:01:12.300 --> 00:01:15.300
+Suppose you made a function called soldier
+
+00:01:15.300 --> 00:01:17.300
+It will take a path
+
+00:01:17.300 --> 00:01:19.300
+Suppose I gave this path, its c
+
+00:01:19.300 --> 00:01:20.300
+After that it will take a file
+
+00:01:20.300 --> 00:01:23.300
+Suppose I gave you harry.txt
+
+00:01:23.300 --> 00:01:25.300
+After that it will take a format
+
+00:01:25.300 --> 00:01:27.300
+Suppose I gave you jpg
+
+00:01:27.300 --> 00:01:29.300
+Now by taking these three inputs
+
+00:01:29.300 --> 00:01:33.300
+All the folders will first capitalize on
+the first letter
+
+00:01:33.300 --> 00:01:37.300
+But if the name of your file
+
+00:01:37.300 --> 00:01:40.300
+There is a word in it that is present in
+harry.txt
+
+00:01:40.300 --> 00:01:42.300
+How does harry.txt look like?
+
+00:01:42.300 --> 00:01:44.300
+What is in harry.txt?
+
+00:01:44.300 --> 00:01:45.300
+Your file can be any
+
+00:01:45.300 --> 00:01:47.300
+It is not necessary if you are harry.txt
+
+00:01:47.300 --> 00:01:49.300
+There are some words in the file
+
+00:01:49.300 --> 00:01:50.300
+Suppose this can be
+
+00:01:50.300 --> 00:01:52.300
+That can be
+
+00:01:52.300 --> 00:01:53.300
+It can be normal
+
+00:01:53.300 --> 00:01:54.300
+There are words like this
+
+00:01:54.300 --> 00:01:55.300
+And everything is in lower case
+
+00:01:55.300 --> 00:01:57.300
+I have put it in lower case
+
+00:01:57.300 --> 00:01:58.300
+So it is in lower case
+
+00:01:58.300 --> 00:02:01.300
+So here it will be that or normal
+
+00:02:01.300 --> 00:02:04.300
+Now if you want to do this, that, normal
+type of words
+
+00:02:04.300 --> 00:02:05.300
+You don't have to change them
+
+00:02:05.300 --> 00:02:06.300
+Apart from that
+
+00:02:06.300 --> 00:02:10.300
+You have to capitalize all the first
+letters of words
+
+00:02:10.300 --> 00:02:13.300
+And after that you have to rename all the
+files
+
+00:02:13.300 --> 00:02:15.300
+Now you don't have to do anything with jpg
+files
+
+00:02:15.300 --> 00:02:17.300
+Whatever format is given here
+
+00:02:17.300 --> 00:02:18.300
+You don't have to do anything with it
+
+00:02:18.300 --> 00:02:19.300
+What you have to do is
+
+00:02:19.300 --> 00:02:23.300
+You have to name all the files of this
+format from 1 to 100
+
+00:02:23.300 --> 00:02:25.300
+If you have 100 files from 1 to 100
+
+00:02:25.300 --> 00:02:28.300
+Or if you have jpg file
+
+00:02:28.300 --> 00:02:29.300
+If you have 10
+
+00:02:29.300 --> 00:02:31.300
+Suppose something is .jpg
+
+00:02:31.300 --> 00:02:33.300
+And the second file is .jpg
+
+00:02:33.300 --> 00:02:34.300
+So what will you do?
+
+00:02:34.300 --> 00:02:35.300
+You will read all of them
+
+00:02:35.300 --> 00:02:37.300
+One of them will give 1.jpg name
+
+00:02:37.300 --> 00:02:38.300
+One of them will give 2.jpg name
+
+00:02:38.300 --> 00:02:40.300
+And the number of files will be given
+
+00:02:40.300 --> 00:02:42.300
+So this is our problem statement
+
+00:02:42.300 --> 00:02:43.300
+Let me tell you once
+
+00:02:43.300 --> 00:02:44.300
+You have to write a function
+
+00:02:44.300 --> 00:02:46.300
+Which will take a path
+
+00:02:46.300 --> 00:02:47.300
+What will it take after that
+
+00:02:47.300 --> 00:02:49.300
+It will take the name of a file
+
+00:02:49.300 --> 00:02:51.300
+In which there will be some words
+
+00:02:51.300 --> 00:02:54.300
+Which will be broken from new line
+characters
+
+00:02:54.300 --> 00:02:56.300
+And after that it will take a file format
+
+00:02:56.300 --> 00:02:57.300
+Now what you have to do is
+
+00:02:57.300 --> 00:03:00.300
+You don't have to touch all the files in
+this folder
+
+00:03:00.300 --> 00:03:03.300
+You have to touch all the files in this
+folder
+
+00:03:03.300 --> 00:03:05.300
+And the files
+
+00:03:05.300 --> 00:03:08.300
+If you consider that their first letter is
+not capitalized
+
+00:03:08.300 --> 00:03:11.300
+You have to capitalize their first letter
+
+00:03:11.300 --> 00:03:13.300
+After that what you have to do is
+
+00:03:13.300 --> 00:03:15.300
+If there is any format of .jpg
+
+00:03:15.300 --> 00:03:17.300
+In any of the files of that format
+
+00:03:17.300 --> 00:03:19.300
+Take them from 1 to 100
+
+00:03:19.300 --> 00:03:21.300
+Or the number of their number
+
+00:03:21.300 --> 00:03:23.300
+If there are 1 lakh files
+
+00:03:23.300 --> 00:03:26.300
+Then take them from 1.jpg, 2.jpg, 3.jpg
+
+00:03:26.300 --> 00:03:28.300
+And rename them
+
+00:03:28.300 --> 00:03:29.300
+And what will happen to that?
+
+00:03:29.300 --> 00:03:30.300
+The folder will look good
+
+00:03:30.300 --> 00:03:32.300
+Because in the first folder
+
+00:03:32.300 --> 00:03:33.300
+There are some files like
+
+00:03:33.300 --> 00:03:34.300
+My folder is dirty
+
+00:03:34.300 --> 00:03:37.300
+Abstract, bc.py, args, kw.py
+
+00:03:37.300 --> 00:03:39.300
+If you capitalize their first letter
+
+00:03:39.300 --> 00:03:40.300
+Then it will look good
+
+00:03:40.300 --> 00:03:42.300
+Organized type
+
+00:03:42.300 --> 00:03:43.300
+But sometimes what happens is
+
+00:03:43.300 --> 00:03:46.300
+I don't want my first letter to be
+capitalized
+
+00:03:46.300 --> 00:03:48.300
+Because if I am writing a model name
+
+00:03:48.300 --> 00:03:50.300
+Or I am writing something that I don't
+want to capitalize
+
+00:03:50.300 --> 00:03:51.300
+For any reason
+
+00:03:51.300 --> 00:03:53.300
+Then I will put it in hd.txt
+
+00:03:53.300 --> 00:03:54.300
+Or I will put it in any file
+
+00:03:54.300 --> 00:03:56.300
+Whatever you are giving as an input
+
+00:03:56.300 --> 00:03:58.300
+This function
+
+00:03:58.300 --> 00:04:00.300
+And it will prettify the folder
+
+00:04:00.300 --> 00:04:01.300
+So do try this
+
+00:04:01.300 --> 00:04:03.300
+And here I would like to announce one
+thing
+
+00:04:03.300 --> 00:04:06.300
+All the people who will write in their
+comments
+
+00:04:06.300 --> 00:04:07.300
+Give me a heart
+
+00:04:07.300 --> 00:04:08.300
+I will give a heart to all of them
+
+00:04:08.300 --> 00:04:10.300
+And this is what I am doing
+
+00:04:10.300 --> 00:04:11.300
+Because if you have watched this video
+
+00:04:11.300 --> 00:04:13.300
+And if you write this with your comment
+
+00:04:13.300 --> 00:04:14.300
+Give me a heart
+
+00:04:14.300 --> 00:04:15.300
+I will post the solution later
+
+00:04:15.300 --> 00:04:16.300
+Write something else
+
+00:04:16.300 --> 00:04:17.300
+Write only this much
+
+00:04:17.300 --> 00:04:18.300
+Give me a heart
+
+00:04:18.300 --> 00:04:20.300
+And I will definitely give you a heart
+
+00:04:20.300 --> 00:04:22.300
+That will be an interaction between us
+
+00:04:22.300 --> 00:04:24.300
+And I want to interact with you
+
+00:04:24.300 --> 00:04:25.300
+I will meet you
+
+00:04:25.300 --> 00:04:28.300
+I will be waiting for your solutions
+
+00:04:28.300 --> 00:04:31.300
+I want you to solve it as soon as possible
+
+00:04:31.300 --> 00:04:33.300
+And that person
+
+00:04:33.300 --> 00:04:35.300
+Who is going to get a shout out in his
+solution video
+
+00:04:35.300 --> 00:04:36.300
+Because as you know
+
+00:04:36.300 --> 00:04:37.300
+I give a shout out
+
+00:04:37.300 --> 00:04:38.300
+I read comments
+
+00:04:38.300 --> 00:04:40.300
+Whenever there is a solution
+
+00:04:40.300 --> 00:04:41.300
+For this kind of problem
+
+00:04:41.300 --> 00:04:43.300
+So this is our 8th exercise
+
+00:04:43.300 --> 00:04:45.300
+We are half way done
+
+00:04:45.300 --> 00:04:47.300
+If you have not access to python
+programming yet
+
+00:04:47.300 --> 00:04:48.300
+Then you can write
+
+00:04:48.300 --> 00:04:49.300
+Because from the beginning
+
+00:04:49.300 --> 00:04:51.300
+Everything will come to know
+
+00:04:51.300 --> 00:04:52.300
+I want that
+
+00:04:52.300 --> 00:04:54.300
+The way 9,800 people have viewed
+
+00:04:54.300 --> 00:04:56.300
+The playlist is still a few days
+
+00:04:56.300 --> 00:04:58.300
+And you should also become one of them
+
+00:04:58.300 --> 00:05:00.300
+And see it from the playlist
+
+00:05:00.300 --> 00:05:02.300
+Because I have designed it
+
+00:05:02.300 --> 00:05:04.300
+That you will see it from the playlist
+
+00:05:04.300 --> 00:05:07.300
+So don't forget to like this video in
+today's video
+
+00:05:07.300 --> 00:05:08.300
+Thank you so much guys
+
+00:05:08.300 --> 00:05:09.300
+For watching this video
+
+00:05:09.300 --> 00:05:11.300
+I will see you next time

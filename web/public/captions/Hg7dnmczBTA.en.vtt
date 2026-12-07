@@ -1,0 +1,643 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.064
+So guys in our last video we talked about
+why we make classes and what is object
+
+00:00:05.064 --> 00:00:05.660
+oriented programming
+
+00:00:05.660 --> 00:00:11.289
+We made a class here called student and we
+made two of its objects and we made some
+
+00:00:11.289 --> 00:00:12.540
+instance variables of both
+
+00:00:12.540 --> 00:00:16.093
+The purpose of today's video is to make
+you understand the difference between
+
+00:00:16.093 --> 00:00:17.460
+instance variables and class variables
+
+00:00:17.460 --> 00:00:21.100
+So for this I will make a new file here
+and I will name it OOPS2
+
+00:00:21.100 --> 00:00:24.100
+I will make a file in the name of Python
+file OOPS2
+
+00:00:24.100 --> 00:00:26.740
+And here I will make a class called
+employee
+
+00:00:26.740 --> 00:00:32.020
+So without wasting time here I will make a
+class CLA double S sorry
+
+00:00:32.020 --> 00:00:36.260
+We should at least get the spelling right
+
+00:00:36.260 --> 00:00:41.096
+Now here you will see that whenever I make
+a class I am starting with the name
+
+00:00:41.096 --> 00:00:41.496
+capital
+
+00:00:41.506 --> 00:00:44.980
+This is a good practice, this is a
+convention and it is very important to
+
+00:00:44.980 --> 00:00:45.460
+follow it
+
+00:00:45.460 --> 00:00:49.808
+Because if you are giving your
+contribution in open source community then
+
+00:00:49.808 --> 00:00:51.620
+it will be very good
+
+00:00:51.620 --> 00:00:55.700
+Now what I will do here is I will write a
+pass
+
+00:00:55.700 --> 00:00:59.780
+And after writing a pass I will make two
+employees of Harry and Rohan
+
+00:00:59.780 --> 00:01:03.700
+So I will make one employee object like
+this to Harry and I will make one to Rohan
+
+00:01:03.700 --> 00:01:07.780
+And Rohan is equal to I will write it back
+to employee
+
+00:01:07.780 --> 00:01:11.118
+In my last video I told you that these are
+two different objects and I printed it and
+
+00:01:11.118 --> 00:01:11.860
+showed it to you
+
+00:01:11.860 --> 00:01:15.993
+But what I will do next time I will give a
+name to Harry and I will say Harry dot
+
+00:01:15.993 --> 00:01:16.820
+name is equal to
+
+00:01:16.820 --> 00:01:22.660
+Harry i.e. Harry's name and Rohan dot name
+is equal to Rohan's name
+
+00:01:22.660 --> 00:01:25.620
+So here I gave Harry's name and Rohan's
+name
+
+00:01:25.620 --> 00:01:29.620
+I gave these two things and after that I
+will write salary and I will do the work
+
+00:01:29.620 --> 00:01:37.802
+First I will write dot salary is equal to
+455 and after that I will write dot role
+
+00:01:37.802 --> 00:01:39.620
+is equal to instructor
+
+00:01:39.620 --> 00:01:42.491
+Now you might be wondering why I didn't
+write Harry dot, why did I write it like
+
+00:01:42.491 --> 00:01:42.891
+this
+
+00:01:42.901 --> 00:01:47.620
+Actually I want to waste my copy, don't
+look at your alas habits
+
+00:01:47.620 --> 00:01:52.580
+Now what I will do here is I will write
+Rohan and here I will write Rohan
+
+00:01:52.580 --> 00:01:57.540
+And after that I will write Harry and
+after that I will write Harry again
+
+00:01:57.540 --> 00:02:02.340
+Now suppose that after that I will print
+anything, I will change the value and here
+
+00:02:02.340 --> 00:02:03.540
+I will student Rohan
+
+00:02:03.540 --> 00:02:08.683
+And after that I will write print, as soon
+as I will write print and I will write
+
+00:02:08.683 --> 00:02:09.540
+Rohan dot name
+
+00:02:09.540 --> 00:02:12.580
+Then Rohan's name will be printed if I run
+this program
+
+00:02:12.580 --> 00:02:17.044
+As you can see here and if I will write
+Harry's name or suppose that I will write
+
+00:02:17.044 --> 00:02:17.540
+Harry's salary
+
+00:02:17.540 --> 00:02:20.580
+Suppose that I have written Harry dot
+salary
+
+00:02:20.580 --> 00:02:24.580
+Then what will happen? Harry's salary will
+be printed and there is nothing new
+
+00:02:24.580 --> 00:02:28.580
+Now the salary of Harry and Rohan's salary
+is Rohan's property
+
+00:02:28.580 --> 00:02:32.580
+That is the own source of this object,
+that is the own variables of this object
+
+00:02:32.580 --> 00:02:35.980
+This is the property of this object, there
+is no meaning of this class, it is not
+
+00:02:35.980 --> 00:02:36.580
+found in inheritance
+
+00:02:36.580 --> 00:02:42.580
+Now what you have to do is that if you
+write Harry dot name is equal to Harry
+
+00:02:42.580 --> 00:02:48.580
+And you want a variable which is already
+present in the template
+
+00:02:48.580 --> 00:02:50.580
+Then what will you do? I will give you an
+example of this
+
+00:02:50.580 --> 00:02:58.580
+Suppose the number of leaves is 8 and I am
+printing Harry dot number of leaves
+
+00:02:58.580 --> 00:03:03.948
+Then what will happen? So these number of
+leaves are not of Harry or Rohan, they are
+
+00:03:03.948 --> 00:03:04.580
+both shared
+
+00:03:04.580 --> 00:03:08.136
+These are of this class because this is
+also a, this Rohan is also derived from
+
+00:03:08.136 --> 00:03:08.580
+this class
+
+00:03:08.580 --> 00:03:12.580
+Harry is also derived from this class, it
+is an object of this class
+
+00:03:12.580 --> 00:03:16.580
+So what will happen here? As you can see
+here it is 8
+
+00:03:16.580 --> 00:03:21.580
+So what did I do? I accessed this class
+property with the help of Harry
+
+00:03:21.580 --> 00:03:24.580
+Now the number of leaves record is keeping
+this class
+
+00:03:24.580 --> 00:03:27.580
+Listen to yourself if you are not able to
+understand
+
+00:03:27.580 --> 00:03:31.628
+These number of leaves are the same for
+everyone, it is the same for you, it is
+
+00:03:31.628 --> 00:03:32.580
+the same for Rohan
+
+00:03:32.580 --> 00:03:35.580
+All the objects you make are the same for
+the employee class
+
+00:03:35.580 --> 00:03:39.580
+And if you want to access this same
+variable then either you can do it with
+
+00:03:39.580 --> 00:03:40.580
+the help of Harry
+
+00:03:40.580 --> 00:03:44.580
+Or you can do it with the help of Rohan,
+you can access it
+
+00:03:44.580 --> 00:03:48.199
+Or you can access it with the help of the
+class, you can access it with the help of
+
+00:03:48.199 --> 00:03:48.599
+the employee
+
+00:03:48.609 --> 00:03:53.342
+It is an art, but if you want to change
+it, I will do one thing, I will change it
+
+00:03:53.342 --> 00:03:53.742
+here
+
+00:03:53.752 --> 00:03:57.580
+If I want to change it, then you will have
+to do it with the help of the employee
+
+00:03:57.580 --> 00:04:02.580
+I will tell you what does it mean, I know
+I will knock it down and I will print it
+
+00:04:02.580 --> 00:04:07.580
+And after that I will write here employee
+dot number of leaves and run it
+
+00:04:07.580 --> 00:04:11.580
+Then what will happen? It will be 9, it
+will be 8, then it will be 9
+
+00:04:11.580 --> 00:04:14.580
+But if I try to change it with the help of
+Rohan
+
+00:04:14.580 --> 00:04:17.580
+I mean I try to change it with the help of
+any object
+
+00:04:17.580 --> 00:04:20.580
+Then look here, sorry I made a mistake
+here
+
+00:04:20.580 --> 00:04:23.580
+I will try to change it with the help of
+Rohan
+
+00:04:23.580 --> 00:04:26.580
+So I am knocking down the number of leaves
+of Rohan
+
+00:04:26.580 --> 00:04:30.580
+So what will happen? I will show you a new
+thing here, see it did not change
+
+00:04:30.580 --> 00:04:33.580
+I have art the number of leaves of Rohan,
+sorry I knocked it down
+
+00:04:33.580 --> 00:04:36.580
+But the number of leaves of the employee
+is the same as before
+
+00:04:36.580 --> 00:04:39.580
+So what happened here, what is going on
+here
+
+00:04:39.580 --> 00:04:43.580
+When I write Rohan dot number of leaves is
+equal to 9
+
+00:04:43.580 --> 00:04:46.580
+Then what happens? It makes a new instance
+variable
+
+00:04:46.580 --> 00:04:50.580
+What is instance variable? It is the
+property of Rohan
+
+00:04:50.580 --> 00:04:53.580
+So it makes a new instance variable of
+Rohan
+
+00:04:53.580 --> 00:04:55.580
+Now how will I verify this?
+
+00:04:55.580 --> 00:04:58.580
+I will introduce you to a function
+
+00:04:58.580 --> 00:04:59.580
+Which is called dict
+
+00:04:59.580 --> 00:05:02.580
+Which is defined in all our classes
+
+00:05:02.580 --> 00:05:03.580
+So what will I write here?
+
+00:05:03.580 --> 00:05:06.580
+Rohan dot underscore underscore dict
+
+00:05:06.580 --> 00:05:08.580
+And as soon as I will run this
+
+00:05:08.580 --> 00:05:09.580
+Dict attribute
+
+00:05:09.580 --> 00:05:12.580
+This function is not sorry, it is an
+attribute
+
+00:05:12.580 --> 00:05:14.580
+And it returns this dictionary
+
+00:05:14.580 --> 00:05:16.580
+So what is the name in this? It is a
+salary, it is a role
+
+00:05:16.580 --> 00:05:22.580
+But if I print it after knocking down the
+number of leaves of Rohan
+
+00:05:22.580 --> 00:05:26.580
+Look at this dictionary, the number of
+leaves of Rohan is equal to 9
+
+00:05:26.580 --> 00:05:28.580
+Now what happened here?
+
+00:05:28.580 --> 00:05:30.580
+I made an employee object named Harry
+
+00:05:30.580 --> 00:05:32.580
+I made an employee object named Rohan
+
+00:05:32.580 --> 00:05:34.740
+After that I gave the name of Harry, gave
+the name of the salary, gave the name of
+
+00:05:34.740 --> 00:05:35.580
+Rohan, gave the name of the salary
+
+00:05:35.580 --> 00:05:39.580
+After that if I write something like
+employee dot number of leaves
+
+00:05:39.580 --> 00:05:40.580
+Then what will happen?
+
+00:05:40.580 --> 00:05:44.580
+This number of leaves variable is the
+property of the employee class
+
+00:05:44.580 --> 00:05:47.580
+This means from Rohan and not from Harry
+
+00:05:47.580 --> 00:05:50.580
+What did Harry do? Suppose an employee is
+a company
+
+00:05:50.580 --> 00:05:51.580
+Suppose it is an apple
+
+00:05:51.580 --> 00:05:52.580
+You took the call of an apple
+
+00:05:52.580 --> 00:05:54.580
+Rohan took the call of an apple
+
+00:05:54.580 --> 00:05:56.580
+But this thing was
+
+00:05:56.580 --> 00:05:59.580
+The company of an apple was its property
+
+00:05:59.580 --> 00:06:01.580
+So you cannot change its property
+
+00:06:01.580 --> 00:06:03.580
+You don't have the courage to
+
+00:06:04.580 --> 00:06:06.580
+Change the property of the main class
+
+00:06:06.580 --> 00:06:08.580
+Who can change the property of the main
+class?
+
+00:06:08.580 --> 00:06:09.580
+He can do it himself
+
+00:06:09.580 --> 00:06:10.580
+So the company of an apple can do it
+
+00:06:10.580 --> 00:06:14.580
+Similarly if I write employee dot number
+of leaves is equal to 9
+
+00:06:14.580 --> 00:06:17.580
+Then the class variable of the employee
+will change
+
+00:06:17.580 --> 00:06:19.580
+Now this was the class variable
+
+00:06:19.580 --> 00:06:20.580
+What is the class variable?
+
+00:06:20.580 --> 00:06:21.580
+It is the property of the class
+
+00:06:21.580 --> 00:06:23.580
+It is a part of this template
+
+00:06:23.580 --> 00:06:27.580
+I cannot overwrite this part of this
+template
+
+00:06:27.580 --> 00:06:29.580
+If I try to overwrite it
+
+00:06:29.580 --> 00:06:30.580
+With the help of Rohan
+
+00:06:30.580 --> 00:06:32.580
+I will write Rohan dot number of leaves is
+equal to 9
+
+00:06:32.580 --> 00:06:34.580
+So it is not that he will overwrite the
+number of leaves
+
+00:06:34.580 --> 00:06:36.580
+He will make a new variable in Rohan
+
+00:06:36.580 --> 00:06:38.580
+He will make a new instance variable
+
+00:06:38.580 --> 00:06:40.580
+With the name of the number of leaves
+
+00:06:40.580 --> 00:06:41.580
+And it will be 9
+
+00:06:41.580 --> 00:06:43.580
+So it is very important to understand this
+
+00:06:43.580 --> 00:06:45.580
+But if I do employee dot number of leaves
+
+00:06:45.580 --> 00:06:47.580
+Then you will see
+
+00:06:47.580 --> 00:06:49.580
+Rohan's dict is the same
+
+00:06:49.580 --> 00:06:51.580
+Rohan's dict is the same
+
+00:06:51.580 --> 00:06:53.580
+But if I don't print Rohan's dict
+
+00:06:53.580 --> 00:06:55.580
+I print the employee's dict
+
+00:06:55.580 --> 00:06:56.580
+Here
+
+00:06:56.580 --> 00:06:58.580
+You see I am printing the employee's dict
+
+00:06:58.580 --> 00:06:59.580
+Then what will happen here?
+
+00:06:59.580 --> 00:07:00.580
+You see
+
+00:07:00.580 --> 00:07:04.580
+Here there are many key value pairs
+
+00:07:04.580 --> 00:07:06.580
+But I am giving you attention
+
+00:07:06.580 --> 00:07:07.580
+In the number of leaves
+
+00:07:07.580 --> 00:07:09.580
+So the dict of the employee
+
+00:07:09.580 --> 00:07:11.580
+The dict that I printed
+
+00:07:11.580 --> 00:07:13.580
+All the attributes of it
+
+00:07:13.580 --> 00:07:14.580
+So what is happening here?
+
+00:07:14.580 --> 00:07:15.580
+Number of leaves was 8
+
+00:07:15.580 --> 00:07:16.580
+Now what is the number of leaves?
+
+00:07:16.580 --> 00:07:17.580
+It is 9
+
+00:07:17.580 --> 00:07:19.580
+So the number of leaves
+
+00:07:19.580 --> 00:07:21.580
+Is the property of the employee
+
+00:07:21.580 --> 00:07:23.580
+All the objects will be the employees
+
+00:07:23.580 --> 00:07:24.580
+They will share this variable
+
+00:07:24.580 --> 00:07:26.580
+The word here is very important
+
+00:07:26.580 --> 00:07:27.580
+Share
+
+00:07:27.580 --> 00:07:28.580
+They will share
+
+00:07:28.580 --> 00:07:29.580
+All the variables
+
+00:07:29.580 --> 00:07:31.580
+And no one who is sharing
+
+00:07:31.580 --> 00:07:33.580
+Can't change it
+
+00:07:33.580 --> 00:07:35.580
+Can't directly change it
+
+00:07:35.580 --> 00:07:38.580
+So you can't change the variable of the
+class
+
+00:07:38.580 --> 00:07:40.580
+So this was the lesson of today's video
+
+00:07:40.580 --> 00:07:42.580
+And I hope you will like this video
+
+00:07:42.580 --> 00:07:44.580
+If you like this video
+
+00:07:44.580 --> 00:07:45.580
+Do like this video
+
+00:07:45.580 --> 00:07:46.580
+And subscribe to the channel
+
+00:07:46.580 --> 00:07:48.580
+And do access this playlist
+
+00:07:48.580 --> 00:07:50.580
+I will put the link in the description
+
+00:07:50.580 --> 00:07:53.580
+And the way you are liking this video
+
+00:07:53.580 --> 00:07:55.580
+Thank you so much guys
+
+00:07:55.580 --> 00:07:58.580
+And I hope you will support like this
+
+00:07:58.580 --> 00:08:00.580
+Thank you so much for watching this video
+
+00:08:00.580 --> 00:08:02.580
+I will give this code in the description
+
+00:08:02.580 --> 00:08:04.580
+On my website
+
+00:08:04.580 --> 00:08:06.580
+Or you will get this code
+
+00:08:06.580 --> 00:08:08.580
+Thank you so much for watching this video
+
+00:08:08.580 --> 00:08:10.580
+And I will see you next time

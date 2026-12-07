@@ -1,0 +1,1351 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.372
+When we used to fight in school in
+childhood, we used to tell our group to go
+
+00:00:05.372 --> 00:00:06.320
+to that class
+
+00:00:06.320 --> 00:00:09.800
+and give the boys who are in that class to
+each one of them
+
+00:00:09.800 --> 00:00:13.560
+If I talk about programming language
+terms, then it will be that
+
+00:00:13.560 --> 00:00:16.720
+to iterate all of them and to fail them
+
+00:00:16.720 --> 00:00:20.080
+So in the vital program, it also happens
+that all the elements of the list
+
+00:00:20.080 --> 00:00:22.600
+or from one to a few numbers
+
+00:00:22.600 --> 00:00:27.560
+or we want to generate a lot of things and
+we have loops to do that
+
+00:00:27.560 --> 00:00:28.840
+So what are loops?
+
+00:00:28.840 --> 00:00:31.920
+Loops like you all know what is in English
+
+00:00:31.920 --> 00:00:36.080
+There is a Lopeta, keep on doing it
+
+00:00:36.080 --> 00:00:38.320
+How do you use loops in the Python
+program?
+
+00:00:38.320 --> 00:00:39.920
+And what are loops in Python?
+
+00:00:39.920 --> 00:00:42.600
+To explain this, I am making this video
+
+00:00:42.600 --> 00:00:46.400
+You will see this video at the end of the
+video and you will understand
+
+00:00:51.360 --> 00:00:55.280
+So guys, to explain loops, I want to take
+you all to my computer screen
+
+00:00:55.280 --> 00:00:57.200
+So guys, I have come to my computer screen
+
+00:00:57.200 --> 00:01:00.680
+and I will tell you today what loops are
+there
+
+00:01:00.680 --> 00:01:03.200
+So for that, I will make a new Python 5
+
+00:01:03.200 --> 00:01:07.680
+And if you haven't accessed my playlist
+yet
+
+00:01:07.680 --> 00:01:10.840
+which you can access by opening my channel
+and going to the playlist
+
+00:01:10.840 --> 00:01:14.160
+So if you go there, the videos I have
+uploaded
+
+00:01:14.160 --> 00:01:15.360
+you will find them all on the line
+
+00:01:15.360 --> 00:01:17.320
+and you will see this playlist
+
+00:01:17.320 --> 00:01:18.920
+You will see this video from this playlist
+
+00:01:18.920 --> 00:01:21.600
+This is my suggestion and it will be of
+your advantage
+
+00:01:21.600 --> 00:01:24.320
+Because these videos are what I am
+considering
+
+00:01:24.320 --> 00:01:26.800
+that you will be seeing this playlist
+
+00:01:26.880 --> 00:01:30.360
+So let's come to our PyCharm and make a
+new file
+
+00:01:30.360 --> 00:01:33.680
+whose name will be our tude16.py
+
+00:01:33.680 --> 00:01:36.600
+tude16.py because this is tutorial number
+16
+
+00:01:36.600 --> 00:01:40.400
+I will click on my new Python tudes and
+new Python file
+
+00:01:40.400 --> 00:01:42.640
+and I will write tude16 here
+
+00:01:42.640 --> 00:01:44.640
+and my tutorial will become 16 file
+
+00:01:44.640 --> 00:01:45.920
+I will zoom in a little
+
+00:01:45.920 --> 00:01:48.320
+and today I will tell you what these for
+loops are
+
+00:01:48.320 --> 00:01:50.160
+So if you believe me, I have a list
+
+00:01:50.160 --> 00:01:52.120
+I am writing list1 here
+
+00:01:52.120 --> 00:01:54.680
+and believe me, I have some names
+
+00:01:54.760 --> 00:01:56.120
+like Harry
+
+00:01:56.120 --> 00:01:59.400
+and my next one is Larry
+
+00:01:59.400 --> 00:02:02.560
+and my third one is Carrie
+
+00:02:02.560 --> 00:02:05.520
+and my fourth one is Mary
+
+00:02:05.520 --> 00:02:09.080
+I know this name very well, I will kill
+Mary
+
+00:02:09.080 --> 00:02:12.600
+and you all know that these 4 names are in
+this list
+
+00:02:12.600 --> 00:02:14.480
+how does this list work
+
+00:02:14.480 --> 00:02:15.680
+how can you access them
+
+00:02:15.680 --> 00:02:16.560
+you all know this
+
+00:02:16.560 --> 00:02:17.680
+Now believe me, I will tell you
+
+00:02:17.680 --> 00:02:20.480
+that print these 4 items of this list
+
+00:02:20.480 --> 00:02:22.560
+So you will start printing like this
+
+00:02:22.560 --> 00:02:25.960
+at least those people who are watching
+this video for the first time
+
+00:02:25.960 --> 00:02:26.960
+will do something like this
+
+00:02:26.960 --> 00:02:28.360
+take this list 0
+
+00:02:28.360 --> 00:02:30.160
+and after that this list 1
+
+00:02:30.160 --> 00:02:32.560
+and like this they will go to list 3
+
+00:02:32.560 --> 00:02:33.560
+and they must be absolutely right
+
+00:02:33.560 --> 00:02:35.360
+they did not make any mistake here
+
+00:02:35.360 --> 00:02:37.240
+they printed it well
+
+00:02:37.240 --> 00:02:40.240
+but if I want to print all its elements
+
+00:02:40.240 --> 00:02:41.640
+believe me, there are 1 lakh elements in
+it
+
+00:02:41.640 --> 00:02:44.040
+so do you all write 1 lakh print
+statements
+
+00:02:44.040 --> 00:02:45.040
+not at all
+
+00:02:45.040 --> 00:02:46.360
+what can we do here
+
+00:02:46.360 --> 00:02:47.560
+we can write
+
+00:02:47.560 --> 00:02:50.360
+for item in list 1
+
+00:02:50.360 --> 00:02:51.360
+so what will happen with this
+
+00:02:51.360 --> 00:02:52.360
+after each and each
+
+00:02:52.360 --> 00:02:53.760
+what happened, I have entered here
+
+00:02:53.760 --> 00:02:55.360
+and I have reached an indentation level
+
+00:02:55.360 --> 00:02:56.960
+that is, I have entered the for loop
+
+00:02:56.960 --> 00:02:58.960
+whenever I put a colon and enter
+
+00:02:58.960 --> 00:03:00.560
+I take a tab
+
+00:03:00.560 --> 00:03:02.560
+that means I have entered this for loop
+
+00:03:02.560 --> 00:03:04.760
+now anything will happen in this for loop
+
+00:03:04.760 --> 00:03:06.760
+if I write a print item here
+
+00:03:06.760 --> 00:03:07.960
+and I run it
+
+00:03:07.960 --> 00:03:08.960
+then you all see here
+
+00:03:08.960 --> 00:03:10.760
+all the items will be printed one by one
+
+00:03:10.760 --> 00:03:11.960
+Harry, Larry, Carrie, Mary
+
+00:03:11.960 --> 00:03:14.360
+now if there were 1 lakh items then they
+would be printed
+
+00:03:14.360 --> 00:03:15.760
+so let me tell you what happened here
+
+00:03:15.760 --> 00:03:18.560
+whenever I write this for item in list 1
+
+00:03:18.560 --> 00:03:21.360
+then this is the big list that goes on for
+loop
+
+00:03:21.360 --> 00:03:22.760
+and whatever is in it
+
+00:03:22.760 --> 00:03:25.560
+it is repeated for all its elements
+
+00:03:25.560 --> 00:03:26.960
+and what will be the value of the item
+
+00:03:26.960 --> 00:03:28.160
+first it will be Harry
+
+00:03:28.160 --> 00:03:29.360
+then it will be Larry
+
+00:03:29.360 --> 00:03:30.560
+then it will be Carrie
+
+00:03:30.560 --> 00:03:31.560
+then it will be Mary
+
+00:03:31.560 --> 00:03:32.960
+and it will be printed one by one
+
+00:03:32.960 --> 00:03:36.360
+and it will go around like this
+
+00:03:36.360 --> 00:03:37.960
+first it will come in 3, then in 4
+
+00:03:37.960 --> 00:03:39.160
+then it will come in 3, then in 4
+
+00:03:39.160 --> 00:03:41.560
+and it will go around till the end of the
+list
+
+00:03:41.560 --> 00:03:43.560
+so this is our for loop
+
+00:03:43.560 --> 00:03:46.560
+and we can iterate this list like this
+
+00:03:46.560 --> 00:03:47.560
+now suppose this is a tuple
+
+00:03:47.560 --> 00:03:48.560
+suppose this is not a list
+
+00:03:48.560 --> 00:03:49.560
+this is a tuple
+
+00:03:49.560 --> 00:03:51.560
+then also we can iterate it
+
+00:03:51.560 --> 00:03:53.560
+although we cannot iterate every data type
+
+00:03:53.560 --> 00:03:55.560
+I will tell you in advance how can we not
+do it
+
+00:03:55.560 --> 00:03:57.560
+like I made a tuple here
+
+00:03:57.560 --> 00:03:58.560
+and I can iterate it
+
+00:03:58.560 --> 00:04:00.560
+and the item that is in it is a list
+
+00:04:00.560 --> 00:04:02.560
+now suppose here along with this
+
+00:04:02.560 --> 00:04:04.560
+I have a list of list
+
+00:04:04.560 --> 00:04:06.560
+or a tuple of list
+
+00:04:06.560 --> 00:04:07.560
+or a tuple of tuple
+
+00:04:07.560 --> 00:04:08.560
+whatever it is
+
+00:04:08.560 --> 00:04:09.560
+suppose I start with list of list
+
+00:04:09.560 --> 00:04:11.560
+suppose in this Harry is written
+
+00:04:11.560 --> 00:04:13.560
+and along with that Harry eats lollipop
+
+00:04:13.560 --> 00:04:15.560
+and after that Larry is written
+
+00:04:15.560 --> 00:04:16.560
+and Larry eats lollipop
+
+00:04:16.560 --> 00:04:17.560
+and he is also written
+
+00:04:17.560 --> 00:04:19.560
+and along with that
+
+00:04:19.560 --> 00:04:20.560
+Carrie is written
+
+00:04:20.560 --> 00:04:21.560
+and Carrie eats lollipop
+
+00:04:21.560 --> 00:04:22.560
+and he is also written
+
+00:04:22.560 --> 00:04:24.560
+suppose here I write 6
+
+00:04:24.560 --> 00:04:26.560
+and after that it is written Mary
+
+00:04:26.560 --> 00:04:28.560
+and Mary eats lollipop
+
+00:04:28.560 --> 00:04:29.560
+and she is written
+
+00:04:29.560 --> 00:04:31.560
+so Mary eats
+
+00:04:31.560 --> 00:04:32.560
+250 lollipop
+
+00:04:32.560 --> 00:04:34.560
+and I write it in comma
+
+00:04:34.560 --> 00:04:36.560
+and
+
+00:04:36.560 --> 00:04:38.560
+after that the list
+
+00:04:38.560 --> 00:04:39.560
+let's close it like a list
+
+00:04:39.560 --> 00:04:41.560
+now here I have not put comma
+
+00:04:41.560 --> 00:04:42.560
+I write comma
+
+00:04:42.560 --> 00:04:44.560
+and I will run it by right click
+
+00:04:44.560 --> 00:04:45.560
+then what will happen
+
+00:04:45.560 --> 00:04:46.560
+if I run it like this
+
+00:04:46.560 --> 00:04:48.560
+then item will be a list of list
+
+00:04:48.560 --> 00:04:50.560
+see this will be a list of list
+
+00:04:50.560 --> 00:04:53.560
+Harry 1, Larry 2, Carrie 6, Mary 250
+
+00:04:53.560 --> 00:04:56.560
+but if I write item lollipop
+
+00:04:56.560 --> 00:04:58.560
+item comma lollipop
+
+00:04:58.560 --> 00:05:00.560
+I write something like this
+
+00:05:00.560 --> 00:05:01.560
+then what will happen
+
+00:05:01.560 --> 00:05:02.560
+item will come in Harry
+
+00:05:02.560 --> 00:05:04.560
+and lollipop will come in this number
+
+00:05:04.560 --> 00:05:05.560
+I will show you
+
+00:05:05.560 --> 00:05:07.560
+I will print item comma lollipop
+
+00:05:07.560 --> 00:05:08.560
+and I will run it
+
+00:05:08.560 --> 00:05:09.560
+then see here
+
+00:05:09.560 --> 00:05:10.560
+item came
+
+00:05:10.560 --> 00:05:11.560
+then lollipop came
+
+00:05:11.560 --> 00:05:12.560
+item came, lollipop came
+
+00:05:12.560 --> 00:05:13.560
+I can do something like this
+
+00:05:13.560 --> 00:05:17.560
+item and lolly is
+
+00:05:17.560 --> 00:05:19.560
+I can write it like this
+
+00:05:19.560 --> 00:05:21.560
+so for every iteration
+
+00:05:21.560 --> 00:05:22.560
+it is called iteration
+
+00:05:22.560 --> 00:05:24.560
+for every iteration it will be printed
+
+00:05:24.560 --> 00:05:25.560
+Harry and lolly is 1
+
+00:05:25.560 --> 00:05:26.560
+Larry and lolly is 2
+
+00:05:26.560 --> 00:05:28.560
+Carrie and lolly is 6
+
+00:05:28.560 --> 00:05:29.560
+Mary and lolly is 250
+
+00:05:29.560 --> 00:05:31.560
+so in this way we can unpack
+
+00:05:31.560 --> 00:05:32.560
+a list like this
+
+00:05:32.560 --> 00:05:34.560
+once you have made a list of list
+
+00:05:34.560 --> 00:05:36.560
+then you can unpack it
+
+00:05:36.560 --> 00:05:38.560
+and present it like this
+
+00:05:38.560 --> 00:05:39.560
+along with that
+
+00:05:39.560 --> 00:05:40.560
+suppose you have a dictionary
+
+00:05:40.560 --> 00:05:42.560
+suppose I type this list in dictionary
+
+00:05:42.560 --> 00:05:44.560
+I write dict1
+
+00:05:44.560 --> 00:05:46.560
+and write it
+
+00:05:46.560 --> 00:05:48.560
+dict, dict is our function
+
+00:05:48.560 --> 00:05:49.560
+to type
+
+00:05:49.560 --> 00:05:50.560
+and list 1
+
+00:05:50.560 --> 00:05:52.560
+and after that if I print it
+
+00:05:52.560 --> 00:05:54.560
+I will print it
+
+00:05:54.560 --> 00:05:56.560
+then I will show you how the dictionary
+looks
+
+00:05:56.560 --> 00:05:57.560
+so this dictionary looks like this
+
+00:05:57.560 --> 00:05:58.560
+Harry came in 1
+
+00:05:58.560 --> 00:05:59.560
+Larry came in 2
+
+00:05:59.560 --> 00:06:00.560
+Carrie came in 6
+
+00:06:00.560 --> 00:06:01.560
+Mary came in 250
+
+00:06:01.560 --> 00:06:03.560
+if you have not seen the dictionary video
+
+00:06:03.560 --> 00:06:04.560
+then do watch it
+
+00:06:04.560 --> 00:06:05.560
+look at this playlist
+
+00:06:05.560 --> 00:06:07.560
+and see its videos
+
+00:06:07.560 --> 00:06:09.560
+I have told you everything
+
+00:06:09.560 --> 00:06:11.560
+so I have made a dictionary
+
+00:06:11.560 --> 00:06:12.560
+with the help of list 1
+
+00:06:12.560 --> 00:06:14.560
+now I will iterate this dictionary
+
+00:06:14.560 --> 00:06:16.560
+so I will write for item lollipop
+
+00:06:16.560 --> 00:06:17.560
+in dict1
+
+00:06:17.560 --> 00:06:19.560
+D I C T 1
+
+00:06:19.560 --> 00:06:20.560
+if I do something like this
+
+00:06:20.560 --> 00:06:21.560
+then it will not work
+
+00:06:21.560 --> 00:06:22.560
+I will show you
+
+00:06:22.560 --> 00:06:24.560
+look here
+
+00:06:24.560 --> 00:06:25.560
+error came
+
+00:06:25.560 --> 00:06:26.560
+but if I want this dictionary
+
+00:06:26.560 --> 00:06:27.560
+to have all the values
+
+00:06:27.560 --> 00:06:29.560
+then I will write dict1.items
+
+00:06:29.560 --> 00:06:31.560
+to .items function
+
+00:06:31.560 --> 00:06:32.560
+is the same thing
+
+00:06:32.560 --> 00:06:33.560
+that item
+
+00:06:33.560 --> 00:06:35.560
+and the other value
+
+00:06:35.560 --> 00:06:37.560
+you have
+
+00:06:37.560 --> 00:06:38.560
+it is given once
+
+00:06:38.560 --> 00:06:39.560
+so I will remove this
+
+00:06:39.560 --> 00:06:40.560
+print statement
+
+00:06:40.560 --> 00:06:41.560
+and now I will run it again
+
+00:06:41.560 --> 00:06:42.560
+and you see
+
+00:06:42.560 --> 00:06:43.560
+here is Harry
+
+00:06:43.560 --> 00:06:44.560
+and lolly is 1
+
+00:06:44.560 --> 00:06:45.560
+Larry and lolly is 2
+
+00:06:45.560 --> 00:06:46.560
+that is the same thing
+
+00:06:46.560 --> 00:06:47.560
+what we have done
+
+00:06:47.560 --> 00:06:48.560
+with the help of the dictionary
+
+00:06:48.560 --> 00:06:49.560
+not with the help of the list
+
+00:06:49.560 --> 00:06:51.560
+I hope you have understood
+
+00:06:51.560 --> 00:06:52.560
+along with that
+
+00:06:52.560 --> 00:06:54.560
+I will comment it out
+
+00:06:54.560 --> 00:06:55.560
+so that I can give you the code
+
+00:06:55.560 --> 00:06:56.560
+and along with that
+
+00:06:56.560 --> 00:06:58.560
+I will write for item in dict1
+
+00:06:58.560 --> 00:06:59.560
+dict1
+
+00:06:59.560 --> 00:07:00.560
+and inside it
+
+00:07:00.560 --> 00:07:02.560
+I will write print item
+
+00:07:02.560 --> 00:07:03.560
+and now I will run
+
+00:07:03.560 --> 00:07:04.560
+then you see here
+
+00:07:04.560 --> 00:07:06.560
+only my key is coming
+
+00:07:06.560 --> 00:07:08.560
+so if you want only
+
+00:07:08.560 --> 00:07:09.560
+then you can directly
+
+00:07:09.560 --> 00:07:10.560
+do item in dict1
+
+00:07:10.560 --> 00:07:11.560
+so this thing
+
+00:07:11.560 --> 00:07:12.560
+becomes very important here
+
+00:07:12.560 --> 00:07:13.560
+so I hope
+
+00:07:13.560 --> 00:07:14.560
+you have understood for loop
+
+00:07:14.560 --> 00:07:15.560
+now for loop
+
+00:07:15.560 --> 00:07:17.560
+there are many users
+
+00:07:17.560 --> 00:07:18.560
+now suppose
+
+00:07:18.560 --> 00:07:19.560
+you are making a website like Facebook
+
+00:07:19.560 --> 00:07:21.560
+and you need the name of all the users
+
+00:07:21.560 --> 00:07:22.560
+so what will you do
+
+00:07:22.560 --> 00:07:23.560
+you will batch them
+
+00:07:23.560 --> 00:07:25.560
+and you can do all the work with them
+
+00:07:25.560 --> 00:07:26.560
+suppose you want to
+
+00:07:26.560 --> 00:07:27.560
+put the Facebook user
+
+00:07:27.560 --> 00:07:29.560
+in front of everyone's name
+
+00:07:29.560 --> 00:07:30.560
+then what will you do
+
+00:07:30.560 --> 00:07:31.560
+you can put for loop
+
+00:07:31.560 --> 00:07:33.560
+now in for loop
+
+00:07:33.560 --> 00:07:34.560
+you can also write
+
+00:07:34.560 --> 00:07:35.560
+that all the work
+
+00:07:35.560 --> 00:07:36.560
+I will batch you
+
+00:07:36.560 --> 00:07:38.560
+suppose you print the item
+
+00:07:38.560 --> 00:07:39.560
+if the item
+
+00:07:39.560 --> 00:07:41.560
+ends in rry
+
+00:07:41.560 --> 00:07:43.560
+and print the item
+
+00:07:43.560 --> 00:07:44.560
+when lollipop eats
+
+00:07:44.560 --> 00:07:45.560
+it is less than 1
+
+00:07:45.560 --> 00:07:47.560
+or whatever you can do
+
+00:07:47.560 --> 00:07:48.560
+not less than 1
+
+00:07:48.560 --> 00:07:49.560
+less than 10 or less than 20
+
+00:07:49.560 --> 00:07:51.560
+so you can do all that work
+
+00:07:51.560 --> 00:07:53.560
+I hope you have understood
+
+00:07:53.560 --> 00:07:54.560
+the rest of the exercise
+
+00:07:54.560 --> 00:07:55.560
+that I will batch you
+
+00:07:55.560 --> 00:07:57.560
+and I will do a quiz
+
+00:07:57.560 --> 00:07:58.560
+what we have to do
+
+00:07:58.560 --> 00:07:59.560
+is to make a list
+
+00:07:59.560 --> 00:08:01.560
+and after making that list
+
+00:08:01.560 --> 00:08:03.560
+we have to print
+
+00:08:03.560 --> 00:08:04.560
+the same thing
+
+00:08:04.560 --> 00:08:05.560
+which is
+
+00:08:05.560 --> 00:08:06.560
+number
+
+00:08:06.560 --> 00:08:07.560
+and
+
+00:08:07.560 --> 00:08:08.560
+bigger than 6
+
+00:08:08.560 --> 00:08:10.560
+I will repeat the question again
+
+00:08:10.560 --> 00:08:11.560
+first we have to make a list
+
+00:08:11.560 --> 00:08:12.560
+anything can happen in it
+
+00:08:12.560 --> 00:08:14.560
+any item can happen in it
+
+00:08:14.560 --> 00:08:15.560
+you have to first detect
+
+00:08:15.560 --> 00:08:16.560
+if it is not number
+
+00:08:16.560 --> 00:08:17.560
+if it is number
+
+00:08:17.560 --> 00:08:18.560
+then you have to check
+
+00:08:18.560 --> 00:08:19.560
+if it is bigger than 6
+
+00:08:19.560 --> 00:08:20.560
+or not
+
+00:08:20.560 --> 00:08:21.560
+and after that you have to print
+
+00:08:21.560 --> 00:08:22.560
+I will pause a little
+
+00:08:22.560 --> 00:08:23.560
+and I will hope you
+
+00:08:23.560 --> 00:08:25.560
+to attempt this program
+
+00:08:25.560 --> 00:08:26.560
+after that you can see the solution
+
+00:08:26.560 --> 00:08:27.560
+this is the quiz
+
+00:08:27.560 --> 00:08:28.560
+so I will scan in this video
+
+00:08:29.560 --> 00:08:30.560
+alright
+
+00:08:30.560 --> 00:08:31.560
+so what will I do
+
+00:08:31.560 --> 00:08:32.560
+I hope I will solve it
+
+00:08:32.560 --> 00:08:33.560
+so you must have attempted it all
+
+00:08:33.560 --> 00:08:35.560
+and you must have solved it right
+
+00:08:35.560 --> 00:08:36.560
+and if no one has solved it right
+
+00:08:36.560 --> 00:08:38.560
+then watch carefully
+
+00:08:38.560 --> 00:08:39.560
+and if you are
+
+00:08:39.560 --> 00:08:40.560
+doing something like this
+
+00:08:40.560 --> 00:08:41.560
+and I am not coming
+
+00:08:41.560 --> 00:08:42.560
+I am not able to do it
+
+00:08:42.560 --> 00:08:43.560
+so keep watching
+
+00:08:43.560 --> 00:08:44.560
+keep watching these videos
+
+00:08:44.560 --> 00:08:45.560
+let this course go to the end
+
+00:08:45.560 --> 00:08:47.560
+and see how much benefit you will have
+
+00:08:47.560 --> 00:08:48.560
+so what will I do here
+
+00:08:48.560 --> 00:08:49.560
+I will make a list
+
+00:08:49.560 --> 00:08:51.560
+so I will name the list
+
+00:08:51.560 --> 00:08:52.560
+items
+
+00:08:52.560 --> 00:08:53.560
+items is equal to
+
+00:08:53.560 --> 00:08:54.560
+I will write
+
+00:08:54.560 --> 00:08:55.560
+first I will put in
+
+00:08:55.560 --> 00:08:56.560
+then I will put in float
+
+00:08:56.560 --> 00:08:57.560
+and along with that
+
+00:08:57.560 --> 00:08:58.560
+I will put in that
+
+00:08:58.560 --> 00:08:59.560
+Harry
+
+00:08:59.560 --> 00:09:00.560
+and alright
+
+00:09:00.560 --> 00:09:01.560
+I wrote wrong
+
+00:09:01.560 --> 00:09:02.560
+I did not write anything
+
+00:09:02.560 --> 00:09:04.560
+after that I will put in some numbers
+
+00:09:04.560 --> 00:09:05.560
+and in numbers
+
+00:09:05.560 --> 00:09:07.560
+I can put in repeated numbers
+
+00:09:07.560 --> 00:09:08.560
+I can put in anything
+
+00:09:08.560 --> 00:09:09.560
+I had told you
+
+00:09:09.560 --> 00:09:10.560
+that there can be something
+
+00:09:10.560 --> 00:09:11.560
+in the list
+
+00:09:11.560 --> 00:09:13.560
+and we have to print those numbers
+
+00:09:13.560 --> 00:09:14.560
+which are big from 6
+
+00:09:14.560 --> 00:09:15.560
+so the big numbers
+
+00:09:15.560 --> 00:09:16.560
+which are big from 6
+
+00:09:16.560 --> 00:09:17.560
+so I will write
+
+00:09:17.560 --> 00:09:18.560
+for
+
+00:09:18.560 --> 00:09:19.560
+my caps lock is pressed
+
+00:09:19.560 --> 00:09:20.560
+for item
+
+00:09:20.560 --> 00:09:21.560
+item
+
+00:09:21.560 --> 00:09:22.560
+because item
+
+00:09:22.560 --> 00:09:23.560
+is the name of our list
+
+00:09:23.560 --> 00:09:24.560
+so whatever name I will keep here
+
+00:09:24.560 --> 00:09:25.560
+it will be item
+
+00:09:25.560 --> 00:09:26.560
+it cannot be items
+
+00:09:26.560 --> 00:09:27.560
+there will be something else
+
+00:09:27.560 --> 00:09:28.560
+so I will write
+
+00:09:28.560 --> 00:09:29.560
+for item in
+
+00:09:29.560 --> 00:09:30.560
+items
+
+00:09:30.560 --> 00:09:31.560
+I will put in colon
+
+00:09:31.560 --> 00:09:32.560
+and after that
+
+00:09:32.560 --> 00:09:33.560
+I will write
+
+00:09:33.560 --> 00:09:34.560
+if item
+
+00:09:34.560 --> 00:09:35.560
+dot
+
+00:09:35.560 --> 00:09:36.560
+is numeric
+
+00:09:36.560 --> 00:09:37.560
+and after that
+
+00:09:37.560 --> 00:09:38.560
+and
+
+00:09:38.560 --> 00:09:39.560
+item
+
+00:09:39.560 --> 00:09:41.560
+is greater than 6
+
+00:09:41.560 --> 00:09:42.560
+then what to do
+
+00:09:42.560 --> 00:09:43.560
+print the item
+
+00:09:43.560 --> 00:09:44.560
+otherwise that item
+
+00:09:44.560 --> 00:09:45.560
+will not print
+
+00:09:45.560 --> 00:09:46.560
+I will write it
+
+00:09:46.560 --> 00:09:47.560
+and run
+
+00:09:47.560 --> 00:09:48.560
+here it says
+
+00:09:48.560 --> 00:09:49.560
+type object
+
+00:09:49.560 --> 00:09:50.560
+has no attribute
+
+00:09:50.560 --> 00:09:51.560
+is numeric
+
+00:09:51.560 --> 00:09:52.560
+so for that
+
+00:09:52.560 --> 00:09:53.560
+I will do
+
+00:09:53.560 --> 00:09:54.560
+str of item
+
+00:09:54.560 --> 00:09:55.560
+it will be
+
+00:09:55.560 --> 00:09:56.560
+my item
+
+00:09:56.560 --> 00:09:57.560
+and after that
+
+00:09:57.560 --> 00:09:58.560
+I will check
+
+00:09:58.560 --> 00:09:59.560
+that it is not numeric
+
+00:09:59.560 --> 00:10:00.560
+because I will run
+
+00:10:00.560 --> 00:10:01.560
+and you see
+
+00:10:01.560 --> 00:10:02.560
+I got that number
+
+00:10:02.560 --> 00:10:03.560
+which is
+
+00:10:03.560 --> 00:10:04.560
+bigger than 6
+
+00:10:04.560 --> 00:10:05.560
+now I have
+
+00:10:05.560 --> 00:10:06.560
+put some miscellaneous objects
+
+00:10:06.560 --> 00:10:07.560
+like in-tof-load
+
+00:10:07.560 --> 00:10:08.560
+now they are not string
+
+00:10:08.560 --> 00:10:09.560
+so for them
+
+00:10:09.560 --> 00:10:10.560
+this numeric function
+
+00:10:10.560 --> 00:10:11.560
+is not defined
+
+00:10:11.560 --> 00:10:12.560
+so what I did
+
+00:10:12.560 --> 00:10:13.560
+I put it in string
+
+00:10:13.560 --> 00:10:14.560
+after that
+
+00:10:14.560 --> 00:10:15.560
+whatever will come
+
+00:10:15.560 --> 00:10:16.560
+I will put it in string
+
+00:10:16.560 --> 00:10:17.560
+it will not be a number
+
+00:10:17.560 --> 00:10:18.560
+and
+
+00:10:18.560 --> 00:10:19.560
+if it is
+
+00:10:19.560 --> 00:10:20.560
+it will not be bigger than 6
+
+00:10:20.560 --> 00:10:21.560
+so one of them
+
+00:10:21.560 --> 00:10:22.560
+which will be bigger than 6
+
+00:10:22.560 --> 00:10:23.560
+will be printed here
+
+00:10:23.560 --> 00:10:24.560
+so if I put
+
+00:10:24.560 --> 00:10:25.560
+6
+
+00:10:25.560 --> 00:10:26.560
+then you will see
+
+00:10:26.560 --> 00:10:28.560
+that it will not print
+
+00:10:28.560 --> 00:10:29.560
+6
+
+00:10:29.560 --> 00:10:30.560
+but if I
+
+00:10:30.560 --> 00:10:31.560
+make it
+
+00:10:31.560 --> 00:10:32.560
+greater than or equal to
+
+00:10:32.560 --> 00:10:33.560
+and run after that
+
+00:10:33.560 --> 00:10:34.560
+then you will see
+
+00:10:34.560 --> 00:10:35.560
+it has been printed
+
+00:10:35.560 --> 00:10:36.560
+so I hope
+
+00:10:36.560 --> 00:10:37.560
+you have understood
+
+00:10:37.560 --> 00:10:38.560
+and you have
+
+00:10:38.560 --> 00:10:39.560
+done this right
+
+00:10:39.560 --> 00:10:40.560
+all the code
+
+00:10:40.560 --> 00:10:41.560
+you will find on
+
+00:10:41.560 --> 00:10:42.560
+www.midiwebsitecodewithery.com
+
+00:10:42.560 --> 00:10:43.560
+I will put the link
+
+00:10:43.560 --> 00:10:44.560
+in the description
+
+00:10:44.560 --> 00:10:45.560
+keep supporting
+
+00:10:45.560 --> 00:10:46.560
+and
+
+00:10:46.560 --> 00:10:47.560
+subscribe to this channel
+
+00:10:47.560 --> 00:10:48.560
+like the video
+
+00:10:48.560 --> 00:10:49.560
+so that
+
+00:10:49.560 --> 00:10:50.560
+I upload more videos like this
+
+00:10:50.560 --> 00:10:51.560
+so guys I hope
+
+00:10:51.560 --> 00:10:52.560
+that you have
+
+00:10:52.560 --> 00:10:53.560
+come to this video
+
+00:10:53.560 --> 00:10:54.560
+and you know
+
+00:10:54.560 --> 00:10:55.560
+what are the loops
+
+00:10:55.560 --> 00:10:56.560
+you must have enjoyed this video
+
+00:10:56.560 --> 00:10:57.560
+and how well you have
+
+00:10:57.560 --> 00:10:58.560
+made this program
+
+00:10:58.560 --> 00:10:59.560
+it will be made
+
+00:10:59.560 --> 00:11:00.560
+thank you so much guys
+
+00:11:00.560 --> 00:11:01.560
+for watching this video
+
+00:11:01.560 --> 00:11:03.560
+and I will see you next time

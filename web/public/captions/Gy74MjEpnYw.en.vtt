@@ -1,0 +1,988 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.722
+Guys if name equals to equals to main is a
+thing that troubles a lot of Python
+
+00:00:04.722 --> 00:00:05.122
+programmers
+
+00:00:05.132 --> 00:00:11.800
+And in today's video I will tell you guys
+what is the purpose of name equals to
+
+00:00:11.800 --> 00:00:13.000
+equals to main
+
+00:00:13.000 --> 00:00:17.000
+So today you keep watching this video and
+let's roll the intro
+
+00:00:17.000 --> 00:00:24.540
+As you know that I don't waste my time
+here
+
+00:00:24.540 --> 00:00:27.540
+I will make two files of Python
+
+00:00:27.540 --> 00:00:31.540
+I will write here tute-pynetutorial
+
+00:00:31.540 --> 00:00:35.540
+I will make tute-pyn1 and tute-pyn2
+
+00:00:35.540 --> 00:00:39.540
+But I will make tute-pyn1 and tute-pyn2
+
+00:00:39.540 --> 00:00:42.540
+We are living here
+
+00:00:42.540 --> 00:00:45.540
+So tute-pyn1 and tute-pyn2 are both our
+Python files
+
+00:00:45.540 --> 00:00:48.540
+If I write here
+
+00:00:48.540 --> 00:00:50.540
+We have imported it
+
+00:00:50.540 --> 00:00:52.540
+And then I have written it here
+
+00:00:52.540 --> 00:00:54.540
+I have made a function here
+
+00:00:54.540 --> 00:00:56.540
+And I have made a function
+
+00:00:56.540 --> 00:00:58.540
+With the name print-hair
+
+00:00:58.540 --> 00:01:00.540
+Which takes a string
+
+00:01:00.540 --> 00:01:02.540
+And what does that string do?
+
+00:01:02.540 --> 00:01:03.540
+It writes
+
+00:01:03.540 --> 00:01:04.540
+This
+
+00:01:04.540 --> 00:01:05.540
+Sorry
+
+00:01:05.540 --> 00:01:07.540
+It returns
+
+00:01:07.540 --> 00:01:09.540
+This string
+
+00:01:09.540 --> 00:01:11.540
+Give it to Harry
+
+00:01:11.540 --> 00:01:13.540
+It prints
+
+00:01:13.540 --> 00:01:15.540
+And after that
+
+00:01:15.540 --> 00:01:17.540
+There is another function called add
+
+00:01:17.540 --> 00:01:19.540
+Which adds wrong
+
+00:01:19.540 --> 00:01:21.540
+So I am making a number 1
+
+00:01:21.540 --> 00:01:23.540
+I am making a number 2
+
+00:01:23.540 --> 00:01:24.540
+Now what will happen?
+
+00:01:24.540 --> 00:01:26.540
+It adds two numbers wrong
+
+00:01:26.540 --> 00:01:27.540
+I am telling you
+
+00:01:27.540 --> 00:01:28.540
+Don't tell me the comment section
+
+00:01:28.540 --> 00:01:30.540
+You have added wrong number
+
+00:01:30.540 --> 00:01:32.540
+You don't know how to add
+
+00:01:32.540 --> 00:01:34.540
+I am adding wrong number
+
+00:01:34.540 --> 00:01:36.540
+I am adding 5 in number 9
+
+00:01:36.540 --> 00:01:38.540
+I will run it
+
+00:01:38.540 --> 00:01:40.540
+There is no such thing
+
+00:01:40.540 --> 00:01:42.540
+I will use f-strings
+
+00:01:42.540 --> 00:01:44.540
+And I will make the string
+
+00:01:44.540 --> 00:01:46.540
+In the middle
+
+00:01:46.540 --> 00:01:47.540
+I will run it
+
+00:01:47.540 --> 00:01:49.540
+Obviously it won't throw it
+
+00:01:49.540 --> 00:01:50.540
+It is not that bad
+
+00:01:50.540 --> 00:01:51.540
+Let's remove it
+
+00:01:51.540 --> 00:01:53.540
+Let's make it in the middle
+
+00:01:53.540 --> 00:01:55.540
+This program is working well
+
+00:01:55.540 --> 00:01:57.540
+Now I know
+
+00:01:57.540 --> 00:01:58.540
+There are very valuable functions
+
+00:01:58.540 --> 00:02:00.540
+Which I have written with great effort
+
+00:02:00.540 --> 00:02:02.540
+I am joking
+
+00:02:02.540 --> 00:02:04.540
+I am trying to say that
+
+00:02:04.540 --> 00:02:06.540
+If you have written some function with
+great effort
+
+00:02:06.540 --> 00:02:08.540
+And you don't want to copy those functions
+
+00:02:08.540 --> 00:02:12.540
+And paste them in the main 2.py
+
+00:02:12.540 --> 00:02:14.540
+In fact, what do you want to do?
+
+00:02:14.540 --> 00:02:16.540
+In the main 1.py
+
+00:02:16.540 --> 00:02:18.540
+That you want to import the functions
+
+00:02:18.540 --> 00:02:20.540
+But you are also like me
+
+00:02:20.540 --> 00:02:21.540
+A dirty person
+
+00:02:21.540 --> 00:02:23.540
+Who has done a lot of dirty things
+
+00:02:23.540 --> 00:02:25.540
+Like I have written here
+
+00:02:25.540 --> 00:02:26.540
+Print
+
+00:02:26.540 --> 00:02:27.540
+And then I have written
+
+00:02:27.540 --> 00:02:28.540
+PrintHair
+
+00:02:28.540 --> 00:02:30.540
+And then I have written
+
+00:02:30.540 --> 00:02:31.540
+HairRe1
+
+00:02:31.540 --> 00:02:32.540
+And then I have written
+
+00:02:32.540 --> 00:02:33.540
+Something else
+
+00:02:33.540 --> 00:02:34.540
+I have written
+
+00:02:34.540 --> 00:02:35.540
+O
+
+00:02:35.540 --> 00:02:36.540
+Is equal to
+
+00:02:36.540 --> 00:02:37.540
+I have written
+
+00:02:37.540 --> 00:02:38.540
+Add
+
+00:02:38.540 --> 00:02:39.540
+And then I have written
+
+00:02:39.540 --> 00:02:40.540
+4,6
+
+00:02:40.540 --> 00:02:41.540
+And then I have written
+
+00:02:41.540 --> 00:02:42.540
+PrintO
+
+00:02:42.540 --> 00:02:43.540
+Why did you write this?
+
+00:02:43.540 --> 00:02:45.540
+Because you wanted to test
+
+00:02:45.540 --> 00:02:46.540
+Maybe functions
+
+00:02:46.540 --> 00:02:47.540
+No problem
+
+00:02:47.540 --> 00:02:48.540
+You have written all this
+
+00:02:48.540 --> 00:02:49.540
+PrintHair
+
+00:02:49.540 --> 00:02:50.540
+Why did I write PrintHair?
+
+00:02:50.540 --> 00:02:52.540
+I had to add
+
+00:02:52.540 --> 00:02:53.540
+Print
+
+00:02:53.540 --> 00:02:54.540
+Print
+
+00:02:54.540 --> 00:02:55.540
+I had to print
+
+00:02:55.540 --> 00:02:58.540
+Now I will run it again
+
+00:02:58.540 --> 00:03:00.540
+Now as I will run it
+
+00:03:00.540 --> 00:03:01.540
+It is 15
+
+00:03:01.540 --> 00:03:02.540
+It is 6 and 4
+
+00:03:02.540 --> 00:03:03.540
+It is 15
+
+00:03:03.540 --> 00:03:04.540
+Guys it is 6 and 4
+
+00:03:04.540 --> 00:03:05.540
+It is 15
+
+00:03:05.540 --> 00:03:06.540
+It is 6 and 4
+
+00:03:06.540 --> 00:03:07.540
+It is 10
+
+00:03:07.540 --> 00:03:08.540
+It is 5
+
+00:03:08.540 --> 00:03:10.540
+Because it has the capability
+
+00:03:10.540 --> 00:03:11.540
+To count
+
+00:03:11.540 --> 00:03:12.540
+Spiderman programming
+
+00:03:12.540 --> 00:03:14.540
+We do the course
+
+00:03:14.540 --> 00:03:16.540
+Anyway, let's keep the joke aside
+
+00:03:16.540 --> 00:03:17.540
+Now if you know
+
+00:03:17.540 --> 00:03:19.540
+I want to use these two functions
+
+00:03:19.540 --> 00:03:20.540
+In the main 2.py
+
+00:03:20.540 --> 00:03:21.540
+And I will import
+
+00:03:21.540 --> 00:03:22.540
+The main 1
+
+00:03:22.540 --> 00:03:23.540
+If I write
+
+00:03:23.540 --> 00:03:24.540
+TuteMain1
+
+00:03:24.540 --> 00:03:26.540
+I mean I have imported TuteMain1
+
+00:03:26.540 --> 00:03:28.540
+It is a very good thing
+
+00:03:28.540 --> 00:03:29.540
+Now you know
+
+00:03:29.540 --> 00:03:31.540
+I want to use its function
+
+00:03:31.540 --> 00:03:32.540
+I want to write
+
+00:03:32.540 --> 00:03:33.540
+Print
+
+00:03:33.540 --> 00:03:34.540
+And I will write
+
+00:03:34.540 --> 00:03:35.540
+TuteMain1.
+
+00:03:35.540 --> 00:03:36.540
+I want to use ad
+
+00:03:36.540 --> 00:03:38.540
+And I want to add 5,4
+
+00:03:38.540 --> 00:03:39.540
+I want to add 3,4
+
+00:03:39.540 --> 00:03:40.540
+As soon as I will run it
+
+00:03:40.540 --> 00:03:41.540
+You see
+
+00:03:41.540 --> 00:03:42.540
+What is this?
+
+00:03:42.540 --> 00:03:43.540
+What are these two?
+
+00:03:43.540 --> 00:03:44.540
+Come on
+
+00:03:44.540 --> 00:03:45.540
+5 and 3,8
+
+00:03:45.540 --> 00:03:46.540
+And 5,13
+
+00:03:46.540 --> 00:03:47.540
+I can understand
+
+00:03:47.540 --> 00:03:48.540
+But where do these two
+
+00:03:48.540 --> 00:03:49.540
+Get stuck
+
+00:03:49.540 --> 00:03:51.540
+Guys, when you import
+
+00:03:51.540 --> 00:03:52.540
+I have told in my import video
+
+00:03:52.540 --> 00:03:53.540
+How it works
+
+00:03:53.540 --> 00:03:55.540
+Which was in the last video
+
+00:03:55.540 --> 00:03:57.540
+Whenever you import
+
+00:03:57.540 --> 00:03:58.540
+What happens is
+
+00:03:58.540 --> 00:04:00.540
+It executes all the content
+
+00:04:00.540 --> 00:04:02.540
+It imports functions
+
+00:04:02.540 --> 00:04:04.540
+It executes the content
+
+00:04:04.540 --> 00:04:06.540
+It executes the content
+
+00:04:06.540 --> 00:04:08.540
+What do you have to do
+
+00:04:08.540 --> 00:04:10.540
+To stop that execution
+
+00:04:10.540 --> 00:04:11.540
+You have to make it the main
+
+00:04:11.540 --> 00:04:12.540
+Guys, if you are coming
+
+00:04:12.540 --> 00:04:13.540
+From C or C++
+
+00:04:13.540 --> 00:04:14.540
+Then you will know
+
+00:04:14.540 --> 00:04:15.540
+What is the main
+
+00:04:15.540 --> 00:04:16.540
+We are now
+
+00:04:16.540 --> 00:04:17.540
+Making a function of the main
+
+00:04:17.540 --> 00:04:18.540
+And our program
+
+00:04:18.540 --> 00:04:20.540
+Execution starts from there
+
+00:04:20.540 --> 00:04:21.540
+Here
+
+00:04:21.540 --> 00:04:22.540
+If I write the main
+
+00:04:22.540 --> 00:04:23.540
+In Python
+
+00:04:23.540 --> 00:04:24.540
+In PyCharm
+
+00:04:24.540 --> 00:04:26.540
+If I write the main in PyCharm
+
+00:04:26.540 --> 00:04:27.540
+And after that
+
+00:04:27.540 --> 00:04:28.540
+I enter here
+
+00:04:28.540 --> 00:04:29.540
+See if name
+
+00:04:29.540 --> 00:04:30.540
+Equestries
+
+00:04:30.540 --> 00:04:31.540
+Equestries
+
+00:04:31.540 --> 00:04:32.540
+Now I take it
+
+00:04:32.540 --> 00:04:33.540
+Into the indentation level
+
+00:04:33.540 --> 00:04:34.540
+And now
+
+00:04:34.540 --> 00:04:35.540
+I will run it
+
+00:04:35.540 --> 00:04:36.540
+It will work
+
+00:04:36.540 --> 00:04:37.540
+As I expected
+
+00:04:37.540 --> 00:04:38.540
+But
+
+00:04:38.540 --> 00:04:39.540
+I will run it
+
+00:04:39.540 --> 00:04:40.540
+See
+
+00:04:40.540 --> 00:04:41.540
+It will work
+
+00:04:41.540 --> 00:04:43.540
+As I expected
+
+00:04:43.540 --> 00:04:44.540
+What is happening
+
+00:04:44.540 --> 00:04:45.540
+Basically
+
+00:04:45.540 --> 00:04:47.540
+The content of Tute main 1
+
+00:04:47.540 --> 00:04:48.540
+It is not executing
+
+00:04:48.540 --> 00:04:49.540
+That is
+
+00:04:49.540 --> 00:04:50.540
+The main content
+
+00:04:50.540 --> 00:04:51.540
+It is not executing
+
+00:04:51.540 --> 00:04:52.540
+This content
+
+00:04:52.540 --> 00:04:53.540
+Will only execute
+
+00:04:53.540 --> 00:04:54.540
+When I run it from here
+
+00:04:54.540 --> 00:04:56.540
+If I run it from somewhere else
+
+00:04:56.540 --> 00:04:58.540
+From where I imported it
+
+00:04:58.540 --> 00:04:59.540
+It will not execute
+
+00:04:59.540 --> 00:05:01.540
+This is what we mean
+
+00:05:01.540 --> 00:05:02.540
+If name
+
+00:05:02.540 --> 00:05:03.540
+Equestries
+
+00:05:03.540 --> 00:05:04.540
+To use the main
+
+00:05:04.540 --> 00:05:05.540
+But if I
+
+00:05:05.540 --> 00:05:06.540
+Break down it
+
+00:05:06.540 --> 00:05:07.540
+Things
+
+00:05:07.540 --> 00:05:08.540
+What will I do
+
+00:05:08.540 --> 00:05:09.540
+I will do this
+
+00:05:09.540 --> 00:05:10.540
+If name
+
+00:05:10.540 --> 00:05:11.540
+Equestries
+
+00:05:11.540 --> 00:05:12.540
+I will write out
+
+00:05:12.540 --> 00:05:13.540
+What will I do
+
+00:05:13.540 --> 00:05:14.540
+I will print
+
+00:05:14.540 --> 00:05:15.540
+Names
+
+00:05:15.540 --> 00:05:16.540
+Names
+
+00:05:16.540 --> 00:05:17.540
+Names
+
+00:05:17.540 --> 00:05:18.540
+I will write
+
+00:05:18.540 --> 00:05:20.540
+Names
+
+00:05:20.540 --> 00:05:21.540
+Names
+
+00:05:21.540 --> 00:05:22.540
+Names
+
+00:05:22.540 --> 00:05:23.540
+And I write it here
+
+00:05:23.540 --> 00:05:24.540
+Like I will write
+
+00:05:24.540 --> 00:05:25.540
+See
+
+00:05:25.540 --> 00:05:26.540
+Here name will be the main
+
+00:05:26.540 --> 00:05:28.540
+The value of a name
+
+00:05:28.540 --> 00:05:29.540
+Will be the main
+
+00:05:29.540 --> 00:05:30.540
+After running that program
+
+00:05:30.540 --> 00:05:31.540
+Which
+
+00:05:31.540 --> 00:05:32.540
+You added
+
+00:05:32.540 --> 00:05:33.540
+With the program
+
+00:05:33.540 --> 00:05:34.540
+But
+
+00:05:34.540 --> 00:05:35.540
+What is this
+
+00:05:35.540 --> 00:05:36.540
+Import
+
+00:05:36.540 --> 00:05:37.540
+I have cited import
+
+00:05:37.540 --> 00:05:38.260
+Those are
+
+00:05:38.260 --> 00:05:39.500
+TuteOs
+
+00:05:39.500 --> 00:05:40.540
+Will get 1
+
+00:05:40.540 --> 00:05:41.540
+So the
+
+00:05:41.540 --> 00:05:42.540
+endo Jord of name
+
+00:05:42.540 --> 00:05:43.540
+That it is not the main
+
+00:05:43.540 --> 00:05:44.540
+Now as
+
+00:05:44.540 --> 00:05:45.540
+I am simply reading
+
+00:05:45.540 --> 00:05:47.540
+and the name is TuteMain1
+
+00:05:47.540 --> 00:05:51.540
+i.e. you have used TuteMain1 program
+
+00:05:51.540 --> 00:05:53.540
+You have brought content from there
+
+00:05:53.540 --> 00:05:55.540
+This was not the main content
+
+00:05:55.540 --> 00:05:58.540
+You have brought content from TuteMain1
+
+00:05:58.540 --> 00:06:01.540
+So that is why if the value of the name is
+main
+
+00:06:01.540 --> 00:06:03.540
+Then we say if the value of the name is
+main
+
+00:06:03.540 --> 00:06:04.540
+Then execute it
+
+00:06:04.540 --> 00:06:05.540
+Don't execute it
+
+00:06:05.540 --> 00:06:07.540
+When will the value of the name be main
+
+00:06:07.540 --> 00:06:09.540
+When you are running from this program
+
+00:06:09.540 --> 00:06:11.540
+You are in this program
+
+00:06:11.540 --> 00:06:12.540
+You are running this program
+
+00:06:12.540 --> 00:06:14.540
+And the value of the name will be
+TuteMain1
+
+00:06:14.540 --> 00:06:16.540
+If you are importing it somewhere
+
+00:06:16.540 --> 00:06:18.540
+So I hope it will be crystal clear
+
+00:06:18.540 --> 00:06:22.540
+Now there will be two types of people here
+
+00:06:22.540 --> 00:06:24.540
+One of them will be understood
+
+00:06:24.540 --> 00:06:26.540
+And he will see the videos very well
+
+00:06:26.540 --> 00:06:28.540
+And he will have accessed this playlist
+
+00:06:28.540 --> 00:06:30.540
+He has done Python programming for
+absolute beginners
+
+00:06:30.540 --> 00:06:32.540
+And he has done everything in this
+playlist
+
+00:06:32.540 --> 00:06:34.540
+He must have seen all the videos
+
+00:06:34.540 --> 00:06:36.540
+And the other time he must have seen the
+video only once
+
+00:06:36.540 --> 00:06:38.540
+If he is a beginner
+
+00:06:38.540 --> 00:06:40.540
+You can see the video once
+
+00:06:40.540 --> 00:06:42.540
+You can see the video twice or three times
+
+00:06:42.540 --> 00:06:44.540
+So if you have seen the video only once
+
+00:06:44.540 --> 00:06:46.540
+And if you don't understand
+
+00:06:46.540 --> 00:06:48.540
+Then watch the video again
+
+00:06:48.540 --> 00:06:50.540
+And save the playlist
+
+00:06:50.540 --> 00:06:52.540
+Make your own playlist
+
+00:06:52.540 --> 00:06:54.540
+Add the videos that you find difficult
+
+00:06:54.540 --> 00:06:56.540
+You need to do all these things by default
+
+00:06:56.540 --> 00:06:58.540
+I will not tell you all this again and
+again
+
+00:06:58.540 --> 00:07:00.540
+So I want you to watch these videos again
+and again
+
+00:07:00.540 --> 00:07:02.540
+If you don't understand
+
+00:07:02.540 --> 00:07:06.540
+I have given enough information in this
+video
+
+00:07:06.540 --> 00:07:08.540
+So you can go back
+
+00:07:08.540 --> 00:07:10.540
+Use this power
+
+00:07:10.540 --> 00:07:12.540
+The tuition teacher is teaching in front
+of the house
+
+00:07:12.540 --> 00:07:14.540
+You can't do this
+
+00:07:14.540 --> 00:07:16.540
+But if there is a video on YouTube
+
+00:07:16.540 --> 00:07:18.540
+Then you can go back
+
+00:07:18.540 --> 00:07:20.540
+And repeat it 10 times
+
+00:07:20.540 --> 00:07:22.540
+You can repeat it 100 times
+
+00:07:22.540 --> 00:07:24.540
+So this is the power
+
+00:07:24.540 --> 00:07:26.540
+To read online
+
+00:07:26.540 --> 00:07:28.540
+I personally prefer to read through videos
+
+00:07:28.540 --> 00:07:30.540
+Anything
+
+00:07:30.540 --> 00:07:32.540
+And I hope you understand
+
+00:07:32.540 --> 00:07:34.540
+If name equals to equals to main
+
+00:07:34.540 --> 00:07:36.540
+And after today
+
+00:07:36.540 --> 00:07:38.540
+If name equals to equals to main
+
+00:07:38.540 --> 00:07:40.540
+Then you will not get scared
+
+00:07:40.540 --> 00:07:42.540
+But you will use this in your programs
+
+00:07:42.540 --> 00:07:44.540
+You will make your programs better
+
+00:07:44.540 --> 00:07:46.540
+And if any other person
+
+00:07:46.540 --> 00:07:48.540
+Wants to use your program
+
+00:07:48.540 --> 00:07:50.540
+Then you will keep the smell
+
+00:07:50.540 --> 00:07:52.540
+And it can directly use your functions
+
+00:07:52.540 --> 00:07:54.540
+This is the line number 8
+
+00:07:54.540 --> 00:07:56.540
+I just put it to teach you
+
+00:07:56.540 --> 00:07:58.540
+Generally you will not put it
+
+00:07:58.540 --> 00:08:00.540
+Everything will be in the main
+
+00:08:00.540 --> 00:08:02.540
+So if name equals to equals to main
+
+00:08:02.540 --> 00:08:04.540
+And the short cut of paicham
+
+00:08:04.540 --> 00:08:06.540
+You have to write the main
+
+00:08:06.540 --> 00:08:08.540
+But if name equals to equals to
+
+00:08:08.540 --> 00:08:10.540
+Main will run
+
+00:08:10.540 --> 00:08:12.540
+So I hope this video will be clear
+
+00:08:12.540 --> 00:08:14.540
+And I hope you liked this video
+
+00:08:14.540 --> 00:08:16.540
+If this video was helpful
+
+00:08:16.540 --> 00:08:18.540
+Then do like it
+
+00:08:18.540 --> 00:08:20.540
+Now that the video was fun
+
+00:08:20.540 --> 00:08:22.540
+People have stopped liking in the coming
+time
+
+00:08:22.540 --> 00:08:24.540
+But I want you to like it
+
+00:08:24.540 --> 00:08:26.540
+I will get to know how many people
+
+00:08:26.540 --> 00:08:28.540
+Are still following this tutorial
+
+00:08:28.540 --> 00:08:30.540
+And how many people are helping this
+tutorial
+
+00:08:30.540 --> 00:08:32.540
+If you have not subscribed to the channel
+
+00:08:32.540 --> 00:08:34.540
+Which most of the people have done
+
+00:08:34.540 --> 00:08:36.540
+Are still watching this video
+
+00:08:36.540 --> 00:08:38.540
+So do click the bell icon
+
+00:08:38.540 --> 00:08:40.540
+To get the notification of upcoming videos
+
+00:08:40.540 --> 00:08:42.540
+And you can complete this course
+
+00:08:42.540 --> 00:08:44.540
+So thank you so much guys for watching
+this video
+
+00:08:44.540 --> 00:08:46.540
+And I will see you next time
