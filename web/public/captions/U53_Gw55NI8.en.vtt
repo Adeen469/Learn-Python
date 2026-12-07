@@ -1,0 +1,828 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:01.610 align:start position:0%
+ 
+In <00:00:00.252><c>today's </c><00:00:00.504><c>video, </c><00:00:00.756><c>we'll </c><00:00:01.008><c>look </c><00:00:01.260><c>at</c>
+
+00:00:01.610 --> 00:00:01.620 align:start position:0%
+In today's video, we'll look at
+ 
+
+00:00:01.620 --> 00:00:03.470 align:start position:0%
+In today's video, we'll look at
+what <00:00:01.850><c>single </c><00:00:02.080><c>inheritance </c><00:00:02.310><c>is. </c><00:00:02.540><c>We'll </c><00:00:02.770><c>understand </c><00:00:03.000><c>single</c>
+
+00:00:03.470 --> 00:00:03.480 align:start position:0%
+what single inheritance is. We'll understand single
+ 
+
+00:00:03.480 --> 00:00:05.150 align:start position:0%
+what single inheritance is. We'll understand single
+inheritance <00:00:03.768><c>in </c><00:00:04.056><c>a </c><00:00:04.344><c>little </c><00:00:04.632><c>more </c><00:00:04.920><c>detail.</c>
+
+00:00:05.150 --> 00:00:05.160 align:start position:0%
+inheritance in a little more detail.
+ 
+
+00:00:05.160 --> 00:00:06.889 align:start position:0%
+inheritance in a little more detail.
+It's <00:00:05.483><c>the </c><00:00:05.806><c>most </c><00:00:06.129><c>common </c><00:00:06.452><c>type </c><00:00:06.775><c>of</c>
+
+00:00:06.889 --> 00:00:06.899 align:start position:0%
+It's the most common type of
+ 
+
+00:00:06.899 --> 00:00:08.990 align:start position:0%
+It's the most common type of
+inheritance. <00:00:07.559><c>We've </c><00:00:08.219><c>seen </c><00:00:08.879><c>it,</c>
+
+00:00:08.990 --> 00:00:09.000 align:start position:0%
+inheritance. We've seen it,
+ 
+
+00:00:09.000 --> 00:00:11.390 align:start position:0%
+inheritance. We've seen it,
+but <00:00:09.308><c>we </c><00:00:09.616><c>haven't </c><00:00:09.924><c>seen </c><00:00:10.232><c>it </c><00:00:10.540><c>called </c><00:00:10.848><c>single </c><00:00:11.156><c>inheritance</c>
+
+00:00:11.390 --> 00:00:11.400 align:start position:0%
+but we haven't seen it called single inheritance
+ 
+
+00:00:11.400 --> 00:00:13.190 align:start position:0%
+but we haven't seen it called single inheritance
+in <00:00:11.680><c>this </c><00:00:11.960><c>course. </c><00:00:12.240><c>Let's </c><00:00:12.520><c>go </c><00:00:12.800><c>to </c><00:00:13.080><c>the</c>
+
+00:00:13.190 --> 00:00:13.200 align:start position:0%
+in this course. Let's go to the
+ 
+
+00:00:13.200 --> 00:00:14.990 align:start position:0%
+in this course. Let's go to the
+computer <00:00:14.010><c>screen </c><00:00:14.820><c>and</c>
+
+00:00:14.990 --> 00:00:15.000 align:start position:0%
+computer screen and
+ 
+
+00:00:15.000 --> 00:00:17.820 align:start position:0%
+computer screen and
+explore <00:00:16.139><c>it.</c>
+
+00:00:17.820 --> 00:00:17.830 align:start position:0%
+explore it.
+ 
+
+00:00:17.830 --> 00:00:26.029 align:start position:0%
+explore it.
+[Music]
+
+00:00:26.029 --> 00:00:26.039 align:start position:0%
+[Music]
+ 
+
+00:00:26.039 --> 00:00:27.830 align:start position:0%
+[Music]
+So, <00:00:26.236><c>now </c><00:00:26.433><c>we're </c><00:00:26.630><c>going </c><00:00:26.827><c>to </c><00:00:27.024><c>look </c><00:00:27.221><c>at </c><00:00:27.418><c>single</c>
+
+00:00:27.830 --> 00:00:27.840 align:start position:0%
+So, now we're going to look at single
+ 
+
+00:00:27.840 --> 00:00:30.470 align:start position:0%
+So, now we're going to look at single
+items. <00:00:29.040><c>First, </c><00:00:30.240><c>I</c>
+
+00:00:30.470 --> 00:00:30.480 align:start position:0%
+items. First, I
+ 
+
+00:00:30.480 --> 00:00:31.910 align:start position:0%
+items. First, I
+told <00:00:30.795><c>you </c><00:00:31.110><c>about </c><00:00:31.425><c>a </c><00:00:31.740><c>net,</c>
+
+00:00:31.910 --> 00:00:31.920 align:start position:0%
+told you about a net,
+ 
+
+00:00:31.920 --> 00:00:34.310 align:start position:0%
+told you about a net,
+what <00:00:32.260><c>it </c><00:00:32.600><c>is, </c><00:00:32.940><c>and </c><00:00:33.280><c>why </c><00:00:33.620><c>it's </c><00:00:33.960><c>used.</c>
+
+00:00:34.310 --> 00:00:34.320 align:start position:0%
+what it is, and why it's used.
+ 
+
+00:00:34.320 --> 00:00:36.110 align:start position:0%
+what it is, and why it's used.
+We've <00:00:34.644><c>covered </c><00:00:34.968><c>all </c><00:00:35.292><c>that. </c><00:00:35.616><c>Now, </c><00:00:35.940><c>we'll</c>
+
+00:00:36.110 --> 00:00:36.120 align:start position:0%
+We've covered all that. Now, we'll
+ 
+
+00:00:36.120 --> 00:00:37.729 align:start position:0%
+We've covered all that. Now, we'll
+look <00:00:36.266><c>at </c><00:00:36.412><c>the </c><00:00:36.558><c>exact </c><00:00:36.704><c>implementation. </c><00:00:36.850><c>The </c><00:00:36.996><c>thing </c><00:00:37.142><c>will </c><00:00:37.288><c>be, </c><00:00:37.434><c>how</c>
+
+00:00:37.729 --> 00:00:40.549 align:start position:0%
+look at the exact implementation. The thing will be, how
+ 
+
+00:00:40.549 --> 00:00:40.559 align:start position:0%
+ 
+ 
+
+00:00:40.559 --> 00:00:43.430 align:start position:0%
+ 
+can <00:00:40.839><c>you </c><00:00:41.119><c>use </c><00:00:41.399><c>single </c><00:00:41.679><c>inheritance, </c><00:00:41.959><c>and </c><00:00:42.239><c>what </c><00:00:42.519><c>exactly </c><00:00:42.799><c>it </c><00:00:43.079><c>is.</c>
+
+00:00:43.430 --> 00:00:43.440 align:start position:0%
+can you use single inheritance, and what exactly it is.
+ 
+
+00:00:43.440 --> 00:00:45.709 align:start position:0%
+can you use single inheritance, and what exactly it is.
+Okay, <00:00:44.520><c>so </c><00:00:45.600><c>the</c>
+
+00:00:45.709 --> 00:00:45.719 align:start position:0%
+Okay, so the
+ 
+
+00:00:45.719 --> 00:00:47.750 align:start position:0%
+Okay, so the
+most <00:00:46.154><c>common </c><00:00:46.589><c>inheritance </c><00:00:47.024><c>seen </c><00:00:47.459><c>is</c>
+
+00:00:47.750 --> 00:00:47.760 align:start position:0%
+most common inheritance seen is
+ 
+
+00:00:47.760 --> 00:00:50.209 align:start position:0%
+most common inheritance seen is
+single <00:00:48.150><c>inheritance. </c><00:00:48.540><c>That </c><00:00:48.930><c>is, </c><00:00:49.320><c>there's </c><00:00:49.710><c>a </c><00:00:50.100><c>class</c>
+
+00:00:50.209 --> 00:00:50.219 align:start position:0%
+single inheritance. That is, there's a class
+ 
+
+00:00:50.219 --> 00:00:53.150 align:start position:0%
+single inheritance. That is, there's a class
+called <00:00:50.525><c>a </c><00:00:50.831><c>parent. </c><00:00:51.137><c>A </c><00:00:51.443><c>child </c><00:00:51.749><c>class </c><00:00:52.055><c>is </c><00:00:52.361><c>created </c><00:00:52.667><c>from </c><00:00:52.973><c>it.</c>
+
+00:00:53.150 --> 00:00:53.160 align:start position:0%
+called a parent. A child class is created from it.
+ 
+
+00:00:53.160 --> 00:00:55.369 align:start position:0%
+called a parent. A child class is created from it.
+Okay, <00:00:54.210><c>one </c><00:00:55.260><c>class</c>
+
+00:00:55.369 --> 00:00:55.379 align:start position:0%
+Okay, one class
+ 
+
+00:00:55.379 --> 00:00:57.590 align:start position:0%
+Okay, one class
+creates <00:00:55.619><c>another </c><00:00:55.859><c>class. </c><00:00:56.099><c>This </c><00:00:56.339><c>is </c><00:00:56.579><c>single </c><00:00:56.819><c>inheritance, </c><00:00:57.059><c>the </c><00:00:57.299><c>simplest</c>
+
+00:00:57.590 --> 00:00:57.600 align:start position:0%
+creates another class. This is single inheritance, the simplest
+ 
+
+00:00:57.600 --> 00:01:00.410 align:start position:0%
+creates another class. This is single inheritance, the simplest
+form <00:00:57.977><c>of </c><00:00:58.354><c>inheritance. </c><00:00:58.731><c>So, </c><00:00:59.108><c>single </c><00:00:59.485><c>inheritance </c><00:00:59.862><c>is </c><00:01:00.239><c>one</c>
+
+00:01:00.410 --> 00:01:00.420 align:start position:0%
+form of inheritance. So, single inheritance is one
+ 
+
+00:01:00.420 --> 00:01:01.270 align:start position:0%
+form of inheritance. So, single inheritance is one
+type of
+
+00:01:01.270 --> 00:01:01.280 align:start position:0%
+type of
+ 
+
+00:01:01.280 --> 00:01:03.229 align:start position:0%
+type of
+property <00:01:01.534><c>and </c><00:01:01.788><c>behavior, </c><00:01:02.042><c>so </c><00:01:02.296><c>much </c><00:01:02.550><c>so, </c><00:01:02.804><c>a </c><00:01:03.058><c>single</c>
+
+00:01:03.229 --> 00:01:03.239 align:start position:0%
+property and behavior, so much so, a single
+ 
+
+00:01:03.239 --> 00:01:05.090 align:start position:0%
+property and behavior, so much so, a single
+inheritance <00:01:03.479><c>class.  </c><00:01:03.719><c>This </c><00:01:03.959><c>is </c><00:01:04.199><c>the </c><00:01:04.439><c>simplest </c><00:01:04.679><c>and </c><00:01:04.919><c>most</c>
+
+00:01:05.090 --> 00:01:05.100 align:start position:0%
+inheritance class.  This is the simplest and most
+ 
+
+00:01:05.100 --> 00:01:06.950 align:start position:0%
+inheritance class.  This is the simplest and most
+common <00:01:05.400><c>power </c><00:01:05.700><c>of </c><00:01:06.000><c>and </c><00:01:06.300><c>you </c><00:01:06.600><c>will</c>
+
+00:01:06.950 --> 00:01:06.960 align:start position:0%
+common power of and you will
+ 
+
+00:01:06.960 --> 00:01:09.289 align:start position:0%
+common power of and you will
+see <00:01:07.200><c>it </c><00:01:07.440><c>the </c><00:01:07.680><c>most. </c><00:01:07.920><c>All </c><00:01:08.160><c>the </c><00:01:08.400><c>examples </c><00:01:08.640><c>we </c><00:01:08.880><c>have</c>
+
+00:01:09.289 --> 00:01:09.299 align:start position:0%
+see it the most. All the examples we have
+ 
+
+00:01:09.299 --> 00:01:10.789 align:start position:0%
+see it the most. All the examples we have
+seen <00:01:09.575><c>are </c><00:01:09.851><c>of </c><00:01:10.127><c>single </c><00:01:10.403><c>items </c><00:01:10.679><c>only.</c>
+
+00:01:10.789 --> 00:01:10.799 align:start position:0%
+seen are of single items only.
+ 
+
+00:01:10.799 --> 00:01:13.990 align:start position:0%
+seen are of single items only.
+So <00:01:11.279><c>send </c><00:01:11.759><c>text </c><00:01:12.239><c>for </c><00:01:12.719><c>central.</c>
+
+00:01:13.990 --> 00:01:14.000 align:start position:0%
+So send text for central.
+ 
+
+00:01:14.000 --> 00:01:16.190 align:start position:0%
+So send text for central.
+This <00:01:14.475><c>is </c><00:01:14.950><c>a </c><00:01:15.425><c>very </c><00:01:15.900><c>straightforward</c>
+
+00:01:16.190 --> 00:01:16.200 align:start position:0%
+This is a very straightforward
+ 
+
+00:01:16.200 --> 00:01:18.730 align:start position:0%
+This is a very straightforward
+syntax. <00:01:16.500><c>What </c><00:01:16.800><c>you </c><00:01:17.100><c>have </c><00:01:17.400><c>to </c><00:01:17.700><c>do </c><00:01:18.000><c>is</c>
+
+00:01:18.730 --> 00:01:18.740 align:start position:0%
+syntax. What you have to do is
+ 
+
+00:01:18.740 --> 00:01:20.870 align:start position:0%
+syntax. What you have to do is
+tell <00:01:19.076><c>us </c><00:01:19.412><c>the </c><00:01:19.748><c>print </c><00:01:20.084><c>last </c><00:01:20.420><c>date. </c><00:01:20.756><c>Which</c>
+
+00:01:20.870 --> 00:01:20.880 align:start position:0%
+tell us the print last date. Which
+ 
+
+00:01:20.880 --> 00:01:23.149 align:start position:0%
+tell us the print last date. Which
+print <00:01:21.041><c>last </c><00:01:21.202><c>date </c><00:01:21.363><c>you </c><00:01:21.524><c>want </c><00:01:21.685><c>to </c><00:01:21.846><c>create </c><00:01:22.007><c>it </c><00:01:22.168><c>from, </c><00:01:22.329><c>and </c><00:01:22.490><c>your </c><00:01:22.651><c>result </c><00:01:22.812><c>will </c><00:01:22.973><c>be</c>
+
+00:01:23.149 --> 00:01:23.159 align:start position:0%
+print last date you want to create it from, and your result will be
+ 
+
+00:01:23.159 --> 00:01:25.969 align:start position:0%
+print last date you want to create it from, and your result will be
+reduced. <00:01:23.564><c>Okay, </c><00:01:23.969><c>let's </c><00:01:24.374><c>consider </c><00:01:24.779><c>the</c>
+
+00:01:25.969 --> 00:01:25.979 align:start position:0%
+reduced. Okay, let's consider the
+ 
+
+00:01:25.979 --> 00:01:28.490 align:start position:0%
+reduced. Okay, let's consider the
+final <00:01:26.191><c>example </c><00:01:26.403><c>in </c><00:01:26.615><c>Python. </c><00:01:26.827><c>So </c><00:01:27.039><c>what </c><00:01:27.251><c>you </c><00:01:27.463><c>have </c><00:01:27.675><c>to </c><00:01:27.887><c>do </c><00:01:28.099><c>is </c><00:01:28.311><c>create</c>
+
+00:01:28.490 --> 00:01:28.500 align:start position:0%
+final example in Python. So what you have to do is create
+ 
+
+00:01:28.500 --> 00:01:31.850 align:start position:0%
+final example in Python. So what you have to do is create
+an <00:01:30.000><c>Animal </c><00:01:31.500><c>class</c>
+
+00:01:31.850 --> 00:01:31.860 align:start position:0%
+an Animal class
+ 
+
+00:01:31.860 --> 00:01:33.230 align:start position:0%
+an Animal class
+here, <00:01:32.111><c>which </c><00:01:32.362><c>I </c><00:01:32.613><c>have </c><00:01:32.864><c>created </c><00:01:33.115><c>here.</c>
+
+00:01:33.230 --> 00:01:33.240 align:start position:0%
+here, which I have created here.
+ 
+
+00:01:33.240 --> 00:01:35.270 align:start position:0%
+here, which I have created here.
+Now, <00:01:33.559><c>let's </c><00:01:33.878><c>create </c><00:01:34.197><c>a </c><00:01:34.516><c>makeSound </c><00:01:34.835><c>method </c><00:01:35.154><c>in</c>
+
+00:01:35.270 --> 00:01:35.280 align:start position:0%
+Now, let's create a makeSound method in
+ 
+
+00:01:35.280 --> 00:01:37.730 align:start position:0%
+Now, let's create a makeSound method in
+which <00:01:35.650><c>any </c><00:01:36.020><c>animal </c><00:01:36.390><c>can </c><00:01:36.760><c>make </c><00:01:37.130><c>any </c><00:01:37.500><c>sound.</c>
+
+00:01:37.730 --> 00:01:37.740 align:start position:0%
+which any animal can make any sound.
+ 
+
+00:01:37.740 --> 00:01:39.410 align:start position:0%
+which any animal can make any sound.
+Okay, <00:01:37.962><c>we </c><00:01:38.184><c>have </c><00:01:38.406><c>seen </c><00:01:38.628><c>about </c><00:01:38.850><c>method </c><00:01:39.072><c>overriding. </c><00:01:39.294><c>Let's</c>
+
+00:01:39.410 --> 00:01:41.510 align:start position:0%
+Okay, we have seen about method overriding. Let's
+ 
+
+00:01:41.510 --> 00:01:41.520 align:start position:0%
+ 
+ 
+
+00:01:41.520 --> 00:01:43.310 align:start position:0%
+ 
+create <00:01:41.745><c>a </c><00:01:41.970><c>class </c><00:01:42.195><c>named </c><00:01:42.420><c>Dog </c><00:01:42.645><c>from </c><00:01:42.870><c>this </c><00:01:43.095><c>and </c><00:01:43.320><c>I</c>
+
+00:01:43.310 --> 00:01:43.320 align:start position:0%
+create a class named Dog from this and I
+ 
+
+00:01:43.320 --> 00:01:46.069 align:start position:0%
+create a class named Dog from this and I
+wrote <00:01:43.540><c>'bar' </c><00:01:43.760><c>here. </c><00:01:43.980><c>So, </c><00:01:44.200><c>if </c><00:01:44.420><c>I </c><00:01:44.640><c>create </c><00:01:44.860><c>any </c><00:01:45.080><c>object </c><00:01:45.300><c>of </c><00:01:45.520><c>Dog, </c><00:01:45.740><c>I </c><00:01:45.960><c>will</c>
+
+00:01:46.069 --> 00:01:46.079 align:start position:0%
+wrote 'bar' here. So, if I create any object of Dog, I will
+ 
+
+00:01:46.079 --> 00:01:47.990 align:start position:0%
+wrote 'bar' here. So, if I create any object of Dog, I will
+write <00:01:47.400><c>'is</c>
+
+00:01:47.990 --> 00:01:48.000 align:start position:0%
+write 'is
+ 
+
+00:01:48.000 --> 00:01:52.010 align:start position:0%
+write 'is
+equal <00:01:48.349><c>to </c><00:01:48.698><c>dog' </c><00:01:49.047><c>here </c><00:01:49.396><c>and </c><00:01:49.745><c>after </c><00:01:50.094><c>this, </c><00:01:50.443><c>I </c><00:01:50.792><c>will </c><00:01:51.141><c>do </c><00:01:51.490><c>'di </c><00:01:51.839><c>dot</c>
+
+00:01:52.010 --> 00:01:52.020 align:start position:0%
+equal to dog' here and after this, I will do 'di dot
+ 
+
+00:01:52.020 --> 00:01:54.429 align:start position:0%
+equal to dog' here and after this, I will do 'di dot
+make <00:01:52.268><c>sound'. </c><00:01:52.516><c>So, </c><00:01:52.764><c>what </c><00:01:53.012><c>will </c><00:01:53.260><c>happen </c><00:01:53.508><c>is, </c><00:01:53.756><c>'</c>
+
+00:01:54.429 --> 00:01:54.439 align:start position:0%
+make sound'. So, what will happen is, '
+ 
+
+00:01:54.439 --> 00:01:57.170 align:start position:0%
+make sound'. So, what will happen is, '
+bar' <00:01:54.845><c>will </c><00:01:55.251><c>be </c><00:01:55.657><c>printed. </c><00:01:56.063><c>But </c><00:01:56.469><c>if </c><00:01:56.875><c>I</c>
+
+00:01:57.170 --> 00:01:57.180 align:start position:0%
+bar' will be printed. But if I
+ 
+
+00:01:57.180 --> 00:02:01.190 align:start position:0%
+bar' will be printed. But if I
+do <00:01:57.546><c>a </c><00:01:57.912><c>= </c><00:01:58.278><c>animal </c><00:01:58.644><c>here </c><00:01:59.010><c>and </c><00:01:59.376><c>I </c><00:01:59.742><c>do </c><00:02:00.108><c>the </c><00:02:00.474><c>same </c><00:02:00.840><c>thing</c>
+
+00:02:01.190 --> 00:02:01.200 align:start position:0%
+do a = animal here and I do the same thing
+ 
+
+00:02:01.200 --> 00:02:04.010 align:start position:0%
+do a = animal here and I do the same thing
+with <00:02:01.525><c>animal, </c><00:02:01.850><c>what </c><00:02:02.175><c>will </c><00:02:02.500><c>happen </c><00:02:02.825><c>is, </c><00:02:03.150><c>the </c><00:02:03.475><c>sound</c>
+
+00:02:04.010 --> 00:02:04.020 align:start position:0%
+with animal, what will happen is, the sound
+ 
+
+00:02:04.020 --> 00:02:05.870 align:start position:0%
+with animal, what will happen is, the sound
+made <00:02:04.170><c>by </c><00:02:04.320><c>the </c><00:02:04.470><c>animal </c><00:02:04.620><c>will </c><00:02:04.770><c>be </c><00:02:04.920><c>'friend'. </c><00:02:05.070><c>So  </c><00:02:05.220><c>What </c><00:02:05.370><c>happens </c><00:02:05.520><c>is</c>
+
+00:02:05.870 --> 00:02:05.880 align:start position:0%
+made by the animal will be 'friend'. So  What happens is
+ 
+
+00:02:05.880 --> 00:02:09.229 align:start position:0%
+made by the animal will be 'friend'. So  What happens is
+that <00:02:06.193><c>what </c><00:02:06.506><c>I </c><00:02:06.819><c>actually </c><00:02:07.132><c>did </c><00:02:07.445><c>here </c><00:02:07.758><c>was </c><00:02:08.071><c>that </c><00:02:08.384><c>I </c><00:02:08.697><c>did</c>
+
+00:02:09.229 --> 00:02:12.830 align:start position:0%
+that what I actually did here was that I did
+ 
+
+00:02:12.830 --> 00:02:12.840 align:start position:0%
+ 
+ 
+
+00:02:12.840 --> 00:02:14.510 align:start position:0%
+ 
+not <00:02:13.006><c>give </c><00:02:13.172><c>its </c><00:02:13.338><c>two </c><00:02:13.504><c>arguments, </c><00:02:13.670><c>so </c><00:02:13.836><c>I </c><00:02:14.002><c>subtract </c><00:02:14.168><c>here, </c><00:02:14.334><c>I</c>
+
+00:02:14.510 --> 00:02:14.520 align:start position:0%
+not give its two arguments, so I subtract here, I
+ 
+
+00:02:14.520 --> 00:02:17.750 align:start position:0%
+not give its two arguments, so I subtract here, I
+say <00:02:14.721><c>Dog </c><00:02:14.922><c>and </c><00:02:15.123><c>here </c><00:02:15.324><c>I </c><00:02:15.525><c>write </c><00:02:15.726><c>Main </c><00:02:15.927><c>Lo, </c><00:02:16.128><c>I </c><00:02:16.329><c>write </c><00:02:16.530><c>here, </c><00:02:16.731><c>I </c><00:02:16.932><c>have </c><00:02:17.133><c>to </c><00:02:17.334><c>do</c>
+
+00:02:17.750 --> 00:02:21.790 align:start position:0%
+say Dog and here I write Main Lo, I write here, I have to do
+ 
+
+00:02:21.790 --> 00:02:21.800 align:start position:0%
+ 
+ 
+
+00:02:21.800 --> 00:02:24.290 align:start position:0%
+ 
+Main <00:02:22.930><c>Lo, </c><00:02:24.060><c>I</c>
+
+00:02:24.290 --> 00:02:24.300 align:start position:0%
+Main Lo, I
+ 
+
+00:02:24.300 --> 00:02:26.030 align:start position:0%
+Main Lo, I
+write <00:02:24.540><c>inside </c><00:02:24.780><c>Animal </c><00:02:25.020><c>here,</c>
+
+00:02:26.030 --> 00:02:26.040 align:start position:0%
+write inside Animal here,
+ 
+
+00:02:26.040 --> 00:02:28.490 align:start position:0%
+write inside Animal here,
+Dog, <00:02:26.374><c>and </c><00:02:26.708><c>after </c><00:02:27.042><c>this </c><00:02:27.376><c>I </c><00:02:27.710><c>write </c><00:02:28.044><c>Main </c><00:02:28.378><c>Lo</c>
+
+00:02:28.490 --> 00:02:28.500 align:start position:0%
+Dog, and after this I write Main Lo
+ 
+
+00:02:28.500 --> 00:02:31.130 align:start position:0%
+Dog, and after this I write Main Lo
+here, <00:02:28.909><c>Dog, </c><00:02:29.318><c>okay, </c><00:02:29.727><c>I </c><00:02:30.136><c>will </c><00:02:30.545><c>run </c><00:02:30.954><c>this,</c>
+
+00:02:31.130 --> 00:02:31.140 align:start position:0%
+here, Dog, okay, I will run this,
+ 
+
+00:02:31.140 --> 00:02:32.809 align:start position:0%
+here, Dog, okay, I will run this,
+now <00:02:31.335><c>see, </c><00:02:31.530><c>you </c><00:02:31.725><c>will </c><00:02:31.920><c>see </c><00:02:32.115><c>some </c><00:02:32.310><c>initial </c><00:02:32.505><c>here, </c><00:02:32.700><c>the</c>
+
+00:02:32.809 --> 00:02:32.819 align:start position:0%
+now see, you will see some initial here, the
+ 
+
+00:02:32.819 --> 00:02:35.990 align:start position:0%
+now see, you will see some initial here, the
+sound <00:02:33.546><c>made </c><00:02:34.273><c>by </c><00:02:35.000><c>Animal,</c>
+
+00:02:35.990 --> 00:02:36.000 align:start position:0%
+sound made by Animal,
+ 
+
+00:02:36.000 --> 00:02:37.729 align:start position:0%
+sound made by Animal,
+you <00:02:36.156><c>got </c><00:02:36.312><c>it </c><00:02:36.468><c>from </c><00:02:36.624><c>here </c><00:02:36.780><c>and </c><00:02:36.936><c>from </c><00:02:37.092><c>this </c><00:02:37.248><c>you </c><00:02:37.404><c>got </c><00:02:37.560><c>to</c>
+
+00:02:37.729 --> 00:02:37.739 align:start position:0%
+you got it from here and from this you got to
+ 
+
+00:02:37.739 --> 00:02:40.070 align:start position:0%
+you got it from here and from this you got to
+see <00:02:37.987><c>Animal </c><00:02:38.235><c>in </c><00:02:38.483><c>Sound </c><00:02:38.731><c>here, </c><00:02:38.979><c>okay, </c><00:02:39.227><c>so </c><00:02:39.475><c>two</c>
+
+00:02:40.070 --> 00:02:40.080 align:start position:0%
+see Animal in Sound here, okay, so two
+ 
+
+00:02:40.080 --> 00:02:41.690 align:start position:0%
+see Animal in Sound here, okay, so two
+classes <00:02:40.340><c>in </c><00:02:40.600><c>harits, </c><00:02:40.860><c>all </c><00:02:41.120><c>the </c><00:02:41.380><c>attributes </c><00:02:41.640><c>and</c>
+
+00:02:41.690 --> 00:02:41.700 align:start position:0%
+classes in harits, all the attributes and
+ 
+
+00:02:41.700 --> 00:02:43.369 align:start position:0%
+classes in harits, all the attributes and
+behavior <00:02:41.880><c>of </c><00:02:42.060><c>Animal </c><00:02:42.240><c>class </c><00:02:42.420><c>and </c><00:02:42.600><c>loading </c><00:02:42.780><c>the </c><00:02:42.960><c>in </c><00:02:43.140><c>it</c>
+
+00:02:43.369 --> 00:02:43.379 align:start position:0%
+behavior of Animal class and loading the in it
+ 
+
+00:02:43.379 --> 00:02:46.009 align:start position:0%
+behavior of Animal class and loading the in it
+method <00:02:43.713><c>and </c><00:02:44.047><c>make </c><00:02:44.381><c>sound, </c><00:02:44.715><c>but </c><00:02:45.049><c>what </c><00:02:45.383><c>we </c><00:02:45.717><c>did,</c>
+
+00:02:46.009 --> 00:02:46.019 align:start position:0%
+method and make sound, but what we did,
+ 
+
+00:02:46.019 --> 00:02:48.530 align:start position:0%
+method and make sound, but what we did,
+we <00:02:46.353><c>said </c><00:02:46.687><c>that </c><00:02:47.021><c>our </c><00:02:47.355><c>two </c><00:02:47.689><c>classes </c><00:02:48.023><c>which </c><00:02:48.357><c>are</c>
+
+00:02:48.530 --> 00:02:48.540 align:start position:0%
+we said that our two classes which are
+ 
+
+00:02:48.540 --> 00:02:50.750 align:start position:0%
+we said that our two classes which are
+subclasses <00:02:48.864><c>will </c><00:02:49.188><c>have </c><00:02:49.512><c>their </c><00:02:49.836><c>own </c><00:02:50.160><c>get</c>
+
+00:02:50.750 --> 00:02:50.760 align:start position:0%
+subclasses will have their own get
+ 
+
+00:02:50.760 --> 00:02:54.530 align:start position:0%
+subclasses will have their own get
+method, <00:02:51.645><c>and </c><00:02:52.530><c>inside </c><00:02:53.415><c>that </c><00:02:54.300><c>we</c>
+
+00:02:54.530 --> 00:02:54.540 align:start position:0%
+method, and inside that we
+ 
+
+00:02:54.540 --> 00:02:56.210 align:start position:0%
+method, and inside that we
+also <00:02:54.690><c>overnighted </c><00:02:54.840><c>this </c><00:02:54.990><c>method, </c><00:02:55.140><c>we </c><00:02:55.290><c>also </c><00:02:55.440><c>overnighted </c><00:02:55.590><c>the </c><00:02:55.740><c>make </c><00:02:55.890><c>sound </c><00:02:56.040><c>method,</c>
+
+00:02:56.210 --> 00:02:56.220 align:start position:0%
+also overnighted this method, we also overnighted the make sound method,
+ 
+
+00:02:56.220 --> 00:02:58.850 align:start position:0%
+also overnighted this method, we also overnighted the make sound method,
+so <00:02:58.680><c>what</c>
+
+00:02:58.850 --> 00:02:58.860 align:start position:0%
+so what
+ 
+
+00:02:58.860 --> 00:03:00.470 align:start position:0%
+so what
+happens <00:02:59.040><c>here, </c><00:02:59.220><c>the </c><00:02:59.400><c>advantage </c><00:02:59.580><c>of </c><00:02:59.760><c>doing </c><00:02:59.940><c>this </c><00:03:00.120><c>is </c><00:03:00.300><c>that</c>
+
+00:03:00.470 --> 00:03:00.480 align:start position:0%
+happens here, the advantage of doing this is that
+ 
+
+00:03:00.480 --> 00:03:02.570 align:start position:0%
+happens here, the advantage of doing this is that
+we <00:03:00.727><c>can </c><00:03:00.974><c>increase </c><00:03:01.221><c>the </c><00:03:01.468><c>code </c><00:03:01.715><c>reusability </c><00:03:01.962><c>here, </c><00:03:02.209><c>so </c><00:03:02.456><c>the</c>
+
+00:03:02.570 --> 00:03:02.580 align:start position:0%
+we can increase the code reusability here, so the
+ 
+
+00:03:02.580 --> 00:03:04.910 align:start position:0%
+we can increase the code reusability here, so the
+most <00:03:03.150><c>common </c><00:03:03.720><c>form </c><00:03:04.290><c>of </c><00:03:04.860><c>editor</c>
+
+00:03:04.910 --> 00:03:04.920 align:start position:0%
+most common form of editor
+ 
+
+00:03:04.920 --> 00:03:07.190 align:start position:0%
+most common form of editor
+is <00:03:05.280><c>single, </c><00:03:05.640><c>this </c><00:03:06.000><c>question </c><00:03:06.360><c>is </c><00:03:06.720><c>often </c><00:03:07.080><c>asked</c>
+
+00:03:07.190 --> 00:03:07.200 align:start position:0%
+is single, this question is often asked
+ 
+
+00:03:07.200 --> 00:03:09.470 align:start position:0%
+is single, this question is often asked
+which <00:03:07.454><c>type </c><00:03:07.708><c>of </c><00:03:07.962><c>editor </c><00:03:08.216><c>is </c><00:03:08.470><c>it, </c><00:03:08.724><c>so </c><00:03:08.978><c>this  </c><00:03:09.232><c>Single</c>
+
+00:03:09.470 --> 00:03:09.480 align:start position:0%
+which type of editor is it, so this  Single
+ 
+
+00:03:09.480 --> 00:03:11.449 align:start position:0%
+which type of editor is it, so this  Single
+inheritance <00:03:09.945><c>is </c><00:03:10.410><c>something </c><00:03:10.875><c>you </c><00:03:11.340><c>should</c>
+
+00:03:11.449 --> 00:03:11.459 align:start position:0%
+inheritance is something you should
+ 
+
+00:03:11.459 --> 00:03:12.830 align:start position:0%
+inheritance is something you should
+know <00:03:11.899><c>about. </c><00:03:12.339><c>Now </c><00:03:12.779><c>I</c>
+
+00:03:12.830 --> 00:03:12.840 align:start position:0%
+know about. Now I
+ 
+
+00:03:12.840 --> 00:03:14.890 align:start position:0%
+know about. Now I
+want <00:03:12.992><c>to </c><00:03:13.144><c>give </c><00:03:13.296><c>you </c><00:03:13.448><c>a </c><00:03:13.600><c>quiz, </c><00:03:13.752><c>which </c><00:03:13.904><c>you </c><00:03:14.056><c>have </c><00:03:14.208><c>to </c><00:03:14.360><c>do. </c><00:03:14.512><c>You </c><00:03:14.664><c>have </c><00:03:14.816><c>to</c>
+
+00:03:14.890 --> 00:03:22.809 align:start position:0%
+want to give you a quiz, which you have to do. You have to
+ 
+
+00:03:22.809 --> 00:03:22.819 align:start position:0%
+ 
+ 
+
+00:03:22.819 --> 00:03:25.850 align:start position:0%
+ 
+make <00:03:23.559><c>a </c><00:03:24.299><c>catlog.</c>
+
+00:03:25.850 --> 00:03:25.860 align:start position:0%
+make a catlog.
+ 
+
+00:03:25.860 --> 00:03:34.830 align:start position:0%
+make a catlog.
+Implement
+
+00:03:34.830 --> 00:03:34.840 align:start position:0%
+ 
+ 
+
+00:03:34.840 --> 00:03:37.369 align:start position:0%
+ 
+[music] The
+
+00:03:37.369 --> 00:03:37.379 align:start position:0%
+[music] The
+ 
+
+00:03:37.379 --> 00:03:43.210 align:start position:0%
+[music] The
+description has to be
+
+00:03:43.210 --> 00:03:43.220 align:start position:0%
+ 
+ 
+
+00:03:43.220 --> 00:03:45.589 align:start position:0%
+ 
+posted <00:03:43.684><c>in </c><00:03:44.148><c>the </c><00:03:44.612><c>comment </c><00:03:45.076><c>section. </c><00:03:45.540><c>So,</c>
+
+00:03:45.589 --> 00:03:45.599 align:start position:0%
+posted in the comment section. So,
+ 
+
+00:03:45.599 --> 00:03:47.630 align:start position:0%
+posted in the comment section. So,
+this <00:03:45.959><c>is </c><00:03:46.319><c>about </c><00:03:46.679><c>single </c><00:03:47.039><c>inheritance. </c><00:03:47.399><c>Now</c>
+
+00:03:47.630 --> 00:03:47.640 align:start position:0%
+this is about single inheritance. Now
+ 
+
+00:03:47.640 --> 00:03:50.089 align:start position:0%
+this is about single inheritance. Now
+you <00:03:47.957><c>have </c><00:03:48.274><c>seen </c><00:03:48.591><c>other </c><00:03:48.908><c>ways </c><00:03:49.225><c>as </c><00:03:49.542><c>well, </c><00:03:49.859><c>like</c>
+
+00:03:50.089 --> 00:03:50.099 align:start position:0%
+you have seen other ways as well, like
+ 
+
+00:03:50.099 --> 00:03:52.190 align:start position:0%
+you have seen other ways as well, like
+multiple <00:03:50.729><c>inheritance, </c><00:03:51.359><c>multilevel</c>
+
+00:03:52.190 --> 00:03:52.200 align:start position:0%
+multiple inheritance, multilevel
+ 
+
+00:03:52.200 --> 00:03:54.350 align:start position:0%
+multiple inheritance, multilevel
+inheritance. <00:03:52.539><c>So, </c><00:03:52.878><c>for </c><00:03:53.217><c>now, </c><00:03:53.556><c>in </c><00:03:53.895><c>this </c><00:03:54.234><c>video,</c>
+
+00:03:54.350 --> 00:03:54.360 align:start position:0%
+inheritance. So, for now, in this video,
+ 
+
+00:03:54.360 --> 00:03:55.910 align:start position:0%
+inheritance. So, for now, in this video,
+if <00:03:55.049><c>you </c><00:03:55.738><c>have</c>
+
+00:03:55.910 --> 00:03:55.920 align:start position:0%
+if you have
+ 
+
+00:03:55.920 --> 00:03:57.170 align:start position:0%
+if you have
+n't <00:03:56.124><c>accessed </c><00:03:56.328><c>this </c><00:03:56.532><c>playlist, </c><00:03:56.736><c>then </c><00:03:56.940><c>definitely</c>
+
+00:03:57.170 --> 00:03:57.180 align:start position:0%
+n't accessed this playlist, then definitely
+ 
+
+00:03:57.180 --> 00:03:59.809 align:start position:0%
+n't accessed this playlist, then definitely
+access <00:03:57.464><c>it </c><00:03:57.748><c>and </c><00:03:58.032><c>go </c><00:03:58.316><c>to </c><00:03:58.600><c>the </c><00:03:58.884><c>first </c><00:03:59.168><c>video </c><00:03:59.452><c>and</c>
+
+00:03:59.809 --> 00:03:59.819 align:start position:0%
+access it and go to the first video and
+ 
+
+00:03:59.819 --> 00:04:01.550 align:start position:0%
+access it and go to the first video and
+write <00:04:00.079><c>a </c><00:04:00.339><c>review. </c><00:04:00.599><c>You </c><00:04:00.859><c>simply </c><00:04:01.119><c>have </c><00:04:01.379><c>to</c>
+
+00:04:01.550 --> 00:04:01.560 align:start position:0%
+write a review. You simply have to
+ 
+
+00:04:01.560 --> 00:04:03.830 align:start position:0%
+write a review. You simply have to
+open <00:04:01.769><c>this </c><00:04:01.978><c>video </c><00:04:02.187><c>and </c><00:04:02.396><c>what </c><00:04:02.605><c>you </c><00:04:02.814><c>have </c><00:04:03.023><c>to </c><00:04:03.232><c>do </c><00:04:03.441><c>here </c><00:04:03.650><c>is</c>
+
+00:04:03.830 --> 00:04:03.840 align:start position:0%
+open this video and what you have to do here is
+ 
+
+00:04:03.840 --> 00:04:05.509 align:start position:0%
+open this video and what you have to do here is
+write <00:04:04.340><c>a </c><00:04:04.840><c>review </c><00:04:05.340><c>about</c>
+
+00:04:05.509 --> 00:04:05.519 align:start position:0%
+write a review about
+ 
+
+00:04:05.519 --> 00:04:08.449 align:start position:0%
+write a review about
+how <00:04:05.856><c>you </c><00:04:06.193><c>liked </c><00:04:06.530><c>this </c><00:04:06.867><c>video </c><00:04:07.204><c>so </c><00:04:07.541><c>that </c><00:04:07.878><c>any </c><00:04:08.215><c>new</c>
+
+00:04:08.449 --> 00:04:08.459 align:start position:0%
+how you liked this video so that any new
+ 
+
+00:04:08.459 --> 00:04:10.250 align:start position:0%
+how you liked this video so that any new
+person <00:04:08.759><c>who </c><00:04:09.059><c>watches </c><00:04:09.359><c>this </c><00:04:09.659><c>video </c><00:04:09.959><c>can</c>
+
+00:04:10.250 --> 00:04:10.260 align:start position:0%
+person who watches this video can
+ 
+
+00:04:10.260 --> 00:04:13.309 align:start position:0%
+person who watches this video can
+easily <00:04:10.920><c>get </c><00:04:11.580><c>an </c><00:04:12.240><c>idea </c><00:04:12.900><c>about</c>
+
+00:04:13.309 --> 00:04:13.319 align:start position:0%
+easily get an idea about
+ 
+
+00:04:13.319 --> 00:04:15.530 align:start position:0%
+easily get an idea about
+how <00:04:13.559><c>this </c><00:04:13.799><c>video </c><00:04:14.039><c>is. </c><00:04:14.279><c>So, </c><00:04:14.519><c>for </c><00:04:14.759><c>now, </c><00:04:14.999><c>in </c><00:04:15.239><c>this </c><00:04:15.479><c>video,</c>
+
+00:04:15.530 --> 00:04:15.540 align:start position:0%
+how this video is. So, for now, in this video,
+ 
+
+00:04:15.540 --> 00:04:17.569 align:start position:0%
+how this video is. So, for now, in this video,
+thank <00:04:15.923><c>you </c><00:04:16.306><c>so </c><00:04:16.689><c>much, </c><00:04:17.072><c>watching </c><00:04:17.455><c>this</c>
+
+00:04:17.569 --> 00:04:17.579 align:start position:0%
+thank you so much, watching this
+ 
+
+00:04:17.579 --> 00:04:20.480 align:start position:0%
+thank you so much, watching this
+video <00:04:17.839><c>and </c><00:04:18.099><c>I </c><00:04:18.359><c>will </c><00:04:18.619><c>see </c><00:04:18.879><c>you </c><00:04:19.139><c>next.</c>
+
+00:04:20.480 --> 00:04:20.490 align:start position:0%
+video and I will see you next.
+ 
+
+00:04:20.490 --> 00:04:21.069 align:start position:0%
+video and I will see you next.
+[praise]
+
+00:04:21.069 --> 00:04:21.079 align:start position:0%
+[praise]
+ 
+
+00:04:21.079 --> 00:04:40.559 align:start position:0%
+[praise]
+[music]
+

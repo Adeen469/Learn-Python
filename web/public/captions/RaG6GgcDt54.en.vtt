@@ -1,0 +1,2220 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.629 align:start position:0%
+ 
+Hey <00:00:00.253><c>guys, </c><00:00:00.506><c>welcome </c><00:00:00.759><c>back </c><00:00:01.012><c>to </c><00:00:01.265><c>100 </c><00:00:01.518><c>Days </c><00:00:01.771><c>of </c><00:00:02.024><c>Code. </c><00:00:02.277><c>Yes,</c>
+
+00:00:02.629 --> 00:00:02.639 align:start position:0%
+Hey guys, welcome back to 100 Days of Code. Yes,
+ 
+
+00:00:02.639 --> 00:00:05.510 align:start position:0%
+Hey guys, welcome back to 100 Days of Code. Yes,
+you <00:00:03.314><c>guys </c><00:00:03.989><c>can </c><00:00:04.664><c>see </c><00:00:05.339><c>how</c>
+
+00:00:05.510 --> 00:00:05.520 align:start position:0%
+you guys can see how
+ 
+
+00:00:05.520 --> 00:00:08.150 align:start position:0%
+you guys can see how
+cold <00:00:05.691><c>it </c><00:00:05.862><c>is, </c><00:00:06.033><c>but </c><00:00:06.204><c>our </c><00:00:06.375><c>tempo </c><00:00:06.546><c>in </c><00:00:06.717><c>100 </c><00:00:06.888><c>Days </c><00:00:07.059><c>of </c><00:00:07.230><c>Code </c><00:00:07.401><c>is </c><00:00:07.572><c>going </c><00:00:07.743><c>to </c><00:00:07.914><c>remain</c>
+
+00:00:08.150 --> 00:00:08.160 align:start position:0%
+cold it is, but our tempo in 100 Days of Code is going to remain
+ 
+
+00:00:08.160 --> 00:00:10.310 align:start position:0%
+cold it is, but our tempo in 100 Days of Code is going to remain
+high
+
+00:00:10.310 --> 00:00:10.320 align:start position:0%
+high
+ 
+
+00:00:10.320 --> 00:00:12.169 align:start position:0%
+high
+and <00:00:10.500><c>we're </c><00:00:10.680><c>not </c><00:00:10.860><c>going </c><00:00:11.040><c>to </c><00:00:11.220><c>stop </c><00:00:11.400><c>at </c><00:00:11.580><c>all. </c><00:00:11.760><c>Today </c><00:00:11.940><c>we'll</c>
+
+00:00:12.169 --> 00:00:12.179 align:start position:0%
+and we're not going to stop at all. Today we'll
+ 
+
+00:00:12.179 --> 00:00:14.450 align:start position:0%
+and we're not going to stop at all. Today we'll
+see <00:00:12.503><c>what </c><00:00:12.827><c>a </c><00:00:13.151><c>local </c><00:00:13.475><c>variable </c><00:00:13.799><c>is,</c>
+
+00:00:14.450 --> 00:00:14.460 align:start position:0%
+see what a local variable is,
+ 
+
+00:00:14.460 --> 00:00:16.369 align:start position:0%
+see what a local variable is,
+what <00:00:14.820><c>a </c><00:00:15.180><c>global </c><00:00:15.540><c>variable </c><00:00:15.900><c>is, </c><00:00:16.260><c>and</c>
+
+00:00:16.369 --> 00:00:16.379 align:start position:0%
+what a global variable is, and
+ 
+
+00:00:16.379 --> 00:00:18.650 align:start position:0%
+what a global variable is, and
+how <00:00:16.619><c>local </c><00:00:16.859><c>variables </c><00:00:17.099><c>and </c><00:00:17.339><c>global </c><00:00:17.579><c>variables </c><00:00:17.819><c>are </c><00:00:18.059><c>created </c><00:00:18.299><c>in </c><00:00:18.539><c>Python.</c>
+
+00:00:18.650 --> 00:00:18.660 align:start position:0%
+how local variables and global variables are created in Python.
+ 
+
+00:00:18.660 --> 00:00:20.450 align:start position:0%
+how local variables and global variables are created in Python.
+When <00:00:18.775><c>do </c><00:00:18.890><c>we </c><00:00:19.005><c>do </c><00:00:19.120><c>that, </c><00:00:19.235><c>we're </c><00:00:19.350><c>doing </c><00:00:19.465><c>it </c><00:00:19.580><c>on </c><00:00:19.695><c>the </c><00:00:19.810><c>global </c><00:00:19.925><c>keyboard. </c><00:00:20.040><c>Let's </c><00:00:20.155><c>go </c><00:00:20.270><c>to</c>
+
+00:00:20.450 --> 00:00:20.460 align:start position:0%
+When do we do that, we're doing it on the global keyboard. Let's go to
+ 
+
+00:00:20.460 --> 00:00:22.310 align:start position:0%
+When do we do that, we're doing it on the global keyboard. Let's go to
+Python <00:00:20.860><c>programming </c><00:00:21.260><c>on </c><00:00:21.660><c>the</c>
+
+00:00:22.310 --> 00:00:22.320 align:start position:0%
+Python programming on the
+ 
+
+00:00:22.320 --> 00:00:24.410 align:start position:0%
+Python programming on the
+computer <00:00:22.815><c>screen. </c><00:00:23.310><c>And </c><00:00:23.805><c>let's </c><00:00:24.300><c>get</c>
+
+00:00:24.410 --> 00:00:24.420 align:start position:0%
+computer screen. And let's get
+ 
+
+00:00:24.420 --> 00:00:26.040 align:start position:0%
+computer screen. And let's get
+started.
+
+00:00:26.040 --> 00:00:26.050 align:start position:0%
+started.
+ 
+
+00:00:26.050 --> 00:00:34.130 align:start position:0%
+started.
+[Music]
+
+00:00:34.130 --> 00:00:34.140 align:start position:0%
+[Music]
+ 
+
+00:00:34.140 --> 00:00:36.229 align:start position:0%
+[Music]
+So, <00:00:34.489><c>man, </c><00:00:34.838><c>I </c><00:00:35.187><c>have </c><00:00:35.536><c>a </c><00:00:35.885><c>variable, </c><00:00:36.234><c>okay,</c>
+
+00:00:36.229 --> 00:00:36.239 align:start position:0%
+So, man, I have a variable, okay,
+ 
+
+00:00:36.239 --> 00:00:38.330 align:start position:0%
+So, man, I have a variable, okay,
+and <00:00:36.521><c>I </c><00:00:36.803><c>created </c><00:00:37.085><c>it </c><00:00:37.367><c>inside </c><00:00:37.649><c>a </c><00:00:37.931><c>function. </c><00:00:38.213><c>Can</c>
+
+00:00:38.330 --> 00:00:38.340 align:start position:0%
+and I created it inside a function. Can
+ 
+
+00:00:38.340 --> 00:00:39.530 align:start position:0%
+and I created it inside a function. Can
+I <00:00:38.502><c>access </c><00:00:38.664><c>it </c><00:00:38.826><c>from </c><00:00:38.988><c>outside? </c><00:00:39.150><c>No, </c><00:00:39.312><c>I </c><00:00:39.474><c>can't.</c>
+
+00:00:39.530 --> 00:00:39.540 align:start position:0%
+I access it from outside? No, I can't.
+ 
+
+00:00:39.540 --> 00:00:42.709 align:start position:0%
+I access it from outside? No, I can't.
+That's <00:00:40.152><c>why </c><00:00:40.764><c>it's </c><00:00:41.376><c>a </c><00:00:41.988><c>local </c><00:00:42.600><c>variable.</c>
+
+00:00:42.709 --> 00:00:42.719 align:start position:0%
+That's why it's a local variable.
+ 
+
+00:00:42.719 --> 00:00:44.930 align:start position:0%
+That's why it's a local variable.
+On <00:00:43.002><c>the </c><00:00:43.285><c>other </c><00:00:43.568><c>hand, </c><00:00:43.851><c>man, </c><00:00:44.134><c>I </c><00:00:44.417><c>have </c><00:00:44.700><c>a</c>
+
+00:00:44.930 --> 00:00:44.940 align:start position:0%
+On the other hand, man, I have a
+ 
+
+00:00:44.940 --> 00:00:46.610 align:start position:0%
+On the other hand, man, I have a
+variable <00:00:45.162><c>that </c><00:00:45.384><c>I </c><00:00:45.606><c>created </c><00:00:45.828><c>not </c><00:00:46.050><c>inside </c><00:00:46.272><c>a </c><00:00:46.494><c>function,</c>
+
+00:00:46.610 --> 00:00:46.620 align:start position:0%
+variable that I created not inside a function,
+ 
+
+00:00:46.620 --> 00:00:48.709 align:start position:0%
+variable that I created not inside a function,
+but <00:00:47.120><c>outside </c><00:00:47.620><c>a </c><00:00:48.120><c>function.</c>
+
+00:00:48.709 --> 00:00:48.719 align:start position:0%
+but outside a function.
+ 
+
+00:00:48.719 --> 00:00:52.010 align:start position:0%
+but outside a function.
+I <00:00:48.903><c>can </c><00:00:49.087><c>access </c><00:00:49.271><c>it </c><00:00:49.455><c>inside </c><00:00:49.639><c>a </c><00:00:49.823><c>function </c><00:00:50.007><c>as </c><00:00:50.191><c>well. </c><00:00:50.375><c>Today, </c><00:00:50.559><c>as </c><00:00:50.743><c>long </c><00:00:50.927><c>as </c><00:00:51.111><c>there's</c>
+
+00:00:52.010 --> 00:00:54.170 align:start position:0%
+I can access it inside a function as well. Today, as long as there's
+ 
+
+00:00:54.170 --> 00:00:54.180 align:start position:0%
+ 
+ 
+
+00:00:54.180 --> 00:00:56.689 align:start position:0%
+ 
+no <00:00:54.390><c>variable </c><00:00:54.600><c>named </c><00:00:54.810><c>that </c><00:00:55.020><c>inside </c><00:00:55.230><c>a </c><00:00:55.440><c>function, </c><00:00:55.650><c>it's </c><00:00:55.860><c>a </c><00:00:56.070><c>global </c><00:00:56.280><c>variable.</c>
+
+00:00:56.689 --> 00:00:56.699 align:start position:0%
+no variable named that inside a function, it's a global variable.
+ 
+
+00:00:56.699 --> 00:00:58.510 align:start position:0%
+no variable named that inside a function, it's a global variable.
+Okay, <00:00:57.840><c>so</c>
+
+00:00:58.510 --> 00:00:58.520 align:start position:0%
+Okay, so
+ 
+
+00:00:58.520 --> 00:01:00.709 align:start position:0%
+Okay, so
+here, <00:00:58.808><c>you </c><00:00:59.096><c>guys </c><00:00:59.384><c>go </c><00:00:59.672><c>and </c><00:00:59.960><c>write </c><00:01:00.248><c>a </c><00:01:00.536><c>function.</c>
+
+00:01:00.709 --> 00:01:00.719 align:start position:0%
+here, you guys go and write a function.
+ 
+
+00:01:00.719 --> 00:01:02.389 align:start position:0%
+here, you guys go and write a function.
+Okay, <00:01:01.031><c>let's </c><00:01:01.343><c>write </c><00:01:01.655><c>a </c><00:01:01.967><c>very </c><00:01:02.279><c>simple</c>
+
+00:01:02.389 --> 00:01:02.399 align:start position:0%
+Okay, let's write a very simple
+ 
+
+00:01:02.399 --> 00:01:04.189 align:start position:0%
+Okay, let's write a very simple
+program <00:01:02.859><c>here. </c><00:01:03.319><c>In </c><00:01:03.779><c>fact,</c>
+
+00:01:04.189 --> 00:01:04.199 align:start position:0%
+program here. In fact,
+ 
+
+00:01:04.199 --> 00:01:05.929 align:start position:0%
+program here. In fact,
+what <00:01:04.337><c>will </c><00:01:04.475><c>I </c><00:01:04.613><c>do </c><00:01:04.751><c>here? </c><00:01:04.889><c>I </c><00:01:05.027><c>will </c><00:01:05.165><c>write </c><00:01:05.303><c>x </c><00:01:05.441><c>= </c><00:01:05.579><c>4.</c>
+
+00:01:05.929 --> 00:01:05.939 align:start position:0%
+what will I do here? I will write x = 4.
+ 
+
+00:01:05.939 --> 00:01:07.910 align:start position:0%
+what will I do here? I will write x = 4.
+Okay, <00:01:06.389><c>I </c><00:01:06.839><c>will </c><00:01:07.289><c>print </c><00:01:07.739><c>text.</c>
+
+00:01:07.910 --> 00:01:07.920 align:start position:0%
+Okay, I will print text.
+ 
+
+00:01:07.920 --> 00:01:09.469 align:start position:0%
+Okay, I will print text.
+What <00:01:08.080><c>am </c><00:01:08.240><c>I </c><00:01:08.400><c>doing, </c><00:01:08.560><c>brother? </c><00:01:08.720><c>I </c><00:01:08.880><c>will </c><00:01:09.040><c>say, </c><00:01:09.200><c>I </c><00:01:09.360><c>am</c>
+
+00:01:09.469 --> 00:01:09.479 align:start position:0%
+What am I doing, brother? I will say, I am
+ 
+
+00:01:09.479 --> 00:01:11.510 align:start position:0%
+What am I doing, brother? I will say, I am
+printing <00:01:09.959><c>four. </c><00:01:10.439><c>But </c><00:01:10.919><c>if </c><00:01:11.399><c>I</c>
+
+00:01:11.510 --> 00:01:11.520 align:start position:0%
+printing four. But if I
+ 
+
+00:01:11.520 --> 00:01:13.969 align:start position:0%
+printing four. But if I
+create <00:01:11.854><c>a </c><00:01:12.188><c>function </c><00:01:12.522><c>here </c><00:01:12.856><c>called </c><00:01:13.190><c>hello, </c><00:01:13.524><c>done, </c><00:01:13.858><c>which</c>
+
+00:01:13.969 --> 00:01:13.979 align:start position:0%
+create a function here called hello, done, which
+ 
+
+00:01:13.979 --> 00:01:17.810 align:start position:0%
+create a function here called hello, done, which
+prints, <00:01:14.339><c>Hello </c><00:01:14.699><c>Harry, </c><00:01:15.059><c>then </c><00:01:15.419><c>what </c><00:01:15.779><c>will </c><00:01:16.139><c>happen? </c><00:01:16.499><c>And </c><00:01:16.859><c>if</c>
+
+00:01:17.810 --> 00:01:17.820 align:start position:0%
+prints, Hello Harry, then what will happen? And if
+ 
+
+00:01:17.820 --> 00:01:19.609 align:start position:0%
+prints, Hello Harry, then what will happen? And if
+I <00:01:18.022><c>call </c><00:01:18.224><c>this </c><00:01:18.426><c>function </c><00:01:18.628><c>again, </c><00:01:18.830><c>then </c><00:01:19.032><c>what </c><00:01:19.234><c>will </c><00:01:19.436><c>happen?</c>
+
+00:01:19.609 --> 00:01:19.619 align:start position:0%
+I call this function again, then what will happen?
+ 
+
+00:01:19.619 --> 00:01:20.570 align:start position:0%
+I call this function again, then what will happen?
+
+
+00:01:20.570 --> 00:01:20.580 align:start position:0%
+ 
+ 
+
+00:01:20.580 --> 00:01:23.469 align:start position:0%
+ 
+Hello <00:01:20.951><c>will </c><00:01:21.322><c>be </c><00:01:21.693><c>printed </c><00:01:22.064><c>with </c><00:01:22.435><c>four.</c>
+
+00:01:23.469 --> 00:01:23.479 align:start position:0%
+Hello will be printed with four.
+ 
+
+00:01:23.479 --> 00:01:26.030 align:start position:0%
+Hello will be printed with four.
+I <00:01:23.793><c>don't </c><00:01:24.107><c>have </c><00:01:24.421><c>much </c><00:01:24.735><c>time, </c><00:01:25.049><c>but </c><00:01:25.363><c>I </c><00:01:25.677><c>am</c>
+
+00:01:26.030 --> 00:01:26.040 align:start position:0%
+I don't have much time, but I am
+ 
+
+00:01:26.040 --> 00:01:27.410 align:start position:0%
+I don't have much time, but I am
+not <00:01:26.154><c>wasting </c><00:01:26.268><c>time. </c><00:01:26.382><c>I </c><00:01:26.496><c>am </c><00:01:26.610><c>not </c><00:01:26.724><c>understanding </c><00:01:26.838><c>what </c><00:01:26.952><c>you </c><00:01:27.066><c>are </c><00:01:27.180><c>saying.</c>
+
+00:01:27.410 --> 00:01:27.420 align:start position:0%
+not wasting time. I am not understanding what you are saying.
+ 
+
+00:01:27.420 --> 00:01:29.149 align:start position:0%
+not wasting time. I am not understanding what you are saying.
+Try <00:01:27.622><c>it, </c><00:01:27.824><c>I </c><00:01:28.026><c>will </c><00:01:28.228><c>try </c><00:01:28.430><c>to </c><00:01:28.632><c>print </c><00:01:28.834><c>this </c><00:01:29.036><c>here.</c>
+
+00:01:29.149 --> 00:01:29.159 align:start position:0%
+Try it, I will try to print this here.
+ 
+
+00:01:29.159 --> 00:01:31.490 align:start position:0%
+Try it, I will try to print this here.
+As <00:01:29.899><c>soon </c><00:01:30.639><c>as </c><00:01:31.379><c>I</c>
+
+00:01:31.490 --> 00:01:31.500 align:start position:0%
+As soon as I
+ 
+
+00:01:31.500 --> 00:01:33.830 align:start position:0%
+As soon as I
+try <00:01:31.769><c>to </c><00:01:32.038><c>run </c><00:01:32.307><c>it, </c><00:01:32.576><c>it </c><00:01:32.845><c>will </c><00:01:33.114><c>print </c><00:01:33.383><c>four. </c><00:01:33.652><c>What,</c>
+
+00:01:33.830 --> 00:01:33.840 align:start position:0%
+try to run it, it will print four. What,
+ 
+
+00:01:33.840 --> 00:01:36.770 align:start position:0%
+try to run it, it will print four. What,
+I <00:01:34.515><c>will </c><00:01:35.190><c>create </c><00:01:35.865><c>its </c><00:01:36.540><c>own</c>
+
+00:01:36.770 --> 00:01:36.780 align:start position:0%
+I will create its own
+ 
+
+00:01:36.780 --> 00:01:38.870 align:start position:0%
+I will create its own
+x <00:01:36.979><c>here, </c><00:01:37.178><c>done. </c><00:01:37.377><c>Okay, </c><00:01:37.576><c>I </c><00:01:37.775><c>will </c><00:01:37.974><c>say, </c><00:01:38.173><c>done, </c><00:01:38.372><c>friend, </c><00:01:38.571><c>x</c>
+
+00:01:38.870 --> 00:01:38.880 align:start position:0%
+x here, done. Okay, I will say, done, friend, x
+ 
+
+00:01:38.880 --> 00:01:42.109 align:start position:0%
+x here, done. Okay, I will say, done, friend, x
+= <00:01:39.185><c>5. </c><00:01:39.490><c>So </c><00:01:39.795><c>what </c><00:01:40.100><c>will </c><00:01:40.405><c>it </c><00:01:40.710><c>print? </c><00:01:41.015><c>The </c><00:01:41.320><c>entire </c><00:01:41.625><c>five </c><00:01:41.930><c>will</c>
+
+00:01:42.109 --> 00:01:42.119 align:start position:0%
+= 5. So what will it print? The entire five will
+ 
+
+00:01:42.119 --> 00:01:44.270 align:start position:0%
+= 5. So what will it print? The entire five will
+definitely <00:01:42.491><c>print </c><00:01:42.863><c>five </c><00:01:43.235><c>inside </c><00:01:43.607><c>the </c><00:01:43.979><c>function.</c>
+
+00:01:44.270 --> 00:01:44.280 align:start position:0%
+definitely print five inside the function.
+ 
+
+00:01:44.280 --> 00:01:47.149 align:start position:0%
+definitely print five inside the function.
+No <00:01:44.674><c>surprise </c><00:01:45.068><c>there. </c><00:01:45.462><c>Okay, </c><00:01:45.856><c>so </c><00:01:46.250><c>here </c><00:01:46.644><c>it </c><00:01:47.038><c>will</c>
+
+00:01:47.149 --> 00:01:47.159 align:start position:0%
+No surprise there. Okay, so here it will
+ 
+
+00:01:47.159 --> 00:01:49.130 align:start position:0%
+No surprise there. Okay, so here it will
+print <00:01:47.435><c>five </c><00:01:47.711><c>inside </c><00:01:47.987><c>the </c><00:01:48.263><c>function. </c><00:01:48.539><c>Now,</c>
+
+00:01:49.130 --> 00:01:49.140 align:start position:0%
+print five inside the function. Now,
+ 
+
+00:01:49.140 --> 00:01:51.649 align:start position:0%
+print five inside the function. Now,
+understand <00:01:49.482><c>one </c><00:01:49.824><c>thing </c><00:01:50.166><c>here </c><00:01:50.508><c>that </c><00:01:50.850><c>I </c><00:01:51.192><c>want </c><00:01:51.534><c>to</c>
+
+00:01:51.649 --> 00:01:53.810 align:start position:0%
+understand one thing here that I want to
+ 
+
+00:01:53.810 --> 00:01:53.820 align:start position:0%
+ 
+ 
+
+00:01:53.820 --> 00:01:56.929 align:start position:0%
+ 
+change <00:01:54.153><c>my </c><00:01:54.486><c>global </c><00:01:54.819><c>variable </c><00:01:55.152><c>four </c><00:01:55.485><c>to </c><00:01:55.818><c>done </c><00:01:56.151><c>because </c><00:01:56.484><c>if </c><00:01:56.817><c>I</c>
+
+00:01:56.929 --> 00:01:56.939 align:start position:0%
+change my global variable four to done because if I
+ 
+
+00:01:56.939 --> 00:01:58.749 align:start position:0%
+change my global variable four to done because if I
+print
+
+00:01:58.749 --> 00:01:58.759 align:start position:0%
+print
+ 
+
+00:01:58.759 --> 00:02:02.749 align:start position:0%
+print
+the <00:01:59.304><c>global </c><00:01:59.849><c>x </c><00:02:00.394><c>here, </c><00:02:00.939><c>this </c><00:02:01.484><c>and  </c><00:02:02.029><c>I'll </c><00:02:02.574><c>write</c>
+
+00:02:02.749 --> 00:02:02.759 align:start position:0%
+the global x here, this and  I'll write
+ 
+
+00:02:02.759 --> 00:02:04.670 align:start position:0%
+the global x here, this and  I'll write
+x <00:02:03.049><c>here </c><00:02:03.339><c>something </c><00:02:03.629><c>like </c><00:02:03.919><c>this </c><00:02:04.209><c>and </c><00:02:04.499><c>I'll</c>
+
+00:02:04.670 --> 00:02:04.680 align:start position:0%
+x here something like this and I'll
+ 
+
+00:02:04.680 --> 00:02:06.770 align:start position:0%
+x here something like this and I'll
+definitely <00:02:04.866><c>make </c><00:02:05.052><c>it </c><00:02:05.238><c>an </c><00:02:05.424><c>append </c><00:02:05.610><c>ring. </c><00:02:05.796><c>So </c><00:02:05.982><c>what </c><00:02:06.168><c>will </c><00:02:06.354><c>happen </c><00:02:06.540><c>is</c>
+
+00:02:06.770 --> 00:02:06.780 align:start position:0%
+definitely make it an append ring. So what will happen is
+ 
+
+00:02:06.780 --> 00:02:09.229 align:start position:0%
+definitely make it an append ring. So what will happen is
+I'll <00:02:07.680><c>change </c><00:02:08.580><c>it</c>
+
+00:02:09.229 --> 00:02:09.239 align:start position:0%
+I'll change it
+ 
+
+00:02:09.239 --> 00:02:11.690 align:start position:0%
+I'll change it
+through <00:02:09.635><c>the </c><00:02:10.031><c>hello </c><00:02:10.427><c>function. </c><00:02:10.823><c>So </c><00:02:11.219><c>I'll</c>
+
+00:02:11.690 --> 00:02:11.700 align:start position:0%
+through the hello function. So I'll
+ 
+
+00:02:11.700 --> 00:02:13.369 align:start position:0%
+through the hello function. So I'll
+show <00:02:11.905><c>you </c><00:02:12.110><c>one </c><00:02:12.315><c>more </c><00:02:12.520><c>thing. </c><00:02:12.725><c>I'll </c><00:02:12.930><c>reduce </c><00:02:13.135><c>it.</c>
+
+00:02:13.369 --> 00:02:13.379 align:start position:0%
+show you one more thing. I'll reduce it.
+ 
+
+00:02:13.379 --> 00:02:15.949 align:start position:0%
+show you one more thing. I'll reduce it.
+Here <00:02:13.665><c>it </c><00:02:13.951><c>will </c><00:02:14.237><c>be </c><00:02:14.523><c>local </c><00:02:14.809><c>x. </c><00:02:15.095><c>Okay, </c><00:02:15.381><c>I'll </c><00:02:15.667><c>make </c><00:02:15.953><c>it</c>
+
+00:02:15.949 --> 00:02:15.959 align:start position:0%
+Here it will be local x. Okay, I'll make it
+ 
+
+00:02:15.959 --> 00:02:18.050 align:start position:0%
+Here it will be local x. Okay, I'll make it
+local. <00:02:16.289><c>The </c><00:02:16.619><c>value </c><00:02:16.949><c>of </c><00:02:17.279><c>local </c><00:02:17.609><c>x </c><00:02:17.939><c>is</c>
+
+00:02:18.050 --> 00:02:18.060 align:start position:0%
+local. The value of local x is
+ 
+
+00:02:18.060 --> 00:02:20.270 align:start position:0%
+local. The value of local x is
+local <00:02:18.525><c>access. </c><00:02:18.990><c>Here </c><00:02:19.455><c>it </c><00:02:19.920><c>will</c>
+
+00:02:20.270 --> 00:02:20.280 align:start position:0%
+local access. Here it will
+ 
+
+00:02:20.280 --> 00:02:22.369 align:start position:0%
+local access. Here it will
+print <00:02:20.528><c>five. </c><00:02:20.776><c>Okay, </c><00:02:21.024><c>because </c><00:02:21.272><c>this </c><00:02:21.520><c>is </c><00:02:21.768><c>local </c><00:02:22.016><c>x,</c>
+
+00:02:22.369 --> 00:02:22.379 align:start position:0%
+print five. Okay, because this is local x,
+ 
+
+00:02:22.379 --> 00:02:24.589 align:start position:0%
+print five. Okay, because this is local x,
+here <00:02:22.729><c>I </c><00:02:23.079><c>did </c><00:02:23.429><c>x </c><00:02:23.779><c>= </c><00:02:24.129><c>5. </c><00:02:24.479><c>Okay,</c>
+
+00:02:24.589 --> 00:02:24.599 align:start position:0%
+here I did x = 5. Okay,
+ 
+
+00:02:24.599 --> 00:02:27.170 align:start position:0%
+here I did x = 5. Okay,
+I'll <00:02:25.009><c>try </c><00:02:25.419><c>to </c><00:02:25.829><c>run </c><00:02:26.239><c>it. </c><00:02:26.649><c>And </c><00:02:27.059><c>you</c>
+
+00:02:27.170 --> 00:02:27.180 align:start position:0%
+I'll try to run it. And you
+ 
+
+00:02:27.180 --> 00:02:28.670 align:start position:0%
+I'll try to run it. And you
+see, <00:02:27.337><c>what </c><00:02:27.494><c>happens </c><00:02:27.651><c>here </c><00:02:27.808><c>first </c><00:02:27.965><c>is </c><00:02:28.122><c>that </c><00:02:28.279><c>it </c><00:02:28.436><c>will</c>
+
+00:02:28.670 --> 00:02:28.680 align:start position:0%
+see, what happens here first is that it will
+ 
+
+00:02:28.680 --> 00:02:30.229 align:start position:0%
+see, what happens here first is that it will
+print <00:02:28.980><c>global </c><00:02:29.280><c>value </c><00:02:29.580><c>which </c><00:02:29.880><c>was </c><00:02:30.180><c>four.</c>
+
+00:02:30.229 --> 00:02:30.239 align:start position:0%
+print global value which was four.
+ 
+
+00:02:30.239 --> 00:02:33.070 align:start position:0%
+print global value which was four.
+Then <00:02:30.554><c>I </c><00:02:30.869><c>ran </c><00:02:31.184><c>hello </c><00:02:31.499><c>and </c><00:02:31.814><c>did </c><00:02:32.129><c>x </c><00:02:32.444><c>= </c><00:02:32.759><c>5.</c>
+
+00:02:33.070 --> 00:02:33.080 align:start position:0%
+Then I ran hello and did x = 5.
+ 
+
+00:02:33.080 --> 00:02:35.750 align:start position:0%
+Then I ran hello and did x = 5.
+Many <00:02:33.913><c>people, </c><00:02:34.746><c>many </c><00:02:35.579><c>beginner</c>
+
+00:02:35.750 --> 00:02:35.760 align:start position:0%
+Many people, many beginner
+ 
+
+00:02:35.760 --> 00:02:37.070 align:start position:0%
+Many people, many beginner
+programmers <00:02:36.059><c>get </c><00:02:36.358><c>confused </c><00:02:36.657><c>and </c><00:02:36.956><c>they</c>
+
+00:02:37.070 --> 00:02:37.080 align:start position:0%
+programmers get confused and they
+ 
+
+00:02:37.080 --> 00:02:39.050 align:start position:0%
+programmers get confused and they
+think <00:02:37.297><c>that </c><00:02:37.514><c>doing </c><00:02:37.731><c>this </c><00:02:37.948><c>x </c><00:02:38.165><c>= </c><00:02:38.382><c>5 </c><00:02:38.599><c>here </c><00:02:38.816><c>will</c>
+
+00:02:39.050 --> 00:02:39.060 align:start position:0%
+think that doing this x = 5 here will
+ 
+
+00:02:39.060 --> 00:02:40.790 align:start position:0%
+think that doing this x = 5 here will
+change <00:02:39.580><c>it. </c><00:02:40.100><c>But </c><00:02:40.620><c>no,</c>
+
+00:02:40.790 --> 00:02:40.800 align:start position:0%
+change it. But no,
+ 
+
+00:02:40.800 --> 00:02:43.670 align:start position:0%
+change it. But no,
+global <00:02:41.108><c>works </c><00:02:41.416><c>separately </c><00:02:41.724><c>and </c><00:02:42.032><c>local </c><00:02:42.340><c>works </c><00:02:42.648><c>separately. </c><00:02:42.956><c>Local</c>
+
+00:02:43.670 --> 00:02:43.680 align:start position:0%
+global works separately and local works separately. Local
+ 
+
+00:02:43.680 --> 00:02:45.589 align:start position:0%
+global works separately and local works separately. Local
+variables <00:02:44.100><c>get </c><00:02:44.520><c>destroyed. </c><00:02:44.940><c>Like </c><00:02:45.360><c>this</c>
+
+00:02:45.589 --> 00:02:45.599 align:start position:0%
+variables get destroyed. Like this
+ 
+
+00:02:45.599 --> 00:02:47.390 align:start position:0%
+variables get destroyed. Like this
+function <00:02:45.919><c>returns </c><00:02:46.239><c>yours. </c><00:02:46.559><c>Local</c>
+
+00:02:47.390 --> 00:02:47.400 align:start position:0%
+function returns yours. Local
+ 
+
+00:02:47.400 --> 00:02:48.949 align:start position:0%
+function returns yours. Local
+variables <00:02:47.880><c>get </c><00:02:48.360><c>destroyed. </c><00:02:48.840><c>They</c>
+
+00:02:48.949 --> 00:02:48.959 align:start position:0%
+variables get destroyed. They
+ 
+
+00:02:48.959 --> 00:02:50.869 align:start position:0%
+variables get destroyed. They
+don't <00:02:49.156><c>destroy </c><00:02:49.353><c>them </c><00:02:49.550><c>from </c><00:02:49.747><c>global </c><00:02:49.944><c>variables. </c><00:02:50.141><c>They </c><00:02:50.338><c>remain</c>
+
+00:02:50.869 --> 00:02:50.879 align:start position:0%
+don't destroy them from global variables. They remain
+ 
+
+00:02:50.879 --> 00:02:53.690 align:start position:0%
+don't destroy them from global variables. They remain
+in <00:02:51.383><c>the </c><00:02:51.887><c>program. </c><00:02:52.391><c>Okay, </c><00:02:52.895><c>now </c><00:02:53.399><c>you'll</c>
+
+00:02:53.690 --> 00:02:53.700 align:start position:0%
+in the program. Okay, now you'll
+ 
+
+00:02:53.700 --> 00:02:56.570 align:start position:0%
+in the program. Okay, now you'll
+say, <00:02:53.855><c>friend.  </c><00:02:54.010><c>I </c><00:02:54.165><c>want </c><00:02:54.320><c>to </c><00:02:54.475><c>change </c><00:02:54.630><c>this </c><00:02:54.785><c>global </c><00:02:54.940><c>variable </c><00:02:55.095><c>x </c><00:02:55.250><c>= </c><00:02:55.405><c>5, </c><00:02:55.560><c>that </c><00:02:55.715><c>is, </c><00:02:55.870><c>what </c><00:02:56.025><c>should </c><00:02:56.180><c>I </c><00:02:56.335><c>do</c>
+
+00:02:56.570 --> 00:02:59.210 align:start position:0%
+say, friend.  I want to change this global variable x = 5, that is, what should I do
+ 
+
+00:02:59.210 --> 00:02:59.220 align:start position:0%
+ 
+ 
+
+00:02:59.220 --> 00:03:01.309 align:start position:0%
+ 
+inside <00:02:59.579><c>hello </c><00:02:59.938><c>so </c><00:03:00.297><c>that </c><00:03:00.656><c>it </c><00:03:01.015><c>becomes</c>
+
+00:03:01.309 --> 00:03:01.319 align:start position:0%
+inside hello so that it becomes
+ 
+
+00:03:01.319 --> 00:03:03.910 align:start position:0%
+inside hello so that it becomes
+global <00:03:02.549><c>access </c><00:03:03.779><c>five.</c>
+
+00:03:03.910 --> 00:03:03.920 align:start position:0%
+global access five.
+ 
+
+00:03:03.920 --> 00:03:06.290 align:start position:0%
+global access five.
+Earlier <00:03:04.296><c>there </c><00:03:04.672><c>was </c><00:03:05.048><c>global </c><00:03:05.424><c>access </c><00:03:05.800><c>four </c><00:03:06.176><c>here,</c>
+
+00:03:06.290 --> 00:03:06.300 align:start position:0%
+Earlier there was global access four here,
+ 
+
+00:03:06.300 --> 00:03:08.750 align:start position:0%
+Earlier there was global access four here,
+after <00:03:06.743><c>that </c><00:03:07.186><c>it </c><00:03:07.629><c>becomes </c><00:03:08.072><c>access </c><00:03:08.515><c>five.</c>
+
+00:03:08.750 --> 00:03:08.760 align:start position:0%
+after that it becomes access five.
+ 
+
+00:03:08.760 --> 00:03:10.250 align:start position:0%
+after that it becomes access five.
+What <00:03:08.870><c>should </c><00:03:08.980><c>I </c><00:03:09.090><c>do </c><00:03:09.200><c>like </c><00:03:09.310><c>this </c><00:03:09.420><c>inside </c><00:03:09.530><c>hello? </c><00:03:09.640><c>I </c><00:03:09.750><c>can </c><00:03:09.860><c>take </c><00:03:09.970><c>it </c><00:03:10.080><c>out,</c>
+
+00:03:10.250 --> 00:03:10.260 align:start position:0%
+What should I do like this inside hello? I can take it out,
+ 
+
+00:03:10.260 --> 00:03:11.270 align:start position:0%
+What should I do like this inside hello? I can take it out,
+I <00:03:10.620><c>will </c><00:03:10.980><c>directly</c>
+
+00:03:11.270 --> 00:03:11.280 align:start position:0%
+I will directly
+ 
+
+00:03:11.280 --> 00:03:13.130 align:start position:0%
+I will directly
+access <00:03:11.511><c>equal </c><00:03:11.742><c>to </c><00:03:11.973><c>five </c><00:03:12.204><c>here </c><00:03:12.435><c>and </c><00:03:12.666><c>this </c><00:03:12.897><c>will</c>
+
+00:03:13.130 --> 00:03:13.140 align:start position:0%
+access equal to five here and this will
+ 
+
+00:03:13.140 --> 00:03:14.449 align:start position:0%
+access equal to five here and this will
+change, <00:03:13.320><c>it </c><00:03:13.500><c>will </c><00:03:13.680><c>become</c>
+
+00:03:14.449 --> 00:03:14.459 align:start position:0%
+change, it will become
+ 
+
+00:03:14.459 --> 00:03:18.369 align:start position:0%
+change, it will become
+global <00:03:15.720><c>exchange.</c>
+
+00:03:18.369 --> 00:03:18.379 align:start position:0%
+ 
+ 
+
+00:03:18.379 --> 00:03:20.690 align:start position:0%
+ 
+Global <00:03:18.616><c>variables. </c><00:03:18.853><c>Did </c><00:03:19.090><c>you </c><00:03:19.327><c>understand? </c><00:03:19.564><c>So </c><00:03:19.801><c>we </c><00:03:20.038><c>will </c><00:03:20.275><c>do </c><00:03:20.512><c>it</c>
+
+00:03:20.690 --> 00:03:20.700 align:start position:0%
+Global variables. Did you understand? So we will do it
+ 
+
+00:03:20.700 --> 00:03:23.210 align:start position:0%
+Global variables. Did you understand? So we will do it
+quickly, <00:03:21.840><c>let's </c><00:03:22.980><c>understand</c>
+
+00:03:23.210 --> 00:03:23.220 align:start position:0%
+quickly, let's understand
+ 
+
+00:03:23.220 --> 00:03:25.729 align:start position:0%
+quickly, let's understand
+things <00:03:23.460><c>from </c><00:03:23.700><c>the </c><00:03:23.940><c>beginning. </c><00:03:24.180><c>I </c><00:03:24.420><c>have </c><00:03:24.660><c>given </c><00:03:24.900><c>you </c><00:03:25.140><c>a </c><00:03:25.380><c>lesson </c><00:03:25.620><c>plan,</c>
+
+00:03:25.729 --> 00:03:25.739 align:start position:0%
+things from the beginning. I have given you a lesson plan,
+ 
+
+00:03:25.739 --> 00:03:27.170 align:start position:0%
+things from the beginning. I have given you a lesson plan,
+if <00:03:25.896><c>you </c><00:03:26.053><c>have </c><00:03:26.210><c>not </c><00:03:26.367><c>understood </c><00:03:26.524><c>till </c><00:03:26.681><c>now, </c><00:03:26.838><c>then </c><00:03:26.995><c>fine,</c>
+
+00:03:27.170 --> 00:03:27.180 align:start position:0%
+if you have not understood till now, then fine,
+ 
+
+00:03:27.180 --> 00:03:28.729 align:start position:0%
+if you have not understood till now, then fine,
+I <00:03:27.540><c>am </c><00:03:27.900><c>telling </c><00:03:28.260><c>you </c><00:03:28.620><c>again.</c>
+
+00:03:28.729 --> 00:03:28.739 align:start position:0%
+I am telling you again.
+ 
+
+00:03:28.739 --> 00:03:30.649 align:start position:0%
+I am telling you again.
+Look <00:03:28.996><c>here, </c><00:03:29.253><c>you </c><00:03:29.510><c>guys </c><00:03:29.767><c>read </c><00:03:30.024><c>local </c><00:03:30.281><c>and </c><00:03:30.538><c>global</c>
+
+00:03:30.649 --> 00:03:30.659 align:start position:0%
+Look here, you guys read local and global
+ 
+
+00:03:30.659 --> 00:03:32.089 align:start position:0%
+Look here, you guys read local and global
+variables <00:03:31.019><c>again. </c><00:03:31.379><c>What </c><00:03:31.739><c>is</c>
+
+00:03:32.089 --> 00:03:32.099 align:start position:0%
+variables again. What is
+ 
+
+00:03:32.099 --> 00:03:34.309 align:start position:0%
+variables again. What is
+this? <00:03:32.439><c>Before </c><00:03:32.779><c>we </c><00:03:33.119><c>dive </c><00:03:33.459><c>into </c><00:03:33.799><c>the </c><00:03:34.139><c>difference</c>
+
+00:03:34.309 --> 00:03:34.319 align:start position:0%
+this? Before we dive into the difference
+ 
+
+00:03:34.319 --> 00:03:36.830 align:start position:0%
+this? Before we dive into the difference
+between <00:03:34.626><c>local </c><00:03:34.933><c>variables, </c><00:03:35.240><c>let </c><00:03:35.547><c>us </c><00:03:35.854><c>first </c><00:03:36.161><c>recall </c><00:03:36.468><c>what </c><00:03:36.775><c>a</c>
+
+00:03:36.830 --> 00:03:36.840 align:start position:0%
+between local variables, let us first recall what a
+ 
+
+00:03:36.840 --> 00:03:38.930 align:start position:0%
+between local variables, let us first recall what a
+variable <00:03:37.460><c>is. </c><00:03:38.080><c>A </c><00:03:38.700><c>variable</c>
+
+00:03:38.930 --> 00:03:38.940 align:start position:0%
+variable is. A variable
+ 
+
+00:03:38.940 --> 00:03:41.210 align:start position:0%
+variable is. A variable
+is <00:03:39.280><c>simply </c><00:03:39.620><c>a </c><00:03:39.960><c>name </c><00:03:40.300><c>location </c><00:03:40.640><c>in </c><00:03:40.980><c>the</c>
+
+00:03:41.210 --> 00:03:41.220 align:start position:0%
+is simply a name location in the
+ 
+
+00:03:41.220 --> 00:03:42.890 align:start position:0%
+is simply a name location in the
+memory <00:03:41.370><c>of </c><00:03:41.520><c>your </c><00:03:41.670><c>computer. </c><00:03:41.820><c>There </c><00:03:41.970><c>is </c><00:03:42.120><c>a </c><00:03:42.270><c>name </c><00:03:42.420><c>location </c><00:03:42.570><c>inside </c><00:03:42.720><c>it,</c>
+
+00:03:42.890 --> 00:03:42.900 align:start position:0%
+memory of your computer. There is a name location inside it,
+ 
+
+00:03:42.900 --> 00:03:44.990 align:start position:0%
+memory of your computer. There is a name location inside it,
+you <00:03:43.155><c>have </c><00:03:43.410><c>given </c><00:03:43.665><c>a </c><00:03:43.920><c>name, </c><00:03:44.175><c>you </c><00:03:44.430><c>have </c><00:03:44.685><c>given </c><00:03:44.940><c>it</c>
+
+00:03:44.990 --> 00:03:45.000 align:start position:0%
+you have given a name, you have given it
+ 
+
+00:03:45.000 --> 00:03:47.330 align:start position:0%
+you have given a name, you have given it
+this <00:03:45.277><c>x, </c><00:03:45.554><c>but </c><00:03:45.831><c>it </c><00:03:46.108><c>is </c><00:03:46.385><c>there, </c><00:03:46.662><c>so </c><00:03:46.939><c>it </c><00:03:47.216><c>is</c>
+
+00:03:47.330 --> 00:03:47.340 align:start position:0%
+this x, but it is there, so it is
+ 
+
+00:03:47.340 --> 00:03:49.430 align:start position:0%
+this x, but it is there, so it is
+a <00:03:47.580><c>number </c><00:03:47.820><c>stored </c><00:03:48.060><c>inside </c><00:03:48.300><c>the </c><00:03:48.540><c>memory.  </c><00:03:48.780><c>It </c><00:03:49.020><c>is </c><00:03:49.260><c>stored</c>
+
+00:03:49.430 --> 00:03:49.440 align:start position:0%
+a number stored inside the memory.  It is stored
+ 
+
+00:03:49.440 --> 00:03:52.130 align:start position:0%
+a number stored inside the memory.  It is stored
+inside <00:03:49.747><c>the </c><00:03:50.054><c>memory, </c><00:03:50.361><c>so </c><00:03:50.668><c>x </c><00:03:50.975><c>= </c><00:03:51.282><c>4, </c><00:03:51.589><c>I </c><00:03:51.896><c>said</c>
+
+00:03:52.130 --> 00:03:52.140 align:start position:0%
+inside the memory, so x = 4, I said
+ 
+
+00:03:52.140 --> 00:03:54.289 align:start position:0%
+inside the memory, so x = 4, I said
+four <00:03:52.338><c>is </c><00:03:52.536><c>stored </c><00:03:52.734><c>inside </c><00:03:52.932><c>the </c><00:03:53.130><c>memory, </c><00:03:53.328><c>okay, </c><00:03:53.526><c>this </c><00:03:53.724><c>thing </c><00:03:53.922><c>is </c><00:03:54.120><c>done,</c>
+
+00:03:54.289 --> 00:03:54.299 align:start position:0%
+four is stored inside the memory, okay, this thing is done,
+ 
+
+00:03:54.299 --> 00:03:57.830 align:start position:0%
+four is stored inside the memory, okay, this thing is done,
+now <00:03:54.779><c>x </c><00:03:55.259><c>= </c><00:03:55.739><c>5 </c><00:03:56.219><c>a </c><00:03:56.699><c>= </c><00:03:57.179><c>hello </c><00:03:57.659><c>word,</c>
+
+00:03:57.830 --> 00:03:57.840 align:start position:0%
+now x = 5 a = hello word,
+ 
+
+00:03:57.840 --> 00:03:59.809 align:start position:0%
+now x = 5 a = hello word,
+if <00:03:58.007><c>I </c><00:03:58.174><c>reduce </c><00:03:58.341><c>it </c><00:03:58.508><c>like </c><00:03:58.675><c>this </c><00:03:58.842><c>without </c><00:03:59.009><c>entering </c><00:03:59.176><c>any </c><00:03:59.343><c>function, </c><00:03:59.510><c>then</c>
+
+00:03:59.809 --> 00:03:59.819 align:start position:0%
+if I reduce it like this without entering any function, then
+ 
+
+00:03:59.819 --> 00:04:02.449 align:start position:0%
+if I reduce it like this without entering any function, then
+it <00:04:00.323><c>will </c><00:04:00.827><c>become </c><00:04:01.331><c>global, </c><00:04:01.835><c>x </c><00:04:02.339><c>=</c>
+
+00:04:02.449 --> 00:04:02.459 align:start position:0%
+it will become global, x =
+ 
+
+00:04:02.459 --> 00:04:06.050 align:start position:0%
+it will become global, x =
+5 <00:04:02.729><c>and </c><00:04:02.999><c>a </c><00:04:03.269><c>= </c><00:04:03.539><c>hello </c><00:04:03.809><c>word, </c><00:04:04.079><c>these </c><00:04:04.349><c>will </c><00:04:04.619><c>become </c><00:04:04.889><c>so, </c><00:04:05.159><c>let's </c><00:04:05.429><c>talk </c><00:04:05.699><c>about</c>
+
+00:04:06.050 --> 00:04:06.060 align:start position:0%
+5 and a = hello word, these will become so, let's talk about
+ 
+
+00:04:06.060 --> 00:04:07.610 align:start position:0%
+5 and a = hello word, these will become so, let's talk about
+local <00:04:06.520><c>and </c><00:04:06.980><c>global </c><00:04:07.440><c>warming,</c>
+
+00:04:07.610 --> 00:04:07.620 align:start position:0%
+local and global warming,
+ 
+
+00:04:07.620 --> 00:04:09.770 align:start position:0%
+local and global warming,
+what <00:04:07.940><c>is </c><00:04:08.260><c>a </c><00:04:08.580><c>local </c><00:04:08.900><c>variable </c><00:04:09.220><c>which </c><00:04:09.540><c>is</c>
+
+00:04:09.770 --> 00:04:09.780 align:start position:0%
+what is a local variable which is
+ 
+
+00:04:09.780 --> 00:04:11.869 align:start position:0%
+what is a local variable which is
+defined <00:04:10.079><c>inside </c><00:04:10.378><c>a </c><00:04:10.677><c>function </c><00:04:10.976><c>and </c><00:04:11.275><c>is </c><00:04:11.574><c>called </c><00:04:11.873><c>a,</c>
+
+00:04:11.869 --> 00:04:11.879 align:start position:0%
+defined inside a function and is called a,
+ 
+
+00:04:11.879 --> 00:04:14.390 align:start position:0%
+defined inside a function and is called a,
+you <00:04:12.065><c>cannot </c><00:04:12.251><c>access </c><00:04:12.437><c>it </c><00:04:12.623><c>outside </c><00:04:12.809><c>the </c><00:04:12.995><c>function </c><00:04:13.181><c>from </c><00:04:13.367><c>inside </c><00:04:13.553><c>the </c><00:04:13.739><c>function,</c>
+
+00:04:14.390 --> 00:04:14.400 align:start position:0%
+you cannot access it outside the function from inside the function,
+ 
+
+00:04:14.400 --> 00:04:16.370 align:start position:0%
+you cannot access it outside the function from inside the function,
+if <00:04:16.260><c>I</c>
+
+00:04:16.370 --> 00:04:16.380 align:start position:0%
+if I
+ 
+
+00:04:16.380 --> 00:04:18.590 align:start position:0%
+if I
+make <00:04:16.679><c>a </c><00:04:16.978><c>= </c><00:04:17.277><c>1 </c><00:04:17.576><c>here, </c><00:04:17.875><c>something </c><00:04:18.174><c>like </c><00:04:18.473><c>this,</c>
+
+00:04:18.590 --> 00:04:18.600 align:start position:0%
+make a = 1 here, something like this,
+ 
+
+00:04:18.600 --> 00:04:19.849 align:start position:0%
+make a = 1 here, something like this,
+and <00:04:18.792><c>then </c><00:04:18.984><c>after </c><00:04:19.176><c>this </c><00:04:19.368><c>I </c><00:04:19.560><c>will</c>
+
+00:04:19.849 --> 00:04:19.859 align:start position:0%
+and then after this I will
+ 
+
+00:04:19.859 --> 00:04:21.830 align:start position:0%
+and then after this I will
+try <00:04:20.116><c>to </c><00:04:20.373><c>print </c><00:04:20.630><c>the </c><00:04:20.887><c>wire </c><00:04:21.144><c>here, </c><00:04:21.401><c>then </c><00:04:21.658><c>I</c>
+
+00:04:21.830 --> 00:04:21.840 align:start position:0%
+try to print the wire here, then I
+ 
+
+00:04:21.840 --> 00:04:23.930 align:start position:0%
+try to print the wire here, then I
+cannot <00:04:22.122><c>do </c><00:04:22.404><c>it, </c><00:04:22.686><c>I </c><00:04:22.968><c>cannot </c><00:04:23.250><c>print </c><00:04:23.532><c>the </c><00:04:23.814><c>wire</c>
+
+00:04:23.930 --> 00:04:23.940 align:start position:0%
+cannot do it, I cannot print the wire
+ 
+
+00:04:23.940 --> 00:04:26.390 align:start position:0%
+cannot do it, I cannot print the wire
+because <00:04:25.080><c>if </c><00:04:26.220><c>I</c>
+
+00:04:26.390 --> 00:04:26.400 align:start position:0%
+because if I
+ 
+
+00:04:26.400 --> 00:04:28.189 align:start position:0%
+because if I
+try <00:04:26.586><c>to </c><00:04:26.772><c>do </c><00:04:26.958><c>it </c><00:04:27.144><c>like </c><00:04:27.330><c>this, </c><00:04:27.516><c>the </c><00:04:27.702><c>print </c><00:04:27.888><c>wire </c><00:04:28.074><c>is</c>
+
+00:04:28.189 --> 00:04:28.199 align:start position:0%
+try to do it like this, the print wire is
+ 
+
+00:04:28.199 --> 00:04:29.870 align:start position:0%
+try to do it like this, the print wire is
+not <00:04:28.430><c>there, </c><00:04:28.661><c>friend, </c><00:04:28.892><c>how </c><00:04:29.123><c>will </c><00:04:29.354><c>I </c><00:04:29.585><c>print </c><00:04:29.816><c>it,</c>
+
+00:04:29.870 --> 00:04:29.880 align:start position:0%
+not there, friend, how will I print it,
+ 
+
+00:04:29.880 --> 00:04:31.790 align:start position:0%
+not there, friend, how will I print it,
+I <00:04:30.094><c>cannot </c><00:04:30.308><c>do </c><00:04:30.522><c>it, </c><00:04:30.736><c>friend, </c><00:04:30.950><c>okay, </c><00:04:31.164><c>because </c><00:04:31.378><c>the</c>
+
+00:04:31.790 --> 00:04:31.800 align:start position:0%
+I cannot do it, friend, okay, because the
+ 
+
+00:04:31.800 --> 00:04:35.210 align:start position:0%
+I cannot do it, friend, okay, because the
+story <00:04:32.262><c>is </c><00:04:32.724><c>that </c><00:04:33.186><c>a </c><00:04:33.648><c>= </c><00:04:34.110><c>1 </c><00:04:34.572><c>exists </c><00:04:35.034><c>only</c>
+
+00:04:35.210 --> 00:04:35.220 align:start position:0%
+story is that a = 1 exists only
+ 
+
+00:04:35.220 --> 00:04:37.430 align:start position:0%
+story is that a = 1 exists only
+inside <00:04:35.559><c>hello </c><00:04:35.898><c>and </c><00:04:36.237><c>a </c><00:04:36.576><c>= </c><00:04:36.915><c>1 </c><00:04:37.254><c>does</c>
+
+00:04:37.430 --> 00:04:37.440 align:start position:0%
+inside hello and a = 1 does
+ 
+
+00:04:37.440 --> 00:04:38.930 align:start position:0%
+inside hello and a = 1 does
+not <00:04:37.716><c>exist </c><00:04:37.992><c>outside </c><00:04:38.268><c>hello, </c><00:04:38.544><c>if </c><00:04:38.820><c>I</c>
+
+00:04:38.930 --> 00:04:38.940 align:start position:0%
+not exist outside hello, if I
+ 
+
+00:04:38.940 --> 00:04:41.210 align:start position:0%
+not exist outside hello, if I
+print <00:04:39.137><c>it </c><00:04:39.334><c>outside </c><00:04:39.531><c>hello, </c><00:04:39.728><c>then </c><00:04:39.925><c>an </c><00:04:40.122><c>error </c><00:04:40.319><c>will </c><00:04:40.516><c>come, </c><00:04:40.713><c>so </c><00:04:40.910><c>I</c>
+
+00:04:41.210 --> 00:04:41.220 align:start position:0%
+print it outside hello, then an error will come, so I
+ 
+
+00:04:41.220 --> 00:04:42.830 align:start position:0%
+print it outside hello, then an error will come, so I
+reduce <00:04:41.330><c>it </c><00:04:41.440><c>by </c><00:04:41.550><c>one  </c><00:04:41.660><c>Yes, </c><00:04:41.770><c>I </c><00:04:41.880><c>will </c><00:04:41.990><c>give </c><00:04:42.100><c>you </c><00:04:42.210><c>backspace, </c><00:04:42.320><c>this </c><00:04:42.430><c>is </c><00:04:42.540><c>a</c>
+
+00:04:42.830 --> 00:04:42.840 align:start position:0%
+reduce it by one  Yes, I will give you backspace, this is a
+ 
+
+00:04:42.840 --> 00:04:44.749 align:start position:0%
+reduce it by one  Yes, I will give you backspace, this is a
+local <00:04:43.042><c>variable, </c><00:04:43.244><c>it </c><00:04:43.446><c>is </c><00:04:43.648><c>just </c><00:04:43.850><c>a </c><00:04:44.052><c>property </c><00:04:44.254><c>of </c><00:04:44.456><c>hello,</c>
+
+00:04:44.749 --> 00:04:44.759 align:start position:0%
+local variable, it is just a property of hello,
+ 
+
+00:04:44.759 --> 00:04:47.390 align:start position:0%
+local variable, it is just a property of hello,
+it <00:04:45.110><c>will </c><00:04:45.461><c>not </c><00:04:45.812><c>reduce </c><00:04:46.163><c>outside </c><00:04:46.514><c>the </c><00:04:46.865><c>hello </c><00:04:47.216><c>function,</c>
+
+00:04:47.390 --> 00:04:47.400 align:start position:0%
+it will not reduce outside the hello function,
+ 
+
+00:04:47.400 --> 00:04:49.730 align:start position:0%
+it will not reduce outside the hello function,
+okay, <00:04:47.750><c>so </c><00:04:48.100><c>till </c><00:04:48.450><c>now </c><00:04:48.800><c>the </c><00:04:49.150><c>story </c><00:04:49.500><c>is</c>
+
+00:04:49.730 --> 00:04:49.740 align:start position:0%
+okay, so till now the story is
+ 
+
+00:04:49.740 --> 00:04:51.409 align:start position:0%
+okay, so till now the story is
+clear <00:04:49.884><c>to </c><00:04:50.028><c>everyone, </c><00:04:50.172><c>I </c><00:04:50.316><c>hope </c><00:04:50.460><c>this </c><00:04:50.604><c>is </c><00:04:50.748><c>on </c><00:04:50.892><c>de </c><00:04:51.036><c>and </c><00:04:51.180><c>global</c>
+
+00:04:51.409 --> 00:04:51.419 align:start position:0%
+clear to everyone, I hope this is on de and global
+ 
+
+00:04:51.419 --> 00:04:52.850 align:start position:0%
+clear to everyone, I hope this is on de and global
+variable <00:04:51.607><c>is </c><00:04:51.795><c>a </c><00:04:51.983><c>variable </c><00:04:52.171><c>date, </c><00:04:52.359><c>it </c><00:04:52.547><c>is </c><00:04:52.735><c>defined</c>
+
+00:04:52.850 --> 00:04:52.860 align:start position:0%
+variable is a variable date, it is defined
+ 
+
+00:04:52.860 --> 00:04:55.010 align:start position:0%
+variable is a variable date, it is defined
+outside <00:04:53.125><c>of </c><00:04:53.390><c>a </c><00:04:53.655><c>function </c><00:04:53.920><c>and </c><00:04:54.185><c>it </c><00:04:54.450><c>is </c><00:04:54.715><c>accessible</c>
+
+00:04:55.010 --> 00:04:55.020 align:start position:0%
+outside of a function and it is accessible
+ 
+
+00:04:55.020 --> 00:04:58.010 align:start position:0%
+outside of a function and it is accessible
+from <00:04:55.500><c>either </c><00:04:55.980><c>outside </c><00:04:56.460><c>or </c><00:04:56.940><c>from </c><00:04:57.420><c>within </c><00:04:57.900><c>a</c>
+
+00:04:58.010 --> 00:04:58.020 align:start position:0%
+from either outside or from within a
+ 
+
+00:04:58.020 --> 00:04:59.810 align:start position:0%
+from either outside or from within a
+function, <00:04:58.355><c>okay, </c><00:04:58.690><c>inside </c><00:04:59.025><c>the </c><00:04:59.360><c>function </c><00:04:59.695><c>you</c>
+
+00:04:59.810 --> 00:04:59.820 align:start position:0%
+function, okay, inside the function you
+ 
+
+00:04:59.820 --> 00:05:02.390 align:start position:0%
+function, okay, inside the function you
+can <00:05:00.120><c>access </c><00:05:00.420><c>x </c><00:05:00.720><c>as </c><00:05:01.020><c>long </c><00:05:01.320><c>as </c><00:05:01.620><c>it </c><00:05:01.920><c>has </c><00:05:02.220><c>its</c>
+
+00:05:02.390 --> 00:05:02.400 align:start position:0%
+can access x as long as it has its
+ 
+
+00:05:02.400 --> 00:05:05.270 align:start position:0%
+can access x as long as it has its
+own <00:05:02.790><c>local </c><00:05:03.180><c>variable </c><00:05:03.570><c>x </c><00:05:03.960><c>n </c><00:05:04.350><c>and </c><00:05:04.740><c>you</c>
+
+00:05:05.270 --> 00:05:05.280 align:start position:0%
+own local variable x n and you
+ 
+
+00:05:05.280 --> 00:05:07.010 align:start position:0%
+own local variable x n and you
+can <00:05:05.511><c>access </c><00:05:05.742><c>it </c><00:05:05.973><c>from </c><00:05:06.204><c>outside </c><00:05:06.435><c>as </c><00:05:06.666><c>well, </c><00:05:06.897><c>okay,</c>
+
+00:05:07.010 --> 00:05:07.020 align:start position:0%
+can access it from outside as well, okay,
+ 
+
+00:05:07.020 --> 00:05:08.990 align:start position:0%
+can access it from outside as well, okay,
+we <00:05:07.277><c>already </c><00:05:07.534><c>know </c><00:05:07.791><c>this, </c><00:05:08.048><c>okay, </c><00:05:08.305><c>so </c><00:05:08.562><c>I </c><00:05:08.819><c>reduce</c>
+
+00:05:08.990 --> 00:05:09.000 align:start position:0%
+we already know this, okay, so I reduce
+ 
+
+00:05:09.000 --> 00:05:10.730 align:start position:0%
+we already know this, okay, so I reduce
+this <00:05:09.250><c>example, </c><00:05:09.500><c>let </c><00:05:09.750><c>me </c><00:05:10.000><c>copy </c><00:05:10.250><c>it </c><00:05:10.500><c>here</c>
+
+00:05:10.730 --> 00:05:10.740 align:start position:0%
+this example, let me copy it here
+ 
+
+00:05:10.740 --> 00:05:12.650 align:start position:0%
+this example, let me copy it here
+and <00:05:11.100><c>after </c><00:05:11.460><c>copying </c><00:05:11.820><c>it, </c><00:05:12.180><c>I </c><00:05:12.540><c>will</c>
+
+00:05:12.650 --> 00:05:12.660 align:start position:0%
+and after copying it, I will
+ 
+
+00:05:12.660 --> 00:05:14.930 align:start position:0%
+and after copying it, I will
+print <00:05:13.079><c>it </c><00:05:13.498><c>and </c><00:05:13.917><c>here </c><00:05:14.336><c>I </c><00:05:14.755><c>have</c>
+
+00:05:14.930 --> 00:05:14.940 align:start position:0%
+print it and here I have
+ 
+
+00:05:14.940 --> 00:05:16.249 align:start position:0%
+print it and here I have
+not <00:05:15.111><c>written </c><00:05:15.282><c>anything </c><00:05:15.453><c>important, </c><00:05:15.624><c>so </c><00:05:15.795><c>that </c><00:05:15.966><c>is </c><00:05:16.137><c>why</c>
+
+00:05:16.249 --> 00:05:16.259 align:start position:0%
+not written anything important, so that is why
+ 
+
+00:05:16.259 --> 00:05:17.930 align:start position:0%
+not written anything important, so that is why
+I <00:05:16.509><c>am </c><00:05:16.759><c>removing </c><00:05:17.009><c>it, </c><00:05:17.259><c>you </c><00:05:17.509><c>guys </c><00:05:17.759><c>can</c>
+
+00:05:17.930 --> 00:05:17.940 align:start position:0%
+I am removing it, you guys can
+ 
+
+00:05:17.940 --> 00:05:20.450 align:start position:0%
+I am removing it, you guys can
+type <00:05:18.200><c>it </c><00:05:18.460><c>and </c><00:05:18.720><c>see </c><00:05:18.980><c>here, </c><00:05:19.240><c>you </c><00:05:19.500><c>guys </c><00:05:19.760><c>what </c><00:05:20.020><c>has </c><00:05:20.280><c>happened,</c>
+
+00:05:20.450 --> 00:05:20.460 align:start position:0%
+type it and see here, you guys what has happened,
+ 
+
+00:05:20.460 --> 00:05:22.909 align:start position:0%
+type it and see here, you guys what has happened,
+I <00:05:20.904><c>have </c><00:05:21.348><c>defined </c><00:05:21.792><c>variable </c><00:05:22.236><c>a </c><00:05:22.680><c>here,</c>
+
+00:05:22.909 --> 00:05:22.919 align:start position:0%
+I have defined variable a here,
+ 
+
+00:05:22.919 --> 00:05:24.590 align:start position:0%
+I have defined variable a here,
+see <00:05:23.085><c>this </c><00:05:23.251><c>will </c><00:05:23.417><c>happen </c><00:05:23.583><c>and </c><00:05:23.749><c>error </c><00:05:23.915><c>because </c><00:05:24.081><c>the </c><00:05:24.247><c>same </c><00:05:24.413><c>is</c>
+
+00:05:24.590 --> 00:05:24.600 align:start position:0%
+see this will happen and error because the same is
+ 
+
+00:05:24.600 --> 00:05:26.810 align:start position:0%
+see this will happen and error because the same is
+local, <00:05:24.769><c>now </c><00:05:24.938><c>see </c><00:05:25.107><c>what </c><00:05:25.276><c>is </c><00:05:25.445><c>happening, </c><00:05:25.614><c>I </c><00:05:25.783><c>have </c><00:05:25.952><c>created </c><00:05:26.121><c>x </c><00:05:26.290><c>= </c><00:05:26.459><c>10,</c>
+
+00:05:26.810 --> 00:05:26.820 align:start position:0%
+local, now see what is happening, I have created x = 10,
+ 
+
+00:05:26.820 --> 00:05:28.790 align:start position:0%
+local, now see what is happening, I have created x = 10,
+a <00:05:27.042><c>local </c><00:05:27.264><c>variable </c><00:05:27.486><c>has </c><00:05:27.708><c>been </c><00:05:27.930><c>created, </c><00:05:28.152><c>okay  </c><00:05:28.374><c>Then</c>
+
+00:05:28.790 --> 00:05:28.800 align:start position:0%
+a local variable has been created, okay  Then
+ 
+
+00:05:28.800 --> 00:05:30.830 align:start position:0%
+a local variable has been created, okay  Then
+I <00:05:29.172><c>said, </c><00:05:29.544><c>brother, </c><00:05:29.916><c>create </c><00:05:30.288><c>my </c><00:05:30.660><c>function,</c>
+
+00:05:30.830 --> 00:05:30.840 align:start position:0%
+I said, brother, create my function,
+ 
+
+00:05:30.840 --> 00:05:32.930 align:start position:0%
+I said, brother, create my function,
+create <00:05:31.072><c>a </c><00:05:31.304><c>vi </c><00:05:31.536><c>inside </c><00:05:31.768><c>it, </c><00:05:32.000><c>whose </c><00:05:32.232><c>value </c><00:05:32.464><c>will </c><00:05:32.696><c>be</c>
+
+00:05:32.930 --> 00:05:32.940 align:start position:0%
+create a vi inside it, whose value will be
+ 
+
+00:05:32.940 --> 00:05:35.689 align:start position:0%
+create a vi inside it, whose value will be
+five, <00:05:33.262><c>and </c><00:05:33.584><c>that </c><00:05:33.906><c>will </c><00:05:34.228><c>be </c><00:05:34.550><c>a </c><00:05:34.872><c>local </c><00:05:35.194><c>variable, </c><00:05:35.516><c>okay,</c>
+
+00:05:35.689 --> 00:05:35.699 align:start position:0%
+five, and that will be a local variable, okay,
+ 
+
+00:05:35.699 --> 00:05:38.570 align:start position:0%
+five, and that will be a local variable, okay,
+bye, <00:05:35.999><c>it </c><00:05:36.299><c>will </c><00:05:36.599><c>be </c><00:05:36.899><c>a </c><00:05:37.199><c>local </c><00:05:37.499><c>variable, </c><00:05:37.799><c>so </c><00:05:38.099><c>I </c><00:05:38.399><c>will</c>
+
+00:05:38.570 --> 00:05:38.580 align:start position:0%
+bye, it will be a local variable, so I will
+ 
+
+00:05:38.580 --> 00:05:41.870 align:start position:0%
+bye, it will be a local variable, so I will
+print <00:05:38.963><c>it </c><00:05:39.346><c>here, </c><00:05:39.729><c>okay, </c><00:05:40.112><c>and </c><00:05:40.495><c>when </c><00:05:40.878><c>I</c>
+
+00:05:41.870 --> 00:05:41.880 align:start position:0%
+print it here, okay, and when I
+ 
+
+00:05:41.880 --> 00:05:44.270 align:start position:0%
+print it here, okay, and when I
+run <00:05:42.299><c>it </c><00:05:42.718><c>in </c><00:05:43.137><c>my </c><00:05:43.556><c>function, </c><00:05:43.975><c>the</c>
+
+00:05:44.270 --> 00:05:44.280 align:start position:0%
+run it in my function, the
+ 
+
+00:05:44.280 --> 00:05:46.010 align:start position:0%
+run it in my function, the
+content <00:05:44.520><c>inside </c><00:05:44.760><c>my </c><00:05:45.000><c>function </c><00:05:45.240><c>will </c><00:05:45.480><c>be </c><00:05:45.720><c>run, </c><00:05:45.960><c>so</c>
+
+00:05:46.010 --> 00:05:46.020 align:start position:0%
+content inside my function will be run, so
+ 
+
+00:05:46.020 --> 00:05:47.629 align:start position:0%
+content inside my function will be run, so
+what <00:05:46.185><c>did </c><00:05:46.350><c>we </c><00:05:46.515><c>do </c><00:05:46.680><c>here, </c><00:05:46.845><c>print </c><00:05:47.010><c>rex, </c><00:05:47.175><c>now </c><00:05:47.340><c>the</c>
+
+00:05:47.629 --> 00:05:47.639 align:start position:0%
+what did we do here, print rex, now the
+ 
+
+00:05:47.639 --> 00:05:48.950 align:start position:0%
+what did we do here, print rex, now the
+global <00:05:47.849><c>variable </c><00:05:48.059><c>will </c><00:05:48.269><c>be </c><00:05:48.479><c>printed </c><00:05:48.689><c>with </c><00:05:48.899><c>x,</c>
+
+00:05:48.950 --> 00:05:48.960 align:start position:0%
+global variable will be printed with x,
+ 
+
+00:05:48.960 --> 00:05:50.870 align:start position:0%
+global variable will be printed with x,
+then <00:05:49.225><c>we </c><00:05:49.490><c>said, </c><00:05:49.755><c>print </c><00:05:50.020><c>a, </c><00:05:50.285><c>toy </c><00:05:50.550><c>Dhan </c><00:05:50.815><c>will</c>
+
+00:05:50.870 --> 00:05:50.880 align:start position:0%
+then we said, print a, toy Dhan will
+ 
+
+00:05:50.880 --> 00:05:53.450 align:start position:0%
+then we said, print a, toy Dhan will
+say, <00:05:51.231><c>wait </c><00:05:51.582><c>a </c><00:05:51.933><c>minute </c><00:05:52.284><c>brother, </c><00:05:52.635><c>a </c><00:05:52.986><c>is </c><00:05:53.337><c>a</c>
+
+00:05:53.450 --> 00:05:53.460 align:start position:0%
+say, wait a minute brother, a is a
+ 
+
+00:05:53.460 --> 00:05:55.969 align:start position:0%
+say, wait a minute brother, a is a
+property <00:05:54.015><c>of </c><00:05:54.570><c>my </c><00:05:55.125><c>function, </c><00:05:55.680><c>a</c>
+
+00:05:55.969 --> 00:05:55.979 align:start position:0%
+property of my function, a
+ 
+
+00:05:55.979 --> 00:05:58.249 align:start position:0%
+property of my function, a
+local <00:05:56.107><c>variable </c><00:05:56.235><c>of </c><00:05:56.363><c>my </c><00:05:56.491><c>function, </c><00:05:56.619><c>and </c><00:05:56.747><c>because </c><00:05:56.875><c>it </c><00:05:57.003><c>is </c><00:05:57.131><c>a </c><00:05:57.259><c>local </c><00:05:57.387><c>variable, </c><00:05:57.515><c>that </c><00:05:57.643><c>is </c><00:05:57.771><c>why</c>
+
+00:05:58.249 --> 00:05:58.259 align:start position:0%
+local variable of my function, and because it is a local variable, that is why
+ 
+
+00:05:58.259 --> 00:06:00.890 align:start position:0%
+local variable of my function, and because it is a local variable, that is why
+you <00:05:58.532><c>cannot </c><00:05:58.805><c>use </c><00:05:59.078><c>it </c><00:05:59.351><c>outside, </c><00:05:59.624><c>the </c><00:05:59.897><c>same </c><00:06:00.170><c>thing </c><00:06:00.443><c>happened </c><00:06:00.716><c>with</c>
+
+00:06:00.890 --> 00:06:00.900 align:start position:0%
+you cannot use it outside, the same thing happened with
+ 
+
+00:06:00.900 --> 00:06:02.930 align:start position:0%
+you cannot use it outside, the same thing happened with
+you, <00:06:01.650><c>brother, </c><00:06:02.400><c>I</c>
+
+00:06:02.930 --> 00:06:05.150 align:start position:0%
+you, brother, I
+ 
+
+00:06:05.150 --> 00:06:05.160 align:start position:0%
+ 
+ 
+
+00:06:05.160 --> 00:06:07.090 align:start position:0%
+ 
+want <00:06:05.258><c>to </c><00:06:05.356><c>go </c><00:06:05.454><c>to </c><00:06:05.552><c>West </c><00:06:05.650><c>Bengal </c><00:06:05.748><c>by </c><00:06:05.846><c>local </c><00:06:05.944><c>train, </c><00:06:06.042><c>brother, </c><00:06:06.140><c>how </c><00:06:06.238><c>will </c><00:06:06.336><c>you </c><00:06:06.434><c>go, </c><00:06:06.532><c>you</c>
+
+00:06:07.090 --> 00:06:07.100 align:start position:0%
+want to go to West Bengal by local train, brother, how will you go, you
+ 
+
+00:06:07.100 --> 00:06:09.890 align:start position:0%
+want to go to West Bengal by local train, brother, how will you go, you
+cannot <00:06:07.420><c>go </c><00:06:07.740><c>while </c><00:06:08.060><c>eating </c><00:06:08.380><c>mudi </c><00:06:08.700><c>in </c><00:06:09.020><c>the </c><00:06:09.340><c>local </c><00:06:09.660><c>train,</c>
+
+00:06:09.890 --> 00:06:09.900 align:start position:0%
+cannot go while eating mudi in the local train,
+ 
+
+00:06:09.900 --> 00:06:13.010 align:start position:0%
+cannot go while eating mudi in the local train,
+okay, <00:06:10.320><c>in </c><00:06:10.740><c>the </c><00:06:11.160><c>same </c><00:06:11.580><c>way, </c><00:06:12.000><c>you </c><00:06:12.420><c>people </c><00:06:12.840><c>cannot</c>
+
+00:06:13.010 --> 00:06:13.020 align:start position:0%
+okay, in the same way, you people cannot
+ 
+
+00:06:13.020 --> 00:06:15.230 align:start position:0%
+okay, in the same way, you people cannot
+access <00:06:13.302><c>the </c><00:06:13.584><c>property </c><00:06:13.866><c>inside </c><00:06:14.148><c>my </c><00:06:14.430><c>function </c><00:06:14.712><c>here, </c><00:06:14.994><c>so</c>
+
+00:06:15.230 --> 00:06:15.240 align:start position:0%
+access the property inside my function here, so
+ 
+
+00:06:15.240 --> 00:06:17.810 align:start position:0%
+access the property inside my function here, so
+you <00:06:15.719><c>people </c><00:06:16.198><c>should </c><00:06:16.677><c>know </c><00:06:17.156><c>this </c><00:06:17.635><c>thing,</c>
+
+00:06:17.810 --> 00:06:17.820 align:start position:0%
+you people should know this thing,
+ 
+
+00:06:17.820 --> 00:06:19.490 align:start position:0%
+you people should know this thing,
+okay, <00:06:18.179><c>so </c><00:06:18.538><c>this </c><00:06:18.897><c>is </c><00:06:19.256><c>an</c>
+
+00:06:19.490 --> 00:06:19.500 align:start position:0%
+okay, so this is an
+ 
+
+00:06:19.500 --> 00:06:20.930 align:start position:0%
+okay, so this is an
+example, <00:06:19.830><c>I </c><00:06:20.160><c>have </c><00:06:20.490><c>explained </c><00:06:20.820><c>it</c>
+
+00:06:20.930 --> 00:06:20.940 align:start position:0%
+example, I have explained it
+ 
+
+00:06:20.940 --> 00:06:23.450 align:start position:0%
+example, I have explained it
+to <00:06:21.158><c>you </c><00:06:21.376><c>people, </c><00:06:21.594><c>now </c><00:06:21.812><c>you </c><00:06:22.030><c>say, </c><00:06:22.248><c>friend, </c><00:06:22.466><c>what </c><00:06:22.684><c>should </c><00:06:22.902><c>I </c><00:06:23.120><c>do </c><00:06:23.338><c>with</c>
+
+00:06:23.450 --> 00:06:23.460 align:start position:0%
+to you people, now you say, friend, what should I do with
+ 
+
+00:06:23.460 --> 00:06:25.969 align:start position:0%
+to you people, now you say, friend, what should I do with
+this  <00:06:23.640><c>If </c><00:06:23.820><c>this </c><00:06:24.000><c>exchange </c><00:06:24.180><c>of </c><00:06:24.360><c>mine </c><00:06:24.540><c>happens </c><00:06:24.720><c>inside </c><00:06:24.900><c>the </c><00:06:25.080><c>function, </c><00:06:25.260><c>then </c><00:06:25.440><c>first </c><00:06:25.620><c>of </c><00:06:25.800><c>all</c>
+
+00:06:25.969 --> 00:06:27.890 align:start position:0%
+this  If this exchange of mine happens inside the function, then first of all
+ 
+
+00:06:27.890 --> 00:06:27.900 align:start position:0%
+ 
+ 
+
+00:06:27.900 --> 00:06:30.830 align:start position:0%
+ 
+what <00:06:28.452><c>does </c><00:06:29.004><c>your </c><00:06:29.556><c>global </c><00:06:30.108><c>x </c><00:06:30.660><c>do,</c>
+
+00:06:30.830 --> 00:06:30.840 align:start position:0%
+what does your global x do,
+ 
+
+00:06:30.840 --> 00:06:33.170 align:start position:0%
+what does your global x do,
+global <00:06:31.200><c>keyword </c><00:06:31.560><c>says </c><00:06:31.920><c>that </c><00:06:32.280><c>brother, </c><00:06:32.640><c>now </c><00:06:33.000><c>I</c>
+
+00:06:33.170 --> 00:06:33.180 align:start position:0%
+global keyword says that brother, now I
+ 
+
+00:06:33.180 --> 00:06:35.570 align:start position:0%
+global keyword says that brother, now I
+want <00:06:33.462><c>to </c><00:06:33.744><c>access </c><00:06:34.026><c>the </c><00:06:34.308><c>global </c><00:06:34.590><c>variable </c><00:06:34.872><c>x, </c><00:06:35.154><c>okay,</c>
+
+00:06:35.570 --> 00:06:35.580 align:start position:0%
+want to access the global variable x, okay,
+ 
+
+00:06:35.580 --> 00:06:37.550 align:start position:0%
+want to access the global variable x, okay,
+I <00:06:35.890><c>want </c><00:06:36.200><c>to </c><00:06:36.510><c>access </c><00:06:36.820><c>the </c><00:06:37.130><c>global </c><00:06:37.440><c>variable</c>
+
+00:06:37.550 --> 00:06:37.560 align:start position:0%
+I want to access the global variable
+ 
+
+00:06:37.560 --> 00:06:40.490 align:start position:0%
+I want to access the global variable
+and <00:06:37.837><c>I </c><00:06:38.114><c>will </c><00:06:38.391><c>give </c><00:06:38.668><c>x </c><00:06:38.945><c>= </c><00:06:39.222><c>4, </c><00:06:39.499><c>okay, </c><00:06:39.776><c>now</c>
+
+00:06:40.490 --> 00:06:40.500 align:start position:0%
+and I will give x = 4, okay, now
+ 
+
+00:06:40.500 --> 00:06:43.129 align:start position:0%
+and I will give x = 4, okay, now
+because <00:06:40.920><c>I </c><00:06:41.340><c>have </c><00:06:41.760><c>accessed </c><00:06:42.180><c>it, </c><00:06:42.600><c>the</c>
+
+00:06:43.129 --> 00:06:43.139 align:start position:0%
+because I have accessed it, the
+ 
+
+00:06:43.139 --> 00:06:45.170 align:start position:0%
+because I have accessed it, the
+global <00:06:43.353><c>x </c><00:06:43.567><c>will </c><00:06:43.781><c>change, </c><00:06:43.995><c>so </c><00:06:44.209><c>the </c><00:06:44.423><c>global </c><00:06:44.637><c>keyword</c>
+
+00:06:45.170 --> 00:06:45.180 align:start position:0%
+global x will change, so the global keyword
+ 
+
+00:06:45.180 --> 00:06:46.790 align:start position:0%
+global x will change, so the global keyword
+says <00:06:45.420><c>that </c><00:06:45.660><c>brother, </c><00:06:45.900><c>grab </c><00:06:46.140><c>the </c><00:06:46.380><c>global </c><00:06:46.620><c>variable</c>
+
+00:06:46.790 --> 00:06:46.800 align:start position:0%
+says that brother, grab the global variable
+ 
+
+00:06:46.800 --> 00:06:49.550 align:start position:0%
+says that brother, grab the global variable
+and <00:06:47.209><c>change </c><00:06:47.618><c>the </c><00:06:48.027><c>global </c><00:06:48.436><c>variable, </c><00:06:48.845><c>okay, </c><00:06:49.254><c>so</c>
+
+00:06:49.550 --> 00:06:49.560 align:start position:0%
+and change the global variable, okay, so
+ 
+
+00:06:49.560 --> 00:06:51.469 align:start position:0%
+and change the global variable, okay, so
+I <00:06:49.884><c>did </c><00:06:50.208><c>global </c><00:06:50.532><c>x </c><00:06:50.856><c>here </c><00:06:51.180><c>and</c>
+
+00:06:51.469 --> 00:06:51.479 align:start position:0%
+I did global x here and
+ 
+
+00:06:51.479 --> 00:06:54.290 align:start position:0%
+I did global x here and
+I <00:06:51.786><c>will </c><00:06:52.093><c>run </c><00:06:52.400><c>it, </c><00:06:52.707><c>so </c><00:06:53.014><c>here </c><00:06:53.321><c>you </c><00:06:53.628><c>see, </c><00:06:53.935><c>by</c>
+
+00:06:54.290 --> 00:06:54.300 align:start position:0%
+I will run it, so here you see, by
+ 
+
+00:06:54.300 --> 00:06:57.469 align:start position:0%
+I will run it, so here you see, by
+doing <00:06:54.582><c>this </c><00:06:54.864><c>global </c><00:06:55.146><c>it </c><00:06:55.428><c>became </c><00:06:55.710><c>five </c><00:06:55.992><c>and </c><00:06:56.274><c>here </c><00:06:56.556><c>it </c><00:06:56.838><c>became </c><00:06:57.120><c>four,</c>
+
+00:06:57.469 --> 00:06:57.479 align:start position:0%
+doing this global it became five and here it became four,
+ 
+
+00:06:57.479 --> 00:07:00.050 align:start position:0%
+doing this global it became five and here it became four,
+okay, <00:06:57.959><c>so </c><00:06:58.439><c>here </c><00:06:58.919><c>you </c><00:06:59.399><c>can </c><00:06:59.879><c>see</c>
+
+00:07:00.050 --> 00:07:00.060 align:start position:0%
+okay, so here you can see
+ 
+
+00:07:00.060 --> 00:07:02.450 align:start position:0%
+okay, so here you can see
+that <00:07:00.276><c>when </c><00:07:00.492><c>the </c><00:07:00.708><c>function </c><00:07:00.924><c>was </c><00:07:01.140><c>run, </c><00:07:01.356><c>the </c><00:07:01.572><c>value </c><00:07:01.788><c>of </c><00:07:02.004><c>a </c><00:07:02.220><c>was</c>
+
+00:07:02.450 --> 00:07:02.460 align:start position:0%
+that when the function was run, the value of a was
+ 
+
+00:07:02.460 --> 00:07:04.550 align:start position:0%
+that when the function was run, the value of a was
+wife, <00:07:04.319><c>this</c>
+
+00:07:04.550 --> 00:07:04.560 align:start position:0%
+wife, this
+ 
+
+00:07:04.560 --> 00:07:06.350 align:start position:0%
+wife, this
+is <00:07:04.710><c>a </c><00:07:04.860><c>very </c><00:07:05.010><c>simple </c><00:07:05.160><c>thing </c><00:07:05.310><c>and </c><00:07:05.460><c>after </c><00:07:05.610><c>this </c><00:07:05.760><c>I </c><00:07:05.910><c>did </c><00:07:06.060><c>print</c>
+
+00:07:06.350 --> 00:07:06.360 align:start position:0%
+is a very simple thing and after this I did print
+ 
+
+00:07:06.360 --> 00:07:08.930 align:start position:0%
+is a very simple thing and after this I did print
+tax <00:07:06.659><c>here, </c><00:07:06.958><c>which </c><00:07:07.257><c>printed </c><00:07:07.556><c>four, </c><00:07:07.855><c>it </c><00:07:08.154><c>did </c><00:07:08.453><c>not </c><00:07:08.752><c>print</c>
+
+00:07:08.930 --> 00:07:08.940 align:start position:0%
+tax here, which printed four, it did not print
+ 
+
+00:07:08.940 --> 00:07:10.850 align:start position:0%
+tax here, which printed four, it did not print
+10, <00:07:09.240><c>why </c><00:07:09.540><c>did </c><00:07:09.840><c>I </c><00:07:10.140><c>not </c><00:07:10.440><c>print </c><00:07:10.740><c>it,</c>
+
+00:07:10.850 --> 00:07:10.860 align:start position:0%
+10, why did I not print it,
+ 
+
+00:07:10.860 --> 00:07:12.770 align:start position:0%
+10, why did I not print it,
+and <00:07:11.220><c>this </c><00:07:11.580><c>will </c><00:07:11.940><c>give </c><00:07:12.300><c>our </c><00:07:12.660><c>error</c>
+
+00:07:12.770 --> 00:07:12.780 align:start position:0%
+and this will give our error
+ 
+
+00:07:12.780 --> 00:07:14.689 align:start position:0%
+and this will give our error
+because <00:07:13.020><c>I </c><00:07:13.260><c>cannot </c><00:07:13.500><c>print </c><00:07:13.740><c>a, </c><00:07:13.980><c>I </c><00:07:14.220><c>run</c>
+
+00:07:14.689 --> 00:07:14.699 align:start position:0%
+because I cannot print a, I run
+ 
+
+00:07:14.699 --> 00:07:16.749 align:start position:0%
+because I cannot print a, I run
+this <00:07:15.359><c>line, </c><00:07:16.019><c>if</c>
+
+00:07:16.749 --> 00:07:16.759 align:start position:0%
+this line, if
+ 
+
+00:07:16.759 --> 00:07:19.189 align:start position:0%
+this line, if
+I <00:07:16.953><c>tell </c><00:07:17.147><c>you </c><00:07:17.341><c>from </c><00:07:17.535><c>the </c><00:07:17.729><c>beginning, </c><00:07:17.923><c>I </c><00:07:18.117><c>ran </c><00:07:18.311><c>my </c><00:07:18.505><c>function, </c><00:07:18.699><c>there </c><00:07:18.893><c>was</c>
+
+00:07:19.189 --> 00:07:19.199 align:start position:0%
+I tell you from the beginning, I ran my function, there was
+ 
+
+00:07:19.199 --> 00:07:20.749 align:start position:0%
+I tell you from the beginning, I ran my function, there was
+a <00:07:19.463><c>print </c><00:07:19.727><c>wife </c><00:07:19.991><c>inside </c><00:07:20.255><c>my </c><00:07:20.519><c>function,</c>
+
+00:07:20.749 --> 00:07:20.759 align:start position:0%
+a print wife inside my function,
+ 
+
+00:07:20.759 --> 00:07:22.670 align:start position:0%
+a print wife inside my function,
+which  <00:07:20.979><c>I </c><00:07:21.199><c>printed </c><00:07:21.419><c>wife </c><00:07:21.639><c>which </c><00:07:21.859><c>was </c><00:07:22.079><c>very</c>
+
+00:07:22.670 --> 00:07:22.680 align:start position:0%
+which  I printed wife which was very
+ 
+
+00:07:22.680 --> 00:07:24.529 align:start position:0%
+which  I printed wife which was very
+natural. <00:07:23.016><c>Then </c><00:07:23.352><c>after </c><00:07:23.688><c>that </c><00:07:24.024><c>when </c><00:07:24.360><c>I</c>
+
+00:07:24.529 --> 00:07:24.539 align:start position:0%
+natural. Then after that when I
+ 
+
+00:07:24.539 --> 00:07:26.749 align:start position:0%
+natural. Then after that when I
+printed <00:07:24.765><c>x, </c><00:07:24.991><c>what </c><00:07:25.217><c>will </c><00:07:25.443><c>happen </c><00:07:25.669><c>after </c><00:07:25.895><c>this </c><00:07:26.121><c>is </c><00:07:26.347><c>that </c><00:07:26.573><c>after</c>
+
+00:07:26.749 --> 00:07:26.759 align:start position:0%
+printed x, what will happen after this is that after
+ 
+
+00:07:26.759 --> 00:07:29.510 align:start position:0%
+printed x, what will happen after this is that after
+printing <00:07:27.374><c>tax, </c><00:07:27.989><c>this </c><00:07:28.604><c>x </c><00:07:29.219><c>will</c>
+
+00:07:29.510 --> 00:07:29.520 align:start position:0%
+printing tax, this x will
+ 
+
+00:07:29.520 --> 00:07:33.710 align:start position:0%
+printing tax, this x will
+not <00:07:29.934><c>be </c><00:07:30.348><c>printed </c><00:07:30.762><c>but </c><00:07:31.176><c>this </c><00:07:31.590><c>one </c><00:07:32.004><c>x </c><00:07:32.418><c>= </c><00:07:32.832><c>4 </c><00:07:33.246><c>which </c><00:07:33.660><c>is</c>
+
+00:07:33.710 --> 00:07:33.720 align:start position:0%
+not be printed but this one x = 4 which is
+ 
+
+00:07:33.720 --> 00:07:35.330 align:start position:0%
+not be printed but this one x = 4 which is
+here, <00:07:33.866><c>the </c><00:07:34.012><c>global </c><00:07:34.158><c>variable </c><00:07:34.304><c>which </c><00:07:34.450><c>I </c><00:07:34.596><c>have </c><00:07:34.742><c>changed </c><00:07:34.888><c>will </c><00:07:35.034><c>be</c>
+
+00:07:35.330 --> 00:07:35.340 align:start position:0%
+here, the global variable which I have changed will be
+ 
+
+00:07:35.340 --> 00:07:37.850 align:start position:0%
+here, the global variable which I have changed will be
+printed. <00:07:35.546><c>Now </c><00:07:35.752><c>global </c><00:07:35.958><c>access </c><00:07:36.164><c>you </c><00:07:36.370><c>will </c><00:07:36.576><c>have </c><00:07:36.782><c>to </c><00:07:36.988><c>print </c><00:07:37.194><c>the</c>
+
+00:07:37.850 --> 00:07:37.860 align:start position:0%
+printed. Now global access you will have to print the
+ 
+
+00:07:37.860 --> 00:07:39.589 align:start position:0%
+printed. Now global access you will have to print the
+four <00:07:38.160><c>lines </c><00:07:38.460><c>which </c><00:07:38.760><c>I </c><00:07:39.060><c>have </c><00:07:39.360><c>selected,</c>
+
+00:07:39.589 --> 00:07:39.599 align:start position:0%
+four lines which I have selected,
+ 
+
+00:07:39.599 --> 00:07:41.629 align:start position:0%
+four lines which I have selected,
+what <00:07:39.875><c>did </c><00:07:40.151><c>I </c><00:07:40.427><c>do </c><00:07:40.703><c>is </c><00:07:40.979><c>I</c>
+
+00:07:41.629 --> 00:07:41.639 align:start position:0%
+what did I do is I
+ 
+
+00:07:41.639 --> 00:07:42.770 align:start position:0%
+what did I do is I
+changed <00:07:41.829><c>the </c><00:07:42.019><c>variables </c><00:07:42.209><c>of </c><00:07:42.399><c>global </c><00:07:42.589><c>scope, </c><00:07:42.779><c>okay,</c>
+
+00:07:42.770 --> 00:07:42.780 align:start position:0%
+changed the variables of global scope, okay,
+ 
+
+00:07:42.780 --> 00:07:45.170 align:start position:0%
+changed the variables of global scope, okay,
+I <00:07:43.160><c>changed </c><00:07:43.540><c>the </c><00:07:43.920><c>variables </c><00:07:44.300><c>of </c><00:07:44.680><c>global </c><00:07:45.060><c>scope</c>
+
+00:07:45.170 --> 00:07:45.180 align:start position:0%
+I changed the variables of global scope
+ 
+
+00:07:45.180 --> 00:07:48.710 align:start position:0%
+I changed the variables of global scope
+x <00:07:45.839><c>= </c><00:07:46.498><c>10 </c><00:07:47.157><c>and </c><00:07:47.816><c>here </c><00:07:48.475><c>global</c>
+
+00:07:48.710 --> 00:07:48.720 align:start position:0%
+x = 10 and here global
+ 
+
+00:07:48.720 --> 00:07:51.469 align:start position:0%
+x = 10 and here global
+values ​​<00:07:48.974><c>and </c><00:07:49.228><c>x </c><00:07:49.482><c>= </c><00:07:49.736><c>4 </c><00:07:49.990><c>like </c><00:07:50.244><c>this, </c><00:07:50.498><c>okay </c><00:07:50.752><c>I</c>
+
+00:07:51.469 --> 00:07:51.479 align:start position:0%
+values ​​and x = 4 like this, okay I
+ 
+
+00:07:51.479 --> 00:07:53.570 align:start position:0%
+values ​​and x = 4 like this, okay I
+hope <00:07:51.809><c>you </c><00:07:52.139><c>all </c><00:07:52.469><c>have </c><00:07:52.799><c>understood </c><00:07:53.129><c>this </c><00:07:53.459><c>thing</c>
+
+00:07:53.570 --> 00:07:53.580 align:start position:0%
+hope you all have understood this thing
+ 
+
+00:07:53.580 --> 00:07:56.749 align:start position:0%
+hope you all have understood this thing
+and <00:07:53.858><c>I </c><00:07:54.136><c>hope </c><00:07:54.414><c>you </c><00:07:54.692><c>all </c><00:07:54.970><c>have </c><00:07:55.248><c>become </c><00:07:55.526><c>completely </c><00:07:55.804><c>familiar </c><00:07:56.082><c>with </c><00:07:56.360><c>this </c><00:07:56.638><c>thing,</c>
+
+00:07:56.749 --> 00:07:56.759 align:start position:0%
+and I hope you all have become completely familiar with this thing,
+ 
+
+00:07:56.759 --> 00:07:58.730 align:start position:0%
+and I hope you all have become completely familiar with this thing,
+you <00:07:57.179><c>will </c><00:07:57.599><c>not </c><00:07:58.019><c>have </c><00:07:58.439><c>any</c>
+
+00:07:58.730 --> 00:07:58.740 align:start position:0%
+you will not have any
+ 
+
+00:07:58.740 --> 00:08:00.469 align:start position:0%
+you will not have any
+problem <00:07:59.280><c>at </c><00:07:59.820><c>all. </c><00:08:00.360><c>Now</c>
+
+00:08:00.469 --> 00:08:00.479 align:start position:0%
+problem at all. Now
+ 
+
+00:08:00.479 --> 00:08:02.390 align:start position:0%
+problem at all. Now
+in <00:08:00.599><c>understanding </c><00:08:00.719><c>the </c><00:08:00.839><c>global </c><00:08:00.959><c>variable, </c><00:08:01.079><c>in </c><00:08:01.199><c>understanding </c><00:08:01.319><c>the </c><00:08:01.439><c>global </c><00:08:01.559><c>key </c><00:08:01.679><c>word </c><00:08:01.799><c>also, </c><00:08:01.919><c>what </c><00:08:02.039><c>I </c><00:08:02.159><c>want </c><00:08:02.279><c>is</c>
+
+00:08:02.390 --> 00:08:02.400 align:start position:0%
+in understanding the global variable, in understanding the global key word also, what I want is
+ 
+
+00:08:02.400 --> 00:08:04.309 align:start position:0%
+in understanding the global variable, in understanding the global key word also, what I want is
+you <00:08:02.960><c>modify </c><00:08:03.520><c>the </c><00:08:04.080><c>global</c>
+
+00:08:04.309 --> 00:08:04.319 align:start position:0%
+you modify the global
+ 
+
+00:08:04.319 --> 00:08:06.050 align:start position:0%
+you modify the global
+variable <00:08:04.569><c>from </c><00:08:04.819><c>within </c><00:08:05.069><c>function, </c><00:08:05.319><c>this </c><00:08:05.569><c>is </c><00:08:05.819><c>called</c>
+
+00:08:06.050 --> 00:08:06.060 align:start position:0%
+variable from within function, this is called
+ 
+
+00:08:06.060 --> 00:08:08.390 align:start position:0%
+variable from within function, this is called
+global <00:08:06.245><c>key </c><00:08:06.430><c>at </c><00:08:06.615><c>the </c><00:08:06.800><c>form </c><00:08:06.985><c>of </c><00:08:07.170><c>0 </c><00:08:07.355><c>global </c><00:08:07.540><c>key, </c><00:08:07.725><c>what </c><00:08:07.910><c>does </c><00:08:08.095><c>this </c><00:08:08.280><c>mean,</c>
+
+00:08:08.390 --> 00:08:08.400 align:start position:0%
+global key at the form of 0 global key, what does this mean,
+ 
+
+00:08:08.400 --> 00:08:11.450 align:start position:0%
+global key at the form of 0 global key, what does this mean,
+you <00:08:08.720><c>declare </c><00:08:09.040><c>data </c><00:08:09.360><c>available </c><00:08:09.680><c>and </c><00:08:10.000><c>should </c><00:08:10.320><c>be </c><00:08:10.640><c>accessed </c><00:08:10.960><c>from </c><00:08:11.280><c>0</c>
+
+00:08:11.450 --> 00:08:11.460 align:start position:0%
+you declare data available and should be accessed from 0
+ 
+
+00:08:11.460 --> 00:08:13.370 align:start position:0%
+you declare data available and should be accessed from 0
+global <00:08:12.300><c>score</c>
+
+00:08:13.370 --> 00:08:13.380 align:start position:0%
+global score
+ 
+
+00:08:13.380 --> 00:08:16.129 align:start position:0%
+global score
+here  <00:08:13.820><c>This </c><00:08:14.260><c>is </c><00:08:14.700><c>an </c><00:08:15.140><c>example, </c><00:08:15.580><c>okay, </c><00:08:16.020><c>what</c>
+
+00:08:16.129 --> 00:08:16.139 align:start position:0%
+here  This is an example, okay, what
+ 
+
+00:08:16.139 --> 00:08:19.430 align:start position:0%
+here  This is an example, okay, what
+is <00:08:16.584><c>the </c><00:08:17.029><c>example </c><00:08:17.474><c>here, </c><00:08:17.919><c>x </c><00:08:18.364><c>= </c><00:08:18.809><c>10 </c><00:08:19.254><c>and</c>
+
+00:08:19.430 --> 00:08:19.440 align:start position:0%
+is the example here, x = 10 and
+ 
+
+00:08:19.440 --> 00:08:21.770 align:start position:0%
+is the example here, x = 10 and
+I <00:08:19.594><c>have </c><00:08:19.748><c>written </c><00:08:19.902><c>my </c><00:08:20.056><c>function </c><00:08:20.210><c>and </c><00:08:20.364><c>here </c><00:08:20.518><c>I </c><00:08:20.672><c>have </c><00:08:20.826><c>run </c><00:08:20.980><c>my </c><00:08:21.134><c>function, </c><00:08:21.288><c>but </c><00:08:21.442><c>I </c><00:08:21.596><c>have</c>
+
+00:08:21.770 --> 00:08:21.780 align:start position:0%
+I have written my function and here I have run my function, but I have
+ 
+
+00:08:21.780 --> 00:08:24.529 align:start position:0%
+I have written my function and here I have run my function, but I have
+entered <00:08:22.560><c>it, </c><00:08:23.340><c>printed </c><00:08:24.120><c>it,</c>
+
+00:08:24.529 --> 00:08:24.539 align:start position:0%
+entered it, printed it,
+ 
+
+00:08:24.539 --> 00:08:27.050 align:start position:0%
+entered it, printed it,
+okay, <00:08:24.939><c>this </c><00:08:25.339><c>is </c><00:08:25.739><c>the </c><00:08:26.139><c>example, </c><00:08:26.539><c>it </c><00:08:26.939><c>will</c>
+
+00:08:27.050 --> 00:08:27.060 align:start position:0%
+okay, this is the example, it will
+ 
+
+00:08:27.060 --> 00:08:28.670 align:start position:0%
+okay, this is the example, it will
+throw <00:08:27.220><c>an </c><00:08:27.380><c>error, </c><00:08:27.540><c>I </c><00:08:27.700><c>have </c><00:08:27.860><c>explained </c><00:08:28.020><c>it </c><00:08:28.180><c>to </c><00:08:28.340><c>you </c><00:08:28.500><c>guys,</c>
+
+00:08:28.670 --> 00:08:28.680 align:start position:0%
+throw an error, I have explained it to you guys,
+ 
+
+00:08:28.680 --> 00:08:30.650 align:start position:0%
+throw an error, I have explained it to you guys,
+now <00:08:29.144><c>look </c><00:08:29.608><c>here, </c><00:08:30.072><c>in </c><00:08:30.536><c>this</c>
+
+00:08:30.650 --> 00:08:30.660 align:start position:0%
+now look here, in this
+ 
+
+00:08:30.660 --> 00:08:32.149 align:start position:0%
+now look here, in this
+example, <00:08:30.860><c>c </c><00:08:31.060><c>use </c><00:08:31.260><c>d </c><00:08:31.460><c>global </c><00:08:31.660><c>variable, </c><00:08:31.860><c>you</c>
+
+00:08:32.149 --> 00:08:32.159 align:start position:0%
+example, c use d global variable, you
+ 
+
+00:08:32.159 --> 00:08:33.649 align:start position:0%
+example, c use d global variable, you
+declare <00:08:32.389><c>date, </c><00:08:32.619><c>c </c><00:08:32.849><c>want </c><00:08:33.079><c>to </c><00:08:33.309><c>modify </c><00:08:33.539><c>d</c>
+
+00:08:33.649 --> 00:08:33.659 align:start position:0%
+declare date, c want to modify d
+ 
+
+00:08:33.659 --> 00:08:35.510 align:start position:0%
+declare date, c want to modify d
+global <00:08:33.959><c>variable </c><00:08:34.259><c>x </c><00:08:34.559><c>from </c><00:08:34.859><c>within </c><00:08:35.159><c>this </c><00:08:35.459><c>d</c>
+
+00:08:35.510 --> 00:08:35.520 align:start position:0%
+global variable x from within this d
+ 
+
+00:08:35.520 --> 00:08:37.790 align:start position:0%
+global variable x from within this d
+function, <00:08:36.570><c>means </c><00:08:37.620><c>I</c>
+
+00:08:37.790 --> 00:08:37.800 align:start position:0%
+function, means I
+ 
+
+00:08:37.800 --> 00:08:39.589 align:start position:0%
+function, means I
+want <00:08:37.961><c>to </c><00:08:38.122><c>change </c><00:08:38.283><c>the </c><00:08:38.444><c>global </c><00:08:38.605><c>variable </c><00:08:38.766><c>while </c><00:08:38.927><c>being </c><00:08:39.088><c>inside </c><00:08:39.249><c>the </c><00:08:39.410><c>function,</c>
+
+00:08:39.589 --> 00:08:39.599 align:start position:0%
+want to change the global variable while being inside the function,
+ 
+
+00:08:39.599 --> 00:08:41.810 align:start position:0%
+want to change the global variable while being inside the function,
+I <00:08:39.890><c>told </c><00:08:40.181><c>this </c><00:08:40.472><c>to </c><00:08:40.763><c>Python </c><00:08:41.054><c>and </c><00:08:41.345><c>Python </c><00:08:41.636><c>has</c>
+
+00:08:41.810 --> 00:08:41.820 align:start position:0%
+I told this to Python and Python has
+ 
+
+00:08:41.820 --> 00:08:44.029 align:start position:0%
+I told this to Python and Python has
+also <00:08:42.046><c>done </c><00:08:42.272><c>that </c><00:08:42.498><c>thing </c><00:08:42.724><c>for </c><00:08:42.950><c>me, </c><00:08:43.176><c>okay, </c><00:08:43.402><c>so </c><00:08:43.628><c>I </c><00:08:43.854><c>hope</c>
+
+00:08:44.029 --> 00:08:44.039 align:start position:0%
+also done that thing for me, okay, so I hope
+ 
+
+00:08:44.039 --> 00:08:46.070 align:start position:0%
+also done that thing for me, okay, so I hope
+you <00:08:44.369><c>guys </c><00:08:44.699><c>have </c><00:08:45.029><c>understood </c><00:08:45.359><c>this </c><00:08:45.689><c>thing, </c><00:08:46.019><c>now</c>
+
+00:08:46.070 --> 00:08:46.080 align:start position:0%
+you guys have understood this thing, now
+ 
+
+00:08:46.080 --> 00:08:48.470 align:start position:0%
+you guys have understood this thing, now
+see <00:08:46.306><c>here </c><00:08:46.532><c>that </c><00:08:46.758><c>the </c><00:08:46.984><c>value </c><00:08:47.210><c>of </c><00:08:47.436><c>x </c><00:08:47.662><c>has </c><00:08:47.888><c>changed </c><00:08:48.114><c>to</c>
+
+00:08:48.470 --> 00:08:48.480 align:start position:0%
+see here that the value of x has changed to
+ 
+
+00:08:48.480 --> 00:08:50.930 align:start position:0%
+see here that the value of x has changed to
+five, <00:08:48.733><c>okay, </c><00:08:48.986><c>this </c><00:08:49.239><c>change </c><00:08:49.492><c>is </c><00:08:49.745><c>five, </c><00:08:49.998><c>I </c><00:08:50.251><c>have </c><00:08:50.504><c>done </c><00:08:50.757><c>four,</c>
+
+00:08:50.930 --> 00:08:50.940 align:start position:0%
+five, okay, this change is five, I have done four,
+ 
+
+00:08:50.940 --> 00:08:52.910 align:start position:0%
+five, okay, this change is five, I have done four,
+here <00:08:51.172><c>it </c><00:08:51.404><c>is </c><00:08:51.636><c>five, </c><00:08:51.868><c>so </c><00:08:52.100><c>let </c><00:08:52.332><c>me </c><00:08:52.564><c>make </c><00:08:52.796><c>it</c>
+
+00:08:52.910 --> 00:08:52.920 align:start position:0%
+here it is five, so let me make it
+ 
+
+00:08:52.920 --> 00:08:54.290 align:start position:0%
+here it is five, so let me make it
+five <00:08:53.260><c>here, </c><00:08:53.600><c>okay, </c><00:08:53.940><c>so</c>
+
+00:08:54.290 --> 00:08:54.300 align:start position:0%
+five here, okay, so
+ 
+
+00:08:54.300 --> 00:08:56.269 align:start position:0%
+five here, okay, so
+here <00:08:54.672><c>this </c><00:08:55.044><c>is </c><00:08:55.416><c>the </c><00:08:55.788><c>second </c><00:08:56.160><c>example,</c>
+
+00:08:56.269 --> 00:08:56.279 align:start position:0%
+here this is the second example,
+ 
+
+00:08:56.279 --> 00:08:58.730 align:start position:0%
+here this is the second example,
+I <00:08:56.735><c>will </c><00:08:57.191><c>paste </c><00:08:57.647><c>this </c><00:08:58.103><c>example </c><00:08:58.559><c>here</c>
+
+00:08:58.730 --> 00:08:58.740 align:start position:0%
+I will paste this example here
+ 
+
+00:08:58.740 --> 00:08:59.990 align:start position:0%
+I will paste this example here
+and <00:08:58.890><c>it </c><00:08:59.040><c>will </c><00:08:59.190><c>throw </c><00:08:59.340><c>an </c><00:08:59.490><c>error, </c><00:08:59.640><c>so </c><00:08:59.790><c>let </c><00:08:59.940><c>me</c>
+
+00:08:59.990 --> 00:09:00.000 align:start position:0%
+and it will throw an error, so let me
+ 
+
+00:09:00.000 --> 00:09:02.150 align:start position:0%
+and it will throw an error, so let me
+comment <00:09:00.240><c>it </c><00:09:00.480><c>out, </c><00:09:00.720><c>okay, </c><00:09:00.960><c>someone </c><00:09:01.200><c>will </c><00:09:01.440><c>do </c><00:09:01.680><c>this</c>
+
+00:09:02.150 --> 00:09:02.160 align:start position:0%
+comment it out, okay, someone will do this
+ 
+
+00:09:02.160 --> 00:09:04.670 align:start position:0%
+comment it out, okay, someone will do this
+here  <00:09:02.422><c>But </c><00:09:02.684><c>there </c><00:09:02.946><c>is </c><00:09:03.208><c>no </c><00:09:03.470><c>need </c><00:09:03.732><c>to </c><00:09:03.994><c>show </c><00:09:04.256><c>this,</c>
+
+00:09:04.670 --> 00:09:04.680 align:start position:0%
+here  But there is no need to show this,
+ 
+
+00:09:04.680 --> 00:09:06.230 align:start position:0%
+here  But there is no need to show this,
+I <00:09:04.860><c>have </c><00:09:05.040><c>not </c><00:09:05.220><c>done </c><00:09:05.400><c>it, </c><00:09:05.580><c>so </c><00:09:05.760><c>here </c><00:09:05.940><c>it </c><00:09:06.120><c>is</c>
+
+00:09:06.230 --> 00:09:06.240 align:start position:0%
+I have not done it, so here it is
+ 
+
+00:09:06.240 --> 00:09:07.970 align:start position:0%
+I have not done it, so here it is
+showing <00:09:06.462><c>me </c><00:09:06.684><c>underline </c><00:09:06.906><c>that </c><00:09:07.128><c>that </c><00:09:07.350><c>is, </c><00:09:07.572><c>you </c><00:09:07.794><c>have</c>
+
+00:09:07.970 --> 00:09:07.980 align:start position:0%
+showing me underline that that is, you have
+ 
+
+00:09:07.980 --> 00:09:09.769 align:start position:0%
+showing me underline that that is, you have
+not <00:09:08.130><c>done </c><00:09:08.280><c>it, </c><00:09:08.430><c>okay, </c><00:09:08.580><c>it </c><00:09:08.730><c>is </c><00:09:08.880><c>important, </c><00:09:09.030><c>note </c><00:09:09.180><c>that </c><00:09:09.330><c>it </c><00:09:09.480><c>is</c>
+
+00:09:09.769 --> 00:09:09.779 align:start position:0%
+not done it, okay, it is important, note that it is
+ 
+
+00:09:09.779 --> 00:09:12.110 align:start position:0%
+not done it, okay, it is important, note that it is
+generally <00:09:10.319><c>considered </c><00:09:10.859><c>good </c><00:09:11.399><c>practice, </c><00:09:11.939><c>no</c>
+
+00:09:12.110 --> 00:09:12.120 align:start position:0%
+generally considered good practice, no
+ 
+
+00:09:12.120 --> 00:09:14.389 align:start position:0%
+generally considered good practice, no
+white <00:09:12.470><c>modifying </c><00:09:12.820><c>global </c><00:09:13.170><c>variables </c><00:09:13.520><c>and </c><00:09:13.870><c>functions. </c><00:09:14.220><c>Now</c>
+
+00:09:14.389 --> 00:09:14.399 align:start position:0%
+white modifying global variables and functions. Now
+ 
+
+00:09:14.399 --> 00:09:17.690 align:start position:0%
+white modifying global variables and functions. Now
+see, <00:09:14.681><c>you </c><00:09:14.963><c>can </c><00:09:15.245><c>do </c><00:09:15.527><c>what </c><00:09:15.809><c>you </c><00:09:16.091><c>can </c><00:09:16.373><c>do, </c><00:09:16.655><c>but </c><00:09:16.937><c>just </c><00:09:17.219><c>think</c>
+
+00:09:17.690 --> 00:09:17.700 align:start position:0%
+see, you can do what you can do, but just think
+ 
+
+00:09:17.700 --> 00:09:19.670 align:start position:0%
+see, you can do what you can do, but just think
+why <00:09:17.888><c>do </c><00:09:18.076><c>you </c><00:09:18.264><c>need </c><00:09:18.452><c>to </c><00:09:18.640><c>do </c><00:09:18.828><c>this, </c><00:09:19.016><c>do</c>
+
+00:09:19.670 --> 00:09:19.680 align:start position:0%
+why do you need to do this, do
+ 
+
+00:09:19.680 --> 00:09:21.590 align:start position:0%
+why do you need to do this, do
+something <00:09:20.490><c>such </c><00:09:21.300><c>that</c>
+
+00:09:21.590 --> 00:09:21.600 align:start position:0%
+something such that
+ 
+
+00:09:21.600 --> 00:09:23.389 align:start position:0%
+something such that
+you <00:09:21.739><c>do </c><00:09:21.878><c>not </c><00:09:22.017><c>need </c><00:09:22.156><c>to </c><00:09:22.295><c>do </c><00:09:22.434><c>this, </c><00:09:22.573><c>why </c><00:09:22.712><c>modify </c><00:09:22.851><c>global </c><00:09:22.990><c>variables </c><00:09:23.129><c>by </c><00:09:23.268><c>going</c>
+
+00:09:23.389 --> 00:09:23.399 align:start position:0%
+you do not need to do this, why modify global variables by going
+ 
+
+00:09:23.399 --> 00:09:24.949 align:start position:0%
+you do not need to do this, why modify global variables by going
+inside <00:09:24.149><c>a </c><00:09:24.899><c>function,</c>
+
+00:09:24.949 --> 00:09:24.959 align:start position:0%
+inside a function,
+ 
+
+00:09:24.959 --> 00:09:28.730 align:start position:0%
+inside a function,
+try <00:09:28.500><c>to</c>
+
+00:09:28.730 --> 00:09:28.740 align:start position:0%
+try to
+ 
+
+00:09:28.740 --> 00:09:30.769 align:start position:0%
+try to
+write <00:09:28.962><c>all </c><00:09:29.184><c>your </c><00:09:29.406><c>logic </c><00:09:29.628><c>inside </c><00:09:29.850><c>a </c><00:09:30.072><c>function </c><00:09:30.294><c>and</c>
+
+00:09:30.769 --> 00:09:30.779 align:start position:0%
+write all your logic inside a function and
+ 
+
+00:09:30.779 --> 00:09:32.389 align:start position:0%
+write all your logic inside a function and
+design <00:09:30.932><c>your </c><00:09:31.085><c>programs </c><00:09:31.238><c>in </c><00:09:31.391><c>such </c><00:09:31.544><c>a </c><00:09:31.697><c>way </c><00:09:31.850><c>that </c><00:09:32.003><c>you </c><00:09:32.156><c>do</c>
+
+00:09:32.389 --> 00:09:32.399 align:start position:0%
+design your programs in such a way that you do
+ 
+
+00:09:32.399 --> 00:09:34.670 align:start position:0%
+design your programs in such a way that you do
+not <00:09:32.601><c>need </c><00:09:32.803><c>to </c><00:09:33.005><c>do </c><00:09:33.207><c>this, </c><00:09:33.409><c>but </c><00:09:33.611><c>even </c><00:09:33.813><c>then </c><00:09:34.015><c>Python</c>
+
+00:09:34.670 --> 00:09:34.680 align:start position:0%
+not need to do this, but even then Python
+ 
+
+00:09:34.680 --> 00:09:36.590 align:start position:0%
+not need to do this, but even then Python
+says, <00:09:34.894><c>friend, </c><00:09:35.108><c>I </c><00:09:35.322><c>am </c><00:09:35.536><c>being </c><00:09:35.750><c>kind, </c><00:09:35.964><c>I </c><00:09:36.178><c>am</c>
+
+00:09:36.590 --> 00:09:36.600 align:start position:0%
+says, friend, I am being kind, I am
+ 
+
+00:09:36.600 --> 00:09:38.269 align:start position:0%
+says, friend, I am being kind, I am
+allowing <00:09:37.005><c>you </c><00:09:37.410><c>to </c><00:09:37.815><c>do </c><00:09:38.220><c>this</c>
+
+00:09:38.269 --> 00:09:38.279 align:start position:0%
+allowing you to do this
+ 
+
+00:09:38.279 --> 00:09:40.250 align:start position:0%
+allowing you to do this
+through <00:09:38.419><c>the </c><00:09:38.559><c>use </c><00:09:38.699><c>of </c><00:09:38.839><c>global </c><00:09:38.979><c>variables, </c><00:09:39.119><c>but </c><00:09:39.259><c>you </c><00:09:39.399><c>keep </c><00:09:39.539><c>the</c>
+
+00:09:40.250 --> 00:09:40.260 align:start position:0%
+through the use of global variables, but you keep the
+ 
+
+00:09:40.260 --> 00:09:43.190 align:start position:0%
+through the use of global variables, but you keep the
+responsibility <00:09:40.740><c>yourself, </c><00:09:41.220><c>you </c><00:09:41.700><c>should </c><00:09:42.180><c>be </c><00:09:42.660><c>responsible,</c>
+
+00:09:43.190 --> 00:09:43.200 align:start position:0%
+responsibility yourself, you should be responsible,
+ 
+
+00:09:43.200 --> 00:09:45.410 align:start position:0%
+responsibility yourself, you should be responsible,
+you <00:09:45.360><c>should</c>
+
+00:09:45.410 --> 00:09:45.420 align:start position:0%
+you should
+ 
+
+00:09:45.420 --> 00:09:46.970 align:start position:0%
+you should
+not <00:09:45.600><c>introduce </c><00:09:45.780><c>such </c><00:09:45.960><c>confusions </c><00:09:46.140><c>in </c><00:09:46.320><c>your </c><00:09:46.500><c>program </c><00:09:46.680><c>that</c>
+
+00:09:46.970 --> 00:09:46.980 align:start position:0%
+not introduce such confusions in your program that
+ 
+
+00:09:46.980 --> 00:09:49.190 align:start position:0%
+not introduce such confusions in your program that
+if <00:09:47.199><c>you </c><00:09:47.418><c>write </c><00:09:47.637><c>such </c><00:09:47.856><c>a </c><00:09:48.075><c>thing </c><00:09:48.294><c>which </c><00:09:48.513><c>no </c><00:09:48.732><c>one </c><00:09:48.951><c>else</c>
+
+00:09:49.190 --> 00:09:49.200 align:start position:0%
+if you write such a thing which no one else
+ 
+
+00:09:49.200 --> 00:09:51.710 align:start position:0%
+if you write such a thing which no one else
+can <00:09:49.668><c>understand </c><00:09:50.136><c>or </c><00:09:50.604><c>after </c><00:09:51.072><c>5 </c><00:09:51.540><c>years,</c>
+
+00:09:51.710 --> 00:09:51.720 align:start position:0%
+can understand or after 5 years,
+ 
+
+00:09:51.720 --> 00:09:54.110 align:start position:0%
+can understand or after 5 years,
+more <00:09:51.895><c>than </c><00:09:52.070><c>5 </c><00:09:52.245><c>years, </c><00:09:52.420><c>5 </c><00:09:52.595><c>months, </c><00:09:52.770><c>you </c><00:09:52.945><c>yourself </c><00:09:53.120><c>are </c><00:09:53.295><c>not </c><00:09:53.470><c>able </c><00:09:53.645><c>to </c><00:09:53.820><c>understand </c><00:09:53.995><c>then</c>
+
+00:09:54.110 --> 00:09:54.120 align:start position:0%
+more than 5 years, 5 months, you yourself are not able to understand then
+ 
+
+00:09:54.120 --> 00:09:57.050 align:start position:0%
+more than 5 years, 5 months, you yourself are not able to understand then
+that  <00:09:54.570><c>There </c><00:09:55.020><c>is </c><00:09:55.470><c>a </c><00:09:55.920><c>problem, </c><00:09:56.370><c>okay, </c><00:09:56.820><c>so</c>
+
+00:09:57.050 --> 00:09:57.060 align:start position:0%
+that  There is a problem, okay, so
+ 
+
+00:09:57.060 --> 00:09:59.290 align:start position:0%
+that  There is a problem, okay, so
+this <00:09:57.203><c>is </c><00:09:57.346><c>what </c><00:09:57.489><c>I </c><00:09:57.632><c>have </c><00:09:57.775><c>written,</c>
+
+00:09:59.290 --> 00:09:59.300 align:start position:0%
+this is what I have written,
+ 
+
+00:09:59.300 --> 00:10:01.870 align:start position:0%
+this is what I have written,
+expected <00:09:59.692><c>behavior </c><00:10:00.084><c>and </c><00:10:00.476><c>make </c><00:10:00.868><c>your </c><00:10:01.260><c>code,</c>
+
+00:10:01.870 --> 00:10:01.880 align:start position:0%
+expected behavior and make your code,
+ 
+
+00:10:01.880 --> 00:10:04.490 align:start position:0%
+expected behavior and make your code,
+your <00:10:02.266><c>code </c><00:10:02.652><c>will </c><00:10:03.038><c>become </c><00:10:03.424><c>difficult, </c><00:10:03.810><c>that </c><00:10:04.196><c>is</c>
+
+00:10:04.490 --> 00:10:04.500 align:start position:0%
+your code will become difficult, that is
+ 
+
+00:10:04.500 --> 00:10:06.530 align:start position:0%
+your code will become difficult, that is
+not <00:10:04.782><c>what </c><00:10:05.064><c>you </c><00:10:05.346><c>want, </c><00:10:05.628><c>I </c><00:10:05.910><c>hope </c><00:10:06.192><c>you </c><00:10:06.474><c>guys</c>
+
+00:10:06.530 --> 00:10:06.540 align:start position:0%
+not what you want, I hope you guys
+ 
+
+00:10:06.540 --> 00:10:08.630 align:start position:0%
+not what you want, I hope you guys
+understood <00:10:06.787><c>this </c><00:10:07.034><c>thing, </c><00:10:07.281><c>okay, </c><00:10:07.528><c>and </c><00:10:07.775><c>if </c><00:10:08.022><c>you </c><00:10:08.269><c>guys </c><00:10:08.516><c>have</c>
+
+00:10:08.630 --> 00:10:08.640 align:start position:0%
+understood this thing, okay, and if you guys have
+ 
+
+00:10:08.640 --> 00:10:10.190 align:start position:0%
+understood this thing, okay, and if you guys have
+not <00:10:08.928><c>accessed </c><00:10:09.216><c>the </c><00:10:09.504><c>playlist </c><00:10:09.792><c>yet, </c><00:10:10.080><c>then</c>
+
+00:10:10.190 --> 00:10:10.200 align:start position:0%
+not accessed the playlist yet, then
+ 
+
+00:10:10.200 --> 00:10:12.470 align:start position:0%
+not accessed the playlist yet, then
+definitely <00:10:10.725><c>access </c><00:10:11.250><c>it, </c><00:10:11.775><c>for </c><00:10:12.300><c>now,</c>
+
+00:10:12.470 --> 00:10:12.480 align:start position:0%
+definitely access it, for now,
+ 
+
+00:10:12.480 --> 00:10:14.690 align:start position:0%
+definitely access it, for now,
+in <00:10:12.779><c>this </c><00:10:13.078><c>video, </c><00:10:13.377><c>thank </c><00:10:13.676><c>you </c><00:10:13.975><c>so </c><00:10:14.274><c>much</c>
+
+00:10:14.690 --> 00:10:14.700 align:start position:0%
+in this video, thank you so much
+ 
+
+00:10:14.700 --> 00:10:17.329 align:start position:0%
+in this video, thank you so much
+for <00:10:14.977><c>watching </c><00:10:15.254><c>this </c><00:10:15.531><c>video, </c><00:10:15.808><c>and </c><00:10:16.085><c>I </c><00:10:16.362><c>will </c><00:10:16.639><c>see </c><00:10:16.916><c>you</c>
+
+00:10:17.329 --> 00:10:17.339 align:start position:0%
+for watching this video, and I will see you
+ 
+
+00:10:17.339 --> 00:10:18.620 align:start position:0%
+for watching this video, and I will see you
+next <00:10:17.880><c>time</c>
+
+00:10:18.620 --> 00:10:18.630 align:start position:0%
+next time
+ 
+
+00:10:18.630 --> 00:10:19.220 align:start position:0%
+next time
+[appreciation]
+
+00:10:19.220 --> 00:10:19.230 align:start position:0%
+[appreciation]
+ 
+
+00:10:19.230 --> 00:10:38.699 align:start position:0%
+[appreciation]
+[music]
+

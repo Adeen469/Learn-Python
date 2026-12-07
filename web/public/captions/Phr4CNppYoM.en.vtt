@@ -1,0 +1,2072 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.570 align:start position:0%
+ 
+What's <00:00:00.307><c>up, </c><00:00:00.614><c>man, </c><00:00:00.921><c>you've </c><00:00:01.228><c>already </c><00:00:01.535><c>returned </c><00:00:01.842><c>to </c><00:00:02.149><c>De </c><00:00:02.456><c>38.</c>
+
+00:00:02.570 --> 00:00:02.580 align:start position:0%
+What's up, man, you've already returned to De 38.
+ 
+
+00:00:02.580 --> 00:00:04.370 align:start position:0%
+What's up, man, you've already returned to De 38.
+Today, <00:00:02.805><c>I'm </c><00:00:03.030><c>going </c><00:00:03.255><c>to </c><00:00:03.480><c>tell </c><00:00:03.705><c>you </c><00:00:03.930><c>about </c><00:00:04.155><c>custom </c><00:00:04.380><c>errors.</c>
+
+00:00:04.370 --> 00:00:04.380 align:start position:0%
+Today, I'm going to tell you about custom errors.
+ 
+
+00:00:04.380 --> 00:00:06.410 align:start position:0%
+Today, I'm going to tell you about custom errors.
+If <00:00:04.716><c>you </c><00:00:05.052><c>have </c><00:00:05.388><c>your </c><00:00:05.724><c>own </c><00:00:06.060><c>Python</c>
+
+00:00:06.410 --> 00:00:06.420 align:start position:0%
+If you have your own Python
+ 
+
+00:00:06.420 --> 00:00:08.750 align:start position:0%
+If you have your own Python
+application <00:00:06.915><c>and </c><00:00:07.410><c>you </c><00:00:07.905><c>want </c><00:00:08.400><c>to</c>
+
+00:00:08.750 --> 00:00:08.760 align:start position:0%
+application and you want to
+ 
+
+00:00:08.760 --> 00:00:11.030 align:start position:0%
+application and you want to
+throw <00:00:08.982><c>an </c><00:00:09.204><c>error </c><00:00:09.426><c>on </c><00:00:09.648><c>a </c><00:00:09.870><c>particular </c><00:00:10.092><c>action, </c><00:00:10.314><c>you </c><00:00:10.536><c>can </c><00:00:10.758><c>do </c><00:00:10.980><c>this.</c>
+
+00:00:11.030 --> 00:00:11.040 align:start position:0%
+throw an error on a particular action, you can do this.
+ 
+
+00:00:11.040 --> 00:00:13.610 align:start position:0%
+throw an error on a particular action, you can do this.
+How <00:00:11.520><c>do </c><00:00:12.000><c>you </c><00:00:12.480><c>do </c><00:00:12.960><c>that? </c><00:00:13.440><c>You</c>
+
+00:00:13.610 --> 00:00:13.620 align:start position:0%
+How do you do that? You
+ 
+
+00:00:13.620 --> 00:00:15.110 align:start position:0%
+How do you do that? You
+can <00:00:13.719><c>use </c><00:00:13.818><c>the </c><00:00:13.917><c>keyword </c><00:00:14.016><c>"res" </c><00:00:14.115><c>and </c><00:00:14.214><c>customize </c><00:00:14.313><c>it. </c><00:00:14.412><c>So, </c><00:00:14.511><c>let's</c>
+
+00:00:15.110 --> 00:00:15.120 align:start position:0%
+can use the keyword "res" and customize it. So, let's
+ 
+
+00:00:15.120 --> 00:00:17.269 align:start position:0%
+can use the keyword "res" and customize it. So, let's
+tell <00:00:16.110><c>you </c><00:00:17.100><c>guys</c>
+
+00:00:17.269 --> 00:00:17.279 align:start position:0%
+tell you guys
+ 
+
+00:00:17.279 --> 00:00:18.830 align:start position:0%
+tell you guys
+in <00:00:17.429><c>this </c><00:00:17.579><c>video. </c><00:00:17.729><c>Let's </c><00:00:17.879><c>go </c><00:00:18.029><c>to </c><00:00:18.179><c>a </c><00:00:18.329><c>computer </c><00:00:18.479><c>screen.</c>
+
+00:00:18.830 --> 00:00:18.840 align:start position:0%
+in this video. Let's go to a computer screen.
+ 
+
+00:00:18.840 --> 00:00:21.550 align:start position:0%
+in this video. Let's go to a computer screen.
+And <00:00:19.239><c>let's </c><00:00:19.638><c>get </c><00:00:20.037><c>started.</c>
+
+00:00:21.550 --> 00:00:21.560 align:start position:0%
+And let's get started.
+ 
+
+00:00:21.560 --> 00:00:29.529 align:start position:0%
+And let's get started.
+[Music].
+
+00:00:29.529 --> 00:00:29.539 align:start position:0%
+[Music].
+ 
+
+00:00:29.539 --> 00:00:32.030 align:start position:0%
+[Music].
+Sometimes, <00:00:29.836><c>we </c><00:00:30.133><c>have </c><00:00:30.430><c>to </c><00:00:30.727><c>throw </c><00:00:31.024><c>custom </c><00:00:31.321><c>errors. </c><00:00:31.618><c>So, </c><00:00:31.915><c>what</c>
+
+00:00:32.030 --> 00:00:33.889 align:start position:0%
+Sometimes, we have to throw custom errors. So, what
+ 
+
+00:00:33.889 --> 00:00:33.899 align:start position:0%
+ 
+ 
+
+00:00:33.899 --> 00:00:35.750 align:start position:0%
+ 
+I've <00:00:34.189><c>done </c><00:00:34.479><c>here </c><00:00:34.769><c>is </c><00:00:35.059><c>create </c><00:00:35.349><c>a </c><00:00:35.639><c>file</c>
+
+00:00:35.750 --> 00:00:35.760 align:start position:0%
+I've done here is create a file
+ 
+
+00:00:35.760 --> 00:00:37.790 align:start position:0%
+I've done here is create a file
+for <00:00:35.929><c>you </c><00:00:36.098><c>guys. </c><00:00:36.267><c>And </c><00:00:36.436><c>what </c><00:00:36.605><c>I'm </c><00:00:36.774><c>going </c><00:00:36.943><c>to </c><00:00:37.112><c>do </c><00:00:37.281><c>quickly </c><00:00:37.450><c>here </c><00:00:37.619><c>is</c>
+
+00:00:37.790 --> 00:00:40.610 align:start position:0%
+for you guys. And what I'm going to do quickly here is
+ 
+
+00:00:40.610 --> 00:00:40.620 align:start position:0%
+ 
+ 
+
+00:00:40.620 --> 00:00:43.069 align:start position:0%
+ 
+open <00:00:40.806><c>a </c><00:00:40.992><c>file </c><00:00:41.178><c>with </c><00:00:41.364><c>Ripple, </c><00:00:41.550><c>a </c><00:00:41.736><c>Python </c><00:00:41.922><c>file, </c><00:00:42.108><c>so </c><00:00:42.294><c>I</c>
+
+00:00:43.069 --> 00:00:43.079 align:start position:0%
+open a file with Ripple, a Python file, so I
+ 
+
+00:00:43.079 --> 00:00:45.470 align:start position:0%
+open a file with Ripple, a Python file, so I
+can <00:00:43.286><c>show </c><00:00:43.493><c>you </c><00:00:43.700><c>in </c><00:00:43.907><c>action </c><00:00:44.114><c>how </c><00:00:44.321><c>all </c><00:00:44.528><c>these </c><00:00:44.735><c>things </c><00:00:44.942><c>are </c><00:00:45.149><c>done. </c><00:00:45.356><c>So,</c>
+
+00:00:45.470 --> 00:00:45.480 align:start position:0%
+can show you in action how all these things are done. So,
+ 
+
+00:00:45.480 --> 00:00:47.630 align:start position:0%
+can show you in action how all these things are done. So,
+I'm <00:00:45.930><c>going </c><00:00:46.380><c>to </c><00:00:46.830><c>close </c><00:00:47.280><c>this</c>
+
+00:00:47.630 --> 00:00:47.640 align:start position:0%
+I'm going to close this
+ 
+
+00:00:47.640 --> 00:00:50.209 align:start position:0%
+I'm going to close this
+and <00:00:48.096><c>open </c><00:00:48.552><c>my </c><00:00:49.008><c>dot </c><00:00:49.464><c>py </c><00:00:49.920><c>here.</c>
+
+00:00:50.209 --> 00:00:50.219 align:start position:0%
+and open my dot py here.
+ 
+
+00:00:50.219 --> 00:00:52.729 align:start position:0%
+and open my dot py here.
+Where <00:00:50.479><c>did </c><00:00:50.739><c>my </c><00:00:50.999><c>dot </c><00:00:51.259><c>pyvahi </c><00:00:51.519><c>go? </c><00:00:51.779><c>Here </c><00:00:52.039><c>it </c><00:00:52.299><c>is. </c><00:00:52.559><c>And</c>
+
+00:00:52.729 --> 00:00:52.739 align:start position:0%
+Where did my dot pyvahi go? Here it is. And
+ 
+
+00:00:52.739 --> 00:00:56.029 align:start position:0%
+Where did my dot pyvahi go? Here it is. And
+I'm <00:00:53.259><c>going </c><00:00:53.779><c>to </c><00:00:54.299><c>customize </c><00:00:54.819><c>it </c><00:00:55.339><c>here </c><00:00:55.859><c>and</c>
+
+00:00:56.029 --> 00:00:56.039 align:start position:0%
+I'm going to customize it here and
+ 
+
+00:00:56.039 --> 00:00:57.709 align:start position:0%
+I'm going to customize it here and
+show <00:00:56.299><c>you </c><00:00:56.559><c>guys. </c><00:00:56.819><c>Now, </c><00:00:57.079><c>see </c><00:00:57.339><c>what </c><00:00:57.599><c>happens</c>
+
+00:00:57.709 --> 00:00:57.719 align:start position:0%
+show you guys. Now, see what happens
+ 
+
+00:00:57.719 --> 00:00:59.689 align:start position:0%
+show you guys. Now, see what happens
+whenever <00:00:57.951><c>an </c><00:00:58.183><c>error </c><00:00:58.415><c>or </c><00:00:58.647><c>issue </c><00:00:58.879><c>occurs </c><00:00:59.111><c>in </c><00:00:59.343><c>your </c><00:00:59.575><c>program.</c>
+
+00:00:59.689 --> 00:00:59.699 align:start position:0%
+whenever an error or issue occurs in your program.
+ 
+
+00:00:59.699 --> 00:01:02.510 align:start position:0%
+whenever an error or issue occurs in your program.
+Any <00:01:00.239><c>kind </c><00:01:00.779><c>of </c><00:01:01.319><c>error </c><00:01:01.859><c>occurs,</c>
+
+00:01:02.510 --> 00:01:02.520 align:start position:0%
+Any kind of error occurs,
+ 
+
+00:01:02.520 --> 00:01:05.329 align:start position:0%
+Any kind of error occurs,
+but <00:01:02.970><c>you </c><00:01:03.420><c>can </c><00:01:03.870><c>also </c><00:01:04.320><c>generate </c><00:01:04.770><c>it </c><00:01:05.220><c>yourself.</c>
+
+00:01:05.329 --> 00:01:05.339 align:start position:0%
+but you can also generate it yourself.
+ 
+
+00:01:05.339 --> 00:01:07.310 align:start position:0%
+but you can also generate it yourself.
+Now <00:01:05.615><c>you </c><00:01:05.891><c>people </c><00:01:06.167><c>will </c><00:01:06.443><c>say </c><00:01:06.719><c>that</c>
+
+00:01:07.310 --> 00:01:07.320 align:start position:0%
+Now you people will say that
+ 
+
+00:01:07.320 --> 00:01:09.649 align:start position:0%
+Now you people will say that
+why <00:01:07.495><c>would </c><00:01:07.670><c>I </c><00:01:07.845><c>create </c><00:01:08.020><c>a </c><00:01:08.195><c>problem, </c><00:01:08.370><c>why </c><00:01:08.545><c>would </c><00:01:08.720><c>I </c><00:01:08.895><c>generate </c><00:01:09.070><c>an </c><00:01:09.245><c>error, </c><00:01:09.420><c>so</c>
+
+00:01:09.649 --> 00:01:09.659 align:start position:0%
+why would I create a problem, why would I generate an error, so
+ 
+
+00:01:09.659 --> 00:01:11.630 align:start position:0%
+why would I create a problem, why would I generate an error, so
+friend, <00:01:10.279><c>one </c><00:01:10.899><c>of </c><00:01:11.519><c>the</c>
+
+00:01:11.630 --> 00:01:11.640 align:start position:0%
+friend, one of the
+ 
+
+00:01:11.640 --> 00:01:14.090 align:start position:0%
+friend, one of the
+biggest <00:01:11.825><c>reasons </c><00:01:12.010><c>for </c><00:01:12.195><c>generating </c><00:01:12.380><c>an </c><00:01:12.565><c>error </c><00:01:12.750><c>would </c><00:01:12.935><c>be </c><00:01:13.120><c>so </c><00:01:13.305><c>that </c><00:01:13.490><c>the </c><00:01:13.675><c>program </c><00:01:13.860><c>stops</c>
+
+00:01:14.090 --> 00:01:14.100 align:start position:0%
+biggest reasons for generating an error would be so that the program stops
+ 
+
+00:01:14.100 --> 00:01:16.130 align:start position:0%
+biggest reasons for generating an error would be so that the program stops
+and <00:01:14.340><c>nothing </c><00:01:14.580><c>different </c><00:01:14.820><c>is </c><00:01:15.060><c>expected </c><00:01:15.300><c>in </c><00:01:15.540><c>the </c><00:01:15.780><c>future. </c><00:01:16.020><c>Let</c>
+
+00:01:16.130 --> 00:01:16.140 align:start position:0%
+and nothing different is expected in the future. Let
+ 
+
+00:01:16.140 --> 00:01:18.170 align:start position:0%
+and nothing different is expected in the future. Let
+me <00:01:16.333><c>explain, </c><00:01:16.526><c>so </c><00:01:16.719><c>look, </c><00:01:16.912><c>what </c><00:01:17.105><c>I </c><00:01:17.298><c>do </c><00:01:17.491><c>here </c><00:01:17.684><c>is </c><00:01:17.877><c>that</c>
+
+00:01:18.170 --> 00:01:18.180 align:start position:0%
+me explain, so look, what I do here is that
+ 
+
+00:01:18.180 --> 00:01:19.789 align:start position:0%
+me explain, so look, what I do here is that
+I <00:01:18.430><c>just </c><00:01:18.680><c>put </c><00:01:18.930><c>the </c><00:01:19.180><c>console </c><00:01:19.430><c>on </c><00:01:19.680><c>the</c>
+
+00:01:19.789 --> 00:01:19.799 align:start position:0%
+I just put the console on the
+ 
+
+00:01:19.799 --> 00:01:21.530 align:start position:0%
+I just put the console on the
+side, <00:01:21.119><c>okay,</c>
+
+00:01:21.530 --> 00:01:21.540 align:start position:0%
+side, okay,
+ 
+
+00:01:21.540 --> 00:01:26.170 align:start position:0%
+side, okay,
+what <00:01:21.677><c>I </c><00:01:21.814><c>will </c><00:01:21.951><c>do </c><00:01:22.088><c>here </c><00:01:22.225><c>is </c><00:01:22.362><c>simply </c><00:01:22.499><c>write,</c>
+
+00:01:26.170 --> 00:01:26.180 align:start position:0%
+ 
+ 
+
+00:01:26.180 --> 00:01:29.390 align:start position:0%
+ 
+I <00:01:26.517><c>will </c><00:01:26.854><c>write </c><00:01:27.191><c>input </c><00:01:27.528><c>here </c><00:01:27.865><c>and </c><00:01:28.202><c>I </c><00:01:28.539><c>will </c><00:01:28.876><c>enter </c><00:01:29.213><c>any</c>
+
+00:01:29.390 --> 00:01:29.400 align:start position:0%
+I will write input here and I will enter any
+ 
+
+00:01:29.400 --> 00:01:32.710 align:start position:0%
+I will write input here and I will enter any
+value <00:01:31.560><c>between</c>
+
+00:01:32.710 --> 00:01:32.720 align:start position:0%
+value between
+ 
+
+00:01:32.720 --> 00:01:35.810 align:start position:0%
+value between
+five <00:01:33.128><c>and </c><00:01:33.536><c>nine, </c><00:01:33.944><c>so </c><00:01:34.352><c>I </c><00:01:34.760><c>said </c><00:01:35.168><c>this, </c><00:01:35.576><c>okay,</c>
+
+00:01:35.810 --> 00:01:35.820 align:start position:0%
+five and nine, so I said this, okay,
+ 
+
+00:01:35.820 --> 00:01:37.249 align:start position:0%
+five and nine, so I said this, okay,
+I <00:01:35.992><c>said </c><00:01:36.164><c>that </c><00:01:36.336><c>I </c><00:01:36.508><c>have </c><00:01:36.680><c>told </c><00:01:36.852><c>the </c><00:01:37.024><c>user </c><00:01:37.196><c>that</c>
+
+00:01:37.249 --> 00:01:37.259 align:start position:0%
+I said that I have told the user that
+ 
+
+00:01:37.259 --> 00:01:40.190 align:start position:0%
+I said that I have told the user that
+I <00:01:37.565><c>have </c><00:01:37.871><c>to </c><00:01:38.177><c>enter </c><00:01:38.483><c>the </c><00:01:38.789><c>value </c><00:01:39.095><c>between </c><00:01:39.401><c>five </c><00:01:39.707><c>and </c><00:01:40.013><c>nine,</c>
+
+00:01:40.190 --> 00:01:40.200 align:start position:0%
+I have to enter the value between five and nine,
+ 
+
+00:01:40.200 --> 00:01:42.050 align:start position:0%
+I have to enter the value between five and nine,
+so <00:01:40.394><c>I </c><00:01:40.588><c>will </c><00:01:40.782><c>say </c><00:01:40.976><c>right </c><00:01:41.170><c>here, </c><00:01:41.364><c>if </c><00:01:41.558><c>a </c><00:01:41.752><c>is</c>
+
+00:01:42.050 --> 00:01:44.170 align:start position:0%
+so I will say right here, if a is
+ 
+
+00:01:44.170 --> 00:01:44.180 align:start position:0%
+ 
+ 
+
+00:01:44.180 --> 00:01:48.050 align:start position:0%
+ 
+less <00:01:44.591><c>than </c><00:01:45.002><c>5 </c><00:01:45.413><c>and </c><00:01:45.824><c>or </c><00:01:46.235><c>else </c><00:01:46.646><c>I </c><00:01:47.057><c>will </c><00:01:47.468><c>say </c><00:01:47.879><c>here</c>
+
+00:01:48.050 --> 00:01:48.060 align:start position:0%
+less than 5 and or else I will say here
+ 
+
+00:01:48.060 --> 00:01:51.109 align:start position:0%
+less than 5 and or else I will say here
+and <00:01:48.427><c>a </c><00:01:48.794><c>is </c><00:01:49.161><c>greater </c><00:01:49.528><c>than </c><00:01:49.895><c>nine, </c><00:01:50.262><c>then </c><00:01:50.629><c>what </c><00:01:50.996><c>I</c>
+
+00:01:51.109 --> 00:01:51.119 align:start position:0%
+and a is greater than nine, then what I
+ 
+
+00:01:51.119 --> 00:02:00.010 align:start position:0%
+and a is greater than nine, then what I
+want <00:01:51.350><c>to </c><00:01:51.581><c>do, </c><00:01:51.812><c>I </c><00:01:52.043><c>will </c><00:01:52.274><c>simply </c><00:01:52.505><c>say, </c><00:01:52.736><c>friend,</c>
+
+00:02:00.010 --> 00:02:00.020 align:start position:0%
+ 
+ 
+
+00:02:00.020 --> 00:02:01.870 align:start position:0%
+ 
+between
+
+00:02:01.870 --> 00:02:01.880 align:start position:0%
+between
+ 
+
+00:02:01.880 --> 00:02:04.910 align:start position:0%
+between
+five <00:02:02.171><c>and </c><00:02:02.462><c>nine, </c><00:02:02.753><c>okay, </c><00:02:03.044><c>so </c><00:02:03.335><c>I </c><00:02:03.626><c>will </c><00:02:03.917><c>do </c><00:02:04.208><c>something </c><00:02:04.499><c>like </c><00:02:04.790><c>this,</c>
+
+00:02:04.910 --> 00:02:04.920 align:start position:0%
+five and nine, okay, so I will do something like this,
+ 
+
+00:02:04.920 --> 00:02:07.670 align:start position:0%
+five and nine, okay, so I will do something like this,
+and <00:02:05.206><c>what </c><00:02:05.492><c>will </c><00:02:05.778><c>be </c><00:02:06.064><c>the </c><00:02:06.350><c>benefit </c><00:02:06.636><c>of </c><00:02:06.922><c>doing </c><00:02:07.208><c>this, </c><00:02:07.494><c>the</c>
+
+00:02:07.670 --> 00:02:07.680 align:start position:0%
+and what will be the benefit of doing this, the
+ 
+
+00:02:07.680 --> 00:02:09.350 align:start position:0%
+and what will be the benefit of doing this, the
+benefit <00:02:07.894><c>of </c><00:02:08.108><c>doing </c><00:02:08.322><c>this </c><00:02:08.536><c>will </c><00:02:08.750><c>be </c><00:02:08.964><c>simply </c><00:02:09.178><c>that</c>
+
+00:02:09.350 --> 00:02:09.360 align:start position:0%
+benefit of doing this will be simply that
+ 
+
+00:02:09.360 --> 00:02:11.630 align:start position:0%
+benefit of doing this will be simply that
+I <00:02:09.600><c>do </c><00:02:09.840><c>not </c><00:02:10.080><c>want </c><00:02:10.320><c>anything </c><00:02:10.560><c>to </c><00:02:10.800><c>happen </c><00:02:11.040><c>in </c><00:02:11.280><c>the </c><00:02:11.520><c>future.</c>
+
+00:02:11.630 --> 00:02:11.640 align:start position:0%
+I do not want anything to happen in the future.
+ 
+
+00:02:11.640 --> 00:02:15.229 align:start position:0%
+I do not want anything to happen in the future.
+My <00:02:11.965><c>program </c><00:02:12.290><c>runs </c><00:02:12.615><c>and </c><00:02:12.940><c>remember </c><00:02:13.265><c>here </c><00:02:13.590><c>it </c><00:02:13.915><c>is</c>
+
+00:02:15.229 --> 00:02:15.239 align:start position:0%
+My program runs and remember here it is
+ 
+
+00:02:15.239 --> 00:02:17.150 align:start position:0%
+My program runs and remember here it is
+not <00:02:15.479><c>JavaScript </c><00:02:15.719><c>brother, </c><00:02:15.959><c>this </c><00:02:16.199><c>is </c><00:02:16.439><c>actually</c>
+
+00:02:17.150 --> 00:02:17.160 align:start position:0%
+not JavaScript brother, this is actually
+ 
+
+00:02:17.160 --> 00:02:18.530 align:start position:0%
+not JavaScript brother, this is actually
+I <00:02:17.370><c>have </c><00:02:17.580><c>written </c><00:02:17.790><c>a </c><00:02:18.000><c>lot </c><00:02:18.210><c>of </c><00:02:18.420><c>Javascript,</c>
+
+00:02:18.530 --> 00:02:18.540 align:start position:0%
+I have written a lot of Javascript,
+ 
+
+00:02:18.540 --> 00:02:20.809 align:start position:0%
+I have written a lot of Javascript,
+today <00:02:18.750><c>I </c><00:02:18.960><c>have </c><00:02:19.170><c>become </c><00:02:19.380><c>very </c><00:02:19.590><c>handy </c><00:02:19.800><c>with </c><00:02:20.010><c>Javascript, </c><00:02:20.220><c>now</c>
+
+00:02:20.809 --> 00:02:20.819 align:start position:0%
+today I have become very handy with Javascript, now
+ 
+
+00:02:20.819 --> 00:02:22.130 align:start position:0%
+today I have become very handy with Javascript, now
+look <00:02:21.009><c>here </c><00:02:21.199><c>the </c><00:02:21.389><c>enter </c><00:02:21.579><c>other </c><00:02:21.769><c>value </c><00:02:21.959><c>between</c>
+
+00:02:22.130 --> 00:02:22.140 align:start position:0%
+look here the enter other value between
+ 
+
+00:02:22.140 --> 00:02:24.229 align:start position:0%
+look here the enter other value between
+five <00:02:22.422><c>and </c><00:02:22.704><c>nine </c><00:02:22.986><c>is </c><00:02:23.268><c>here, </c><00:02:23.550><c>man, </c><00:02:23.832><c>I </c><00:02:24.114><c>do</c>
+
+00:02:24.229 --> 00:02:24.239 align:start position:0%
+five and nine is here, man, I do
+ 
+
+00:02:24.239 --> 00:02:26.930 align:start position:0%
+five and nine is here, man, I do
+2 <00:02:24.569><c>here, </c><00:02:24.899><c>I </c><00:02:25.229><c>hit </c><00:02:25.559><c>enter, </c><00:02:25.889><c>error </c><00:02:26.219><c>is </c><00:02:26.549><c>generated, </c><00:02:26.879><c>I</c>
+
+00:02:26.930 --> 00:02:26.940 align:start position:0%
+2 here, I hit enter, error is generated, I
+ 
+
+00:02:26.940 --> 00:02:29.030 align:start position:0%
+2 here, I hit enter, error is generated, I
+mean <00:02:27.239><c>sometimes </c><00:02:27.538><c>I </c><00:02:27.837><c>would </c><00:02:28.136><c>like </c><00:02:28.435><c>to </c><00:02:28.734><c>see</c>
+
+00:02:29.030 --> 00:02:29.040 align:start position:0%
+mean sometimes I would like to see
+ 
+
+00:02:29.040 --> 00:02:30.830 align:start position:0%
+mean sometimes I would like to see
+what <00:02:29.202><c>an </c><00:02:29.364><c>error </c><00:02:29.526><c>is, </c><00:02:29.688><c>errors </c><00:02:29.850><c>are </c><00:02:30.012><c>good, </c><00:02:30.174><c>like </c><00:02:30.336><c>stains </c><00:02:30.498><c>are </c><00:02:30.660><c>good,</c>
+
+00:02:30.830 --> 00:02:30.840 align:start position:0%
+what an error is, errors are good, like stains are good,
+ 
+
+00:02:30.840 --> 00:02:32.330 align:start position:0%
+what an error is, errors are good, like stains are good,
+you <00:02:31.070><c>must </c><00:02:31.300><c>have </c><00:02:31.530><c>heard </c><00:02:31.760><c>about </c><00:02:31.990><c>surfaction </c><00:02:32.220><c>add,</c>
+
+00:02:32.330 --> 00:02:32.340 align:start position:0%
+you must have heard about surfaction add,
+ 
+
+00:02:32.340 --> 00:02:35.390 align:start position:0%
+you must have heard about surfaction add,
+only <00:02:32.880><c>in </c><00:02:33.420><c>excel, </c><00:02:33.960><c>similarly </c><00:02:34.500><c>errors </c><00:02:35.040><c>are</c>
+
+00:02:35.390 --> 00:02:35.400 align:start position:0%
+only in excel, similarly errors are
+ 
+
+00:02:35.400 --> 00:02:36.890 align:start position:0%
+only in excel, similarly errors are
+also <00:02:35.620><c>good, </c><00:02:35.840><c>okay </c><00:02:36.060><c>why </c><00:02:36.280><c>are </c><00:02:36.500><c>errors </c><00:02:36.720><c>good</c>
+
+00:02:36.890 --> 00:02:36.900 align:start position:0%
+also good, okay why are errors good
+ 
+
+00:02:36.900 --> 00:02:39.830 align:start position:0%
+also good, okay why are errors good
+because <00:02:37.206><c>it </c><00:02:37.512><c>is </c><00:02:37.818><c>possible </c><00:02:38.124><c>that </c><00:02:38.430><c>there </c><00:02:38.736><c>is </c><00:02:39.042><c>an </c><00:02:39.348><c>error </c><00:02:39.654><c>here</c>
+
+00:02:39.830 --> 00:02:39.840 align:start position:0%
+because it is possible that there is an error here
+ 
+
+00:02:39.840 --> 00:02:42.830 align:start position:0%
+because it is possible that there is an error here
+and <00:02:40.225><c>you </c><00:02:40.610><c>are </c><00:02:40.995><c>facing </c><00:02:41.380><c>problem, </c><00:02:41.765><c>you </c><00:02:42.150><c>are </c><00:02:42.535><c>facing</c>
+
+00:02:42.830 --> 00:02:42.840 align:start position:0%
+and you are facing problem, you are facing
+ 
+
+00:02:42.840 --> 00:02:44.509 align:start position:0%
+and you are facing problem, you are facing
+problem <00:02:43.013><c>because </c><00:02:43.186><c>of </c><00:02:43.359><c>the </c><00:02:43.532><c>error </c><00:02:43.705><c>of </c><00:02:43.878><c>line </c><00:02:44.051><c>number </c><00:02:44.224><c>punch, </c><00:02:44.397><c>line</c>
+
+00:02:44.509 --> 00:02:44.519 align:start position:0%
+problem because of the error of line number punch, line
+ 
+
+00:02:44.519 --> 00:02:48.910 align:start position:0%
+problem because of the error of line number punch, line
+number <00:02:44.869><c>12, </c><00:02:45.219><c>why </c><00:02:45.569><c>would </c><00:02:45.919><c>you </c><00:02:46.269><c>go </c><00:02:46.619><c>to</c>
+
+00:02:48.910 --> 00:02:48.920 align:start position:0%
+ 
+ 
+
+00:02:48.920 --> 00:02:51.410 align:start position:0%
+ 
+our <00:02:49.316><c>program, </c><00:02:49.712><c>I </c><00:02:50.108><c>can </c><00:02:50.504><c>stop </c><00:02:50.900><c>here, </c><00:02:51.296><c>so</c>
+
+00:02:51.410 --> 00:02:51.420 align:start position:0%
+our program, I can stop here, so
+ 
+
+00:02:51.420 --> 00:02:54.229 align:start position:0%
+our program, I can stop here, so
+good <00:02:53.239><c>programmers</c>
+
+00:02:54.229 --> 00:02:54.239 align:start position:0%
+good programmers
+ 
+
+00:02:54.239 --> 00:02:56.150 align:start position:0%
+good programmers
+stop <00:02:54.479><c>it </c><00:02:54.719><c>right </c><00:02:54.959><c>there, </c><00:02:55.199><c>like </c><00:02:55.439><c>Shaktimaan </c><00:02:55.679><c>stops </c><00:02:55.919><c>it,</c>
+
+00:02:56.150 --> 00:02:56.160 align:start position:0%
+stop it right there, like Shaktimaan stops it,
+ 
+
+00:02:56.160 --> 00:02:58.550 align:start position:0%
+stop it right there, like Shaktimaan stops it,
+wait, <00:02:57.239><c>similarly </c><00:02:58.318><c>the</c>
+
+00:02:58.550 --> 00:02:58.560 align:start position:0%
+wait, similarly the
+ 
+
+00:02:58.560 --> 00:03:01.070 align:start position:0%
+wait, similarly the
+value <00:02:58.813><c>I </c><00:02:59.066><c>have </c><00:02:59.319><c>given </c><00:02:59.572><c>here </c><00:02:59.825><c>is </c><00:03:00.078><c>an </c><00:03:00.331><c>error </c><00:03:00.584><c>because </c><00:03:00.837><c>the</c>
+
+00:03:01.070 --> 00:03:01.080 align:start position:0%
+value I have given here is an error because the
+ 
+
+00:03:01.080 --> 00:03:02.869 align:start position:0%
+value I have given here is an error because the
+value <00:03:01.273><c>you </c><00:03:01.466><c>have </c><00:03:01.659><c>entered </c><00:03:01.852><c>is </c><00:03:02.045><c>not </c><00:03:02.238><c>between </c><00:03:02.431><c>five </c><00:03:02.624><c>and </c><00:03:02.817><c>nine,</c>
+
+00:03:02.869 --> 00:03:02.879 align:start position:0%
+value you have entered is not between five and nine,
+ 
+
+00:03:02.879 --> 00:03:04.970 align:start position:0%
+value you have entered is not between five and nine,
+if <00:03:03.153><c>the </c><00:03:03.427><c>value </c><00:03:03.701><c>is </c><00:03:03.975><c>between </c><00:03:04.249><c>₹500 </c><00:03:04.523><c>and </c><00:03:04.797><c>nine</c>
+
+00:03:04.970 --> 00:03:04.980 align:start position:0%
+if the value is between ₹500 and nine
+ 
+
+00:03:04.980 --> 00:03:07.970 align:start position:0%
+if the value is between ₹500 and nine
+then <00:03:05.669><c>we </c><00:03:06.358><c>will </c><00:03:07.047><c>proceed </c><00:03:07.736><c>further,</c>
+
+00:03:07.970 --> 00:03:07.980 align:start position:0%
+then we will proceed further,
+ 
+
+00:03:07.980 --> 00:03:09.830 align:start position:0%
+then we will proceed further,
+understand <00:03:08.113><c>it </c><00:03:08.246><c>like </c><00:03:08.379><c>this </c><00:03:08.512><c>that </c><00:03:08.645><c>someone </c><00:03:08.778><c>is </c><00:03:08.911><c>asking </c><00:03:09.044><c>you  </c><00:03:09.177><c>He </c><00:03:09.310><c>said, </c><00:03:09.443><c>man, </c><00:03:09.576><c>take </c><00:03:09.709><c>it,</c>
+
+00:03:09.830 --> 00:03:09.840 align:start position:0%
+understand it like this that someone is asking you  He said, man, take it,
+ 
+
+00:03:09.840 --> 00:03:11.149 align:start position:0%
+understand it like this that someone is asking you  He said, man, take it,
+mom <00:03:10.125><c>said, </c><00:03:10.410><c>friend, </c><00:03:10.695><c>I </c><00:03:10.980><c>have</c>
+
+00:03:11.149 --> 00:03:11.159 align:start position:0%
+mom said, friend, I have
+ 
+
+00:03:11.159 --> 00:03:13.610 align:start position:0%
+mom said, friend, I have
+made <00:03:11.451><c>samosas, </c><00:03:11.743><c>go </c><00:03:12.035><c>and </c><00:03:12.327><c>give </c><00:03:12.619><c>them </c><00:03:12.911><c>to </c><00:03:13.203><c>aunt's </c><00:03:13.495><c>house.</c>
+
+00:03:13.610 --> 00:03:13.620 align:start position:0%
+made samosas, go and give them to aunt's house.
+ 
+
+00:03:13.620 --> 00:03:17.449 align:start position:0%
+made samosas, go and give them to aunt's house.
+Now <00:03:14.230><c>friends, </c><00:03:14.840><c>mom </c><00:03:15.450><c>gives </c><00:03:16.060><c>it </c><00:03:16.670><c>to </c><00:03:17.280><c>you,</c>
+
+00:03:17.449 --> 00:03:17.459 align:start position:0%
+Now friends, mom gives it to you,
+ 
+
+00:03:17.459 --> 00:03:19.369 align:start position:0%
+Now friends, mom gives it to you,
+instead <00:03:17.864><c>of </c><00:03:18.269><c>samosas, </c><00:03:18.674><c>mom </c><00:03:19.079><c>gives</c>
+
+00:03:19.369 --> 00:03:19.379 align:start position:0%
+instead of samosas, mom gives
+ 
+
+00:03:19.379 --> 00:03:22.070 align:start position:0%
+instead of samosas, mom gives
+you <00:03:19.694><c>a </c><00:03:20.009><c>vegetable </c><00:03:20.324><c>bag </c><00:03:20.639><c>by </c><00:03:20.954><c>mistake, </c><00:03:21.269><c>okay, </c><00:03:21.584><c>you </c><00:03:21.899><c>see,</c>
+
+00:03:22.070 --> 00:03:22.080 align:start position:0%
+you a vegetable bag by mistake, okay, you see,
+ 
+
+00:03:22.080 --> 00:03:24.050 align:start position:0%
+you a vegetable bag by mistake, okay, you see,
+why <00:03:22.279><c>would </c><00:03:22.478><c>you </c><00:03:22.677><c>take </c><00:03:22.876><c>it, </c><00:03:23.075><c>you </c><00:03:23.274><c>see </c><00:03:23.473><c>on </c><00:03:23.672><c>the </c><00:03:23.871><c>way</c>
+
+00:03:24.050 --> 00:03:24.060 align:start position:0%
+why would you take it, you see on the way
+ 
+
+00:03:24.060 --> 00:03:25.910 align:start position:0%
+why would you take it, you see on the way
+that <00:03:24.240><c>hey, </c><00:03:24.420><c>mom </c><00:03:24.600><c>gave </c><00:03:24.780><c>you </c><00:03:24.960><c>vegetables </c><00:03:25.140><c>by </c><00:03:25.320><c>mistake, </c><00:03:25.500><c>so</c>
+
+00:03:25.910 --> 00:03:25.920 align:start position:0%
+that hey, mom gave you vegetables by mistake, so
+ 
+
+00:03:25.920 --> 00:03:28.490 align:start position:0%
+that hey, mom gave you vegetables by mistake, so
+you <00:03:26.173><c>will </c><00:03:26.426><c>take </c><00:03:26.679><c>it, </c><00:03:26.932><c>won't </c><00:03:27.185><c>you, </c><00:03:27.438><c>you </c><00:03:27.691><c>will </c><00:03:27.944><c>take </c><00:03:28.197><c>it,</c>
+
+00:03:28.490 --> 00:03:28.500 align:start position:0%
+you will take it, won't you, you will take it,
+ 
+
+00:03:28.500 --> 00:03:30.410 align:start position:0%
+you will take it, won't you, you will take it,
+obviously <00:03:28.847><c>it </c><00:03:29.194><c>will </c><00:03:29.541><c>stop </c><00:03:29.888><c>right </c><00:03:30.235><c>there,</c>
+
+00:03:30.410 --> 00:03:30.420 align:start position:0%
+obviously it will stop right there,
+ 
+
+00:03:30.420 --> 00:03:33.110 align:start position:0%
+obviously it will stop right there,
+similarly <00:03:30.780><c>your </c><00:03:31.140><c>program </c><00:03:31.500><c>should </c><00:03:31.860><c>also </c><00:03:32.220><c>stop </c><00:03:32.580><c>right </c><00:03:32.940><c>there</c>
+
+00:03:33.110 --> 00:03:33.120 align:start position:0%
+similarly your program should also stop right there
+ 
+
+00:03:33.120 --> 00:03:36.170 align:start position:0%
+similarly your program should also stop right there
+because <00:03:33.550><c>if </c><00:03:33.980><c>something </c><00:03:34.410><c>wrong </c><00:03:34.840><c>has </c><00:03:35.270><c>happened, </c><00:03:35.700><c>something</c>
+
+00:03:36.170 --> 00:03:36.180 align:start position:0%
+because if something wrong has happened, something
+ 
+
+00:03:36.180 --> 00:03:38.930 align:start position:0%
+because if something wrong has happened, something
+unexpected <00:03:36.619><c>has </c><00:03:37.058><c>happened, </c><00:03:37.497><c>then </c><00:03:37.936><c>you </c><00:03:38.375><c>would </c><00:03:38.814><c>not</c>
+
+00:03:38.930 --> 00:03:38.940 align:start position:0%
+unexpected has happened, then you would not
+ 
+
+00:03:38.940 --> 00:03:40.789 align:start position:0%
+unexpected has happened, then you would not
+want <00:03:39.128><c>to </c><00:03:39.316><c>continue </c><00:03:39.504><c>with </c><00:03:39.692><c>it, </c><00:03:39.880><c>I </c><00:03:40.068><c>hope </c><00:03:40.256><c>that</c>
+
+00:03:40.789 --> 00:03:40.799 align:start position:0%
+want to continue with it, I hope that
+ 
+
+00:03:40.799 --> 00:03:42.949 align:start position:0%
+want to continue with it, I hope that
+Maxis, <00:03:41.139><c>now </c><00:03:41.479><c>there </c><00:03:41.819><c>are </c><00:03:42.159><c>some </c><00:03:42.499><c>errors </c><00:03:42.839><c>which</c>
+
+00:03:42.949 --> 00:03:42.959 align:start position:0%
+Maxis, now there are some errors which
+ 
+
+00:03:42.959 --> 00:03:45.830 align:start position:0%
+Maxis, now there are some errors which
+Python <00:03:43.859><c>throws, </c><00:03:44.759><c>that </c><00:03:45.659><c>is,</c>
+
+00:03:45.830 --> 00:03:45.840 align:start position:0%
+Python throws, that is,
+ 
+
+00:03:45.840 --> 00:03:47.630 align:start position:0%
+Python throws, that is,
+Python <00:03:46.057><c>handles </c><00:03:46.274><c>those </c><00:03:46.491><c>things </c><00:03:46.708><c>and </c><00:03:46.925><c>gives </c><00:03:47.142><c>them </c><00:03:47.359><c>to </c><00:03:47.576><c>you,</c>
+
+00:03:47.630 --> 00:03:47.640 align:start position:0%
+Python handles those things and gives them to you,
+ 
+
+00:03:47.640 --> 00:03:50.330 align:start position:0%
+Python handles those things and gives them to you,
+like <00:03:47.849><c>if </c><00:03:48.058><c>you </c><00:03:48.267><c>do </c><00:03:48.476><c>something </c><00:03:48.685><c>like </c><00:03:48.894><c>this </c><00:03:49.103><c>here, </c><00:03:49.312><c>this </c><00:03:49.521><c>is </c><00:03:49.730><c>equal </c><00:03:49.939><c>to </c><00:03:50.148><c>the</c>
+
+00:03:50.330 --> 00:03:50.340 align:start position:0%
+like if you do something like this here, this is equal to the
+ 
+
+00:03:50.340 --> 00:03:53.210 align:start position:0%
+like if you do something like this here, this is equal to the
+input, <00:03:51.240><c>and </c><00:03:52.140><c>suppose </c><00:03:53.040><c>you</c>
+
+00:03:53.210 --> 00:03:53.220 align:start position:0%
+input, and suppose you
+ 
+
+00:03:53.220 --> 00:03:56.390 align:start position:0%
+input, and suppose you
+write <00:03:53.595><c>here, </c><00:03:53.970><c>friend, </c><00:03:54.345><c>it </c><00:03:54.720><c>means </c><00:03:55.095><c>it </c><00:03:55.470><c>is </c><00:03:55.845><c>being </c><00:03:56.220><c>asked,</c>
+
+00:03:56.390 --> 00:03:56.400 align:start position:0%
+write here, friend, it means it is being asked,
+ 
+
+00:03:56.400 --> 00:03:57.949 align:start position:0%
+write here, friend, it means it is being asked,
+valid <00:03:56.614><c>between </c><00:03:56.828><c>5 </c><00:03:57.042><c>and </c><00:03:57.256><c>you </c><00:03:57.470><c>have </c><00:03:57.684><c>given, </c><00:03:57.898><c>then</c>
+
+00:03:57.949 --> 00:03:57.959 align:start position:0%
+valid between 5 and you have given, then
+ 
+
+00:03:57.959 --> 00:04:00.350 align:start position:0%
+valid between 5 and you have given, then
+Python <00:03:58.514><c>will </c><00:03:59.069><c>stop </c><00:03:59.624><c>you </c><00:04:00.179><c>automatically,</c>
+
+00:04:00.350 --> 00:04:00.360 align:start position:0%
+Python will stop you automatically,
+ 
+
+00:04:00.360 --> 00:04:02.330 align:start position:0%
+Python will stop you automatically,
+but <00:04:00.577><c>how </c><00:04:00.794><c>will </c><00:04:01.011><c>Python </c><00:04:01.228><c>know </c><00:04:01.445><c>that </c><00:04:01.662><c>you </c><00:04:01.879><c>have </c><00:04:02.096><c>a</c>
+
+00:04:02.330 --> 00:04:02.340 align:start position:0%
+but how will Python know that you have a
+ 
+
+00:04:02.340 --> 00:04:04.190 align:start position:0%
+but how will Python know that you have a
+value <00:04:02.775><c>between </c><00:04:03.210><c>five </c><00:04:03.645><c>and </c><00:04:04.080><c>nine</c>
+
+00:04:04.190 --> 00:04:04.200 align:start position:0%
+value between five and nine
+ 
+
+00:04:04.200 --> 00:04:06.589 align:start position:0%
+value between five and nine
+Python <00:04:04.385><c>cannot </c><00:04:04.570><c>detect </c><00:04:04.755><c>that, </c><00:04:04.940><c>so </c><00:04:05.125><c>you </c><00:04:05.310><c>need </c><00:04:05.495><c>a </c><00:04:05.680><c>value </c><00:04:05.865><c>between </c><00:04:06.050><c>five </c><00:04:06.235><c>and </c><00:04:06.420><c>nine.</c>
+
+00:04:06.589 --> 00:04:09.170 align:start position:0%
+Python cannot detect that, so you need a value between five and nine.
+ 
+
+00:04:09.170 --> 00:04:09.180 align:start position:0%
+ 
+ 
+
+00:04:09.180 --> 00:04:11.030 align:start position:0%
+ 
+To <00:04:09.800><c>prevent </c><00:04:10.420><c>this </c><00:04:11.040><c>error,</c>
+
+00:04:11.030 --> 00:04:11.040 align:start position:0%
+To prevent this error,
+ 
+
+00:04:11.040 --> 00:04:13.850 align:start position:0%
+To prevent this error,
+you <00:04:11.315><c>will </c><00:04:11.590><c>have </c><00:04:11.865><c>to </c><00:04:12.140><c>customize </c><00:04:12.415><c>your </c><00:04:12.690><c>program. </c><00:04:12.965><c>This </c><00:04:13.240><c>is </c><00:04:13.515><c>what </c><00:04:13.790><c>happens</c>
+
+00:04:13.850 --> 00:04:13.860 align:start position:0%
+you will have to customize your program. This is what happens
+ 
+
+00:04:13.860 --> 00:04:15.949 align:start position:0%
+you will have to customize your program. This is what happens
+and <00:04:14.009><c>this </c><00:04:14.158><c>is </c><00:04:14.307><c>what </c><00:04:14.456><c>I </c><00:04:14.605><c>have </c><00:04:14.754><c>written </c><00:04:14.903><c>here. </c><00:04:15.052><c>In </c><00:04:15.201><c>Python, </c><00:04:15.350><c>we </c><00:04:15.499><c>can </c><00:04:15.648><c>handle</c>
+
+00:04:15.949 --> 00:04:15.959 align:start position:0%
+and this is what I have written here. In Python, we can handle
+ 
+
+00:04:15.959 --> 00:04:18.289 align:start position:0%
+and this is what I have written here. In Python, we can handle
+custom <00:04:16.391><c>errors </c><00:04:16.823><c>by </c><00:04:17.255><c>using </c><00:04:17.687><c>the </c><00:04:18.119><c>res</c>
+
+00:04:18.289 --> 00:04:18.299 align:start position:0%
+custom errors by using the res
+ 
+
+00:04:18.299 --> 00:04:20.090 align:start position:0%
+custom errors by using the res
+keyword. <00:04:19.799><c>We</c>
+
+00:04:20.090 --> 00:04:20.100 align:start position:0%
+keyword. We
+ 
+
+00:04:20.100 --> 00:04:22.370 align:start position:0%
+keyword. We
+can <00:04:20.316><c>handle </c><00:04:20.532><c>custom </c><00:04:20.748><c>errors </c><00:04:20.964><c>by </c><00:04:21.180><c>using </c><00:04:21.396><c>the </c><00:04:21.612><c>res </c><00:04:21.828><c>keyword. </c><00:04:22.044><c>In </c><00:04:22.260><c>the</c>
+
+00:04:22.370 --> 00:04:22.380 align:start position:0%
+can handle custom errors by using the res keyword. In the
+ 
+
+00:04:22.380 --> 00:04:24.310 align:start position:0%
+can handle custom errors by using the res keyword. In the
+previous <00:04:22.785><c>tutorial, </c><00:04:23.190><c>we </c><00:04:23.595><c>learned </c><00:04:24.000><c>about</c>
+
+00:04:24.310 --> 00:04:24.320 align:start position:0%
+previous tutorial, we learned about
+ 
+
+00:04:24.320 --> 00:04:26.870 align:start position:0%
+previous tutorial, we learned about
+different <00:04:24.518><c>Milton </c><00:04:24.716><c>exceptions </c><00:04:24.914><c>in </c><00:04:25.112><c>Python. </c><00:04:25.310><c>And </c><00:04:25.508><c>that </c><00:04:25.706><c>is </c><00:04:25.904><c>why </c><00:04:26.102><c>it </c><00:04:26.300><c>is </c><00:04:26.498><c>important </c><00:04:26.696><c>to</c>
+
+00:04:26.870 --> 00:04:28.850 align:start position:0%
+different Milton exceptions in Python. And that is why it is important to
+ 
+
+00:04:28.850 --> 00:04:28.860 align:start position:0%
+ 
+ 
+
+00:04:28.860 --> 00:04:30.590 align:start position:0%
+ 
+handle <00:04:29.062><c>exceptions </c><00:04:29.264><c>by </c><00:04:29.466><c>handling </c><00:04:29.668><c>exceptions. </c><00:04:29.870><c>It </c><00:04:30.072><c>is </c><00:04:30.274><c>important </c><00:04:30.476><c>that</c>
+
+00:04:30.590 --> 00:04:33.050 align:start position:0%
+handle exceptions by handling exceptions. It is important that
+ 
+
+00:04:33.050 --> 00:04:33.060 align:start position:0%
+ 
+ 
+
+00:04:33.060 --> 00:04:35.150 align:start position:0%
+ 
+if <00:04:33.400><c>any </c><00:04:33.740><c>error </c><00:04:34.080><c>occurs, </c><00:04:34.420><c>that </c><00:04:34.760><c>is, </c><00:04:35.100><c>if</c>
+
+00:04:35.150 --> 00:04:35.160 align:start position:0%
+if any error occurs, that is, if
+ 
+
+00:04:35.160 --> 00:04:38.450 align:start position:0%
+if any error occurs, that is, if
+you <00:04:35.796><c>have </c><00:04:36.432><c>that </c><00:04:37.068><c>sentence, </c><00:04:37.704><c>then </c><00:04:38.340><c>you</c>
+
+00:04:38.450 --> 00:04:38.460 align:start position:0%
+you have that sentence, then you
+ 
+
+00:04:38.460 --> 00:04:40.969 align:start position:0%
+you have that sentence, then you
+want <00:04:38.820><c>to </c><00:04:39.180><c>handle </c><00:04:39.540><c>it </c><00:04:39.900><c>so </c><00:04:40.260><c>that </c><00:04:40.620><c>the</c>
+
+00:04:40.969 --> 00:04:40.979 align:start position:0%
+want to handle it so that the
+ 
+
+00:04:40.979 --> 00:04:43.550 align:start position:0%
+want to handle it so that the
+thing <00:04:41.197><c>below </c><00:04:41.415><c>works. </c><00:04:41.633><c>And </c><00:04:41.851><c>if </c><00:04:42.069><c>I </c><00:04:42.287><c>talk </c><00:04:42.505><c>about </c><00:04:42.723><c>the </c><00:04:42.941><c>opposite, </c><00:04:43.159><c>that </c><00:04:43.377><c>is,</c>
+
+00:04:43.550 --> 00:04:43.560 align:start position:0%
+thing below works. And if I talk about the opposite, that is,
+ 
+
+00:04:43.560 --> 00:04:46.189 align:start position:0%
+thing below works. And if I talk about the opposite, that is,
+in <00:04:44.040><c>another </c><00:04:44.520><c>round, </c><00:04:45.000><c>and </c><00:04:45.480><c>if </c><00:04:45.960><c>I</c>
+
+00:04:46.189 --> 00:04:46.199 align:start position:0%
+in another round, and if I
+ 
+
+00:04:46.199 --> 00:04:48.409 align:start position:0%
+in another round, and if I
+talk <00:04:46.403><c>to </c><00:04:46.607><c>you, </c><00:04:46.811><c>then </c><00:04:47.015><c>you </c><00:04:47.219><c>have </c><00:04:47.423><c>to </c><00:04:47.627><c>do </c><00:04:47.831><c>another </c><00:04:48.035><c>case. </c><00:04:48.239><c>If</c>
+
+00:04:48.409 --> 00:04:48.419 align:start position:0%
+talk to you, then you have to do another case. If
+ 
+
+00:04:48.419 --> 00:04:51.050 align:start position:0%
+talk to you, then you have to do another case. If
+you <00:04:48.726><c>have </c><00:04:49.033><c>written </c><00:04:49.340><c>a </c><00:04:49.647><c>program, </c><00:04:49.954><c>you </c><00:04:50.261><c>want </c><00:04:50.568><c>that </c><00:04:50.875><c>a</c>
+
+00:04:51.050 --> 00:04:51.060 align:start position:0%
+you have written a program, you want that a
+ 
+
+00:04:51.060 --> 00:04:53.210 align:start position:0%
+you have written a program, you want that a
+particular <00:04:51.351><c>thing </c><00:04:51.642><c>should </c><00:04:51.933><c>happen </c><00:04:52.224><c>during </c><00:04:52.515><c>the </c><00:04:52.806><c>program. </c><00:04:53.097><c>If</c>
+
+00:04:53.210 --> 00:04:54.430 align:start position:0%
+particular thing should happen during the program. If
+ 
+
+00:04:54.430 --> 00:04:54.440 align:start position:0%
+ 
+ 
+
+00:04:54.440 --> 00:04:56.689 align:start position:0%
+ 
+the <00:04:54.577><c>user </c><00:04:54.714><c>does </c><00:04:54.851><c>not </c><00:04:54.988><c>do </c><00:04:55.125><c>this, </c><00:04:55.262><c>then </c><00:04:55.399><c>you </c><00:04:55.536><c>should </c><00:04:55.673><c>stop </c><00:04:55.810><c>it </c><00:04:55.947><c>right </c><00:04:56.084><c>there </c><00:04:56.221><c>between </c><00:04:56.358><c>the </c><00:04:56.495><c>parcel </c><00:04:56.632><c>nine.</c>
+
+00:04:56.689 --> 00:04:56.699 align:start position:0%
+the user does not do this, then you should stop it right there between the parcel nine.
+ 
+
+00:04:56.699 --> 00:04:58.670 align:start position:0%
+the user does not do this, then you should stop it right there between the parcel nine.
+You <00:04:57.029><c>will </c><00:04:57.359><c>say </c><00:04:57.689><c>that  </c><00:04:58.019><c>Bhai</c>
+
+00:04:58.670 --> 00:04:58.680 align:start position:0%
+You will say that  Bhai
+ 
+
+00:04:58.680 --> 00:05:00.469 align:start position:0%
+You will say that  Bhai
+sahab <00:04:58.809><c>this </c><00:04:58.938><c>won't </c><00:04:59.067><c>work, </c><00:04:59.196><c>you </c><00:04:59.325><c>will </c><00:04:59.454><c>have </c><00:04:59.583><c>to </c><00:04:59.712><c>enter </c><00:04:59.841><c>between </c><00:04:59.970><c>5 </c><00:05:00.099><c>and </c><00:05:00.228><c>9, </c><00:05:00.357><c>otherwise</c>
+
+00:05:00.469 --> 00:05:00.479 align:start position:0%
+sahab this won't work, you will have to enter between 5 and 9, otherwise
+ 
+
+00:05:00.479 --> 00:05:03.230 align:start position:0%
+sahab this won't work, you will have to enter between 5 and 9, otherwise
+I <00:05:00.919><c>will </c><00:05:01.359><c>give </c><00:05:01.799><c>you </c><00:05:02.239><c>an </c><00:05:02.679><c>error. </c><00:05:03.119><c>The</c>
+
+00:05:03.230 --> 00:05:03.240 align:start position:0%
+I will give you an error. The
+ 
+
+00:05:03.240 --> 00:05:05.689 align:start position:0%
+I will give you an error. The
+programmer <00:05:03.574><c>says </c><00:05:03.908><c>Python, </c><00:05:04.242><c>so </c><00:05:04.576><c>it's </c><00:05:04.910><c>Python, </c><00:05:05.244><c>I </c><00:05:05.578><c>will</c>
+
+00:05:05.689 --> 00:05:05.699 align:start position:0%
+programmer says Python, so it's Python, I will
+ 
+
+00:05:05.699 --> 00:05:08.330 align:start position:0%
+programmer says Python, so it's Python, I will
+stop <00:05:05.972><c>you, </c><00:05:06.245><c>I </c><00:05:06.518><c>will </c><00:05:06.791><c>give </c><00:05:07.064><c>it </c><00:05:07.337><c>to </c><00:05:07.610><c>you. </c><00:05:07.883><c>If </c><00:05:08.156><c>you</c>
+
+00:05:08.330 --> 00:05:08.340 align:start position:0%
+stop you, I will give it to you. If you
+ 
+
+00:05:08.340 --> 00:05:10.730 align:start position:0%
+stop you, I will give it to you. If you
+stop <00:05:08.649><c>right </c><00:05:08.958><c>here, </c><00:05:09.267><c>at </c><00:05:09.576><c>line </c><00:05:09.885><c>number </c><00:05:10.194><c>four,</c>
+
+00:05:10.730 --> 00:05:10.740 align:start position:0%
+stop right here, at line number four,
+ 
+
+00:05:10.740 --> 00:05:13.550 align:start position:0%
+stop right here, at line number four,
+how <00:05:11.104><c>did </c><00:05:11.468><c>you </c><00:05:11.832><c>get </c><00:05:12.196><c>confused? </c><00:05:12.560><c>You</c>
+
+00:05:13.550 --> 00:05:13.560 align:start position:0%
+how did you get confused? You
+ 
+
+00:05:13.560 --> 00:05:16.610 align:start position:0%
+how did you get confused? You
+entered <00:05:13.842><c>the </c><00:05:14.124><c>numbers </c><00:05:14.406><c>5 </c><00:05:14.688><c>and </c><00:05:14.970><c>9 </c><00:05:15.252><c>to </c><00:05:15.534><c>4. </c><00:05:15.816><c>Okay, </c><00:05:16.098><c>there </c><00:05:16.380><c>are</c>
+
+00:05:16.610 --> 00:05:16.620 align:start position:0%
+entered the numbers 5 and 9 to 4. Okay, there are
+ 
+
+00:05:16.620 --> 00:05:18.430 align:start position:0%
+entered the numbers 5 and 9 to 4. Okay, there are
+
+
+00:05:18.430 --> 00:05:18.440 align:start position:0%
+ 
+ 
+
+00:05:18.440 --> 00:05:21.590 align:start position:0%
+ 
+two <00:05:18.760><c>sides </c><00:05:19.080><c>to </c><00:05:19.400><c>a </c><00:05:19.720><c>coin. </c><00:05:20.040><c>One </c><00:05:20.360><c>is </c><00:05:20.680><c>if </c><00:05:21.000><c>an</c>
+
+00:05:21.590 --> 00:05:21.600 align:start position:0%
+two sides to a coin. One is if an
+ 
+
+00:05:21.600 --> 00:05:24.830 align:start position:0%
+two sides to a coin. One is if an
+error <00:05:22.365><c>occurs, </c><00:05:23.130><c>meaning </c><00:05:23.895><c>something </c><00:05:24.660><c>unexpected,</c>
+
+00:05:24.830 --> 00:05:24.840 align:start position:0%
+error occurs, meaning something unexpected,
+ 
+
+00:05:24.840 --> 00:05:26.330 align:start position:0%
+error occurs, meaning something unexpected,
+like <00:05:24.989><c>you </c><00:05:25.138><c>are </c><00:05:25.287><c>fetching </c><00:05:25.436><c>data </c><00:05:25.585><c>from </c><00:05:25.734><c>a </c><00:05:25.883><c>server </c><00:05:26.032><c>or</c>
+
+00:05:26.330 --> 00:05:26.340 align:start position:0%
+like you are fetching data from a server or
+ 
+
+00:05:26.340 --> 00:05:28.670 align:start position:0%
+like you are fetching data from a server or
+doing <00:05:26.784><c>anything, </c><00:05:27.228><c>if </c><00:05:27.672><c>an </c><00:05:28.116><c>error </c><00:05:28.560><c>occurs,</c>
+
+00:05:28.670 --> 00:05:28.680 align:start position:0%
+doing anything, if an error occurs,
+ 
+
+00:05:28.680 --> 00:05:31.430 align:start position:0%
+doing anything, if an error occurs,
+then <00:05:29.208><c>how </c><00:05:29.736><c>should </c><00:05:30.264><c>it </c><00:05:30.792><c>be </c><00:05:31.320><c>handled?</c>
+
+00:05:31.430 --> 00:05:31.440 align:start position:0%
+then how should it be handled?
+ 
+
+00:05:31.440 --> 00:05:32.689 align:start position:0%
+then how should it be handled?
+Because, <00:05:31.780><c>suppose </c><00:05:32.120><c>I </c><00:05:32.460><c>have</c>
+
+00:05:32.689 --> 00:05:32.699 align:start position:0%
+Because, suppose I have
+ 
+
+00:05:32.699 --> 00:05:34.310 align:start position:0%
+Because, suppose I have
+written <00:05:32.865><c>a </c><00:05:33.031><c>program </c><00:05:33.197><c>which </c><00:05:33.363><c>is </c><00:05:33.529><c>fetching </c><00:05:33.695><c>data </c><00:05:33.861><c>from </c><00:05:34.027><c>a </c><00:05:34.193><c>server,</c>
+
+00:05:34.310 --> 00:05:34.320 align:start position:0%
+written a program which is fetching data from a server,
+ 
+
+00:05:34.320 --> 00:05:36.110 align:start position:0%
+written a program which is fetching data from a server,
+now <00:05:34.568><c>suppose </c><00:05:34.816><c>the </c><00:05:35.064><c>server </c><00:05:35.312><c>catches </c><00:05:35.560><c>fire, </c><00:05:35.808><c>then </c><00:05:36.056><c>the</c>
+
+00:05:36.110 --> 00:05:36.120 align:start position:0%
+now suppose the server catches fire, then the
+ 
+
+00:05:36.120 --> 00:05:38.749 align:start position:0%
+now suppose the server catches fire, then the
+data <00:05:36.300><c>cannot </c><00:05:36.480><c>be </c><00:05:36.660><c>accessed. </c><00:05:36.840><c>Now </c><00:05:37.020><c>because </c><00:05:37.200><c>the </c><00:05:37.380><c>data </c><00:05:37.560><c>cannot </c><00:05:37.740><c>be </c><00:05:37.920><c>accessed, </c><00:05:38.100><c>that </c><00:05:38.280><c>is</c>
+
+00:05:38.749 --> 00:05:38.759 align:start position:0%
+data cannot be accessed. Now because the data cannot be accessed, that is
+ 
+
+00:05:38.759 --> 00:05:41.870 align:start position:0%
+data cannot be accessed. Now because the data cannot be accessed, that is
+why <00:05:39.509><c>you </c><00:05:40.259><c>will </c><00:05:41.009><c>have </c><00:05:41.759><c>to</c>
+
+00:05:41.870 --> 00:05:41.880 align:start position:0%
+why you will have to
+ 
+
+00:05:41.880 --> 00:05:43.550 align:start position:0%
+why you will have to
+handle <00:05:42.010><c>the </c><00:05:42.140><c>error </c><00:05:42.270><c>right </c><00:05:42.400><c>there, </c><00:05:42.530><c>you </c><00:05:42.660><c>will </c><00:05:42.790><c>have </c><00:05:42.920><c>to </c><00:05:43.050><c>stop </c><00:05:43.180><c>your </c><00:05:43.310><c>program </c><00:05:43.440><c>right</c>
+
+00:05:43.550 --> 00:05:43.560 align:start position:0%
+handle the error right there, you will have to stop your program right
+ 
+
+00:05:43.560 --> 00:05:45.770 align:start position:0%
+handle the error right there, you will have to stop your program right
+there <00:05:43.995><c>because, </c><00:05:44.430><c>if </c><00:05:44.865><c>the </c><00:05:45.300><c>data</c>
+
+00:05:45.770 --> 00:05:45.780 align:start position:0%
+there because, if the data
+ 
+
+00:05:45.780 --> 00:05:47.930 align:start position:0%
+there because, if the data
+cannot <00:05:46.439><c>be </c><00:05:47.098><c>accessed, </c><00:05:47.757><c>then</c>
+
+00:05:47.930 --> 00:05:47.940 align:start position:0%
+cannot be accessed, then
+ 
+
+00:05:47.940 --> 00:05:49.370 align:start position:0%
+cannot be accessed, then
+what <00:05:48.036><c>is </c><00:05:48.132><c>the </c><00:05:48.228><c>point </c><00:05:48.324><c>of </c><00:05:48.420><c>running </c><00:05:48.516><c>the </c><00:05:48.612><c>program </c><00:05:48.708><c>for </c><00:05:48.804><c>further </c><00:05:48.900><c>data </c><00:05:48.996><c>processing, </c><00:05:49.092><c>there </c><00:05:49.188><c>is</c>
+
+00:05:49.370 --> 00:05:49.380 align:start position:0%
+what is the point of running the program for further data processing, there is
+ 
+
+00:05:49.380 --> 00:05:50.870 align:start position:0%
+what is the point of running the program for further data processing, there is
+no <00:05:49.694><c>point, </c><00:05:50.008><c>so </c><00:05:50.322><c>we </c><00:05:50.636><c>would</c>
+
+00:05:50.870 --> 00:05:50.880 align:start position:0%
+no point, so we would
+ 
+
+00:05:50.880 --> 00:05:52.850 align:start position:0%
+no point, so we would
+like <00:05:51.012><c>to </c><00:05:51.144><c>stop </c><00:05:51.276><c>the </c><00:05:51.408><c>program </c><00:05:51.540><c>right </c><00:05:51.672><c>there. </c><00:05:51.804><c>This </c><00:05:51.936><c>is </c><00:05:52.068><c>one </c><00:05:52.200><c>side </c><00:05:52.332><c>of </c><00:05:52.464><c>the </c><00:05:52.596><c>coin. </c><00:05:52.728><c>The</c>
+
+00:05:52.850 --> 00:05:52.860 align:start position:0%
+like to stop the program right there. This is one side of the coin. The
+ 
+
+00:05:52.860 --> 00:05:55.010 align:start position:0%
+like to stop the program right there. This is one side of the coin. The
+other <00:05:53.142><c>value </c><00:05:53.424><c>of </c><00:05:53.706><c>the </c><00:05:53.988><c>coin </c><00:05:54.270><c>is </c><00:05:54.552><c>that </c><00:05:54.834><c>suppose</c>
+
+00:05:55.010 --> 00:05:55.020 align:start position:0%
+other value of the coin is that suppose
+ 
+
+00:05:55.020 --> 00:05:57.370 align:start position:0%
+other value of the coin is that suppose
+you <00:05:55.452><c>have </c><00:05:55.884><c>written </c><00:05:56.316><c>the </c><00:05:56.748><c>program.  </c><00:05:57.180><c>The</c>
+
+00:05:57.370 --> 00:05:57.380 align:start position:0%
+you have written the program.  The
+ 
+
+00:05:57.380 --> 00:06:00.469 align:start position:0%
+you have written the program.  The
+user <00:05:57.976><c>gave </c><00:05:58.572><c>some </c><00:05:59.168><c>input, </c><00:05:59.764><c>userna </c><00:06:00.360><c>gave</c>
+
+00:06:00.469 --> 00:06:00.479 align:start position:0%
+user gave some input, userna gave
+ 
+
+00:06:00.479 --> 00:06:02.990 align:start position:0%
+user gave some input, userna gave
+wrong <00:06:00.779><c>input, </c><00:06:01.079><c>so </c><00:06:01.379><c>userna </c><00:06:01.679><c>because </c><00:06:01.979><c>wrong </c><00:06:02.279><c>input </c><00:06:02.579><c>was </c><00:06:02.879><c>given,</c>
+
+00:06:02.990 --> 00:06:03.000 align:start position:0%
+wrong input, so userna because wrong input was given,
+ 
+
+00:06:03.000 --> 00:06:05.270 align:start position:0%
+wrong input, so userna because wrong input was given,
+run <00:06:03.339><c>it </c><00:06:03.678><c>there </c><00:06:04.017><c>so </c><00:06:04.356><c>that </c><00:06:04.695><c>the </c><00:06:05.034><c>program</c>
+
+00:06:05.270 --> 00:06:05.280 align:start position:0%
+run it there so that the program
+ 
+
+00:06:05.280 --> 00:06:08.270 align:start position:0%
+run it there so that the program
+stops, <00:06:05.464><c>we </c><00:06:05.648><c>are </c><00:06:05.832><c>saving </c><00:06:06.016><c>the </c><00:06:06.200><c>program </c><00:06:06.384><c>from </c><00:06:06.568><c>stopping </c><00:06:06.752><c>at </c><00:06:06.936><c>one </c><00:06:07.120><c>place, </c><00:06:07.304><c>that </c><00:06:07.488><c>is, </c><00:06:07.672><c>if </c><00:06:07.856><c>an</c>
+
+00:06:08.270 --> 00:06:08.280 align:start position:0%
+stops, we are saving the program from stopping at one place, that is, if an
+ 
+
+00:06:08.280 --> 00:06:10.850 align:start position:0%
+stops, we are saving the program from stopping at one place, that is, if an
+error <00:06:09.540><c>comes, </c><00:06:10.800><c>then</c>
+
+00:06:10.850 --> 00:06:10.860 align:start position:0%
+error comes, then
+ 
+
+00:06:10.860 --> 00:06:12.950 align:start position:0%
+error comes, then
+skip <00:06:11.142><c>that </c><00:06:11.424><c>part </c><00:06:11.706><c>and </c><00:06:11.988><c>move </c><00:06:12.270><c>ahead, </c><00:06:12.552><c>that </c><00:06:12.834><c>is,</c>
+
+00:06:12.950 --> 00:06:12.960 align:start position:0%
+skip that part and move ahead, that is,
+ 
+
+00:06:12.960 --> 00:06:14.510 align:start position:0%
+skip that part and move ahead, that is,
+handle <00:06:13.236><c>the </c><00:06:13.512><c>error </c><00:06:13.788><c>and </c><00:06:14.064><c>move </c><00:06:14.340><c>ahead,</c>
+
+00:06:14.510 --> 00:06:14.520 align:start position:0%
+handle the error and move ahead,
+ 
+
+00:06:14.520 --> 00:06:17.749 align:start position:0%
+handle the error and move ahead,
+one <00:06:14.974><c>is </c><00:06:15.428><c>that </c><00:06:15.882><c>we </c><00:06:16.336><c>are </c><00:06:16.790><c>deliberately </c><00:06:17.244><c>giving </c><00:06:17.698><c>error,</c>
+
+00:06:17.749 --> 00:06:17.759 align:start position:0%
+one is that we are deliberately giving error,
+ 
+
+00:06:17.759 --> 00:06:19.010 align:start position:0%
+one is that we are deliberately giving error,
+we <00:06:17.922><c>are </c><00:06:18.085><c>saying </c><00:06:18.248><c>brother </c><00:06:18.411><c>give </c><00:06:18.574><c>error </c><00:06:18.737><c>to </c><00:06:18.900><c>him</c>
+
+00:06:19.010 --> 00:06:19.020 align:start position:0%
+we are saying brother give error to him
+ 
+
+00:06:19.020 --> 00:06:20.570 align:start position:0%
+we are saying brother give error to him
+because <00:06:19.250><c>he </c><00:06:19.480><c>entered </c><00:06:19.710><c>wrong </c><00:06:19.940><c>value, </c><00:06:20.170><c>okay, </c><00:06:20.400><c>so</c>
+
+00:06:20.570 --> 00:06:20.580 align:start position:0%
+because he entered wrong value, okay, so
+ 
+
+00:06:20.580 --> 00:06:23.689 align:start position:0%
+because he entered wrong value, okay, so
+these <00:06:20.888><c>two </c><00:06:21.196><c>things </c><00:06:21.504><c>are </c><00:06:21.812><c>okay, </c><00:06:22.120><c>handling </c><00:06:22.428><c>error </c><00:06:22.736><c>raising</c>
+
+00:06:23.689 --> 00:06:23.699 align:start position:0%
+these two things are okay, handling error raising
+ 
+
+00:06:23.699 --> 00:06:26.570 align:start position:0%
+these two things are okay, handling error raising
+custom, <00:06:24.227><c>so </c><00:06:24.755><c>this </c><00:06:25.283><c>was </c><00:06:25.811><c>raising </c><00:06:26.339><c>custom</c>
+
+00:06:26.570 --> 00:06:28.610 align:start position:0%
+custom, so this was raising custom
+ 
+
+00:06:28.610 --> 00:06:31.730 align:start position:0%
+ 
+ 
+
+00:06:31.730 --> 00:06:33.650 align:start position:0%
+ 
+ 
+
+00:06:33.650 --> 00:06:36.290 align:start position:0%
+ 
+ 
+
+00:06:36.290 --> 00:06:36.300 align:start position:0%
+ 
+ 
+
+00:06:36.300 --> 00:06:38.930 align:start position:0%
+ 
+error, <00:06:36.354><c>I </c><00:06:36.408><c>hope </c><00:06:36.462><c>you </c><00:06:36.516><c>guys </c><00:06:36.570><c>understood, </c><00:06:36.624><c>now </c><00:06:36.678><c>there </c><00:06:36.732><c>is </c><00:06:36.786><c>one </c><00:06:36.840><c>more </c><00:06:36.894><c>thing </c><00:06:36.948><c>which </c><00:06:37.002><c>you </c><00:06:37.056><c>guys </c><00:06:37.110><c>should </c><00:06:37.164><c>think </c><00:06:37.218><c>about, </c><00:06:37.272><c>I </c><00:06:37.326><c>would </c><00:06:37.380><c>like </c><00:06:37.434><c>it </c><00:06:37.488><c>not </c><00:06:37.542><c>to </c><00:06:37.596><c>be </c><00:06:37.650><c>overall </c><00:06:37.704><c>because </c><00:06:37.758><c>this </c><00:06:37.812><c>might </c><00:06:37.866><c>confuse </c><00:06:37.920><c>you, </c><00:06:37.974><c>maybe </c><00:06:38.028><c>okay, </c><00:06:38.082><c>but </c><00:06:38.136><c>I </c><00:06:38.190><c>will </c><00:06:38.244><c>still </c><00:06:38.298><c>tell </c><00:06:38.352><c>you, </c><00:06:38.406><c>defining </c><00:06:38.460><c>custom </c><00:06:38.514><c>exceptions, </c><00:06:38.568><c>see,</c>
+
+00:06:38.930 --> 00:06:38.940 align:start position:0%
+error, I hope you guys understood, now there is one more thing which you guys should think about, I would like it not to be overall because this might confuse you, maybe okay, but I will still tell you, defining custom exceptions, see,
+ 
+
+00:06:38.940 --> 00:06:41.270 align:start position:0%
+error, I hope you guys understood, now there is one more thing which you guys should think about, I would like it not to be overall because this might confuse you, maybe okay, but I will still tell you, defining custom exceptions, see,
+if <00:06:39.173><c>we </c><00:06:39.406><c>look </c><00:06:39.639><c>here </c><00:06:39.872><c>now, </c><00:06:40.105><c>we </c><00:06:40.338><c>can </c><00:06:40.571><c>press </c><00:06:40.804><c>value </c><00:06:41.037><c>error,</c>
+
+00:06:41.270 --> 00:06:41.280 align:start position:0%
+if we look here now, we can press value error,
+ 
+
+00:06:41.280 --> 00:06:43.129 align:start position:0%
+if we look here now, we can press value error,
+we <00:06:41.840><c>can </c><00:06:42.400><c>do </c><00:06:42.960><c>syntax,</c>
+
+00:06:43.129 --> 00:06:43.139 align:start position:0%
+we can do syntax,
+ 
+
+00:06:43.139 --> 00:06:45.890 align:start position:0%
+we can do syntax,
+we <00:06:43.571><c>can </c><00:06:44.003><c>do </c><00:06:44.435><c>memory </c><00:06:44.867><c>error </c><00:06:45.299><c>and</c>
+
+00:06:45.890 --> 00:06:45.900 align:start position:0%
+we can do memory error and
+ 
+
+00:06:45.900 --> 00:06:47.330 align:start position:0%
+we can do memory error and
+what <00:06:46.088><c>other </c><00:06:46.276><c>errors </c><00:06:46.464><c>can </c><00:06:46.652><c>we </c><00:06:46.840><c>do, </c><00:06:47.028><c>you </c><00:06:47.216><c>guys</c>
+
+00:06:47.330 --> 00:06:47.340 align:start position:0%
+what other errors can we do, you guys
+ 
+
+00:06:47.340 --> 00:06:50.510 align:start position:0%
+what other errors can we do, you guys
+write <00:06:48.340><c>here, </c><00:06:49.340><c>okay, </c><00:06:50.340><c>you</c>
+
+00:06:50.510 --> 00:06:50.520 align:start position:0%
+write here, okay, you
+ 
+
+00:06:50.520 --> 00:06:52.850 align:start position:0%
+write here, okay, you
+guys <00:06:50.790><c>have </c><00:06:51.060><c>their </c><00:06:51.330><c>exceptions </c><00:06:51.600><c>here  </c><00:06:51.870><c>You </c><00:06:52.140><c>will </c><00:06:52.410><c>get </c><00:06:52.680><c>a</c>
+
+00:06:52.850 --> 00:06:52.860 align:start position:0%
+guys have their exceptions here  You will get a
+ 
+
+00:06:52.860 --> 00:06:55.010 align:start position:0%
+guys have their exceptions here  You will get a
+list. <00:06:53.310><c>Okay, </c><00:06:53.760><c>now </c><00:06:54.210><c>you </c><00:06:54.660><c>can</c>
+
+00:06:55.010 --> 00:06:55.020 align:start position:0%
+list. Okay, now you can
+ 
+
+00:06:55.020 --> 00:06:56.990 align:start position:0%
+list. Okay, now you can
+read <00:06:55.199><c>all </c><00:06:55.378><c>these </c><00:06:55.557><c>built-in </c><00:06:55.736><c>exceptions </c><00:06:55.915><c>and </c><00:06:56.094><c>run </c><00:06:56.273><c>them. </c><00:06:56.452><c>There </c><00:06:56.631><c>is </c><00:06:56.810><c>a</c>
+
+00:06:56.990 --> 00:06:57.000 align:start position:0%
+read all these built-in exceptions and run them. There is a
+ 
+
+00:06:57.000 --> 00:06:59.809 align:start position:0%
+read all these built-in exceptions and run them. There is a
+floating <00:06:57.449><c>point </c><00:06:57.898><c>error, </c><00:06:58.347><c>and </c><00:06:58.796><c>then </c><00:06:59.245><c>there </c><00:06:59.694><c>is</c>
+
+00:06:59.809 --> 00:06:59.819 align:start position:0%
+floating point error, and then there is
+ 
+
+00:06:59.819 --> 00:07:01.670 align:start position:0%
+floating point error, and then there is
+your <00:07:00.029><c>import </c><00:07:00.239><c>error, </c><00:07:00.449><c>there </c><00:07:00.659><c>is </c><00:07:00.869><c>a </c><00:07:01.079><c>module </c><00:07:01.289><c>not </c><00:07:01.499><c>found</c>
+
+00:07:01.670 --> 00:07:01.680 align:start position:0%
+your import error, there is a module not found
+ 
+
+00:07:01.680 --> 00:07:04.150 align:start position:0%
+your import error, there is a module not found
+error, <00:07:01.820><c>the </c><00:07:01.960><c>index </c><00:07:02.100><c>is</c>
+
+00:07:04.150 --> 00:07:04.160 align:start position:0%
+error, the index is
+ 
+
+00:07:04.160 --> 00:07:06.290 align:start position:0%
+error, the index is
+also <00:07:04.516><c>gone. </c><00:07:04.872><c>Look, </c><00:07:05.228><c>I </c><00:07:05.584><c>just </c><00:07:05.940><c>said </c><00:07:06.296><c>that</c>
+
+00:07:06.290 --> 00:07:06.300 align:start position:0%
+also gone. Look, I just said that
+ 
+
+00:07:06.300 --> 00:07:08.809 align:start position:0%
+also gone. Look, I just said that
+memory <00:07:06.548><c>will </c><00:07:06.796><c>come </c><00:07:07.044><c>up </c><00:07:07.292><c>when </c><00:07:07.540><c>you </c><00:07:07.788><c>do </c><00:07:08.036><c>a</c>
+
+00:07:08.809 --> 00:07:08.819 align:start position:0%
+memory will come up when you do a
+ 
+
+00:07:08.819 --> 00:07:10.969 align:start position:0%
+memory will come up when you do a
+little <00:07:09.203><c>bit </c><00:07:09.587><c>of </c><00:07:09.971><c>determination </c><00:07:10.355><c>and </c><00:07:10.739><c>you</c>
+
+00:07:10.969 --> 00:07:10.979 align:start position:0%
+little bit of determination and you
+ 
+
+00:07:10.979 --> 00:07:13.670 align:start position:0%
+little bit of determination and you
+load <00:07:11.169><c>a </c><00:07:11.359><c>lot </c><00:07:11.549><c>of </c><00:07:11.739><c>data </c><00:07:11.929><c>and </c><00:07:12.119><c>you </c><00:07:12.309><c>will </c><00:07:12.499><c>run </c><00:07:12.689><c>out </c><00:07:12.879><c>of </c><00:07:13.069><c>RAM, </c><00:07:13.259><c>then</c>
+
+00:07:13.670 --> 00:07:13.680 align:start position:0%
+load a lot of data and you will run out of RAM, then
+ 
+
+00:07:13.680 --> 00:07:15.650 align:start position:0%
+load a lot of data and you will run out of RAM, then
+after <00:07:13.859><c>that </c><00:07:14.038><c>you </c><00:07:14.217><c>will </c><00:07:14.396><c>come </c><00:07:14.575><c>up </c><00:07:14.754><c>with </c><00:07:14.933><c>it. </c><00:07:15.112><c>Okay, </c><00:07:15.291><c>sometimes </c><00:07:15.470><c>this</c>
+
+00:07:15.650 --> 00:07:15.660 align:start position:0%
+after that you will come up with it. Okay, sometimes this
+ 
+
+00:07:15.660 --> 00:07:17.090 align:start position:0%
+after that you will come up with it. Okay, sometimes this
+also <00:07:15.839><c>happens </c><00:07:16.018><c>due </c><00:07:16.197><c>to </c><00:07:16.376><c>a </c><00:07:16.555><c>mistake </c><00:07:16.734><c>because </c><00:07:16.913><c>if</c>
+
+00:07:17.090 --> 00:07:17.100 align:start position:0%
+also happens due to a mistake because if
+ 
+
+00:07:17.100 --> 00:07:19.010 align:start position:0%
+also happens due to a mistake because if
+you <00:07:17.208><c>issue </c><00:07:17.316><c>a </c><00:07:17.424><c>command </c><00:07:17.532><c>to </c><00:07:17.640><c>load </c><00:07:17.748><c>data </c><00:07:17.856><c>from </c><00:07:17.964><c>the </c><00:07:18.072><c>main </c><00:07:18.180><c>server, </c><00:07:18.288><c>then </c><00:07:18.396><c>no </c><00:07:18.504><c>matter </c><00:07:18.612><c>how </c><00:07:18.720><c>much </c><00:07:18.828><c>RAM</c>
+
+00:07:19.010 --> 00:07:21.469 align:start position:0%
+you issue a command to load data from the main server, then no matter how much RAM
+ 
+
+00:07:21.469 --> 00:07:21.479 align:start position:0%
+ 
+ 
+
+00:07:21.479 --> 00:07:23.570 align:start position:0%
+ 
+you <00:07:21.699><c>have, </c><00:07:21.919><c>memory </c><00:07:22.139><c>will </c><00:07:22.359><c>come </c><00:07:22.579><c>up. </c><00:07:22.799><c>I </c><00:07:23.019><c>have </c><00:07:23.239><c>250 </c><00:07:23.459><c>GB</c>
+
+00:07:23.570 --> 00:07:23.580 align:start position:0%
+you have, memory will come up. I have 250 GB
+ 
+
+00:07:23.580 --> 00:07:26.749 align:start position:0%
+you have, memory will come up. I have 250 GB
+of <00:07:23.879><c>RAM </c><00:07:24.178><c>on </c><00:07:24.477><c>my </c><00:07:24.776><c>server. </c><00:07:25.075><c>Okay, </c><00:07:25.374><c>yes, </c><00:07:25.673><c>it </c><00:07:25.972><c>has</c>
+
+00:07:26.749 --> 00:07:26.759 align:start position:0%
+of RAM on my server. Okay, yes, it has
+ 
+
+00:07:26.759 --> 00:07:28.670 align:start position:0%
+of RAM on my server. Okay, yes, it has
+come <00:07:27.209><c>up. </c><00:07:27.659><c>Now </c><00:07:28.109><c>look </c><00:07:28.559><c>here,</c>
+
+00:07:28.670 --> 00:07:28.680 align:start position:0%
+come up. Now look here,
+ 
+
+00:07:28.680 --> 00:07:30.589 align:start position:0%
+come up. Now look here,
+what <00:07:28.937><c>do </c><00:07:29.194><c>we </c><00:07:29.451><c>do </c><00:07:29.708><c>here? </c><00:07:29.965><c>When </c><00:07:30.222><c>I </c><00:07:30.479><c>say</c>
+
+00:07:30.589 --> 00:07:30.599 align:start position:0%
+what do we do here? When I say
+ 
+
+00:07:30.599 --> 00:07:32.809 align:start position:0%
+what do we do here? When I say
+defining <00:07:31.649><c>custom </c><00:07:32.699><c>exceptions,</c>
+
+00:07:32.809 --> 00:07:32.819 align:start position:0%
+defining custom exceptions,
+ 
+
+00:07:32.819 --> 00:07:34.129 align:start position:0%
+defining custom exceptions,
+what <00:07:33.019><c>do </c><00:07:33.219><c>we </c><00:07:33.419><c>do </c><00:07:33.619><c>here? </c><00:07:33.819><c>We </c><00:07:34.019><c>say,</c>
+
+00:07:34.129 --> 00:07:34.139 align:start position:0%
+what do we do here? We say,
+ 
+
+00:07:34.139 --> 00:07:36.290 align:start position:0%
+what do we do here? We say,
+we <00:07:34.547><c>can </c><00:07:34.955><c>define </c><00:07:35.363><c>custom </c><00:07:35.771><c>exceptions </c><00:07:36.179><c>by</c>
+
+00:07:36.290 --> 00:07:36.300 align:start position:0%
+we can define custom exceptions by
+ 
+
+00:07:36.300 --> 00:07:37.969 align:start position:0%
+we can define custom exceptions by
+creating <00:07:36.473><c>a </c><00:07:36.646><c>new </c><00:07:36.819><c>class. </c><00:07:36.992><c>You </c><00:07:37.165><c>will </c><00:07:37.338><c>say, </c><00:07:37.511><c>"Dude, </c><00:07:37.684><c>I </c><00:07:37.857><c>did</c>
+
+00:07:37.969 --> 00:07:37.979 align:start position:0%
+creating a new class. You will say, "Dude, I did
+ 
+
+00:07:37.979 --> 00:07:39.830 align:start position:0%
+creating a new class. You will say, "Dude, I did
+n't <00:07:38.159><c>tell </c><00:07:38.339><c>you </c><00:07:38.519><c>what </c><00:07:38.699><c>a </c><00:07:38.879><c>class </c><00:07:39.059><c>is, </c><00:07:39.239><c>what </c><00:07:39.419><c>are </c><00:07:39.599><c>you</c>
+
+00:07:39.830 --> 00:07:39.840 align:start position:0%
+n't tell you what a class is, what are you
+ 
+
+00:07:39.840 --> 00:07:42.469 align:start position:0%
+n't tell you what a class is, what are you
+doing?" <00:07:40.182><c>So, </c><00:07:40.524><c>look, </c><00:07:40.866><c>the </c><00:07:41.208><c>thing </c><00:07:41.550><c>is </c><00:07:41.892><c>such </c><00:07:42.234><c>that</c>
+
+00:07:42.469 --> 00:07:42.479 align:start position:0%
+doing?" So, look, the thing is such that
+ 
+
+00:07:42.479 --> 00:07:44.029 align:start position:0%
+doing?" So, look, the thing is such that
+I <00:07:42.689><c>want </c><00:07:42.899><c>to </c><00:07:43.109><c>tell </c><00:07:43.319><c>you </c><00:07:43.529><c>here </c><00:07:43.739><c>that</c>
+
+00:07:44.029 --> 00:07:44.039 align:start position:0%
+I want to tell you here that
+ 
+
+00:07:44.039 --> 00:07:46.790 align:start position:0%
+I want to tell you here that
+only  <00:07:44.382><c>We </c><00:07:44.725><c>can't </c><00:07:45.068><c>do </c><00:07:45.411><c>this, </c><00:07:45.754><c>man, </c><00:07:46.097><c>I </c><00:07:46.440><c>want</c>
+
+00:07:46.790 --> 00:07:46.800 align:start position:0%
+only  We can't do this, man, I want
+ 
+
+00:07:46.800 --> 00:07:49.969 align:start position:0%
+only  We can't do this, man, I want
+Harry <00:07:47.146><c>to </c><00:07:47.492><c>call </c><00:07:47.838><c>it </c><00:07:48.184><c>an </c><00:07:48.530><c>error, </c><00:07:48.876><c>man, </c><00:07:49.222><c>there's </c><00:07:49.568><c>one </c><00:07:49.914><c>thing,</c>
+
+00:07:49.969 --> 00:07:49.979 align:start position:0%
+Harry to call it an error, man, there's one thing,
+ 
+
+00:07:49.979 --> 00:07:52.490 align:start position:0%
+Harry to call it an error, man, there's one thing,
+okay, <00:07:50.564><c>man, </c><00:07:51.149><c>the </c><00:07:51.734><c>server </c><00:07:52.319><c>responds</c>
+
+00:07:52.490 --> 00:07:52.500 align:start position:0%
+okay, man, the server responds
+ 
+
+00:07:52.500 --> 00:07:54.409 align:start position:0%
+okay, man, the server responds
+that <00:07:52.770><c>I'm </c><00:07:53.040><c>Harry, </c><00:07:53.310><c>the </c><00:07:53.580><c>program</c>
+
+00:07:54.409 --> 00:07:54.419 align:start position:0%
+that I'm Harry, the program
+ 
+
+00:07:54.419 --> 00:07:56.870 align:start position:0%
+that I'm Harry, the program
+won't <00:07:54.711><c>run </c><00:07:55.003><c>right </c><00:07:55.295><c>now, </c><00:07:55.587><c>okay, </c><00:07:55.879><c>let's </c><00:07:56.171><c>give </c><00:07:56.463><c>you </c><00:07:56.755><c>a</c>
+
+00:07:56.870 --> 00:07:56.880 align:start position:0%
+won't run right now, okay, let's give you a
+ 
+
+00:07:56.880 --> 00:07:58.309 align:start position:0%
+won't run right now, okay, let's give you a
+very <00:07:57.068><c>funny </c><00:07:57.256><c>example, </c><00:07:57.444><c>I'll </c><00:07:57.632><c>give </c><00:07:57.820><c>you </c><00:07:58.008><c>a </c><00:07:58.196><c>good</c>
+
+00:07:58.309 --> 00:07:58.319 align:start position:0%
+very funny example, I'll give you a good
+ 
+
+00:07:58.319 --> 00:08:00.529 align:start position:0%
+very funny example, I'll give you a good
+example, <00:07:59.309><c>man, </c><00:08:00.299><c>I</c>
+
+00:08:00.529 --> 00:08:00.539 align:start position:0%
+example, man, I
+ 
+
+00:08:00.539 --> 00:08:02.589 align:start position:0%
+example, man, I
+
+
+00:08:02.589 --> 00:08:02.599 align:start position:0%
+ 
+ 
+
+00:08:02.599 --> 00:08:05.210 align:start position:0%
+ 
+want <00:08:02.870><c>to </c><00:08:03.141><c>create </c><00:08:03.412><c>a </c><00:08:03.683><c>server </c><00:08:03.954><c>myself, </c><00:08:04.225><c>man, </c><00:08:04.496><c>someone </c><00:08:04.767><c>has </c><00:08:05.038><c>turned</c>
+
+00:08:05.210 --> 00:08:05.220 align:start position:0%
+want to create a server myself, man, someone has turned
+ 
+
+00:08:05.220 --> 00:08:07.370 align:start position:0%
+want to create a server myself, man, someone has turned
+off <00:08:05.494><c>the </c><00:08:05.768><c>server </c><00:08:06.042><c>in </c><00:08:06.316><c>the </c><00:08:06.590><c>data </c><00:08:06.864><c>center, </c><00:08:07.138><c>there's</c>
+
+00:08:07.370 --> 00:08:07.380 align:start position:0%
+off the server in the data center, there's
+ 
+
+00:08:07.380 --> 00:08:09.110 align:start position:0%
+off the server in the data center, there's
+no <00:08:07.521><c>power </c><00:08:07.662><c>on </c><00:08:07.803><c>the </c><00:08:07.944><c>server, </c><00:08:08.085><c>man, </c><00:08:08.226><c>if </c><00:08:08.367><c>something </c><00:08:08.508><c>like </c><00:08:08.649><c>this </c><00:08:08.790><c>happens, </c><00:08:08.931><c>then</c>
+
+00:08:09.110 --> 00:08:09.120 align:start position:0%
+no power on the server, man, if something like this happens, then
+ 
+
+00:08:09.120 --> 00:08:12.110 align:start position:0%
+no power on the server, man, if something like this happens, then
+I <00:08:10.439><c>want </c><00:08:11.758><c>to</c>
+
+00:08:12.110 --> 00:08:12.120 align:start position:0%
+I want to
+ 
+
+00:08:12.120 --> 00:08:14.629 align:start position:0%
+I want to
+run <00:08:12.327><c>it </c><00:08:12.534><c>in </c><00:08:12.741><c>my </c><00:08:12.948><c>program, </c><00:08:13.155><c>done, </c><00:08:13.362><c>man, </c><00:08:13.569><c>this </c><00:08:13.776><c>will </c><00:08:13.983><c>be </c><00:08:14.190><c>an </c><00:08:14.397><c>error</c>
+
+00:08:14.629 --> 00:08:14.639 align:start position:0%
+run it in my program, done, man, this will be an error
+ 
+
+00:08:14.639 --> 00:08:16.670 align:start position:0%
+run it in my program, done, man, this will be an error
+for <00:08:14.889><c>me, </c><00:08:15.139><c>okay, </c><00:08:15.389><c>it </c><00:08:15.639><c>will </c><00:08:15.889><c>be </c><00:08:16.139><c>an</c>
+
+00:08:16.670 --> 00:08:16.680 align:start position:0%
+for me, okay, it will be an
+ 
+
+00:08:16.680 --> 00:08:20.689 align:start position:0%
+for me, okay, it will be an
+error <00:08:16.909><c>for </c><00:08:17.138><c>my </c><00:08:17.367><c>organization, </c><00:08:17.596><c>that </c><00:08:17.825><c>the </c><00:08:18.054><c>server </c><00:08:18.283><c>is </c><00:08:18.512><c>off </c><00:08:18.741><c>error, </c><00:08:18.970><c>so </c><00:08:19.199><c>what </c><00:08:19.428><c>I </c><00:08:19.657><c>will </c><00:08:19.886><c>do </c><00:08:20.115><c>is, </c><00:08:20.344><c>I </c><00:08:20.573><c>will</c>
+
+00:08:20.689 --> 00:08:22.550 align:start position:0%
+error for my organization, that the server is off error, so what I will do is, I will
+ 
+
+00:08:22.550 --> 00:08:22.560 align:start position:0%
+ 
+ 
+
+00:08:22.560 --> 00:08:24.950 align:start position:0%
+ 
+import <00:08:22.837><c>it </c><00:08:23.114><c>from </c><00:08:23.391><c>a </c><00:08:23.668><c>custom </c><00:08:23.945><c>error, </c><00:08:24.222><c>inherit </c><00:08:24.499><c>it, </c><00:08:24.776><c>I'll</c>
+
+00:08:24.950 --> 00:08:24.960 align:start position:0%
+import it from a custom error, inherit it, I'll
+ 
+
+00:08:24.960 --> 00:08:26.330 align:start position:0%
+import it from a custom error, inherit it, I'll
+tell <00:08:25.260><c>you </c><00:08:25.560><c>in </c><00:08:25.860><c>effect </c><00:08:26.160><c>inheritance,</c>
+
+00:08:26.330 --> 00:08:26.340 align:start position:0%
+tell you in effect inheritance,
+ 
+
+00:08:26.340 --> 00:08:28.309 align:start position:0%
+tell you in effect inheritance,
+what <00:08:26.487><c>happens </c><00:08:26.634><c>is </c><00:08:26.781><c>that </c><00:08:26.928><c>there </c><00:08:27.075><c>is </c><00:08:27.222><c>a </c><00:08:27.369><c>class </c><00:08:27.516><c>which </c><00:08:27.663><c>is </c><00:08:27.810><c>our </c><00:08:27.957><c>base</c>
+
+00:08:28.309 --> 00:08:28.319 align:start position:0%
+what happens is that there is a class which is our base
+ 
+
+00:08:28.319 --> 00:08:30.770 align:start position:0%
+what happens is that there is a class which is our base
+error <00:08:28.653><c>class, </c><00:08:28.987><c>we </c><00:08:29.321><c>will </c><00:08:29.655><c>start </c><00:08:29.989><c>from </c><00:08:30.323><c>that </c><00:08:30.657><c>and</c>
+
+00:08:30.770 --> 00:08:30.780 align:start position:0%
+error class, we will start from that and
+ 
+
+00:08:30.780 --> 00:08:32.389 align:start position:0%
+error class, we will start from that and
+create <00:08:30.910><c>a </c><00:08:31.040><c>new </c><00:08:31.170><c>class, </c><00:08:31.300><c>I </c><00:08:31.430><c>was </c><00:08:31.560><c>doing </c><00:08:31.690><c>it </c><00:08:31.820><c>and </c><00:08:31.950><c>it </c><00:08:32.080><c>will </c><00:08:32.210><c>work,</c>
+
+00:08:32.389 --> 00:08:32.399 align:start position:0%
+create a new class, I was doing it and it will work,
+ 
+
+00:08:32.399 --> 00:08:35.029 align:start position:0%
+create a new class, I was doing it and it will work,
+but <00:08:33.239><c>now </c><00:08:34.079><c>it </c><00:08:34.919><c>will</c>
+
+00:08:35.029 --> 00:08:35.039 align:start position:0%
+but now it will
+ 
+
+00:08:35.039 --> 00:08:37.670 align:start position:0%
+but now it will
+not <00:08:35.324><c>work, </c><00:08:35.609><c>we </c><00:08:35.894><c>will </c><00:08:36.179><c>create </c><00:08:36.464><c>a </c><00:08:36.749><c>new </c><00:08:37.034><c>error </c><00:08:37.319><c>and</c>
+
+00:08:37.670 --> 00:08:37.680 align:start position:0%
+not work, we will create a new error and
+ 
+
+00:08:37.680 --> 00:08:39.769 align:start position:0%
+not work, we will create a new error and
+this <00:08:38.340><c>error </c><00:08:39.000><c>class,</c>
+
+00:08:39.769 --> 00:08:39.779 align:start position:0%
+this error class,
+ 
+
+00:08:39.779 --> 00:08:41.570 align:start position:0%
+this error class,
+we <00:08:39.909><c>will </c><00:08:40.039><c>add </c><00:08:40.169><c>different </c><00:08:40.299><c>things </c><00:08:40.429><c>in </c><00:08:40.559><c>it </c><00:08:40.689><c>here  </c><00:08:40.819><c>We </c><00:08:40.949><c>will </c><00:08:41.079><c>define </c><00:08:41.209><c>it </c><00:08:41.339><c>and</c>
+
+00:08:41.570 --> 00:08:41.580 align:start position:0%
+we will add different things in it here  We will define it and
+ 
+
+00:08:41.580 --> 00:08:44.389 align:start position:0%
+we will add different things in it here  We will define it and
+after <00:08:41.887><c>defining </c><00:08:42.194><c>it, </c><00:08:42.501><c>it </c><00:08:42.808><c>will </c><00:08:43.115><c>become </c><00:08:43.422><c>a </c><00:08:43.729><c>new </c><00:08:44.036><c>type</c>
+
+00:08:44.389 --> 00:08:44.399 align:start position:0%
+after defining it, it will become a new type
+ 
+
+00:08:44.399 --> 00:08:46.130 align:start position:0%
+after defining it, it will become a new type
+of <00:08:44.540><c>error </c><00:08:44.681><c>for </c><00:08:44.822><c>us. </c><00:08:44.963><c>So </c><00:08:45.104><c>we </c><00:08:45.245><c>can </c><00:08:45.386><c>throw </c><00:08:45.527><c>this </c><00:08:45.668><c>type </c><00:08:45.809><c>of </c><00:08:45.950><c>error.</c>
+
+00:08:46.130 --> 00:08:46.140 align:start position:0%
+of error for us. So we can throw this type of error.
+ 
+
+00:08:46.140 --> 00:08:48.470 align:start position:0%
+of error for us. So we can throw this type of error.
+Okay, <00:08:46.710><c>what </c><00:08:47.280><c>can </c><00:08:47.850><c>we </c><00:08:48.420><c>do?</c>
+
+00:08:48.470 --> 00:08:48.480 align:start position:0%
+Okay, what can we do?
+ 
+
+00:08:48.480 --> 00:08:50.630 align:start position:0%
+Okay, what can we do?
+We <00:08:48.734><c>can </c><00:08:48.988><c>throw </c><00:08:49.242><c>this </c><00:08:49.496><c>type </c><00:08:49.750><c>of </c><00:08:50.004><c>error </c><00:08:50.258><c>and </c><00:08:50.512><c>we</c>
+
+00:08:50.630 --> 00:08:50.640 align:start position:0%
+We can throw this type of error and we
+ 
+
+00:08:50.640 --> 00:08:52.730 align:start position:0%
+We can throw this type of error and we
+can <00:08:50.960><c>put </c><00:08:51.280><c>this </c><00:08:51.600><c>type </c><00:08:51.920><c>of </c><00:08:52.240><c>message </c><00:08:52.560><c>etc.</c>
+
+00:08:52.730 --> 00:08:52.740 align:start position:0%
+can put this type of message etc.
+ 
+
+00:08:52.740 --> 00:08:55.009 align:start position:0%
+can put this type of message etc.
+Okay, <00:08:53.048><c>do </c><00:08:53.356><c>you </c><00:08:53.664><c>understand? </c><00:08:53.972><c>So </c><00:08:54.280><c>in </c><00:08:54.588><c>this </c><00:08:54.896><c>way</c>
+
+00:08:55.009 --> 00:08:55.019 align:start position:0%
+Okay, do you understand? So in this way
+ 
+
+00:08:55.019 --> 00:08:57.769 align:start position:0%
+Okay, do you understand? So in this way
+you <00:08:55.619><c>can </c><00:08:56.219><c>create </c><00:08:56.819><c>custom </c><00:08:57.419><c>errors,</c>
+
+00:08:57.769 --> 00:08:57.779 align:start position:0%
+you can create custom errors,
+ 
+
+00:08:57.779 --> 00:08:59.829 align:start position:0%
+you can create custom errors,
+create <00:08:58.079><c>customer </c><00:08:58.379><c>exceptions, </c><00:08:58.679><c>something</c>
+
+00:08:59.829 --> 00:08:59.839 align:start position:0%
+create customer exceptions, something
+ 
+
+00:08:59.839 --> 00:09:02.150 align:start position:0%
+create customer exceptions, something
+with <00:09:00.195><c>a </c><00:09:00.551><c>particular </c><00:09:00.907><c>exception. </c><00:09:01.263><c>This </c><00:09:01.619><c>error </c><00:09:01.975><c>is</c>
+
+00:09:02.150 --> 00:09:02.160 align:start position:0%
+with a particular exception. This error is
+ 
+
+00:09:02.160 --> 00:09:05.210 align:start position:0%
+with a particular exception. This error is
+for <00:09:02.410><c>example. </c><00:09:02.660><c>Well, </c><00:09:02.910><c>I </c><00:09:03.160><c>have </c><00:09:03.410><c>written </c><00:09:03.660><c>this </c><00:09:03.910><c>whole </c><00:09:04.160><c>thing </c><00:09:04.410><c>for </c><00:09:04.660><c>the </c><00:09:04.910><c>sake </c><00:09:05.160><c>of</c>
+
+00:09:05.210 --> 00:09:05.220 align:start position:0%
+for example. Well, I have written this whole thing for the sake of
+ 
+
+00:09:05.220 --> 00:09:07.610 align:start position:0%
+for example. Well, I have written this whole thing for the sake of
+throwing <00:09:05.470><c>a </c><00:09:05.720><c>custom </c><00:09:05.970><c>error, </c><00:09:06.220><c>but </c><00:09:06.470><c>I </c><00:09:06.720><c>hope</c>
+
+00:09:07.610 --> 00:09:07.620 align:start position:0%
+throwing a custom error, but I hope
+ 
+
+00:09:07.620 --> 00:09:10.550 align:start position:0%
+throwing a custom error, but I hope
+you <00:09:07.838><c>all </c><00:09:08.056><c>understood </c><00:09:08.274><c>and </c><00:09:08.492><c>you </c><00:09:08.710><c>all </c><00:09:08.928><c>will </c><00:09:09.146><c>be </c><00:09:09.364><c>able </c><00:09:09.582><c>to </c><00:09:09.800><c>throw </c><00:09:10.018><c>a</c>
+
+00:09:10.550 --> 00:09:10.560 align:start position:0%
+you all understood and you all will be able to throw a
+ 
+
+00:09:10.560 --> 00:09:12.530 align:start position:0%
+you all understood and you all will be able to throw a
+custom <00:09:11.180><c>error. </c><00:09:11.800><c>So </c><00:09:12.420><c>I</c>
+
+00:09:12.530 --> 00:09:12.540 align:start position:0%
+custom error. So I
+ 
+
+00:09:12.540 --> 00:09:14.870 align:start position:0%
+custom error. So I
+want, <00:09:12.720><c>as</c>
+
+00:09:14.870 --> 00:09:14.880 align:start position:0%
+want, as
+ 
+
+00:09:14.880 --> 00:09:17.030 align:start position:0%
+want, as
+mentioned <00:09:15.054><c>here, </c><00:09:15.228><c>if </c><00:09:15.402><c>our </c><00:09:15.576><c>input </c><00:09:15.750><c>is </c><00:09:15.924><c>between </c><00:09:16.098><c>5 </c><00:09:16.272><c>and </c><00:09:16.446><c>9, </c><00:09:16.620><c>then </c><00:09:16.794><c>an</c>
+
+00:09:17.030 --> 00:09:17.040 align:start position:0%
+mentioned here, if our input is between 5 and 9, then an
+ 
+
+00:09:17.040 --> 00:09:21.230 align:start position:0%
+mentioned here, if our input is between 5 and 9, then an
+error <00:09:18.640><c>occurs. </c><00:09:20.240><c>Now,</c>
+
+00:09:21.230 --> 00:09:21.240 align:start position:0%
+error occurs. Now,
+ 
+
+00:09:21.240 --> 00:09:24.490 align:start position:0%
+error occurs. Now,
+here, <00:09:21.520><c>if </c><00:09:21.800><c>the </c><00:09:22.080><c>user </c><00:09:22.360><c>writes </c><00:09:22.640><c>'quick'</c>
+
+00:09:24.490 --> 00:09:24.500 align:start position:0%
+here, if the user writes 'quick'
+ 
+
+00:09:24.500 --> 00:09:26.990 align:start position:0%
+here, if the user writes 'quick'
+then <00:09:24.738><c>it </c><00:09:24.976><c>should </c><00:09:25.214><c>not </c><00:09:25.452><c>come. </c><00:09:25.690><c>You </c><00:09:25.928><c>have </c><00:09:26.166><c>to </c><00:09:26.404><c>write </c><00:09:26.642><c>a </c><00:09:26.880><c>program.</c>
+
+00:09:26.990 --> 00:09:28.329 align:start position:0%
+then it should not come. You have to write a program.
+ 
+
+00:09:28.329 --> 00:09:28.339 align:start position:0%
+ 
+ 
+
+00:09:28.339 --> 00:09:31.430 align:start position:0%
+ 
+If <00:09:29.024><c>the </c><00:09:29.709><c>user </c><00:09:30.394><c>writes </c><00:09:31.079><c>'UIT'</c>
+
+00:09:31.430 --> 00:09:31.440 align:start position:0%
+If the user writes 'UIT'
+ 
+
+00:09:31.440 --> 00:09:34.070 align:start position:0%
+If the user writes 'UIT'
+in <00:09:31.747><c>small </c><00:09:32.054><c>letters, </c><00:09:32.361><c>then </c><00:09:32.668><c>this </c><00:09:32.975><c>error </c><00:09:33.282><c>should </c><00:09:33.589><c>not </c><00:09:33.896><c>come.</c>
+
+00:09:34.070 --> 00:09:34.080 align:start position:0%
+in small letters, then this error should not come.
+ 
+
+00:09:34.080 --> 00:09:36.110 align:start position:0%
+in small letters, then this error should not come.
+But <00:09:34.410><c>if </c><00:09:34.740><c>any </c><00:09:35.070><c>other </c><00:09:35.400><c>string </c><00:09:35.730><c>is </c><00:09:36.060><c>entered</c>
+
+00:09:36.110 --> 00:09:36.120 align:start position:0%
+But if any other string is entered
+ 
+
+00:09:36.120 --> 00:09:38.449 align:start position:0%
+But if any other string is entered
+which <00:09:36.420><c>is </c><00:09:36.720><c>not </c><00:09:37.020><c>await, </c><00:09:37.320><c>then </c><00:09:37.620><c>the </c><00:09:37.920><c>user </c><00:09:38.220><c>should</c>
+
+00:09:38.449 --> 00:09:38.459 align:start position:0%
+which is not await, then the user should
+ 
+
+00:09:38.459 --> 00:09:40.490 align:start position:0%
+which is not await, then the user should
+get <00:09:38.684><c>an </c><00:09:38.909><c>error. </c><00:09:39.134><c>So, </c><00:09:39.359><c>can </c><00:09:39.584><c>you </c><00:09:39.809><c>write </c><00:09:40.034><c>this </c><00:09:40.259><c>program</c>
+
+00:09:40.490 --> 00:09:40.500 align:start position:0%
+get an error. So, can you write this program
+ 
+
+00:09:40.500 --> 00:09:42.710 align:start position:0%
+get an error. So, can you write this program
+for <00:09:40.655><c>me?  </c><00:09:40.810><c>I </c><00:09:40.965><c>want </c><00:09:41.120><c>to </c><00:09:41.275><c>tell </c><00:09:41.430><c>you </c><00:09:41.585><c>in </c><00:09:41.740><c>the </c><00:09:41.895><c>comment </c><00:09:42.050><c>section </c><00:09:42.205><c>of </c><00:09:42.360><c>rappeld</c>
+
+00:09:42.710 --> 00:09:42.720 align:start position:0%
+for me?  I want to tell you in the comment section of rappeld
+ 
+
+00:09:42.720 --> 00:09:44.389 align:start position:0%
+for me?  I want to tell you in the comment section of rappeld
+that <00:09:43.065><c>try </c><00:09:43.410><c>making </c><00:09:43.755><c>a </c><00:09:44.100><c>rappel,</c>
+
+00:09:44.389 --> 00:09:44.399 align:start position:0%
+that try making a rappel,
+ 
+
+00:09:44.399 --> 00:09:46.610 align:start position:0%
+that try making a rappel,
+anyone <00:09:44.716><c>can </c><00:09:45.033><c>feel </c><00:09:45.350><c>lazy, </c><00:09:45.667><c>okay, </c><00:09:45.984><c>you </c><00:09:46.301><c>have </c><00:09:46.618><c>to</c>
+
+00:09:46.610 --> 00:09:46.620 align:start position:0%
+anyone can feel lazy, okay, you have to
+ 
+
+00:09:46.620 --> 00:09:49.910 align:start position:0%
+anyone can feel lazy, okay, you have to
+fight <00:09:46.960><c>the </c><00:09:47.300><c>situation </c><00:09:47.640><c>and </c><00:09:47.980><c>see </c><00:09:48.320><c>make </c><00:09:48.660><c>a </c><00:09:49.000><c>rapid </c><00:09:49.340><c>rappel, </c><00:09:49.680><c>I</c>
+
+00:09:49.910 --> 00:09:49.920 align:start position:0%
+fight the situation and see make a rapid rappel, I
+ 
+
+00:09:49.920 --> 00:09:51.829 align:start position:0%
+fight the situation and see make a rapid rappel, I
+mean <00:09:50.190><c>you </c><00:09:50.460><c>will </c><00:09:50.730><c>never </c><00:09:51.000><c>make </c><00:09:51.270><c>a </c><00:09:51.540><c>regulated</c>
+
+00:09:51.829 --> 00:09:51.839 align:start position:0%
+mean you will never make a regulated
+ 
+
+00:09:51.839 --> 00:09:53.630 align:start position:0%
+mean you will never make a regulated
+rappel, <00:09:52.099><c>okay, </c><00:09:52.359><c>you </c><00:09:52.619><c>guys </c><00:09:52.879><c>will </c><00:09:53.139><c>be </c><00:09:53.399><c>happy</c>
+
+00:09:53.630 --> 00:09:53.640 align:start position:0%
+rappel, okay, you guys will be happy
+ 
+
+00:09:53.640 --> 00:09:55.490 align:start position:0%
+rappel, okay, you guys will be happy
+that <00:09:53.857><c>man, </c><00:09:54.074><c>I </c><00:09:54.291><c>made </c><00:09:54.508><c>an </c><00:09:54.725><c>apple, </c><00:09:54.942><c>I </c><00:09:55.159><c>got </c><00:09:55.376><c>some</c>
+
+00:09:55.490 --> 00:09:55.500 align:start position:0%
+that man, I made an apple, I got some
+ 
+
+00:09:55.500 --> 00:09:58.070 align:start position:0%
+that man, I made an apple, I got some
+practice, <00:09:55.723><c>make </c><00:09:55.946><c>it </c><00:09:56.169><c>and </c><00:09:56.392><c>give </c><00:09:56.615><c>it </c><00:09:56.838><c>to </c><00:09:57.061><c>me </c><00:09:57.284><c>in </c><00:09:57.507><c>the </c><00:09:57.730><c>comment </c><00:09:57.953><c>section,</c>
+
+00:09:58.070 --> 00:09:58.080 align:start position:0%
+practice, make it and give it to me in the comment section,
+ 
+
+00:09:58.080 --> 00:10:01.130 align:start position:0%
+practice, make it and give it to me in the comment section,
+okay, <00:09:58.559><c>show </c><00:09:59.038><c>me, </c><00:09:59.517><c>give </c><00:09:59.996><c>it </c><00:10:00.475><c>to </c><00:10:00.954><c>me</c>
+
+00:10:01.130 --> 00:10:01.140 align:start position:0%
+okay, show me, give it to me
+ 
+
+00:10:01.140 --> 00:10:02.389 align:start position:0%
+okay, show me, give it to me
+in <00:10:01.259><c>the </c><00:10:01.378><c>comment </c><00:10:01.497><c>section </c><00:10:01.616><c>of </c><00:10:01.735><c>rapid, </c><00:10:01.854><c>I </c><00:10:01.973><c>will </c><00:10:02.092><c>see </c><00:10:02.211><c>it, </c><00:10:02.330><c>okay</c>
+
+00:10:02.389 --> 00:10:02.399 align:start position:0%
+in the comment section of rapid, I will see it, okay
+ 
+
+00:10:02.399 --> 00:10:04.430 align:start position:0%
+in the comment section of rapid, I will see it, okay
+because <00:10:02.573><c>while </c><00:10:02.747><c>coming </c><00:10:02.921><c>to </c><00:10:03.095><c>rapid, </c><00:10:03.269><c>it </c><00:10:03.443><c>will </c><00:10:03.617><c>take </c><00:10:03.791><c>time </c><00:10:03.965><c>for </c><00:10:04.139><c>people, </c><00:10:04.313><c>so</c>
+
+00:10:04.430 --> 00:10:04.440 align:start position:0%
+because while coming to rapid, it will take time for people, so
+ 
+
+00:10:04.440 --> 00:10:07.070 align:start position:0%
+because while coming to rapid, it will take time for people, so
+some <00:10:04.695><c>people </c><00:10:04.950><c>will </c><00:10:05.205><c>get </c><00:10:05.460><c>filtered, </c><00:10:05.715><c>so </c><00:10:05.970><c>there </c><00:10:06.225><c>will </c><00:10:06.480><c>be</c>
+
+00:10:07.070 --> 00:10:07.080 align:start position:0%
+some people will get filtered, so there will be
+ 
+
+00:10:07.080 --> 00:10:08.930 align:start position:0%
+some people will get filtered, so there will be
+very <00:10:07.253><c>few </c><00:10:07.426><c>people </c><00:10:07.599><c>who </c><00:10:07.772><c>will </c><00:10:07.945><c>make </c><00:10:08.118><c>a </c><00:10:08.291><c>rappel </c><00:10:08.464><c>of </c><00:10:08.637><c>this</c>
+
+00:10:08.930 --> 00:10:08.940 align:start position:0%
+very few people who will make a rappel of this
+ 
+
+00:10:08.940 --> 00:10:10.670 align:start position:0%
+very few people who will make a rappel of this
+thing <00:10:09.157><c>and </c><00:10:09.374><c>I </c><00:10:09.591><c>will </c><00:10:09.808><c>like </c><00:10:10.025><c>to </c><00:10:10.242><c>see </c><00:10:10.459><c>it, </c><00:10:10.676><c>okay,</c>
+
+00:10:10.670 --> 00:10:10.680 align:start position:0%
+thing and I will like to see it, okay,
+ 
+
+00:10:10.680 --> 00:10:12.530 align:start position:0%
+thing and I will like to see it, okay,
+I <00:10:10.860><c>would </c><00:10:11.040><c>like </c><00:10:11.220><c>to </c><00:10:11.400><c>see </c><00:10:11.580><c>the </c><00:10:11.760><c>rubber </c><00:10:11.940><c>of </c><00:10:12.120><c>those </c><00:10:12.300><c>people</c>
+
+00:10:12.530 --> 00:10:12.540 align:start position:0%
+I would like to see the rubber of those people
+ 
+
+00:10:12.540 --> 00:10:14.269 align:start position:0%
+I would like to see the rubber of those people
+who <00:10:12.720><c>have </c><00:10:12.900><c>made </c><00:10:13.080><c>it, </c><00:10:13.260><c>so </c><00:10:13.440><c>for </c><00:10:13.620><c>now, </c><00:10:13.800><c>this </c><00:10:13.980><c>is </c><00:10:14.160><c>enough</c>
+
+00:10:14.269 --> 00:10:14.279 align:start position:0%
+who have made it, so for now, this is enough
+ 
+
+00:10:14.279 --> 00:10:15.590 align:start position:0%
+who have made it, so for now, this is enough
+in <00:10:14.355><c>this </c><00:10:14.431><c>video, </c><00:10:14.507><c>if </c><00:10:14.583><c>you </c><00:10:14.659><c>guys </c><00:10:14.735><c>have </c><00:10:14.811><c>given </c><00:10:14.887><c>it </c><00:10:14.963><c>a </c><00:10:15.039><c>try, </c><00:10:15.115><c>please </c><00:10:15.191><c>give </c><00:10:15.267><c>it </c><00:10:15.343><c>a </c><00:10:15.419><c>try,</c>
+
+00:10:15.590 --> 00:10:15.600 align:start position:0%
+in this video, if you guys have given it a try, please give it a try,
+ 
+
+00:10:15.600 --> 00:10:18.470 align:start position:0%
+in this video, if you guys have given it a try, please give it a try,
+thank <00:10:16.305><c>you </c><00:10:17.010><c>so </c><00:10:17.715><c>much </c><00:10:18.420><c>for</c>
+
+00:10:18.470 --> 00:10:18.480 align:start position:0%
+thank you so much for
+ 
+
+00:10:18.480 --> 00:10:21.230 align:start position:0%
+thank you so much for
+watching <00:10:18.814><c>this </c><00:10:19.148><c>video </c><00:10:19.482><c>and </c><00:10:19.816><c>I </c><00:10:20.150><c>will </c><00:10:20.484><c>see </c><00:10:20.818><c>you</c>
+
+00:10:21.230 --> 00:10:21.240 align:start position:0%
+watching this video and I will see you
+ 
+
+00:10:21.240 --> 00:10:23.050 align:start position:0%
+watching this video and I will see you
+next <00:10:21.899><c>time</c>
+
+00:10:23.050 --> 00:10:23.060 align:start position:0%
+next time
+ 
+
+00:10:23.060 --> 00:10:23.360 align:start position:0%
+next time
+[praise]
+
+00:10:23.360 --> 00:10:23.370 align:start position:0%
+[praise]
+ 
+
+00:10:23.370 --> 00:10:42.839 align:start position:0%
+[praise]
+[music]
+
