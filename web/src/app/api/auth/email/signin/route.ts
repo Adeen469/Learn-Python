@@ -147,7 +147,14 @@ export async function POST(req: NextRequest) {
     ...(user.totp_enabled ? { needs2fa: true } : {}),
   });
   if (user.totp_enabled) {
-    await setPending2fa(res, prereqs.secret, user.email, prereqs.isSecure);
+    await setPending2fa(
+      res,
+      prereqs.secret,
+      user.email,
+      prereqs.isSecure,
+      "email",
+      newSessionVersion
+    );
     return res;
   }
   await issueSession(

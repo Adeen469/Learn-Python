@@ -808,16 +808,63 @@ export function sanitizeProviderError(body: unknown): string {
   return msg || "provider error";
 }
 
+const MAX_AI_RESPONSE_BYTES = 2 * 1024 * 1024;
+
 // Last provider failures, recorded per request so the route can say
-// WHY every leg failed instead of a bare "AI is unavailable". The
-// route drains this right after askAi() returns null; entries are
-// `provider model: status message` (sanitized, never key-shaped).
+// WHY every leg failed instead of a bare "AI is unavailable". Callers
+// passing a `failuresOut` array isolate logs per concurrent request.
 const providerFailures: string[] = [];
-function recordProviderFailure(provider: string, model: string, detail: string): void {
-  providerFailures.push(`${provider} ${model}: ${detail}`);
+function recordProviderFailure(
+  provider: string,
+  model: string,
+  detail: string,
+  failuresOut?: string[]
+): void {
+  (failuresOut ?? providerFailures).push(`${provider} ${model}: ${detail}`);
 }
 export function takeProviderFailures(): string[] {
   return providerFailures.splice(0);
+}
+
+type AiResponseLike = {
+  ok: boolean;
+  status: number;
+  json: () => Promise<unknown>;
+  body?: ReadableStream<Uint8Array> | null;
+  headers?: { get?: (name: string) => string | null };
+};
+
+async function readAiJson(res: AiResponseLike): Promise<unknown> {
+  try {
+    const cl = Number(res.headers?.get?.("content-length"));
+    if (Number.isFinite(cl) && cl > MAX_AI_RESPONSE_BYTES) return null;
+    if (res.body && typeof res.body.getReader === "function") {
+      const reader = res.body.getReader();
+      const chunks: Uint8Array[] = [];
+      let total = 0;
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        if (!value) continue;
+        total += value.byteLength;
+        if (total > MAX_AI_RESPONSE_BYTES) {
+          await reader.cancel().catch(() => {});
+          return null;
+        }
+        chunks.push(value);
+      }
+      const merged = new Uint8Array(total);
+      let offset = 0;
+      for (const chunk of chunks) {
+        merged.set(chunk, offset);
+        offset += chunk.byteLength;
+      }
+      return JSON.parse(new TextDecoder().decode(merged));
+    }
+    return await res.json();
+  } catch {
+    return null;
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -937,16 +984,33 @@ async function postToPinnedIp(
             signal,
           },
           (res) => {
+            const cl = Number(res.headers["content-length"]);
+            if (Number.isFinite(cl) && cl > MAX_AI_RESPONSE_BYTES) {
+              res.destroy();
+              req.destroy(new Error("response too large"));
+              done(null);
+              return;
+            }
             const chunks: Uint8Array[] = [];
+            let total = 0;
+            let oversized = false;
             res.on("data", (chunk: Uint8Array | string) => {
-              chunks.push(
+              const bytes =
                 typeof chunk === "string"
                   ? new TextEncoder().encode(chunk)
-                  : chunk
-              );
+                  : chunk;
+              total += bytes.byteLength;
+              if (total > MAX_AI_RESPONSE_BYTES) {
+                oversized = true;
+                res.destroy();
+                req.destroy(new Error("response too large"));
+                done(null);
+                return;
+              }
+              chunks.push(bytes);
             });
             res.on("end", () => {
-              const total = chunks.reduce((n, c) => n + c.length, 0);
+              if (oversized) return;
               const merged = new Uint8Array(total);
               let offset = 0;
               for (const c of chunks) {
@@ -998,7 +1062,7 @@ export async function callGemini(
   },
   key: string,
   fetchImpl: FetchImpl = fetch as unknown as FetchImpl,
-  opts: { model?: string; maxTokens?: number; signal?: AbortSignal; serverKey?: boolean } = {}
+  opts: { model?: string; maxTokens?: number; signal?: AbortSignal; serverKey?: boolean; failures?: string[] } = {}
 ): Promise<string | null> {
   const model = opts.model ?? GEMINI_MODEL;
   const maxTokens = opts.maxTokens ?? MAX_OUTPUT_TOKENS;
@@ -1007,7 +1071,7 @@ export async function callGemini(
   // (A BYOK key has its own quota and no fallback, so it is never
   // skipped.)
   if (opts.serverKey && isGeminiQuotaExhausted()) {
-    recordProviderFailure("gemini", model, "quota exhausted, skipped");
+    recordProviderFailure("gemini", model, "quota exhausted, skipped", opts.failures);
     return null;
   }
   try {
@@ -1026,12 +1090,12 @@ export async function callGemini(
       opts.signal
     );
     if (!res) {
-      recordProviderFailure("gemini", model, "no response");
+      recordProviderFailure("gemini", model, "no response", opts.failures);
       return null;
     }
-    const body = await res.json().catch(() => null);
+    const body = await readAiJson(res as AiResponseLike);
     if (!res.ok) {
-      recordProviderFailure("gemini", model, `${res.status} ${sanitizeProviderError(body)}`);
+      recordProviderFailure("gemini", model, `${res.status} ${sanitizeProviderError(body)}`, opts.failures);
       // Server-key leg only: a 429 RESOURCE_EXHAUSTED means the
       // free-tier daily quota is used up — trip the breaker so
       // later calls today skip Gemini outright.
@@ -1045,11 +1109,11 @@ export async function callGemini(
       // An empty reply (e.g. safety-blocked, no candidates) used
       // to fail the leg silently with no failure recorded — the
       // route then had nothing to say about why Gemini failed.
-      recordProviderFailure("gemini", model, "empty reply");
+      recordProviderFailure("gemini", model, "empty reply", opts.failures);
     }
     return text;
   } catch {
-    recordProviderFailure("gemini", model, "request failed");
+    recordProviderFailure("gemini", model, "request failed", opts.failures);
     return null;
   }
 }
@@ -1070,7 +1134,7 @@ export async function callGroq(
   },
   key: string,
   fetchImpl: FetchImpl = fetch as unknown as FetchImpl,
-  opts: { model?: string; models?: string[]; maxTokens?: number; signal?: AbortSignal } = {}
+  opts: { model?: string; models?: string[]; maxTokens?: number; signal?: AbortSignal; failures?: string[] } = {}
 ): Promise<string | null> {
   const maxTokens = opts.maxTokens ?? MAX_OUTPUT_TOKENS;
   // Try-list: an explicit list wins (fallback without repeating a
@@ -1104,23 +1168,23 @@ export async function callGroq(
       return null;
     }
     if (!res) {
-      recordProviderFailure("groq", model, "no response");
+      recordProviderFailure("groq", model, "no response", opts.failures);
       return null;
     }
-    const body = await res.json().catch(() => null);
+    const body = await readAiJson(res as AiResponseLike);
     if (!res.ok) {
       // Retired model — try the next one. Any other failure (auth,
       // rate limit) would fail identically for both models.
       if (res.status === 404) {
-        recordProviderFailure("groq", model, `404 ${sanitizeProviderError(body)}`);
+        recordProviderFailure("groq", model, `404 ${sanitizeProviderError(body)}`, opts.failures);
         continue;
       }
-      recordProviderFailure("groq", model, `${res.status} ${sanitizeProviderError(body)}`);
+      recordProviderFailure("groq", model, `${res.status} ${sanitizeProviderError(body)}`, opts.failures);
       return null;
     }
     const text = parseGroqText(body);
     if (text) return text;
-    recordProviderFailure("groq", model, "empty reply");
+    recordProviderFailure("groq", model, "empty reply", opts.failures);
     return null;
   }
   return null;
@@ -1142,7 +1206,7 @@ export async function callAnthropic(
   },
   key: string,
   fetchImpl: FetchImpl = fetch as unknown as FetchImpl,
-  opts: { model?: string; maxTokens?: number; signal?: AbortSignal } = {}
+  opts: { model?: string; maxTokens?: number; signal?: AbortSignal; failures?: string[] } = {}
 ): Promise<string | null> {
   const model = opts.model ?? ANTHROPIC_MODELS[0];
   const maxTokens = opts.maxTokens ?? MAX_OUTPUT_TOKENS;
@@ -1176,17 +1240,17 @@ export async function callAnthropic(
       opts.signal
     );
     if (!res) {
-      recordProviderFailure("anthropic", model, "no response");
+      recordProviderFailure("anthropic", model, "no response", opts.failures);
       return null;
     }
-    const body = await res.json().catch(() => null);
+    const body = await readAiJson(res as AiResponseLike);
     if (!res.ok) {
-      recordProviderFailure("anthropic", model, `${res.status} ${sanitizeProviderError(body)}`);
+      recordProviderFailure("anthropic", model, `${res.status} ${sanitizeProviderError(body)}`, opts.failures);
       return null;
     }
     return parseAnthropicText(body);
   } catch {
-    recordProviderFailure("anthropic", model, "request failed");
+    recordProviderFailure("anthropic", model, "request failed", opts.failures);
     return null;
   }
 }
@@ -1390,6 +1454,7 @@ export async function callOpenAiCompatible(
     timeoutMs?: number;
     dnsLookup?: DnsLookupFn;
     signal?: AbortSignal;
+    failures?: string[];
   }
 ): Promise<string | null> {
   const maxTokens = opts.maxTokens ?? MAX_OUTPUT_TOKENS;
@@ -1414,7 +1479,7 @@ export async function callOpenAiCompatible(
     // fetch instead of following the new answer.
     const pinned = await resolveSafeCustomAddresses(opts.url, opts.dnsLookup);
     if (!pinned) {
-      recordProviderFailure(provider, opts.models[0] ?? "custom", "unsafe base URL");
+      recordProviderFailure(provider, opts.models[0] ?? "custom", "unsafe base URL", opts.failures);
       return null;
     }
     const fresh = await resolveSafeCustomAddresses(opts.url, opts.dnsLookup);
@@ -1423,7 +1488,7 @@ export async function callOpenAiCompatible(
       fresh.length !== pinned.length ||
       fresh.some((addr, i) => addr !== pinned[i])
     ) {
-      recordProviderFailure(provider, opts.models[0] ?? "custom", "DNS changed, refusing fetch");
+      recordProviderFailure(provider, opts.models[0] ?? "custom", "DNS changed, refusing fetch", opts.failures);
       return null;
     }
     pinnedAddresses = pinned;
@@ -1481,23 +1546,23 @@ export async function callOpenAiCompatible(
       return null;
     }
     if (!res) {
-      recordProviderFailure(provider, model, "no response");
+      recordProviderFailure(provider, model, "no response", opts.failures);
       return null;
     }
-    const body = await res.json().catch(() => null);
+    const body = await readAiJson(res as AiResponseLike);
     if (!res.ok) {
       // Retired model — try the next one. Any other failure (auth,
       // rate limit) would fail identically for the next model.
       if (res.status === 404) {
-        recordProviderFailure(provider, model, `404 ${sanitizeProviderError(body)}`);
+        recordProviderFailure(provider, model, `404 ${sanitizeProviderError(body)}`, opts.failures);
         continue;
       }
-      recordProviderFailure(provider, model, `${res.status} ${sanitizeProviderError(body)}`);
+      recordProviderFailure(provider, model, `${res.status} ${sanitizeProviderError(body)}`, opts.failures);
       return null;
     }
     const text = parseGroqText(body);
     if (text) return text;
-    recordProviderFailure(provider, model, "empty reply");
+    recordProviderFailure(provider, model, "empty reply", opts.failures);
     return null;
   }
   return null;
@@ -1536,7 +1601,8 @@ export async function askAi(
   },
   config: AiConfig = getAiConfig(),
   fetchImpl: FetchImpl = fetch as unknown as FetchImpl,
-  dnsLookupImpl?: DnsLookupFn
+  dnsLookupImpl?: DnsLookupFn,
+  failuresOut?: string[]
 ): Promise<AiResult | null> {
   const maxTokens = maxTokensForEffort(args.effort);
   // Shared chain deadline (Phase 3): one ~50s budget for the whole
@@ -1544,9 +1610,8 @@ export async function askAi(
   // per-leg timeouts, but the chain can never exceed the route's
   // 60s maxDuration. Every leg below gets this signal.
   const budget = AbortSignal.timeout(AI_SHARED_BUDGET_MS);
-  // Fresh per request: a leg that failed but was followed by a
-  // success must not leak its entry into the next failed request.
-  providerFailures.length = 0;
+  // Fresh per request when using the legacy module-level log.
+  if (!failuresOut) providerFailures.length = 0;
   const selected = args.model;
   // BYOK request: a key was resolved for one provider, so ONLY that
   // provider's leg runs — no fallback to the other providers, whose
@@ -1558,19 +1623,19 @@ export async function askAi(
     const p = config.byokProvider;
     if (p === "gemini" && config.geminiKey) {
       const model = selected && GEMINI_FREE_MODELS.includes(selected) ? selected : GEMINI_MODEL;
-      const reply = await callGemini(args, config.geminiKey, fetchImpl, { model, maxTokens, signal: budget });
+      const reply = await callGemini(args, config.geminiKey, fetchImpl, { model, maxTokens, signal: budget, failures: failuresOut });
       if (reply) return finishResult(reply, "gemini");
     }
     if (p === "groq" && config.groqKey) {
       const models =
         selected && GROQ_FREE_MODELS.includes(selected) ? [selected] : GROQ_FREE_MODELS;
-      const reply = await callGroq(args, config.groqKey, fetchImpl, { models, maxTokens, signal: budget });
+      const reply = await callGroq(args, config.groqKey, fetchImpl, { models, maxTokens, signal: budget, failures: failuresOut });
       if (reply) return finishResult(reply, "groq");
     }
     if (p === "anthropic" && config.anthropicKey) {
       const model =
         selected && ANTHROPIC_MODELS.includes(selected) ? selected : ANTHROPIC_MODELS[0];
-      const reply = await callAnthropic(args, config.anthropicKey, fetchImpl, { model, maxTokens, signal: budget });
+      const reply = await callAnthropic(args, config.anthropicKey, fetchImpl, { model, maxTokens, signal: budget, failures: failuresOut });
       if (reply) return finishResult(reply, "anthropic");
     }
     if (p === "openai" && config.openaiKey) {
@@ -1581,6 +1646,7 @@ export async function askAi(
         models,
         maxTokens,
         signal: budget,
+        failures: failuresOut,
       });
       if (reply) return finishResult(reply, "openai");
     }
@@ -1593,6 +1659,7 @@ export async function askAi(
         maxTokens,
         extraHeaders: openRouterHeaders(),
         signal: budget,
+        failures: failuresOut,
       });
       if (reply) return finishResult(reply, "openrouter");
     }
@@ -1610,6 +1677,7 @@ export async function askAi(
         timeoutMs: CUSTOM_TIMEOUT_MS,
         dnsLookup: dnsLookupImpl,
         signal: budget,
+        failures: failuresOut,
       });
       if (reply) return finishResult(reply, "custom");
     }
@@ -1617,15 +1685,15 @@ export async function askAi(
   }
   // 1. The model the user picked (editor AI panel).
   if (selected && GEMINI_FREE_MODELS.includes(selected) && config.geminiKey) {
-    const reply = await callGemini(args, config.geminiKey, fetchImpl, { model: selected, maxTokens, signal: budget, serverKey: true });
+    const reply = await callGemini(args, config.geminiKey, fetchImpl, { model: selected, maxTokens, signal: budget, serverKey: true, failures: failuresOut });
     if (reply) return finishResult(reply, "gemini");
   }
   if (selected && GROQ_FREE_MODELS.includes(selected) && config.groqKey) {
-    const reply = await callGroq(args, config.groqKey, fetchImpl, { model: selected, maxTokens, signal: budget });
+    const reply = await callGroq(args, config.groqKey, fetchImpl, { model: selected, maxTokens, signal: budget, failures: failuresOut });
     if (reply) return finishResult(reply, "groq");
   }
   if (selected && ANTHROPIC_MODELS.includes(selected) && config.anthropicKey) {
-    const reply = await callAnthropic(args, config.anthropicKey, fetchImpl, { model: selected, maxTokens, signal: budget });
+    const reply = await callAnthropic(args, config.anthropicKey, fetchImpl, { model: selected, maxTokens, signal: budget, failures: failuresOut });
     if (reply) return finishResult(reply, "anthropic");
   }
   if (selected && OPENAI_MODELS.includes(selected) && config.openaiKey) {
@@ -1634,6 +1702,7 @@ export async function askAi(
       models: [selected],
       maxTokens,
       signal: budget,
+      failures: failuresOut,
     });
     if (reply) return finishResult(reply, "openai");
   }
@@ -1644,6 +1713,7 @@ export async function askAi(
       maxTokens,
       extraHeaders: openRouterHeaders(),
       signal: budget,
+      failures: failuresOut,
     });
     if (reply) return finishResult(reply, "openrouter");
   }
@@ -1661,6 +1731,7 @@ export async function askAi(
       timeoutMs: CUSTOM_TIMEOUT_MS,
       dnsLookup: dnsLookupImpl,
       signal: budget,
+      failures: failuresOut,
     });
     if (reply) return finishResult(reply, "custom");
   }
@@ -1674,7 +1745,7 @@ export async function askAi(
   // see the orchestrator comment above.)
   if (budget.aborted) return null;
   if (config.geminiKey && selected !== GEMINI_MODEL) {
-    const reply = await callGemini(args, config.geminiKey, fetchImpl, { maxTokens, signal: budget, serverKey: true });
+    const reply = await callGemini(args, config.geminiKey, fetchImpl, { maxTokens, signal: budget, serverKey: true, failures: failuresOut });
     if (reply) return finishResult(reply, "gemini");
   }
   if (config.groqKey) {
@@ -1682,7 +1753,7 @@ export async function askAi(
       selected && GROQ_FREE_MODELS.includes(selected)
         ? GROQ_FREE_MODELS.filter((m) => m !== selected)
         : GROQ_FREE_MODELS;
-    const reply = await callGroq(args, config.groqKey, fetchImpl, { maxTokens, models: fallbackModels, signal: budget });
+    const reply = await callGroq(args, config.groqKey, fetchImpl, { maxTokens, models: fallbackModels, signal: budget, failures: failuresOut });
     if (reply) return finishResult(reply, "groq");
   }
   if (config.openrouterKey) {
@@ -1696,6 +1767,7 @@ export async function askAi(
       maxTokens,
       extraHeaders: openRouterHeaders(),
       signal: budget,
+      failures: failuresOut,
     });
     if (reply) return finishResult(reply, "openrouter");
   }

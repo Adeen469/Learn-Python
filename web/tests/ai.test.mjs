@@ -2971,11 +2971,12 @@ test("R2-L10/R2-L11/R2-L12/R2-M13: the BYOK routes and store carry the fixes", (
   const normalised = (store.match(/normalizeEmail\(email\)/g) || []).length;
   assert.ok(normalised >= 4, `expected normalizeEmail at all 4 store call sites, got ${normalised}`);
   const save = readSrc("src/app/api/byok/save/route.ts");
-  // R2-M13: Content-Length pre-check before req.json().
+  // R2-M13 + chunked ceiling: Content-Length pre-check + streaming cap.
   assert.ok(save.includes("BYOK_SAVE_MAX_BODY_BYTES"), "save must cap the body before parsing");
+  assert.ok(save.includes("readBoundedJson"), "save must stream-cap chunked bodies");
   assert.ok(
-    save.indexOf("content-length") < save.indexOf("await req.json()"),
-    "the size check must run before req.json()"
+    save.indexOf("content-length") < save.indexOf("readBoundedJson(req"),
+    "the size check must run before parsing"
   );
   const del = readSrc("src/app/api/byok/delete/route.ts");
   // R2-L10: the delete result is checked before claiming success.

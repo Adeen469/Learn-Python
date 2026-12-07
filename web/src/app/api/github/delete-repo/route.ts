@@ -9,7 +9,7 @@ import {
 } from "@/lib/github";
 import { logGithubTokenUse, resolveSessionGithubToken } from "@/lib/github-token";
 import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
-import { checkUserLimit, validateBody } from "@/lib/api-handler";
+import { checkUserLimit, readBoundedJson, validateBody } from "@/lib/api-handler";
 import { decideOtp } from "@/lib/auth-email";
 import {
   bumpOtpAttempts,
@@ -79,8 +79,9 @@ export async function DELETE(req: NextRequest) {
   if (userBlocked) return userBlocked;
 
   try {
-    const body = await req.json();
-    const parsed = validateBody(body, deleteRepoSchema, "Invalid owner or repo");
+    const bodyRes = await readBoundedJson(req, DELETE_BODY_MAX_BYTES);
+    if (!bodyRes.ok) return bodyRes.response;
+    const parsed = validateBody(bodyRes.body, deleteRepoSchema, "Invalid owner or repo");
     if (!parsed.ok) return parsed.response;
     if (!isValidGithubSlug(parsed.data.owner) || !isValidGithubSlug(parsed.data.repo)) {
       return NextResponse.json({ error: "Invalid owner or repo" }, { status: 400 });

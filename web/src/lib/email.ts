@@ -38,6 +38,9 @@ export function getEmailConfig(): {
 }
 
 export async function sendMail(message: EmailMessage): Promise<SendMailResult> {
+  if (/[\r\n]/.test(message.to) || /[\r\n]/.test(message.subject)) {
+    return { ok: false, reason: "failed" };
+  }
   const config = getEmailConfig();
   if (!config) return { ok: false, reason: "not_configured" };
   try {
@@ -60,6 +63,15 @@ export async function sendMail(message: EmailMessage): Promise<SendMailResult> {
   }
 }
 
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 /** Shared footer for every auth email (plain text + HTML versions). */
 export function authEmailFooterText(): string {
   return "\n\n— Learn Python\nIf you didn't ask for this, you can safely ignore this email.";
@@ -70,7 +82,7 @@ export function authEmailFooterHtml(): string {
 }
 
 function codeBlockHtml(code: string): string {
-  return `<p style="font-size:28px;font-weight:700;letter-spacing:6px;margin:16px 0;">${code}</p>`;
+  return `<p style="font-size:28px;font-weight:700;letter-spacing:6px;margin:16px 0;">${escapeHtml(code)}</p>`;
 }
 
 /** Sign-up / sign-in verification code (valid 10 minutes). */
@@ -150,6 +162,10 @@ export function resetEmail(link: string): {
   text: string;
   html: string;
 } {
+  if (!/^https?:\/\//i.test(link)) {
+    throw new Error("unsafe reset link");
+  }
+  const safeLink = escapeHtml(link);
   return {
     subject: "Reset your Learn Python password",
     text:
@@ -157,7 +173,7 @@ export function resetEmail(link: string): {
       authEmailFooterText(),
     html:
       `<p>Reset your Learn Python password with the link below (valid for 1 hour, one-time use):</p>` +
-      `<p><a href="${link}">${link}</a></p>` +
+      `<p><a href="${safeLink}">${safeLink}</a></p>` +
       authEmailFooterHtml(),
   };
 }

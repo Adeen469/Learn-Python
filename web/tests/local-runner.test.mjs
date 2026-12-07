@@ -126,9 +126,42 @@ test("runner: ping + run + multi-file import + bad origin refused", { skip: !has
       },
     });
     assert.equal(okPre.status, 204);
+
+    // Security hardening (R4): reject path traversal, bad Content-Type,
+    // and oversized Content-Length.
+    for (const badPath of ["../escape.py", "/etc/passwd", "C:evil.py", "-c", "sub\\file.py"]) {
+      const badRun = await fetch(`http://127.0.0.1:${port}/run`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          files: [{ path: badPath, content: "print('pwn')" }],
+          entry: badPath,
+        }),
+      });
+      assert.equal(badRun.status, 400, `unsafe path ${badPath} must return 400`);
+    }
+
+    const wrongCtype = await fetch(`http://127.0.0.1:${port}/run`, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain" },
+      body: JSON.stringify({ files: [{ path: "main.py", content: "print(1)" }], entry: "main.py" }),
+    });
+    assert.equal(wrongCtype.status, 415);
   } finally {
     child.kill();
   }
+});
+
+test("local-runner source: host header, content-type, size cap, and realpath containment", async () => {
+  const { readFileSync } = await import("node:fs");
+  const src = readFileSync(runnerPath, "utf8");
+  assert.match(src, /_host_ok/);
+  assert.match(src, /ALLOWED_HOSTS/);
+  assert.match(src, /MAX_BODY_BYTES/);
+  assert.match(src, /_safe_rel_path/);
+  assert.match(src, /os\.path\.realpath/);
+  assert.match(src, /os\.path\.commonpath/);
+  assert.match(src, /application\/json/);
 });
 
 test("runner: --self-test passes", { skip: !hasPython }, async () => {

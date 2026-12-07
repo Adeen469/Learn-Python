@@ -34,6 +34,9 @@ export async function POST(req: NextRequest) {
   if (!user || !user.totp_enabled || !user.email_verified) {
     return jsonError("Your sign-in step expired. Please sign in again.", 401);
   }
+  if (pending.sv !== undefined && pending.sv !== (user.session_version ?? 0)) {
+    return jsonError("Your sign-in step expired. Please sign in again.", 401);
+  }
 
   const result = await issueOtpCode(email, "2fa");
   if (!result.ok) {

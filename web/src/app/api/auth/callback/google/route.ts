@@ -437,7 +437,7 @@ export async function GET(req: NextRequest) {
     const res = clearOauthCookies(
       NextResponse.redirect(new URL("/auth/2fa", origin))
     );
-    await setPending2fa(res, secret, email, isSecure, "google");
+    await setPending2fa(res, secret, email, isSecure, "google", sv);
     console.log(
       JSON.stringify({
         event: "auth_login_2fa",

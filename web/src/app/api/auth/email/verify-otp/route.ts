@@ -276,7 +276,14 @@ export async function POST(req: NextRequest) {
   if (finalUser.totp_enabled) {
     // The code proved email possession; the second factor still has
     // to be completed before any session is issued.
-    await setPending2fa(res, prereqs.secret, finalUser.email, prereqs.isSecure);
+    await setPending2fa(
+      res,
+      prereqs.secret,
+      finalUser.email,
+      prereqs.isSecure,
+      "email",
+      newSessionVersion
+    );
     return res;
   }
   await issueSession(

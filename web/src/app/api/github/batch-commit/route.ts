@@ -3,12 +3,13 @@ import { z } from "zod";
 import {
   assertGithubOwnerAllowed,
   commitFileToRepo,
+  isValidGithubPath,
   mapGithubError,
   oversizedBodyResponse,
 } from "@/lib/github";
 import { logGithubTokenUse, resolveSessionGithubToken } from "@/lib/github-token";
 import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
-import { checkUserLimit, validateBody } from "@/lib/api-handler";
+import { checkUserLimit, readBoundedJson, validateBody } from "@/lib/api-handler";
 
 // Batch commit (Phase 3): commit several files to one repo in a
 // single request — one GitHub commit per file inside, exactly like
@@ -28,7 +29,7 @@ const batchFileSchema = z.object({
     .string()
     .min(1)
     .max(500)
-    .refine((p) => !p.startsWith("/") && !p.includes(".."), {
+    .refine(isValidGithubPath, {
       message: "Path must not start with '/' or contain '..'",
     }),
   content: z.string().max(4_000_000),
@@ -79,8 +80,9 @@ export async function POST(req: NextRequest) {
   const userBlocked = await checkUserLimit(email, "github-write", 30, 60_000);
   if (userBlocked) return userBlocked;
 
-  const body = await req.json().catch(() => null);
-  const parsed = validateBody(body, batchCommitSchema, "Invalid batch commit parameters");
+  const bodyRes = await readBoundedJson(req, WRITE_BODY_MAX_BYTES);
+  if (!bodyRes.ok && bodyRes.response.status === 413) return bodyRes.response;
+  const parsed = validateBody(bodyRes.ok ? bodyRes.body : null, batchCommitSchema, "Invalid batch commit parameters");
   if (!parsed.ok) return parsed.response;
 
   const allowed = await assertGithubOwnerAllowed(token, parsed.data.owner, parsed.data.repo);

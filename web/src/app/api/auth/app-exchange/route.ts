@@ -163,7 +163,7 @@ export async function GET(req: NextRequest) {
   // WebView — the session cookie then lands in the app's jar.
   if (row.totp_enabled) {
     const res = noStore(NextResponse.redirect(new URL("/auth/2fa", origin)));
-    await setPending2fa(res, secret, p.email, isSecure, "google");
+    await setPending2fa(res, secret, p.email, isSecure, "google", exchangeVersion);
     console.log(
       JSON.stringify({
         event: "auth_login_2fa_app_exchange",

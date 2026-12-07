@@ -3,12 +3,13 @@ import { z } from "zod";
 import {
   assertGithubOwnerAllowed,
   commitFileToRepo,
+  isValidGithubPath,
   mapGithubError,
   oversizedBodyResponse,
 } from "@/lib/github";
 import { logGithubTokenUse, resolveSessionGithubToken } from "@/lib/github-token";
 import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
-import { checkUserLimit, validateBody } from "@/lib/api-handler";
+import { checkUserLimit, readBoundedJson, validateBody } from "@/lib/api-handler";
 
 const commitSchema = z.object({
   owner: z.string().min(1).max(100).regex(/^[a-zA-Z0-9_.-]+$/),
@@ -17,7 +18,7 @@ const commitSchema = z.object({
     .string()
     .min(1)
     .max(500)
-    .refine((p) => !p.startsWith("/") && !p.includes(".."), {
+    .refine(isValidGithubPath, {
       message: "Path must not start with '/' or contain '..'",
     }),
   content: z.string().max(4_000_000),
@@ -62,8 +63,9 @@ export async function POST(req: NextRequest) {
   if (userBlocked) return userBlocked;
 
   try {
-    const body = await req.json();
-    const parsed = validateBody(body, commitSchema, "Invalid commit parameters");
+    const bodyRes = await readBoundedJson(req, WRITE_BODY_MAX_BYTES);
+    if (!bodyRes.ok) return bodyRes.response;
+    const parsed = validateBody(bodyRes.body, commitSchema, "Invalid commit parameters");
     if (!parsed.ok) return parsed.response;
 
     const allowed = await assertGithubOwnerAllowed(token, parsed.data.owner, parsed.data.repo);

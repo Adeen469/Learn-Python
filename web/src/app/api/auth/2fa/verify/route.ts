@@ -85,6 +85,9 @@ export async function POST(req: NextRequest) {
   if (!user || !user.totp_enabled) {
     return jsonError(GENERIC_CODE_ERROR, 400);
   }
+  if (pending.sv !== undefined && pending.sv !== (user.session_version ?? 0)) {
+    return jsonError("Your sign-in step expired. Please sign in again.", 401);
+  }
 
   let verified = false;
   let matchedStep: number | null = null;

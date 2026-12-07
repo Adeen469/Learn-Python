@@ -20,6 +20,7 @@ import {
   issueSession,
   jsonError,
   rateLimit,
+  rateLimitKey,
   readJsonBody,
   serviceUnavailable,
 } from "@/lib/auth-routes";
@@ -50,6 +51,13 @@ export async function POST(req: NextRequest) {
   if (!sessionUser || sessionUser.auth !== "email") {
     return jsonError("Sign in with email to manage two-factor authentication.", 401);
   }
+  const emailLimited = await rateLimitKey(
+    `auth-2fa-backup-codes-email:${sessionUser.email.toLowerCase()}`,
+    5,
+    60_000,
+    { failClosed: true }
+  );
+  if (emailLimited) return emailLimited;
   const user = await getUserByEmail(sessionUser.email);
   if (!user) return jsonError("Account not found.", 404);
   if (!user.totp_enabled) {

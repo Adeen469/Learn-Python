@@ -702,8 +702,8 @@ test("Google sign-in with 2FA on stops at the step-up page, never a session", ()
     "a 2FA user must be sent to the step-up page instead of a session"
   );
   assert.ok(
-    callback.includes('setPending2fa(res, secret, email, isSecure, "google")'),
-    "the step-up cookie must record the Google first factor"
+    callback.includes('setPending2fa(res, secret, email, isSecure, "google", sv)'),
+    "the step-up cookie must record the Google first factor and session version"
   );
   assert.ok(
     callback.includes("if (needs2fa)"),

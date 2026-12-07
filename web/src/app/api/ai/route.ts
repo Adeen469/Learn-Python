@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getSessionSecret } from "@/lib/auth";
 import { getSessionUser } from "@/lib/auth-routes";
 import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
-import { perUserRateKey } from "@/lib/api-handler";
+import { perUserRateKey, readBoundedJson } from "@/lib/api-handler";
 import { fetchLessonById } from "@/lib/lessons";
 import { getByokKey, isValidByokProvider } from "@/lib/byok-store";
 import {
@@ -10,7 +10,6 @@ import {
   getVirtualTutorAiConfig,
   getAiConfig,
   hasAiConfig,
-  takeProviderFailures,
   validateAiRequest,
   type AiSkill,
 } from "@/lib/ai";
@@ -167,27 +166,16 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Not signed in." }, { status: 401 });
   }
 
-  // Body-size ceiling BEFORE parsing: Content-Length above 256 KB
-  // is refused without ever being parsed. (Chunked bodies carry no
-  // Content-Length, so they cannot be checked this way — the
-  // request caps in validateAiRequest still bound what is used.)
-  const contentLength = Number(req.headers.get("content-length"));
-  if (Number.isFinite(contentLength) && contentLength > AI_MAX_BODY_BYTES) {
-    return NextResponse.json(
-      { error: "Request body is too large." },
-      { status: 413 }
-    );
-  }
-
-  let rawBody: unknown;
-  try {
-    rawBody = await req.json();
-  } catch {
+  // Body-size ceiling BEFORE parsing (Content-Length + streaming limit).
+  const parsedBody = await readBoundedJson(req, AI_MAX_BODY_BYTES, "Request body is too large.");
+  if (!parsedBody.ok) {
+    if (parsedBody.response.status === 413) return parsedBody.response;
     return NextResponse.json(
       { error: "Request body must be valid JSON." },
       { status: 400 }
     );
   }
+  const rawBody = parsedBody.body;
   const validated = validateAiRequest(rawBody);
   if (!validated.ok) {
     return NextResponse.json({ error: validated.error }, { status: 400 });
@@ -398,6 +386,7 @@ export async function POST(req: NextRequest) {
     );
   }
 
+  const failures: string[] = [];
   const result = await askAi(
     {
       lesson,
@@ -411,7 +400,10 @@ export async function POST(req: NextRequest) {
       customSkills,
       virtualTutor: body.virtualTutor,
     },
-    aiConfig
+    aiConfig,
+    undefined,
+    undefined,
+    failures
   );
   if (!result) {
     // Key presence only (booleans, never values) — enough to tell
@@ -419,7 +411,6 @@ export async function POST(req: NextRequest) {
     // Provider failure detail is logged server-side ONLY and never
     // echoed to the client: a provider error body could contain a
     // key/token, and the 503 answer is a static message.
-    const failures = takeProviderFailures();
     console.error(
       JSON.stringify({
         event: "ai_provider_failed",

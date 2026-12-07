@@ -12,6 +12,7 @@ import {
 import {
   bumpOtpAttempts,
   bumpTotpFailedAttempts,
+  claimBackupCode,
   claimTotpStep,
   consumeOtp,
   getLatestOtp,
@@ -136,6 +137,7 @@ export async function POST(req: NextRequest) {
   // NOT bump the TOTP failure cap.
   let matchedStep: number | null = null;
   let codeOk = false;
+  let claimedBackup: string | null = null;
   if (method === "email") {
     const row = await getLatestOtp(sessionUser.email, "2fa");
     if (row) {
@@ -174,7 +176,10 @@ export async function POST(req: NextRequest) {
     }
     if (!codeOk) {
       const matchedBackup = await findBackupCode(user.backup_codes, code);
-      codeOk = matchedBackup !== null;
+      if (matchedBackup !== null) {
+        codeOk = true;
+        claimedBackup = matchedBackup;
+      }
     }
   }
   if (!codeOk) {
@@ -184,12 +189,17 @@ export async function POST(req: NextRequest) {
     return jsonError("The code is incorrect. Check your authenticator app and try again.", 400);
   }
 
-  // Replay protection (R2-M9): claim the step atomically BEFORE
-  // disabling — a second flow presenting the same code loses the
-  // claim and fails here, while 2FA stays on.
+  // Replay protection (R2-M9): claim the step / backup code atomically
+  // BEFORE disabling — a concurrent flow reusing the same code loses.
   if (matchedStep !== null) {
     const stepClaim = await claimTotpStep(user.id, matchedStep);
     if (stepClaim === "replay" || stepClaim === "error") {
+      return jsonError("The code is incorrect. Check your authenticator app and try again.", 400);
+    }
+  }
+  if (claimedBackup !== null) {
+    const claimed = await claimBackupCode(user.id, claimedBackup);
+    if (!claimed) {
       return jsonError("The code is incorrect. Check your authenticator app and try again.", 400);
     }
   }

@@ -139,13 +139,15 @@ export async function setPending2fa(
   secret: string,
   email: string,
   isSecure: boolean,
-  auth: "google" | "email" = "email"
+  auth: "google" | "email" = "email",
+  sv?: number
 ): Promise<void> {
   const now = Math.floor(Date.now() / 1000);
   const token = await signToken(secret, {
     kind: "2fa",
     email,
     auth,
+    ...(typeof sv === "number" && Number.isSafeInteger(sv) && sv >= 0 ? { sv } : {}),
     iat: now,
     exp: now + PENDING_2FA_MAX_AGE_SECONDS,
   });
@@ -170,14 +172,13 @@ export function clearPending2fa(
 }
 
 /**
- * Read + verify the 2FA step-up cookie. Returns the email and the
- * first-factor method, or null. Tokens issued before the `auth`
- * field existed verify as "email".
+ * Read + verify the 2FA step-up cookie. Returns the email, first-factor
+ * method, and bound session_version (when minted with one), or null.
  */
 export async function readPending2fa(
   req: NextRequest,
   secret: string
-): Promise<{ email: string; auth: "google" | "email" } | null> {
+): Promise<{ email: string; auth: "google" | "email"; sv?: number } | null> {
   const token = req.cookies.get(PENDING_2FA_COOKIE)?.value;
   if (!token) return null;
   const verified = await verifyToken(secret, token);
@@ -191,9 +192,16 @@ export async function readPending2fa(
   ) {
     return null;
   }
+  if (
+    p.sv !== undefined &&
+    (typeof p.sv !== "number" || !Number.isSafeInteger(p.sv) || p.sv < 0)
+  ) {
+    return null;
+  }
   return {
     email: p.email,
     auth: (p.auth as "google" | "email" | undefined) ?? "email",
+    ...(typeof p.sv === "number" ? { sv: p.sv } : {}),
   };
 }
 

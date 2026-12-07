@@ -100,9 +100,19 @@ export async function GET(req: NextRequest) {
     // <img>, <video>, <audio> and <embed> render them directly.
     if (req.nextUrl.searchParams.get("binary") === "1") {
       const { bytes } = await getRepoFileBytes(token, { owner, repo, path, sha });
+      const contentType = mimeTypeForFile(path);
+      // Repo-controlled bytes (especially SVG or unknown binary types) must
+      // never execute scripts in our origin if opened directly in a tab.
+      const csp =
+        contentType === "application/pdf"
+          ? "default-src 'none'; object-src 'self'"
+          : contentType === "image/svg+xml"
+            ? "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+            : "default-src 'none'; sandbox";
       return new NextResponse(new Uint8Array(bytes), {
         headers: {
-          "Content-Type": mimeTypeForFile(path),
+          "Content-Type": contentType,
+          "Content-Security-Policy": csp,
           "X-Content-Type-Options": "nosniff",
           // The blob is immutable by SHA — safe to cache privately.
           "Cache-Control": "private, max-age=3600",

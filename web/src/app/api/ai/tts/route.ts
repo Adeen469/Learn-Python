@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getSessionSecret } from "@/lib/auth";
 import { getSessionUser } from "@/lib/auth-routes";
 import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
-import { perUserRateKey } from "@/lib/api-handler";
+import { perUserRateKey, readBoundedJson } from "@/lib/api-handler";
 import {
   extractTtsAudio,
   stripForSpeech,
@@ -67,25 +67,16 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Not signed in." }, { status: 401 });
   }
 
-  // Body-size ceiling BEFORE parsing: a huge body is refused
-  // without ever being parsed into memory.
-  const contentLength = Number(req.headers.get("content-length"));
-  if (Number.isFinite(contentLength) && contentLength > TTS_MAX_BODY_BYTES) {
-    return NextResponse.json(
-      { error: "Request body is too large." },
-      { status: 413 }
-    );
-  }
-
-  let rawBody: unknown;
-  try {
-    rawBody = await req.json();
-  } catch {
+  // Body-size ceiling BEFORE parsing (Content-Length + streaming limit).
+  const parsedBody = await readBoundedJson(req, TTS_MAX_BODY_BYTES, "Request body is too large.");
+  if (!parsedBody.ok) {
+    if (parsedBody.response.status === 413) return parsedBody.response;
     return NextResponse.json(
       { error: "Request body must be valid JSON." },
       { status: 400 }
     );
   }
+  const rawBody = parsedBody.body;
   const validated = validateTtsBody(rawBody);
   if (!validated.ok) {
     return NextResponse.json({ error: validated.error }, { status: 400 });

@@ -134,7 +134,10 @@ export function isValidGithubPath(value: unknown): value is string {
     value.length >= 1 &&
     value.length <= 500 &&
     !value.startsWith("/") &&
-    !value.includes("..")
+    !value.includes("..") &&
+    !value.includes("\\") &&
+    !value.includes("\0") &&
+    !/^[A-Za-z]:/.test(value)
   );
 }
 

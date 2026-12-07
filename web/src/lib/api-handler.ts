@@ -94,10 +94,57 @@ export async function checkUserLimit(
 }
 
 /**
- * Read + parse a JSON body with a Content-Length ceiling checked
- * BEFORE parsing (R2-M13). Chunked bodies carry no Content-Length
- * and cannot be pre-checked — the platform caps those at 4.5 MB.
+ * Read + parse a JSON body with both a Content-Length pre-check and a
+ * streaming byte ceiling (blocks chunked transfer bypasses on Node/Fly).
  */
+export async function readBoundedJson(
+  req: Request,
+  maxBytes: number,
+  tooLargeMessage = "Request body too large"
+): Promise<{ ok: true; body: unknown } | { ok: false; response: NextResponse }> {
+  const len = Number(req.headers.get("content-length"));
+  if (Number.isFinite(len) && len > maxBytes) {
+    return { ok: false, response: jsonError(tooLargeMessage, 413) };
+  }
+  if (!req.body) {
+    try {
+      return { ok: true, body: await req.json() };
+    } catch {
+      return { ok: false, response: jsonError("Invalid request", 400) };
+    }
+  }
+  const reader = req.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let total = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      if (!value) continue;
+      total += value.byteLength;
+      if (total > maxBytes) {
+        await reader.cancel().catch(() => {});
+        return { ok: false, response: jsonError(tooLargeMessage, 413) };
+      }
+      chunks.push(value);
+    }
+  } catch {
+    return { ok: false, response: jsonError("Invalid request", 400) };
+  }
+  try {
+    const merged = new Uint8Array(total);
+    let offset = 0;
+    for (const chunk of chunks) {
+      merged.set(chunk, offset);
+      offset += chunk.byteLength;
+    }
+    const text = new TextDecoder("utf-8", { fatal: true }).decode(merged);
+    return { ok: true, body: JSON.parse(text) };
+  } catch {
+    return { ok: false, response: jsonError("Invalid request", 400) };
+  }
+}
+
 export async function readJsonBody(
   req: NextRequest,
   maxBytes: number
@@ -105,15 +152,7 @@ export async function readJsonBody(
   | { ok: true; body: unknown }
   | { ok: false; response: NextResponse }
 > {
-  const len = Number(req.headers.get("content-length"));
-  if (Number.isFinite(len) && len > maxBytes) {
-    return { ok: false, response: jsonError("Request body too large", 413) };
-  }
-  try {
-    return { ok: true, body: await req.json() };
-  } catch {
-    return { ok: false, response: jsonError("Invalid request", 400) };
-  }
+  return readBoundedJson(req, maxBytes);
 }
 
 /**

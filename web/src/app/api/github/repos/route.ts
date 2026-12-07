@@ -3,7 +3,7 @@ import { z } from "zod";
 import { createUserRepo, listUserRepos, mapGithubError, oversizedBodyResponse } from "@/lib/github";
 import { logGithubTokenUse, resolveSessionGithubToken } from "@/lib/github-token";
 import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
-import { checkUserLimit, rateLimitedResponse, validateBody } from "@/lib/api-handler";
+import { checkUserLimit, rateLimitedResponse, readBoundedJson, validateBody } from "@/lib/api-handler";
 
 const RATE_LIMITED_RESPONSE = rateLimitedResponse;
 
@@ -75,8 +75,9 @@ export async function POST(req: NextRequest) {
   if (userBlocked) return userBlocked;
 
   try {
-    const body = await req.json();
-    const parsed = validateBody(body, createRepoSchema, "Invalid repository parameters");
+    const bodyRes = await readBoundedJson(req, CREATE_BODY_MAX_BYTES);
+    if (!bodyRes.ok) return bodyRes.response;
+    const parsed = validateBody(bodyRes.body, createRepoSchema, "Invalid repository parameters");
     if (!parsed.ok) return parsed.response;
 
     const repo = await createUserRepo(token, parsed.data);

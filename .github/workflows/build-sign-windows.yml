@@ -13,14 +13,17 @@ name: Build + sign Windows installer
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   build-and-sign:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: Set up Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 20
           cache: npm
@@ -28,14 +31,14 @@ jobs:
 
       - name: Install web deps
         working-directory: web
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Static export (desktop)
         working-directory: web
         run: node scripts/build-desktop.mjs
 
       - name: Set up Rust
-        uses: dtolnay/rust-toolchain@stable
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
 
       - name: Install Tauri CLI
         run: cargo install tauri-cli
@@ -45,14 +48,14 @@ jobs:
         run: cargo tauri build
 
       - name: Upload unsigned installer
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: learn-python-windows-unsigned
           path: tauri/src-tauri/target/release/bundle/nsis/Learn Python_1.0.0_x64-setup.exe
 
       - name: Sign with SignPath
         if: ${{ secrets.SIGNPATH_API_TOKEN != '' }}
-        uses: signpath/github-action-submit-signing-request@v1
+        uses: signpath/github-action-submit-signing-request@ced31329c0317e779dad2eec2a7c3bb46ea1343e # v1
         with:
           api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
           organization-id: ${{ secrets.SIGNPATH_ORGANIZATION_ID }}
@@ -65,7 +68,7 @@ jobs:
 
       - name: Upload signed installer
         if: ${{ secrets.SIGNPATH_API_TOKEN != '' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: learn-python-windows-signed
           path: tauri/src-tauri/target/release/bundle/nsis/Learn Python_1.0.0_x64-setup-signed.exe

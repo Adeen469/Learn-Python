@@ -292,6 +292,61 @@ async function callEdgeTtsOnce(
   });
 }
 
+const MAX_TTS_AUDIO_BYTES = 10 * 1024 * 1024;
+const MAX_SARVAM_JSON_BYTES = 16 * 1024 * 1024;
+
+function isPrivateOrLocalHost(hostname: string): boolean {
+  const h = hostname.toLowerCase().replace(/^\[|\]$/g, "");
+  if (!h || h === "localhost" || h.endsWith(".local")) return true;
+  if (h === "::1" || h.startsWith("fe80:") || h.startsWith("fc") || h.startsWith("fd")) return true;
+  if (/^127\.|^10\.|^169\.254\.|^192\.168\.|^0\./.test(h)) return true;
+  const m172 = /^172\.(\d{1,3})\./.exec(h);
+  if (m172 && Number(m172[1]) >= 16 && Number(m172[1]) <= 31) return true;
+  return false;
+}
+
+function isSafeKokoroFetchUrl(targetUrl: string, cleanBase: string): boolean {
+  let target: URL;
+  let base: URL;
+  try {
+    target = new URL(targetUrl);
+    base = new URL(cleanBase);
+  } catch {
+    return false;
+  }
+  if (target.origin === base.origin) return target.protocol === "https:" || target.protocol === "http:";
+  if (target.protocol !== "https:") return false;
+  return !isPrivateOrLocalHost(target.hostname);
+}
+
+async function readBoundedResponseBytes(
+  res: { body?: ReadableStream<Uint8Array> | null; headers?: { get?: (k: string) => string | null }; arrayBuffer: () => Promise<ArrayBuffer> },
+  maxBytes: number
+): Promise<Buffer | null> {
+  const cl = Number(res.headers?.get?.("content-length"));
+  if (Number.isFinite(cl) && cl > maxBytes) return null;
+  if (!res.body || typeof res.body.getReader !== "function") {
+    const ab = await res.arrayBuffer();
+    if (ab.byteLength > maxBytes) return null;
+    return Buffer.from(ab);
+  }
+  const reader = res.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let total = 0;
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    if (!value) continue;
+    total += value.byteLength;
+    if (total > maxBytes) {
+      await reader.cancel().catch(() => {});
+      return null;
+    }
+    chunks.push(value);
+  }
+  return Buffer.concat(chunks, total);
+}
+
 // --- Kokoro-82M (own free Hugging Face Space) -----------------------
 
 export const KOKORO_VOICE = "af_heart";
@@ -330,11 +385,11 @@ export async function callKokoroTts(
         lang: "en-us",
       });
       const url = kokoroAudioUrlFromResult(result, cleanBase);
-      if (!url) return null;
-      const res = await fetch(url, { signal: AbortSignal.timeout(timeoutMs) });
+      if (!url || !isSafeKokoroFetchUrl(url, cleanBase)) return null;
+      const res = await fetch(url, { redirect: "error", signal: AbortSignal.timeout(timeoutMs) });
       if (!res.ok) return null;
-      const buf = Buffer.from(await res.arrayBuffer());
-      return buf.length ? { audio: buf, contentType: "audio/wav" } : null;
+      const buf = await readBoundedResponseBytes(res, MAX_TTS_AUDIO_BYTES);
+      return buf && buf.length ? { audio: buf, contentType: "audio/wav" } : null;
     })(),
     timeoutMs
   );
@@ -377,11 +432,15 @@ export async function callSarvamTts(
       signal: AbortSignal.timeout(timeoutMs),
     });
     if (!res.ok) return null;
+    const cl = Number(res.headers?.get?.("content-length"));
+    if (Number.isFinite(cl) && cl > MAX_SARVAM_JSON_BYTES) return null;
     const body = (await res.json().catch(() => null)) as { audios?: unknown } | null;
     const b64 = Array.isArray(body?.audios) ? body.audios[0] : undefined;
-    if (typeof b64 !== "string" || !b64) return null;
+    if (typeof b64 !== "string" || !b64 || b64.length > MAX_SARVAM_JSON_BYTES) return null;
     const buf = Buffer.from(b64, "base64");
-    return buf.length ? { audio: buf, contentType: "audio/wav" } : null;
+    return buf.length && buf.length <= MAX_TTS_AUDIO_BYTES
+      ? { audio: buf, contentType: "audio/wav" }
+      : null;
   } catch {
     return null;
   }
@@ -403,11 +462,12 @@ export async function callDeepgramTts(
       method: "POST",
       headers: { Authorization: `Token ${apiKey}`, "Content-Type": "application/json" },
       body: JSON.stringify({ text }),
+      redirect: "error",
       signal: AbortSignal.timeout(timeoutMs),
     });
     if (!res.ok) return null;
-    const buf = Buffer.from(await res.arrayBuffer());
-    return buf.length ? { audio: buf, contentType: "audio/mpeg" } : null;
+    const buf = await readBoundedResponseBytes(res, MAX_TTS_AUDIO_BYTES);
+    return buf && buf.length ? { audio: buf, contentType: "audio/mpeg" } : null;
   } catch {
     return null;
   }

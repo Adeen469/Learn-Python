@@ -10,7 +10,7 @@ import {
 } from "@/lib/github-token";
 import { getAuthPrereqs, getSessionUser } from "@/lib/auth-routes";
 import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
-import { checkUserLimit, validateBody } from "@/lib/api-handler";
+import { checkUserLimit, readBoundedJson, validateBody } from "@/lib/api-handler";
 
 // The GitHub token, held on the server (migration 006; audit +
 // expiry in 007).
@@ -70,13 +70,9 @@ export async function POST(req: NextRequest) {
   // does not remove all friction from token overwrite/delete.
   const userBlocked = await checkUserLimit(user.email, "github-token", 10, 60_000);
   if (userBlocked) return userBlocked;
-  let body: unknown;
-  try {
-    body = await req.json();
-  } catch {
-    return NextResponse.json({ error: "Invalid request" }, { status: 400 });
-  }
-  const parsed = validateBody(body, saveTokenSchema, "Invalid request");
+  const bodyRes = await readBoundedJson(req, TOKEN_BODY_MAX_BYTES);
+  if (!bodyRes.ok) return bodyRes.response;
+  const parsed = validateBody(bodyRes.body, saveTokenSchema, "Invalid request");
   if (!parsed.ok) return parsed.response;
   if (!isValidGithubTokenFormat(parsed.data.token)) {
     return NextResponse.json(

@@ -540,7 +540,7 @@ Build the Virtual Tutor around the learner's real activity and the application's
 
 **Never substitute a confident-sounding response for verified context, permission, execution, or results.**
 
-When virtual tutor is active, this will be shown ![alt text](image.png) {it is a reactbits.dev component https://reactbits.dev/animations/strands?speed=2.45&listening=true&colors=afafaf,afafaf,000000,000000,afafaf,afafaf,afafaf&glassSize=0.5&rim=0.7&intensity=0.6&waviness=2.5&energy=1&glow=0.9&taper=1.2&thickness=0.3&amplitude=1.05&saturation=1.05&dispersion=0&spread=1.4} prompt to implement this:
+When virtual tutor is active, this will be shown ![alt text](virtual-tutor-strands.png) {it is a reactbits.dev component https://reactbits.dev/animations/strands?speed=2.45&listening=true&colors=afafaf,afafaf,000000,000000,afafaf,afafaf,afafaf&glassSize=0.5&rim=0.7&intensity=0.6&waviness=2.5&energy=1&glow=0.9&taper=1.2&thickness=0.3&amplitude=1.05&saturation=1.05&dispersion=0&spread=1.4} prompt to implement this:
 ## Integrate the <Strands /> component from React Bits
 
 You are helping integrate an open-source React component into an existing application.

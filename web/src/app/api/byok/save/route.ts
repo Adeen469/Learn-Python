@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { getAuthPrereqs, getSessionUser } from "@/lib/auth-routes";
-import { checkIpLimit, checkUserLimit } from "@/lib/api-handler";
+import { checkIpLimit, checkUserLimit, readBoundedJson } from "@/lib/api-handler";
 import {
   getByokEncryptionSecret,
   isValidByokProvider,
@@ -102,8 +102,7 @@ export async function POST(req: NextRequest) {
     );
   }
   if (userBlocked) return userBlocked;
-  // R2-M13: Content-Length pre-check before req.json() — a huge
-  // body is refused without ever being parsed into memory.
+  // R2-M13 + chunked ceiling: Content-Length pre-check and streaming limit.
   const contentLength = Number(req.headers.get("content-length"));
   if (Number.isFinite(contentLength) && contentLength > BYOK_SAVE_MAX_BODY_BYTES) {
     return NextResponse.json(
@@ -111,12 +110,12 @@ export async function POST(req: NextRequest) {
       { status: 413 }
     );
   }
-  let body: unknown;
-  try {
-    body = await req.json();
-  } catch {
+  const parsedBody = await readBoundedJson(req, BYOK_SAVE_MAX_BODY_BYTES, "Request body is too large.");
+  if (!parsedBody.ok) {
+    if (parsedBody.response.status === 413) return parsedBody.response;
     return NextResponse.json({ error: "Invalid request" }, { status: 400 });
   }
+  const body = parsedBody.body;
   const b = body as Record<string, unknown>;
   if (!isValidByokProvider(b?.provider)) {
     return NextResponse.json({ error: "provider is not valid." }, { status: 400 });

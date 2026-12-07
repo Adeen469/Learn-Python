@@ -105,7 +105,8 @@ test("R3-M2: delete-repo requires an emailed code step-up before deleting", () =
   assert.ok(src.includes("Resource not accessible by personal access token"), "the missing-scope hint must stay");
   assert.ok(src.includes("Only the repo owner can delete it"), "the collaborator hint must stay");
   assert.ok(src.includes("oversizedBodyResponse"), "the body-size guard must stay");
-  assert.ok(src.indexOf("oversizedBodyResponse") < src.indexOf("await req.json()"), "the size check must run before parsing");
+  assert.ok(src.includes("readBoundedJson"), "the chunked body reader must enforce the limit");
+  assert.ok(src.indexOf("oversizedBodyResponse") < src.indexOf("readBoundedJson"), "the size check must run before parsing");
 });
 
 test("R3-M2 send-code: the delete code goes to the session user's verified email", () => {

@@ -631,9 +631,10 @@ test("M17: GitHub POST routes reject oversized bodies before parsing them", () =
   for (const [rel, ceiling] of cases) {
     const src = read(rel);
     assert.ok(src.includes("oversizedBodyResponse"), `${rel} must check the body size`);
+    assert.ok(src.includes("readBoundedJson"), `${rel} must stream-cap the body while parsing`);
     assert.ok(src.includes(ceiling), `${rel} must cap bodies at ${ceiling}`);
     assert.ok(
-      src.indexOf("oversizedBodyResponse") < src.indexOf("await req.json()"),
+      src.indexOf("oversizedBodyResponse") < src.indexOf("readBoundedJson"),
       `${rel} must check the size BEFORE parsing the body`
     );
   }
@@ -730,12 +731,12 @@ test("R2-L12: migration 010 makes the BYOK email citext and adds pending-signup 
 
 test("R2-L21/R2-L23: dompurify is pinned by overrides and next/react ranges are tightened", () => {
   const pkg = JSON.parse(read("package.json"));
-  assert.equal(pkg.overrides?.dompurify, "3.4.17", "dompurify must be pinned to 3.4.17 by overrides");
+  assert.equal(pkg.overrides?.dompurify, "3.5.1", "dompurify must be pinned to patched 3.5.1 by overrides");
   assert.equal(pkg.dependencies.next, "^15.5.29", "next must be ^15.5.29");
   assert.equal(pkg.dependencies.react, "^19.3.1", "react must be ^19.3.1");
   assert.equal(pkg.dependencies["react-dom"], "^19.3.1", "react-dom must be ^19.3.1");
   const lock = JSON.parse(read("package-lock.json"));
-  assert.equal(lock.packages["node_modules/dompurify"]?.version, "3.4.17", "the lockfile must resolve dompurify 3.4.17");
+  assert.equal(lock.packages["node_modules/dompurify"]?.version, "3.5.1", "the lockfile must resolve dompurify 3.5.1");
   assert.equal(lock.packages["node_modules/next"]?.version, "15.5.29", "the lockfile must stay on next 15.5.29");
   assert.equal(lock.packages["node_modules/react"]?.version, "19.3.1", "the lockfile must stay on react 19.3.1");
   assert.ok(
