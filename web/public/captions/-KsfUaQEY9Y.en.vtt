@@ -1,0 +1,1428 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:01.730 align:start position:0%
+ 
+Sometimes <00:00:00.260><c>we </c><00:00:00.520><c>have </c><00:00:00.780><c>a </c><00:00:01.040><c>class, </c><00:00:01.300><c>for </c><00:00:01.560><c>example,</c>
+
+00:00:01.730 --> 00:00:01.740 align:start position:0%
+Sometimes we have a class, for example,
+ 
+
+00:00:01.740 --> 00:00:03.710 align:start position:0%
+Sometimes we have a class, for example,
+we <00:00:02.490><c>have </c><00:00:03.240><c>an</c>
+
+00:00:03.710 --> 00:00:03.720 align:start position:0%
+we have an
+ 
+
+00:00:03.720 --> 00:00:06.410 align:start position:0%
+we have an
+Employee <00:00:04.350><c>class, </c><00:00:04.980><c>and </c><00:00:05.610><c>that </c><00:00:06.240><c>class</c>
+
+00:00:06.410 --> 00:00:06.420 align:start position:0%
+Employee class, and that class
+ 
+
+00:00:06.420 --> 00:00:08.330 align:start position:0%
+Employee class, and that class
+defines <00:00:06.615><c>the </c><00:00:06.810><c>employee, </c><00:00:07.005><c>what </c><00:00:07.200><c>their </c><00:00:07.395><c>employee </c><00:00:07.590><c>ID </c><00:00:07.785><c>is, </c><00:00:07.980><c>what</c>
+
+00:00:08.330 --> 00:00:08.340 align:start position:0%
+defines the employee, what their employee ID is, what
+ 
+
+00:00:08.340 --> 00:00:10.910 align:start position:0%
+defines the employee, what their employee ID is, what
+their <00:00:08.736><c>role </c><00:00:09.132><c>is, </c><00:00:09.528><c>what </c><00:00:09.924><c>their </c><00:00:10.320><c>company</c>
+
+00:00:10.910 --> 00:00:10.920 align:start position:0%
+their role is, what their company
+ 
+
+00:00:10.920 --> 00:00:14.089 align:start position:0%
+their role is, what their company
+name <00:00:11.484><c>is. </c><00:00:12.048><c>Now, </c><00:00:12.612><c>using </c><00:00:13.176><c>this </c><00:00:13.740><c>class,</c>
+
+00:00:14.089 --> 00:00:14.099 align:start position:0%
+name is. Now, using this class,
+ 
+
+00:00:14.099 --> 00:00:16.369 align:start position:0%
+name is. Now, using this class,
+I <00:00:14.416><c>want </c><00:00:14.733><c>to </c><00:00:15.050><c>create </c><00:00:15.367><c>a </c><00:00:15.684><c>new </c><00:00:16.001><c>class </c><00:00:16.318><c>called</c>
+
+00:00:16.369 --> 00:00:16.379 align:start position:0%
+I want to create a new class called
+ 
+
+00:00:16.379 --> 00:00:18.830 align:start position:0%
+I want to create a new class called
+Programmer, <00:00:16.934><c>or </c><00:00:17.489><c>using </c><00:00:18.044><c>this </c><00:00:18.599><c>class,</c>
+
+00:00:18.830 --> 00:00:18.840 align:start position:0%
+Programmer, or using this class,
+ 
+
+00:00:18.840 --> 00:00:20.990 align:start position:0%
+Programmer, or using this class,
+I <00:00:19.042><c>want </c><00:00:19.244><c>to </c><00:00:19.446><c>create </c><00:00:19.648><c>another </c><00:00:19.850><c>class </c><00:00:20.052><c>called </c><00:00:20.254><c>Manager. </c><00:00:20.456><c>The</c>
+
+00:00:20.990 --> 00:00:21.000 align:start position:0%
+I want to create another class called Manager. The
+ 
+
+00:00:21.000 --> 00:00:23.990 align:start position:0%
+I want to create another class called Manager. The
+basic
+
+00:00:23.990 --> 00:00:24.000 align:start position:0%
+basic
+ 
+
+00:00:24.000 --> 00:00:25.970 align:start position:0%
+basic
+methods <00:00:24.210><c>and </c><00:00:24.420><c>properties </c><00:00:24.630><c>of </c><00:00:24.840><c>the </c><00:00:25.050><c>Employee </c><00:00:25.260><c>class </c><00:00:25.470><c>will </c><00:00:25.680><c>remain,</c>
+
+00:00:25.970 --> 00:00:25.980 align:start position:0%
+methods and properties of the Employee class will remain,
+ 
+
+00:00:25.980 --> 00:00:28.370 align:start position:0%
+methods and properties of the Employee class will remain,
+but <00:00:26.220><c>I </c><00:00:26.460><c>want </c><00:00:26.700><c>to </c><00:00:26.940><c>add </c><00:00:27.180><c>some </c><00:00:27.420><c>more </c><00:00:27.660><c>information </c><00:00:27.900><c>to </c><00:00:28.140><c>it.</c>
+
+00:00:28.370 --> 00:00:28.380 align:start position:0%
+but I want to add some more information to it.
+ 
+
+00:00:28.380 --> 00:00:30.290 align:start position:0%
+but I want to add some more information to it.
+For <00:00:28.840><c>example, </c><00:00:29.300><c>I </c><00:00:29.760><c>will</c>
+
+00:00:30.290 --> 00:00:30.300 align:start position:0%
+For example, I will
+ 
+
+00:00:30.300 --> 00:00:31.970 align:start position:0%
+For example, I will
+add <00:00:30.720><c>to </c><00:00:31.140><c>Programmer </c><00:00:31.560><c>what</c>
+
+00:00:31.970 --> 00:00:31.980 align:start position:0%
+add to Programmer what
+ 
+
+00:00:31.980 --> 00:00:34.430 align:start position:0%
+add to Programmer what
+programming <00:00:32.448><c>language </c><00:00:32.916><c>that </c><00:00:33.384><c>person </c><00:00:33.852><c>uses, </c><00:00:34.320><c>such</c>
+
+00:00:34.430 --> 00:00:34.440 align:start position:0%
+programming language that person uses, such
+ 
+
+00:00:34.440 --> 00:00:36.830 align:start position:0%
+programming language that person uses, such
+information. <00:00:35.490><c>So, </c><00:00:36.540><c>how</c>
+
+00:00:36.830 --> 00:00:39.290 align:start position:0%
+information. So, how
+ 
+
+00:00:39.290 --> 00:00:41.389 align:start position:0%
+ 
+ 
+
+00:00:41.389 --> 00:00:44.150 align:start position:0%
+ 
+ 
+
+00:00:44.150 --> 00:00:44.160 align:start position:0%
+ 
+ 
+
+00:00:44.160 --> 00:00:46.190 align:start position:0%
+ 
+can <00:00:44.257><c>I </c><00:00:44.354><c>extend </c><00:00:44.451><c>my </c><00:00:44.548><c>existing </c><00:00:44.645><c>class, </c><00:00:44.742><c>which </c><00:00:44.839><c>I </c><00:00:44.936><c>created </c><00:00:45.033><c>with </c><00:00:45.130><c>great </c><00:00:45.227><c>effort, </c><00:00:45.324><c>called </c><00:00:45.421><c>Employee, </c><00:00:45.518><c>and </c><00:00:45.615><c>create </c><00:00:45.712><c>a </c><00:00:45.809><c>new </c><00:00:45.906><c>class </c><00:00:46.003><c>called</c>
+
+00:00:46.190 --> 00:00:46.200 align:start position:0%
+can I extend my existing class, which I created with great effort, called Employee, and create a new class called
+ 
+
+00:00:46.200 --> 00:00:50.290 align:start position:0%
+can I extend my existing class, which I created with great effort, called Employee, and create a new class called
+Programmer <00:00:46.830><c>or </c><00:00:47.460><c>Manager</c>
+
+00:00:50.290 --> 00:00:50.300 align:start position:0%
+ 
+ 
+
+00:00:50.300 --> 00:00:53.569 align:start position:0%
+ 
+on <00:00:50.543><c>the </c><00:00:50.786><c>screen. </c><00:00:51.029><c>And </c><00:00:51.272><c>let's </c><00:00:51.515><c>see </c><00:00:51.758><c>all </c><00:00:52.001><c>of </c><00:00:52.244><c>this </c><00:00:52.487><c>in </c><00:00:52.730><c>the </c><00:00:52.973><c>text.</c>
+
+00:00:53.569 --> 00:00:53.579 align:start position:0%
+on the screen. And let's see all of this in the text.
+ 
+
+00:00:53.579 --> 00:00:54.870 align:start position:0%
+on the screen. And let's see all of this in the text.
+
+
+00:00:54.870 --> 00:00:54.880 align:start position:0%
+ 
+ 
+
+00:00:54.880 --> 00:01:02.990 align:start position:0%
+ 
+[Music] The
+
+00:01:02.990 --> 00:01:03.000 align:start position:0%
+[Music] The
+ 
+
+00:01:03.000 --> 00:01:05.090 align:start position:0%
+[Music] The
+concept <00:01:03.320><c>I'm </c><00:01:03.640><c>going </c><00:01:03.960><c>to </c><00:01:04.280><c>explain </c><00:01:04.600><c>today </c><00:01:04.920><c>is</c>
+
+00:01:05.090 --> 00:01:05.100 align:start position:0%
+concept I'm going to explain today is
+ 
+
+00:01:05.100 --> 00:01:07.370 align:start position:0%
+concept I'm going to explain today is
+a <00:01:05.430><c>very </c><00:01:05.760><c>important </c><00:01:06.090><c>concept </c><00:01:06.420><c>of </c><00:01:06.750><c>object </c><00:01:07.080><c>programming,</c>
+
+00:01:07.370 --> 00:01:07.380 align:start position:0%
+a very important concept of object programming,
+ 
+
+00:01:07.380 --> 00:01:09.770 align:start position:0%
+a very important concept of object programming,
+and <00:01:08.429><c>you </c><00:01:09.478><c>should</c>
+
+00:01:09.770 --> 00:01:09.780 align:start position:0%
+and you should
+ 
+
+00:01:09.780 --> 00:01:12.530 align:start position:0%
+and you should
+definitely <00:01:10.157><c>know </c><00:01:10.534><c>that </c><00:01:10.911><c>concept.  </c><00:01:11.288><c>The </c><00:01:11.665><c>concept </c><00:01:12.042><c>of </c><00:01:12.419><c>inheritance:</c>
+
+00:01:12.530 --> 00:01:12.540 align:start position:0%
+definitely know that concept.  The concept of inheritance:
+ 
+
+00:01:12.540 --> 00:01:14.810 align:start position:0%
+definitely know that concept.  The concept of inheritance:
+If <00:01:14.400><c>you</c>
+
+00:01:14.810 --> 00:01:14.820 align:start position:0%
+If you
+ 
+
+00:01:14.820 --> 00:01:16.250 align:start position:0%
+If you
+want <00:01:15.017><c>to </c><00:01:15.214><c>become </c><00:01:15.411><c>a </c><00:01:15.608><c>successful </c><00:01:15.805><c>Poison </c><00:01:16.002><c>developer, </c><00:01:16.199><c>then</c>
+
+00:01:16.250 --> 00:01:16.260 align:start position:0%
+want to become a successful Poison developer, then
+ 
+
+00:01:16.260 --> 00:01:18.649 align:start position:0%
+want to become a successful Poison developer, then
+you <00:01:16.610><c>must </c><00:01:16.960><c>know </c><00:01:17.310><c>this </c><00:01:17.660><c>concept. </c><00:01:18.010><c>So, </c><00:01:18.360><c>let's</c>
+
+00:01:18.649 --> 00:01:18.659 align:start position:0%
+you must know this concept. So, let's
+ 
+
+00:01:18.659 --> 00:01:20.210 align:start position:0%
+you must know this concept. So, let's
+start <00:01:18.869><c>without </c><00:01:19.079><c>any </c><00:01:19.289><c>fuss. </c><00:01:19.499><c>Let's </c><00:01:19.709><c>start </c><00:01:19.919><c>with</c>
+
+00:01:20.210 --> 00:01:20.220 align:start position:0%
+start without any fuss. Let's start with
+ 
+
+00:01:20.220 --> 00:01:21.830 align:start position:0%
+start without any fuss. Let's start with
+this <00:01:20.610><c>concept. </c><00:01:21.000><c>Let's </c><00:01:21.390><c>say </c><00:01:21.780><c>I</c>
+
+00:01:21.830 --> 00:01:21.840 align:start position:0%
+this concept. Let's say I
+ 
+
+00:01:21.840 --> 00:01:24.469 align:start position:0%
+this concept. Let's say I
+wrote <00:01:22.240><c>a </c><00:01:22.640><c>class </c><00:01:23.040><c>here. </c><00:01:23.440><c>I </c><00:01:23.840><c>said </c><00:01:24.240><c>I</c>
+
+00:01:24.469 --> 00:01:24.479 align:start position:0%
+wrote a class here. I said I
+ 
+
+00:01:24.479 --> 00:01:26.630 align:start position:0%
+wrote a class here. I said I
+want <00:01:24.676><c>to </c><00:01:24.873><c>create </c><00:01:25.070><c>a </c><00:01:25.267><c>class </c><00:01:25.464><c>called </c><00:01:25.661><c>Employee. </c><00:01:25.858><c>Okay,</c>
+
+00:01:26.630 --> 00:01:26.640 align:start position:0%
+want to create a class called Employee. Okay,
+ 
+
+00:01:26.640 --> 00:01:28.249 align:start position:0%
+want to create a class called Employee. Okay,
+I <00:01:26.880><c>worked </c><00:01:27.120><c>hard </c><00:01:27.360><c>and </c><00:01:27.600><c>said, </c><00:01:27.840><c>brother, </c><00:01:28.080><c>I</c>
+
+00:01:28.249 --> 00:01:28.259 align:start position:0%
+I worked hard and said, brother, I
+ 
+
+00:01:28.259 --> 00:01:30.890 align:start position:0%
+I worked hard and said, brother, I
+need <00:01:28.601><c>the </c><00:01:28.943><c>name </c><00:01:29.285><c>of </c><00:01:29.627><c>the </c><00:01:29.969><c>employee. </c><00:01:30.311><c>Okay, </c><00:01:30.653><c>I</c>
+
+00:01:30.890 --> 00:01:30.900 align:start position:0%
+need the name of the employee. Okay, I
+ 
+
+00:01:30.900 --> 00:01:34.130 align:start position:0%
+need the name of the employee. Okay, I
+said <00:01:31.026><c>here, </c><00:01:31.152><c>I </c><00:01:31.278><c>need </c><00:01:31.404><c>the </c><00:01:31.530><c>name </c><00:01:31.656><c>of </c><00:01:31.782><c>the </c><00:01:31.908><c>employee. </c><00:01:32.034><c>I </c><00:01:32.160><c>need </c><00:01:32.286><c>the </c><00:01:32.412><c>name </c><00:01:32.538><c>of </c><00:01:32.664><c>the </c><00:01:32.790><c>employee. </c><00:01:32.916><c>I </c><00:01:33.042><c>need </c><00:01:33.168><c>the </c><00:01:33.294><c>name. </c><00:01:33.420><c>I</c>
+
+00:01:34.130 --> 00:01:34.140 align:start position:0%
+said here, I need the name of the employee. I need the name of the employee. I need the name. I
+ 
+
+00:01:34.140 --> 00:01:36.950 align:start position:0%
+said here, I need the name of the employee. I need the name of the employee. I need the name. I
+generate <00:01:34.680><c>an </c><00:01:35.220><c>ID </c><00:01:35.760><c>for </c><00:01:36.300><c>it. </c><00:01:36.840><c>There</c>
+
+00:01:36.950 --> 00:01:38.990 align:start position:0%
+generate an ID for it. There
+ 
+
+00:01:38.990 --> 00:01:39.000 align:start position:0%
+ 
+ 
+
+00:01:39.000 --> 00:01:40.670 align:start position:0%
+ 
+could <00:01:39.156><c>be </c><00:01:39.312><c>a </c><00:01:39.468><c>lot </c><00:01:39.624><c>of </c><00:01:39.780><c>details </c><00:01:39.936><c>about </c><00:01:40.092><c>it, </c><00:01:40.248><c>but </c><00:01:40.404><c>I'm </c><00:01:40.560><c>keeping</c>
+
+00:01:40.670 --> 00:01:40.680 align:start position:0%
+could be a lot of details about it, but I'm keeping
+ 
+
+00:01:40.680 --> 00:01:43.010 align:start position:0%
+could be a lot of details about it, but I'm keeping
+things <00:01:41.020><c>simple </c><00:01:41.360><c>here. </c><00:01:41.700><c>I'm </c><00:01:42.040><c>going </c><00:01:42.380><c>to </c><00:01:42.720><c>say,</c>
+
+00:01:43.010 --> 00:01:43.020 align:start position:0%
+things simple here. I'm going to say,
+ 
+
+00:01:43.020 --> 00:01:45.230 align:start position:0%
+things simple here. I'm going to say,
+self.name. <00:01:43.270><c>Set </c><00:01:43.520><c>this </c><00:01:43.770><c>equal </c><00:01:44.020><c>to </c><00:01:44.270><c>name. </c><00:01:44.520><c>And</c>
+
+00:01:45.230 --> 00:01:45.240 align:start position:0%
+self.name. Set this equal to name. And
+ 
+
+00:01:45.240 --> 00:01:47.510 align:start position:0%
+self.name. Set this equal to name. And
+just <00:01:45.660><c>set </c><00:01:46.080><c>this </c><00:01:46.500><c>equal </c><00:01:46.920><c>to </c><00:01:47.340><c>id.</c>
+
+00:01:47.510 --> 00:01:47.520 align:start position:0%
+just set this equal to id.
+ 
+
+00:01:47.520 --> 00:01:50.630 align:start position:0%
+just set this equal to id.
+Okay, <00:01:47.931><c>I'm </c><00:01:48.342><c>going </c><00:01:48.753><c>to </c><00:01:49.164><c>create </c><00:01:49.575><c>some </c><00:01:49.986><c>utility </c><00:01:50.397><c>methods,</c>
+
+00:01:50.630 --> 00:01:50.640 align:start position:0%
+Okay, I'm going to create some utility methods,
+ 
+
+00:01:50.640 --> 00:01:53.330 align:start position:0%
+Okay, I'm going to create some utility methods,
+like <00:01:51.059><c>I </c><00:01:51.478><c>created </c><00:01:51.897><c>a </c><00:01:52.316><c>method </c><00:01:52.735><c>called </c><00:01:53.154><c>showDetails.</c>
+
+00:01:53.330 --> 00:01:53.340 align:start position:0%
+like I created a method called showDetails.
+ 
+
+00:01:53.340 --> 00:01:55.910 align:start position:0%
+like I created a method called showDetails.
+And <00:01:54.180><c>inside </c><00:01:55.020><c>that, </c><00:01:55.860><c>I</c>
+
+00:01:55.910 --> 00:01:55.920 align:start position:0%
+And inside that, I
+ 
+
+00:01:55.920 --> 00:01:57.469 align:start position:0%
+And inside that, I
+want <00:01:56.073><c>to </c><00:01:56.226><c>show </c><00:01:56.379><c>the </c><00:01:56.532><c>details </c><00:01:56.685><c>of </c><00:01:56.838><c>the </c><00:01:56.991><c>employee. </c><00:01:57.144><c>So, </c><00:01:57.297><c>I</c>
+
+00:01:57.469 --> 00:01:57.479 align:start position:0%
+want to show the details of the employee. So, I
+ 
+
+00:01:57.479 --> 00:01:59.210 align:start position:0%
+want to show the details of the employee. So, I
+simply <00:01:57.939><c>printed </c><00:01:58.399><c>a </c><00:01:58.859><c>string</c>
+
+00:01:59.210 --> 00:01:59.220 align:start position:0%
+simply printed a string
+ 
+
+00:01:59.220 --> 00:02:03.310 align:start position:0%
+simply printed a string
+and <00:01:59.784><c>added </c><00:02:00.348><c>the </c><00:02:00.912><c>name </c><00:02:01.476><c>of </c><00:02:02.040><c>the</c>
+
+00:02:03.310 --> 00:02:03.320 align:start position:0%
+and added the name of the
+ 
+
+00:02:03.320 --> 00:02:06.350 align:start position:0%
+and added the name of the
+employee. <00:02:03.533><c>And </c><00:02:03.746><c>here, </c><00:02:03.959><c>let's </c><00:02:04.172><c>say, </c><00:02:04.385><c>I'm </c><00:02:04.598><c>going </c><00:02:04.811><c>to </c><00:02:05.024><c>put </c><00:02:05.237><c>its </c><00:02:05.450><c>ID </c><00:02:05.663><c>by </c><00:02:05.876><c>calling</c>
+
+00:02:06.350 --> 00:02:06.360 align:start position:0%
+employee. And here, let's say, I'm going to put its ID by calling
+ 
+
+00:02:06.360 --> 00:02:09.650 align:start position:0%
+employee. And here, let's say, I'm going to put its ID by calling
+self.id. <00:02:09.479><c>And</c>
+
+00:02:09.650 --> 00:02:09.660 align:start position:0%
+self.id. And
+ 
+
+00:02:09.660 --> 00:02:11.990 align:start position:0%
+self.id. And
+what <00:02:09.801><c>am </c><00:02:09.942><c>I </c><00:02:10.083><c>going </c><00:02:10.224><c>to </c><00:02:10.365><c>write </c><00:02:10.506><c>here </c><00:02:10.647><c>by </c><00:02:10.788><c>doing </c><00:02:10.929><c>this?  </c><00:02:11.070><c>Self-add </c><00:02:11.211><c>name, </c><00:02:11.352><c>okay, </c><00:02:11.493><c>it's </c><00:02:11.634><c>a</c>
+
+00:02:11.990 --> 00:02:12.000 align:start position:0%
+what am I going to write here by doing this?  Self-add name, okay, it's a
+ 
+
+00:02:12.000 --> 00:02:13.910 align:start position:0%
+what am I going to write here by doing this?  Self-add name, okay, it's a
+very <00:02:12.579><c>simple </c><00:02:13.158><c>thing, </c><00:02:13.737><c>I</c>
+
+00:02:13.910 --> 00:02:13.920 align:start position:0%
+very simple thing, I
+ 
+
+00:02:13.920 --> 00:02:15.890 align:start position:0%
+very simple thing, I
+can <00:02:14.210><c>create </c><00:02:14.500><c>a </c><00:02:14.790><c>new </c><00:02:15.080><c>employee, </c><00:02:15.370><c>let's </c><00:02:15.660><c>say</c>
+
+00:02:15.890 --> 00:02:15.900 align:start position:0%
+can create a new employee, let's say
+ 
+
+00:02:15.900 --> 00:02:21.010 align:start position:0%
+can create a new employee, let's say
+what <00:02:16.189><c>is </c><00:02:16.478><c>the </c><00:02:16.767><c>name </c><00:02:17.056><c>of </c><00:02:17.345><c>that </c><00:02:17.634><c>employee, </c><00:02:17.923><c>Mallu, </c><00:02:18.212><c>simply </c><00:02:18.501><c>his </c><00:02:18.790><c>name </c><00:02:19.079><c>is</c>
+
+00:02:21.010 --> 00:02:21.020 align:start position:0%
+what is the name of that employee, Mallu, simply his name is
+ 
+
+00:02:21.020 --> 00:02:24.050 align:start position:0%
+what is the name of that employee, Mallu, simply his name is
+Rohan <00:02:21.337><c>Das, </c><00:02:21.654><c>okay, </c><00:02:21.971><c>this </c><00:02:22.288><c>is </c><00:02:22.605><c>the </c><00:02:22.922><c>name </c><00:02:23.239><c>of </c><00:02:23.556><c>that </c><00:02:23.873><c>employee,</c>
+
+00:02:24.050 --> 00:02:24.060 align:start position:0%
+Rohan Das, okay, this is the name of that employee,
+ 
+
+00:02:24.060 --> 00:02:26.690 align:start position:0%
+Rohan Das, okay, this is the name of that employee,
+let's <00:02:24.330><c>say </c><00:02:24.600><c>and </c><00:02:24.870><c>now </c><00:02:25.140><c>what </c><00:02:25.410><c>I'm </c><00:02:25.680><c>doing </c><00:02:25.950><c>is </c><00:02:26.220><c>this</c>
+
+00:02:26.690 --> 00:02:26.700 align:start position:0%
+let's say and now what I'm doing is this
+ 
+
+00:02:26.700 --> 00:02:28.430 align:start position:0%
+let's say and now what I'm doing is this
+name <00:02:26.893><c>is </c><00:02:27.086><c>Rohan </c><00:02:27.279><c>Das, </c><00:02:27.472><c>and </c><00:02:27.665><c>I'm </c><00:02:27.858><c>giving </c><00:02:28.051><c>him </c><00:02:28.244><c>an </c><00:02:28.437><c>ID,</c>
+
+00:02:28.430 --> 00:02:28.440 align:start position:0%
+name is Rohan Das, and I'm giving him an ID,
+ 
+
+00:02:28.440 --> 00:02:31.430 align:start position:0%
+name is Rohan Das, and I'm giving him an ID,
+420, <00:02:29.015><c>okay, </c><00:02:29.590><c>this </c><00:02:30.165><c>ID </c><00:02:30.740><c>was </c><00:02:31.315><c>generated</c>
+
+00:02:31.430 --> 00:02:31.440 align:start position:0%
+420, okay, this ID was generated
+ 
+
+00:02:31.440 --> 00:02:33.050 align:start position:0%
+420, okay, this ID was generated
+automatically, <00:02:32.819><c>I</c>
+
+00:02:33.050 --> 00:02:33.060 align:start position:0%
+automatically, I
+ 
+
+00:02:33.060 --> 00:02:34.610 align:start position:0%
+automatically, I
+generated <00:02:33.420><c>it </c><00:02:33.780><c>using </c><00:02:34.140><c>a </c><00:02:34.500><c>system,</c>
+
+00:02:34.610 --> 00:02:34.620 align:start position:0%
+generated it using a system,
+ 
+
+00:02:34.620 --> 00:02:37.309 align:start position:0%
+generated it using a system,
+sorry, <00:02:34.893><c>Ronbus, </c><00:02:35.166><c>now </c><00:02:35.439><c>if </c><00:02:35.712><c>I </c><00:02:35.985><c>run </c><00:02:36.258><c>this, </c><00:02:36.531><c>what </c><00:02:36.804><c>will </c><00:02:37.077><c>happen,</c>
+
+00:02:37.309 --> 00:02:40.070 align:start position:0%
+sorry, Ronbus, now if I run this, what will happen,
+ 
+
+00:02:40.070 --> 00:02:40.080 align:start position:0%
+ 
+ 
+
+00:02:40.080 --> 00:02:42.410 align:start position:0%
+ 
+nothing <00:02:40.335><c>will </c><00:02:40.590><c>happen, </c><00:02:40.845><c>will </c><00:02:41.100><c>the </c><00:02:41.355><c>update </c><00:02:41.610><c>be </c><00:02:41.865><c>created, </c><00:02:42.120><c>but</c>
+
+00:02:42.410 --> 00:02:42.420 align:start position:0%
+nothing will happen, will the update be created, but
+ 
+
+00:02:42.420 --> 00:02:44.570 align:start position:0%
+nothing will happen, will the update be created, but
+if <00:02:42.839><c>I </c><00:02:43.258><c>run </c><00:02:43.677><c>show </c><00:02:44.096><c>details </c><00:02:44.515><c>here,</c>
+
+00:02:44.570 --> 00:02:44.580 align:start position:0%
+if I run show details here,
+ 
+
+00:02:44.580 --> 00:02:46.550 align:start position:0%
+if I run show details here,
+then <00:02:44.900><c>definitely </c><00:02:45.220><c>a </c><00:02:45.540><c>lot </c><00:02:45.860><c>will </c><00:02:46.180><c>happen, </c><00:02:46.500><c>so</c>
+
+00:02:46.550 --> 00:02:46.560 align:start position:0%
+then definitely a lot will happen, so
+ 
+
+00:02:46.560 --> 00:02:48.710 align:start position:0%
+then definitely a lot will happen, so
+if <00:02:46.814><c>I </c><00:02:47.068><c>run </c><00:02:47.322><c>this, </c><00:02:47.576><c>then </c><00:02:47.830><c>its </c><00:02:48.084><c>details </c><00:02:48.338><c>will </c><00:02:48.592><c>be</c>
+
+00:02:48.710 --> 00:02:48.720 align:start position:0%
+if I run this, then its details will be
+ 
+
+00:02:48.720 --> 00:02:50.990 align:start position:0%
+if I run this, then its details will be
+shown <00:02:48.915><c>to </c><00:02:49.110><c>me, </c><00:02:49.305><c>that </c><00:02:49.500><c>is, </c><00:02:49.695><c>the </c><00:02:49.890><c>name </c><00:02:50.085><c>of </c><00:02:50.280><c>employee</c>
+
+00:02:50.990 --> 00:02:51.000 align:start position:0%
+shown to me, that is, the name of employee
+ 
+
+00:02:51.000 --> 00:02:53.750 align:start position:0%
+shown to me, that is, the name of employee
+420, <00:02:51.440><c>Rohan </c><00:02:51.880><c>Da, </c><00:02:52.320><c>let's </c><00:02:52.760><c>authorize </c><00:02:53.200><c>it, </c><00:02:53.640><c>what</c>
+
+00:02:53.750 --> 00:02:53.760 align:start position:0%
+420, Rohan Da, let's authorize it, what
+ 
+
+00:02:53.760 --> 00:02:55.490 align:start position:0%
+420, Rohan Da, let's authorize it, what
+kind <00:02:54.083><c>of </c><00:02:54.406><c>ID </c><00:02:54.729><c>is </c><00:02:55.052><c>this, </c><00:02:55.375><c>our</c>
+
+00:02:55.490 --> 00:02:55.500 align:start position:0%
+kind of ID is this, our
+ 
+
+00:02:55.500 --> 00:02:58.550 align:start position:0%
+kind of ID is this, our
+system <00:02:55.755><c>is </c><00:02:56.010><c>generating, </c><00:02:56.265><c>let's </c><00:02:56.520><c>make </c><00:02:56.775><c>it </c><00:02:57.030><c>400, </c><00:02:57.285><c>let's </c><00:02:57.540><c>make </c><00:02:57.795><c>it </c><00:02:58.050><c>400, </c><00:02:58.305><c>okay, </c><00:02:58.560><c>so</c>
+
+00:02:58.550 --> 00:02:58.560 align:start position:0%
+system is generating, let's make it 400, let's make it 400, okay, so
+ 
+
+00:02:58.560 --> 00:03:01.430 align:start position:0%
+system is generating, let's make it 400, let's make it 400, okay, so
+here, <00:02:58.954><c>look, </c><00:02:59.348><c>name </c><00:02:59.742><c>of </c><00:03:00.136><c>employee </c><00:03:00.530><c>400, </c><00:03:00.924><c>this </c><00:03:01.318><c>is</c>
+
+00:03:01.430 --> 00:03:01.440 align:start position:0%
+here, look, name of employee 400, this is
+ 
+
+00:03:01.440 --> 00:03:03.530 align:start position:0%
+here, look, name of employee 400, this is
+Rohan <00:03:01.812><c>Das, </c><00:03:02.184><c>like </c><00:03:02.556><c>this, </c><00:03:02.928><c>can </c><00:03:03.300><c>I</c>
+
+00:03:03.530 --> 00:03:03.540 align:start position:0%
+Rohan Das, like this, can I
+ 
+
+00:03:03.540 --> 00:03:05.150 align:start position:0%
+Rohan Das, like this, can I
+create <00:03:03.666><c>50-60 </c><00:03:03.792><c>employees, </c><00:03:03.918><c>so </c><00:03:04.044><c>if </c><00:03:04.170><c>I  </c><00:03:04.296><c>If </c><00:03:04.422><c>I </c><00:03:04.548><c>want, </c><00:03:04.674><c>I </c><00:03:04.800><c>can</c>
+
+00:03:05.150 --> 00:03:05.160 align:start position:0%
+create 50-60 employees, so if I  If I want, I can
+ 
+
+00:03:05.160 --> 00:03:07.070 align:start position:0%
+create 50-60 employees, so if I  If I want, I can
+create <00:03:05.531><c>50-60 </c><00:03:05.902><c>employees </c><00:03:06.273><c>here. </c><00:03:06.644><c>There's </c><00:03:07.015><c>no</c>
+
+00:03:07.070 --> 00:03:07.080 align:start position:0%
+create 50-60 employees here. There's no
+ 
+
+00:03:07.080 --> 00:03:09.770 align:start position:0%
+create 50-60 employees here. There's no
+doubt <00:03:07.322><c>about </c><00:03:07.564><c>that </c><00:03:07.806><c>right </c><00:03:08.048><c>now. </c><00:03:08.290><c>Okay, </c><00:03:08.532><c>and </c><00:03:08.774><c>if</c>
+
+00:03:09.770 --> 00:03:09.780 align:start position:0%
+doubt about that right now. Okay, and if
+ 
+
+00:03:09.780 --> 00:03:11.270 align:start position:0%
+doubt about that right now. Okay, and if
+you <00:03:09.852><c>guys </c><00:03:09.924><c>don't </c><00:03:09.996><c>want </c><00:03:10.068><c>it </c><00:03:10.140><c>right </c><00:03:10.212><c>now, </c><00:03:10.284><c>I </c><00:03:10.356><c>can </c><00:03:10.428><c>create </c><00:03:10.500><c>these </c><00:03:10.572><c>in </c><00:03:10.644><c>groups </c><00:03:10.716><c>of </c><00:03:10.788><c>three </c><00:03:10.860><c>or</c>
+
+00:03:11.270 --> 00:03:11.280 align:start position:0%
+you guys don't want it right now, I can create these in groups of three or
+ 
+
+00:03:11.280 --> 00:03:13.910 align:start position:0%
+you guys don't want it right now, I can create these in groups of three or
+four. <00:03:12.299><c>Okay, </c><00:03:13.318><c>I</c>
+
+00:03:13.910 --> 00:03:13.920 align:start position:0%
+four. Okay, I
+ 
+
+00:03:13.920 --> 00:03:16.130 align:start position:0%
+four. Okay, I
+can <00:03:14.030><c>also </c><00:03:14.140><c>make </c><00:03:14.250><c>a </c><00:03:14.360><c>list </c><00:03:14.470><c>of </c><00:03:14.580><c>them.</c>
+
+00:03:16.130 --> 00:03:16.140 align:start position:0%
+can also make a list of them.
+ 
+
+00:03:16.140 --> 00:03:18.890 align:start position:0%
+can also make a list of them.
+I'll <00:03:16.464><c>upload </c><00:03:16.788><c>it </c><00:03:17.112><c>to </c><00:03:17.436><c>YouTube </c><00:03:17.760><c>here.</c>
+
+00:03:18.890 --> 00:03:18.900 align:start position:0%
+I'll upload it to YouTube here.
+ 
+
+00:03:18.900 --> 00:03:22.809 align:start position:0%
+I'll upload it to YouTube here.
+I'll <00:03:19.426><c>hack </c><00:03:19.952><c>it </c><00:03:20.478><c>here.</c>
+
+00:03:22.809 --> 00:03:22.819 align:start position:0%
+I'll hack it here.
+ 
+
+00:03:22.819 --> 00:03:26.390 align:start position:0%
+I'll hack it here.
+Okay, <00:03:23.499><c>so </c><00:03:24.179><c>you </c><00:03:24.859><c>guys </c><00:03:25.539><c>see, </c><00:03:26.219><c>by</c>
+
+00:03:26.390 --> 00:03:26.400 align:start position:0%
+Okay, so you guys see, by
+ 
+
+00:03:26.400 --> 00:03:30.830 align:start position:0%
+Okay, so you guys see, by
+doing <00:03:26.914><c>this, </c><00:03:27.428><c>the </c><00:03:27.942><c>details </c><00:03:28.456><c>of </c><00:03:28.970><c>Rohan </c><00:03:29.484><c>Das </c><00:03:29.998><c>and</c>
+
+00:03:30.830 --> 00:03:30.840 align:start position:0%
+doing this, the details of Rohan Das and
+ 
+
+00:03:30.840 --> 00:03:32.630 align:start position:0%
+doing this, the details of Rohan Das and
+Harry <00:03:31.130><c>will </c><00:03:31.420><c>be </c><00:03:31.710><c>added </c><00:03:32.000><c>here. </c><00:03:32.290><c>Okay, </c><00:03:32.580><c>so</c>
+
+00:03:32.630 --> 00:03:32.640 align:start position:0%
+Harry will be added here. Okay, so
+ 
+
+00:03:32.640 --> 00:03:35.570 align:start position:0%
+Harry will be added here. Okay, so
+no <00:03:32.896><c>surprise </c><00:03:33.152><c>there. </c><00:03:33.408><c>Now, </c><00:03:33.664><c>let's </c><00:03:33.920><c>assume </c><00:03:34.176><c>this </c><00:03:34.432><c>class </c><00:03:34.688><c>is </c><00:03:34.944><c>already </c><00:03:35.200><c>a </c><00:03:35.456><c>ready-made</c>
+
+00:03:35.570 --> 00:03:35.580 align:start position:0%
+no surprise there. Now, let's assume this class is already a ready-made
+ 
+
+00:03:35.580 --> 00:03:39.470 align:start position:0%
+no surprise there. Now, let's assume this class is already a ready-made
+class, <00:03:36.311><c>and </c><00:03:37.042><c>he </c><00:03:37.773><c>has </c><00:03:38.504><c>this </c><00:03:39.235><c>class.</c>
+
+00:03:39.470 --> 00:03:39.480 align:start position:0%
+class, and he has this class.
+ 
+
+00:03:39.480 --> 00:03:41.750 align:start position:0%
+class, and he has this class.
+What <00:03:39.788><c>has </c><00:03:40.096><c>he </c><00:03:40.404><c>got? </c><00:03:40.712><c>He </c><00:03:41.020><c>has </c><00:03:41.328><c>it </c><00:03:41.636><c>already.</c>
+
+00:03:41.750 --> 00:03:41.760 align:start position:0%
+What has he got? He has it already.
+ 
+
+00:03:41.760 --> 00:03:44.449 align:start position:0%
+What has he got? He has it already.
+He <00:03:42.620><c>has </c><00:03:43.480><c>it </c><00:03:44.340><c>already.</c>
+
+00:03:44.449 --> 00:03:44.459 align:start position:0%
+He has it already.
+ 
+
+00:03:44.459 --> 00:03:47.210 align:start position:0%
+He has it already.
+Now, <00:03:44.688><c>if </c><00:03:44.917><c>someone </c><00:03:45.146><c>says </c><00:03:45.375><c>in </c><00:03:45.604><c>the </c><00:03:45.833><c>middle, </c><00:03:46.062><c>"Brother, </c><00:03:46.291><c>I </c><00:03:46.520><c>want </c><00:03:46.749><c>to </c><00:03:46.978><c>get</c>
+
+00:03:47.210 --> 00:03:47.220 align:start position:0%
+Now, if someone says in the middle, "Brother, I want to get
+ 
+
+00:03:47.220 --> 00:03:50.149 align:start position:0%
+Now, if someone says in the middle, "Brother, I want to get
+this <00:03:47.607><c>class </c><00:03:47.994><c>changed </c><00:03:48.381><c>and </c><00:03:48.768><c>programmed </c><00:03:49.155><c>to</c>
+
+00:03:50.149 --> 00:03:50.159 align:start position:0%
+this class changed and programmed to
+ 
+
+00:03:50.159 --> 00:03:52.250 align:start position:0%
+this class changed and programmed to
+name <00:03:50.433><c>it," </c><00:03:50.707><c>then </c><00:03:50.981><c>whoever </c><00:03:51.255><c>is </c><00:03:51.529><c>doing </c><00:03:51.803><c>this </c><00:03:52.077><c>will</c>
+
+00:03:52.250 --> 00:03:52.260 align:start position:0%
+name it," then whoever is doing this will
+ 
+
+00:03:52.260 --> 00:03:53.990 align:start position:0%
+name it," then whoever is doing this will
+say, <00:03:53.069><c>"Brother, </c><00:03:53.878><c>we</c>
+
+00:03:53.990 --> 00:03:54.000 align:start position:0%
+say, "Brother, we
+ 
+
+00:03:54.000 --> 00:03:55.809 align:start position:0%
+say, "Brother, we
+created <00:03:54.142><c>the </c><00:03:54.284><c>entire </c><00:03:54.426><c>code </c><00:03:54.568><c>base </c><00:03:54.710><c>with </c><00:03:54.852><c>the </c><00:03:54.994><c>name </c><00:03:55.136><c>'Employee,'</c>
+
+00:03:55.809 --> 00:03:55.819 align:start position:0%
+created the entire code base with the name 'Employee,'
+ 
+
+00:03:55.819 --> 00:03:59.210 align:start position:0%
+created the entire code base with the name 'Employee,'
+what's <00:03:56.319><c>the </c><00:03:56.819><c>joke </c><00:03:57.319><c>of </c><00:03:57.819><c>9,000 </c><00:03:58.319><c>lines?</c>
+
+00:03:59.210 --> 00:03:59.220 align:start position:0%
+what's the joke of 9,000 lines?
+ 
+
+00:03:59.220 --> 00:04:01.850 align:start position:0%
+what's the joke of 9,000 lines?
+You <00:03:59.512><c>will </c><00:03:59.804><c>want </c><00:04:00.096><c>to </c><00:04:00.388><c>change </c><00:04:00.680><c>this. </c><00:04:00.972><c>You'll </c><00:04:01.264><c>think, </c><00:04:01.556><c>'</c>
+
+00:04:01.850 --> 00:04:01.860 align:start position:0%
+You will want to change this. You'll think, '
+ 
+
+00:04:01.860 --> 00:04:03.410 align:start position:0%
+You will want to change this. You'll think, '
+Hey, <00:04:02.013><c>let's </c><00:04:02.166><c>change </c><00:04:02.319><c>it, </c><00:04:02.472><c>let's </c><00:04:02.625><c>add </c><00:04:02.778><c>it </c><00:04:02.931><c>to </c><00:04:03.084><c>this. </c><00:04:03.237><c>We</c>
+
+00:04:03.410 --> 00:04:03.420 align:start position:0%
+Hey, let's change it, let's add it to this. We
+ 
+
+00:04:03.420 --> 00:04:05.869 align:start position:0%
+Hey, let's change it, let's add it to this. We
+can't <00:04:03.659><c>do </c><00:04:03.898><c>everything. </c><00:04:04.137><c>That </c><00:04:04.376><c>will </c><00:04:04.615><c>be </c><00:04:04.854><c>a </c><00:04:05.093><c>problem.</c>
+
+00:04:05.869 --> 00:04:05.879 align:start position:0%
+can't do everything. That will be a problem.
+ 
+
+00:04:05.879 --> 00:04:07.970 align:start position:0%
+can't do everything. That will be a problem.
+If <00:04:06.215><c>we </c><00:04:06.551><c>do </c><00:04:06.887><c>that, </c><00:04:07.223><c>what </c><00:04:07.559><c>will</c>
+
+00:04:07.970 --> 00:04:07.980 align:start position:0%
+If we do that, what will
+ 
+
+00:04:07.980 --> 00:04:09.949 align:start position:0%
+If we do that, what will
+be <00:04:08.197><c>the </c><00:04:08.414><c>biggest </c><00:04:08.631><c>problem?'  </c><00:04:08.848><c>The </c><00:04:09.065><c>problem </c><00:04:09.282><c>will </c><00:04:09.499><c>be </c><00:04:09.716><c>that</c>
+
+00:04:09.949 --> 00:04:09.959 align:start position:0%
+be the biggest problem?'  The problem will be that
+ 
+
+00:04:09.959 --> 00:04:11.750 align:start position:0%
+be the biggest problem?'  The problem will be that
+if <00:04:10.295><c>I </c><00:04:10.631><c>change </c><00:04:10.967><c>this </c><00:04:11.303><c>class, </c><00:04:11.639><c>then</c>
+
+00:04:11.750 --> 00:04:11.760 align:start position:0%
+if I change this class, then
+ 
+
+00:04:11.760 --> 00:04:13.850 align:start position:0%
+if I change this class, then
+wherever <00:04:12.108><c>the </c><00:04:12.456><c>class </c><00:04:12.804><c>is </c><00:04:13.152><c>being </c><00:04:13.500><c>changed,</c>
+
+00:04:13.850 --> 00:04:13.860 align:start position:0%
+wherever the class is being changed,
+ 
+
+00:04:13.860 --> 00:04:15.830 align:start position:0%
+wherever the class is being changed,
+errors <00:04:14.108><c>will </c><00:04:14.356><c>start </c><00:04:14.604><c>coming </c><00:04:14.852><c>up. </c><00:04:15.100><c>And </c><00:04:15.348><c>I </c><00:04:15.596><c>don't</c>
+
+00:04:15.830 --> 00:04:15.840 align:start position:0%
+errors will start coming up. And I don't
+ 
+
+00:04:15.840 --> 00:04:18.830 align:start position:0%
+errors will start coming up. And I don't
+want <00:04:16.140><c>errors </c><00:04:16.440><c>like </c><00:04:16.740><c>this </c><00:04:17.040><c>to </c><00:04:17.340><c>come </c><00:04:17.640><c>up. </c><00:04:17.940><c>Okay,</c>
+
+00:04:18.830 --> 00:04:18.840 align:start position:0%
+want errors like this to come up. Okay,
+ 
+
+00:04:18.840 --> 00:04:21.590 align:start position:0%
+want errors like this to come up. Okay,
+I <00:04:19.367><c>don't </c><00:04:19.894><c>want </c><00:04:20.421><c>to. </c><00:04:20.948><c>So </c><00:04:21.475><c>here's</c>
+
+00:04:21.590 --> 00:04:21.600 align:start position:0%
+I don't want to. So here's
+ 
+
+00:04:21.600 --> 00:04:25.430 align:start position:0%
+I don't want to. So here's
+class <00:04:22.344><c>Employee. </c><00:04:23.088><c>If </c><00:04:23.832><c>I </c><00:04:24.576><c>rename </c><00:04:25.320><c>it</c>
+
+00:04:25.430 --> 00:04:25.440 align:start position:0%
+class Employee. If I rename it
+ 
+
+00:04:25.440 --> 00:04:27.950 align:start position:0%
+class Employee. If I rename it
+class <00:04:25.800><c>Programmer, </c><00:04:26.160><c>it </c><00:04:26.520><c>will </c><00:04:26.880><c>create </c><00:04:27.240><c>a </c><00:04:27.600><c>big</c>
+
+00:04:27.950 --> 00:04:27.960 align:start position:0%
+class Programmer, it will create a big
+ 
+
+00:04:27.960 --> 00:04:30.350 align:start position:0%
+class Programmer, it will create a big
+problem. <00:04:28.330><c>So </c><00:04:28.700><c>renaming </c><00:04:29.070><c>it </c><00:04:29.440><c>class </c><00:04:29.810><c>Not </c><00:04:30.180><c>In</c>
+
+00:04:30.350 --> 00:04:30.360 align:start position:0%
+problem. So renaming it class Not In
+ 
+
+00:04:30.360 --> 00:04:32.749 align:start position:0%
+problem. So renaming it class Not In
+option. <00:04:30.696><c>We </c><00:04:31.032><c>have </c><00:04:31.368><c>many </c><00:04:31.704><c>options, </c><00:04:32.040><c>yes,</c>
+
+00:04:32.749 --> 00:04:32.759 align:start position:0%
+option. We have many options, yes,
+ 
+
+00:04:32.759 --> 00:04:34.969 align:start position:0%
+option. We have many options, yes,
+and <00:04:33.284><c>that </c><00:04:33.809><c>is </c><00:04:34.334><c>inheritance. </c><00:04:34.859><c>So</c>
+
+00:04:34.969 --> 00:04:34.979 align:start position:0%
+and that is inheritance. So
+ 
+
+00:04:34.979 --> 00:04:37.510 align:start position:0%
+and that is inheritance. So
+what <00:04:35.166><c>can </c><00:04:35.353><c>I </c><00:04:35.540><c>do </c><00:04:35.727><c>here? </c><00:04:35.914><c>I </c><00:04:36.101><c>can </c><00:04:36.288><c>write </c><00:04:36.475><c>class</c>
+
+00:04:37.510 --> 00:04:37.520 align:start position:0%
+what can I do here? I can write class
+ 
+
+00:04:37.520 --> 00:04:40.550 align:start position:0%
+what can I do here? I can write class
+Programmer. <00:04:38.513><c>After </c><00:04:39.506><c>writing </c><00:04:40.499><c>Programmer,</c>
+
+00:04:40.550 --> 00:04:40.560 align:start position:0%
+Programmer. After writing Programmer,
+ 
+
+00:04:40.560 --> 00:04:43.490 align:start position:0%
+Programmer. After writing Programmer,
+I <00:04:41.124><c>can </c><00:04:41.688><c>write </c><00:04:42.252><c>Employee </c><00:04:42.816><c>here. </c><00:04:43.380><c>This</c>
+
+00:04:43.490 --> 00:04:43.500 align:start position:0%
+I can write Employee here. This
+ 
+
+00:04:43.500 --> 00:04:45.770 align:start position:0%
+I can write Employee here. This
+means <00:04:43.860><c>that </c><00:04:44.220><c>what </c><00:04:44.580><c>I </c><00:04:44.940><c>did </c><00:04:45.300><c>is </c><00:04:45.660><c>I</c>
+
+00:04:45.770 --> 00:04:45.780 align:start position:0%
+means that what I did is I
+ 
+
+00:04:45.780 --> 00:04:47.510 align:start position:0%
+means that what I did is I
+created <00:04:46.092><c>a </c><00:04:46.404><c>new </c><00:04:46.716><c>class </c><00:04:47.028><c>called </c><00:04:47.340><c>Program,</c>
+
+00:04:47.510 --> 00:04:47.520 align:start position:0%
+created a new class called Program,
+ 
+
+00:04:47.520 --> 00:04:49.370 align:start position:0%
+created a new class called Program,
+which <00:04:48.079><c>contains </c><00:04:48.638><c>everything </c><00:04:49.197><c>that</c>
+
+00:04:49.370 --> 00:04:49.380 align:start position:0%
+which contains everything that
+ 
+
+00:04:49.380 --> 00:04:52.249 align:start position:0%
+which contains everything that
+is <00:04:49.577><c>in </c><00:04:49.774><c>the </c><00:04:49.971><c>Employee </c><00:04:50.168><c>class </c><00:04:50.365><c>and </c><00:04:50.562><c>also </c><00:04:50.759><c>all </c><00:04:50.956><c>these </c><00:04:51.153><c>things </c><00:04:51.350><c>that </c><00:04:51.547><c>I </c><00:04:51.744><c>am </c><00:04:51.941><c>going </c><00:04:52.138><c>to</c>
+
+00:04:52.249 --> 00:04:52.259 align:start position:0%
+is in the Employee class and also all these things that I am going to
+ 
+
+00:04:52.259 --> 00:04:54.590 align:start position:0%
+is in the Employee class and also all these things that I am going to
+write. <00:04:52.426><c>So </c><00:04:52.593><c>what </c><00:04:52.760><c>I </c><00:04:52.927><c>will </c><00:04:53.094><c>do </c><00:04:53.261><c>is </c><00:04:53.428><c>I </c><00:04:53.595><c>will</c>
+
+00:04:54.590 --> 00:04:54.600 align:start position:0%
+write. So what I will do is I will
+ 
+
+00:04:54.600 --> 00:04:56.870 align:start position:0%
+write. So what I will do is I will
+write <00:04:54.984><c>'Depend </c><00:04:55.368><c>Show </c><00:04:55.752><c>Language' </c><00:04:56.136><c>here. </c><00:04:56.520><c>You</c>
+
+00:04:56.870 --> 00:04:56.880 align:start position:0%
+write 'Depend Show Language' here. You
+ 
+
+00:04:56.880 --> 00:04:58.610 align:start position:0%
+write 'Depend Show Language' here. You
+know, <00:04:57.204><c>inside </c><00:04:57.528><c>it </c><00:04:57.852><c>I </c><00:04:58.176><c>write </c><00:04:58.500><c>'</c>
+
+00:04:58.610 --> 00:04:58.620 align:start position:0%
+know, inside it I write '
+ 
+
+00:04:58.620 --> 00:05:00.770 align:start position:0%
+know, inside it I write '
+self' <00:04:58.860><c>here. </c><00:04:59.100><c>And </c><00:04:59.340><c>after </c><00:04:59.580><c>that </c><00:04:59.820><c>I </c><00:05:00.060><c>print </c><00:05:00.300><c>here,</c>
+
+00:05:00.770 --> 00:05:00.780 align:start position:0%
+self' here. And after that I print here,
+ 
+
+00:05:00.780 --> 00:05:06.050 align:start position:0%
+self' here. And after that I print here,
+Didi <00:05:01.830><c>for </c><00:05:02.880><c>language</c>
+
+00:05:06.050 --> 00:05:06.060 align:start position:0%
+ 
+ 
+
+00:05:06.060 --> 00:05:08.650 align:start position:0%
+ 
+Python. <00:05:06.266><c>That </c><00:05:06.472><c>means </c><00:05:06.678><c>if </c><00:05:06.884><c>I </c><00:05:07.090><c>write </c><00:05:07.296><c>something </c><00:05:07.502><c>like </c><00:05:07.708><c>this, </c><00:05:07.914><c>can</c>
+
+00:05:08.650 --> 00:05:08.660 align:start position:0%
+Python. That means if I write something like this, can
+ 
+
+00:05:08.660 --> 00:05:12.230 align:start position:0%
+Python. That means if I write something like this, can
+I <00:05:09.316><c>run </c><00:05:09.972><c>'Show </c><00:05:10.628><c>Language' </c><00:05:11.284><c>on </c><00:05:11.940><c>Employee?</c>
+
+00:05:12.230 --> 00:05:12.240 align:start position:0%
+I run 'Show Language' on Employee?
+ 
+
+00:05:12.240 --> 00:05:14.330 align:start position:0%
+I run 'Show Language' on Employee?
+Definitely <00:05:12.840><c>not.  </c><00:05:13.440><c>I </c><00:05:14.040><c>can</c>
+
+00:05:14.330 --> 00:05:14.340 align:start position:0%
+Definitely not.  I can
+ 
+
+00:05:14.340 --> 00:05:15.770 align:start position:0%
+Definitely not.  I can
+show <00:05:14.502><c>you </c><00:05:14.664><c>how </c><00:05:14.826><c>to </c><00:05:14.988><c>run </c><00:05:15.150><c>it, </c><00:05:15.312><c>if </c><00:05:15.474><c>I</c>
+
+00:05:15.770 --> 00:05:15.780 align:start position:0%
+show you how to run it, if I
+ 
+
+00:05:15.780 --> 00:05:19.969 align:start position:0%
+show you how to run it, if I
+do <00:05:16.770><c>youtube.com/showlanguage </c><00:05:17.760><c>then </c><00:05:18.750><c>it </c><00:05:19.740><c>will</c>
+
+00:05:19.969 --> 00:05:19.979 align:start position:0%
+do youtube.com/showlanguage then it will
+ 
+
+00:05:19.979 --> 00:05:21.350 align:start position:0%
+do youtube.com/showlanguage then it will
+not <00:05:20.121><c>work, </c><00:05:20.263><c>why </c><00:05:20.405><c>will </c><00:05:20.547><c>it </c><00:05:20.689><c>not </c><00:05:20.831><c>work </c><00:05:20.973><c>because </c><00:05:21.115><c>'</c>
+
+00:05:21.350 --> 00:05:21.360 align:start position:0%
+not work, why will it not work because '
+ 
+
+00:05:21.360 --> 00:05:23.090 align:start position:0%
+not work, why will it not work because '
+showlanguage' <00:05:21.639><c>is </c><00:05:21.918><c>not </c><00:05:22.197><c>defined </c><00:05:22.476><c>on </c><00:05:22.755><c>Employee, </c><00:05:23.034><c>so</c>
+
+00:05:23.090 --> 00:05:23.100 align:start position:0%
+showlanguage' is not defined on Employee, so
+ 
+
+00:05:23.100 --> 00:05:25.070 align:start position:0%
+showlanguage' is not defined on Employee, so
+as <00:05:23.292><c>you </c><00:05:23.484><c>can </c><00:05:23.676><c>see </c><00:05:23.868><c>here </c><00:05:24.060><c>an </c><00:05:24.252><c>error </c><00:05:24.444><c>has </c><00:05:24.636><c>been </c><00:05:24.828><c>thrown </c><00:05:25.020><c>that</c>
+
+00:05:25.070 --> 00:05:25.080 align:start position:0%
+as you can see here an error has been thrown that
+ 
+
+00:05:25.080 --> 00:05:27.170 align:start position:0%
+as you can see here an error has been thrown that
+Employee <00:05:25.452><c>object </c><00:05:25.824><c>has </c><00:05:26.196><c>no </c><00:05:26.568><c>attribute </c><00:05:26.940><c>'</c>
+
+00:05:27.170 --> 00:05:27.180 align:start position:0%
+Employee object has no attribute '
+ 
+
+00:05:27.180 --> 00:05:28.610 align:start position:0%
+Employee object has no attribute '
+showlanguage' <00:05:27.289><c>and </c><00:05:27.398><c>why </c><00:05:27.507><c>does </c><00:05:27.616><c>it </c><00:05:27.725><c>not </c><00:05:27.834><c>come, </c><00:05:27.943><c>friend </c><00:05:28.052><c>if </c><00:05:28.161><c>I </c><00:05:28.270><c>were </c><00:05:28.379><c>a</c>
+
+00:05:28.610 --> 00:05:28.620 align:start position:0%
+showlanguage' and why does it not come, friend if I were a
+ 
+
+00:05:28.620 --> 00:05:30.170 align:start position:0%
+showlanguage' and why does it not come, friend if I were a
+blanket <00:05:28.815><c>then </c><00:05:29.010><c>I </c><00:05:29.205><c>would </c><00:05:29.400><c>also </c><00:05:29.595><c>throw </c><00:05:29.790><c>it, </c><00:05:29.985><c>okay </c><00:05:30.180><c>so</c>
+
+00:05:30.170 --> 00:05:30.180 align:start position:0%
+blanket then I would also throw it, okay so
+ 
+
+00:05:30.180 --> 00:05:33.170 align:start position:0%
+blanket then I would also throw it, okay so
+see <00:05:30.620><c>here </c><00:05:31.060><c>that </c><00:05:31.500><c>e2.6 </c><00:05:31.940><c>shows </c><00:05:32.380><c>the </c><00:05:32.820><c>language</c>
+
+00:05:33.170 --> 00:05:33.180 align:start position:0%
+see here that e2.6 shows the language
+ 
+
+00:05:33.180 --> 00:05:36.710 align:start position:0%
+see here that e2.6 shows the language
+but <00:05:34.260><c>if </c><00:05:35.340><c>I</c>
+
+00:05:36.710 --> 00:05:36.720 align:start position:0%
+but if I
+ 
+
+00:05:36.720 --> 00:05:39.350 align:start position:0%
+but if I
+make <00:05:36.986><c>e2 </c><00:05:37.252><c>a </c><00:05:37.518><c>programmer </c><00:05:37.784><c>here, </c><00:05:38.050><c>then </c><00:05:38.316><c>what </c><00:05:38.582><c>will </c><00:05:38.848><c>happen, </c><00:05:39.114><c>here</c>
+
+00:05:39.350 --> 00:05:39.360 align:start position:0%
+make e2 a programmer here, then what will happen, here
+ 
+
+00:05:39.360 --> 00:05:41.210 align:start position:0%
+make e2 a programmer here, then what will happen, here
+you <00:05:39.574><c>can </c><00:05:39.788><c>see </c><00:05:40.002><c>that </c><00:05:40.216><c>now </c><00:05:40.430><c>this </c><00:05:40.644><c>program </c><00:05:40.858><c>runs</c>
+
+00:05:41.210 --> 00:05:41.220 align:start position:0%
+you can see that now this program runs
+ 
+
+00:05:41.220 --> 00:05:42.650 align:start position:0%
+you can see that now this program runs
+because <00:05:41.408><c>I </c><00:05:41.596><c>have </c><00:05:41.784><c>changed </c><00:05:41.972><c>it </c><00:05:42.160><c>to </c><00:05:42.348><c>programmer, </c><00:05:42.536><c>so</c>
+
+00:05:42.650 --> 00:05:42.660 align:start position:0%
+because I have changed it to programmer, so
+ 
+
+00:05:42.660 --> 00:05:45.830 align:start position:0%
+because I have changed it to programmer, so
+we <00:05:43.160><c>can </c><00:05:43.660><c>only </c><00:05:44.160><c>use </c><00:05:44.660><c>the </c><00:05:45.160><c>same </c><00:05:45.660><c>method</c>
+
+00:05:45.830 --> 00:05:45.840 align:start position:0%
+we can only use the same method
+ 
+
+00:05:45.840 --> 00:05:47.450 align:start position:0%
+we can only use the same method
+which <00:05:46.050><c>is </c><00:05:46.260><c>in </c><00:05:46.470><c>that </c><00:05:46.680><c>class, </c><00:05:46.890><c>but </c><00:05:47.100><c>here</c>
+
+00:05:47.450 --> 00:05:47.460 align:start position:0%
+which is in that class, but here
+ 
+
+00:05:47.460 --> 00:05:49.129 align:start position:0%
+which is in that class, but here
+because <00:05:48.120><c>I </c><00:05:48.780><c>have</c>
+
+00:05:49.129 --> 00:05:49.139 align:start position:0%
+because I have
+ 
+
+00:05:49.139 --> 00:05:51.730 align:start position:0%
+because I have
+created <00:05:49.361><c>Programmer </c><00:05:49.583><c>from </c><00:05:49.805><c>Employee </c><00:05:50.027><c>class, </c><00:05:50.249><c>just </c><00:05:50.471><c>like </c><00:05:50.693><c>a</c>
+
+00:05:51.730 --> 00:05:51.740 align:start position:0%
+created Programmer from Employee class, just like a
+ 
+
+00:05:51.740 --> 00:05:54.610 align:start position:0%
+created Programmer from Employee class, just like a
+father <00:05:52.264><c>has </c><00:05:52.788><c>a </c><00:05:53.312><c>son, </c><00:05:53.836><c>similarly </c><00:05:54.360><c>the</c>
+
+00:05:54.610 --> 00:05:54.620 align:start position:0%
+father has a son, similarly the
+ 
+
+00:05:54.620 --> 00:05:56.629 align:start position:0%
+father has a son, similarly the
+programmer's <00:05:55.023><c>father </c><00:05:55.426><c>is </c><00:05:55.829><c>an </c><00:05:56.232><c>employee, </c><00:05:56.635><c>okay</c>
+
+00:05:56.629 --> 00:05:56.639 align:start position:0%
+programmer's father is an employee, okay
+ 
+
+00:05:56.639 --> 00:05:59.450 align:start position:0%
+programmer's father is an employee, okay
+so <00:05:56.857><c>it </c><00:05:57.075><c>has </c><00:05:57.293><c>got </c><00:05:57.511><c>all </c><00:05:57.729><c>the </c><00:05:57.947><c>qualities </c><00:05:58.165><c>of </c><00:05:58.383><c>its </c><00:05:58.601><c>father </c><00:05:58.819><c>and </c><00:05:59.037><c>it</c>
+
+00:05:59.450 --> 00:05:59.460 align:start position:0%
+so it has got all the qualities of its father and it
+ 
+
+00:05:59.460 --> 00:06:02.150 align:start position:0%
+so it has got all the qualities of its father and it
+also <00:06:00.120><c>has </c><00:06:00.780><c>its </c><00:06:01.440><c>own </c><00:06:02.100><c>qualities,</c>
+
+00:06:02.150 --> 00:06:02.160 align:start position:0%
+also has its own qualities,
+ 
+
+00:06:02.160 --> 00:06:04.249 align:start position:0%
+also has its own qualities,
+so <00:06:02.414><c>after </c><00:06:02.668><c>showlanguage </c><00:06:02.922><c>there </c><00:06:03.176><c>is </c><00:06:03.430><c>its </c><00:06:03.684><c>own </c><00:06:03.938><c>method </c><00:06:04.192><c>which</c>
+
+00:06:04.249 --> 00:06:04.259 align:start position:0%
+so after showlanguage there is its own method which
+ 
+
+00:06:04.259 --> 00:06:06.170 align:start position:0%
+so after showlanguage there is its own method which
+its <00:06:04.539><c>father </c><00:06:04.819><c>does </c><00:06:05.099><c>not </c><00:06:05.379><c>know, </c><00:06:05.659><c>like </c><00:06:05.939><c>nowadays</c>
+
+00:06:06.170 --> 00:06:06.180 align:start position:0%
+its father does not know, like nowadays
+ 
+
+00:06:06.180 --> 00:06:07.730 align:start position:0%
+its father does not know, like nowadays
+children <00:06:06.340><c>know </c><00:06:06.500><c>how </c><00:06:06.660><c>to </c><00:06:06.820><c>get </c><00:06:06.980><c>very </c><00:06:07.140><c>good </c><00:06:07.300><c>phones </c><00:06:07.460><c>and </c><00:06:07.620><c>laptops,</c>
+
+00:06:07.730 --> 00:06:07.740 align:start position:0%
+children know how to get very good phones and laptops,
+ 
+
+00:06:07.740 --> 00:06:09.230 align:start position:0%
+children know how to get very good phones and laptops,
+maybe <00:06:08.160><c>their </c><00:06:08.580><c>father </c><00:06:09.000><c>does</c>
+
+00:06:09.230 --> 00:06:09.240 align:start position:0%
+maybe their father does
+ 
+
+00:06:09.240 --> 00:06:11.749 align:start position:0%
+maybe their father does
+not <00:06:09.557><c>know </c><00:06:09.874><c>that </c><00:06:10.191><c>much, </c><00:06:10.508><c>so </c><00:06:10.825><c>they </c><00:06:11.142><c>asked </c><00:06:11.459><c>their</c>
+
+00:06:11.749 --> 00:06:11.759 align:start position:0%
+not know that much, so they asked their
+ 
+
+00:06:11.759 --> 00:06:13.790 align:start position:0%
+not know that much, so they asked their
+father  <00:06:11.904><c>I </c><00:06:12.049><c>learned </c><00:06:12.194><c>everything </c><00:06:12.339><c>but </c><00:06:12.484><c>I </c><00:06:12.629><c>also </c><00:06:12.774><c>learned </c><00:06:12.919><c>some </c><00:06:13.064><c>things </c><00:06:13.209><c>on </c><00:06:13.354><c>my </c><00:06:13.499><c>own,</c>
+
+00:06:13.790 --> 00:06:13.800 align:start position:0%
+father  I learned everything but I also learned some things on my own,
+ 
+
+00:06:13.800 --> 00:06:15.290 align:start position:0%
+father  I learned everything but I also learned some things on my own,
+like <00:06:14.240><c>the </c><00:06:14.680><c>show </c><00:06:15.120><c>language</c>
+
+00:06:15.290 --> 00:06:15.300 align:start position:0%
+like the show language
+ 
+
+00:06:15.300 --> 00:06:16.850 align:start position:0%
+like the show language
+is <00:06:15.530><c>with </c><00:06:15.760><c>the </c><00:06:15.990><c>programmer </c><00:06:16.220><c>but </c><00:06:16.450><c>its </c><00:06:16.680><c>father</c>
+
+00:06:16.850 --> 00:06:16.860 align:start position:0%
+is with the programmer but its father
+ 
+
+00:06:16.860 --> 00:06:18.710 align:start position:0%
+is with the programmer but its father
+is <00:06:17.077><c>not </c><00:06:17.294><c>with </c><00:06:17.511><c>the </c><00:06:17.728><c>employee, </c><00:06:17.945><c>so </c><00:06:18.162><c>in </c><00:06:18.379><c>a </c><00:06:18.596><c>way</c>
+
+00:06:18.710 --> 00:06:18.720 align:start position:0%
+is not with the employee, so in a way
+ 
+
+00:06:18.720 --> 00:06:21.350 align:start position:0%
+is not with the employee, so in a way
+you <00:06:19.027><c>can </c><00:06:19.334><c>understand </c><00:06:19.641><c>it </c><00:06:19.948><c>like </c><00:06:20.255><c>this </c><00:06:20.562><c>that </c><00:06:20.869><c>all </c><00:06:21.176><c>the</c>
+
+00:06:21.350 --> 00:06:21.360 align:start position:0%
+you can understand it like this that all the
+ 
+
+00:06:21.360 --> 00:06:23.450 align:start position:0%
+you can understand it like this that all the
+methods <00:06:21.501><c>and </c><00:06:21.642><c>properties </c><00:06:21.783><c>of </c><00:06:21.924><c>the </c><00:06:22.065><c>employee </c><00:06:22.206><c>have </c><00:06:22.347><c>already </c><00:06:22.488><c>been </c><00:06:22.629><c>given </c><00:06:22.770><c>to </c><00:06:22.911><c>the </c><00:06:23.052><c>programmer, </c><00:06:23.193><c>along </c><00:06:23.334><c>with</c>
+
+00:06:23.450 --> 00:06:23.460 align:start position:0%
+methods and properties of the employee have already been given to the programmer, along with
+ 
+
+00:06:23.460 --> 00:06:24.950 align:start position:0%
+methods and properties of the employee have already been given to the programmer, along with
+that <00:06:24.840><c>we</c>
+
+00:06:24.950 --> 00:06:24.960 align:start position:0%
+that we
+ 
+
+00:06:24.960 --> 00:06:26.990 align:start position:0%
+that we
+can <00:06:25.207><c>extend </c><00:06:25.454><c>it </c><00:06:25.701><c>and </c><00:06:25.948><c>add </c><00:06:26.195><c>more </c><00:06:26.442><c>things </c><00:06:26.689><c>in </c><00:06:26.936><c>it.</c>
+
+00:06:26.990 --> 00:06:27.000 align:start position:0%
+can extend it and add more things in it.
+ 
+
+00:06:27.000 --> 00:06:29.409 align:start position:0%
+can extend it and add more things in it.
+Now <00:06:27.300><c>there </c><00:06:27.600><c>are </c><00:06:27.900><c>many </c><00:06:28.200><c>types </c><00:06:28.500><c>of </c><00:06:28.800><c>these </c><00:06:29.100><c>editors,</c>
+
+00:06:29.409 --> 00:06:29.419 align:start position:0%
+Now there are many types of these editors,
+ 
+
+00:06:29.419 --> 00:06:35.110 align:start position:0%
+Now there are many types of these editors,
+like <00:06:30.092><c>single </c><00:06:30.765><c>input </c><00:06:31.438><c>tens,</c>
+
+00:06:35.110 --> 00:06:35.120 align:start position:0%
+ 
+ 
+
+00:06:35.120 --> 00:06:37.909 align:start position:0%
+ 
+multiplex <00:06:35.644><c>and </c><00:06:36.168><c>hi-res </c><00:06:36.692><c>returns. </c><00:06:37.216><c>I </c><00:06:37.740><c>will</c>
+
+00:06:37.909 --> 00:06:37.919 align:start position:0%
+multiplex and hi-res returns. I will
+ 
+
+00:06:37.919 --> 00:06:40.390 align:start position:0%
+multiplex and hi-res returns. I will
+
+
+00:06:40.390 --> 00:06:40.400 align:start position:0%
+ 
+ 
+
+00:06:40.400 --> 00:06:42.830 align:start position:0%
+ 
+show <00:06:40.714><c>all </c><00:06:41.028><c>this </c><00:06:41.342><c>with </c><00:06:41.656><c>examples, </c><00:06:41.970><c>but </c><00:06:42.284><c>for </c><00:06:42.598><c>now</c>
+
+00:06:42.830 --> 00:06:42.840 align:start position:0%
+show all this with examples, but for now
+ 
+
+00:06:42.840 --> 00:06:44.809 align:start position:0%
+show all this with examples, but for now
+you <00:06:43.304><c>just </c><00:06:43.768><c>practice </c><00:06:44.232><c>it </c><00:06:44.696><c>and</c>
+
+00:06:44.809 --> 00:06:44.819 align:start position:0%
+you just practice it and
+ 
+
+00:06:44.819 --> 00:06:47.629 align:start position:0%
+you just practice it and
+create <00:06:45.099><c>some </c><00:06:45.379><c>classes, </c><00:06:45.659><c>we </c><00:06:45.939><c>can </c><00:06:46.219><c>again </c><00:06:46.499><c>create </c><00:06:46.779><c>another </c><00:06:47.059><c>class </c><00:06:47.339><c>and</c>
+
+00:06:47.629 --> 00:06:47.639 align:start position:0%
+create some classes, we can again create another class and
+ 
+
+00:06:47.639 --> 00:06:49.430 align:start position:0%
+create some classes, we can again create another class and
+create <00:06:47.909><c>a </c><00:06:48.179><c>new </c><00:06:48.449><c>class </c><00:06:48.719><c>from </c><00:06:48.989><c>the </c><00:06:49.259><c>program,</c>
+
+00:06:49.430 --> 00:06:49.440 align:start position:0%
+create a new class from the program,
+ 
+
+00:06:49.440 --> 00:06:51.590 align:start position:0%
+create a new class from the program,
+this <00:06:49.847><c>is </c><00:06:50.254><c>exactly </c><00:06:50.661><c>the </c><00:06:51.068><c>same </c><00:06:51.475><c>question</c>
+
+00:06:51.590 --> 00:06:51.600 align:start position:0%
+this is exactly the same question
+ 
+
+00:06:51.600 --> 00:06:54.590 align:start position:0%
+this is exactly the same question
+whether <00:06:52.011><c>a </c><00:06:52.422><c>person's </c><00:06:52.833><c>child </c><00:06:53.244><c>can </c><00:06:53.655><c>have </c><00:06:54.066><c>a </c><00:06:54.477><c>child,</c>
+
+00:06:54.590 --> 00:06:54.600 align:start position:0%
+whether a person's child can have a child,
+ 
+
+00:06:54.600 --> 00:06:56.890 align:start position:0%
+whether a person's child can have a child,
+obviously <00:06:54.802><c>it </c><00:06:55.004><c>can </c><00:06:55.206><c>happen, </c><00:06:55.408><c>friend, </c><00:06:55.610><c>because </c><00:06:55.812><c>if </c><00:06:56.014><c>an </c><00:06:56.216><c>employee</c>
+
+00:06:56.890 --> 00:06:56.900 align:start position:0%
+obviously it can happen, friend, because if an employee
+ 
+
+00:06:56.900 --> 00:06:59.150 align:start position:0%
+obviously it can happen, friend, because if an employee
+becomes <00:06:57.216><c>a </c><00:06:57.532><c>programmer </c><00:06:57.848><c>then </c><00:06:58.164><c>a </c><00:06:58.480><c>programmer </c><00:06:58.796><c>can</c>
+
+00:06:59.150 --> 00:06:59.160 align:start position:0%
+becomes a programmer then a programmer can
+ 
+
+00:06:59.160 --> 00:07:01.010 align:start position:0%
+becomes a programmer then a programmer can
+also <00:06:59.352><c>become </c><00:06:59.544><c>something, </c><00:06:59.736><c>so </c><00:06:59.928><c>there </c><00:07:00.120><c>is</c>
+
+00:07:01.010 --> 00:07:01.020 align:start position:0%
+also become something, so there is
+ 
+
+00:07:01.020 --> 00:07:03.050 align:start position:0%
+also become something, so there is
+no <00:07:01.294><c>doubt </c><00:07:01.568><c>in </c><00:07:01.842><c>that, </c><00:07:02.116><c>okay, </c><00:07:02.390><c>so </c><00:07:02.664><c>here </c><00:07:02.938><c>for</c>
+
+00:07:03.050 --> 00:07:03.060 align:start position:0%
+no doubt in that, okay, so here for
+ 
+
+00:07:03.060 --> 00:07:05.029 align:start position:0%
+no doubt in that, okay, so here for
+now, <00:07:03.262><c>this </c><00:07:03.464><c>is </c><00:07:03.666><c>all </c><00:07:03.868><c>in </c><00:07:04.070><c>this </c><00:07:04.272><c>video, </c><00:07:04.474><c>if </c><00:07:04.676><c>you</c>
+
+00:07:05.029 --> 00:07:05.039 align:start position:0%
+now, this is all in this video, if you
+ 
+
+00:07:05.039 --> 00:07:06.469 align:start position:0%
+now, this is all in this video, if you
+guys <00:07:05.210><c>have </c><00:07:05.381><c>not </c><00:07:05.552><c>accessed </c><00:07:05.723><c>the </c><00:07:05.894><c>playlist </c><00:07:06.065><c>yet, </c><00:07:06.236><c>then</c>
+
+00:07:06.469 --> 00:07:06.479 align:start position:0%
+guys have not accessed the playlist yet, then
+ 
+
+00:07:06.479 --> 00:07:08.150 align:start position:0%
+guys have not accessed the playlist yet, then
+definitely <00:07:06.839><c>access </c><00:07:07.199><c>it, </c><00:07:07.559><c>that's </c><00:07:07.919><c>all</c>
+
+00:07:08.150 --> 00:07:08.160 align:start position:0%
+definitely access it, that's all
+ 
+
+00:07:08.160 --> 00:07:10.189 align:start position:0%
+definitely access it, that's all
+in <00:07:08.625><c>this </c><00:07:09.090><c>video </c><00:07:09.555><c>for </c><00:07:10.020><c>now,</c>
+
+00:07:10.189 --> 00:07:10.199 align:start position:0%
+in this video for now,
+ 
+
+00:07:10.199 --> 00:07:12.050 align:start position:0%
+in this video for now,
+thank <00:07:10.430><c>you </c><00:07:10.661><c>so </c><00:07:10.892><c>much.  </c><00:07:11.123><c>Gas </c><00:07:11.354><c>for </c><00:07:11.585><c>watching </c><00:07:11.816><c>this</c>
+
+00:07:12.050 --> 00:07:12.060 align:start position:0%
+thank you so much.  Gas for watching this
+ 
+
+00:07:12.060 --> 00:07:15.920 align:start position:0%
+thank you so much.  Gas for watching this
+video <00:07:12.530><c>and </c><00:07:13.000><c>I'll </c><00:07:13.470><c>see </c><00:07:13.940><c>you </c><00:07:14.410><c>next </c><00:07:14.880><c>time</c>
+
+00:07:15.920 --> 00:07:15.930 align:start position:0%
+video and I'll see you next time
+ 
+
+00:07:15.930 --> 00:07:16.220 align:start position:0%
+video and I'll see you next time
+[applause]
+
+00:07:16.220 --> 00:07:16.230 align:start position:0%
+[applause]
+ 
+
+00:07:16.230 --> 00:07:35.699 align:start position:0%
+[applause]
+[music]
+

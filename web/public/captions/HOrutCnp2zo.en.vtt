@@ -1,0 +1,3088 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.270 align:start position:0%
+ 
+We <00:00:00.291><c>learned </c><00:00:00.582><c>almost </c><00:00:00.873><c>everything </c><00:00:01.164><c>about </c><00:00:01.455><c>sets </c><00:00:01.746><c>in </c><00:00:02.037><c>the</c>
+
+00:00:02.270 --> 00:00:02.280 align:start position:0%
+We learned almost everything about sets in the
+ 
+
+00:00:02.280 --> 00:00:03.830 align:start position:0%
+We learned almost everything about sets in the
+previous <00:00:02.640><c>video. </c><00:00:03.000><c>In </c><00:00:03.360><c>today's </c><00:00:03.720><c>video,</c>
+
+00:00:03.830 --> 00:00:03.840 align:start position:0%
+previous video. In today's video,
+ 
+
+00:00:03.840 --> 00:00:05.870 align:start position:0%
+previous video. In today's video,
+I'm <00:00:04.050><c>going </c><00:00:04.260><c>to </c><00:00:04.470><c>show </c><00:00:04.680><c>you </c><00:00:04.890><c>some </c><00:00:05.100><c>methods </c><00:00:05.310><c>of </c><00:00:05.520><c>sets,</c>
+
+00:00:05.870 --> 00:00:05.880 align:start position:0%
+I'm going to show you some methods of sets,
+ 
+
+00:00:05.880 --> 00:00:07.610 align:start position:0%
+I'm going to show you some methods of sets,
+which <00:00:06.440><c>are </c><00:00:07.000><c>those </c><00:00:07.560><c>methods</c>
+
+00:00:07.610 --> 00:00:07.620 align:start position:0%
+which are those methods
+ 
+
+00:00:07.620 --> 00:00:10.129 align:start position:0%
+which are those methods
+that <00:00:07.970><c>you </c><00:00:08.320><c>can </c><00:00:08.670><c>use </c><00:00:09.020><c>to </c><00:00:09.370><c>manipulate </c><00:00:09.720><c>sets.</c>
+
+00:00:10.129 --> 00:00:12.230 align:start position:0%
+that you can use to manipulate sets.
+ 
+
+00:00:12.230 --> 00:00:12.240 align:start position:0%
+ 
+ 
+
+00:00:12.240 --> 00:00:13.789 align:start position:0%
+ 
+How <00:00:12.390><c>to </c><00:00:12.540><c>find </c><00:00:12.690><c>things </c><00:00:12.840><c>like </c><00:00:12.990><c>union, </c><00:00:13.140><c>intersection, </c><00:00:13.290><c>etc. </c><00:00:13.440><c>In </c><00:00:13.590><c>today's </c><00:00:13.740><c>video,</c>
+
+00:00:13.789 --> 00:00:13.799 align:start position:0%
+How to find things like union, intersection, etc. In today's video,
+ 
+
+00:00:13.799 --> 00:00:15.890 align:start position:0%
+How to find things like union, intersection, etc. In today's video,
+we'll <00:00:14.024><c>see </c><00:00:14.249><c>how </c><00:00:14.474><c>to </c><00:00:14.699><c>go </c><00:00:14.924><c>to </c><00:00:15.149><c>the </c><00:00:15.374><c>computer </c><00:00:15.599><c>screen</c>
+
+00:00:15.890 --> 00:00:15.900 align:start position:0%
+we'll see how to go to the computer screen
+ 
+
+00:00:15.900 --> 00:00:18.750 align:start position:0%
+we'll see how to go to the computer screen
+and <00:00:16.320><c>let's </c><00:00:16.740><c>get </c><00:00:17.160><c>started.</c>
+
+00:00:18.750 --> 00:00:18.760 align:start position:0%
+and let's get started.
+ 
+
+00:00:18.760 --> 00:00:26.929 align:start position:0%
+and let's get started.
+[Music]
+
+00:00:26.929 --> 00:00:26.939 align:start position:0%
+[Music]
+ 
+
+00:00:26.939 --> 00:00:29.210 align:start position:0%
+[Music]
+So, <00:00:27.149><c>we'll </c><00:00:27.359><c>see </c><00:00:27.569><c>how </c><00:00:27.779><c>to </c><00:00:27.989><c>perform </c><00:00:28.199><c>operations </c><00:00:28.409><c>on </c><00:00:28.619><c>sets. </c><00:00:28.829><c>There </c><00:00:29.039><c>are</c>
+
+00:00:29.210 --> 00:00:29.220 align:start position:0%
+So, we'll see how to perform operations on sets. There are
+ 
+
+00:00:29.220 --> 00:00:31.009 align:start position:0%
+So, we'll see how to perform operations on sets. There are
+many <00:00:29.780><c>methods </c><00:00:30.340><c>of </c><00:00:30.900><c>sets</c>
+
+00:00:31.009 --> 00:00:31.019 align:start position:0%
+many methods of sets
+ 
+
+00:00:31.019 --> 00:00:32.569 align:start position:0%
+many methods of sets
+that
+
+00:00:32.569 --> 00:00:32.579 align:start position:0%
+that
+ 
+
+00:00:32.579 --> 00:00:34.370 align:start position:0%
+that
+help <00:00:32.849><c>us </c><00:00:33.119><c>a </c><00:00:33.389><c>lot </c><00:00:33.659><c>in </c><00:00:33.929><c>manipulating </c><00:00:34.199><c>sets.</c>
+
+00:00:34.370 --> 00:00:34.380 align:start position:0%
+help us a lot in manipulating sets.
+ 
+
+00:00:34.380 --> 00:00:35.870 align:start position:0%
+help us a lot in manipulating sets.
+If <00:00:34.600><c>you've </c><00:00:34.820><c>studied </c><00:00:35.040><c>sets </c><00:00:35.260><c>in </c><00:00:35.480><c>mathematics, </c><00:00:35.700><c>then</c>
+
+00:00:35.870 --> 00:00:35.880 align:start position:0%
+If you've studied sets in mathematics, then
+ 
+
+00:00:35.880 --> 00:00:38.030 align:start position:0%
+If you've studied sets in mathematics, then
+you'll <00:00:36.189><c>know </c><00:00:36.498><c>what </c><00:00:36.807><c>a </c><00:00:37.116><c>set </c><00:00:37.425><c>is. </c><00:00:37.734><c>Here</c>
+
+00:00:38.030 --> 00:00:38.040 align:start position:0%
+you'll know what a set is. Here
+ 
+
+00:00:38.040 --> 00:00:40.010 align:start position:0%
+you'll know what a set is. Here
+too, <00:00:38.220><c>a </c><00:00:38.400><c>set </c><00:00:38.580><c>is </c><00:00:38.760><c>exactly </c><00:00:38.940><c>the </c><00:00:39.120><c>same </c><00:00:39.300><c>thing, </c><00:00:39.480><c>a </c><00:00:39.660><c>collection</c>
+
+00:00:40.010 --> 00:00:40.020 align:start position:0%
+too, a set is exactly the same thing, a collection
+ 
+
+00:00:40.020 --> 00:00:41.630 align:start position:0%
+too, a set is exactly the same thing, a collection
+of <00:00:40.395><c>world-default </c><00:00:40.770><c>objects </c><00:00:41.145><c>that </c><00:00:41.520><c>do</c>
+
+00:00:41.630 --> 00:00:41.640 align:start position:0%
+of world-default objects that do
+ 
+
+00:00:41.640 --> 00:00:43.910 align:start position:0%
+of world-default objects that do
+n't <00:00:42.000><c>repeat. </c><00:00:42.360><c>And </c><00:00:42.720><c>today </c><00:00:43.080><c>I'm </c><00:00:43.440><c>going </c><00:00:43.800><c>to</c>
+
+00:00:43.910 --> 00:00:43.920 align:start position:0%
+n't repeat. And today I'm going to
+ 
+
+00:00:43.920 --> 00:00:46.010 align:start position:0%
+n't repeat. And today I'm going to
+show <00:00:44.126><c>you </c><00:00:44.332><c>some </c><00:00:44.538><c>methods </c><00:00:44.744><c>through </c><00:00:44.950><c>an </c><00:00:45.156><c>example. </c><00:00:45.362><c>So, </c><00:00:45.568><c>like </c><00:00:45.774><c>this</c>
+
+00:00:46.010 --> 00:00:46.020 align:start position:0%
+show you some methods through an example. So, like this
+ 
+
+00:00:46.020 --> 00:00:48.650 align:start position:0%
+show you some methods through an example. So, like this
+- <00:00:46.450><c>like </c><00:00:46.880><c>this </c><00:00:47.310><c>= </c><00:00:47.740><c>12 </c><00:00:48.170><c>56. </c><00:00:48.600><c>So,</c>
+
+00:00:48.650 --> 00:00:48.660 align:start position:0%
+- like this = 12 56. So,
+ 
+
+00:00:48.660 --> 00:00:50.750 align:start position:0%
+- like this = 12 56. So,
+we <00:00:48.812><c>have </c><00:00:48.964><c>a </c><00:00:49.116><c>set </c><00:00:49.268><c>and </c><00:00:49.420><c>S2, </c><00:00:49.572><c>which </c><00:00:49.724><c>is </c><00:00:49.876><c>what </c><00:00:50.028><c>I </c><00:00:50.180><c>have, </c><00:00:50.332><c>I </c><00:00:50.484><c>have </c><00:00:50.636><c>another</c>
+
+00:00:50.750 --> 00:00:50.760 align:start position:0%
+we have a set and S2, which is what I have, I have another
+ 
+
+00:00:50.760 --> 00:00:53.330 align:start position:0%
+we have a set and S2, which is what I have, I have another
+set. <00:00:51.034><c>So, </c><00:00:51.308><c>S1, </c><00:00:51.582><c>S2, </c><00:00:51.856><c>I've </c><00:00:52.130><c>done </c><00:00:52.404><c>it. </c><00:00:52.678><c>Now,</c>
+
+00:00:53.330 --> 00:00:53.340 align:start position:0%
+set. So, S1, S2, I've done it. Now,
+ 
+
+00:00:53.340 --> 00:00:55.610 align:start position:0%
+set. So, S1, S2, I've done it. Now,
+if <00:00:53.670><c>I </c><00:00:54.000><c>want </c><00:00:54.330><c>to </c><00:00:54.660><c>find </c><00:00:54.990><c>a </c><00:00:55.320><c>set</c>
+
+00:00:55.610 --> 00:00:55.620 align:start position:0%
+if I want to find a set
+ 
+
+00:00:55.620 --> 00:00:59.389 align:start position:0%
+if I want to find a set
+that <00:00:55.986><c>is  </c><00:00:56.352><c>There </c><00:00:56.718><c>should </c><00:00:57.084><c>be </c><00:00:57.450><c>a </c><00:00:57.816><c>combination </c><00:00:58.182><c>of </c><00:00:58.548><c>both </c><00:00:58.914><c>of </c><00:00:59.280><c>them,</c>
+
+00:00:59.389 --> 00:00:59.399 align:start position:0%
+that is  There should be a combination of both of them,
+ 
+
+00:00:59.399 --> 00:01:01.010 align:start position:0%
+that is  There should be a combination of both of them,
+like <00:00:59.586><c>the </c><00:00:59.773><c>elements </c><00:00:59.960><c>which </c><00:01:00.147><c>are </c><00:01:00.334><c>in </c><00:01:00.521><c>As </c><00:01:00.708><c>Van </c><00:01:00.895><c>should</c>
+
+00:01:01.010 --> 00:01:01.020 align:start position:0%
+like the elements which are in As Van should
+ 
+
+00:01:01.020 --> 00:01:03.830 align:start position:0%
+like the elements which are in As Van should
+also <00:01:01.265><c>be </c><00:01:01.510><c>in </c><00:01:01.755><c>it </c><00:01:02.000><c>and </c><00:01:02.245><c>the </c><00:01:02.490><c>elements </c><00:01:02.735><c>which </c><00:01:02.980><c>are </c><00:01:03.225><c>in </c><00:01:03.470><c>Tu </c><00:01:03.715><c>should</c>
+
+00:01:03.830 --> 00:01:03.840 align:start position:0%
+also be in it and the elements which are in Tu should
+ 
+
+00:01:03.840 --> 00:01:05.690 align:start position:0%
+also be in it and the elements which are in Tu should
+also <00:01:04.040><c>be </c><00:01:04.240><c>in </c><00:01:04.440><c>it. </c><00:01:04.640><c>Now </c><00:01:04.840><c>here </c><00:01:05.040><c>you </c><00:01:05.240><c>can </c><00:01:05.440><c>see </c><00:01:05.640><c>that</c>
+
+00:01:05.690 --> 00:01:05.700 align:start position:0%
+also be in it. Now here you can see that
+ 
+
+00:01:05.700 --> 00:01:07.190 align:start position:0%
+also be in it. Now here you can see that
+sex <00:01:05.854><c>is </c><00:01:06.008><c>being </c><00:01:06.162><c>repeated, </c><00:01:06.316><c>so </c><00:01:06.470><c>obviously </c><00:01:06.624><c>it </c><00:01:06.778><c>will</c>
+
+00:01:07.190 --> 00:01:07.200 align:start position:0%
+sex is being repeated, so obviously it will
+ 
+
+00:01:07.200 --> 00:01:09.950 align:start position:0%
+sex is being repeated, so obviously it will
+not <00:01:07.609><c>be </c><00:01:08.018><c>repeated </c><00:01:08.427><c>in </c><00:01:08.836><c>the </c><00:01:09.245><c>resulting </c><00:01:09.654><c>set.</c>
+
+00:01:09.950 --> 00:01:09.960 align:start position:0%
+not be repeated in the resulting set.
+ 
+
+00:01:09.960 --> 00:01:11.210 align:start position:0%
+not be repeated in the resulting set.
+So <00:01:10.080><c>what </c><00:01:10.200><c>I </c><00:01:10.320><c>will </c><00:01:10.440><c>do </c><00:01:10.560><c>is </c><00:01:10.680><c>I </c><00:01:10.800><c>will </c><00:01:10.920><c>write </c><00:01:11.040><c>here</c>
+
+00:01:11.210 --> 00:01:11.220 align:start position:0%
+So what I will do is I will write here
+ 
+
+00:01:11.220 --> 00:01:13.270 align:start position:0%
+So what I will do is I will write here
+S1.
+
+00:01:13.270 --> 00:01:13.280 align:start position:0%
+S1.
+ 
+
+00:01:13.280 --> 00:01:16.969 align:start position:0%
+S1.
+Union <00:01:14.173><c>means </c><00:01:15.066><c>that </c><00:01:15.959><c>by</c>
+
+00:01:16.969 --> 00:01:16.979 align:start position:0%
+Union means that by
+ 
+
+00:01:16.979 --> 00:01:20.090 align:start position:0%
+Union means that by
+merging <00:01:17.330><c>both </c><00:01:17.681><c>the </c><00:01:18.032><c>sets </c><00:01:18.383><c>the </c><00:01:18.734><c>result </c><00:01:19.085><c>is </c><00:01:19.436><c>A.</c>
+
+00:01:20.090 --> 00:01:20.100 align:start position:0%
+merging both the sets the result is A.
+ 
+
+00:01:20.100 --> 00:01:22.490 align:start position:0%
+merging both the sets the result is A.
+Okay, <00:01:20.459><c>I </c><00:01:20.818><c>will </c><00:01:21.177><c>do </c><00:01:21.536><c>one </c><00:01:21.895><c>thing </c><00:01:22.254><c>here</c>
+
+00:01:22.490 --> 00:01:22.500 align:start position:0%
+Okay, I will do one thing here
+ 
+
+00:01:22.500 --> 00:01:23.710 align:start position:0%
+Okay, I will do one thing here
+
+
+00:01:23.710 --> 00:01:23.720 align:start position:0%
+ 
+ 
+
+00:01:23.720 --> 00:01:26.749 align:start position:0%
+ 
+and <00:01:24.244><c>show </c><00:01:24.768><c>you </c><00:01:25.292><c>guys </c><00:01:25.816><c>a </c><00:01:26.340><c>one</c>
+
+00:01:26.749 --> 00:01:26.759 align:start position:0%
+and show you guys a one
+ 
+
+00:01:26.759 --> 00:01:28.670 align:start position:0%
+and show you guys a one
+diagram. <00:01:26.999><c>Now </c><00:01:27.239><c>if </c><00:01:27.479><c>you </c><00:01:27.719><c>guys </c><00:01:27.959><c>do </c><00:01:28.199><c>not </c><00:01:28.439><c>know</c>
+
+00:01:28.670 --> 00:01:28.680 align:start position:0%
+diagram. Now if you guys do not know
+ 
+
+00:01:28.680 --> 00:01:30.289 align:start position:0%
+diagram. Now if you guys do not know
+what <00:01:28.885><c>a </c><00:01:29.090><c>one </c><00:01:29.295><c>diagram </c><00:01:29.500><c>is, </c><00:01:29.705><c>then </c><00:01:29.910><c>there </c><00:01:30.115><c>is</c>
+
+00:01:30.289 --> 00:01:30.299 align:start position:0%
+what a one diagram is, then there is
+ 
+
+00:01:30.299 --> 00:01:32.330 align:start position:0%
+what a one diagram is, then there is
+no <00:01:30.423><c>need </c><00:01:30.547><c>to </c><00:01:30.671><c>worry </c><00:01:30.795><c>much, </c><00:01:30.919><c>but </c><00:01:31.043><c>what </c><00:01:31.167><c>happens </c><00:01:31.291><c>is </c><00:01:31.415><c>that </c><00:01:31.539><c>it </c><00:01:31.663><c>is </c><00:01:31.787><c>very </c><00:01:31.911><c>easily</c>
+
+00:01:32.330 --> 00:01:32.340 align:start position:0%
+no need to worry much, but what happens is that it is very easily
+ 
+
+00:01:32.340 --> 00:01:33.770 align:start position:0%
+no need to worry much, but what happens is that it is very easily
+understood <00:01:32.999><c>by </c><00:01:33.658><c>this.</c>
+
+00:01:33.770 --> 00:01:33.780 align:start position:0%
+understood by this.
+ 
+
+00:01:33.780 --> 00:01:36.170 align:start position:0%
+understood by this.
+Now <00:01:34.057><c>see, </c><00:01:34.334><c>what </c><00:01:34.611><c>happens </c><00:01:34.888><c>is </c><00:01:35.165><c>that </c><00:01:35.442><c>right </c><00:01:35.719><c>now </c><00:01:35.996><c>see,</c>
+
+00:01:36.170 --> 00:01:36.180 align:start position:0%
+Now see, what happens is that right now see,
+ 
+
+00:01:36.180 --> 00:01:38.690 align:start position:0%
+Now see, what happens is that right now see,
+this <00:01:36.390><c>is </c><00:01:36.600><c>A </c><00:01:36.810><c>Union </c><00:01:37.020><c>B. </c><00:01:37.230><c>If </c><00:01:37.440><c>we </c><00:01:37.650><c>have </c><00:01:37.860><c>a </c><00:01:38.070><c>set </c><00:01:38.280><c>A,</c>
+
+00:01:38.690 --> 00:01:38.700 align:start position:0%
+this is A Union B. If we have a set A,
+ 
+
+00:01:38.700 --> 00:01:41.510 align:start position:0%
+this is A Union B. If we have a set A,
+this <00:01:38.970><c>is </c><00:01:39.240><c>Green </c><00:01:39.510><c>and </c><00:01:39.780><c>one </c><00:01:40.050><c>B, </c><00:01:40.320><c>then </c><00:01:40.590><c>what </c><00:01:40.860><c>is </c><00:01:41.130><c>A </c><00:01:41.400><c>Union</c>
+
+00:01:41.510 --> 00:01:41.520 align:start position:0%
+this is Green and one B, then what is A Union
+ 
+
+00:01:41.520 --> 00:01:43.730 align:start position:0%
+this is Green and one B, then what is A Union
+B. <00:01:42.015><c>We </c><00:01:42.510><c>also </c><00:01:43.005><c>have </c><00:01:43.500><c>a</c>
+
+00:01:43.730 --> 00:01:43.740 align:start position:0%
+B. We also have a
+ 
+
+00:01:43.740 --> 00:01:45.830 align:start position:0%
+B. We also have a
+combination <00:01:44.100><c>of </c><00:01:44.460><c>these </c><00:01:44.820><c>two, </c><00:01:45.180><c>that </c><00:01:45.540><c>is,</c>
+
+00:01:45.830 --> 00:01:45.840 align:start position:0%
+combination of these two, that is,
+ 
+
+00:01:45.840 --> 00:01:47.929 align:start position:0%
+combination of these two, that is,
+in <00:01:45.987><c>this </c><00:01:46.134><c>case </c><00:01:46.281><c>it </c><00:01:46.428><c>will </c><00:01:46.575><c>become </c><00:01:46.722><c>1 </c><00:01:46.869><c>2 </c><00:01:47.016><c>3 </c><00:01:47.163><c>4 </c><00:01:47.310><c>5 </c><00:01:47.457><c>6, </c><00:01:47.604><c>this </c><00:01:47.751><c>Union</c>
+
+00:01:47.929 --> 00:01:47.939 align:start position:0%
+in this case it will become 1 2 3 4 5 6, this Union
+ 
+
+00:01:47.939 --> 00:01:51.109 align:start position:0%
+in this case it will become 1 2 3 4 5 6, this Union
+B. <00:01:48.200><c>And </c><00:01:48.461><c>what </c><00:01:48.722><c>will </c><00:01:48.983><c>be </c><00:01:49.244><c>the </c><00:01:49.505><c>intersection </c><00:01:49.766><c>also, </c><00:01:50.027><c>Van </c><00:01:50.288><c>Tu </c><00:01:50.549><c>will </c><00:01:50.810><c>become</c>
+
+00:01:51.109 --> 00:01:51.119 align:start position:0%
+B. And what will be the intersection also, Van Tu will become
+ 
+
+00:01:51.119 --> 00:01:53.330 align:start position:0%
+B. And what will be the intersection also, Van Tu will become
+three <00:01:51.527><c>and </c><00:01:51.935><c>four, </c><00:01:52.343><c>if </c><00:01:52.751><c>our </c><00:01:53.159><c>a1234</c>
+
+00:01:53.330 --> 00:01:53.340 align:start position:0%
+three and four, if our a1234
+ 
+
+00:01:53.340 --> 00:01:55.429 align:start position:0%
+three and four, if our a1234
+And <00:01:53.468><c>since </c><00:01:53.596><c>34 </c><00:01:53.724><c>is </c><00:01:53.852><c>common </c><00:01:53.980><c>with </c><00:01:54.108><c>b, </c><00:01:54.236><c>three, </c><00:01:54.364><c>four, </c><00:01:54.492><c>five, </c><00:01:54.620><c>six, </c><00:01:54.748><c>then </c><00:01:54.876><c>it </c><00:01:55.004><c>will </c><00:01:55.132><c>be</c>
+
+00:01:55.429 --> 00:01:55.439 align:start position:0%
+And since 34 is common with b, three, four, five, six, then it will be
+ 
+
+00:01:55.439 --> 00:01:57.469 align:start position:0%
+And since 34 is common with b, three, four, five, six, then it will be
+under <00:01:55.739><c>section. </c><00:01:56.039><c>Okay, </c><00:01:56.339><c>so </c><00:01:56.639><c>this </c><00:01:56.939><c>is</c>
+
+00:01:57.469 --> 00:01:57.479 align:start position:0%
+under section. Okay, so this is
+ 
+
+00:01:57.479 --> 00:01:59.149 align:start position:0%
+under section. Okay, so this is
+how <00:01:57.699><c>our </c><00:01:57.919><c>union </c><00:01:58.139><c>and </c><00:01:58.359><c>intersection </c><00:01:58.579><c>are </c><00:01:58.799><c>calculated</c>
+
+00:01:59.149 --> 00:01:59.159 align:start position:0%
+how our union and intersection are calculated
+ 
+
+00:01:59.159 --> 00:02:00.770 align:start position:0%
+how our union and intersection are calculated
+in <00:01:59.447><c>a </c><00:01:59.735><c>set. </c><00:02:00.023><c>So, </c><00:02:00.311><c>if </c><00:02:00.599><c>I</c>
+
+00:02:00.770 --> 00:02:00.780 align:start position:0%
+in a set. So, if I
+ 
+
+00:02:00.780 --> 00:02:02.870 align:start position:0%
+in a set. So, if I
+run <00:02:01.062><c>this </c><00:02:01.344><c>program, </c><00:02:01.626><c>S1 </c><00:02:01.908><c>will </c><00:02:02.190><c>become </c><00:02:02.472><c>union </c><00:02:02.754><c>S2,</c>
+
+00:02:02.870 --> 00:02:02.880 align:start position:0%
+run this program, S1 will become union S2,
+ 
+
+00:02:02.880 --> 00:02:04.910 align:start position:0%
+run this program, S1 will become union S2,
+which <00:02:03.030><c>means </c><00:02:03.180><c>I </c><00:02:03.330><c>will </c><00:02:03.480><c>get </c><00:02:03.630><c>to </c><00:02:03.780><c>see </c><00:02:03.930><c>the </c><00:02:04.080><c>combination </c><00:02:04.230><c>of </c><00:02:04.380><c>S1 </c><00:02:04.530><c>and </c><00:02:04.680><c>S2.</c>
+
+00:02:04.910 --> 00:02:04.920 align:start position:0%
+which means I will get to see the combination of S1 and S2.
+ 
+
+00:02:04.920 --> 00:02:07.130 align:start position:0%
+which means I will get to see the combination of S1 and S2.
+And <00:02:05.445><c>in </c><00:02:05.970><c>this </c><00:02:06.495><c>case, </c><00:02:07.020><c>you</c>
+
+00:02:07.130 --> 00:02:07.140 align:start position:0%
+And in this case, you
+ 
+
+00:02:07.140 --> 00:02:10.249 align:start position:0%
+And in this case, you
+can <00:02:07.439><c>see </c><00:02:07.738><c>here </c><00:02:08.037><c>that </c><00:02:08.336><c>van </c><00:02:08.635><c>2, </c><00:02:08.934><c>five, </c><00:02:09.233><c>three, </c><00:02:09.532><c>seven,</c>
+
+00:02:10.249 --> 00:02:10.259 align:start position:0%
+can see here that van 2, five, three, seven,
+ 
+
+00:02:10.259 --> 00:02:12.050 align:start position:0%
+can see here that van 2, five, three, seven,
+and <00:02:10.456><c>six </c><00:02:10.653><c>will </c><00:02:10.850><c>be </c><00:02:11.047><c>included </c><00:02:11.244><c>in </c><00:02:11.441><c>our </c><00:02:11.638><c>final</c>
+
+00:02:12.050 --> 00:02:12.060 align:start position:0%
+and six will be included in our final
+ 
+
+00:02:12.060 --> 00:02:14.690 align:start position:0%
+and six will be included in our final
+resulting <00:02:12.900><c>set. </c><00:02:13.740><c>As </c><00:02:14.580><c>you</c>
+
+00:02:14.690 --> 00:02:14.700 align:start position:0%
+resulting set. As you
+ 
+
+00:02:14.700 --> 00:02:16.309 align:start position:0%
+resulting set. As you
+can <00:02:14.796><c>see </c><00:02:14.892><c>here, </c><00:02:14.988><c>okay, </c><00:02:15.084><c>so </c><00:02:15.180><c>what </c><00:02:15.276><c>do </c><00:02:15.372><c>we </c><00:02:15.468><c>do </c><00:02:15.564><c>in </c><00:02:15.660><c>this </c><00:02:15.756><c>way, </c><00:02:15.852><c>we </c><00:02:15.948><c>can </c><00:02:16.044><c>calculate </c><00:02:16.140><c>the</c>
+
+00:02:16.309 --> 00:02:17.930 align:start position:0%
+can see here, okay, so what do we do in this way, we can calculate the
+ 
+
+00:02:17.930 --> 00:02:17.940 align:start position:0%
+ 
+ 
+
+00:02:17.940 --> 00:02:19.670 align:start position:0%
+ 
+union, <00:02:18.240><c>intersection, </c><00:02:18.540><c>etc. </c><00:02:18.840><c>of </c><00:02:19.140><c>our </c><00:02:19.440><c>set.</c>
+
+00:02:19.670 --> 00:02:19.680 align:start position:0%
+union, intersection, etc. of our set.
+ 
+
+00:02:19.680 --> 00:02:23.030 align:start position:0%
+union, intersection, etc. of our set.
+Okay, <00:02:20.220><c>now </c><00:02:20.760><c>sometimes </c><00:02:21.300><c>I </c><00:02:21.840><c>would </c><00:02:22.380><c>like </c><00:02:22.920><c>my</c>
+
+00:02:23.030 --> 00:02:23.040 align:start position:0%
+Okay, now sometimes I would like my
+ 
+
+00:02:23.040 --> 00:02:24.589 align:start position:0%
+Okay, now sometimes I would like my
+S2 <00:02:23.415><c>set </c><00:02:23.790><c>to </c><00:02:24.165><c>get </c><00:02:24.540><c>updated.</c>
+
+00:02:24.589 --> 00:02:24.599 align:start position:0%
+S2 set to get updated.
+ 
+
+00:02:24.599 --> 00:02:26.390 align:start position:0%
+S2 set to get updated.
+I <00:02:24.779><c>will </c><00:02:24.959><c>show </c><00:02:25.139><c>you </c><00:02:25.319><c>one </c><00:02:25.499><c>thing, </c><00:02:25.679><c>when </c><00:02:25.859><c>I </c><00:02:26.039><c>did </c><00:02:26.219><c>this</c>
+
+00:02:26.390 --> 00:02:26.400 align:start position:0%
+I will show you one thing, when I did this
+ 
+
+00:02:26.400 --> 00:02:29.150 align:start position:0%
+I will show you one thing, when I did this
+operation, <00:02:26.729><c>then </c><00:02:27.058><c>S1 </c><00:02:27.387><c>and </c><00:02:27.716><c>S2 </c><00:02:28.045><c>remained </c><00:02:28.374><c>untouched.</c>
+
+00:02:29.150 --> 00:02:29.160 align:start position:0%
+operation, then S1 and S2 remained untouched.
+ 
+
+00:02:29.160 --> 00:02:32.089 align:start position:0%
+operation, then S1 and S2 remained untouched.
+S1 <00:02:29.520><c>and </c><00:02:29.880><c>S2 </c><00:02:30.240><c>remained </c><00:02:30.600><c>untouched, </c><00:02:30.960><c>which </c><00:02:31.320><c>means </c><00:02:31.680><c>the</c>
+
+00:02:32.089 --> 00:02:32.099 align:start position:0%
+S1 and S2 remained untouched, which means the
+ 
+
+00:02:32.099 --> 00:02:34.550 align:start position:0%
+S1 and S2 remained untouched, which means the
+value <00:02:32.416><c>of </c><00:02:32.733><c>S2 </c><00:02:33.050><c>and </c><00:02:33.367><c>S2 </c><00:02:33.684><c>did </c><00:02:34.001><c>not </c><00:02:34.318><c>change.</c>
+
+00:02:34.550 --> 00:02:34.560 align:start position:0%
+value of S2 and S2 did not change.
+ 
+
+00:02:34.560 --> 00:02:36.410 align:start position:0%
+value of S2 and S2 did not change.
+As <00:02:34.734><c>you </c><00:02:34.908><c>can </c><00:02:35.082><c>see </c><00:02:35.256><c>here, </c><00:02:35.430><c>my </c><00:02:35.604><c>S1 </c><00:02:35.778><c>is </c><00:02:35.952><c>the </c><00:02:36.126><c>same </c><00:02:36.300><c>and</c>
+
+00:02:36.410 --> 00:02:36.420 align:start position:0%
+As you can see here, my S1 is the same and
+ 
+
+00:02:36.420 --> 00:02:38.150 align:start position:0%
+As you can see here, my S1 is the same and
+S2 <00:02:36.615><c>is </c><00:02:36.810><c>also </c><00:02:37.005><c>the </c><00:02:37.200><c>same. </c><00:02:37.395><c>Sometimes </c><00:02:37.590><c>I </c><00:02:37.785><c>would </c><00:02:37.980><c>like</c>
+
+00:02:38.150 --> 00:02:40.070 align:start position:0%
+S2 is also the same. Sometimes I would like
+ 
+
+00:02:40.070 --> 00:02:40.080 align:start position:0%
+ 
+ 
+
+00:02:40.080 --> 00:02:41.930 align:start position:0%
+ 
+my <00:02:40.328><c>S2 </c><00:02:40.576><c>to </c><00:02:40.824><c>get </c><00:02:41.072><c>updated. </c><00:02:41.320><c>In </c><00:02:41.568><c>that </c><00:02:41.816><c>case,</c>
+
+00:02:41.930 --> 00:02:41.940 align:start position:0%
+my S2 to get updated. In that case,
+ 
+
+00:02:41.940 --> 00:02:43.910 align:start position:0%
+my S2 to get updated. In that case,
+what <00:02:42.157><c>I </c><00:02:42.374><c>would </c><00:02:42.591><c>do </c><00:02:42.808><c>is </c><00:02:43.025><c>use </c><00:02:43.242><c>the </c><00:02:43.459><c>update </c><00:02:43.676><c>function.</c>
+
+00:02:43.910 --> 00:02:43.920 align:start position:0%
+what I would do is use the update function.
+ 
+
+00:02:43.920 --> 00:02:46.009 align:start position:0%
+what I would do is use the update function.
+If <00:02:44.316><c>I </c><00:02:44.712><c>write </c><00:02:45.108><c>this </c><00:02:45.504><c>van </c><00:02:45.900><c>dot</c>
+
+00:02:46.009 --> 00:02:46.019 align:start position:0%
+If I write this van dot
+ 
+
+00:02:46.019 --> 00:02:48.350 align:start position:0%
+If I write this van dot
+update <00:02:46.265><c>and </c><00:02:46.511><c>S2 </c><00:02:46.757><c>here, </c><00:02:47.003><c>then </c><00:02:47.249><c>it </c><00:02:47.495><c>means </c><00:02:47.741><c>that </c><00:02:47.987><c>we </c><00:02:48.233><c>should</c>
+
+00:02:48.350 --> 00:02:48.360 align:start position:0%
+update and S2 here, then it means that we should
+ 
+
+00:02:48.360 --> 00:02:51.350 align:start position:0%
+update and S2 here, then it means that we should
+also <00:02:48.771><c>bring </c><00:02:49.182><c>those </c><00:02:49.593><c>values ​​</c><00:02:50.004><c>inside </c><00:02:50.415><c>S1 </c><00:02:50.826><c>which </c><00:02:51.237><c>are</c>
+
+00:02:51.350 --> 00:02:51.360 align:start position:0%
+also bring those values ​​inside S1 which are
+ 
+
+00:02:51.360 --> 00:02:53.330 align:start position:0%
+also bring those values ​​inside S1 which are
+in <00:02:51.592><c>S2 </c><00:02:51.824><c>and </c><00:02:52.056><c>not </c><00:02:52.288><c>in </c><00:02:52.520><c>S1. </c><00:02:52.752><c>Do </c><00:02:52.984><c>you </c><00:02:53.216><c>understand</c>
+
+00:02:53.330 --> 00:02:53.340 align:start position:0%
+in S2 and not in S1. Do you understand
+ 
+
+00:02:53.340 --> 00:02:55.970 align:start position:0%
+in S2 and not in S1. Do you understand
+which <00:02:53.674><c>values ​​</c><00:02:54.008><c>are </c><00:02:54.342><c>three </c><00:02:54.676><c>and </c><00:02:55.010><c>seven? </c><00:02:55.344><c>So </c><00:02:55.678><c>three</c>
+
+00:02:55.970 --> 00:02:55.980 align:start position:0%
+which values ​​are three and seven? So three
+ 
+
+00:02:55.980 --> 00:02:58.070 align:start position:0%
+which values ​​are three and seven? So three
+and <00:02:56.245><c>seven </c><00:02:56.510><c>will </c><00:02:56.775><c>be </c><00:02:57.040><c>added </c><00:02:57.305><c>to </c><00:02:57.570><c>our </c><00:02:57.835><c>S2</c>
+
+00:02:58.070 --> 00:02:58.080 align:start position:0%
+and seven will be added to our S2
+ 
+
+00:02:58.080 --> 00:02:59.869 align:start position:0%
+and seven will be added to our S2
+because <00:02:58.285><c>we </c><00:02:58.490><c>are </c><00:02:58.695><c>updating </c><00:02:58.900><c>S1. </c><00:02:59.105><c>So </c><00:02:59.310><c>now </c><00:02:59.515><c>the</c>
+
+00:02:59.869 --> 00:02:59.879 align:start position:0%
+because we are updating S1. So now the
+ 
+
+00:02:59.879 --> 00:03:01.610 align:start position:0%
+because we are updating S1. So now the
+value <00:03:00.081><c>of </c><00:03:00.283><c>S1 </c><00:03:00.485><c>will </c><00:03:00.687><c>change. </c><00:03:00.889><c>For </c><00:03:01.091><c>example, </c><00:03:01.293><c>if </c><00:03:01.495><c>you</c>
+
+00:03:01.610 --> 00:03:01.620 align:start position:0%
+value of S1 will change. For example, if you
+ 
+
+00:03:01.620 --> 00:03:04.309 align:start position:0%
+value of S1 will change. For example, if you
+see <00:03:01.905><c>here </c><00:03:02.190><c>that </c><00:03:02.475><c>van </c><00:03:02.760><c>dot </c><00:03:03.045><c>is </c><00:03:03.330><c>five </c><00:03:03.615><c>six, </c><00:03:03.900><c>then</c>
+
+00:03:04.309 --> 00:03:04.319 align:start position:0%
+see here that van dot is five six, then
+ 
+
+00:03:04.319 --> 00:03:06.710 align:start position:0%
+see here that van dot is five six, then
+after <00:03:04.541><c>van </c><00:03:04.763><c>dot </c><00:03:04.985><c>five </c><00:03:05.207><c>six, </c><00:03:05.429><c>one </c><00:03:05.651><c>more </c><00:03:05.873><c>value </c><00:03:06.095><c>will </c><00:03:06.317><c>be </c><00:03:06.539><c>added,</c>
+
+00:03:06.710 --> 00:03:06.720 align:start position:0%
+after van dot five six, one more value will be added,
+ 
+
+00:03:06.720 --> 00:03:08.449 align:start position:0%
+after van dot five six, one more value will be added,
+two <00:03:06.915><c>values ​​</c><00:03:07.110><c>will </c><00:03:07.305><c>be </c><00:03:07.500><c>added, </c><00:03:07.695><c>in </c><00:03:07.890><c>effect </c><00:03:08.085><c>three </c><00:03:08.280><c>and</c>
+
+00:03:08.449 --> 00:03:08.459 align:start position:0%
+two values ​​will be added, in effect three and
+ 
+
+00:03:08.459 --> 00:03:09.830 align:start position:0%
+two values ​​will be added, in effect three and
+seven. <00:03:08.649><c>So </c><00:03:08.839><c>you </c><00:03:09.029><c>guys </c><00:03:09.219><c>should </c><00:03:09.409><c>know </c><00:03:09.599><c>this.</c>
+
+00:03:09.830 --> 00:03:09.840 align:start position:0%
+seven. So you guys should know this.
+ 
+
+00:03:09.840 --> 00:03:12.290 align:start position:0%
+seven. So you guys should know this.
+Now, <00:03:10.086><c>we </c><00:03:10.332><c>have </c><00:03:10.578><c>seen </c><00:03:10.824><c>s </c><00:03:11.070><c>van </c><00:03:11.316><c>dot </c><00:03:11.562><c>union </c><00:03:11.808><c>and </c><00:03:12.054><c>update.</c>
+
+00:03:12.290 --> 00:03:12.300 align:start position:0%
+Now, we have seen s van dot union and update.
+ 
+
+00:03:12.300 --> 00:03:14.449 align:start position:0%
+Now, we have seen s van dot union and update.
+Similarly, <00:03:12.795><c>we </c><00:03:13.290><c>have </c><00:03:13.785><c>intersection </c><00:03:14.280><c>and</c>
+
+00:03:14.449 --> 00:03:14.459 align:start position:0%
+Similarly, we have intersection and
+ 
+
+00:03:14.459 --> 00:03:15.530 align:start position:0%
+Similarly, we have intersection and
+intersection <00:03:14.999><c>update. </c><00:03:15.539><c>Okay,</c>
+
+00:03:15.530 --> 00:03:15.540 align:start position:0%
+intersection update. Okay,
+ 
+
+00:03:15.540 --> 00:03:17.210 align:start position:0%
+intersection update. Okay,
+what <00:03:15.734><c>intersection </c><00:03:15.928><c>does </c><00:03:16.122><c>is </c><00:03:16.316><c>we </c><00:03:16.510><c>give </c><00:03:16.704><c>the </c><00:03:16.898><c>comment </c><00:03:17.092><c>section</c>
+
+00:03:17.210 --> 00:03:17.220 align:start position:0%
+what intersection does is we give the comment section
+ 
+
+00:03:17.220 --> 00:03:19.670 align:start position:0%
+what intersection does is we give the comment section
+and <00:03:17.437><c>intersection </c><00:03:17.654><c>update </c><00:03:17.871><c>gives </c><00:03:18.088><c>us </c><00:03:18.305><c>the </c><00:03:18.522><c>update </c><00:03:18.739><c>of </c><00:03:18.956><c>the</c>
+
+00:03:19.670 --> 00:03:19.680 align:start position:0%
+and intersection update gives us the update of the
+ 
+
+00:03:19.680 --> 00:03:21.530 align:start position:0%
+and intersection update gives us the update of the
+set <00:03:20.100><c>with </c><00:03:20.520><c>intersection. </c><00:03:20.940><c>Okay, </c><00:03:21.360><c>so</c>
+
+00:03:21.530 --> 00:03:21.540 align:start position:0%
+set with intersection. Okay, so
+ 
+
+00:03:21.540 --> 00:03:22.729 align:start position:0%
+set with intersection. Okay, so
+here <00:03:21.839><c>I </c><00:03:22.138><c>will </c><00:03:22.437><c>show </c><00:03:22.736><c>you</c>
+
+00:03:22.729 --> 00:03:22.739 align:start position:0%
+here I will show you
+ 
+
+00:03:22.739 --> 00:03:25.190 align:start position:0%
+here I will show you
+sets <00:03:23.294><c>and </c><00:03:23.849><c>by </c><00:03:24.404><c>doing </c><00:03:24.959><c>this,</c>
+
+00:03:25.190 --> 00:03:25.200 align:start position:0%
+sets and by doing this,
+ 
+
+00:03:25.200 --> 00:03:27.050 align:start position:0%
+sets and by doing this,
+we
+
+00:03:27.050 --> 00:03:28.910 align:start position:0%
+we
+ 
+
+00:03:28.910 --> 00:03:31.130 align:start position:0%
+ 
+ 
+
+00:03:31.130 --> 00:03:31.140 align:start position:0%
+ 
+ 
+
+00:03:31.140 --> 00:03:33.110 align:start position:0%
+ 
+can <00:03:31.230><c>perform </c><00:03:31.320><c>union </c><00:03:31.410><c>and </c><00:03:31.500><c>intersection, </c><00:03:31.590><c>which </c><00:03:31.680><c>are </c><00:03:31.770><c>considered </c><00:03:31.860><c>very </c><00:03:31.950><c>basic </c><00:03:32.040><c>operations, </c><00:03:32.130><c>on </c><00:03:32.220><c>sets. </c><00:03:32.310><c>Now, </c><00:03:32.400><c>the </c><00:03:32.490><c>difference </c><00:03:32.580><c>between </c><00:03:32.670><c>union </c><00:03:32.760><c>and </c><00:03:32.850><c>update </c><00:03:32.940><c>is</c>
+
+00:03:33.110 --> 00:03:33.120 align:start position:0%
+can perform union and intersection, which are considered very basic operations, on sets. Now, the difference between union and update is
+ 
+
+00:03:33.120 --> 00:03:34.550 align:start position:0%
+can perform union and intersection, which are considered very basic operations, on sets. Now, the difference between union and update is
+What <00:03:33.340><c>happens </c><00:03:33.560><c>is </c><00:03:33.780><c>that </c><00:03:34.000><c>the </c><00:03:34.220><c>union </c><00:03:34.440><c>is,</c>
+
+00:03:34.550 --> 00:03:34.560 align:start position:0%
+What happens is that the union is,
+ 
+
+00:03:34.560 --> 00:03:36.229 align:start position:0%
+What happens is that the union is,
+I <00:03:34.740><c>would </c><00:03:34.920><c>like </c><00:03:35.100><c>to </c><00:03:35.280><c>take </c><00:03:35.460><c>this </c><00:03:35.640><c>example </c><00:03:35.820><c>in </c><00:03:36.000><c>fact,</c>
+
+00:03:36.229 --> 00:03:36.239 align:start position:0%
+I would like to take this example in fact,
+ 
+
+00:03:36.239 --> 00:03:39.050 align:start position:0%
+I would like to take this example in fact,
+we <00:03:36.854><c>have </c><00:03:37.469><c>cities </c><00:03:38.084><c>Tokyo, </c><00:03:38.699><c>Madrid,</c>
+
+00:03:39.050 --> 00:03:39.060 align:start position:0%
+we have cities Tokyo, Madrid,
+ 
+
+00:03:39.060 --> 00:03:41.869 align:start position:0%
+we have cities Tokyo, Madrid,
+Worli <00:03:39.359><c>and </c><00:03:39.658><c>in </c><00:03:39.957><c>this </c><00:03:40.256><c>two </c><00:03:40.555><c>cities </c><00:03:40.854><c>Tokyo, </c><00:03:41.153><c>Carbolo,</c>
+
+00:03:41.869 --> 00:03:41.879 align:start position:0%
+Worli and in this two cities Tokyo, Carbolo,
+ 
+
+00:03:41.879 --> 00:03:43.490 align:start position:0%
+Worli and in this two cities Tokyo, Carbolo,
+Madrid, <00:03:42.067><c>okay, </c><00:03:42.255><c>so </c><00:03:42.443><c>if </c><00:03:42.631><c>we </c><00:03:42.819><c>show </c><00:03:43.007><c>the </c><00:03:43.195><c>union</c>
+
+00:03:43.490 --> 00:03:43.500 align:start position:0%
+Madrid, okay, so if we show the union
+ 
+
+00:03:43.500 --> 00:03:45.410 align:start position:0%
+Madrid, okay, so if we show the union
+and <00:03:43.875><c>then </c><00:03:44.250><c>print </c><00:03:44.625><c>it, </c><00:03:45.000><c>then</c>
+
+00:03:45.410 --> 00:03:45.420 align:start position:0%
+and then print it, then
+ 
+
+00:03:45.420 --> 00:03:47.449 align:start position:0%
+and then print it, then
+we <00:03:45.730><c>will </c><00:03:46.040><c>get </c><00:03:46.350><c>this </c><00:03:46.660><c>thing </c><00:03:46.970><c>printed, </c><00:03:47.280><c>but</c>
+
+00:03:47.449 --> 00:03:47.459 align:start position:0%
+we will get this thing printed, but
+ 
+
+00:03:47.459 --> 00:03:50.149 align:start position:0%
+we will get this thing printed, but
+if <00:03:47.693><c>we </c><00:03:47.927><c>use </c><00:03:48.161><c>the </c><00:03:48.395><c>update </c><00:03:48.629><c>method, </c><00:03:48.863><c>then </c><00:03:49.097><c>after </c><00:03:49.331><c>using </c><00:03:49.565><c>the </c><00:03:49.799><c>update</c>
+
+00:03:50.149 --> 00:03:50.159 align:start position:0%
+if we use the update method, then after using the update
+ 
+
+00:03:50.159 --> 00:03:52.190 align:start position:0%
+if we use the update method, then after using the update
+method, <00:03:50.459><c>what </c><00:03:50.759><c>will </c><00:03:51.059><c>happen </c><00:03:51.359><c>is </c><00:03:51.659><c>that </c><00:03:51.959><c>our</c>
+
+00:03:52.190 --> 00:03:52.200 align:start position:0%
+method, what will happen is that our
+ 
+
+00:03:52.200 --> 00:03:54.710 align:start position:0%
+method, what will happen is that our
+cities <00:03:52.619><c>will </c><00:03:53.038><c>get </c><00:03:53.457><c>updated, </c><00:03:53.876><c>if </c><00:03:54.295><c>I</c>
+
+00:03:54.710 --> 00:03:54.720 align:start position:0%
+cities will get updated, if I
+ 
+
+00:03:54.720 --> 00:03:57.170 align:start position:0%
+cities will get updated, if I
+update <00:03:54.948><c>cities </c><00:03:55.176><c>two </c><00:03:55.404><c>dot </c><00:03:55.632><c>then </c><00:03:55.860><c>cities </c><00:03:56.088><c>two </c><00:03:56.316><c>will </c><00:03:56.544><c>get </c><00:03:56.772><c>updated, </c><00:03:57.000><c>so</c>
+
+00:03:57.170 --> 00:03:57.180 align:start position:0%
+update cities two dot then cities two will get updated, so
+ 
+
+00:03:57.180 --> 00:03:59.509 align:start position:0%
+update cities two dot then cities two will get updated, so
+whatever <00:03:57.540><c>value </c><00:03:57.900><c>is </c><00:03:58.260><c>there </c><00:03:58.620><c>here </c><00:03:58.980><c>will </c><00:03:59.340><c>get</c>
+
+00:03:59.509 --> 00:03:59.519 align:start position:0%
+whatever value is there here will get
+ 
+
+00:03:59.519 --> 00:04:01.250 align:start position:0%
+whatever value is there here will get
+updated, <00:03:59.750><c>whatever </c><00:03:59.981><c>set </c><00:04:00.212><c>is </c><00:04:00.443><c>there </c><00:04:00.674><c>will </c><00:04:00.905><c>be </c><00:04:01.136><c>updated</c>
+
+00:04:01.250 --> 00:04:01.260 align:start position:0%
+updated, whatever set is there will be updated
+ 
+
+00:04:01.260 --> 00:04:04.130 align:start position:0%
+updated, whatever set is there will be updated
+with <00:04:01.585><c>the </c><00:04:01.910><c>values ​​</c><00:04:02.235><c>of </c><00:04:02.560><c>this </c><00:04:02.885><c>set, </c><00:04:03.210><c>okay, </c><00:04:03.535><c>so</c>
+
+00:04:04.130 --> 00:04:04.140 align:start position:0%
+with the values ​​of this set, okay, so
+ 
+
+00:04:04.140 --> 00:04:06.229 align:start position:0%
+with the values ​​of this set, okay, so
+this <00:04:04.380><c>thing </c><00:04:04.620><c>you </c><00:04:04.860><c>people </c><00:04:05.100><c>should </c><00:04:05.340><c>know, </c><00:04:05.580><c>this </c><00:04:05.820><c>thing </c><00:04:06.060><c>is</c>
+
+00:04:06.229 --> 00:04:08.210 align:start position:0%
+this thing you people should know, this thing is
+ 
+
+00:04:08.210 --> 00:04:08.220 align:start position:0%
+ 
+ 
+
+00:04:08.220 --> 00:04:09.589 align:start position:0%
+ 
+also <00:04:08.296><c>with </c><00:04:08.372><c>intersection </c><00:04:08.448><c>and </c><00:04:08.524><c>intersection </c><00:04:08.600><c>update, </c><00:04:08.676><c>so </c><00:04:08.752><c>I </c><00:04:08.828><c>will </c><00:04:08.904><c>not </c><00:04:08.980><c>waste </c><00:04:09.056><c>much </c><00:04:09.132><c>of </c><00:04:09.208><c>your </c><00:04:09.284><c>time </c><00:04:09.360><c>here,</c>
+
+00:04:09.589 --> 00:04:09.599 align:start position:0%
+also with intersection and intersection update, so I will not waste much of your time here,
+ 
+
+00:04:09.599 --> 00:04:11.690 align:start position:0%
+also with intersection and intersection update, so I will not waste much of your time here,
+if <00:04:10.019><c>I </c><00:04:10.439><c>write </c><00:04:10.859><c>here </c><00:04:11.279><c>cities</c>
+
+00:04:11.690 --> 00:04:11.700 align:start position:0%
+if I write here cities
+ 
+
+00:04:11.700 --> 00:04:13.550 align:start position:0%
+if I write here cities
+three <00:04:11.897><c>is </c><00:04:12.094><c>equal </c><00:04:12.291><c>to </c><00:04:12.488><c>two </c><00:04:12.685><c>cities </c><00:04:12.882><c>dot </c><00:04:13.079><c>intersection,</c>
+
+00:04:13.550 --> 00:04:13.560 align:start position:0%
+three is equal to two cities dot intersection,
+ 
+
+00:04:13.560 --> 00:04:15.770 align:start position:0%
+three is equal to two cities dot intersection,
+then <00:04:14.010><c>intersection </c><00:04:14.460><c>means </c><00:04:14.910><c>those </c><00:04:15.360><c>values</c>
+
+00:04:15.770 --> 00:04:15.780 align:start position:0%
+then intersection means those values
+ 
+
+00:04:15.780 --> 00:04:17.629 align:start position:0%
+then intersection means those values
+which <00:04:15.947><c>are </c><00:04:16.114><c>in </c><00:04:16.281><c>both </c><00:04:16.448><c>the </c><00:04:16.615><c>sets, </c><00:04:16.782><c>like </c><00:04:16.949><c>in </c><00:04:17.116><c>this </c><00:04:17.283><c>case, </c><00:04:17.450><c>if</c>
+
+00:04:17.629 --> 00:04:17.639 align:start position:0%
+which are in both the sets, like in this case, if
+ 
+
+00:04:17.639 --> 00:04:20.569 align:start position:0%
+which are in both the sets, like in this case, if
+you <00:04:18.099><c>see, </c><00:04:18.559><c>here </c><00:04:19.019><c>Tokyo </c><00:04:19.479><c>and </c><00:04:19.939><c>Madrid </c><00:04:20.399><c>are</c>
+
+00:04:20.569 --> 00:04:20.579 align:start position:0%
+you see, here Tokyo and Madrid are
+ 
+
+00:04:20.579 --> 00:04:22.730 align:start position:0%
+you see, here Tokyo and Madrid are
+in <00:04:20.975><c>both </c><00:04:21.371><c>the </c><00:04:21.767><c>sets, </c><00:04:22.163><c>which </c><00:04:22.559><c>is</c>
+
+00:04:22.730 --> 00:04:22.740 align:start position:0%
+in both the sets, which is
+ 
+
+00:04:22.740 --> 00:04:24.290 align:start position:0%
+in both the sets, which is
+called <00:04:22.945><c>intersection, </c><00:04:23.150><c>okay, </c><00:04:23.355><c>so </c><00:04:23.560><c>intersection </c><00:04:23.765><c>will </c><00:04:23.970><c>come </c><00:04:24.175><c>here,</c>
+
+00:04:24.290 --> 00:04:24.300 align:start position:0%
+called intersection, okay, so intersection will come here,
+ 
+
+00:04:24.300 --> 00:04:26.629 align:start position:0%
+called intersection, okay, so intersection will come here,
+if <00:04:24.577><c>I </c><00:04:24.854><c>update </c><00:04:25.131><c>the </c><00:04:25.408><c>intersection, </c><00:04:25.685><c>then </c><00:04:25.962><c>what </c><00:04:26.239><c>will </c><00:04:26.516><c>happen</c>
+
+00:04:26.629 --> 00:04:26.639 align:start position:0%
+if I update the intersection, then what will happen
+ 
+
+00:04:26.639 --> 00:04:29.689 align:start position:0%
+if I update the intersection, then what will happen
+I <00:04:27.099><c>just </c><00:04:27.559><c>have </c><00:04:28.019><c>to </c><00:04:28.479><c>run </c><00:04:28.939><c>this </c><00:04:29.399><c>function</c>
+
+00:04:29.689 --> 00:04:29.699 align:start position:0%
+I just have to run this function
+ 
+
+00:04:29.699 --> 00:04:31.790 align:start position:0%
+I just have to run this function
+on <00:04:29.982><c>city, </c><00:04:30.265><c>that </c><00:04:30.548><c>is, </c><00:04:30.831><c>I </c><00:04:31.114><c>just </c><00:04:31.397><c>have </c><00:04:31.680><c>to</c>
+
+00:04:31.790 --> 00:04:31.800 align:start position:0%
+on city, that is, I just have to
+ 
+
+00:04:31.800 --> 00:04:33.469 align:start position:0%
+on city, that is, I just have to
+write <00:04:32.175><c>cities </c><00:04:32.550><c>dot </c><00:04:32.925><c>intersection </c><00:04:33.300><c>update</c>
+
+00:04:33.469 --> 00:04:33.479 align:start position:0%
+write cities dot intersection update
+ 
+
+00:04:33.479 --> 00:04:35.930 align:start position:0%
+write cities dot intersection update
+cities <00:04:33.829><c>you </c><00:04:34.179><c>and </c><00:04:34.529><c>media, </c><00:04:34.879><c>the </c><00:04:35.229><c>original </c><00:04:35.579><c>status</c>
+
+00:04:35.930 --> 00:04:35.940 align:start position:0%
+cities you and media, the original status
+ 
+
+00:04:35.940 --> 00:04:38.150 align:start position:0%
+cities you and media, the original status
+cities <00:04:36.260><c>will </c><00:04:36.580><c>be </c><00:04:36.900><c>updated, </c><00:04:37.220><c>inside </c><00:04:37.540><c>it </c><00:04:37.860><c>the</c>
+
+00:04:38.150 --> 00:04:38.160 align:start position:0%
+cities will be updated, inside it the
+ 
+
+00:04:38.160 --> 00:04:40.790 align:start position:0%
+cities will be updated, inside it the
+values ​​<00:04:38.378><c>A </c><00:04:38.596><c>which </c><00:04:38.814><c>are </c><00:04:39.032><c>in </c><00:04:39.250><c>both </c><00:04:39.468><c>cities </c><00:04:39.686><c>and </c><00:04:39.904><c>cities </c><00:04:40.122><c>you </c><00:04:40.340><c>will </c><00:04:40.558><c>go</c>
+
+00:04:40.790 --> 00:04:40.800 align:start position:0%
+values ​​A which are in both cities and cities you will go
+ 
+
+00:04:40.800 --> 00:04:42.530 align:start position:0%
+values ​​A which are in both cities and cities you will go
+and <00:04:40.991><c>the </c><00:04:41.182><c>rest </c><00:04:41.373><c>of </c><00:04:41.564><c>the </c><00:04:41.755><c>extra</c>
+
+00:04:42.530 --> 00:04:42.540 align:start position:0%
+and the rest of the extra
+ 
+
+00:04:42.540 --> 00:04:44.150 align:start position:0%
+and the rest of the extra
+values ​​<00:04:42.899><c>will </c><00:04:43.258><c>go, </c><00:04:43.617><c>as </c><00:04:43.976><c>you</c>
+
+00:04:44.150 --> 00:04:44.160 align:start position:0%
+values ​​will go, as you
+ 
+
+00:04:44.160 --> 00:04:45.890 align:start position:0%
+values ​​will go, as you
+can <00:04:44.332><c>see, </c><00:04:44.504><c>my </c><00:04:44.676><c>cities </c><00:04:44.848><c>has </c><00:04:45.020><c>been </c><00:04:45.192><c>updated </c><00:04:45.364><c>with </c><00:04:45.536><c>the</c>
+
+00:04:45.890 --> 00:04:45.900 align:start position:0%
+can see, my cities has been updated with the
+ 
+
+00:04:45.900 --> 00:04:48.530 align:start position:0%
+can see, my cities has been updated with the
+intersection <00:04:46.242><c>of </c><00:04:46.584><c>cities </c><00:04:46.926><c>and </c><00:04:47.268><c>cities </c><00:04:47.610><c>you, </c><00:04:47.952><c>okay, </c><00:04:48.294><c>so</c>
+
+00:04:48.530 --> 00:04:48.540 align:start position:0%
+intersection of cities and cities you, okay, so
+ 
+
+00:04:48.540 --> 00:04:51.230 align:start position:0%
+intersection of cities and cities you, okay, so
+this <00:04:48.983><c>is </c><00:04:49.426><c>a </c><00:04:49.869><c>simple </c><00:04:50.312><c>thing, </c><00:04:50.755><c>now</c>
+
+00:04:51.230 --> 00:04:51.240 align:start position:0%
+this is a simple thing, now
+ 
+
+00:04:51.240 --> 00:04:53.210 align:start position:0%
+this is a simple thing, now
+I <00:04:51.407><c>will </c><00:04:51.574><c>explain </c><00:04:51.741><c>symmetric </c><00:04:51.908><c>difference </c><00:04:52.075><c>to </c><00:04:52.242><c>you </c><00:04:52.409><c>guys </c><00:04:52.576><c>through </c><00:04:52.743><c>a </c><00:04:52.910><c>diagram,</c>
+
+00:04:53.210 --> 00:04:54.490 align:start position:0%
+I will explain symmetric difference to you guys through a diagram,
+ 
+
+00:04:54.490 --> 00:04:54.500 align:start position:0%
+ 
+ 
+
+00:04:54.500 --> 00:04:57.590 align:start position:0%
+ 
+symmetric <00:04:55.500><c>difference,</c>
+
+00:04:57.590 --> 00:04:57.600 align:start position:0%
+symmetric difference,
+ 
+
+00:04:57.600 --> 00:05:01.670 align:start position:0%
+symmetric difference,
+I <00:04:58.260><c>want </c><00:04:58.920><c>you </c><00:04:59.580><c>to </c><00:05:00.240><c>understand </c><00:05:00.900><c>the </c><00:05:01.560><c>set,</c>
+
+00:05:01.670 --> 00:05:01.680 align:start position:0%
+I want you to understand the set,
+ 
+
+00:05:01.680 --> 00:05:04.189 align:start position:0%
+I want you to understand the set,
+now <00:05:02.850><c>I </c><00:05:04.020><c>will</c>
+
+00:05:04.189 --> 00:05:04.199 align:start position:0%
+now I will
+ 
+
+00:05:04.199 --> 00:05:06.110 align:start position:0%
+now I will
+tell <00:05:04.373><c>you </c><00:05:04.547><c>what </c><00:05:04.721><c>is </c><00:05:04.895><c>symmetric </c><00:05:05.069><c>difference, </c><00:05:05.243><c>it </c><00:05:05.417><c>is </c><00:05:05.591><c>like </c><00:05:05.765><c>this, </c><00:05:05.939><c>suppose</c>
+
+00:05:06.110 --> 00:05:06.120 align:start position:0%
+tell you what is symmetric difference, it is like this, suppose
+ 
+
+00:05:06.120 --> 00:05:07.150 align:start position:0%
+tell you what is symmetric difference, it is like this, suppose
+we <00:05:06.360><c>have</c>
+
+00:05:07.150 --> 00:05:07.160 align:start position:0%
+we have
+ 
+
+00:05:07.160 --> 00:05:10.969 align:start position:0%
+we have
+a <00:05:08.373><c>set, </c><00:05:09.586><c>suppose </c><00:05:10.799><c>the</c>
+
+00:05:10.969 --> 00:05:10.979 align:start position:0%
+a set, suppose the
+ 
+
+00:05:10.979 --> 00:05:13.070 align:start position:0%
+a set, suppose the
+value <00:05:11.253><c>inside </c><00:05:11.527><c>this </c><00:05:11.801><c>circle </c><00:05:12.075><c>is </c><00:05:12.349><c>A </c><00:05:12.623><c>and </c><00:05:12.897><c>the</c>
+
+00:05:13.070 --> 00:05:13.080 align:start position:0%
+value inside this circle is A and the
+ 
+
+00:05:13.080 --> 00:05:14.830 align:start position:0%
+value inside this circle is A and the
+values ​​<00:05:13.368><c>inside </c><00:05:13.656><c>this </c><00:05:13.944><c>circle </c><00:05:14.232><c>are </c><00:05:14.520><c>B,</c>
+
+00:05:14.830 --> 00:05:14.840 align:start position:0%
+values ​​inside this circle are B,
+ 
+
+00:05:14.840 --> 00:05:18.469 align:start position:0%
+values ​​inside this circle are B,
+symmetric <00:05:15.306><c>difference </c><00:05:15.772><c>is </c><00:05:16.238><c>A </c><00:05:16.704><c>union </c><00:05:17.170><c>B </c><00:05:17.636><c>-</c>
+
+00:05:18.469 --> 00:05:18.479 align:start position:0%
+symmetric difference is A union B -
+ 
+
+00:05:18.479 --> 00:05:20.629 align:start position:0%
+symmetric difference is A union B -
+intersection <00:05:18.692><c>also, </c><00:05:18.905><c>that </c><00:05:19.118><c>is, </c><00:05:19.331><c>A </c><00:05:19.544><c>union </c><00:05:19.757><c>B, </c><00:05:19.970><c>that </c><00:05:20.183><c>is, </c><00:05:20.396><c>the</c>
+
+00:05:20.629 --> 00:05:20.639 align:start position:0%
+intersection also, that is, A union B, that is, the
+ 
+
+00:05:20.639 --> 00:05:22.310 align:start position:0%
+intersection also, that is, A union B, that is, the
+values ​​<00:05:20.805><c>of </c><00:05:20.971><c>A </c><00:05:21.137><c>and </c><00:05:21.303><c>B </c><00:05:21.469><c>and </c><00:05:21.635><c>the </c><00:05:21.801><c>value </c><00:05:21.967><c>of </c><00:05:22.133><c>B,</c>
+
+00:05:22.310 --> 00:05:22.320 align:start position:0%
+values ​​of A and B and the value of B,
+ 
+
+00:05:22.320 --> 00:05:24.650 align:start position:0%
+values ​​of A and B and the value of B,
+we <00:05:22.568><c>will </c><00:05:22.816><c>remove </c><00:05:23.064><c>that </c><00:05:23.312><c>from </c><00:05:23.560><c>it </c><00:05:23.808><c>also, </c><00:05:24.056><c>A</c>
+
+00:05:24.650 --> 00:05:24.660 align:start position:0%
+we will remove that from it also, A
+ 
+
+00:05:24.660 --> 00:05:26.689 align:start position:0%
+we will remove that from it also, A
+intersection <00:05:24.892><c>B, </c><00:05:25.124><c>that </c><00:05:25.356><c>is, </c><00:05:25.588><c>this </c><00:05:25.820><c>value </c><00:05:26.052><c>is  </c><00:05:26.284><c>We </c><00:05:26.516><c>will</c>
+
+00:05:26.689 --> 00:05:26.699 align:start position:0%
+intersection B, that is, this value is  We will
+ 
+
+00:05:26.699 --> 00:05:28.790 align:start position:0%
+intersection B, that is, this value is  We will
+remove <00:05:27.059><c>it, </c><00:05:27.419><c>okay, </c><00:05:27.779><c>so </c><00:05:28.139><c>this </c><00:05:28.499><c>repeated</c>
+
+00:05:28.790 --> 00:05:28.800 align:start position:0%
+remove it, okay, so this repeated
+ 
+
+00:05:28.800 --> 00:05:31.010 align:start position:0%
+remove it, okay, so this repeated
+area <00:05:29.379><c>will </c><00:05:29.958><c>remain. </c><00:05:30.537><c>Now</c>
+
+00:05:31.010 --> 00:05:31.020 align:start position:0%
+area will remain. Now
+ 
+
+00:05:31.020 --> 00:05:32.930 align:start position:0%
+area will remain. Now
+what <00:05:31.260><c>does </c><00:05:31.500><c>symmetric </c><00:05:31.740><c>difference </c><00:05:31.980><c>mean? </c><00:05:32.220><c>Symmetric</c>
+
+00:05:32.930 --> 00:05:32.940 align:start position:0%
+what does symmetric difference mean? Symmetric
+ 
+
+00:05:32.940 --> 00:05:35.870 align:start position:0%
+what does symmetric difference mean? Symmetric
+difference <00:05:33.540><c>means </c><00:05:34.140><c>all </c><00:05:34.740><c>those </c><00:05:35.340><c>values</c>
+
+00:05:35.870 --> 00:05:35.880 align:start position:0%
+difference means all those values
+ 
+
+00:05:35.880 --> 00:05:38.570 align:start position:0%
+difference means all those values
+which <00:05:36.120><c>are </c><00:05:36.360><c>not </c><00:05:36.600><c>common, </c><00:05:36.840><c>okay, </c><00:05:37.080><c>do </c><00:05:37.320><c>you </c><00:05:37.560><c>understand? </c><00:05:37.800><c>All </c><00:05:38.040><c>those </c><00:05:38.280><c>values</c>
+
+00:05:38.570 --> 00:05:38.580 align:start position:0%
+which are not common, okay, do you understand? All those values
+ 
+
+00:05:38.580 --> 00:05:40.610 align:start position:0%
+which are not common, okay, do you understand? All those values
+which <00:05:38.880><c>are </c><00:05:39.180><c>not </c><00:05:39.480><c>common </c><00:05:39.780><c>in </c><00:05:40.080><c>two </c><00:05:40.380><c>sets,</c>
+
+00:05:40.610 --> 00:05:40.620 align:start position:0%
+which are not common in two sets,
+ 
+
+00:05:40.620 --> 00:05:42.590 align:start position:0%
+which are not common in two sets,
+so <00:05:40.991><c>if </c><00:05:41.362><c>I </c><00:05:41.733><c>come </c><00:05:42.104><c>here </c><00:05:42.475><c>and</c>
+
+00:05:42.590 --> 00:05:42.600 align:start position:0%
+so if I come here and
+ 
+
+00:05:42.600 --> 00:05:44.330 align:start position:0%
+so if I come here and
+show <00:05:42.802><c>you </c><00:05:43.004><c>the </c><00:05:43.206><c>symmetric </c><00:05:43.408><c>difference, </c><00:05:43.610><c>then </c><00:05:43.812><c>you </c><00:05:44.014><c>have </c><00:05:44.216><c>to</c>
+
+00:05:44.330 --> 00:05:44.340 align:start position:0%
+show you the symmetric difference, then you have to
+ 
+
+00:05:44.340 --> 00:05:46.370 align:start position:0%
+show you the symmetric difference, then you have to
+see <00:05:44.959><c>that </c><00:05:45.578><c>here </c><00:05:46.197><c>those</c>
+
+00:05:46.370 --> 00:05:46.380 align:start position:0%
+see that here those
+ 
+
+00:05:46.380 --> 00:05:47.930 align:start position:0%
+see that here those
+values ​​<00:05:46.567><c>will </c><00:05:46.754><c>be </c><00:05:46.941><c>printed </c><00:05:47.128><c>which </c><00:05:47.315><c>are </c><00:05:47.502><c>not </c><00:05:47.689><c>common, </c><00:05:47.876><c>because</c>
+
+00:05:47.930 --> 00:05:47.940 align:start position:0%
+values ​​will be printed which are not common, because
+ 
+
+00:05:47.940 --> 00:05:50.749 align:start position:0%
+values ​​will be printed which are not common, because
+Madrid <00:05:48.096><c>is </c><00:05:48.252><c>not </c><00:05:48.408><c>common, </c><00:05:48.564><c>Berlin </c><00:05:48.720><c>is </c><00:05:48.876><c>common, </c><00:05:49.032><c>Madrid </c><00:05:49.188><c>is </c><00:05:49.344><c>common, </c><00:05:49.500><c>Berlin </c><00:05:49.656><c>is </c><00:05:49.812><c>not </c><00:05:49.968><c>common,</c>
+
+00:05:50.749 --> 00:05:52.670 align:start position:0%
+Madrid is not common, Berlin is common, Madrid is common, Berlin is not common,
+ 
+
+00:05:52.670 --> 00:05:52.680 align:start position:0%
+ 
+ 
+
+00:05:52.680 --> 00:05:55.610 align:start position:0%
+ 
+Delhi <00:05:53.010><c>is </c><00:05:53.340><c>not </c><00:05:53.670><c>common, </c><00:05:54.000><c>C </c><00:05:54.330><c>all </c><00:05:54.660><c>and </c><00:05:54.990><c>Kabul, </c><00:05:55.320><c>okay,</c>
+
+00:05:55.610 --> 00:05:55.620 align:start position:0%
+Delhi is not common, C all and Kabul, okay,
+ 
+
+00:05:55.620 --> 00:05:57.529 align:start position:0%
+Delhi is not common, C all and Kabul, okay,
+
+
+00:05:57.529 --> 00:05:57.539 align:start position:0%
+ 
+ 
+
+00:05:57.539 --> 00:05:59.390 align:start position:0%
+ 
+Kabul <00:05:57.732><c>is </c><00:05:57.925><c>added </c><00:05:58.118><c>here </c><00:05:58.311><c>and </c><00:05:58.504><c>the </c><00:05:58.697><c>order </c><00:05:58.890><c>does </c><00:05:59.083><c>not </c><00:05:59.276><c>matter,</c>
+
+00:05:59.390 --> 00:05:59.400 align:start position:0%
+Kabul is added here and the order does not matter,
+ 
+
+00:05:59.400 --> 00:06:01.430 align:start position:0%
+Kabul is added here and the order does not matter,
+if <00:05:59.691><c>your </c><00:05:59.982><c>order </c><00:06:00.273><c>is </c><00:06:00.564><c>something </c><00:06:00.855><c>else </c><00:06:01.146><c>here, </c><00:06:01.437><c>then</c>
+
+00:06:01.430 --> 00:06:01.440 align:start position:0%
+if your order is something else here, then
+ 
+
+00:06:01.440 --> 00:06:03.230 align:start position:0%
+if your order is something else here, then
+you <00:06:01.596><c>should </c><00:06:01.752><c>not </c><00:06:01.908><c>say </c><00:06:02.064><c>that </c><00:06:02.220><c>why </c><00:06:02.376><c>is </c><00:06:02.532><c>my </c><00:06:02.688><c>Kabul </c><00:06:02.844><c>added </c><00:06:03.000><c>first,</c>
+
+00:06:03.230 --> 00:06:03.240 align:start position:0%
+you should not say that why is my Kabul added first,
+ 
+
+00:06:03.240 --> 00:06:04.550 align:start position:0%
+you should not say that why is my Kabul added first,
+why <00:06:03.440><c>is </c><00:06:03.640><c>your </c><00:06:03.840><c>Berlin </c><00:06:04.040><c>added </c><00:06:04.240><c>later, </c><00:06:04.440><c>the</c>
+
+00:06:04.550 --> 00:06:04.560 align:start position:0%
+why is your Berlin added later, the
+ 
+
+00:06:04.560 --> 00:06:07.550 align:start position:0%
+why is your Berlin added later, the
+order <00:06:05.265><c>does </c><00:06:05.970><c>not </c><00:06:06.675><c>matter </c><00:06:07.380><c>here,</c>
+
+00:06:07.550 --> 00:06:07.560 align:start position:0%
+order does not matter here,
+ 
+
+00:06:07.560 --> 00:06:10.249 align:start position:0%
+order does not matter here,
+okay, <00:06:07.899><c>you </c><00:06:08.238><c>should </c><00:06:08.577><c>know </c><00:06:08.916><c>this, </c><00:06:09.255><c>so</c>
+
+00:06:10.249 --> 00:06:10.259 align:start position:0%
+okay, you should know this, so
+ 
+
+00:06:10.259 --> 00:06:12.290 align:start position:0%
+okay, you should know this, so
+I <00:06:10.459><c>have </c><00:06:10.659><c>written </c><00:06:10.859><c>this </c><00:06:11.059><c>here, </c><00:06:11.259><c>now </c><00:06:11.459><c>in </c><00:06:11.659><c>difference </c><00:06:11.859><c>and </c><00:06:12.059><c>difference</c>
+
+00:06:12.290 --> 00:06:12.300 align:start position:0%
+I have written this here, now in difference and difference
+ 
+
+00:06:12.300 --> 00:06:13.490 align:start position:0%
+I have written this here, now in difference and difference
+update, <00:06:12.500><c>let </c><00:06:12.700><c>me </c><00:06:12.900><c>tell </c><00:06:13.100><c>you </c><00:06:13.300><c>what </c><00:06:13.500><c>is</c>
+
+00:06:13.490 --> 00:06:13.500 align:start position:0%
+update, let me tell you what is
+ 
+
+00:06:13.500 --> 00:06:15.590 align:start position:0%
+update, let me tell you what is
+difference <00:06:13.860><c>in </c><00:06:14.220><c>difference </c><00:06:14.580><c>update </c><00:06:14.940><c>method, </c><00:06:15.300><c>only</c>
+
+00:06:15.590 --> 00:06:15.600 align:start position:0%
+difference in difference update method, only
+ 
+
+00:06:15.600 --> 00:06:17.270 align:start position:0%
+difference in difference update method, only
+items <00:06:15.870><c>set </c><00:06:16.140><c>are </c><00:06:16.410><c>only </c><00:06:16.680><c>present </c><00:06:16.950><c>in </c><00:06:17.220><c>the</c>
+
+00:06:17.270 --> 00:06:17.280 align:start position:0%
+items set are only present in the
+ 
+
+00:06:17.280 --> 00:06:19.129 align:start position:0%
+items set are only present in the
+original <00:06:17.520><c>set </c><00:06:17.760><c>and </c><00:06:18.000><c>not </c><00:06:18.240><c>present </c><00:06:18.480><c>in </c><00:06:18.720><c>both </c><00:06:18.960><c>the</c>
+
+00:06:19.129 --> 00:06:19.139 align:start position:0%
+original set and not present in both the
+ 
+
+00:06:19.139 --> 00:06:22.070 align:start position:0%
+original set and not present in both the
+sets, <00:06:19.469><c>okay, </c><00:06:19.799><c>do </c><00:06:20.129><c>you </c><00:06:20.459><c>understand?  </c><00:06:20.789><c>That </c><00:06:21.119><c>it </c><00:06:21.449><c>happens </c><00:06:21.779><c>only</c>
+
+00:06:22.070 --> 00:06:22.080 align:start position:0%
+sets, okay, do you understand?  That it happens only
+ 
+
+00:06:22.080 --> 00:06:23.870 align:start position:0%
+sets, okay, do you understand?  That it happens only
+in <00:06:22.359><c>one </c><00:06:22.638><c>set, </c><00:06:22.917><c>okay, </c><00:06:23.196><c>for </c><00:06:23.475><c>example, </c><00:06:23.754><c>if</c>
+
+00:06:23.870 --> 00:06:23.880 align:start position:0%
+in one set, okay, for example, if
+ 
+
+00:06:23.880 --> 00:06:27.409 align:start position:0%
+in one set, okay, for example, if
+I <00:06:24.317><c>type </c><00:06:24.754><c>cities </c><00:06:25.191><c>dot </c><00:06:25.628><c>difference, </c><00:06:26.065><c>then </c><00:06:26.502><c>the </c><00:06:26.939><c>values</c>
+
+00:06:27.409 --> 00:06:27.419 align:start position:0%
+I type cities dot difference, then the values
+ 
+
+00:06:27.419 --> 00:06:29.390 align:start position:0%
+I type cities dot difference, then the values
+which <00:06:27.651><c>are </c><00:06:27.883><c>in </c><00:06:28.115><c>cities </c><00:06:28.347><c>but </c><00:06:28.579><c>are </c><00:06:28.811><c>not </c><00:06:29.043><c>in </c><00:06:29.275><c>it,</c>
+
+00:06:29.390 --> 00:06:29.400 align:start position:0%
+which are in cities but are not in it,
+ 
+
+00:06:29.400 --> 00:06:31.670 align:start position:0%
+which are in cities but are not in it,
+which <00:06:29.657><c>values ​​</c><00:06:29.914><c>are </c><00:06:30.171><c>there, </c><00:06:30.428><c>one </c><00:06:30.685><c>is </c><00:06:30.942><c>Tokyo, </c><00:06:31.199><c>okay,</c>
+
+00:06:31.670 --> 00:06:31.680 align:start position:0%
+which values ​​are there, one is Tokyo, okay,
+ 
+
+00:06:31.680 --> 00:06:34.370 align:start position:0%
+which values ​​are there, one is Tokyo, okay,
+then <00:06:32.089><c>after </c><00:06:32.498><c>that </c><00:06:32.907><c>is </c><00:06:33.316><c>Berlin, </c><00:06:33.725><c>okay, </c><00:06:34.134><c>and</c>
+
+00:06:34.370 --> 00:06:34.380 align:start position:0%
+then after that is Berlin, okay, and
+ 
+
+00:06:34.380 --> 00:06:36.170 align:start position:0%
+then after that is Berlin, okay, and
+after <00:06:34.532><c>that </c><00:06:34.684><c>which </c><00:06:34.836><c>is </c><00:06:34.988><c>Madrid, </c><00:06:35.140><c>yes, </c><00:06:35.292><c>is </c><00:06:35.444><c>there </c><00:06:35.596><c>Madrid </c><00:06:35.748><c>too, </c><00:06:35.900><c>is </c><00:06:36.052><c>there</c>
+
+00:06:36.170 --> 00:06:36.180 align:start position:0%
+after that which is Madrid, yes, is there Madrid too, is there
+ 
+
+00:06:36.180 --> 00:06:37.850 align:start position:0%
+after that which is Madrid, yes, is there Madrid too, is there
+Delhi, <00:06:36.930><c>no, </c><00:06:37.680><c>no,</c>
+
+00:06:37.850 --> 00:06:37.860 align:start position:0%
+Delhi, no, no,
+ 
+
+00:06:37.860 --> 00:06:39.710 align:start position:0%
+Delhi, no, no,
+Delhi <00:06:38.077><c>is </c><00:06:38.294><c>in </c><00:06:38.511><c>both, </c><00:06:38.728><c>okay, </c><00:06:38.945><c>so </c><00:06:39.162><c>in </c><00:06:39.379><c>a </c><00:06:39.596><c>way,</c>
+
+00:06:39.710 --> 00:06:39.720 align:start position:0%
+Delhi is in both, okay, so in a way,
+ 
+
+00:06:39.720 --> 00:06:42.950 align:start position:0%
+Delhi is in both, okay, so in a way,
+your <00:06:40.026><c>value </c><00:06:40.332><c>is </c><00:06:40.638><c>A </c><00:06:40.944><c>- </c><00:06:41.250><c>B, </c><00:06:41.556><c>okay, </c><00:06:41.862><c>one </c><00:06:42.168><c>thing </c><00:06:42.474><c>I </c><00:06:42.780><c>would</c>
+
+00:06:42.950 --> 00:06:42.960 align:start position:0%
+your value is A - B, okay, one thing I would
+ 
+
+00:06:42.960 --> 00:06:45.050 align:start position:0%
+your value is A - B, okay, one thing I would
+like <00:06:43.184><c>to </c><00:06:43.408><c>tell </c><00:06:43.632><c>you </c><00:06:43.856><c>guys, </c><00:06:44.080><c>if </c><00:06:44.304><c>you </c><00:06:44.528><c>guys </c><00:06:44.752><c>do</c>
+
+00:06:45.050 --> 00:06:45.060 align:start position:0%
+like to tell you guys, if you guys do
+ 
+
+00:06:45.060 --> 00:06:46.430 align:start position:0%
+like to tell you guys, if you guys do
+not <00:06:45.275><c>do </c><00:06:45.490><c>set </c><00:06:45.705><c>theory </c><00:06:45.920><c>at </c><00:06:46.135><c>all</c>
+
+00:06:46.430 --> 00:06:46.440 align:start position:0%
+not do set theory at all
+ 
+
+00:06:46.440 --> 00:06:47.870 align:start position:0%
+not do set theory at all
+in <00:06:46.559><c>your </c><00:06:46.678><c>life, </c><00:06:46.797><c>then </c><00:06:46.916><c>maybe </c><00:06:47.035><c>you </c><00:06:47.154><c>will </c><00:06:47.273><c>feel </c><00:06:47.392><c>a </c><00:06:47.511><c>little </c><00:06:47.630><c>bit </c><00:06:47.749><c>confused,</c>
+
+00:06:47.870 --> 00:06:47.880 align:start position:0%
+in your life, then maybe you will feel a little bit confused,
+ 
+
+00:06:47.880 --> 00:06:49.969 align:start position:0%
+in your life, then maybe you will feel a little bit confused,
+I <00:06:48.287><c>will </c><00:06:48.694><c>not </c><00:06:49.101><c>say </c><00:06:49.508><c>that </c><00:06:49.915><c>you</c>
+
+00:06:49.969 --> 00:06:49.979 align:start position:0%
+I will not say that you
+ 
+
+00:06:49.979 --> 00:06:51.529 align:start position:0%
+I will not say that you
+can <00:06:50.176><c>skip </c><00:06:50.373><c>it, </c><00:06:50.570><c>because </c><00:06:50.767><c>set </c><00:06:50.964><c>theory </c><00:06:51.161><c>is </c><00:06:51.358><c>used,</c>
+
+00:06:51.529 --> 00:06:52.390 align:start position:0%
+can skip it, because set theory is used,
+ 
+
+00:06:52.390 --> 00:06:52.400 align:start position:0%
+ 
+ 
+
+00:06:52.400 --> 00:06:55.010 align:start position:0%
+ 
+sometimes <00:06:52.603><c>you </c><00:06:52.806><c>will </c><00:06:53.009><c>have </c><00:06:53.212><c>to </c><00:06:53.415><c>create </c><00:06:53.618><c>sets </c><00:06:53.821><c>and </c><00:06:54.024><c>you </c><00:06:54.227><c>will </c><00:06:54.430><c>have </c><00:06:54.633><c>to </c><00:06:54.836><c>use</c>
+
+00:06:55.010 --> 00:06:55.020 align:start position:0%
+sometimes you will have to create sets and you will have to use
+ 
+
+00:06:55.020 --> 00:06:55.930 align:start position:0%
+sometimes you will have to create sets and you will have to use
+
+
+00:06:55.930 --> 00:06:55.940 align:start position:0%
+ 
+ 
+
+00:06:55.940 --> 00:06:58.550 align:start position:0%
+ 
+all <00:06:56.356><c>these </c><00:06:56.772><c>functions </c><00:06:57.188><c>like </c><00:06:57.604><c>difference, </c><00:06:58.020><c>intersection, </c><00:06:58.436><c>union,</c>
+
+00:06:58.550 --> 00:06:58.560 align:start position:0%
+all these functions like difference, intersection, union,
+ 
+
+00:06:58.560 --> 00:07:00.710 align:start position:0%
+all these functions like difference, intersection, union,
+so <00:06:58.920><c>understand </c><00:06:59.280><c>these </c><00:06:59.640><c>three </c><00:07:00.000><c>basic </c><00:07:00.360><c>operations,</c>
+
+00:07:00.710 --> 00:07:00.720 align:start position:0%
+so understand these three basic operations,
+ 
+
+00:07:00.720 --> 00:07:02.809 align:start position:0%
+so understand these three basic operations,
+okay, <00:07:01.399><c>what </c><00:07:02.078><c>is </c><00:07:02.757><c>update,</c>
+
+00:07:02.809 --> 00:07:02.819 align:start position:0%
+okay, what is update,
+ 
+
+00:07:02.819 --> 00:07:04.850 align:start position:0%
+okay, what is update,
+what <00:07:03.179><c>is </c><00:07:03.539><c>union, </c><00:07:03.899><c>union </c><00:07:04.259><c>and </c><00:07:04.619><c>update,</c>
+
+00:07:04.850 --> 00:07:04.860 align:start position:0%
+what is union, union and update,
+ 
+
+00:07:04.860 --> 00:07:07.730 align:start position:0%
+what is union, union and update,
+so <00:07:05.112><c>we </c><00:07:05.364><c>have </c><00:07:05.616><c>got </c><00:07:05.868><c>it </c><00:07:06.120><c>from </c><00:07:06.372><c>enough, </c><00:07:06.624><c>union </c><00:07:06.876><c>will </c><00:07:07.128><c>return </c><00:07:07.380><c>union</c>
+
+00:07:07.730 --> 00:07:07.740 align:start position:0%
+so we have got it from enough, union will return union
+ 
+
+00:07:07.740 --> 00:07:10.189 align:start position:0%
+so we have got it from enough, union will return union
+and <00:07:08.280><c>union, </c><00:07:08.820><c>sorry, </c><00:07:09.360><c>update </c><00:07:09.900><c>will</c>
+
+00:07:10.189 --> 00:07:10.199 align:start position:0%
+and union, sorry, update will
+ 
+
+00:07:10.199 --> 00:07:12.890 align:start position:0%
+and union, sorry, update will
+update <00:07:10.629><c>with </c><00:07:11.059><c>d </c><00:07:11.489><c>union, </c><00:07:11.919><c>okay, </c><00:07:12.349><c>and </c><00:07:12.779><c>here</c>
+
+00:07:12.890 --> 00:07:12.900 align:start position:0%
+update with d union, okay, and here
+ 
+
+00:07:12.900 --> 00:07:14.629 align:start position:0%
+update with d union, okay, and here
+what <00:07:13.047><c>is </c><00:07:13.194><c>the </c><00:07:13.341><c>difference </c><00:07:13.488><c>between </c><00:07:13.635><c>intersection </c><00:07:13.782><c>and </c><00:07:13.929><c>intersection </c><00:07:14.076><c>update, </c><00:07:14.223><c>intersection </c><00:07:14.370><c>will </c><00:07:14.517><c>give</c>
+
+00:07:14.629 --> 00:07:14.639 align:start position:0%
+what is the difference between intersection and intersection update, intersection will give
+ 
+
+00:07:14.639 --> 00:07:15.830 align:start position:0%
+what is the difference between intersection and intersection update, intersection will give
+you
+
+00:07:15.830 --> 00:07:15.840 align:start position:0%
+you
+ 
+
+00:07:15.840 --> 00:07:18.650 align:start position:0%
+you
+intersection <00:07:16.284><c>a, </c><00:07:16.728><c>intersection </c><00:07:17.172><c>b </c><00:07:17.616><c>and </c><00:07:18.060><c>intersection</c>
+
+00:07:18.650 --> 00:07:18.660 align:start position:0%
+intersection a, intersection b and intersection
+ 
+
+00:07:18.660 --> 00:07:20.990 align:start position:0%
+intersection a, intersection b and intersection
+update <00:07:18.893><c>your  </c><00:07:19.126><c>It </c><00:07:19.359><c>will </c><00:07:19.592><c>update </c><00:07:19.825><c>the </c><00:07:20.058><c>set </c><00:07:20.291><c>itself </c><00:07:20.524><c>on </c><00:07:20.757><c>which</c>
+
+00:07:20.990 --> 00:07:21.000 align:start position:0%
+update your  It will update the set itself on which
+ 
+
+00:07:21.000 --> 00:07:22.790 align:start position:0%
+update your  It will update the set itself on which
+you <00:07:21.162><c>ran </c><00:07:21.324><c>it, </c><00:07:21.486><c>it </c><00:07:21.648><c>will </c><00:07:21.810><c>update </c><00:07:21.972><c>the </c><00:07:22.134><c>cities </c><00:07:22.296><c>in </c><00:07:22.458><c>whichever </c><00:07:22.620><c>case</c>
+
+00:07:22.790 --> 00:07:22.800 align:start position:0%
+you ran it, it will update the cities in whichever case
+ 
+
+00:07:22.800 --> 00:07:25.370 align:start position:0%
+you ran it, it will update the cities in whichever case
+if <00:07:23.116><c>you </c><00:07:23.432><c>have </c><00:07:23.748><c>run </c><00:07:24.064><c>cities </c><00:07:24.380><c>intersection</c>
+
+00:07:25.370 --> 00:07:25.380 align:start position:0%
+if you have run cities intersection
+ 
+
+00:07:25.380 --> 00:07:27.469 align:start position:0%
+if you have run cities intersection
+city <00:07:25.875><c>then </c><00:07:26.370><c>until </c><00:07:26.865><c>you </c><00:07:27.360><c>do</c>
+
+00:07:27.469 --> 00:07:27.479 align:start position:0%
+city then until you do
+ 
+
+00:07:27.479 --> 00:07:28.850 align:start position:0%
+city then until you do
+not <00:07:27.621><c>run </c><00:07:27.763><c>these </c><00:07:27.905><c>programs </c><00:07:28.047><c>and </c><00:07:28.189><c>see </c><00:07:28.331><c>it, </c><00:07:28.473><c>you </c><00:07:28.615><c>will</c>
+
+00:07:28.850 --> 00:07:28.860 align:start position:0%
+not run these programs and see it, you will
+ 
+
+00:07:28.860 --> 00:07:30.469 align:start position:0%
+not run these programs and see it, you will
+not <00:07:28.992><c>understand, </c><00:07:29.124><c>there </c><00:07:29.256><c>is </c><00:07:29.388><c>a </c><00:07:29.520><c>guarantee </c><00:07:29.652><c>of </c><00:07:29.784><c>this, </c><00:07:29.916><c>okay, </c><00:07:30.048><c>are </c><00:07:30.180><c>you</c>
+
+00:07:30.469 --> 00:07:30.479 align:start position:0%
+not understand, there is a guarantee of this, okay, are you
+ 
+
+00:07:30.479 --> 00:07:33.770 align:start position:0%
+not understand, there is a guarantee of this, okay, are you
+understanding, <00:07:30.933><c>now </c><00:07:31.387><c>here </c><00:07:31.841><c>I </c><00:07:32.295><c>will </c><00:07:32.749><c>show </c><00:07:33.203><c>you </c><00:07:33.657><c>guys</c>
+
+00:07:33.770 --> 00:07:33.780 align:start position:0%
+understanding, now here I will show you guys
+ 
+
+00:07:33.780 --> 00:07:36.770 align:start position:0%
+understanding, now here I will show you guys
+one <00:07:33.985><c>of </c><00:07:34.190><c>my </c><00:07:34.395><c>conditions, </c><00:07:34.600><c>he </c><00:07:34.805><c>used </c><00:07:35.010><c>to </c><00:07:35.215><c>tell </c><00:07:35.420><c>me </c><00:07:35.625><c>at </c><00:07:35.830><c>the </c><00:07:36.035><c>time </c><00:07:36.240><c>of </c><00:07:36.445><c>G </c><00:07:36.650><c>that</c>
+
+00:07:36.770 --> 00:07:36.780 align:start position:0%
+one of my conditions, he used to tell me at the time of G that
+ 
+
+00:07:36.780 --> 00:07:40.010 align:start position:0%
+one of my conditions, he used to tell me at the time of G that
+you <00:07:37.162><c>will </c><00:07:37.544><c>study, </c><00:07:37.926><c>you </c><00:07:38.308><c>will </c><00:07:38.690><c>work </c><00:07:39.072><c>hard, </c><00:07:39.454><c>there </c><00:07:39.836><c>is</c>
+
+00:07:40.010 --> 00:07:43.070 align:start position:0%
+you will study, you will work hard, there is
+ 
+
+00:07:43.070 --> 00:07:43.080 align:start position:0%
+ 
+ 
+
+00:07:43.080 --> 00:07:46.490 align:start position:0%
+ 
+no <00:07:43.369><c>guarantee </c><00:07:43.658><c>that </c><00:07:43.947><c>you </c><00:07:44.236><c>will </c><00:07:44.525><c>get </c><00:07:44.814><c>selected, </c><00:07:45.103><c>but </c><00:07:45.392><c>if </c><00:07:45.681><c>you </c><00:07:45.970><c>do </c><00:07:46.259><c>not</c>
+
+00:07:46.490 --> 00:07:46.500 align:start position:0%
+no guarantee that you will get selected, but if you do not
+ 
+
+00:07:46.500 --> 00:07:49.309 align:start position:0%
+no guarantee that you will get selected, but if you do not
+study <00:07:46.939><c>and </c><00:07:47.378><c>have </c><00:07:47.817><c>fun </c><00:07:48.256><c>and </c><00:07:48.695><c>you </c><00:07:49.134><c>will</c>
+
+00:07:49.309 --> 00:07:49.319 align:start position:0%
+study and have fun and you will
+ 
+
+00:07:49.319 --> 00:07:52.249 align:start position:0%
+study and have fun and you will
+not <00:07:49.592><c>be </c><00:07:49.865><c>selected, </c><00:07:50.138><c>there </c><00:07:50.411><c>is </c><00:07:50.684><c>a </c><00:07:50.957><c>complete </c><00:07:51.230><c>guarantee </c><00:07:51.503><c>of </c><00:07:51.776><c>this,</c>
+
+00:07:52.249 --> 00:07:52.259 align:start position:0%
+not be selected, there is a complete guarantee of this,
+ 
+
+00:07:52.259 --> 00:07:54.290 align:start position:0%
+not be selected, there is a complete guarantee of this,
+and <00:07:52.643><c>he </c><00:07:53.027><c>told </c><00:07:53.411><c>me, </c><00:07:53.795><c>I </c><00:07:54.179><c>was</c>
+
+00:07:54.290 --> 00:07:54.300 align:start position:0%
+and he told me, I was
+ 
+
+00:07:54.300 --> 00:07:55.790 align:start position:0%
+and he told me, I was
+looking <00:07:54.415><c>at </c><00:07:54.530><c>him </c><00:07:54.645><c>at </c><00:07:54.760><c>that </c><00:07:54.875><c>time, </c><00:07:54.990><c>then </c><00:07:55.105><c>he </c><00:07:55.220><c>told </c><00:07:55.335><c>me </c><00:07:55.450><c>that </c><00:07:55.565><c>there </c><00:07:55.680><c>are</c>
+
+00:07:55.790 --> 00:07:55.800 align:start position:0%
+looking at him at that time, then he told me that there are
+ 
+
+00:07:55.800 --> 00:07:58.070 align:start position:0%
+looking at him at that time, then he told me that there are
+three <00:07:56.160><c>boys </c><00:07:56.520><c>with </c><00:07:56.880><c>me, </c><00:07:57.240><c>we </c><00:07:57.600><c>have </c><00:07:57.960><c>to</c>
+
+00:07:58.070 --> 00:07:58.080 align:start position:0%
+three boys with me, we have to
+ 
+
+00:07:58.080 --> 00:08:00.589 align:start position:0%
+three boys with me, we have to
+not <00:07:58.379><c>think </c><00:07:58.678><c>about </c><00:07:58.977><c>this </c><00:07:59.276><c>while </c><00:07:59.575><c>going </c><00:07:59.874><c>home, </c><00:08:00.173><c>okay, </c><00:08:00.472><c>so</c>
+
+00:08:00.589 --> 00:08:00.599 align:start position:0%
+not think about this while going home, okay, so
+ 
+
+00:08:00.599 --> 00:08:02.450 align:start position:0%
+not think about this while going home, okay, so
+when <00:08:00.830><c>I </c><00:08:01.061><c>went </c><00:08:01.292><c>home, </c><00:08:01.523><c>I </c><00:08:01.754><c>thought </c><00:08:01.985><c>what </c><00:08:02.216><c>did</c>
+
+00:08:02.450 --> 00:08:02.460 align:start position:0%
+when I went home, I thought what did
+ 
+
+00:08:02.460 --> 00:08:04.730 align:start position:0%
+when I went home, I thought what did
+sir <00:08:02.810><c>say </c><00:08:03.160><c>today, </c><00:08:03.510><c>then </c><00:08:03.860><c>I </c><00:08:04.210><c>will </c><00:08:04.560><c>understand,</c>
+
+00:08:04.730 --> 00:08:04.740 align:start position:0%
+sir say today, then I will understand,
+ 
+
+00:08:04.740 --> 00:08:07.370 align:start position:0%
+sir say today, then I will understand,
+okay, <00:08:05.032><c>what </c><00:08:05.324><c>did </c><00:08:05.616><c>sir </c><00:08:05.908><c>say, </c><00:08:06.200><c>okay, </c><00:08:06.492><c>so </c><00:08:06.784><c>the </c><00:08:07.076><c>same</c>
+
+00:08:07.370 --> 00:08:07.380 align:start position:0%
+okay, what did sir say, okay, so the same
+ 
+
+00:08:07.380 --> 00:08:09.830 align:start position:0%
+okay, what did sir say, okay, so the same
+thing <00:08:07.662><c>is </c><00:08:07.944><c>here, </c><00:08:08.226><c>okay, </c><00:08:08.508><c>so </c><00:08:08.790><c>now </c><00:08:09.072><c>we </c><00:08:09.354><c>will</c>
+
+00:08:09.830 --> 00:08:09.840 align:start position:0%
+thing is here, okay, so now we will
+ 
+
+00:08:09.840 --> 00:08:11.870 align:start position:0%
+thing is here, okay, so now we will
+see <00:08:10.122><c>some </c><00:08:10.404><c>methods </c><00:08:10.686><c>of </c><00:08:10.968><c>the </c><00:08:11.250><c>next </c><00:08:11.532><c>set, </c><00:08:11.814><c>which</c>
+
+00:08:11.870 --> 00:08:11.880 align:start position:0%
+see some methods of the next set, which
+ 
+
+00:08:11.880 --> 00:08:13.610 align:start position:0%
+see some methods of the next set, which
+I <00:08:12.066><c>have </c><00:08:12.252><c>written </c><00:08:12.438><c>here </c><00:08:12.624><c>for </c><00:08:12.810><c>you </c><00:08:12.996><c>guys, </c><00:08:13.182><c>there </c><00:08:13.368><c>are </c><00:08:13.554><c>several</c>
+
+00:08:13.610 --> 00:08:13.620 align:start position:0%
+I have written here for you guys, there are several
+ 
+
+00:08:13.620 --> 00:08:15.650 align:start position:0%
+I have written here for you guys, there are several
+inbuilt <00:08:14.114><c>methods </c><00:08:14.608><c>used </c><00:08:15.102><c>for </c><00:08:15.596><c>the</c>
+
+00:08:15.650 --> 00:08:15.660 align:start position:0%
+inbuilt methods used for the
+ 
+
+00:08:15.660 --> 00:08:17.930 align:start position:0%
+inbuilt methods used for the
+manipulation <00:08:15.960><c>of </c><00:08:16.260><c>sets, </c><00:08:16.560><c>okay, </c><00:08:16.860><c>which </c><00:08:17.160><c>are </c><00:08:17.460><c>below</c>
+
+00:08:17.930 --> 00:08:17.940 align:start position:0%
+manipulation of sets, okay, which are below
+ 
+
+00:08:17.940 --> 00:08:20.089 align:start position:0%
+manipulation of sets, okay, which are below
+This <00:08:18.560><c>joint </c><00:08:19.180><c>and </c><00:08:19.800><c>this</c>
+
+00:08:20.089 --> 00:08:20.099 align:start position:0%
+This joint and this
+ 
+
+00:08:20.099 --> 00:08:23.210 align:start position:0%
+This joint and this
+superset <00:08:20.351><c>have </c><00:08:20.603><c>been </c><00:08:20.855><c>explained. </c><00:08:21.107><c>Now </c><00:08:21.359><c>what </c><00:08:21.611><c>does </c><00:08:21.863><c>this </c><00:08:22.115><c>joint </c><00:08:22.367><c>mean? </c><00:08:22.619><c>It</c>
+
+00:08:23.210 --> 00:08:23.220 align:start position:0%
+superset have been explained. Now what does this joint mean? It
+ 
+
+00:08:23.220 --> 00:08:25.249 align:start position:0%
+superset have been explained. Now what does this joint mean? It
+checks <00:08:23.422><c>that </c><00:08:23.624><c>the </c><00:08:23.826><c>items </c><00:08:24.028><c>of </c><00:08:24.230><c>a </c><00:08:24.432><c>given </c><00:08:24.634><c>setup </c><00:08:24.836><c>are</c>
+
+00:08:25.249 --> 00:08:25.259 align:start position:0%
+checks that the items of a given setup are
+ 
+
+00:08:25.259 --> 00:08:28.189 align:start position:0%
+checks that the items of a given setup are
+present <00:08:25.593><c>in </c><00:08:25.927><c>the </c><00:08:26.261><c>set. </c><00:08:26.595><c>Okay, </c><00:08:26.929><c>if </c><00:08:27.263><c>these </c><00:08:27.597><c>are</c>
+
+00:08:28.189 --> 00:08:28.199 align:start position:0%
+present in the set. Okay, if these are
+ 
+
+00:08:28.199 --> 00:08:29.930 align:start position:0%
+present in the set. Okay, if these are
+joints, <00:08:28.391><c>what </c><00:08:28.583><c>are </c><00:08:28.775><c>disjoint </c><00:08:28.967><c>sets? </c><00:08:29.159><c>Disjoint</c>
+
+00:08:29.930 --> 00:08:29.940 align:start position:0%
+joints, what are disjoint sets? Disjoint
+ 
+
+00:08:29.940 --> 00:08:31.670 align:start position:0%
+joints, what are disjoint sets? Disjoint
+sets <00:08:30.075><c>are </c><00:08:30.210><c>those </c><00:08:30.345><c>that </c><00:08:30.480><c>have </c><00:08:30.615><c>no </c><00:08:30.750><c>connection </c><00:08:30.885><c>with </c><00:08:31.020><c>each </c><00:08:31.155><c>other. </c><00:08:31.290><c>There </c><00:08:31.425><c>is </c><00:08:31.560><c>no</c>
+
+00:08:31.670 --> 00:08:31.680 align:start position:0%
+sets are those that have no connection with each other. There is no
+ 
+
+00:08:31.680 --> 00:08:33.409 align:start position:0%
+sets are those that have no connection with each other. There is no
+intersection <00:08:32.490><c>between </c><00:08:33.300><c>them.</c>
+
+00:08:33.409 --> 00:08:33.419 align:start position:0%
+intersection between them.
+ 
+
+00:08:33.419 --> 00:08:37.070 align:start position:0%
+intersection between them.
+Okay, <00:08:33.752><c>so </c><00:08:34.085><c>look </c><00:08:34.418><c>here, </c><00:08:34.751><c>I </c><00:08:35.084><c>am </c><00:08:35.417><c>coming </c><00:08:35.750><c>up </c><00:08:36.083><c>with </c><00:08:36.416><c>this</c>
+
+00:08:37.070 --> 00:08:37.080 align:start position:0%
+Okay, so look here, I am coming up with this
+ 
+
+00:08:37.080 --> 00:08:38.329 align:start position:0%
+Okay, so look here, I am coming up with this
+from <00:08:37.679><c>set </c><00:08:38.278><c>theory.</c>
+
+00:08:38.329 --> 00:08:38.339 align:start position:0%
+from set theory.
+ 
+
+00:08:38.339 --> 00:08:41.510 align:start position:0%
+from set theory.
+If <00:08:38.939><c>you </c><00:08:39.539><c>are </c><00:08:40.139><c>having </c><00:08:40.739><c>a </c><00:08:41.339><c>little</c>
+
+00:08:41.510 --> 00:08:41.520 align:start position:0%
+If you are having a little
+ 
+
+00:08:41.520 --> 00:08:44.630 align:start position:0%
+If you are having a little
+problem <00:08:42.224><c>here, </c><00:08:42.928><c>then </c><00:08:43.632><c>you </c><00:08:44.336><c>can</c>
+
+00:08:44.630 --> 00:08:44.640 align:start position:0%
+problem here, then you can
+ 
+
+00:08:44.640 --> 00:08:57.530 align:start position:0%
+problem here, then you can
+talk <00:08:44.745><c>about </c><00:08:44.850><c>joint </c><00:08:44.955><c>sets. </c><00:08:45.060><c>You </c><00:08:45.165><c>will </c><00:08:45.270><c>get </c><00:08:45.375><c>to </c><00:08:45.480><c>know</c>
+
+00:08:57.530 --> 00:08:57.540 align:start position:0%
+ 
+ 
+
+00:08:57.540 --> 00:08:59.210 align:start position:0%
+ 
+why <00:08:57.745><c>the </c><00:08:57.950><c>value </c><00:08:58.155><c>is </c><00:08:58.360><c>Madrid </c><00:08:58.565><c>in </c><00:08:58.770><c>both </c><00:08:58.975><c>sets.</c>
+
+00:08:59.210 --> 00:08:59.220 align:start position:0%
+why the value is Madrid in both sets.
+ 
+
+00:08:59.220 --> 00:09:01.430 align:start position:0%
+why the value is Madrid in both sets.
+If <00:09:00.240><c>we </c><00:09:01.260><c>add</c>
+
+00:09:01.430 --> 00:09:01.440 align:start position:0%
+If we add
+ 
+
+00:09:01.440 --> 00:09:02.750 align:start position:0%
+If we add
+Tokyo <00:09:01.630><c>to </c><00:09:01.820><c>this, </c><00:09:02.010><c>then </c><00:09:02.200><c>it </c><00:09:02.390><c>will </c><00:09:02.580><c>become</c>
+
+00:09:02.750 --> 00:09:02.760 align:start position:0%
+Tokyo to this, then it will become
+ 
+
+00:09:02.760 --> 00:09:05.389 align:start position:0%
+Tokyo to this, then it will become
+Matric. <00:09:02.910><c>Done. </c><00:09:03.060><c>Here, </c><00:09:03.210><c>if </c><00:09:03.360><c>we </c><00:09:03.510><c>add </c><00:09:03.660><c>Matric </c><00:09:03.810><c>to </c><00:09:03.960><c>this, </c><00:09:04.110><c>then </c><00:09:04.260><c>it </c><00:09:04.410><c>will </c><00:09:04.560><c>become </c><00:09:04.710><c>true. </c><00:09:04.860><c>These </c><00:09:05.010><c>will </c><00:09:05.160><c>become</c>
+
+00:09:05.389 --> 00:09:05.399 align:start position:0%
+Matric. Done. Here, if we add Matric to this, then it will become true. These will become
+ 
+
+00:09:05.399 --> 00:09:07.070 align:start position:0%
+Matric. Done. Here, if we add Matric to this, then it will become true. These will become
+joint <00:09:05.711><c>sets. </c><00:09:06.023><c>Okay, </c><00:09:06.335><c>so </c><00:09:06.647><c>if </c><00:09:06.959><c>you</c>
+
+00:09:07.070 --> 00:09:07.080 align:start position:0%
+joint sets. Okay, so if you
+ 
+
+00:09:07.080 --> 00:09:09.889 align:start position:0%
+joint sets. Okay, so if you
+look <00:09:07.631><c>at </c><00:09:08.182><c>it, </c><00:09:08.733><c>then </c><00:09:09.284><c>this </c><00:09:09.835><c>is</c>
+
+00:09:09.889 --> 00:09:09.899 align:start position:0%
+look at it, then this is
+ 
+
+00:09:09.899 --> 00:09:11.870 align:start position:0%
+look at it, then this is
+our <00:09:10.101><c>disjoint </c><00:09:10.303><c>set. </c><00:09:10.505><c>So </c><00:09:10.707><c>its </c><00:09:10.909><c>output </c><00:09:11.111><c>will </c><00:09:11.313><c>be </c><00:09:11.515><c>false.</c>
+
+00:09:11.870 --> 00:09:11.880 align:start position:0%
+our disjoint set. So its output will be false.
+ 
+
+00:09:11.880 --> 00:09:14.150 align:start position:0%
+our disjoint set. So its output will be false.
+Now <00:09:12.220><c>here, </c><00:09:12.560><c>if </c><00:09:12.900><c>you </c><00:09:13.240><c>look </c><00:09:13.580><c>at </c><00:09:13.920><c>whether</c>
+
+00:09:14.150 --> 00:09:14.160 align:start position:0%
+Now here, if you look at whether
+ 
+
+00:09:14.160 --> 00:09:17.269 align:start position:0%
+Now here, if you look at whether
+this <00:09:14.640><c>superset </c><00:09:15.120><c>is </c><00:09:15.600><c>a </c><00:09:16.080><c>superset </c><00:09:16.560><c>or </c><00:09:17.040><c>not,</c>
+
+00:09:17.269 --> 00:09:17.279 align:start position:0%
+this superset is a superset or not,
+ 
+
+00:09:17.279 --> 00:09:19.250 align:start position:0%
+this superset is a superset or not,
+what <00:09:17.899><c>does </c><00:09:18.519><c>superset </c><00:09:19.139><c>mean?</c>
+
+00:09:19.250 --> 00:09:19.260 align:start position:0%
+what does superset mean?
+ 
+
+00:09:19.260 --> 00:09:22.430 align:start position:0%
+what does superset mean?
+Superset <00:09:20.240><c>means </c><00:09:21.220><c>cities. </c><00:09:22.200><c>If</c>
+
+00:09:22.430 --> 00:09:22.440 align:start position:0%
+Superset means cities. If
+ 
+
+00:09:22.440 --> 00:09:24.350 align:start position:0%
+Superset means cities. If
+I <00:09:22.609><c>add </c><00:09:22.778><c>cities </c><00:09:22.947><c>to </c><00:09:23.116><c>this, </c><00:09:23.285><c>then  </c><00:09:23.454><c>What </c><00:09:23.623><c>does </c><00:09:23.792><c>superset </c><00:09:23.961><c>mean? </c><00:09:24.130><c>Is </c><00:09:24.299><c>'</c>
+
+00:09:24.350 --> 00:09:24.360 align:start position:0%
+I add cities to this, then  What does superset mean? Is '
+ 
+
+00:09:24.360 --> 00:09:27.769 align:start position:0%
+I add cities to this, then  What does superset mean? Is '
+Cities' <00:09:25.170><c>a </c><00:09:25.980><c>superset </c><00:09:26.790><c>of </c><00:09:27.600><c>'</c>
+
+00:09:27.769 --> 00:09:27.779 align:start position:0%
+Cities' a superset of '
+ 
+
+00:09:27.779 --> 00:09:30.889 align:start position:0%
+Cities' a superset of '
+Cities'? <00:09:28.149><c>That </c><00:09:28.519><c>is, </c><00:09:28.889><c>are </c><00:09:29.259><c>these </c><00:09:29.629><c>two </c><00:09:29.999><c>elements</c>
+
+00:09:30.889 --> 00:09:30.899 align:start position:0%
+Cities'? That is, are these two elements
+ 
+
+00:09:30.899 --> 00:09:33.949 align:start position:0%
+Cities'? That is, are these two elements
+already <00:09:31.193><c>present </c><00:09:31.487><c>in </c><00:09:31.781><c>it? </c><00:09:32.075><c>Look, </c><00:09:32.369><c>C </c><00:09:32.663><c>is </c><00:09:32.957><c>not </c><00:09:33.251><c>'All' </c><00:09:33.545><c>or </c><00:09:33.839><c>'</c>
+
+00:09:33.949 --> 00:09:33.959 align:start position:0%
+already present in it? Look, C is not 'All' or '
+ 
+
+00:09:33.959 --> 00:09:35.990 align:start position:0%
+already present in it? Look, C is not 'All' or '
+Kabul' <00:09:34.199><c>too. </c><00:09:34.439><c>So, </c><00:09:34.679><c>this </c><00:09:34.919><c>means </c><00:09:35.159><c>it </c><00:09:35.399><c>is</c>
+
+00:09:35.990 --> 00:09:36.000 align:start position:0%
+Kabul' too. So, this means it is
+ 
+
+00:09:36.000 --> 00:09:38.690 align:start position:0%
+Kabul' too. So, this means it is
+not <00:09:37.080><c>a </c><00:09:38.160><c>superset.</c>
+
+00:09:38.690 --> 00:09:38.700 align:start position:0%
+not a superset.
+ 
+
+00:09:38.700 --> 00:09:40.670 align:start position:0%
+not a superset.
+Cities <00:09:38.820><c>is </c><00:09:38.940><c>a </c><00:09:39.060><c>superset </c><00:09:39.180><c>of </c><00:09:39.300><c>'Cities' </c><00:09:39.420><c>when </c><00:09:39.540><c>both </c><00:09:39.660><c>these </c><00:09:39.780><c>values ​​</c><00:09:39.900><c>are </c><00:09:40.020><c>present </c><00:09:40.140><c>in </c><00:09:40.260><c>it.</c>
+
+00:09:40.670 --> 00:09:40.680 align:start position:0%
+Cities is a superset of 'Cities' when both these values ​​are present in it.
+ 
+
+00:09:40.680 --> 00:09:43.009 align:start position:0%
+Cities is a superset of 'Cities' when both these values ​​are present in it.
+Okay, <00:09:41.360><c>and </c><00:09:42.040><c>'Cities' </c><00:09:42.720><c>was</c>
+
+00:09:43.009 --> 00:09:43.019 align:start position:0%
+Okay, and 'Cities' was
+ 
+
+00:09:43.019 --> 00:09:45.530 align:start position:0%
+Okay, and 'Cities' was
+called <00:09:43.511><c>the </c><00:09:44.003><c>subset </c><00:09:44.495><c>of </c><00:09:44.987><c>'Cities'. </c><00:09:45.479><c>Now,</c>
+
+00:09:45.530 --> 00:09:45.540 align:start position:0%
+called the subset of 'Cities'. Now,
+ 
+
+00:09:45.540 --> 00:09:47.449 align:start position:0%
+called the subset of 'Cities'. Now,
+many <00:09:45.754><c>people </c><00:09:45.968><c>might </c><00:09:46.182><c>find </c><00:09:46.396><c>this </c><00:09:46.610><c>a </c><00:09:46.824><c>bit </c><00:09:47.038><c>haunting,</c>
+
+00:09:47.449 --> 00:09:47.459 align:start position:0%
+many people might find this a bit haunting,
+ 
+
+00:09:47.459 --> 00:09:49.430 align:start position:0%
+many people might find this a bit haunting,
+where <00:09:47.819><c>are </c><00:09:48.179><c>they </c><00:09:48.539><c>moving </c><00:09:48.899><c>set </c><00:09:49.259><c>theory?</c>
+
+00:09:49.430 --> 00:09:49.440 align:start position:0%
+where are they moving set theory?
+ 
+
+00:09:49.440 --> 00:09:50.810 align:start position:0%
+where are they moving set theory?
+But <00:09:49.586><c>those </c><00:09:49.732><c>who </c><00:09:49.878><c>work </c><00:09:50.024><c>with </c><00:09:50.170><c>set </c><00:09:50.316><c>theory </c><00:09:50.462><c>will </c><00:09:50.608><c>find </c><00:09:50.754><c>it</c>
+
+00:09:50.810 --> 00:09:50.820 align:start position:0%
+But those who work with set theory will find it
+ 
+
+00:09:50.820 --> 00:09:52.730 align:start position:0%
+But those who work with set theory will find it
+very <00:09:51.510><c>easy. </c><00:09:52.200><c>So,</c>
+
+00:09:52.730 --> 00:09:52.740 align:start position:0%
+very easy. So,
+ 
+
+00:09:52.740 --> 00:09:55.610 align:start position:0%
+very easy. So,
+this <00:09:53.092><c>is </c><00:09:53.444><c>becoming </c><00:09:53.796><c>a </c><00:09:54.148><c>set. </c><00:09:54.500><c>By </c><00:09:54.852><c>using </c><00:09:55.204><c>some </c><00:09:55.556><c>method</c>
+
+00:09:55.610 --> 00:09:55.620 align:start position:0%
+this is becoming a set. By using some method
+ 
+
+00:09:55.620 --> 00:09:57.050 align:start position:0%
+this is becoming a set. By using some method
+in <00:09:55.820><c>Python, </c><00:09:56.020><c>they </c><00:09:56.220><c>check </c><00:09:56.420><c>and </c><00:09:56.620><c>tell </c><00:09:56.820><c>you</c>
+
+00:09:57.050 --> 00:09:57.060 align:start position:0%
+in Python, they check and tell you
+ 
+
+00:09:57.060 --> 00:10:00.170 align:start position:0%
+in Python, they check and tell you
+whether <00:09:57.660><c>this </c><00:09:58.260><c>is </c><00:09:58.860><c>a </c><00:09:59.460><c>superset </c><00:10:00.060><c>or</c>
+
+00:10:00.170 --> 00:10:00.180 align:start position:0%
+whether this is a superset or
+ 
+
+00:10:00.180 --> 00:10:01.490 align:start position:0%
+whether this is a superset or
+not. <00:10:00.396><c>If </c><00:10:00.612><c>I </c><00:10:00.828><c>change </c><00:10:01.044><c>it </c><00:10:01.260><c>to</c>
+
+00:10:01.490 --> 00:10:01.500 align:start position:0%
+not. If I change it to
+ 
+
+00:10:01.500 --> 00:10:06.410 align:start position:0%
+not. If I change it to
+Delhi <00:10:01.800><c>or </c><00:10:02.100><c>Tokyo</c>
+
+00:10:06.410 --> 00:10:06.420 align:start position:0%
+ 
+ 
+
+00:10:06.420 --> 00:10:18.490 align:start position:0%
+ 
+and <00:10:06.586><c>now </c><00:10:06.752><c>I </c><00:10:06.918><c>am </c><00:10:07.084><c>going, </c><00:10:07.250><c>then </c><00:10:07.416><c>it </c><00:10:07.582><c>will </c><00:10:07.748><c>return </c><00:10:07.914><c>true.</c>
+
+00:10:18.490 --> 00:10:18.500 align:start position:0%
+ 
+ 
+
+00:10:18.500 --> 00:10:21.710 align:start position:0%
+ 
+Okay, <00:10:18.753><c>so </c><00:10:19.006><c>it </c><00:10:19.259><c>returns </c><00:10:19.512><c>true. </c><00:10:19.765><c>So, </c><00:10:20.018><c>this </c><00:10:20.271><c>is </c><00:10:20.524><c>a </c><00:10:20.777><c>method. </c><00:10:21.030><c>Then, </c><00:10:21.283><c>if </c><00:10:21.536><c>we</c>
+
+00:10:21.710 --> 00:10:21.720 align:start position:0%
+Okay, so it returns true. So, this is a method. Then, if we
+ 
+
+00:10:21.720 --> 00:10:24.230 align:start position:0%
+Okay, so it returns true. So, this is a method. Then, if we
+talk <00:10:22.275><c>about </c><00:10:22.830><c>subset, </c><00:10:23.385><c>then </c><00:10:23.940><c>subset</c>
+
+00:10:24.230 --> 00:10:24.240 align:start position:0%
+talk about subset, then subset
+ 
+
+00:10:24.240 --> 00:10:26.030 align:start position:0%
+talk about subset, then subset
+is <00:10:24.426><c>the </c><00:10:24.612><c>opposite </c><00:10:24.798><c>of </c><00:10:24.984><c>superset, </c><00:10:25.170><c>that </c><00:10:25.356><c>is, </c><00:10:25.542><c>'Cities' </c><00:10:25.728><c>is </c><00:10:25.914><c>a</c>
+
+00:10:26.030 --> 00:10:26.040 align:start position:0%
+is the opposite of superset, that is, 'Cities' is a
+ 
+
+00:10:26.040 --> 00:10:28.550 align:start position:0%
+is the opposite of superset, that is, 'Cities' is a
+subset <00:10:26.508><c>of </c><00:10:26.976><c>'Cities'. </c><00:10:27.444><c>So, </c><00:10:27.912><c>if </c><00:10:28.380><c>I</c>
+
+00:10:28.550 --> 00:10:28.560 align:start position:0%
+subset of 'Cities'. So, if I
+ 
+
+00:10:28.560 --> 00:10:31.009 align:start position:0%
+subset of 'Cities'. So, if I
+repair <00:10:29.027><c>this </c><00:10:29.494><c>program </c><00:10:29.961><c>in </c><00:10:30.428><c>this </c><00:10:30.895><c>way,</c>
+
+00:10:31.009 --> 00:10:31.019 align:start position:0%
+repair this program in this way,
+ 
+
+00:10:31.019 --> 00:10:32.570 align:start position:0%
+repair this program in this way,
+you <00:10:31.109><c>can </c><00:10:31.199><c>see</c>
+
+00:10:32.570 --> 00:10:32.580 align:start position:0%
+you can see
+ 
+
+00:10:32.580 --> 00:10:36.170 align:start position:0%
+you can see
+if <00:10:33.252><c>I  </c><00:10:33.924><c>Write </c><00:10:34.596><c>"Done" </c><00:10:35.268><c>and </c><00:10:35.940><c>run</c>
+
+00:10:36.170 --> 00:10:36.180 align:start position:0%
+if I  Write "Done" and run
+ 
+
+00:10:36.180 --> 00:10:40.370 align:start position:0%
+if I  Write "Done" and run
+this. <00:10:36.789><c>So, </c><00:10:37.398><c>"Cities </c><00:10:38.007><c>Three" </c><00:10:38.616><c>is </c><00:10:39.225><c>a </c><00:10:39.834><c>subset</c>
+
+00:10:40.370 --> 00:10:40.380 align:start position:0%
+this. So, "Cities Three" is a subset
+ 
+
+00:10:40.380 --> 00:10:43.790 align:start position:0%
+this. So, "Cities Three" is a subset
+of <00:10:40.880><c>"Cities." </c><00:10:41.380><c>That's </c><00:10:41.880><c>true </c><00:10:42.380><c>because </c><00:10:42.880><c>these </c><00:10:43.380><c>values</c>
+
+00:10:43.790 --> 00:10:43.800 align:start position:0%
+of "Cities." That's true because these values
+ 
+
+00:10:43.800 --> 00:10:47.329 align:start position:0%
+of "Cities." That's true because these values
+already <00:10:44.364><c>exist </c><00:10:44.928><c>in </c><00:10:45.492><c>"Cities." </c><00:10:46.056><c>Tokyo, </c><00:10:46.620><c>Madrid,</c>
+
+00:10:47.329 --> 00:10:47.339 align:start position:0%
+already exist in "Cities." Tokyo, Madrid,
+ 
+
+00:10:47.339 --> 00:10:49.850 align:start position:0%
+already exist in "Cities." Tokyo, Madrid,
+and <00:10:47.759><c>Delhi </c><00:10:48.179><c>exist. </c><00:10:48.599><c>So, </c><00:10:49.019><c>this</c>
+
+00:10:49.850 --> 00:10:49.860 align:start position:0%
+and Delhi exist. So, this
+ 
+
+00:10:49.860 --> 00:10:53.210 align:start position:0%
+and Delhi exist. So, this
+set, <00:10:50.220><c>"Cities," </c><00:10:50.580><c>is </c><00:10:50.940><c>a </c><00:10:51.300><c>superset </c><00:10:51.660><c>of </c><00:10:52.020><c>"Cities </c><00:10:52.380><c>Two,"</c>
+
+00:10:53.210 --> 00:10:53.220 align:start position:0%
+set, "Cities," is a superset of "Cities Two,"
+ 
+
+00:10:53.220 --> 00:10:56.090 align:start position:0%
+set, "Cities," is a superset of "Cities Two,"
+and <00:10:53.605><c>"Cities </c><00:10:53.990><c>Three" </c><00:10:54.375><c>is </c><00:10:54.760><c>a </c><00:10:55.145><c>subset </c><00:10:55.530><c>of </c><00:10:55.915><c>"</c>
+
+00:10:56.090 --> 00:10:56.100 align:start position:0%
+and "Cities Three" is a subset of "
+ 
+
+00:10:56.100 --> 00:10:58.610 align:start position:0%
+and "Cities Three" is a subset of "
+Cities." <00:10:56.425><c>Okay, </c><00:10:56.750><c>so </c><00:10:57.075><c>look </c><00:10:57.400><c>at </c><00:10:57.725><c>the </c><00:10:58.050><c>definition </c><00:10:58.375><c>again.</c>
+
+00:10:58.610 --> 00:10:58.620 align:start position:0%
+Cities." Okay, so look at the definition again.
+ 
+
+00:10:58.620 --> 00:10:59.990 align:start position:0%
+Cities." Okay, so look at the definition again.
+If <00:10:58.920><c>you're </c><00:10:59.220><c>feeling </c><00:10:59.520><c>a </c><00:10:59.820><c>little</c>
+
+00:10:59.990 --> 00:11:00.000 align:start position:0%
+If you're feeling a little
+ 
+
+00:11:00.000 --> 00:11:01.790 align:start position:0%
+If you're feeling a little
+confused, <00:11:00.540><c>then </c><00:11:01.080><c>add </c><00:11:01.620><c>an</c>
+
+00:11:01.790 --> 00:11:01.800 align:start position:0%
+confused, then add an
+ 
+
+00:11:01.800 --> 00:11:03.650 align:start position:0%
+confused, then add an
+important <00:11:02.048><c>method. </c><00:11:02.296><c>If </c><00:11:02.544><c>you </c><00:11:02.792><c>want </c><00:11:03.040><c>to </c><00:11:03.288><c>add </c><00:11:03.536><c>a</c>
+
+00:11:03.650 --> 00:11:03.660 align:start position:0%
+important method. If you want to add a
+ 
+
+00:11:03.660 --> 00:11:06.170 align:start position:0%
+important method. If you want to add a
+single <00:11:03.945><c>item </c><00:11:04.230><c>to </c><00:11:04.515><c>the </c><00:11:04.800><c>set, </c><00:11:05.085><c>add </c><00:11:05.370><c>it. </c><00:11:05.655><c>If </c><00:11:05.940><c>you</c>
+
+00:11:06.170 --> 00:11:06.180 align:start position:0%
+single item to the set, add it. If you
+ 
+
+00:11:06.180 --> 00:11:09.829 align:start position:0%
+single item to the set, add it. If you
+do <00:11:06.517><c>it </c><00:11:06.854><c>this </c><00:11:07.191><c>way </c><00:11:07.528><c>and </c><00:11:07.865><c>run </c><00:11:08.202><c>it, </c><00:11:08.539><c>the </c><00:11:08.876><c>"</c>
+
+00:11:09.829 --> 00:11:09.839 align:start position:0%
+do it this way and run it, the "
+ 
+
+00:11:09.839 --> 00:11:12.710 align:start position:0%
+do it this way and run it, the "
+HajjSync" <00:11:10.125><c>key </c><00:11:10.411><c>will </c><00:11:10.697><c>also </c><00:11:10.983><c>be </c><00:11:11.269><c>added </c><00:11:11.555><c>to </c><00:11:11.841><c>this </c><00:11:12.127><c>set. </c><00:11:12.413><c>You</c>
+
+00:11:12.710 --> 00:11:12.720 align:start position:0%
+HajjSync" key will also be added to this set. You
+ 
+
+00:11:12.720 --> 00:11:15.829 align:start position:0%
+HajjSync" key will also be added to this set. You
+see, <00:11:13.296><c>it's </c><00:11:13.872><c>added </c><00:11:14.448><c>here. </c><00:11:15.024><c>Okay, </c><00:11:15.600><c>now</c>
+
+00:11:15.829 --> 00:11:15.839 align:start position:0%
+see, it's added here. Okay, now
+ 
+
+00:11:15.839 --> 00:11:17.750 align:start position:0%
+see, it's added here. Okay, now
+what <00:11:16.039><c>does </c><00:11:16.239><c>the </c><00:11:16.439><c>"Update" </c><00:11:16.639><c>method </c><00:11:16.839><c>do? </c><00:11:17.039><c>If </c><00:11:17.239><c>you </c><00:11:17.439><c>want </c><00:11:17.639><c>to</c>
+
+00:11:17.750 --> 00:11:17.760 align:start position:0%
+what does the "Update" method do? If you want to
+ 
+
+00:11:17.760 --> 00:11:20.930 align:start position:0%
+what does the "Update" method do? If you want to
+add <00:11:18.260><c>more </c><00:11:18.760><c>items, </c><00:11:19.260><c>you </c><00:11:19.760><c>can </c><00:11:20.260><c>update </c><00:11:20.760><c>it.</c>
+
+00:11:20.930 --> 00:11:20.940 align:start position:0%
+add more items, you can update it.
+ 
+
+00:11:20.940 --> 00:11:22.310 align:start position:0%
+add more items, you can update it.
+We <00:11:21.150><c>saw </c><00:11:21.360><c>it </c><00:11:21.570><c>just </c><00:11:21.780><c>a </c><00:11:21.990><c>while </c><00:11:22.200><c>ago.</c>
+
+00:11:22.310 --> 00:11:22.320 align:start position:0%
+We saw it just a while ago.
+ 
+
+00:11:22.320 --> 00:11:24.530 align:start position:0%
+We saw it just a while ago.
+Okay, <00:11:22.980><c>so </c><00:11:23.640><c>if </c><00:11:24.300><c>you</c>
+
+00:11:24.530 --> 00:11:24.540 align:start position:0%
+Okay, so if you
+ 
+
+00:11:24.540 --> 00:11:26.630 align:start position:0%
+Okay, so if you
+want <00:11:24.787><c>to </c><00:11:25.034><c>update </c><00:11:25.281><c>a </c><00:11:25.528><c>set </c><00:11:25.775><c>with </c><00:11:26.022><c>values ​​</c><00:11:26.269><c>of </c><00:11:26.516><c>the</c>
+
+00:11:26.630 --> 00:11:26.640 align:start position:0%
+want to update a set with values ​​of the
+ 
+
+00:11:26.640 --> 00:11:28.610 align:start position:0%
+want to update a set with values ​​of the
+set, <00:11:27.105><c>you </c><00:11:27.570><c>can </c><00:11:28.035><c>update </c><00:11:28.500><c>it.</c>
+
+00:11:28.610 --> 00:11:28.620 align:start position:0%
+set, you can update it.
+ 
+
+00:11:28.620 --> 00:11:30.490 align:start position:0%
+set, you can update it.
+Okay,
+
+00:11:30.490 --> 00:11:30.500 align:start position:0%
+Okay,
+ 
+
+00:11:30.500 --> 00:11:33.829 align:start position:0%
+Okay,
+you <00:11:31.084><c>can </c><00:11:31.668><c>remove </c><00:11:32.252><c>the </c><00:11:32.836><c>items </c><00:11:33.420><c>from</c>
+
+00:11:33.829 --> 00:11:33.839 align:start position:0%
+you can remove the items from
+ 
+
+00:11:33.839 --> 00:11:35.590 align:start position:0%
+you can remove the items from
+the <00:11:34.019><c>list. </c><00:11:34.199><c>Okay,</c>
+
+00:11:35.590 --> 00:11:35.600 align:start position:0%
+the list. Okay,
+ 
+
+00:11:35.600 --> 00:11:38.530 align:start position:0%
+the list. Okay,
+so <00:11:35.880><c>I'll </c><00:11:36.160><c>run </c><00:11:36.440><c>this.  </c><00:11:36.720><c>I </c><00:11:37.000><c>will </c><00:11:37.280><c>do </c><00:11:37.560><c>this</c>
+
+00:11:38.530 --> 00:11:38.540 align:start position:0%
+so I'll run this.  I will do this
+ 
+
+00:11:38.540 --> 00:11:42.410 align:start position:0%
+so I'll run this.  I will do this
+and <00:11:39.126><c>here </c><00:11:39.712><c>you </c><00:11:40.298><c>see </c><00:11:40.884><c>that </c><00:11:41.470><c>Tokyo, </c><00:11:42.056><c>Madrid,</c>
+
+00:11:42.410 --> 00:11:42.420 align:start position:0%
+and here you see that Tokyo, Madrid,
+ 
+
+00:11:42.420 --> 00:11:44.569 align:start position:0%
+and here you see that Tokyo, Madrid,
+Berlin, <00:11:42.855><c>Delhi </c><00:11:43.290><c>and </c><00:11:43.725><c>here </c><00:11:44.160><c>we</c>
+
+00:11:44.569 --> 00:11:44.579 align:start position:0%
+Berlin, Delhi and here we
+ 
+
+00:11:44.579 --> 00:11:46.250 align:start position:0%
+Berlin, Delhi and here we
+removed <00:11:44.736><c>Tokyo, </c><00:11:44.893><c>so </c><00:11:45.050><c>Madrid, </c><00:11:45.207><c>Delhi </c><00:11:45.364><c>and </c><00:11:45.521><c>Berlin </c><00:11:45.678><c>are </c><00:11:45.835><c>left,</c>
+
+00:11:46.250 --> 00:11:46.260 align:start position:0%
+removed Tokyo, so Madrid, Delhi and Berlin are left,
+ 
+
+00:11:46.260 --> 00:11:48.410 align:start position:0%
+removed Tokyo, so Madrid, Delhi and Berlin are left,
+okay, <00:11:46.900><c>the </c><00:11:47.540><c>difference </c><00:11:48.180><c>between</c>
+
+00:11:48.410 --> 00:11:48.420 align:start position:0%
+okay, the difference between
+ 
+
+00:11:48.420 --> 00:11:49.970 align:start position:0%
+okay, the difference between
+removed <00:11:48.650><c>and </c><00:11:48.880><c>discard </c><00:11:49.110><c>is </c><00:11:49.340><c>this, </c><00:11:49.570><c>this </c><00:11:49.800><c>...</c>
+
+00:11:49.970 --> 00:11:51.590 align:start position:0%
+removed and discard is this, this ...
+ 
+
+00:11:51.590 --> 00:11:53.930 align:start position:0%
+ 
+ 
+
+00:11:53.930 --> 00:11:56.569 align:start position:0%
+ 
+ 
+
+00:11:56.569 --> 00:11:58.670 align:start position:0%
+ 
+ 
+
+00:11:58.670 --> 00:11:59.889 align:start position:0%
+ 
+ 
+
+00:11:59.889 --> 00:12:02.990 align:start position:0%
+ 
+ 
+
+00:12:02.990 --> 00:12:04.970 align:start position:0%
+ 
+ 
+
+00:12:04.970 --> 00:12:07.250 align:start position:0%
+ 
+ 
+
+00:12:07.250 --> 00:12:09.470 align:start position:0%
+ 
+ 
+
+00:12:09.470 --> 00:12:11.930 align:start position:0%
+ 
+ 
+
+00:12:11.930 --> 00:12:15.970 align:start position:0%
+ 
+ 
+
+00:12:15.970 --> 00:12:26.110 align:start position:0%
+ 
+ 
+
+00:12:26.110 --> 00:12:28.910 align:start position:0%
+ 
+ 
+
+00:12:28.910 --> 00:12:30.410 align:start position:0%
+ 
+ 
+
+00:12:30.410 --> 00:12:32.810 align:start position:0%
+ 
+ 
+
+00:12:32.810 --> 00:12:35.150 align:start position:0%
+ 
+ 
+
+00:12:35.150 --> 00:12:37.190 align:start position:0%
+ 
+ 
+
+00:12:37.190 --> 00:12:39.829 align:start position:0%
+ 
+ 
+
+00:12:39.829 --> 00:12:41.930 align:start position:0%
+ 
+ 
+
+00:12:41.930 --> 00:12:44.750 align:start position:0%
+ 
+ 
+
+00:12:44.750 --> 00:12:46.790 align:start position:0%
+ 
+ 
+
+00:12:46.790 --> 00:12:49.009 align:start position:0%
+ 
+ 
+
+00:12:49.009 --> 00:12:49.019 align:start position:0%
+ 
+ 
+
+00:12:49.019 --> 00:12:52.370 align:start position:0%
+ 
+Fix <00:12:49.314><c>your </c><00:12:49.609><c>code. </c><00:12:49.904><c>This </c><00:12:50.199><c>is </c><00:12:50.494><c>not </c><00:12:50.789><c>correct. </c><00:12:51.084><c>Okay, </c><00:12:51.379><c>now</c>
+
+00:12:52.370 --> 00:12:52.380 align:start position:0%
+Fix your code. This is not correct. Okay, now
+ 
+
+00:12:52.380 --> 00:12:54.470 align:start position:0%
+Fix your code. This is not correct. Okay, now
+what <00:12:52.620><c>is </c><00:12:52.860><c>the </c><00:12:53.100><c>pop </c><00:12:53.340><c>method? </c><00:12:53.580><c>What </c><00:12:53.820><c>it </c><00:12:54.060><c>does </c><00:12:54.300><c>is</c>
+
+00:12:54.470 --> 00:12:54.480 align:start position:0%
+what is the pop method? What it does is
+ 
+
+00:12:54.480 --> 00:12:56.030 align:start position:0%
+what is the pop method? What it does is
+remove <00:12:54.780><c>any </c><00:12:55.080><c>one </c><00:12:55.380><c>value. </c><00:12:55.680><c>Look, </c><00:12:55.980><c>here</c>
+
+00:12:56.030 --> 00:12:56.040 align:start position:0%
+remove any one value. Look, here
+ 
+
+00:12:56.040 --> 00:12:58.370 align:start position:0%
+remove any one value. Look, here
+this <00:12:56.357><c>method </c><00:12:56.674><c>removes </c><00:12:56.991><c>the </c><00:12:57.308><c>last </c><00:12:57.625><c>element </c><00:12:57.942><c>of </c><00:12:58.259><c>the</c>
+
+00:12:58.370 --> 00:12:58.380 align:start position:0%
+this method removes the last element of the
+ 
+
+00:12:58.380 --> 00:13:02.050 align:start position:0%
+this method removes the last element of the
+set <00:12:58.650><c>C. </c><00:12:58.920><c>I </c><00:12:59.190><c>don't </c><00:12:59.460><c>know </c><00:12:59.730><c>which </c><00:13:00.000><c>element.</c>
+
+00:13:02.050 --> 00:13:02.060 align:start position:0%
+set C. I don't know which element.
+ 
+
+00:13:02.060 --> 00:13:05.150 align:start position:0%
+set C. I don't know which element.
+Okay, <00:13:02.477><c>so </c><00:13:02.894><c>what </c><00:13:03.311><c>happens </c><00:13:03.728><c>here </c><00:13:04.145><c>is </c><00:13:04.562><c>that </c><00:13:04.979><c>any</c>
+
+00:13:05.150 --> 00:13:05.160 align:start position:0%
+Okay, so what happens here is that any
+ 
+
+00:13:05.160 --> 00:13:06.889 align:start position:0%
+Okay, so what happens here is that any
+random <00:13:05.472><c>value </c><00:13:05.784><c>gets </c><00:13:06.096><c>popped. </c><00:13:06.408><c>But </c><00:13:06.720><c>you</c>
+
+00:13:06.889 --> 00:13:06.899 align:start position:0%
+random value gets popped. But you
+ 
+
+00:13:06.899 --> 00:13:08.389 align:start position:0%
+random value gets popped. But you
+can <00:13:07.244><c>access </c><00:13:07.589><c>that </c><00:13:07.934><c>value. </c><00:13:08.279><c>I'll</c>
+
+00:13:08.389 --> 00:13:08.399 align:start position:0%
+can access that value. I'll
+ 
+
+00:13:08.399 --> 00:13:11.030 align:start position:0%
+can access that value. I'll
+show <00:13:08.819><c>you </c><00:13:09.239><c>how </c><00:13:09.659><c>it </c><00:13:10.079><c>works </c><00:13:10.499><c>here. </c><00:13:10.919><c>So</c>
+
+00:13:11.030 --> 00:13:11.040 align:start position:0%
+show you how it works here. So
+ 
+
+00:13:11.040 --> 00:13:13.310 align:start position:0%
+show you how it works here. So
+if <00:13:13.200><c>I</c>
+
+00:13:13.310 --> 00:13:13.320 align:start position:0%
+if I
+ 
+
+00:13:13.320 --> 00:13:15.650 align:start position:0%
+if I
+paste <00:13:13.560><c>this </c><00:13:13.800><c>here, </c><00:13:14.040><c>now </c><00:13:14.280><c>look, </c><00:13:14.520><c>if </c><00:13:14.760><c>I </c><00:13:15.000><c>type </c><00:13:15.240><c>item </c><00:13:15.480><c>is</c>
+
+00:13:15.650 --> 00:13:15.660 align:start position:0%
+paste this here, now look, if I type item is
+ 
+
+00:13:15.660 --> 00:13:17.509 align:start position:0%
+paste this here, now look, if I type item is
+equal <00:13:15.874><c>to </c><00:13:16.088><c>cities. </c><00:13:16.302><c>pop, </c><00:13:16.516><c>one </c><00:13:16.730><c>of </c><00:13:16.944><c>the </c><00:13:17.158><c>random</c>
+
+00:13:17.509 --> 00:13:17.519 align:start position:0%
+equal to cities. pop, one of the random
+ 
+
+00:13:17.519 --> 00:13:19.009 align:start position:0%
+equal to cities. pop, one of the random
+values ​​<00:13:17.849><c>will </c><00:13:18.179><c>get </c><00:13:18.509><c>popped. </c><00:13:18.839><c>And</c>
+
+00:13:19.009 --> 00:13:19.019 align:start position:0%
+values ​​will get popped. And
+ 
+
+00:13:19.019 --> 00:13:20.569 align:start position:0%
+values ​​will get popped. And
+I'll <00:13:19.185><c>know </c><00:13:19.351><c>which </c><00:13:19.517><c>value </c><00:13:19.683><c>that </c><00:13:19.849><c>is. </c><00:13:20.015><c>You </c><00:13:20.181><c>see, </c><00:13:20.347><c>it </c><00:13:20.513><c>has</c>
+
+00:13:20.569 --> 00:13:20.579 align:start position:0%
+I'll know which value that is. You see, it has
+ 
+
+00:13:20.579 --> 00:13:23.090 align:start position:0%
+I'll know which value that is. You see, it has
+popped <00:13:21.149><c>Madrid. </c><00:13:21.719><c>But </c><00:13:22.289><c>if </c><00:13:22.859><c>I</c>
+
+00:13:23.090 --> 00:13:23.100 align:start position:0%
+popped Madrid. But if I
+ 
+
+00:13:23.100 --> 00:13:24.650 align:start position:0%
+popped Madrid. But if I
+run <00:13:23.340><c>it </c><00:13:23.580><c>again, </c><00:13:23.820><c>there's </c><00:13:24.060><c>a </c><00:13:24.300><c>chance </c><00:13:24.540><c>that</c>
+
+00:13:24.650 --> 00:13:24.660 align:start position:0%
+run it again, there's a chance that
+ 
+
+00:13:24.660 --> 00:13:26.870 align:start position:0%
+run it again, there's a chance that
+Madrid <00:13:24.807><c>might </c><00:13:24.954><c>not </c><00:13:25.101><c>be </c><00:13:25.248><c>there. </c><00:13:25.395><c>There's </c><00:13:25.542><c>a </c><00:13:25.689><c>chance </c><00:13:25.836><c>that </c><00:13:25.983><c>something </c><00:13:26.130><c>else </c><00:13:26.277><c>might </c><00:13:26.424><c>get </c><00:13:26.571><c>popped.</c>
+
+00:13:26.870 --> 00:13:26.880 align:start position:0%
+Madrid might not be there. There's a chance that something else might get popped.
+ 
+
+00:13:26.880 --> 00:13:28.370 align:start position:0%
+Madrid might not be there. There's a chance that something else might get popped.
+Okay, <00:13:27.040><c>right </c><00:13:27.200><c>now </c><00:13:27.360><c>in </c><00:13:27.520><c>this </c><00:13:27.680><c>case, </c><00:13:27.840><c>Madrid </c><00:13:28.000><c>is </c><00:13:28.160><c>popping </c><00:13:28.320><c>out.</c>
+
+00:13:28.370 --> 00:13:28.380 align:start position:0%
+Okay, right now in this case, Madrid is popping out.
+ 
+
+00:13:28.380 --> 00:13:30.350 align:start position:0%
+Okay, right now in this case, Madrid is popping out.
+But <00:13:28.612><c>there's </c><00:13:28.844><c>a </c><00:13:29.076><c>chance </c><00:13:29.308><c>that </c><00:13:29.540><c>something </c><00:13:29.772><c>else </c><00:13:30.004><c>might </c><00:13:30.236><c>get</c>
+
+00:13:30.350 --> 00:13:30.360 align:start position:0%
+But there's a chance that something else might get
+ 
+
+00:13:30.360 --> 00:13:32.509 align:start position:0%
+But there's a chance that something else might get
+popped. <00:13:30.670><c>Okay, </c><00:13:30.980><c>so </c><00:13:31.290><c>you </c><00:13:31.600><c>should </c><00:13:31.910><c>know </c><00:13:32.220><c>that</c>
+
+00:13:32.509 --> 00:13:32.519 align:start position:0%
+popped. Okay, so you should know that
+ 
+
+00:13:32.519 --> 00:13:35.150 align:start position:0%
+popped. Okay, so you should know that
+del <00:13:33.104><c>is </c><00:13:33.689><c>a </c><00:13:34.274><c>method, </c><00:13:34.859><c>a</c>
+
+00:13:35.150 --> 00:13:35.160 align:start position:0%
+del is a method, a
+ 
+
+00:13:35.160 --> 00:13:37.910 align:start position:0%
+del is a method, a
+keyword. <00:13:35.676><c>And </c><00:13:36.192><c>you </c><00:13:36.708><c>can </c><00:13:37.224><c>delete </c><00:13:37.740><c>an</c>
+
+00:13:37.910 --> 00:13:37.920 align:start position:0%
+keyword. And you can delete an
+ 
+
+00:13:37.920 --> 00:13:40.670 align:start position:0%
+keyword. And you can delete an
+entire <00:13:38.327><c>set </c><00:13:38.734><c>using </c><00:13:39.141><c>the </c><00:13:39.548><c>delete </c><00:13:39.955><c>keyword.</c>
+
+00:13:40.670 --> 00:13:40.680 align:start position:0%
+entire set using the delete keyword.
+ 
+
+00:13:40.680 --> 00:13:42.530 align:start position:0%
+entire set using the delete keyword.
+So <00:13:40.928><c>if </c><00:13:41.176><c>I </c><00:13:41.424><c>type </c><00:13:41.672><c>something </c><00:13:41.920><c>here.  </c><00:13:42.168><c>If </c><00:13:42.416><c>we</c>
+
+00:13:42.530 --> 00:13:42.540 align:start position:0%
+So if I type something here.  If we
+ 
+
+00:13:42.540 --> 00:13:45.590 align:start position:0%
+So if I type something here.  If we
+write <00:13:42.807><c>'done </c><00:13:43.074><c>delete </c><00:13:43.341><c>cities' </c><00:13:43.608><c>in </c><00:13:43.875><c>this </c><00:13:44.142><c>way, </c><00:13:44.409><c>then </c><00:13:44.676><c>my </c><00:13:44.943><c>cities </c><00:13:45.210><c>will </c><00:13:45.477><c>be</c>
+
+00:13:45.590 --> 00:13:45.600 align:start position:0%
+write 'done delete cities' in this way, then my cities will be
+ 
+
+00:13:45.600 --> 00:13:47.629 align:start position:0%
+write 'done delete cities' in this way, then my cities will be
+deleted <00:13:45.971><c>as </c><00:13:46.342><c>you </c><00:13:46.713><c>can </c><00:13:47.084><c>see </c><00:13:47.455><c>here</c>
+
+00:13:47.629 --> 00:13:47.639 align:start position:0%
+deleted as you can see here
+ 
+
+00:13:47.639 --> 00:13:51.650 align:start position:0%
+deleted as you can see here
+and <00:13:48.011><c>here </c><00:13:48.383><c>it </c><00:13:48.755><c>is </c><00:13:49.127><c>doing </c><00:13:49.499><c>this,</c>
+
+00:13:51.650 --> 00:13:51.660 align:start position:0%
+ 
+ 
+
+00:13:51.660 --> 00:13:54.350 align:start position:0%
+ 
+I <00:13:51.918><c>have </c><00:13:52.176><c>written </c><00:13:52.434><c>'dead </c><00:13:52.692><c>cities' </c><00:13:52.950><c>here, </c><00:13:53.208><c>it </c><00:13:53.466><c>is </c><00:13:53.724><c>doing </c><00:13:53.982><c>this, </c><00:13:54.240><c>so</c>
+
+00:13:54.350 --> 00:13:54.360 align:start position:0%
+I have written 'dead cities' here, it is doing this, so
+ 
+
+00:13:54.360 --> 00:14:03.009 align:start position:0%
+I have written 'dead cities' here, it is doing this, so
+
+
+00:14:03.009 --> 00:14:03.019 align:start position:0%
+ 
+ 
+
+00:14:03.019 --> 00:14:05.990 align:start position:0%
+ 
+here <00:14:03.354><c>it </c><00:14:03.689><c>is </c><00:14:04.024><c>the </c><00:14:04.359><c>same </c><00:14:04.694><c>thing, </c><00:14:05.029><c>the </c><00:14:05.364><c>output </c><00:14:05.699><c>is</c>
+
+00:14:05.990 --> 00:14:06.000 align:start position:0%
+here it is the same thing, the output is
+ 
+
+00:14:06.000 --> 00:14:08.509 align:start position:0%
+here it is the same thing, the output is
+named <00:14:06.307><c>error, </c><00:14:06.614><c>okay, </c><00:14:06.921><c>what </c><00:14:07.228><c>if </c><00:14:07.535><c>you </c><00:14:07.842><c>don't </c><00:14:08.149><c>want </c><00:14:08.456><c>to</c>
+
+00:14:08.509 --> 00:14:08.519 align:start position:0%
+named error, okay, what if you don't want to
+ 
+
+00:14:08.519 --> 00:14:10.069 align:start position:0%
+named error, okay, what if you don't want to
+delete <00:14:08.699><c>the </c><00:14:08.879><c>entire </c><00:14:09.059><c>set, </c><00:14:09.239><c>you </c><00:14:09.419><c>just </c><00:14:09.599><c>want </c><00:14:09.779><c>to</c>
+
+00:14:10.069 --> 00:14:10.079 align:start position:0%
+delete the entire set, you just want to
+ 
+
+00:14:10.079 --> 00:14:12.350 align:start position:0%
+delete the entire set, you just want to
+delete <00:14:10.387><c>all </c><00:14:10.695><c>the </c><00:14:11.003><c>items </c><00:14:11.311><c>from </c><00:14:11.619><c>it, </c><00:14:11.927><c>then </c><00:14:12.235><c>we</c>
+
+00:14:12.350 --> 00:14:12.360 align:start position:0%
+delete all the items from it, then we
+ 
+
+00:14:12.360 --> 00:14:14.569 align:start position:0%
+delete all the items from it, then we
+will <00:14:12.642><c>use </c><00:14:12.924><c>clear, </c><00:14:13.206><c>in </c><00:14:13.488><c>such </c><00:14:13.770><c>a </c><00:14:14.052><c>case </c><00:14:14.334><c>the</c>
+
+00:14:14.569 --> 00:14:14.579 align:start position:0%
+will use clear, in such a case the
+ 
+
+00:14:14.579 --> 00:14:16.750 align:start position:0%
+will use clear, in such a case the
+clear <00:14:14.999><c>method </c><00:14:15.419><c>will </c><00:14:15.839><c>be </c><00:14:16.259><c>very</c>
+
+00:14:16.750 --> 00:14:16.760 align:start position:0%
+clear method will be very
+ 
+
+00:14:16.760 --> 00:14:19.790 align:start position:0%
+clear method will be very
+useful <00:14:17.430><c>for </c><00:14:18.100><c>us </c><00:14:18.770><c>and </c><00:14:19.440><c>will</c>
+
+00:14:19.790 --> 00:14:19.800 align:start position:0%
+useful for us and will
+ 
+
+00:14:19.800 --> 00:14:22.370 align:start position:0%
+useful for us and will
+help <00:14:20.136><c>us </c><00:14:20.472><c>in </c><00:14:20.808><c>deleting </c><00:14:21.144><c>all </c><00:14:21.480><c>the</c>
+
+00:14:22.370 --> 00:14:22.380 align:start position:0%
+help us in deleting all the
+ 
+
+00:14:22.380 --> 00:14:24.110 align:start position:0%
+help us in deleting all the
+elements, <00:14:22.620><c>okay, </c><00:14:22.860><c>if </c><00:14:23.100><c>you </c><00:14:23.340><c>have </c><00:14:23.580><c>added </c><00:14:23.820><c>50-70</c>
+
+00:14:24.110 --> 00:14:24.120 align:start position:0%
+elements, okay, if you have added 50-70
+ 
+
+00:14:24.120 --> 00:14:25.670 align:start position:0%
+elements, okay, if you have added 50-70
+elements <00:14:24.280><c>in </c><00:14:24.440><c>the </c><00:14:24.600><c>set </c><00:14:24.760><c>and </c><00:14:24.920><c>you </c><00:14:25.080><c>want </c><00:14:25.240><c>them </c><00:14:25.400><c>to </c><00:14:25.560><c>be</c>
+
+00:14:25.670 --> 00:14:25.680 align:start position:0%
+elements in the set and you want them to be
+ 
+
+00:14:25.680 --> 00:14:27.110 align:start position:0%
+elements in the set and you want them to be
+removed <00:14:26.010><c>from </c><00:14:26.340><c>your </c><00:14:26.670><c>set, </c><00:14:27.000><c>then</c>
+
+00:14:27.110 --> 00:14:27.120 align:start position:0%
+removed from your set, then
+ 
+
+00:14:27.120 --> 00:14:28.850 align:start position:0%
+removed from your set, then
+delete <00:14:27.322><c>this </c><00:14:27.524><c>method, </c><00:14:27.726><c>sorry, </c><00:14:27.928><c>clear </c><00:14:28.130><c>this </c><00:14:28.332><c>method, </c><00:14:28.534><c>that </c><00:14:28.736><c>you</c>
+
+00:14:28.850 --> 00:14:28.860 align:start position:0%
+delete this method, sorry, clear this method, that you
+ 
+
+00:14:28.860 --> 00:14:32.449 align:start position:0%
+delete this method, sorry, clear this method, that you
+must, <00:14:29.429><c>okay, </c><00:14:29.998><c>now </c><00:14:30.567><c>if </c><00:14:31.136><c>you </c><00:14:31.705><c>want </c><00:14:32.274><c>to</c>
+
+00:14:32.449 --> 00:14:32.459 align:start position:0%
+must, okay, now if you want to
+ 
+
+00:14:32.459 --> 00:14:33.769 align:start position:0%
+must, okay, now if you want to
+adjust <00:14:32.699><c>any </c><00:14:32.939><c>one </c><00:14:33.179><c>value </c><00:14:33.419><c>in </c><00:14:33.659><c>the</c>
+
+00:14:33.769 --> 00:14:33.779 align:start position:0%
+adjust any one value in the
+ 
+
+00:14:33.779 --> 00:14:35.509 align:start position:0%
+adjust any one value in the
+set, <00:14:33.959><c>then </c><00:14:34.139><c>you </c><00:14:34.319><c>can </c><00:14:34.499><c>use </c><00:14:34.679><c>these </c><00:14:34.859><c>words, </c><00:14:35.039><c>the </c><00:14:35.219><c>way</c>
+
+00:14:35.509 --> 00:14:35.519 align:start position:0%
+set, then you can use these words, the way
+ 
+
+00:14:35.519 --> 00:14:37.610 align:start position:0%
+set, then you can use these words, the way
+you <00:14:35.999><c>saw </c><00:14:36.479><c>in </c><00:14:36.959><c>the </c><00:14:37.439><c>list</c>
+
+00:14:37.610 --> 00:14:37.620 align:start position:0%
+you saw in the list
+ 
+
+00:14:37.620 --> 00:14:39.470 align:start position:0%
+you saw in the list
+and <00:14:37.877><c>the </c><00:14:38.134><c>way </c><00:14:38.391><c>you </c><00:14:38.648><c>saw </c><00:14:38.905><c>in </c><00:14:39.162><c>the </c><00:14:39.419><c>topple,</c>
+
+00:14:39.470 --> 00:14:39.480 align:start position:0%
+and the way you saw in the topple,
+ 
+
+00:14:39.480 --> 00:14:41.629 align:start position:0%
+and the way you saw in the topple,
+now <00:14:39.665><c>you </c><00:14:39.850><c>can </c><00:14:40.035><c>do </c><00:14:40.220><c>it </c><00:14:40.405><c>here </c><00:14:40.590><c>also, </c><00:14:40.775><c>like </c><00:14:40.960><c>in </c><00:14:41.145><c>this </c><00:14:41.330><c>case, </c><00:14:41.515><c>if</c>
+
+00:14:41.629 --> 00:14:41.639 align:start position:0%
+now you can do it here also, like in this case, if
+ 
+
+00:14:41.639 --> 00:14:44.870 align:start position:0%
+now you can do it here also, like in this case, if
+you <00:14:41.917><c>see, </c><00:14:42.195><c>Carla </c><00:14:42.473><c>is  </c><00:14:42.751><c>In </c><00:14:43.029><c>the </c><00:14:43.307><c>info, </c><00:14:43.585><c>okay, </c><00:14:43.863><c>so </c><00:14:44.141><c>it </c><00:14:44.419><c>will </c><00:14:44.697><c>be</c>
+
+00:14:44.870 --> 00:14:44.880 align:start position:0%
+you see, Carla is  In the info, okay, so it will be
+ 
+
+00:14:44.880 --> 00:14:47.810 align:start position:0%
+you see, Carla is  In the info, okay, so it will be
+printed <00:14:45.759><c>here. </c><00:14:46.638><c>Carla, </c><00:14:47.517><c>this</c>
+
+00:14:47.810 --> 00:14:47.820 align:start position:0%
+printed here. Carla, this
+ 
+
+00:14:47.820 --> 00:14:50.449 align:start position:0%
+printed here. Carla, this
+present, <00:14:48.179><c>okay, </c><00:14:48.538><c>so </c><00:14:48.897><c>they </c><00:14:49.256><c>are </c><00:14:49.615><c>quite </c><00:14:49.974><c>similar. </c><00:14:50.333><c>We</c>
+
+00:14:50.449 --> 00:14:50.459 align:start position:0%
+present, okay, so they are quite similar. We
+ 
+
+00:14:50.459 --> 00:14:52.129 align:start position:0%
+present, okay, so they are quite similar. We
+talked <00:14:50.646><c>about </c><00:14:50.833><c>the </c><00:14:51.020><c>detailed </c><00:14:51.207><c>types </c><00:14:51.394><c>of </c><00:14:51.581><c>Python </c><00:14:51.768><c>in </c><00:14:51.955><c>school.</c>
+
+00:14:52.129 --> 00:14:52.139 align:start position:0%
+talked about the detailed types of Python in school.
+ 
+
+00:14:52.139 --> 00:14:54.530 align:start position:0%
+talked about the detailed types of Python in school.
+If <00:14:52.424><c>you </c><00:14:52.709><c>guys </c><00:14:52.994><c>check </c><00:14:53.279><c>these </c><00:14:53.564><c>methods </c><00:14:53.849><c>one </c><00:14:54.134><c>by </c><00:14:54.419><c>one,</c>
+
+00:14:54.530 --> 00:14:54.540 align:start position:0%
+If you guys check these methods one by one,
+ 
+
+00:14:54.540 --> 00:14:57.290 align:start position:0%
+If you guys check these methods one by one,
+and <00:14:55.420><c>if </c><00:14:56.300><c>you </c><00:14:57.180><c>do</c>
+
+00:14:57.290 --> 00:14:57.300 align:start position:0%
+and if you do
+ 
+
+00:14:57.300 --> 00:14:58.490 align:start position:0%
+and if you do
+n't <00:14:57.442><c>want </c><00:14:57.584><c>to </c><00:14:57.726><c>know </c><00:14:57.868><c>much </c><00:14:58.010><c>about </c><00:14:58.152><c>set </c><00:14:58.294><c>theory, </c><00:14:58.436><c>then</c>
+
+00:14:58.490 --> 00:14:58.500 align:start position:0%
+n't want to know much about set theory, then
+ 
+
+00:14:58.500 --> 00:15:00.530 align:start position:0%
+n't want to know much about set theory, then
+I <00:14:58.731><c>would </c><00:14:58.962><c>like </c><00:14:59.193><c>to </c><00:14:59.424><c>tell </c><00:14:59.655><c>you </c><00:14:59.886><c>that </c><00:15:00.117><c>you</c>
+
+00:15:00.530 --> 00:15:00.540 align:start position:0%
+I would like to tell you that you
+ 
+
+00:15:00.540 --> 00:15:02.030 align:start position:0%
+I would like to tell you that you
+probably <00:15:00.665><c>shouldn't </c><00:15:00.790><c>use </c><00:15:00.915><c>the </c><00:15:01.040><c>methods </c><00:15:01.165><c>on </c><00:15:01.290><c>the </c><00:15:01.415><c>first </c><00:15:01.540><c>page </c><00:15:01.665><c>as </c><00:15:01.790><c>much </c><00:15:01.915><c>as</c>
+
+00:15:02.030 --> 00:15:02.040 align:start position:0%
+probably shouldn't use the methods on the first page as much as
+ 
+
+00:15:02.040 --> 00:15:03.949 align:start position:0%
+probably shouldn't use the methods on the first page as much as
+you <00:15:02.352><c>do. </c><00:15:02.664><c>This </c><00:15:02.976><c>pops </c><00:15:03.288><c>up </c><00:15:03.600><c>and</c>
+
+00:15:03.949 --> 00:15:03.959 align:start position:0%
+you do. This pops up and
+ 
+
+00:15:03.959 --> 00:15:05.750 align:start position:0%
+you do. This pops up and
+then <00:15:04.181><c>it </c><00:15:04.403><c>gets </c><00:15:04.625><c>cleared. </c><00:15:04.847><c>Do </c><00:15:05.069><c>all </c><00:15:05.291><c>these </c><00:15:05.513><c>methods,</c>
+
+00:15:05.750 --> 00:15:05.760 align:start position:0%
+then it gets cleared. Do all these methods,
+ 
+
+00:15:05.760 --> 00:15:07.730 align:start position:0%
+then it gets cleared. Do all these methods,
+add, <00:15:06.570><c>update, </c><00:15:07.380><c>remove,</c>
+
+00:15:07.730 --> 00:15:07.740 align:start position:0%
+add, update, remove,
+ 
+
+00:15:07.740 --> 00:15:09.650 align:start position:0%
+add, update, remove,
+discard. <00:15:08.005><c>These </c><00:15:08.270><c>methods </c><00:15:08.535><c>should </c><00:15:08.800><c>at </c><00:15:09.065><c>least </c><00:15:09.330><c>be </c><00:15:09.595><c>at</c>
+
+00:15:09.650 --> 00:15:09.660 align:start position:0%
+discard. These methods should at least be at
+ 
+
+00:15:09.660 --> 00:15:11.509 align:start position:0%
+discard. These methods should at least be at
+your <00:15:10.350><c>fingertips. </c><00:15:11.040><c>If</c>
+
+00:15:11.509 --> 00:15:11.519 align:start position:0%
+your fingertips. If
+ 
+
+00:15:11.519 --> 00:15:13.430 align:start position:0%
+your fingertips. If
+you <00:15:11.714><c>are </c><00:15:11.909><c>using </c><00:15:12.104><c>it, </c><00:15:12.299><c>and </c><00:15:12.494><c>you </c><00:15:12.689><c>will </c><00:15:12.884><c>do </c><00:15:13.079><c>it.</c>
+
+00:15:13.430 --> 00:15:13.440 align:start position:0%
+you are using it, and you will do it.
+ 
+
+00:15:13.440 --> 00:15:15.230 align:start position:0%
+you are using it, and you will do it.
+Sometimes <00:15:13.690><c>you </c><00:15:13.940><c>may </c><00:15:14.190><c>not </c><00:15:14.440><c>need </c><00:15:14.690><c>repeated </c><00:15:14.940><c>values</c>
+
+00:15:15.230 --> 00:15:15.240 align:start position:0%
+Sometimes you may not need repeated values
+ 
+
+00:15:15.240 --> 00:15:17.990 align:start position:0%
+Sometimes you may not need repeated values
+in <00:15:15.809><c>your </c><00:15:16.378><c>programs. </c><00:15:16.947><c>Now, </c><00:15:17.516><c>it's</c>
+
+00:15:17.990 --> 00:15:18.000 align:start position:0%
+in your programs. Now, it's
+ 
+
+00:15:18.000 --> 00:15:19.490 align:start position:0%
+in your programs. Now, it's
+not <00:15:18.172><c>that </c><00:15:18.344><c>if </c><00:15:18.516><c>you </c><00:15:18.688><c>don't </c><00:15:18.860><c>know </c><00:15:19.032><c>set </c><00:15:19.204><c>theory, </c><00:15:19.376><c>if</c>
+
+00:15:19.490 --> 00:15:19.500 align:start position:0%
+not that if you don't know set theory, if
+ 
+
+00:15:19.500 --> 00:15:20.870 align:start position:0%
+not that if you don't know set theory, if
+you're <00:15:19.815><c>not </c><00:15:20.130><c>a </c><00:15:20.445><c>mathematician, </c><00:15:20.760><c>you'll</c>
+
+00:15:20.870 --> 00:15:20.880 align:start position:0%
+you're not a mathematician, you'll
+ 
+
+00:15:20.880 --> 00:15:23.870 align:start position:0%
+you're not a mathematician, you'll
+skip <00:15:21.232><c>the </c><00:15:21.584><c>set </c><00:15:21.936><c>data </c><00:15:22.288><c>type. </c><00:15:22.640><c>Understand </c><00:15:22.992><c>the </c><00:15:23.344><c>set </c><00:15:23.696><c>data</c>
+
+00:15:23.870 --> 00:15:23.880 align:start position:0%
+skip the set data type. Understand the set data
+ 
+
+00:15:23.880 --> 00:15:25.790 align:start position:0%
+skip the set data type. Understand the set data
+type <00:15:24.228><c>and </c><00:15:24.576><c>focus </c><00:15:24.924><c>on </c><00:15:25.272><c>its </c><00:15:25.620><c>most</c>
+
+00:15:25.790 --> 00:15:25.800 align:start position:0%
+type and focus on its most
+ 
+
+00:15:25.800 --> 00:15:27.710 align:start position:0%
+type and focus on its most
+important <00:15:26.670><c>methods. </c><00:15:27.540><c>Okay,</c>
+
+00:15:27.710 --> 00:15:27.720 align:start position:0%
+important methods. Okay,
+ 
+
+00:15:27.720 --> 00:15:30.050 align:start position:0%
+important methods. Okay,
+if <00:15:28.275><c>you </c><00:15:28.830><c>haven't </c><00:15:29.385><c>accessed </c><00:15:29.940><c>the</c>
+
+00:15:30.050 --> 00:15:30.060 align:start position:0%
+if you haven't accessed the
+ 
+
+00:15:30.060 --> 00:15:31.790 align:start position:0%
+if you haven't accessed the
+Python <00:15:30.265><c>playlist </c><00:15:30.470><c>yet, </c><00:15:30.675><c>then </c><00:15:30.880><c>definitely </c><00:15:31.085><c>access </c><00:15:31.290><c>it </c><00:15:31.495><c>by</c>
+
+00:15:31.790 --> 00:15:31.800 align:start position:0%
+Python playlist yet, then definitely access it by
+ 
+
+00:15:31.800 --> 00:15:33.470 align:start position:0%
+Python playlist yet, then definitely access it by
+clicking <00:15:32.112><c>on </c><00:15:32.424><c>bookmark </c><00:15:32.736><c>or </c><00:15:33.048><c>clicking </c><00:15:33.360><c>on</c>
+
+00:15:33.470 --> 00:15:33.480 align:start position:0%
+clicking on bookmark or clicking on
+ 
+
+00:15:33.480 --> 00:15:35.750 align:start position:0%
+clicking on bookmark or clicking on
+Thank
+
+00:15:35.750 --> 00:15:35.760 align:start position:0%
+Thank
+ 
+
+00:15:35.760 --> 00:15:38.210 align:start position:0%
+Thank
+you <00:15:35.982><c>so </c><00:15:36.204><c>much </c><00:15:36.426><c>for </c><00:15:36.648><c>watching </c><00:15:36.870><c>this </c><00:15:37.092><c>video </c><00:15:37.314><c>and </c><00:15:37.536><c>I </c><00:15:37.758><c>will </c><00:15:37.980><c>see</c>
+
+00:15:38.210 --> 00:15:38.220 align:start position:0%
+you so much for watching this video and I will see
+ 
+
+00:15:38.220 --> 00:15:40.070 align:start position:0%
+you so much for watching this video and I will see
+you <00:15:38.700><c>next </c><00:15:39.180><c>time</c>
+
+00:15:40.070 --> 00:15:40.080 align:start position:0%
+you next time
+ 
+
+00:15:40.080 --> 00:15:59.549 align:start position:0%
+you next time
+[Music]
+

@@ -1,0 +1,844 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.629 align:start position:0%
+ 
+Today <00:00:00.329><c>we'll </c><00:00:00.658><c>see </c><00:00:00.987><c>again </c><00:00:01.316><c>how </c><00:00:01.645><c>much </c><00:00:01.974><c>power</c>
+
+00:00:02.629 --> 00:00:02.639 align:start position:0%
+Today we'll see again how much power
+ 
+
+00:00:02.639 --> 00:00:04.730 align:start position:0%
+Today we'll see again how much power
+exercise <00:00:02.904><c>10 </c><00:00:03.169><c>has. </c><00:00:03.434><c>Let's </c><00:00:03.699><c>first </c><00:00:03.964><c>understand </c><00:00:04.229><c>this </c><00:00:04.494><c>problem</c>
+
+00:00:04.730 --> 00:00:04.740 align:start position:0%
+exercise 10 has. Let's first understand this problem
+ 
+
+00:00:04.740 --> 00:00:06.889 align:start position:0%
+exercise 10 has. Let's first understand this problem
+and <00:00:05.249><c>then </c><00:00:05.758><c>you </c><00:00:06.267><c>have </c><00:00:06.776><c>to</c>
+
+00:00:06.889 --> 00:00:06.899 align:start position:0%
+and then you have to
+ 
+
+00:00:06.899 --> 00:00:08.870 align:start position:0%
+and then you have to
+solve <00:00:07.164><c>it. </c><00:00:07.429><c>Let's </c><00:00:07.694><c>go </c><00:00:07.959><c>to </c><00:00:08.224><c>the </c><00:00:08.489><c>video </c><00:00:08.754><c>screen</c>
+
+00:00:08.870 --> 00:00:08.880 align:start position:0%
+solve it. Let's go to the video screen
+ 
+
+00:00:08.880 --> 00:00:11.220 align:start position:0%
+solve it. Let's go to the video screen
+and <00:00:09.160><c>let's </c><00:00:09.440><c>get </c><00:00:09.720><c>started.</c>
+
+00:00:11.220 --> 00:00:11.230 align:start position:0%
+and let's get started.
+ 
+
+00:00:11.230 --> 00:00:19.370 align:start position:0%
+and let's get started.
+[Music]
+
+00:00:19.370 --> 00:00:19.380 align:start position:0%
+[Music]
+ 
+
+00:00:19.380 --> 00:00:22.189 align:start position:0%
+[Music]
+News <00:00:19.830><c>API </c><00:00:20.280><c>is </c><00:00:20.730><c>a </c><00:00:21.180><c>really </c><00:00:21.630><c>amazing </c><00:00:22.080><c>thing.</c>
+
+00:00:22.189 --> 00:00:22.199 align:start position:0%
+News API is a really amazing thing.
+ 
+
+00:00:22.199 --> 00:00:25.370 align:start position:0%
+News API is a really amazing thing.
+This <00:00:22.566><c>is </c><00:00:22.933><c>one </c><00:00:23.300><c>of </c><00:00:23.667><c>the </c><00:00:24.034><c>things, </c><00:00:24.401><c>but </c><00:00:24.768><c>what </c><00:00:25.135><c>I</c>
+
+00:00:25.370 --> 00:00:25.380 align:start position:0%
+This is one of the things, but what I
+ 
+
+00:00:25.380 --> 00:00:28.189 align:start position:0%
+This is one of the things, but what I
+want <00:00:25.625><c>you </c><00:00:25.870><c>to </c><00:00:26.115><c>do </c><00:00:26.360><c>today </c><00:00:26.605><c>is </c><00:00:26.850><c>something </c><00:00:27.095><c>like </c><00:00:27.340><c>this. </c><00:00:27.585><c>So </c><00:00:27.830><c>let </c><00:00:28.075><c>me</c>
+
+00:00:28.189 --> 00:00:28.199 align:start position:0%
+want you to do today is something like this. So let me
+ 
+
+00:00:28.199 --> 00:00:31.490 align:start position:0%
+want you to do today is something like this. So let me
+show <00:00:30.500><c>you</c>
+
+00:00:31.490 --> 00:00:31.500 align:start position:0%
+show you
+ 
+
+00:00:31.500 --> 00:00:33.049 align:start position:0%
+show you
+what <00:00:31.722><c>you </c><00:00:31.944><c>have </c><00:00:32.166><c>to </c><00:00:32.388><c>do. </c><00:00:32.610><c>Using </c><00:00:32.832><c>News </c><00:00:33.054><c>API,</c>
+
+00:00:33.049 --> 00:00:33.059 align:start position:0%
+what you have to do. Using News API,
+ 
+
+00:00:33.059 --> 00:00:34.610 align:start position:0%
+what you have to do. Using News API,
+first <00:00:33.216><c>of </c><00:00:33.373><c>all </c><00:00:33.530><c>you </c><00:00:33.687><c>should </c><00:00:33.844><c>search </c><00:00:34.001><c>for </c><00:00:34.158><c>news </c><00:00:34.315><c>apps.</c>
+
+00:00:34.610 --> 00:00:34.620 align:start position:0%
+first of all you should search for news apps.
+ 
+
+00:00:34.620 --> 00:00:36.290 align:start position:0%
+first of all you should search for news apps.
+If <00:00:35.040><c>you </c><00:00:35.460><c>don't </c><00:00:35.880><c>know</c>
+
+00:00:36.290 --> 00:00:36.300 align:start position:0%
+If you don't know
+ 
+
+00:00:36.300 --> 00:00:40.850 align:start position:0%
+If you don't know
+what <00:00:36.771><c>News </c><00:00:37.242><c>API </c><00:00:37.713><c>is, </c><00:00:38.184><c>then </c><00:00:38.655><c>don't </c><00:00:39.126><c>be </c><00:00:39.597><c>shy.</c>
+
+00:00:40.850 --> 00:00:40.860 align:start position:0%
+what News API is, then don't be shy.
+ 
+
+00:00:40.860 --> 00:00:43.670 align:start position:0%
+what News API is, then don't be shy.
+Shame <00:00:41.190><c>can </c><00:00:41.520><c>be </c><00:00:41.850><c>a </c><00:00:42.180><c>big </c><00:00:42.510><c>word, </c><00:00:42.840><c>some </c><00:00:43.170><c>people </c><00:00:43.500><c>may</c>
+
+00:00:43.670 --> 00:00:43.680 align:start position:0%
+Shame can be a big word, some people may
+ 
+
+00:00:43.680 --> 00:00:46.069 align:start position:0%
+Shame can be a big word, some people may
+not <00:00:43.962><c>know </c><00:00:44.244><c>what </c><00:00:44.526><c>it </c><00:00:44.808><c>is, </c><00:00:45.090><c>but </c><00:00:45.372><c>yes </c><00:00:45.654><c>friend,</c>
+
+00:00:46.069 --> 00:00:46.079 align:start position:0%
+not know what it is, but yes friend,
+ 
+
+00:00:46.079 --> 00:00:47.569 align:start position:0%
+not know what it is, but yes friend,
+after <00:00:46.211><c>today, </c><00:00:46.343><c>if </c><00:00:46.475><c>you </c><00:00:46.607><c>say </c><00:00:46.739><c>that </c><00:00:46.871><c>you </c><00:00:47.003><c>don't </c><00:00:47.135><c>know </c><00:00:47.267><c>news </c><00:00:47.399><c>yet,</c>
+
+00:00:47.569 --> 00:00:47.579 align:start position:0%
+after today, if you say that you don't know news yet,
+ 
+
+00:00:47.579 --> 00:00:49.190 align:start position:0%
+after today, if you say that you don't know news yet,
+then <00:00:47.774><c>definitely </c><00:00:47.969><c>do </c><00:00:48.164><c>it. </c><00:00:48.359><c>Shame, </c><00:00:48.554><c>you </c><00:00:48.749><c>guys </c><00:00:48.944><c>are </c><00:00:49.139><c>fine.</c>
+
+00:00:49.190 --> 00:00:49.200 align:start position:0%
+then definitely do it. Shame, you guys are fine.
+ 
+
+00:00:49.200 --> 00:00:51.590 align:start position:0%
+then definitely do it. Shame, you guys are fine.
+Now <00:00:49.560><c>look, </c><00:00:49.920><c>search </c><00:00:50.280><c>What </c><00:00:50.640><c>Wide </c><00:00:51.000><c>News </c><00:00:51.360><c>with</c>
+
+00:00:51.590 --> 00:00:51.600 align:start position:0%
+Now look, search What Wide News with
+ 
+
+00:00:51.600 --> 00:00:53.510 align:start position:0%
+Now look, search What Wide News with
+Kodi. <00:00:51.786><c>A </c><00:00:51.972><c>very </c><00:00:52.158><c>good </c><00:00:52.344><c>API </c><00:00:52.530><c>has </c><00:00:52.716><c>come </c><00:00:52.902><c>and </c><00:00:53.088><c>they </c><00:00:53.274><c>have</c>
+
+00:00:53.510 --> 00:00:53.520 align:start position:0%
+Kodi. A very good API has come and they have
+ 
+
+00:00:53.520 --> 00:00:55.010 align:start position:0%
+Kodi. A very good API has come and they have
+n't <00:00:53.784><c>paid </c><00:00:54.048><c>me </c><00:00:54.312><c>yet. </c><00:00:54.576><c>I'm </c><00:00:54.840><c>thinking</c>
+
+00:00:55.010 --> 00:00:55.020 align:start position:0%
+n't paid me yet. I'm thinking
+ 
+
+00:00:55.020 --> 00:00:56.930 align:start position:0%
+n't paid me yet. I'm thinking
+that <00:00:55.217><c>I'm </c><00:00:55.414><c>sponsoring </c><00:00:55.611><c>something, </c><00:00:55.808><c>etc. </c><00:00:56.005><c>This </c><00:00:56.202><c>is </c><00:00:56.399><c>a</c>
+
+00:00:56.930 --> 00:00:56.940 align:start position:0%
+that I'm sponsoring something, etc. This is a
+ 
+
+00:00:56.940 --> 00:00:59.029 align:start position:0%
+that I'm sponsoring something, etc. This is a
+good <00:00:57.187><c>API </c><00:00:57.434><c>and </c><00:00:57.681><c>its </c><00:00:57.928><c>free </c><00:00:58.175><c>version, </c><00:00:58.422><c>you </c><00:00:58.669><c>can </c><00:00:58.916><c>use</c>
+
+00:00:59.029 --> 00:00:59.039 align:start position:0%
+good API and its free version, you can use
+ 
+
+00:00:59.039 --> 00:01:02.029 align:start position:0%
+good API and its free version, you can use
+it <00:00:59.384><c>easily </c><00:00:59.729><c>and </c><00:01:00.074><c>it's </c><00:01:00.419><c>very </c><00:01:00.764><c>good. </c><00:01:01.109><c>You </c><00:01:01.454><c>will </c><00:01:01.799><c>get</c>
+
+00:01:02.029 --> 00:01:03.850 align:start position:0%
+it easily and it's very good. You will get
+ 
+
+00:01:03.850 --> 00:01:03.860 align:start position:0%
+ 
+ 
+
+00:01:03.860 --> 00:01:07.370 align:start position:0%
+ 
+to <00:01:04.143><c>learn </c><00:01:04.426><c>how </c><00:01:04.709><c>to </c><00:01:04.992><c>use </c><00:01:05.275><c>the </c><00:01:05.558><c>request </c><00:01:05.841><c>module, </c><00:01:06.124><c>that </c><00:01:06.407><c>you </c><00:01:06.690><c>can </c><00:01:06.973><c>make </c><00:01:07.256><c>a</c>
+
+00:01:07.370 --> 00:01:07.380 align:start position:0%
+to learn how to use the request module, that you can make a
+ 
+
+00:01:07.380 --> 00:01:09.649 align:start position:0%
+to learn how to use the request module, that you can make a
+get <00:01:07.650><c>request </c><00:01:07.920><c>on </c><00:01:08.190><c>it </c><00:01:08.460><c>from </c><00:01:08.730><c>the </c><00:01:09.000><c>request </c><00:01:09.270><c>module.  </c><00:01:09.540><c>You</c>
+
+00:01:09.649 --> 00:01:09.659 align:start position:0%
+get request on it from the request module.  You
+ 
+
+00:01:09.659 --> 00:01:11.450 align:start position:0%
+get request on it from the request module.  You
+can <00:01:10.007><c>patch </c><00:01:10.355><c>all </c><00:01:10.703><c>the </c><00:01:11.051><c>news </c><00:01:11.399><c>of</c>
+
+00:01:11.450 --> 00:01:11.460 align:start position:0%
+can patch all the news of
+ 
+
+00:01:11.460 --> 00:01:13.250 align:start position:0%
+can patch all the news of
+Jaisalmer <00:01:11.653><c>and </c><00:01:11.846><c>show </c><00:01:12.039><c>it </c><00:01:12.232><c>on </c><00:01:12.425><c>the </c><00:01:12.618><c>command </c><00:01:12.811><c>line. </c><00:01:13.004><c>I </c><00:01:13.197><c>do</c>
+
+00:01:13.250 --> 00:01:13.260 align:start position:0%
+Jaisalmer and show it on the command line. I do
+ 
+
+00:01:13.260 --> 00:01:15.590 align:start position:0%
+Jaisalmer and show it on the command line. I do
+n't <00:01:13.369><c>want </c><00:01:13.478><c>to </c><00:01:13.587><c>take </c><00:01:13.696><c>too </c><00:01:13.805><c>much </c><00:01:13.914><c>hindrance, </c><00:01:14.023><c>otherwise </c><00:01:14.132><c>everyone </c><00:01:14.241><c>will </c><00:01:14.350><c>fall </c><00:01:14.459><c>down </c><00:01:14.568><c>like </c><00:01:14.677><c>a </c><00:01:14.786><c>joke. </c><00:01:14.895><c>So </c><00:01:15.004><c>what </c><00:01:15.113><c>do</c>
+
+00:01:15.590 --> 00:01:17.390 align:start position:0%
+n't want to take too much hindrance, otherwise everyone will fall down like a joke. So what do
+ 
+
+00:01:17.390 --> 00:01:17.400 align:start position:0%
+ 
+ 
+
+00:01:17.400 --> 00:01:19.670 align:start position:0%
+ 
+you <00:01:17.558><c>have </c><00:01:17.716><c>to </c><00:01:17.874><c>do </c><00:01:18.032><c>with </c><00:01:18.190><c>it, </c><00:01:18.348><c>you </c><00:01:18.506><c>have </c><00:01:18.664><c>to </c><00:01:18.822><c>install </c><00:01:18.980><c>this </c><00:01:19.138><c>API </c><00:01:19.296><c>and </c><00:01:19.454><c>the </c><00:01:19.612><c>request</c>
+
+00:01:19.670 --> 00:01:19.680 align:start position:0%
+you have to do with it, you have to install this API and the request
+ 
+
+00:01:19.680 --> 00:01:22.010 align:start position:0%
+you have to do with it, you have to install this API and the request
+module, <00:01:19.942><c>then </c><00:01:20.204><c>it </c><00:01:20.466><c>fights </c><00:01:20.728><c>the </c><00:01:20.990><c>daily </c><00:01:21.252><c>news </c><00:01:21.514><c>related </c><00:01:21.776><c>to</c>
+
+00:01:22.010 --> 00:01:22.020 align:start position:0%
+module, then it fights the daily news related to
+ 
+
+00:01:22.020 --> 00:01:23.929 align:start position:0%
+module, then it fights the daily news related to
+different <00:01:22.285><c>topics </c><00:01:22.550><c>like </c><00:01:22.815><c>what </c><00:01:23.080><c>happens </c><00:01:23.345><c>in </c><00:01:23.610><c>it, </c><00:01:23.875><c>will</c>
+
+00:01:23.929 --> 00:01:25.429 align:start position:0%
+different topics like what happens in it, will
+ 
+
+00:01:25.429 --> 00:01:25.439 align:start position:0%
+ 
+ 
+
+00:01:25.439 --> 00:01:38.770 align:start position:0%
+ 
+also <00:01:25.471><c>come </c><00:01:25.503><c>to </c><00:01:25.535><c>the </c><00:01:25.567><c>documentation </c><00:01:25.599><c>of </c><00:01:25.631><c>the </c><00:01:25.663><c>News </c><00:01:25.695><c>API, </c><00:01:25.727><c>then </c><00:01:25.759><c>I </c><00:01:25.791><c>will </c><00:01:25.823><c>tell </c><00:01:25.855><c>you </c><00:01:25.887><c>that </c><00:01:25.919><c>in</c>
+
+00:01:38.770 --> 00:01:38.780 align:start position:0%
+ 
+ 
+
+00:01:38.780 --> 00:01:43.190 align:start position:0%
+ 
+our <00:01:39.635><c>daily </c><00:01:40.490><c>newspaper </c><00:01:41.345><c>it </c><00:01:42.200><c>was</c>
+
+00:01:43.190 --> 00:01:43.200 align:start position:0%
+our daily newspaper it was
+ 
+
+00:01:43.200 --> 00:01:45.530 align:start position:0%
+our daily newspaper it was
+written <00:01:43.724><c>that </c><00:01:44.248><c>Saxena </c><00:01:44.772><c>ji </c><00:01:45.296><c>was</c>
+
+00:01:45.530 --> 00:01:45.540 align:start position:0%
+written that Saxena ji was
+ 
+
+00:01:45.540 --> 00:01:47.810 align:start position:0%
+written that Saxena ji was
+bitten <00:01:45.647><c>by </c><00:01:45.754><c>a </c><00:01:45.861><c>dog, </c><00:01:45.968><c>he </c><00:01:46.075><c>was </c><00:01:46.182><c>going </c><00:01:46.289><c>to </c><00:01:46.396><c>buy </c><00:01:46.503><c>vegetables, </c><00:01:46.610><c>he </c><00:01:46.717><c>was </c><00:01:46.824><c>going </c><00:01:46.931><c>to </c><00:01:47.038><c>buy </c><00:01:47.145><c>ladyfinger,</c>
+
+00:01:47.810 --> 00:01:47.820 align:start position:0%
+bitten by a dog, he was going to buy vegetables, he was going to buy ladyfinger,
+ 
+
+00:01:47.820 --> 00:01:50.569 align:start position:0%
+bitten by a dog, he was going to buy vegetables, he was going to buy ladyfinger,
+then <00:01:48.249><c>after </c><00:01:48.678><c>that </c><00:01:49.107><c>his </c><00:01:49.536><c>wife </c><00:01:49.965><c>made </c><00:01:50.394><c>a</c>
+
+00:01:50.569 --> 00:01:50.579 align:start position:0%
+then after that his wife made a
+ 
+
+00:01:50.579 --> 00:01:52.429 align:start position:0%
+then after that his wife made a
+dal, <00:01:50.849><c>this </c><00:01:51.119><c>kind </c><00:01:51.389><c>of </c><00:01:51.659><c>news </c><00:01:51.929><c>is </c><00:01:52.199><c>written,</c>
+
+00:01:52.429 --> 00:01:52.439 align:start position:0%
+dal, this kind of news is written,
+ 
+
+00:01:52.439 --> 00:01:53.870 align:start position:0%
+dal, this kind of news is written,
+friend, <00:01:52.715><c>sometimes </c><00:01:52.991><c>I </c><00:01:53.267><c>don't </c><00:01:53.543><c>pay </c><00:01:53.819><c>for</c>
+
+00:01:53.870 --> 00:01:53.880 align:start position:0%
+friend, sometimes I don't pay for
+ 
+
+00:01:53.880 --> 00:01:55.670 align:start position:0%
+friend, sometimes I don't pay for
+this, <00:01:54.139><c>along </c><00:01:54.398><c>with </c><00:01:54.657><c>my </c><00:01:54.916><c>newspaper </c><00:01:55.175><c>there </c><00:01:55.434><c>is</c>
+
+00:01:55.670 --> 00:01:55.680 align:start position:0%
+this, along with my newspaper there is
+ 
+
+00:01:55.680 --> 00:01:57.710 align:start position:0%
+this, along with my newspaper there is
+a <00:01:56.339><c>newspaper </c><00:01:56.998><c>of </c><00:01:57.657><c>rupees,</c>
+
+00:01:57.710 --> 00:01:57.720 align:start position:0%
+a newspaper of rupees,
+ 
+
+00:01:57.720 --> 00:02:00.230 align:start position:0%
+a newspaper of rupees,
+I <00:01:57.973><c>give </c><00:01:58.226><c>all </c><00:01:58.479><c>this </c><00:01:58.732><c>to </c><00:01:58.985><c>read, </c><00:01:59.238><c>so</c>
+
+00:02:00.230 --> 00:02:00.240 align:start position:0%
+I give all this to read, so
+ 
+
+00:02:00.240 --> 00:02:02.389 align:start position:0%
+I give all this to read, so
+sometimes <00:02:00.384><c>I </c><00:02:00.528><c>have </c><00:02:00.672><c>to </c><00:02:00.816><c>come </c><00:02:00.960><c>and </c><00:02:01.104><c>do </c><00:02:01.248><c>this </c><00:02:01.392><c>kind </c><00:02:01.536><c>of </c><00:02:01.680><c>news </c><00:02:01.824><c>with </c><00:02:01.968><c>you,</c>
+
+00:02:02.389 --> 00:02:02.399 align:start position:0%
+sometimes I have to come and do this kind of news with you,
+ 
+
+00:02:02.399 --> 00:02:04.310 align:start position:0%
+sometimes I have to come and do this kind of news with you,
+okay, <00:02:02.979><c>now </c><00:02:03.559><c>if </c><00:02:04.139><c>you</c>
+
+00:02:04.310 --> 00:02:04.320 align:start position:0%
+okay, now if you
+ 
+
+00:02:04.320 --> 00:02:05.810 align:start position:0%
+okay, now if you
+sit <00:02:04.492><c>and </c><00:02:04.664><c>turn </c><00:02:04.836><c>on </c><00:02:05.008><c>the </c><00:02:05.180><c>TV, </c><00:02:05.352><c>there </c><00:02:05.524><c>are </c><00:02:05.696><c>such</c>
+
+00:02:05.810 --> 00:02:05.820 align:start position:0%
+sit and turn on the TV, there are such
+ 
+
+00:02:05.820 --> 00:02:07.069 align:start position:0%
+sit and turn on the TV, there are such
+news <00:02:06.048><c>headlines </c><00:02:06.276><c>in </c><00:02:06.504><c>it </c><00:02:06.732><c>that </c><00:02:06.960><c>the</c>
+
+00:02:07.069 --> 00:02:07.079 align:start position:0%
+news headlines in it that the
+ 
+
+00:02:07.079 --> 00:02:09.249 align:start position:0%
+news headlines in it that the
+girl <00:02:07.341><c>fell </c><00:02:07.603><c>into </c><00:02:07.865><c>the </c><00:02:08.127><c>river </c><00:02:08.389><c>due </c><00:02:08.651><c>to </c><00:02:08.913><c>mobile </c><00:02:09.175><c>or</c>
+
+00:02:09.249 --> 00:02:09.259 align:start position:0%
+girl fell into the river due to mobile or
+ 
+
+00:02:09.259 --> 00:02:12.290 align:start position:0%
+girl fell into the river due to mobile or
+yours <00:02:09.735><c>that </c><00:02:10.211><c>do </c><00:02:10.687><c>aliens </c><00:02:11.163><c>drink </c><00:02:11.639><c>gay's </c><00:02:12.115><c>milk,</c>
+
+00:02:12.290 --> 00:02:12.300 align:start position:0%
+yours that do aliens drink gay's milk,
+ 
+
+00:02:12.300 --> 00:02:14.089 align:start position:0%
+yours that do aliens drink gay's milk,
+where <00:02:12.456><c>is </c><00:02:12.612><c>this </c><00:02:12.768><c>milk </c><00:02:12.924><c>going, </c><00:02:13.080><c>what </c><00:02:13.236><c>is </c><00:02:13.392><c>this </c><00:02:13.548><c>happening, </c><00:02:13.704><c>this </c><00:02:13.860><c>milk</c>
+
+00:02:14.089 --> 00:02:14.099 align:start position:0%
+where is this milk going, what is this happening, this milk
+ 
+
+00:02:14.099 --> 00:02:16.190 align:start position:0%
+where is this milk going, what is this happening, this milk
+is  <00:02:14.312><c>It </c><00:02:14.525><c>disappeared </c><00:02:14.738><c>from </c><00:02:14.951><c>somewhere </c><00:02:15.164><c>and </c><00:02:15.377><c>if </c><00:02:15.590><c>anything </c><00:02:15.803><c>like </c><00:02:16.016><c>this</c>
+
+00:02:16.190 --> 00:02:16.200 align:start position:0%
+is  It disappeared from somewhere and if anything like this
+ 
+
+00:02:16.200 --> 00:02:18.170 align:start position:0%
+is  It disappeared from somewhere and if anything like this
+comes <00:02:16.500><c>to </c><00:02:16.800><c>your </c><00:02:17.100><c>news, </c><00:02:17.400><c>if </c><00:02:17.700><c>it </c><00:02:18.000><c>is</c>
+
+00:02:18.170 --> 00:02:18.180 align:start position:0%
+comes to your news, if it is
+ 
+
+00:02:18.180 --> 00:02:20.570 align:start position:0%
+comes to your news, if it is
+yours <00:02:18.435><c>then </c><00:02:18.690><c>probably </c><00:02:18.945><c>you </c><00:02:19.200><c>will </c><00:02:19.455><c>see </c><00:02:19.710><c>only </c><00:02:19.965><c>those </c><00:02:20.220><c>news</c>
+
+00:02:20.570 --> 00:02:20.580 align:start position:0%
+yours then probably you will see only those news
+ 
+
+00:02:20.580 --> 00:02:22.430 align:start position:0%
+yours then probably you will see only those news
+which <00:02:20.860><c>you </c><00:02:21.140><c>should </c><00:02:21.420><c>see, </c><00:02:21.700><c>okay </c><00:02:21.980><c>now </c><00:02:22.260><c>what</c>
+
+00:02:22.430 --> 00:02:22.440 align:start position:0%
+which you should see, okay now what
+ 
+
+00:02:22.440 --> 00:02:23.750 align:start position:0%
+which you should see, okay now what
+is <00:02:22.538><c>there </c><00:02:22.636><c>in </c><00:02:22.734><c>it, </c><00:02:22.832><c>the </c><00:02:22.930><c>documentation </c><00:02:23.028><c>of </c><00:02:23.126><c>the </c><00:02:23.224><c>news </c><00:02:23.322><c>is </c><00:02:23.420><c>also </c><00:02:23.518><c>very</c>
+
+00:02:23.750 --> 00:02:23.760 align:start position:0%
+is there in it, the documentation of the news is also very
+ 
+
+00:02:23.760 --> 00:02:25.430 align:start position:0%
+is there in it, the documentation of the news is also very
+good, <00:02:23.959><c>I </c><00:02:24.158><c>will </c><00:02:24.357><c>show </c><00:02:24.556><c>you </c><00:02:24.755><c>its </c><00:02:24.954><c>documentation,</c>
+
+00:02:25.430 --> 00:02:25.440 align:start position:0%
+good, I will show you its documentation,
+ 
+
+00:02:25.440 --> 00:02:27.010 align:start position:0%
+good, I will show you its documentation,
+in <00:02:25.645><c>it </c><00:02:25.850><c>you </c><00:02:26.055><c>can </c><00:02:26.260><c>get </c><00:02:26.465><c>the </c><00:02:26.670><c>top </c><00:02:26.875><c>headlines</c>
+
+00:02:27.010 --> 00:02:27.020 align:start position:0%
+in it you can get the top headlines
+ 
+
+00:02:27.020 --> 00:02:30.610 align:start position:0%
+in it you can get the top headlines
+and <00:02:27.750><c>along </c><00:02:28.480><c>with </c><00:02:29.210><c>this </c><00:02:29.940><c>you</c>
+
+00:02:30.610 --> 00:02:30.620 align:start position:0%
+and along with this you
+ 
+
+00:02:30.620 --> 00:02:32.990 align:start position:0%
+and along with this you
+can <00:02:30.986><c>filter </c><00:02:31.352><c>the </c><00:02:31.718><c>sources </c><00:02:32.084><c>that </c><00:02:32.450><c>friend </c><00:02:32.816><c>I</c>
+
+00:02:32.990 --> 00:02:33.000 align:start position:0%
+can filter the sources that friend I
+ 
+
+00:02:33.000 --> 00:02:35.990 align:start position:0%
+can filter the sources that friend I
+only <00:02:33.340><c>want </c><00:02:33.680><c>the </c><00:02:34.020><c>news </c><00:02:34.360><c>of </c><00:02:34.700><c>TOA, </c><00:02:35.040><c>you</c>
+
+00:02:35.990 --> 00:02:36.000 align:start position:0%
+only want the news of TOA, you
+ 
+
+00:02:36.000 --> 00:02:37.850 align:start position:0%
+only want the news of TOA, you
+can <00:02:36.186><c>filter </c><00:02:36.372><c>in </c><00:02:36.558><c>this </c><00:02:36.744><c>way, </c><00:02:36.930><c>this </c><00:02:37.116><c>is </c><00:02:37.302><c>a </c><00:02:37.488><c>very </c><00:02:37.674><c>good</c>
+
+00:02:37.850 --> 00:02:37.860 align:start position:0%
+can filter in this way, this is a very good
+ 
+
+00:02:37.860 --> 00:02:40.369 align:start position:0%
+can filter in this way, this is a very good
+thing, <00:02:38.202><c>so </c><00:02:38.544><c>you </c><00:02:38.886><c>can </c><00:02:39.228><c>do </c><00:02:39.570><c>all </c><00:02:39.912><c>those </c><00:02:40.254><c>things</c>
+
+00:02:40.369 --> 00:02:40.379 align:start position:0%
+thing, so you can do all those things
+ 
+
+00:02:40.379 --> 00:02:42.710 align:start position:0%
+thing, so you can do all those things
+in <00:02:40.656><c>it </c><00:02:40.933><c>and </c><00:02:41.210><c>along </c><00:02:41.487><c>with </c><00:02:41.764><c>that </c><00:02:42.041><c>you </c><00:02:42.318><c>can </c><00:02:42.595><c>search</c>
+
+00:02:42.710 --> 00:02:42.720 align:start position:0%
+in it and along with that you can search
+ 
+
+00:02:42.720 --> 00:02:44.270 align:start position:0%
+in it and along with that you can search
+WhatsApp <00:02:43.005><c>news, </c><00:02:43.290><c>so </c><00:02:43.575><c>I </c><00:02:43.860><c>will</c>
+
+00:02:44.270 --> 00:02:44.280 align:start position:0%
+WhatsApp news, so I will
+ 
+
+00:02:44.280 --> 00:02:45.970 align:start position:0%
+WhatsApp news, so I will
+enjoy <00:02:44.459><c>it,</c>
+
+00:02:45.970 --> 00:02:45.980 align:start position:0%
+enjoy it,
+ 
+
+00:02:45.980 --> 00:02:48.890 align:start position:0%
+enjoy it,
+you <00:02:46.291><c>will </c><00:02:46.602><c>have </c><00:02:46.913><c>to </c><00:02:47.224><c>take </c><00:02:47.535><c>the </c><00:02:47.846><c>URL </c><00:02:48.157><c>of </c><00:02:48.468><c>your </c><00:02:48.779><c>API,</c>
+
+00:02:48.890 --> 00:02:48.900 align:start position:0%
+you will have to take the URL of your API,
+ 
+
+00:02:48.900 --> 00:02:50.990 align:start position:0%
+you will have to take the URL of your API,
+okay <00:02:49.365><c>now </c><00:02:49.830><c>my </c><00:02:50.295><c>API, </c><00:02:50.760><c>friend,</c>
+
+00:02:50.990 --> 00:02:51.000 align:start position:0%
+okay now my API, friend,
+ 
+
+00:02:51.000 --> 00:02:53.449 align:start position:0%
+okay now my API, friend,
+look, <00:02:51.210><c>I </c><00:02:51.420><c>am </c><00:02:51.630><c>getting </c><00:02:51.840><c>angry </c><00:02:52.050><c>by </c><00:02:52.260><c>remembering </c><00:02:52.470><c>this </c><00:02:52.680><c>unnecessarily,</c>
+
+00:02:53.449 --> 00:02:53.459 align:start position:0%
+look, I am getting angry by remembering this unnecessarily,
+ 
+
+00:02:53.459 --> 00:02:55.850 align:start position:0%
+look, I am getting angry by remembering this unnecessarily,
+but <00:02:54.629><c>I </c><00:02:55.799><c>had</c>
+
+00:02:55.850 --> 00:02:55.860 align:start position:0%
+but I had
+ 
+
+00:02:55.860 --> 00:02:57.770 align:start position:0%
+but I had
+made <00:02:56.010><c>its </c><00:02:56.160><c>project </c><00:02:56.310><c>on </c><00:02:56.460><c>my </c><00:02:56.610><c>PC, </c><00:02:56.760><c>everyone </c><00:02:56.910><c>has </c><00:02:57.060><c>exhausted </c><00:02:57.210><c>my </c><00:02:57.360><c>API,</c>
+
+00:02:57.770 --> 00:02:57.780 align:start position:0%
+made its project on my PC, everyone has exhausted my API,
+ 
+
+00:02:57.780 --> 00:02:59.390 align:start position:0%
+made its project on my PC, everyone has exhausted my API,
+hey <00:02:57.975><c>brother, </c><00:02:58.170><c>take </c><00:02:58.365><c>your </c><00:02:58.560><c>own </c><00:02:58.755><c>API, </c><00:02:58.950><c>use </c><00:02:59.145><c>that </c><00:02:59.340><c>API,</c>
+
+00:02:59.390 --> 00:02:59.400 align:start position:0%
+hey brother, take your own API, use that API,
+ 
+
+00:02:59.400 --> 00:03:01.910 align:start position:0%
+hey brother, take your own API, use that API,
+friend,
+
+00:03:01.910 --> 00:03:01.920 align:start position:0%
+friend,
+ 
+
+00:03:01.920 --> 00:03:04.369 align:start position:0%
+friend,
+why <00:03:02.127><c>are </c><00:03:02.334><c>you </c><00:03:02.541><c>making </c><00:03:02.748><c>fun </c><00:03:02.955><c>of </c><00:03:03.162><c>me, </c><00:03:03.369><c>make </c><00:03:03.576><c>your </c><00:03:03.783><c>own </c><00:03:03.990><c>FBI, </c><00:03:04.197><c>it</c>
+
+00:03:04.369 --> 00:03:04.379 align:start position:0%
+why are you making fun of me, make your own FBI, it
+ 
+
+00:03:04.379 --> 00:03:06.470 align:start position:0%
+why are you making fun of me, make your own FBI, it
+is <00:03:04.564><c>free, </c><00:03:04.749><c>brother, </c><00:03:04.934><c>it </c><00:03:05.119><c>is </c><00:03:05.304><c>free, </c><00:03:05.489><c>friend, </c><00:03:05.674><c>so </c><00:03:05.859><c>something </c><00:03:06.044><c>like </c><00:03:06.229><c>this </c><00:03:06.414><c>happened,</c>
+
+00:03:06.470 --> 00:03:06.480 align:start position:0%
+is free, brother, it is free, friend, so something like this happened,
+ 
+
+00:03:06.480 --> 00:03:09.170 align:start position:0%
+is free, brother, it is free, friend, so something like this happened,
+brother, <00:03:06.795><c>it </c><00:03:07.110><c>cost </c><00:03:07.425><c>₹10 </c><00:03:07.740><c>or  </c><00:03:08.055><c>Whether </c><00:03:08.370><c>it's </c><00:03:08.685><c>for </c><00:03:09.000><c>₹5</c>
+
+00:03:09.170 --> 00:03:09.180 align:start position:0%
+brother, it cost ₹10 or  Whether it's for ₹5
+ 
+
+00:03:09.180 --> 00:03:11.509 align:start position:0%
+brother, it cost ₹10 or  Whether it's for ₹5
+or <00:03:09.390><c>something </c><00:03:09.600><c>like </c><00:03:09.810><c>that, </c><00:03:10.020><c>it's </c><00:03:10.230><c>very </c><00:03:10.440><c>important </c><00:03:10.650><c>to </c><00:03:10.860><c>make </c><00:03:11.070><c>an </c><00:03:11.280><c>API,</c>
+
+00:03:11.509 --> 00:03:11.519 align:start position:0%
+or something like that, it's very important to make an API,
+ 
+
+00:03:11.519 --> 00:03:13.550 align:start position:0%
+or something like that, it's very important to make an API,
+you'll <00:03:11.759><c>only </c><00:03:11.999><c>get </c><00:03:12.239><c>it </c><00:03:12.479><c>as </c><00:03:12.719><c>the </c><00:03:12.959><c>battle </c><00:03:13.199><c>increases. </c><00:03:13.439><c>It's</c>
+
+00:03:13.550 --> 00:03:13.560 align:start position:0%
+you'll only get it as the battle increases. It's
+ 
+
+00:03:13.560 --> 00:03:16.369 align:start position:0%
+you'll only get it as the battle increases. It's
+not <00:03:14.088><c>like </c><00:03:14.616><c>that, </c><00:03:15.144><c>friend, </c><00:03:15.672><c>just </c><00:03:16.200><c>make</c>
+
+00:03:16.369 --> 00:03:16.379 align:start position:0%
+not like that, friend, just make
+ 
+
+00:03:16.379 --> 00:03:18.530 align:start position:0%
+not like that, friend, just make
+your <00:03:16.643><c>own </c><00:03:16.907><c>news </c><00:03:17.171><c>by </c><00:03:17.435><c>signing </c><00:03:17.699><c>up</c>
+
+00:03:18.530 --> 00:03:18.540 align:start position:0%
+your own news by signing up
+ 
+
+00:03:18.540 --> 00:03:20.690 align:start position:0%
+your own news by signing up
+on <00:03:18.779><c>api.org. </c><00:03:19.018><c>I </c><00:03:19.257><c>also </c><00:03:19.496><c>do </c><00:03:19.735><c>this </c><00:03:19.974><c>and </c><00:03:20.213><c>sometimes </c><00:03:20.452><c>I</c>
+
+00:03:20.690 --> 00:03:20.700 align:start position:0%
+on api.org. I also do this and sometimes I
+ 
+
+00:03:20.700 --> 00:03:23.449 align:start position:0%
+on api.org. I also do this and sometimes I
+blur <00:03:21.130><c>it </c><00:03:21.560><c>out, </c><00:03:21.990><c>the </c><00:03:22.420><c>day </c><00:03:22.850><c>I </c><00:03:23.280><c>do</c>
+
+00:03:23.449 --> 00:03:23.459 align:start position:0%
+blur it out, the day I do
+ 
+
+00:03:23.459 --> 00:03:25.990 align:start position:0%
+blur it out, the day I do
+n't <00:03:23.564><c>forget, </c><00:03:23.669><c>I </c><00:03:23.774><c>do </c><00:03:23.879><c>it.</c>
+
+00:03:25.990 --> 00:03:26.000 align:start position:0%
+n't forget, I do it.
+ 
+
+00:03:26.000 --> 00:03:29.270 align:start position:0%
+n't forget, I do it.
+Okay, <00:03:26.516><c>so </c><00:03:27.032><c>friend, </c><00:03:27.548><c>I'll </c><00:03:28.064><c>meet </c><00:03:28.580><c>you </c><00:03:29.096><c>guys</c>
+
+00:03:29.270 --> 00:03:29.280 align:start position:0%
+Okay, so friend, I'll meet you guys
+ 
+
+00:03:29.280 --> 00:03:31.369 align:start position:0%
+Okay, so friend, I'll meet you guys
+in <00:03:29.460><c>the </c><00:03:29.640><c>solution </c><00:03:29.820><c>of </c><00:03:30.000><c>exercise </c><00:03:30.180><c>10. </c><00:03:30.360><c>I'd </c><00:03:30.540><c>like </c><00:03:30.720><c>to </c><00:03:30.900><c>say </c><00:03:31.080><c>one </c><00:03:31.260><c>thing</c>
+
+00:03:31.369 --> 00:03:31.379 align:start position:0%
+in the solution of exercise 10. I'd like to say one thing
+ 
+
+00:03:31.379 --> 00:03:33.229 align:start position:0%
+in the solution of exercise 10. I'd like to say one thing
+here <00:03:31.819><c>before </c><00:03:32.259><c>you </c><00:03:32.699><c>go,</c>
+
+00:03:33.229 --> 00:03:33.239 align:start position:0%
+here before you go,
+ 
+
+00:03:33.239 --> 00:03:34.910 align:start position:0%
+here before you go,
+show <00:03:33.739><c>me </c><00:03:34.239><c>your </c><00:03:34.739><c>creativity,</c>
+
+00:03:34.910 --> 00:03:34.920 align:start position:0%
+show me your creativity,
+ 
+
+00:03:34.920 --> 00:03:37.309 align:start position:0%
+show me your creativity,
+show <00:03:35.067><c>me </c><00:03:35.214><c>something </c><00:03:35.361><c>like </c><00:03:35.508><c>if </c><00:03:35.655><c>something </c><00:03:35.802><c>is </c><00:03:35.949><c>written </c><00:03:36.096><c>in </c><00:03:36.243><c>the </c><00:03:36.390><c>command </c><00:03:36.537><c>line </c><00:03:36.684><c>like, </c><00:03:36.831><c>"</c>
+
+00:03:37.309 --> 00:03:37.319 align:start position:0%
+show me something like if something is written in the command line like, "
+ 
+
+00:03:37.319 --> 00:03:39.470 align:start position:0%
+show me something like if something is written in the command line like, "
+Show <00:03:38.249><c>me </c><00:03:39.179><c>weather</c>
+
+00:03:39.470 --> 00:03:39.480 align:start position:0%
+Show me weather
+ 
+
+00:03:39.480 --> 00:03:44.110 align:start position:0%
+Show me weather
+news." <00:03:39.689><c>Creating </c><00:03:39.898><c>a </c><00:03:40.107><c>type </c><00:03:40.316><c>of </c><00:03:40.525><c>news </c><00:03:40.734><c>like </c><00:03:40.943><c>this </c><00:03:41.152><c>is</c>
+
+00:03:44.110 --> 00:03:44.120 align:start position:0%
+ 
+ 
+
+00:03:44.120 --> 00:03:46.970 align:start position:0%
+ 
+good, <00:03:45.459><c>but </c><00:03:46.798><c>friend,</c>
+
+00:03:46.970 --> 00:03:46.980 align:start position:0%
+good, but friend,
+ 
+
+00:03:46.980 --> 00:03:49.610 align:start position:0%
+good, but friend,
+everyone <00:03:47.340><c>can </c><00:03:47.700><c>fetch </c><00:03:48.060><c>a </c><00:03:48.420><c>basic </c><00:03:48.780><c>news, </c><00:03:49.140><c>you </c><00:03:49.500><c>can</c>
+
+00:03:49.610 --> 00:03:49.620 align:start position:0%
+everyone can fetch a basic news, you can
+ 
+
+00:03:49.620 --> 00:03:52.729 align:start position:0%
+everyone can fetch a basic news, you can
+give <00:03:50.325><c>you </c><00:03:51.030><c>options </c><00:03:51.735><c>like, </c><00:03:52.440><c>friend,</c>
+
+00:03:52.729 --> 00:03:52.739 align:start position:0%
+give you options like, friend,
+ 
+
+00:03:52.739 --> 00:03:54.470 align:start position:0%
+give you options like, friend,
+press <00:03:52.934><c>one </c><00:03:53.129><c>for </c><00:03:53.324><c>TK </c><00:03:53.519><c>news, </c><00:03:53.714><c>press </c><00:03:53.909><c>one </c><00:03:54.104><c>for </c><00:03:54.299><c>TOI</c>
+
+00:03:54.470 --> 00:03:54.480 align:start position:0%
+press one for TK news, press one for TOI
+ 
+
+00:03:54.480 --> 00:03:56.229 align:start position:0%
+press one for TK news, press one for TOI
+sports <00:03:55.289><c>news, </c><00:03:56.098><c>press</c>
+
+00:03:56.229 --> 00:03:56.239 align:start position:0%
+sports news, press
+ 
+
+00:03:56.239 --> 00:03:59.149 align:start position:0%
+sports news, press
+one <00:03:56.589><c>for </c><00:03:56.939><c>TOI </c><00:03:57.289><c>Bollywood </c><00:03:57.639><c>news, </c><00:03:57.989><c>press </c><00:03:58.339><c>two, </c><00:03:58.689><c>in </c><00:03:59.039><c>this</c>
+
+00:03:59.149 --> 00:03:59.159 align:start position:0%
+one for TOI Bollywood news, press two, in this
+ 
+
+00:03:59.159 --> 00:04:00.890 align:start position:0%
+one for TOI Bollywood news, press two, in this
+way, <00:03:59.399><c>make </c><00:03:59.639><c>whatever </c><00:03:59.879><c>button </c><00:04:00.119><c>you </c><00:04:00.359><c>want, </c><00:04:00.599><c>do</c>
+
+00:04:00.890 --> 00:04:00.900 align:start position:0%
+way, make whatever button you want, do
+ 
+
+00:04:00.900 --> 00:04:02.449 align:start position:0%
+way, make whatever button you want, do
+n't <00:04:01.140><c>make </c><00:04:01.380><c>it </c><00:04:01.620><c>so </c><00:04:01.860><c>difficult </c><00:04:02.100><c>that </c><00:04:02.340><c>the</c>
+
+00:04:02.449 --> 00:04:02.459 align:start position:0%
+n't make it so difficult that the
+ 
+
+00:04:02.459 --> 00:04:04.490 align:start position:0%
+n't make it so difficult that the
+person <00:04:02.733><c>doesn't </c><00:04:03.007><c>keep </c><00:04:03.281><c>pressing </c><00:04:03.555><c>the </c><00:04:03.829><c>button, </c><00:04:04.103><c>he </c><00:04:04.377><c>does</c>
+
+00:04:04.490 --> 00:04:04.500 align:start position:0%
+person doesn't keep pressing the button, he does
+ 
+
+00:04:04.500 --> 00:04:06.710 align:start position:0%
+person doesn't keep pressing the button, he does
+n't <00:04:04.674><c>see </c><00:04:04.848><c>the </c><00:04:05.022><c>news. </c><00:04:05.196><c>Okay, </c><00:04:05.370><c>understood? </c><00:04:05.544><c>You </c><00:04:05.718><c>guys </c><00:04:05.892><c>have </c><00:04:06.066><c>to </c><00:04:06.240><c>do </c><00:04:06.414><c>it </c><00:04:06.588><c>this</c>
+
+00:04:06.710 --> 00:04:06.720 align:start position:0%
+n't see the news. Okay, understood? You guys have to do it this
+ 
+
+00:04:06.720 --> 00:04:08.509 align:start position:0%
+n't see the news. Okay, understood? You guys have to do it this
+way. <00:04:06.878><c>So, </c><00:04:07.036><c>for </c><00:04:07.194><c>now, </c><00:04:07.352><c>this </c><00:04:07.510><c>is </c><00:04:07.668><c>all </c><00:04:07.826><c>you </c><00:04:07.984><c>get </c><00:04:08.142><c>in </c><00:04:08.300><c>this </c><00:04:08.458><c>video.</c>
+
+00:04:08.509 --> 00:04:08.519 align:start position:0%
+way. So, for now, this is all you get in this video.
+ 
+
+00:04:08.519 --> 00:04:10.429 align:start position:0%
+way. So, for now, this is all you get in this video.
+I'm <00:04:08.969><c>giving </c><00:04:09.419><c>you </c><00:04:09.869><c>guys </c><00:04:10.319><c>the</c>
+
+00:04:10.429 --> 00:04:10.439 align:start position:0%
+I'm giving you guys the
+ 
+
+00:04:10.439 --> 00:04:12.830 align:start position:0%
+I'm giving you guys the
+solution <00:04:10.819><c>to </c><00:04:11.199><c>the </c><00:04:11.579><c>exercise </c><00:04:11.959><c>and </c><00:04:12.339><c>I'll </c><00:04:12.719><c>see</c>
+
+00:04:12.830 --> 00:04:12.840 align:start position:0%
+solution to the exercise and I'll see
+ 
+
+00:04:12.840 --> 00:04:14.850 align:start position:0%
+solution to the exercise and I'll see
+you <00:04:13.319><c>next</c>
+
+00:04:14.850 --> 00:04:14.860 align:start position:0%
+you next
+ 
+
+00:04:14.860 --> 00:04:15.440 align:start position:0%
+you next
+[applause]
+
+00:04:15.440 --> 00:04:15.450 align:start position:0%
+[applause]
+ 
+
+00:04:15.450 --> 00:04:34.920 align:start position:0%
+[applause]
+[music]
+

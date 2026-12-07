@@ -1,0 +1,1212 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.869 align:start position:0%
+ 
+So <00:00:00.370><c>method </c><00:00:00.740><c>overriding </c><00:00:01.110><c>is </c><00:00:01.480><c>a </c><00:00:01.850><c>way </c><00:00:02.220><c>to</c>
+
+00:00:02.869 --> 00:00:04.789 align:start position:0%
+So method overriding is a way to
+ 
+
+00:00:04.789 --> 00:00:04.799 align:start position:0%
+ 
+ 
+
+00:00:04.799 --> 00:00:07.010 align:start position:0%
+ 
+change <00:00:04.959><c>a </c><00:00:05.119><c>method </c><00:00:05.279><c>that </c><00:00:05.439><c>comes </c><00:00:05.599><c>from </c><00:00:05.759><c>the </c><00:00:05.919><c>parent </c><00:00:06.079><c>class </c><00:00:06.239><c>within </c><00:00:06.399><c>a </c><00:00:06.559><c>class. </c><00:00:06.719><c>How</c>
+
+00:00:07.010 --> 00:00:07.020 align:start position:0%
+change a method that comes from the parent class within a class. How
+ 
+
+00:00:07.020 --> 00:00:09.589 align:start position:0%
+change a method that comes from the parent class within a class. How
+can <00:00:07.440><c>you </c><00:00:07.860><c>override </c><00:00:08.280><c>a </c><00:00:08.700><c>method </c><00:00:09.120><c>in </c><00:00:09.540><c>Python?</c>
+
+00:00:09.589 --> 00:00:09.599 align:start position:0%
+can you override a method in Python?
+ 
+
+00:00:09.599 --> 00:00:10.970 align:start position:0%
+can you override a method in Python?
+In <00:00:09.676><c>this </c><00:00:09.753><c>video, </c><00:00:09.830><c>I'll </c><00:00:09.907><c>show </c><00:00:09.984><c>you </c><00:00:10.061><c>guys </c><00:00:10.138><c>how </c><00:00:10.215><c>to </c><00:00:10.292><c>override </c><00:00:10.369><c>this </c><00:00:10.446><c>method </c><00:00:10.523><c>in </c><00:00:10.600><c>Python. </c><00:00:10.677><c>Let's </c><00:00:10.754><c>go </c><00:00:10.831><c>to </c><00:00:10.908><c>the</c>
+
+00:00:10.970 --> 00:00:10.980 align:start position:0%
+In this video, I'll show you guys how to override this method in Python. Let's go to the
+ 
+
+00:00:10.980 --> 00:00:12.350 align:start position:0%
+In this video, I'll show you guys how to override this method in Python. Let's go to the
+computer <00:00:12.240><c>screen</c>
+
+00:00:12.350 --> 00:00:12.360 align:start position:0%
+computer screen
+ 
+
+00:00:12.360 --> 00:00:14.520 align:start position:0%
+computer screen
+and <00:00:12.630><c>it's </c><00:00:12.900><c>done.</c>
+
+00:00:14.520 --> 00:00:14.530 align:start position:0%
+and it's done.
+ 
+
+00:00:14.530 --> 00:00:22.609 align:start position:0%
+and it's done.
+[Music]
+
+00:00:22.609 --> 00:00:22.619 align:start position:0%
+[Music]
+ 
+
+00:00:22.619 --> 00:00:24.890 align:start position:0%
+[Music]
+So, <00:00:23.051><c>we </c><00:00:23.483><c>do </c><00:00:23.915><c>method </c><00:00:24.347><c>overriding </c><00:00:24.779><c>whenever</c>
+
+00:00:24.890 --> 00:00:24.900 align:start position:0%
+So, we do method overriding whenever
+ 
+
+00:00:24.900 --> 00:00:27.950 align:start position:0%
+So, we do method overriding whenever
+we <00:00:25.090><c>have </c><00:00:25.280><c>to </c><00:00:25.470><c>redefine </c><00:00:25.660><c>a </c><00:00:25.850><c>method </c><00:00:26.040><c>from </c><00:00:26.230><c>a </c><00:00:26.420><c>parent </c><00:00:26.610><c>class </c><00:00:26.800><c>in </c><00:00:26.990><c>a </c><00:00:27.180><c>child</c>
+
+00:00:27.950 --> 00:00:27.960 align:start position:0%
+we have to redefine a method from a parent class in a child
+ 
+
+00:00:27.960 --> 00:00:29.570 align:start position:0%
+we have to redefine a method from a parent class in a child
+class.
+
+00:00:29.570 --> 00:00:29.580 align:start position:0%
+class.
+ 
+
+00:00:29.580 --> 00:00:31.609 align:start position:0%
+class.
+Let <00:00:29.928><c>me </c><00:00:30.276><c>explain. </c><00:00:30.624><c>Now, </c><00:00:30.972><c>look, </c><00:00:31.320><c>method</c>
+
+00:00:31.609 --> 00:00:31.619 align:start position:0%
+Let me explain. Now, look, method
+ 
+
+00:00:31.619 --> 00:00:33.110 align:start position:0%
+Let me explain. Now, look, method
+overriding <00:00:31.883><c>is </c><00:00:32.147><c>a </c><00:00:32.411><c>powerful </c><00:00:32.675><c>feature </c><00:00:32.939><c>of</c>
+
+00:00:33.110 --> 00:00:33.120 align:start position:0%
+overriding is a powerful feature of
+ 
+
+00:00:33.120 --> 00:00:35.090 align:start position:0%
+overriding is a powerful feature of
+object-oriented <00:00:33.740><c>programming. </c><00:00:34.360><c>In </c><00:00:34.980><c>general,</c>
+
+00:00:35.090 --> 00:00:35.100 align:start position:0%
+object-oriented programming. In general,
+ 
+
+00:00:35.100 --> 00:00:36.590 align:start position:0%
+object-oriented programming. In general,
+you <00:00:35.280><c>study </c><00:00:35.460><c>objective </c><00:00:35.640><c>programming </c><00:00:35.820><c>in </c><00:00:36.000><c>any </c><00:00:36.180><c>language.</c>
+
+00:00:36.590 --> 00:00:36.600 align:start position:0%
+you study objective programming in any language.
+ 
+
+00:00:36.600 --> 00:00:38.630 align:start position:0%
+you study objective programming in any language.
+Method <00:00:37.499><c>overwriting </c><00:00:38.398><c>is</c>
+
+00:00:38.630 --> 00:00:38.640 align:start position:0%
+Method overwriting is
+ 
+
+00:00:38.640 --> 00:00:41.150 align:start position:0%
+Method overwriting is
+a <00:00:38.914><c>very </c><00:00:39.188><c>important </c><00:00:39.462><c>topic. </c><00:00:39.736><c>Okay, </c><00:00:40.010><c>now </c><00:00:40.284><c>let </c><00:00:40.558><c>me</c>
+
+00:00:41.150 --> 00:00:41.160 align:start position:0%
+a very important topic. Okay, now let me
+ 
+
+00:00:41.160 --> 00:00:42.590 align:start position:0%
+a very important topic. Okay, now let me
+quickly <00:00:41.760><c>explain </c><00:00:42.360><c>here</c>
+
+00:00:42.590 --> 00:00:42.600 align:start position:0%
+quickly explain here
+ 
+
+00:00:42.600 --> 00:00:45.410 align:start position:0%
+quickly explain here
+when <00:00:42.922><c>you </c><00:00:43.244><c>might </c><00:00:43.566><c>want </c><00:00:43.888><c>to </c><00:00:44.210><c>do </c><00:00:44.532><c>method </c><00:00:44.854><c>overriding. </c><00:00:45.176><c>We've</c>
+
+00:00:45.410 --> 00:00:45.420 align:start position:0%
+when you might want to do method overriding. We've
+ 
+
+00:00:45.420 --> 00:00:47.150 align:start position:0%
+when you might want to do method overriding. We've
+created <00:00:45.651><c>a </c><00:00:45.882><c>class </c><00:00:46.113><c>called </c><00:00:46.344><c>Shop. </c><00:00:46.575><c>Okay, </c><00:00:46.806><c>inside </c><00:00:47.037><c>it,</c>
+
+00:00:47.150 --> 00:00:47.160 align:start position:0%
+created a class called Shop. Okay, inside it,
+ 
+
+00:00:47.160 --> 00:00:50.810 align:start position:0%
+created a class called Shop. Okay, inside it,
+I've <00:00:47.832><c>defined </c><00:00:48.504><c>Area. </c><00:00:49.176><c>Now, </c><00:00:49.848><c>let </c><00:00:50.520><c>me</c>
+
+00:00:50.810 --> 00:00:50.820 align:start position:0%
+I've defined Area. Now, let me
+ 
+
+00:00:50.820 --> 00:00:52.970 align:start position:0%
+I've defined Area. Now, let me
+complete <00:00:51.840><c>this </c><00:00:52.860><c>class.</c>
+
+00:00:52.970 --> 00:00:52.980 align:start position:0%
+complete this class.
+ 
+
+00:00:52.980 --> 00:00:54.709 align:start position:0%
+complete this class.
+I'll <00:00:53.180><c>say, </c><00:00:53.380><c>look, </c><00:00:53.580><c>there </c><00:00:53.780><c>will </c><00:00:53.980><c>be </c><00:00:54.180><c>a</c>
+
+00:00:54.709 --> 00:00:54.719 align:start position:0%
+I'll say, look, there will be a
+ 
+
+00:00:54.719 --> 00:00:57.650 align:start position:0%
+I'll say, look, there will be a
+constructor <00:00:55.304><c>called </c><00:00:55.889><c>"it." </c><00:00:56.474><c>Okay, </c><00:00:57.059><c>and</c>
+
+00:00:57.650 --> 00:00:57.660 align:start position:0%
+constructor called "it." Okay, and
+ 
+
+00:00:57.660 --> 00:01:00.529 align:start position:0%
+constructor called "it." Okay, and
+inside <00:00:58.103><c>it, </c><00:00:58.546><c>I'll </c><00:00:58.989><c>write </c><00:00:59.432><c>"self" </c><00:00:59.875><c>here.</c>
+
+00:01:00.529 --> 00:01:00.539 align:start position:0%
+inside it, I'll write "self" here.
+ 
+
+00:01:00.539 --> 00:01:02.990 align:start position:0%
+inside it, I'll write "self" here.
+After <00:01:00.859><c>writing </c><00:01:01.179><c>"self," </c><00:01:01.499><c>you'll </c><00:01:01.819><c>see </c><00:01:02.139><c>here </c><00:01:02.459><c>that</c>
+
+00:01:02.990 --> 00:01:03.000 align:start position:0%
+After writing "self," you'll see here that
+ 
+
+00:01:03.000 --> 00:01:05.990 align:start position:0%
+After writing "self," you'll see here that
+I  <00:01:03.470><c>Let </c><00:01:03.940><c>me </c><00:01:04.410><c>correct </c><00:01:04.880><c>it, </c><00:01:05.350><c>I </c><00:01:05.820><c>will</c>
+
+00:01:05.990 --> 00:01:06.000 align:start position:0%
+I  Let me correct it, I will
+ 
+
+00:01:06.000 --> 00:01:09.170 align:start position:0%
+I  Let me correct it, I will
+say <00:01:06.389><c>self </c><00:01:06.778><c>dot </c><00:01:07.167><c>x </c><00:01:07.556><c>here, </c><00:01:07.945><c>this </c><00:01:08.334><c>is </c><00:01:08.723><c>equal </c><00:01:09.112><c>to</c>
+
+00:01:09.170 --> 00:01:09.180 align:start position:0%
+say self dot x here, this is equal to
+ 
+
+00:01:09.180 --> 00:01:13.310 align:start position:0%
+say self dot x here, this is equal to
+x, <00:01:09.540><c>and </c><00:01:09.900><c>self </c><00:01:10.260><c>dot </c><00:01:10.620><c>x </c><00:01:10.980><c>is </c><00:01:11.340><c>equal </c><00:01:11.700><c>to </c><00:01:12.060><c>a, </c><00:01:12.420><c>and </c><00:01:12.780><c>the</c>
+
+00:01:13.310 --> 00:01:13.320 align:start position:0%
+x, and self dot x is equal to a, and the
+ 
+
+00:01:13.320 --> 00:01:17.830 align:start position:0%
+x, and self dot x is equal to a, and the
+area <00:01:13.769><c>will </c><00:01:14.218><c>be </c><00:01:14.667><c>return </c><00:01:15.116><c>self,</c>
+
+00:01:17.830 --> 00:01:17.840 align:start position:0%
+ 
+ 
+
+00:01:17.840 --> 00:01:20.649 align:start position:0%
+ 
+okay,
+
+00:01:20.649 --> 00:01:20.659 align:start position:0%
+okay,
+ 
+
+00:01:20.659 --> 00:01:23.210 align:start position:0%
+okay,
+x <00:01:21.249><c>and </c><00:01:21.839><c>a</c>
+
+00:01:23.210 --> 00:01:23.220 align:start position:0%
+x and a
+ 
+
+00:01:23.220 --> 00:01:34.810 align:start position:0%
+x and a
+x, <00:01:23.820><c>okay,</c>
+
+00:01:34.810 --> 00:01:34.820 align:start position:0%
+ 
+ 
+
+00:01:34.820 --> 00:01:38.950 align:start position:0%
+ 
+I <00:01:35.336><c>said </c><00:01:35.852><c>34 </c><00:01:36.368><c>and </c><00:01:36.884><c>3, </c><00:01:37.400><c>I </c><00:01:37.916><c>will</c>
+
+00:01:38.950 --> 00:01:38.960 align:start position:0%
+I said 34 and 3, I will
+ 
+
+00:01:38.960 --> 00:01:41.810 align:start position:0%
+I said 34 and 3, I will
+take <00:01:39.265><c>the </c><00:01:39.570><c>smaller </c><00:01:39.875><c>numbers, </c><00:01:40.180><c>three </c><00:01:40.485><c>and </c><00:01:40.790><c>five, </c><00:01:41.095><c>okay,</c>
+
+00:01:41.810 --> 00:01:41.820 align:start position:0%
+take the smaller numbers, three and five, okay,
+ 
+
+00:01:41.820 --> 00:01:43.630 align:start position:0%
+take the smaller numbers, three and five, okay,
+now <00:01:41.970><c>I </c><00:01:42.120><c>will </c><00:01:42.270><c>convert </c><00:01:42.420><c>it </c><00:01:42.570><c>to </c><00:01:42.720><c>a </c><00:01:42.870><c>rectangle, </c><00:01:43.020><c>rake,</c>
+
+00:01:43.630 --> 00:01:43.640 align:start position:0%
+now I will convert it to a rectangle, rake,
+ 
+
+00:01:43.640 --> 00:01:47.990 align:start position:0%
+now I will convert it to a rectangle, rake,
+now <00:01:44.220><c>if </c><00:01:44.800><c>I </c><00:01:45.380><c>say </c><00:01:45.960><c>print </c><00:01:46.540><c>area </c><00:01:47.120><c>of ​​</c><00:01:47.700><c>rake,</c>
+
+00:01:47.990 --> 00:01:48.000 align:start position:0%
+now if I say print area of ​​rake,
+ 
+
+00:01:48.000 --> 00:01:52.550 align:start position:0%
+now if I say print area of ​​rake,
+okay, <00:01:48.508><c>I </c><00:01:49.016><c>will </c><00:01:49.524><c>say </c><00:01:50.032><c>rac </c><00:01:50.540><c>dot </c><00:01:51.048><c>area, </c><00:01:51.556><c>I</c>
+
+00:01:52.550 --> 00:01:52.560 align:start position:0%
+okay, I will say rac dot area, I
+ 
+
+00:01:52.560 --> 00:01:54.590 align:start position:0%
+okay, I will say rac dot area, I
+want <00:01:52.849><c>to </c><00:01:53.138><c>find </c><00:01:53.427><c>its </c><00:01:53.716><c>area, </c><00:01:54.005><c>will </c><00:01:54.294><c>I</c>
+
+00:01:54.590 --> 00:01:54.600 align:start position:0%
+want to find its area, will I
+ 
+
+00:01:54.600 --> 00:01:56.770 align:start position:0%
+want to find its area, will I
+get <00:01:55.560><c>15,</c>
+
+00:01:56.770 --> 00:01:56.780 align:start position:0%
+get 15,
+ 
+
+00:01:56.780 --> 00:02:00.830 align:start position:0%
+get 15,
+okay, <00:01:57.231><c>but </c><00:01:57.682><c>now </c><00:01:58.133><c>what </c><00:01:58.584><c>I </c><00:01:59.035><c>am </c><00:01:59.486><c>doing </c><00:01:59.937><c>is </c><00:02:00.388><c>I </c><00:02:00.839><c>am</c>
+
+00:02:00.830 --> 00:02:00.840 align:start position:0%
+okay, but now what I am doing is I am
+ 
+
+00:02:00.840 --> 00:02:04.190 align:start position:0%
+okay, but now what I am doing is I am
+defining <00:02:01.940><c>a </c><00:02:03.040><c>new </c><00:02:04.140><c>shape,</c>
+
+00:02:04.190 --> 00:02:04.200 align:start position:0%
+defining a new shape,
+ 
+
+00:02:04.200 --> 00:02:07.010 align:start position:0%
+defining a new shape,
+it <00:02:04.420><c>is </c><00:02:04.640><c>a </c><00:02:04.860><c>circle, </c><00:02:05.080><c>and </c><00:02:05.300><c>we </c><00:02:05.520><c>all </c><00:02:05.740><c>know </c><00:02:05.960><c>the </c><00:02:06.180><c>area </c><00:02:06.400><c>of ​​</c><00:02:06.620><c>a </c><00:02:06.840><c>circle,</c>
+
+00:02:07.010 --> 00:02:07.020 align:start position:0%
+it is a circle, and we all know the area of ​​a circle,
+ 
+
+00:02:07.020 --> 00:02:08.990 align:start position:0%
+it is a circle, and we all know the area of ​​a circle,
+so <00:02:07.244><c>do </c><00:02:07.468><c>I </c><00:02:07.692><c>have </c><00:02:07.916><c>to </c><00:02:08.140><c>change </c><00:02:08.364><c>the </c><00:02:08.588><c>area </c><00:02:08.812><c>or</c>
+
+00:02:08.990 --> 00:02:09.000 align:start position:0%
+so do I have to change the area or
+ 
+
+00:02:09.000 --> 00:02:10.850 align:start position:0%
+so do I have to change the area or
+not, <00:02:09.239><c>yes, </c><00:02:09.478><c>I </c><00:02:09.717><c>will </c><00:02:09.956><c>have </c><00:02:10.195><c>to </c><00:02:10.434><c>do </c><00:02:10.673><c>this,</c>
+
+00:02:10.850 --> 00:02:10.860 align:start position:0%
+not, yes, I will have to do this,
+ 
+
+00:02:10.860 --> 00:02:13.369 align:start position:0%
+not, yes, I will have to do this,
+now <00:02:11.202><c>I </c><00:02:11.544><c>am </c><00:02:11.886><c>doing </c><00:02:12.228><c>this </c><00:02:12.570><c>with </c><00:02:12.912><c>shapes </c><00:02:13.254><c>circle,</c>
+
+00:02:13.369 --> 00:02:13.379 align:start position:0%
+now I am doing this with shapes circle,
+ 
+
+00:02:13.379 --> 00:02:17.809 align:start position:0%
+now I am doing this with shapes circle,
+and <00:02:14.444><c>I </c><00:02:15.509><c>definitely </c><00:02:16.574><c>want </c><00:02:17.639><c>this</c>
+
+00:02:17.809 --> 00:02:17.819 align:start position:0%
+and I definitely want this
+ 
+
+00:02:17.819 --> 00:02:19.790 align:start position:0%
+and I definitely want this
+shop <00:02:18.660><c>to</c>
+
+00:02:19.790 --> 00:02:19.800 align:start position:0%
+shop to
+ 
+
+00:02:19.800 --> 00:02:22.550 align:start position:0%
+shop to
+inherit <00:02:20.177><c>from </c><00:02:20.554><c>it, </c><00:02:20.931><c>okay, </c><00:02:21.308><c>inside </c><00:02:21.685><c>shop </c><00:02:22.062><c>there </c><00:02:22.439><c>are</c>
+
+00:02:22.550 --> 00:02:22.560 align:start position:0%
+inherit from it, okay, inside shop there are
+ 
+
+00:02:22.560 --> 00:02:24.650 align:start position:0%
+inherit from it, okay, inside shop there are
+some <00:02:22.944><c>other </c><00:02:23.328><c>utility </c><00:02:23.712><c>methods </c><00:02:24.096><c>which </c><00:02:24.480><c>are</c>
+
+00:02:24.650 --> 00:02:24.660 align:start position:0%
+some other utility methods which are
+ 
+
+00:02:24.660 --> 00:02:27.710 align:start position:0%
+some other utility methods which are
+applicable <00:02:25.394><c>for </c><00:02:26.128><c>every </c><00:02:26.862><c>shop, </c><00:02:27.596><c>like,</c>
+
+00:02:27.710 --> 00:02:27.720 align:start position:0%
+applicable for every shop, like,
+ 
+
+00:02:27.720 --> 00:02:28.690 align:start position:0%
+applicable for every shop, like,
+you have a
+
+00:02:28.690 --> 00:02:28.700 align:start position:0%
+you have a
+ 
+
+00:02:28.700 --> 00:02:31.490 align:start position:0%
+you have a
+show <00:02:29.513><c>method </c><00:02:30.326><c>which </c><00:02:31.139><c>displays</c>
+
+00:02:31.490 --> 00:02:31.500 align:start position:0%
+show method which displays
+ 
+
+00:02:31.500 --> 00:02:32.930 align:start position:0%
+show method which displays
+about <00:02:31.620><c>SCF, </c><00:02:31.740><c>that </c><00:02:31.860><c>this </c><00:02:31.980><c>is </c><00:02:32.100><c>a </c><00:02:32.220><c>circle, </c><00:02:32.340><c>this </c><00:02:32.460><c>is </c><00:02:32.580><c>a</c>
+
+00:02:32.930 --> 00:02:32.940 align:start position:0%
+about SCF, that this is a circle, this is a
+ 
+
+00:02:32.940 --> 00:02:34.850 align:start position:0%
+about SCF, that this is a circle, this is a
+rectangle, <00:02:33.389><c>what </c><00:02:33.838><c>is </c><00:02:34.287><c>it, </c><00:02:34.736><c>it</c>
+
+00:02:34.850 --> 00:02:34.860 align:start position:0%
+rectangle, what is it, it
+ 
+
+00:02:34.860 --> 00:02:37.490 align:start position:0%
+rectangle, what is it, it
+tells <00:02:35.053><c>everything </c><00:02:35.246><c>like </c><00:02:35.439><c>that, </c><00:02:35.632><c>but  </c><00:02:35.825><c>Whatever </c><00:02:36.018><c>the </c><00:02:36.211><c>region, </c><00:02:36.404><c>you </c><00:02:36.597><c>know, </c><00:02:36.790><c>I </c><00:02:36.983><c>want </c><00:02:37.176><c>to </c><00:02:37.369><c>draw</c>
+
+00:02:37.490 --> 00:02:37.500 align:start position:0%
+tells everything like that, but  Whatever the region, you know, I want to draw
+ 
+
+00:02:37.500 --> 00:02:39.830 align:start position:0%
+tells everything like that, but  Whatever the region, you know, I want to draw
+a <00:02:37.836><c>circle. </c><00:02:38.172><c>I </c><00:02:38.508><c>say </c><00:02:38.844><c>c </c><00:02:39.180><c>is</c>
+
+00:02:39.830 --> 00:02:39.840 align:start position:0%
+a circle. I say c is
+ 
+
+00:02:39.840 --> 00:02:42.890 align:start position:0%
+a circle. I say c is
+equal <00:02:40.215><c>to </c><00:02:40.590><c>a </c><00:02:40.965><c>circle </c><00:02:41.340><c>and </c><00:02:41.715><c>its </c><00:02:42.090><c>radius </c><00:02:42.465><c>is </c><00:02:42.840><c>5.</c>
+
+00:02:42.890 --> 00:02:42.900 align:start position:0%
+equal to a circle and its radius is 5.
+ 
+
+00:02:42.900 --> 00:02:46.729 align:start position:0%
+equal to a circle and its radius is 5.
+Now <00:02:43.390><c>if </c><00:02:43.880><c>I </c><00:02:44.370><c>print </c><00:02:44.860><c>and </c><00:02:45.350><c>I </c><00:02:45.840><c>cad,</c>
+
+00:02:46.729 --> 00:02:46.739 align:start position:0%
+Now if I print and I cad,
+ 
+
+00:02:46.739 --> 00:02:48.949 align:start position:0%
+Now if I print and I cad,
+if <00:02:47.135><c>I </c><00:02:47.531><c>didn't </c><00:02:47.927><c>have </c><00:02:48.323><c>this </c><00:02:48.719><c>method,</c>
+
+00:02:48.949 --> 00:02:48.959 align:start position:0%
+if I didn't have this method,
+ 
+
+00:02:48.959 --> 00:02:50.750 align:start position:0%
+if I didn't have this method,
+it <00:02:49.199><c>would </c><00:02:49.439><c>give </c><00:02:49.679><c>me </c><00:02:49.919><c>a </c><00:02:50.159><c>very </c><00:02:50.399><c>nasty </c><00:02:50.639><c>error.</c>
+
+00:02:50.750 --> 00:02:50.760 align:start position:0%
+it would give me a very nasty error.
+ 
+
+00:02:50.760 --> 00:02:52.309 align:start position:0%
+it would give me a very nasty error.
+And <00:02:51.036><c>you </c><00:02:51.312><c>know </c><00:02:51.588><c>what </c><00:02:51.864><c>it </c><00:02:52.140><c>says,</c>
+
+00:02:52.309 --> 00:02:52.319 align:start position:0%
+And you know what it says,
+ 
+
+00:02:52.319 --> 00:02:54.110 align:start position:0%
+And you know what it says,
+it <00:02:52.475><c>says, </c><00:02:52.631><c>brother, </c><00:02:52.787><c>I </c><00:02:52.943><c>don't </c><00:02:53.099><c>have </c><00:02:53.255><c>x, </c><00:02:53.411><c>I </c><00:02:53.567><c>don't </c><00:02:53.723><c>have </c><00:02:53.879><c>a,</c>
+
+00:02:54.110 --> 00:02:54.120 align:start position:0%
+it says, brother, I don't have x, I don't have a,
+ 
+
+00:02:54.120 --> 00:02:57.470 align:start position:0%
+it says, brother, I don't have x, I don't have a,
+so <00:02:54.382><c>man, </c><00:02:54.644><c>what </c><00:02:54.906><c>is </c><00:02:55.168><c>all </c><00:02:55.430><c>this </c><00:02:55.692><c>going </c><00:02:55.954><c>on? </c><00:02:56.216><c>The </c><00:02:56.478><c>circle</c>
+
+00:02:57.470 --> 00:02:57.480 align:start position:0%
+so man, what is all this going on? The circle
+ 
+
+00:02:57.480 --> 00:02:59.390 align:start position:0%
+so man, what is all this going on? The circle
+object <00:02:57.780><c>has </c><00:02:58.080><c>no </c><00:02:58.380><c>attribute </c><00:02:58.680><c>tax, </c><00:02:58.980><c>it </c><00:02:59.280><c>does</c>
+
+00:02:59.390 --> 00:02:59.400 align:start position:0%
+object has no attribute tax, it does
+ 
+
+00:02:59.400 --> 00:03:01.009 align:start position:0%
+object has no attribute tax, it does
+n't <00:02:59.880><c>have </c><00:03:00.360><c>x, </c><00:03:00.840><c>you've</c>
+
+00:03:01.009 --> 00:03:01.019 align:start position:0%
+n't have x, you've
+ 
+
+00:03:01.019 --> 00:03:03.530 align:start position:0%
+n't have x, you've
+created <00:03:01.259><c>another </c><00:03:01.499><c>unit </c><00:03:01.739><c>method </c><00:03:01.979><c>here, </c><00:03:02.219><c>it </c><00:03:02.459><c>hasn't </c><00:03:02.699><c>gone </c><00:03:02.939><c>up </c><00:03:03.179><c>at </c><00:03:03.419><c>all.</c>
+
+00:03:03.530 --> 00:03:03.540 align:start position:0%
+created another unit method here, it hasn't gone up at all.
+ 
+
+00:03:03.540 --> 00:03:05.750 align:start position:0%
+created another unit method here, it hasn't gone up at all.
+Now, <00:03:03.880><c>if </c><00:03:04.220><c>you </c><00:03:04.560><c>do </c><00:03:04.900><c>something </c><00:03:05.240><c>like, </c><00:03:05.580><c>man,</c>
+
+00:03:05.750 --> 00:03:05.760 align:start position:0%
+Now, if you do something like, man,
+ 
+
+00:03:05.760 --> 00:03:08.809 align:start position:0%
+Now, if you do something like, man,
+for <00:03:06.120><c>the </c><00:03:06.480><c>same </c><00:03:06.840><c>region, </c><00:03:07.200><c>I'm </c><00:03:07.560><c>doing </c><00:03:07.920><c>this, </c><00:03:08.280><c>it </c><00:03:08.640><c>does</c>
+
+00:03:08.809 --> 00:03:08.819 align:start position:0%
+for the same region, I'm doing this, it does
+ 
+
+00:03:08.819 --> 00:03:11.809 align:start position:0%
+for the same region, I'm doing this, it does
+n't <00:03:09.179><c>make </c><00:03:09.539><c>logical </c><00:03:09.899><c>sense, </c><00:03:10.259><c>I </c><00:03:10.619><c>can </c><00:03:10.979><c>do </c><00:03:11.339><c>anything. </c><00:03:11.699><c>So,</c>
+
+00:03:11.809 --> 00:03:11.819 align:start position:0%
+n't make logical sense, I can do anything. So,
+ 
+
+00:03:11.819 --> 00:03:14.149 align:start position:0%
+n't make logical sense, I can do anything. So,
+if <00:03:13.200><c>I</c>
+
+00:03:14.149 --> 00:03:14.159 align:start position:0%
+if I
+ 
+
+00:03:14.159 --> 00:03:16.309 align:start position:0%
+if I
+use <00:03:14.489><c>the </c><00:03:14.819><c>super </c><00:03:15.149><c>keyword </c><00:03:15.479><c>here </c><00:03:15.809><c>and </c><00:03:16.139><c>say,</c>
+
+00:03:16.309 --> 00:03:16.319 align:start position:0%
+use the super keyword here and say,
+ 
+
+00:03:16.319 --> 00:03:21.470 align:start position:0%
+use the super keyword here and say,
+super.net <00:03:16.926><c>and </c><00:03:17.533><c>radius, </c><00:03:18.140><c>[ </c><00:03:18.747><c>__ </c><00:03:19.354><c>] </c><00:03:19.961><c>radius, </c><00:03:20.568><c>that </c><00:03:21.175><c>is,</c>
+
+00:03:21.470 --> 00:03:21.480 align:start position:0%
+super.net and radius, [ __ ] radius, that is,
+ 
+
+00:03:21.480 --> 00:03:23.570 align:start position:0%
+super.net and radius, [ __ ] radius, that is,
+set <00:03:21.974><c>the </c><00:03:22.468><c>radius </c><00:03:22.962><c>to </c><00:03:23.456><c>x,</c>
+
+00:03:23.570 --> 00:03:23.580 align:start position:0%
+set the radius to x,
+ 
+
+00:03:23.580 --> 00:03:25.250 align:start position:0%
+set the radius to x,
+set <00:03:23.785><c>the </c><00:03:23.990><c>radius </c><00:03:24.195><c>to </c><00:03:24.400><c>a, </c><00:03:24.605><c>so </c><00:03:24.810><c>it </c><00:03:25.015><c>will</c>
+
+00:03:25.250 --> 00:03:25.260 align:start position:0%
+set the radius to a, so it will
+ 
+
+00:03:25.260 --> 00:03:27.649 align:start position:0%
+set the radius to a, so it will
+definitely <00:03:25.467><c>give </c><00:03:25.674><c>me </c><00:03:25.881><c>the </c><00:03:26.088><c>wrong </c><00:03:26.295><c>area. </c><00:03:26.502><c>Because </c><00:03:26.709><c>what </c><00:03:26.916><c>it </c><00:03:27.123><c>will </c><00:03:27.330><c>do </c><00:03:27.537><c>is</c>
+
+00:03:27.649 --> 00:03:27.659 align:start position:0%
+definitely give me the wrong area. Because what it will do is
+ 
+
+00:03:27.659 --> 00:03:29.330 align:start position:0%
+definitely give me the wrong area. Because what it will do is
+multiply <00:03:27.983><c>the </c><00:03:28.307><c>radius </c><00:03:28.631><c>by </c><00:03:28.955><c>the </c><00:03:29.279><c>radius,</c>
+
+00:03:29.330 --> 00:03:29.340 align:start position:0%
+multiply the radius by the radius,
+ 
+
+00:03:29.340 --> 00:03:31.970 align:start position:0%
+multiply the radius by the radius,
+which <00:03:29.691><c>will </c><00:03:30.042><c>be </c><00:03:30.393><c>25 </c><00:03:30.744><c>for </c><00:03:31.095><c>this </c><00:03:31.446><c>circle. </c><00:03:31.797><c>I'm</c>
+
+00:03:31.970 --> 00:03:31.980 align:start position:0%
+which will be 25 for this circle. I'm
+ 
+
+00:03:31.980 --> 00:03:33.050 align:start position:0%
+which will be 25 for this circle. I'm
+commenting <00:03:32.110><c>it </c><00:03:32.240><c>out </c><00:03:32.370><c>so </c><00:03:32.500><c>you </c><00:03:32.630><c>don't </c><00:03:32.760><c>get</c>
+
+00:03:33.050 --> 00:03:33.060 align:start position:0%
+commenting it out so you don't get
+ 
+
+00:03:33.060 --> 00:03:35.270 align:start position:0%
+commenting it out so you don't get
+confused.  <00:03:33.207><c>If </c><00:03:33.354><c>so, </c><00:03:33.501><c>it </c><00:03:33.648><c>will </c><00:03:33.795><c>give </c><00:03:33.942><c>me </c><00:03:34.089><c>the </c><00:03:34.236><c>wrong </c><00:03:34.383><c>area </c><00:03:34.530><c>for </c><00:03:34.677><c>this </c><00:03:34.824><c>circle. </c><00:03:34.971><c>The</c>
+
+00:03:35.270 --> 00:03:35.280 align:start position:0%
+confused.  If so, it will give me the wrong area for this circle. The
+ 
+
+00:03:35.280 --> 00:03:37.670 align:start position:0%
+confused.  If so, it will give me the wrong area for this circle. The
+area <00:03:35.775><c>of ​​</c><00:03:36.270><c>a </c><00:03:36.765><c>circle </c><00:03:37.260><c>is</c>
+
+00:03:37.670 --> 00:03:37.680 align:start position:0%
+area of ​​a circle is
+ 
+
+00:03:37.680 --> 00:03:39.110 align:start position:0%
+area of ​​a circle is
+not <00:03:37.907><c>radius </c><00:03:38.134><c>multiplied </c><00:03:38.361><c>by </c><00:03:38.588><c>radius. </c><00:03:38.815><c>Okay,</c>
+
+00:03:39.110 --> 00:03:39.120 align:start position:0%
+not radius multiplied by radius. Okay,
+ 
+
+00:03:39.120 --> 00:03:40.729 align:start position:0%
+not radius multiplied by radius. Okay,
+radius <00:03:39.495><c>multiplied </c><00:03:39.870><c>by </c><00:03:40.245><c>radius </c><00:03:40.620><c>is</c>
+
+00:03:40.729 --> 00:03:40.739 align:start position:0%
+radius multiplied by radius is
+ 
+
+00:03:40.739 --> 00:03:42.770 align:start position:0%
+radius multiplied by radius is
+not <00:03:40.884><c>the </c><00:03:41.029><c>area </c><00:03:41.174><c>of ​​</c><00:03:41.319><c>a </c><00:03:41.464><c>circle </c><00:03:41.609><c>at </c><00:03:41.754><c>all. </c><00:03:41.899><c>So </c><00:03:42.044><c>what </c><00:03:42.189><c>can </c><00:03:42.334><c>I </c><00:03:42.479><c>do?</c>
+
+00:03:42.770 --> 00:03:42.780 align:start position:0%
+not the area of ​​a circle at all. So what can I do?
+ 
+
+00:03:42.780 --> 00:03:45.490 align:start position:0%
+not the area of ​​a circle at all. So what can I do?
+Here <00:03:43.339><c>I </c><00:03:43.898><c>can </c><00:03:44.457><c>write</c>
+
+00:03:45.490 --> 00:03:45.500 align:start position:0%
+Here I can write
+ 
+
+00:03:45.500 --> 00:03:48.369 align:start position:0%
+Here I can write
+3.14 <00:03:46.500><c>*</c>
+
+00:03:48.369 --> 00:03:48.379 align:start position:0%
+3.14 *
+ 
+
+00:03:48.379 --> 00:03:52.190 align:start position:0%
+3.14 *
+area. <00:03:48.890><c>Okay, </c><00:03:49.401><c>I </c><00:03:49.912><c>will </c><00:03:50.423><c>say </c><00:03:50.934><c>super </c><00:03:51.445><c>dot </c><00:03:51.956><c>area.</c>
+
+00:03:52.190 --> 00:03:52.200 align:start position:0%
+area. Okay, I will say super dot area.
+ 
+
+00:03:52.200 --> 00:03:55.130 align:start position:0%
+area. Okay, I will say super dot area.
+Okay, <00:03:52.506><c>something </c><00:03:52.812><c>like </c><00:03:53.118><c>this. </c><00:03:53.424><c>So </c><00:03:53.730><c>if </c><00:03:54.036><c>I </c><00:03:54.342><c>run </c><00:03:54.648><c>this </c><00:03:54.954><c>now,</c>
+
+00:03:55.130 --> 00:03:55.140 align:start position:0%
+Okay, something like this. So if I run this now,
+ 
+
+00:03:55.140 --> 00:03:57.250 align:start position:0%
+Okay, something like this. So if I run this now,
+you <00:03:55.337><c>guys </c><00:03:55.534><c>will </c><00:03:55.731><c>see </c><00:03:55.928><c>that </c><00:03:56.125><c>here </c><00:03:56.322><c>I </c><00:03:56.519><c>get</c>
+
+00:03:57.250 --> 00:03:57.260 align:start position:0%
+you guys will see that here I get
+ 
+
+00:03:57.260 --> 00:04:00.589 align:start position:0%
+you guys will see that here I get
+3.14 <00:03:58.065><c>* </c><00:03:58.870><c>25. </c><00:03:59.675><c>So </c><00:04:00.480><c>I</c>
+
+00:04:00.589 --> 00:04:00.599 align:start position:0%
+3.14 * 25. So I
+ 
+
+00:04:00.599 --> 00:04:02.330 align:start position:0%
+3.14 * 25. So I
+can <00:04:00.779><c>reduce </c><00:04:00.959><c>it </c><00:04:01.139><c>like </c><00:04:01.319><c>this. </c><00:04:01.499><c>Now </c><00:04:01.679><c>how </c><00:04:01.859><c>is </c><00:04:02.039><c>it </c><00:04:02.219><c>reducing?</c>
+
+00:04:02.330 --> 00:04:02.340 align:start position:0%
+can reduce it like this. Now how is it reducing?
+ 
+
+00:04:02.340 --> 00:04:04.369 align:start position:0%
+can reduce it like this. Now how is it reducing?
+It <00:04:02.540><c>is </c><00:04:02.740><c>calling </c><00:04:02.940><c>the </c><00:04:03.140><c>area </c><00:04:03.340><c>method </c><00:04:03.540><c>of </c><00:04:03.740><c>the </c><00:04:03.940><c>super </c><00:04:04.140><c>class,</c>
+
+00:04:04.369 --> 00:04:04.379 align:start position:0%
+It is calling the area method of the super class,
+ 
+
+00:04:04.379 --> 00:04:06.289 align:start position:0%
+It is calling the area method of the super class,
+which <00:04:04.619><c>is </c><00:04:04.859><c>multiplying </c><00:04:05.099><c>x </c><00:04:05.339><c>and </c><00:04:05.579><c>a. </c><00:04:05.819><c>So </c><00:04:06.059><c>in</c>
+
+00:04:06.289 --> 00:04:06.299 align:start position:0%
+which is multiplying x and a. So in
+ 
+
+00:04:06.299 --> 00:04:08.449 align:start position:0%
+which is multiplying x and a. So in
+this <00:04:06.979><c>way, </c><00:04:07.659><c>I </c><00:04:08.339><c>can</c>
+
+00:04:08.449 --> 00:04:08.459 align:start position:0%
+this way, I can
+ 
+
+00:04:08.459 --> 00:04:10.789 align:start position:0%
+this way, I can
+override <00:04:08.829><c>the </c><00:04:09.199><c>method </c><00:04:09.569><c>of </c><00:04:09.939><c>the </c><00:04:10.309><c>super </c><00:04:10.679><c>class</c>
+
+00:04:10.789 --> 00:04:10.799 align:start position:0%
+override the method of the super class
+ 
+
+00:04:10.799 --> 00:04:12.710 align:start position:0%
+override the method of the super class
+and <00:04:11.069><c>can </c><00:04:11.339><c>also </c><00:04:11.609><c>do </c><00:04:11.879><c>that </c><00:04:12.149><c>with </c><00:04:12.419><c>the</c>
+
+00:04:12.710 --> 00:04:12.720 align:start position:0%
+and can also do that with the
+ 
+
+00:04:12.720 --> 00:04:15.770 align:start position:0%
+and can also do that with the
+help <00:04:13.148><c>of </c><00:04:13.576><c>the </c><00:04:14.004><c>super </c><00:04:14.432><c>method. </c><00:04:14.860><c>Okay, </c><00:04:15.288><c>so </c><00:04:15.716><c>in</c>
+
+00:04:15.770 --> 00:04:15.780 align:start position:0%
+help of the super method. Okay, so in
+ 
+
+00:04:15.780 --> 00:04:17.990 align:start position:0%
+help of the super method. Okay, so in
+this <00:04:17.820><c>way,</c>
+
+00:04:17.990 --> 00:04:18.000 align:start position:0%
+this way,
+ 
+
+00:04:18.000 --> 00:04:19.430 align:start position:0%
+this way,
+method <00:04:18.096><c>overriding </c><00:04:18.192><c>can </c><00:04:18.288><c>be </c><00:04:18.384><c>done. </c><00:04:18.480><c>That </c><00:04:18.576><c>is, </c><00:04:18.672><c>if </c><00:04:18.768><c>I </c><00:04:18.864><c>don't </c><00:04:18.960><c>like </c><00:04:19.056><c>one </c><00:04:19.152><c>method, </c><00:04:19.248><c>then</c>
+
+00:04:19.430 --> 00:04:19.440 align:start position:0%
+method overriding can be done. That is, if I don't like one method, then
+ 
+
+00:04:19.440 --> 00:04:21.530 align:start position:0%
+method overriding can be done. That is, if I don't like one method, then
+I <00:04:19.847><c>can </c><00:04:20.254><c>write </c><00:04:20.661><c>another </c><00:04:21.068><c>method </c><00:04:21.475><c>here.</c>
+
+00:04:21.530 --> 00:04:21.540 align:start position:0%
+I can write another method here.
+ 
+
+00:04:21.540 --> 00:04:23.990 align:start position:0%
+I can write another method here.
+So <00:04:22.110><c>I </c><00:04:22.680><c>hope </c><00:04:23.250><c>you </c><00:04:23.820><c>guys</c>
+
+00:04:23.990 --> 00:04:24.000 align:start position:0%
+So I hope you guys
+ 
+
+00:04:24.000 --> 00:04:26.090 align:start position:0%
+So I hope you guys
+understand. <00:04:24.217><c>This </c><00:04:24.434><c>is </c><00:04:24.651><c>a </c><00:04:24.868><c>typing </c><00:04:25.085><c>error </c><00:04:25.302><c>on </c><00:04:25.519><c>my </c><00:04:25.736><c>part.</c>
+
+00:04:26.090 --> 00:04:26.100 align:start position:0%
+understand. This is a typing error on my part.
+ 
+
+00:04:26.100 --> 00:04:28.370 align:start position:0%
+understand. This is a typing error on my part.
+I <00:04:26.333><c>will </c><00:04:26.566><c>correct </c><00:04:26.799><c>it.  </c><00:04:27.032><c>I </c><00:04:27.265><c>do </c><00:04:27.498><c>it </c><00:04:27.731><c>and </c><00:04:27.964><c>some </c><00:04:28.197><c>of</c>
+
+00:04:28.370 --> 00:04:28.380 align:start position:0%
+I will correct it.  I do it and some of
+ 
+
+00:04:28.380 --> 00:04:29.870 align:start position:0%
+I will correct it.  I do it and some of
+you <00:04:28.517><c>also </c><00:04:28.654><c>had </c><00:04:28.791><c>a </c><00:04:28.928><c>question </c><00:04:29.065><c>for </c><00:04:29.202><c>me </c><00:04:29.339><c>that </c><00:04:29.476><c>how </c><00:04:29.613><c>is </c><00:04:29.750><c>this</c>
+
+00:04:29.870 --> 00:04:29.880 align:start position:0%
+you also had a question for me that how is this
+ 
+
+00:04:29.880 --> 00:04:32.870 align:start position:0%
+you also had a question for me that how is this
+content
+
+00:04:32.870 --> 00:04:32.880 align:start position:0%
+content
+ 
+
+00:04:32.880 --> 00:04:35.090 align:start position:0%
+content
+shown <00:04:33.420><c>here </c><00:04:33.960><c>in </c><00:04:34.500><c>Ripple, </c><00:04:35.040><c>so</c>
+
+00:04:35.090 --> 00:04:35.100 align:start position:0%
+shown here in Ripple, so
+ 
+
+00:04:35.100 --> 00:04:37.249 align:start position:0%
+shown here in Ripple, so
+you <00:04:35.256><c>guys </c><00:04:35.412><c>can </c><00:04:35.568><c>see </c><00:04:35.724><c>that </c><00:04:35.880><c>too, </c><00:04:36.036><c>that </c><00:04:36.192><c>is </c><00:04:36.348><c>why </c><00:04:36.504><c>I </c><00:04:36.660><c>am </c><00:04:36.816><c>doing </c><00:04:36.972><c>it </c><00:04:37.128><c>in</c>
+
+00:04:37.249 --> 00:04:37.259 align:start position:0%
+you guys can see that too, that is why I am doing it in
+ 
+
+00:04:37.259 --> 00:04:38.510 align:start position:0%
+you guys can see that too, that is why I am doing it in
+front <00:04:37.544><c>of </c><00:04:37.829><c>you, </c><00:04:38.114><c>right </c><00:04:38.399><c>now</c>
+
+00:04:38.510 --> 00:04:38.520 align:start position:0%
+front of you, right now
+ 
+
+00:04:38.520 --> 00:04:40.010 align:start position:0%
+front of you, right now
+see
+
+00:04:40.010 --> 00:04:40.020 align:start position:0%
+see
+ 
+
+00:04:40.020 --> 00:04:41.510 align:start position:0%
+see
+what <00:04:40.284><c>happens </c><00:04:40.548><c>in </c><00:04:40.812><c>tutorial.md </c><00:04:41.076><c>tablet, </c><00:04:41.340><c>you</c>
+
+00:04:41.510 --> 00:04:41.520 align:start position:0%
+what happens in tutorial.md tablet, you
+ 
+
+00:04:41.520 --> 00:04:42.950 align:start position:0%
+what happens in tutorial.md tablet, you
+create <00:04:41.677><c>a </c><00:04:41.834><c>folder </c><00:04:41.991><c>with </c><00:04:42.148><c>the </c><00:04:42.305><c>name </c><00:04:42.462><c>dot </c><00:04:42.619><c>tutorial, </c><00:04:42.776><c>then</c>
+
+00:04:42.950 --> 00:04:42.960 align:start position:0%
+create a folder with the name dot tutorial, then
+ 
+
+00:04:42.960 --> 00:04:45.230 align:start position:0%
+create a folder with the name dot tutorial, then
+here <00:04:43.368><c>you </c><00:04:43.776><c>will </c><00:04:44.184><c>put </c><00:04:44.592><c>a </c><00:04:45.000><c>video.j</c>
+
+00:04:45.230 --> 00:04:45.240 align:start position:0%
+here you will put a video.j
+ 
+
+00:04:45.240 --> 00:04:46.850 align:start position:0%
+here you will put a video.j
+file <00:04:45.384><c>which </c><00:04:45.528><c>will </c><00:04:45.672><c>contain </c><00:04:45.816><c>the </c><00:04:45.960><c>information </c><00:04:46.104><c>of </c><00:04:46.248><c>the </c><00:04:46.392><c>video, </c><00:04:46.536><c>then </c><00:04:46.680><c>the</c>
+
+00:04:46.850 --> 00:04:46.860 align:start position:0%
+file which will contain the information of the video, then the
+ 
+
+00:04:46.860 --> 00:04:48.590 align:start position:0%
+file which will contain the information of the video, then the
+video <00:04:47.082><c>comes </c><00:04:47.304><c>floating </c><00:04:47.526><c>here </c><00:04:47.748><c>and </c><00:04:47.970><c>this </c><00:04:48.192><c>is </c><00:04:48.414><c>the</c>
+
+00:04:48.590 --> 00:04:48.600 align:start position:0%
+video comes floating here and this is the
+ 
+
+00:04:48.600 --> 00:04:50.090 align:start position:0%
+video comes floating here and this is the
+content, <00:04:48.829><c>here </c><00:04:49.058><c>you </c><00:04:49.287><c>can </c><00:04:49.516><c>write </c><00:04:49.745><c>the </c><00:04:49.974><c>code</c>
+
+00:04:50.090 --> 00:04:50.100 align:start position:0%
+content, here you can write the code
+ 
+
+00:04:50.100 --> 00:04:52.790 align:start position:0%
+content, here you can write the code
+which <00:04:50.415><c>will </c><00:04:50.730><c>make </c><00:04:51.045><c>the </c><00:04:51.360><c>learning </c><00:04:51.675><c>experience </c><00:04:51.990><c>for </c><00:04:52.305><c>you </c><00:04:52.620><c>simply</c>
+
+00:04:52.790 --> 00:04:52.800 align:start position:0%
+which will make the learning experience for you simply
+ 
+
+00:04:52.800 --> 00:04:54.010 align:start position:0%
+which will make the learning experience for you simply
+brilliant, so
+
+00:04:54.010 --> 00:04:54.020 align:start position:0%
+brilliant, so
+ 
+
+00:04:54.020 --> 00:04:56.390 align:start position:0%
+brilliant, so
+look <00:04:54.733><c>here </c><00:04:55.446><c>I </c><00:04:56.159><c>did</c>
+
+00:04:56.390 --> 00:04:56.400 align:start position:0%
+look here I did
+ 
+
+00:04:56.400 --> 00:04:58.010 align:start position:0%
+look here I did
+not <00:04:56.620><c>close </c><00:04:56.840><c>it </c><00:04:57.060><c>here, </c><00:04:57.280><c>actually </c><00:04:57.500><c>this </c><00:04:57.720><c>problem</c>
+
+00:04:58.010 --> 00:04:58.020 align:start position:0%
+not close it here, actually this problem
+ 
+
+00:04:58.020 --> 00:05:00.770 align:start position:0%
+not close it here, actually this problem
+occurred, <00:04:58.265><c>so </c><00:04:58.510><c>I </c><00:04:58.755><c>will </c><00:04:59.000><c>do </c><00:04:59.245><c>something </c><00:04:59.490><c>like </c><00:04:59.735><c>this </c><00:04:59.980><c>and </c><00:05:00.225><c>bring </c><00:05:00.470><c>it</c>
+
+00:05:00.770 --> 00:05:00.780 align:start position:0%
+occurred, so I will do something like this and bring it
+ 
+
+00:05:00.780 --> 00:05:03.230 align:start position:0%
+occurred, so I will do something like this and bring it
+here, <00:05:01.236><c>this </c><00:05:01.692><c>is </c><00:05:02.148><c>triple </c><00:05:02.604><c>mark </c><00:05:03.060><c>down</c>
+
+00:05:03.230 --> 00:05:03.240 align:start position:0%
+here, this is triple mark down
+ 
+
+00:05:03.240 --> 00:05:05.090 align:start position:0%
+here, this is triple mark down
+syntax <00:05:03.471><c>basically </c><00:05:03.702><c>and </c><00:05:03.933><c>now </c><00:05:04.164><c>if </c><00:05:04.395><c>I </c><00:05:04.626><c>open </c><00:05:04.857><c>its</c>
+
+00:05:05.090 --> 00:05:05.100 align:start position:0%
+syntax basically and now if I open its
+ 
+
+00:05:05.100 --> 00:05:06.469 align:start position:0%
+syntax basically and now if I open its
+preview <00:05:05.257><c>and </c><00:05:05.414><c>show </c><00:05:05.571><c>it </c><00:05:05.728><c>to </c><00:05:05.885><c>you </c><00:05:06.042><c>guys, </c><00:05:06.199><c>then </c><00:05:06.356><c>look,</c>
+
+00:05:06.469 --> 00:05:06.479 align:start position:0%
+preview and show it to you guys, then look,
+ 
+
+00:05:06.479 --> 00:05:09.110 align:start position:0%
+preview and show it to you guys, then look,
+I <00:05:07.007><c>can </c><00:05:07.535><c>see </c><00:05:08.063><c>its </c><00:05:08.591><c>review </c><00:05:09.119><c>here</c>
+
+00:05:09.110 --> 00:05:09.120 align:start position:0%
+I can see its review here
+ 
+
+00:05:09.120 --> 00:05:10.610 align:start position:0%
+I can see its review here
+and <00:05:09.408><c>it </c><00:05:09.696><c>looks </c><00:05:09.984><c>absolutely </c><00:05:10.272><c>correct, </c><00:05:10.560><c>the</c>
+
+00:05:10.610 --> 00:05:10.620 align:start position:0%
+and it looks absolutely correct, the
+ 
+
+00:05:10.620 --> 00:05:14.030 align:start position:0%
+and it looks absolutely correct, the
+preview <00:05:11.074><c>is </c><00:05:11.528><c>quite </c><00:05:11.982><c>correct, </c><00:05:12.436><c>so </c><00:05:12.890><c>I </c><00:05:13.344><c>hope </c><00:05:13.798><c>that</c>
+
+00:05:14.030 --> 00:05:14.040 align:start position:0%
+preview is quite correct, so I hope that
+ 
+
+00:05:14.040 --> 00:05:16.490 align:start position:0%
+preview is quite correct, so I hope that
+we <00:05:14.357><c>are </c><00:05:14.674><c>enjoying </c><00:05:14.991><c>all </c><00:05:15.308><c>these </c><00:05:15.625><c>videos, </c><00:05:15.942><c>if </c><00:05:16.259><c>I</c>
+
+00:05:16.490 --> 00:05:16.500 align:start position:0%
+we are enjoying all these videos, if I
+ 
+
+00:05:16.500 --> 00:05:18.469 align:start position:0%
+we are enjoying all these videos, if I
+reload <00:05:16.693><c>this </c><00:05:16.886><c>thing </c><00:05:17.079><c>then </c><00:05:17.272><c>this </c><00:05:17.465><c>thing </c><00:05:17.658><c>will </c><00:05:17.851><c>be </c><00:05:18.044><c>fixed, </c><00:05:18.237><c>so</c>
+
+00:05:18.469 --> 00:05:18.479 align:start position:0%
+reload this thing then this thing will be fixed, so
+ 
+
+00:05:18.479 --> 00:05:20.870 align:start position:0%
+reload this thing then this thing will be fixed, so
+its  <00:05:18.739><c>You </c><00:05:18.999><c>guys </c><00:05:19.259><c>don't </c><00:05:19.519><c>worry </c><00:05:19.779><c>at </c><00:05:20.039><c>all, </c><00:05:20.299><c>so </c><00:05:20.559><c>I </c><00:05:20.819><c>hope</c>
+
+00:05:20.870 --> 00:05:20.880 align:start position:0%
+its  You guys don't worry at all, so I hope
+ 
+
+00:05:20.880 --> 00:05:22.550 align:start position:0%
+its  You guys don't worry at all, so I hope
+you <00:05:21.130><c>guys </c><00:05:21.380><c>are </c><00:05:21.630><c>enjoying </c><00:05:21.880><c>it </c><00:05:22.130><c>and </c><00:05:22.380><c>understanding</c>
+
+00:05:22.550 --> 00:05:22.560 align:start position:0%
+you guys are enjoying it and understanding
+ 
+
+00:05:22.560 --> 00:05:24.469 align:start position:0%
+you guys are enjoying it and understanding
+how <00:05:22.995><c>to </c><00:05:23.430><c>do </c><00:05:23.865><c>method </c><00:05:24.300><c>overriding.</c>
+
+00:05:24.469 --> 00:05:24.479 align:start position:0%
+how to do method overriding.
+ 
+
+00:05:24.479 --> 00:05:26.870 align:start position:0%
+how to do method overriding.
+You <00:05:24.649><c>guys </c><00:05:24.819><c>should </c><00:05:24.989><c>also </c><00:05:25.159><c>create </c><00:05:25.329><c>some </c><00:05:25.499><c>classes </c><00:05:25.669><c>of </c><00:05:25.839><c>your </c><00:05:26.009><c>own </c><00:05:26.179><c>and </c><00:05:26.349><c>try </c><00:05:26.519><c>method</c>
+
+00:05:26.870 --> 00:05:26.880 align:start position:0%
+You guys should also create some classes of your own and try method
+ 
+
+00:05:26.880 --> 00:05:28.790 align:start position:0%
+You guys should also create some classes of your own and try method
+overriding <00:05:27.460><c>in </c><00:05:28.040><c>them, </c><00:05:28.620><c>then</c>
+
+00:05:28.790 --> 00:05:28.800 align:start position:0%
+overriding in them, then
+ 
+
+00:05:28.800 --> 00:05:30.950 align:start position:0%
+overriding in them, then
+you <00:05:29.040><c>will </c><00:05:29.280><c>get </c><00:05:29.520><c>more </c><00:05:29.760><c>clarity </c><00:05:30.000><c>in </c><00:05:30.240><c>it. </c><00:05:30.480><c>If </c><00:05:30.720><c>you</c>
+
+00:05:30.950 --> 00:05:30.960 align:start position:0%
+you will get more clarity in it. If you
+ 
+
+00:05:30.960 --> 00:05:32.450 align:start position:0%
+you will get more clarity in it. If you
+guys <00:05:31.148><c>have </c><00:05:31.336><c>liked </c><00:05:31.524><c>this </c><00:05:31.712><c>playlist </c><00:05:31.900><c>so </c><00:05:32.088><c>far, </c><00:05:32.276><c>then</c>
+
+00:05:32.450 --> 00:05:32.460 align:start position:0%
+guys have liked this playlist so far, then
+ 
+
+00:05:32.460 --> 00:05:33.830 align:start position:0%
+guys have liked this playlist so far, then
+definitely <00:05:32.840><c>access </c><00:05:33.220><c>it </c><00:05:33.600><c>and</c>
+
+00:05:33.830 --> 00:05:33.840 align:start position:0%
+definitely access it and
+ 
+
+00:05:33.840 --> 00:05:35.930 align:start position:0%
+definitely access it and
+go <00:05:34.035><c>to </c><00:05:34.230><c>the </c><00:05:34.425><c>first </c><00:05:34.620><c>video </c><00:05:34.815><c>and </c><00:05:35.010><c>leave </c><00:05:35.205><c>reviews </c><00:05:35.400><c>about</c>
+
+00:05:35.930 --> 00:05:35.940 align:start position:0%
+go to the first video and leave reviews about
+ 
+
+00:05:35.940 --> 00:05:37.730 align:start position:0%
+go to the first video and leave reviews about
+how <00:05:36.137><c>you </c><00:05:36.334><c>liked </c><00:05:36.531><c>the </c><00:05:36.728><c>course </c><00:05:36.925><c>because </c><00:05:37.122><c>you </c><00:05:37.319><c>have</c>
+
+00:05:37.730 --> 00:05:37.740 align:start position:0%
+how you liked the course because you have
+ 
+
+00:05:37.740 --> 00:05:42.050 align:start position:0%
+how you liked the course because you have
+seen <00:05:38.148><c>this </c><00:05:38.556><c>video </c><00:05:38.964><c>74% </c><00:05:39.372><c>and </c><00:05:39.780><c>74% </c><00:05:40.188><c>is </c><00:05:40.596><c>not </c><00:05:41.004><c>a </c><00:05:41.412><c>good </c><00:05:41.820><c>enough</c>
+
+00:05:42.050 --> 00:05:42.060 align:start position:0%
+seen this video 74% and 74% is not a good enough
+ 
+
+00:05:42.060 --> 00:05:44.689 align:start position:0%
+seen this video 74% and 74% is not a good enough
+amount <00:05:42.411><c>to </c><00:05:42.762><c>judge </c><00:05:43.113><c>the </c><00:05:43.464><c>course, </c><00:05:43.815><c>okay, </c><00:05:44.166><c>then </c><00:05:44.517><c>you</c>
+
+00:05:44.689 --> 00:05:44.699 align:start position:0%
+amount to judge the course, okay, then you
+ 
+
+00:05:44.699 --> 00:05:46.670 align:start position:0%
+amount to judge the course, okay, then you
+can <00:05:44.849><c>go </c><00:05:44.999><c>and </c><00:05:45.149><c>tell </c><00:05:45.299><c>how </c><00:05:45.449><c>the </c><00:05:45.599><c>course </c><00:05:45.749><c>is </c><00:05:45.899><c>to </c><00:05:46.049><c>those </c><00:05:46.199><c>people </c><00:05:46.349><c>who </c><00:05:46.499><c>are</c>
+
+00:05:46.670 --> 00:05:46.680 align:start position:0%
+can go and tell how the course is to those people who are
+ 
+
+00:05:46.680 --> 00:05:49.670 align:start position:0%
+can go and tell how the course is to those people who are
+probably <00:05:47.280><c>going </c><00:05:47.880><c>to </c><00:05:48.480><c>watch </c><00:05:49.080><c>it, </c><00:05:49.680><c>okay,</c>
+
+00:05:49.670 --> 00:05:49.680 align:start position:0%
+probably going to watch it, okay,
+ 
+
+00:05:49.680 --> 00:05:52.249 align:start position:0%
+probably going to watch it, okay,
+so <00:05:50.080><c>I </c><00:05:50.480><c>hope </c><00:05:50.880><c>you </c><00:05:51.280><c>guys </c><00:05:51.680><c>liked </c><00:05:52.080><c>this</c>
+
+00:05:52.249 --> 00:05:52.259 align:start position:0%
+so I hope you guys liked this
+ 
+
+00:05:52.259 --> 00:05:55.370 align:start position:0%
+so I hope you guys liked this
+video <00:05:52.644><c>and </c><00:05:53.029><c>practice </c><00:05:53.414><c>it </c><00:05:53.799><c>and </c><00:05:54.184><c>do </c><00:05:54.569><c>more </c><00:05:54.954><c>method</c>
+
+00:05:55.370 --> 00:05:55.380 align:start position:0%
+video and practice it and do more method
+ 
+
+00:05:55.380 --> 00:05:57.170 align:start position:0%
+video and practice it and do more method
+overriding, <00:05:55.704><c>create </c><00:05:56.028><c>some </c><00:05:56.352><c>more </c><00:05:56.676><c>classes </c><00:05:57.000><c>and</c>
+
+00:05:57.170 --> 00:05:57.180 align:start position:0%
+overriding, create some more classes and
+ 
+
+00:05:57.180 --> 00:05:59.210 align:start position:0%
+overriding, create some more classes and
+try <00:05:57.404><c>method </c><00:05:57.628><c>overriding </c><00:05:57.852><c>by </c><00:05:58.076><c>creating </c><00:05:58.300><c>an </c><00:05:58.524><c>employee </c><00:05:58.748><c>class, </c><00:05:58.972><c>then</c>
+
+00:05:59.210 --> 00:05:59.220 align:start position:0%
+try method overriding by creating an employee class, then
+ 
+
+00:05:59.220 --> 00:06:00.950 align:start position:0%
+try method overriding by creating an employee class, then
+you <00:05:59.361><c>will </c><00:05:59.502><c>get </c><00:05:59.643><c>some </c><00:05:59.784><c>more </c><00:05:59.925><c>clarity </c><00:06:00.066><c>in </c><00:06:00.207><c>method </c><00:06:00.348><c>overriding. </c><00:06:00.489><c>That's </c><00:06:00.630><c>all </c><00:06:00.771><c>for</c>
+
+00:06:00.950 --> 00:06:00.960 align:start position:0%
+you will get some more clarity in method overriding. That's all for
+ 
+
+00:06:00.960 --> 00:06:02.930 align:start position:0%
+you will get some more clarity in method overriding. That's all for
+now <00:06:01.559><c>in </c><00:06:02.158><c>this </c><00:06:02.757><c>video,</c>
+
+00:06:02.930 --> 00:06:02.940 align:start position:0%
+now in this video,
+ 
+
+00:06:02.940 --> 00:06:04.969 align:start position:0%
+now in this video,
+thank <00:06:03.197><c>you </c><00:06:03.454><c>so </c><00:06:03.711><c>much, </c><00:06:03.968><c>keep </c><00:06:04.225><c>watching </c><00:06:04.482><c>this </c><00:06:04.739><c>video</c>
+
+00:06:04.969 --> 00:06:04.979 align:start position:0%
+thank you so much, keep watching this video
+ 
+
+00:06:04.979 --> 00:06:08.550 align:start position:0%
+thank you so much, keep watching this video
+and <00:06:05.347><c>I </c><00:06:05.715><c>will </c><00:06:06.083><c>see </c><00:06:06.451><c>you </c><00:06:06.819><c>next </c><00:06:07.187><c>time. </c><00:06:07.555><c>[</c>
+
+00:06:08.550 --> 00:06:08.560 align:start position:0%
+and I will see you next time. [
+ 
+
+00:06:08.560 --> 00:06:09.190 align:start position:0%
+and I will see you next time. [
+Prasad]
+
+00:06:09.190 --> 00:06:09.200 align:start position:0%
+Prasad]
+ 
+
+00:06:09.200 --> 00:06:28.670 align:start position:0%
+Prasad]
+[Music]
+

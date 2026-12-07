@@ -1,0 +1,1272 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.149 align:start position:0%
+ 
+In <00:00:00.340><c>Python, </c><00:00:00.680><c>you </c><00:00:01.020><c>can </c><00:00:01.360><c>do </c><00:00:01.700><c>operator </c><00:00:02.040><c>overloading.</c>
+
+00:00:02.149 --> 00:00:02.159 align:start position:0%
+In Python, you can do operator overloading.
+ 
+
+00:00:02.159 --> 00:00:03.590 align:start position:0%
+In Python, you can do operator overloading.
+And <00:00:02.305><c>in </c><00:00:02.451><c>today's </c><00:00:02.597><c>video, </c><00:00:02.743><c>I'm </c><00:00:02.889><c>going </c><00:00:03.035><c>to </c><00:00:03.181><c>show </c><00:00:03.327><c>you </c><00:00:03.473><c>exactly</c>
+
+00:00:03.590 --> 00:00:04.670 align:start position:0%
+And in today's video, I'm going to show you exactly
+ 
+
+00:00:04.670 --> 00:00:06.769 align:start position:0%
+ 
+ 
+
+00:00:06.769 --> 00:00:06.779 align:start position:0%
+ 
+ 
+
+00:00:06.779 --> 00:00:08.629 align:start position:0%
+ 
+how <00:00:06.959><c>to </c><00:00:07.139><c>do </c><00:00:07.319><c>operator </c><00:00:07.499><c>overloading </c><00:00:07.679><c>in </c><00:00:07.859><c>Python. </c><00:00:08.039><c>The </c><00:00:08.219><c>binary </c><00:00:08.399><c>methods </c><00:00:08.579><c>that</c>
+
+00:00:08.629 --> 00:00:08.639 align:start position:0%
+how to do operator overloading in Python. The binary methods that
+ 
+
+00:00:08.639 --> 00:00:09.950 align:start position:0%
+how to do operator overloading in Python. The binary methods that
+start <00:00:08.810><c>with </c><00:00:08.981><c>an </c><00:00:09.152><c>underscore, </c><00:00:09.323><c>what </c><00:00:09.494><c>are </c><00:00:09.665><c>they, </c><00:00:09.836><c>and</c>
+
+00:00:09.950 --> 00:00:09.960 align:start position:0%
+start with an underscore, what are they, and
+ 
+
+00:00:09.960 --> 00:00:11.930 align:start position:0%
+start with an underscore, what are they, and
+how <00:00:10.890><c>to </c><00:00:11.820><c>do</c>
+
+00:00:11.930 --> 00:00:11.940 align:start position:0%
+how to do
+ 
+
+00:00:11.940 --> 00:00:13.669 align:start position:0%
+how to do
+it. <00:00:12.090><c>We'll </c><00:00:12.240><c>cover </c><00:00:12.390><c>that </c><00:00:12.540><c>in </c><00:00:12.690><c>this </c><00:00:12.840><c>video. </c><00:00:12.990><c>Let's </c><00:00:13.140><c>go </c><00:00:13.290><c>to </c><00:00:13.440><c>the</c>
+
+00:00:13.669 --> 00:00:13.679 align:start position:0%
+it. We'll cover that in this video. Let's go to the
+ 
+
+00:00:13.679 --> 00:00:15.530 align:start position:0%
+it. We'll cover that in this video. Let's go to the
+computer <00:00:14.239><c>screen. </c><00:00:14.799><c>Let's </c><00:00:15.359><c>get</c>
+
+00:00:15.530 --> 00:00:15.540 align:start position:0%
+computer screen. Let's get
+ 
+
+00:00:15.540 --> 00:00:17.070 align:start position:0%
+computer screen. Let's get
+started.
+
+00:00:17.070 --> 00:00:17.080 align:start position:0%
+started.
+ 
+
+00:00:17.080 --> 00:00:25.310 align:start position:0%
+started.
+[Music] In
+
+00:00:25.310 --> 00:00:25.320 align:start position:0%
+[Music] In
+ 
+
+00:00:25.320 --> 00:00:27.170 align:start position:0%
+[Music] In
+the <00:00:25.526><c>morning, </c><00:00:25.732><c>this </c><00:00:25.938><c>operator </c><00:00:26.144><c>overloading </c><00:00:26.350><c>is </c><00:00:26.556><c>a </c><00:00:26.762><c>method </c><00:00:26.968><c>by </c><00:00:27.174><c>which</c>
+
+00:00:27.170 --> 00:00:27.180 align:start position:0%
+the morning, this operator overloading is a method by which
+ 
+
+00:00:27.180 --> 00:00:30.710 align:start position:0%
+the morning, this operator overloading is a method by which
+we <00:00:28.319><c>can </c><00:00:29.458><c>change </c><00:00:30.597><c>the</c>
+
+00:00:30.710 --> 00:00:30.720 align:start position:0%
+we can change the
+ 
+
+00:00:30.720 --> 00:00:32.810 align:start position:0%
+we can change the
+behavior <00:00:31.002><c>of </c><00:00:31.284><c>operators. </c><00:00:31.566><c>For </c><00:00:31.848><c>example, </c><00:00:32.130><c>let </c><00:00:32.412><c>me </c><00:00:32.694><c>show</c>
+
+00:00:32.810 --> 00:00:32.820 align:start position:0%
+behavior of operators. For example, let me show
+ 
+
+00:00:32.820 --> 00:00:34.850 align:start position:0%
+behavior of operators. For example, let me show
+you <00:00:33.500><c>a </c><00:00:34.180><c>class. </c><00:00:34.860><c>Let</c>
+
+00:00:34.850 --> 00:00:34.860 align:start position:0%
+you a class. Let
+ 
+
+00:00:34.860 --> 00:00:37.850 align:start position:0%
+you a class. Let
+me <00:00:35.202><c>create </c><00:00:35.544><c>a </c><00:00:35.886><c>class </c><00:00:36.228><c>called </c><00:00:36.570><c>Complex, </c><00:00:36.912><c>okay, </c><00:00:37.254><c>or</c>
+
+00:00:37.850 --> 00:00:37.860 align:start position:0%
+me create a class called Complex, okay, or
+ 
+
+00:00:37.860 --> 00:00:40.130 align:start position:0%
+me create a class called Complex, okay, or
+Vector. <00:00:38.430><c>I'm </c><00:00:39.000><c>saying </c><00:00:39.570><c>Vector </c><00:00:40.140><c>because</c>
+
+00:00:40.130 --> 00:00:40.140 align:start position:0%
+Vector. I'm saying Vector because
+ 
+
+00:00:40.140 --> 00:00:42.610 align:start position:0%
+Vector. I'm saying Vector because
+many <00:00:40.420><c>people </c><00:00:40.700><c>understand </c><00:00:40.980><c>this. </c><00:00:41.260><c>But </c><00:00:41.540><c>I </c><00:00:41.820><c>get</c>
+
+00:00:42.610 --> 00:00:42.620 align:start position:0%
+many people understand this. But I get
+ 
+
+00:00:42.620 --> 00:00:45.290 align:start position:0%
+many people understand this. But I get
+this <00:00:42.828><c>complaint </c><00:00:43.036><c>that </c><00:00:43.244><c>people </c><00:00:43.452><c>say, </c><00:00:43.660><c>"Dude, </c><00:00:43.868><c>I </c><00:00:44.076><c>don't </c><00:00:44.284><c>know </c><00:00:44.492><c>this, </c><00:00:44.700><c>I </c><00:00:44.908><c>don't </c><00:00:45.116><c>know</c>
+
+00:00:45.290 --> 00:00:45.300 align:start position:0%
+this complaint that people say, "Dude, I don't know this, I don't know
+ 
+
+00:00:45.300 --> 00:00:48.470 align:start position:0%
+this complaint that people say, "Dude, I don't know this, I don't know
+complex <00:00:46.830><c>numbers, </c><00:00:48.360><c>we're</c>
+
+00:00:48.470 --> 00:00:48.480 align:start position:0%
+complex numbers, we're
+ 
+
+00:00:48.480 --> 00:00:50.569 align:start position:0%
+complex numbers, we're
+not <00:00:48.945><c>mathematicians, </c><00:00:49.410><c>everyone </c><00:00:49.875><c>knows </c><00:00:50.340><c>vector."</c>
+
+00:00:50.569 --> 00:00:50.579 align:start position:0%
+not mathematicians, everyone knows vector."
+ 
+
+00:00:50.579 --> 00:00:52.549 align:start position:0%
+not mathematicians, everyone knows vector."
+Okay, <00:00:50.826><c>so </c><00:00:51.073><c>what </c><00:00:51.320><c>happens </c><00:00:51.567><c>in </c><00:00:51.814><c>a </c><00:00:52.061><c>vector? </c><00:00:52.308><c>Let </c><00:00:52.555><c>me</c>
+
+00:00:52.549 --> 00:00:52.559 align:start position:0%
+Okay, so what happens in a vector? Let me
+ 
+
+00:00:52.559 --> 00:01:00.369 align:start position:0%
+Okay, so what happens in a vector? Let me
+say <00:00:53.819><c>self.dot.i </c><00:00:55.079><c>=</c>
+
+00:01:00.369 --> 00:01:00.379 align:start position:0%
+ 
+ 
+
+00:01:00.379 --> 00:01:02.450 align:start position:0%
+ 
+k, <00:01:00.695><c>I </c><00:01:01.011><c>did </c><00:01:01.327><c>it </c><00:01:01.643><c>here, </c><00:01:01.959><c>and </c><00:01:02.275><c>obviously</c>
+
+00:01:02.450 --> 00:01:02.460 align:start position:0%
+k, I did it here, and obviously
+ 
+
+00:01:02.460 --> 00:01:07.070 align:start position:0%
+k, I did it here, and obviously
+I <00:01:03.022><c>have </c><00:01:03.584><c>to </c><00:01:04.146><c>put </c><00:01:04.708><c>self.i.k </c><00:01:05.270><c>and </c><00:01:05.832><c>k </c><00:01:06.394><c>here. </c><00:01:06.956><c>So</c>
+
+00:01:07.070 --> 00:01:07.080 align:start position:0%
+I have to put self.i.k and k here. So
+ 
+
+00:01:07.080 --> 00:01:09.170 align:start position:0%
+I have to put self.i.k and k here. So
+what <00:01:07.400><c>happens </c><00:01:07.720><c>by </c><00:01:08.040><c>doing </c><00:01:08.360><c>this </c><00:01:08.680><c>in </c><00:01:09.000><c>this</c>
+
+00:01:09.170 --> 00:01:09.180 align:start position:0%
+what happens by doing this in this
+ 
+
+00:01:09.180 --> 00:01:11.690 align:start position:0%
+what happens by doing this in this
+Vector <00:01:09.760><c>class?  </c><00:01:10.340><c>Now </c><00:01:10.920><c>I</c>
+
+00:01:11.690 --> 00:01:11.700 align:start position:0%
+Vector class?  Now I
+ 
+
+00:01:11.700 --> 00:01:17.570 align:start position:0%
+Vector class?  Now I
+can <00:01:12.180><c>create </c><00:01:12.660><c>a </c><00:01:13.140><c>c </c><00:01:13.620><c>= </c><00:01:14.100><c>vector </c><00:01:14.580><c>here, </c><00:01:15.060><c>let's </c><00:01:15.540><c>take </c><00:01:16.020><c>3, </c><00:01:16.500><c>5, </c><00:01:16.980><c>and </c><00:01:17.460><c>6.</c>
+
+00:01:17.570 --> 00:01:17.580 align:start position:0%
+can create a c = vector here, let's take 3, 5, and 6.
+ 
+
+00:01:17.580 --> 00:01:20.630 align:start position:0%
+can create a c = vector here, let's take 3, 5, and 6.
+Okay, <00:01:18.000><c>now </c><00:01:18.420><c>I've </c><00:01:18.840><c>created </c><00:01:19.260><c>a </c><00:01:19.680><c>vector</c>
+
+00:01:20.630 --> 00:01:20.640 align:start position:0%
+Okay, now I've created a vector
+ 
+
+00:01:20.640 --> 00:01:24.890 align:start position:0%
+Okay, now I've created a vector
+and <00:01:21.197><c>I'll </c><00:01:21.754><c>print </c><00:01:22.311><c>it. </c><00:01:22.868><c>I'll </c><00:01:23.425><c>print </c><00:01:23.982><c>it </c><00:01:24.539><c>here.</c>
+
+00:01:24.890 --> 00:01:24.900 align:start position:0%
+and I'll print it. I'll print it here.
+ 
+
+00:01:24.900 --> 00:01:26.870 align:start position:0%
+and I'll print it. I'll print it here.
+I'll <00:01:25.200><c>create </c><00:01:25.500><c>a </c><00:01:25.800><c>level </c><00:01:26.100><c>method </c><00:01:26.400><c>for </c><00:01:26.700><c>it.</c>
+
+00:01:26.870 --> 00:01:26.880 align:start position:0%
+I'll create a level method for it.
+ 
+
+00:01:26.880 --> 00:01:30.289 align:start position:0%
+I'll create a level method for it.
+We've <00:01:27.484><c>already </c><00:01:28.088><c>seen </c><00:01:28.692><c>the </c><00:01:29.296><c>underscore</c>
+
+00:01:30.289 --> 00:01:30.299 align:start position:0%
+We've already seen the underscore
+ 
+
+00:01:30.299 --> 00:01:32.090 align:start position:0%
+We've already seen the underscore
+underscore <00:01:30.689><c>level </c><00:01:31.079><c>method. </c><00:01:31.469><c>I'll </c><00:01:31.859><c>create</c>
+
+00:01:32.090 --> 00:01:32.100 align:start position:0%
+underscore level method. I'll create
+ 
+
+00:01:32.100 --> 00:01:35.630 align:start position:0%
+underscore level method. I'll create
+self <00:01:32.736><c>here. </c><00:01:33.372><c>After </c><00:01:34.008><c>writing </c><00:01:34.644><c>self, </c><00:01:35.280><c>I'll</c>
+
+00:01:35.630 --> 00:01:35.640 align:start position:0%
+self here. After writing self, I'll
+ 
+
+00:01:35.640 --> 00:01:37.670 align:start position:0%
+self here. After writing self, I'll
+return <00:01:36.390><c>an </c><00:01:37.140><c>extra</c>
+
+00:01:37.670 --> 00:01:37.680 align:start position:0%
+return an extra
+ 
+
+00:01:37.680 --> 00:01:39.590 align:start position:0%
+return an extra
+string. <00:01:37.799><c>What </c><00:01:37.918><c>this </c><00:01:38.037><c>string </c><00:01:38.156><c>will </c><00:01:38.275><c>do </c><00:01:38.394><c>is </c><00:01:38.513><c>it </c><00:01:38.632><c>will </c><00:01:38.751><c>have</c>
+
+00:01:39.590 --> 00:01:39.600 align:start position:0%
+string. What this string will do is it will have
+ 
+
+00:01:39.600 --> 00:01:42.830 align:start position:0%
+string. What this string will do is it will have
+self <00:01:39.952><c>dot </c><00:01:40.304><c>aa, </c><00:01:40.656><c>after </c><00:01:41.008><c>office </c><00:01:41.360><c>aa </c><00:01:41.712><c>will </c><00:01:42.064><c>come </c><00:01:42.416><c>here,</c>
+
+00:01:42.830 --> 00:01:42.840 align:start position:0%
+self dot aa, after office aa will come here,
+ 
+
+00:01:42.840 --> 00:01:46.210 align:start position:0%
+self dot aa, after office aa will come here,
+then <00:01:43.152><c>plus </c><00:01:43.464><c>a </c><00:01:43.776><c>will </c><00:01:44.088><c>go </c><00:01:44.400><c>here,</c>
+
+00:01:46.210 --> 00:01:46.220 align:start position:0%
+then plus a will go here,
+ 
+
+00:01:46.220 --> 00:01:48.950 align:start position:0%
+then plus a will go here,
+and <00:01:46.491><c>then </c><00:01:46.762><c>after </c><00:01:47.033><c>this </c><00:01:47.304><c>plus </c><00:01:47.575><c>a </c><00:01:47.846><c>will </c><00:01:48.117><c>go </c><00:01:48.388><c>here, </c><00:01:48.659><c>and</c>
+
+00:01:48.950 --> 00:01:48.960 align:start position:0%
+and then after this plus a will go here, and
+ 
+
+00:01:48.960 --> 00:01:50.109 align:start position:0%
+and then after this plus a will go here, and
+then <00:01:49.100><c>after </c><00:01:49.240><c>this </c><00:01:49.380><c>I'll</c>
+
+00:01:50.109 --> 00:01:50.119 align:start position:0%
+then after this I'll
+ 
+
+00:01:50.119 --> 00:01:52.730 align:start position:0%
+then after this I'll
+write <00:01:50.535><c>self </c><00:01:50.951><c>dot </c><00:01:51.367><c>k. </c><00:01:51.783><c>Okay, </c><00:01:52.199><c>now </c><00:01:52.615><c>you</c>
+
+00:01:52.730 --> 00:01:52.740 align:start position:0%
+write self dot k. Okay, now you
+ 
+
+00:01:52.740 --> 00:01:54.289 align:start position:0%
+write self dot k. Okay, now you
+see <00:01:52.999><c>here </c><00:01:53.258><c>what </c><00:01:53.517><c>I'm </c><00:01:53.776><c>trying </c><00:01:54.035><c>to </c><00:01:54.294><c>do.</c>
+
+00:01:54.289 --> 00:01:54.299 align:start position:0%
+see here what I'm trying to do.
+ 
+
+00:01:54.299 --> 00:01:57.050 align:start position:0%
+see here what I'm trying to do.
+Okay, <00:01:54.667><c>don't </c><00:01:55.035><c>get </c><00:01:55.403><c>bored, </c><00:01:55.771><c>keep </c><00:01:56.139><c>watching </c><00:01:56.507><c>what </c><00:01:56.875><c>I'm</c>
+
+00:01:57.050 --> 00:01:57.060 align:start position:0%
+Okay, don't get bored, keep watching what I'm
+ 
+
+00:01:57.060 --> 00:01:59.210 align:start position:0%
+Okay, don't get bored, keep watching what I'm
+trying <00:01:57.282><c>to </c><00:01:57.504><c>do. </c><00:01:57.726><c>Okay, </c><00:01:57.948><c>so </c><00:01:58.170><c>I'll </c><00:01:58.392><c>print </c><00:01:58.614><c>this.</c>
+
+00:01:59.210 --> 00:01:59.220 align:start position:0%
+trying to do. Okay, so I'll print this.
+ 
+
+00:01:59.220 --> 00:02:01.789 align:start position:0%
+trying to do. Okay, so I'll print this.
+So, <00:01:59.712><c>3, </c><00:02:00.204><c>I </c><00:02:00.696><c>cap </c><00:02:01.188><c>five, </c><00:02:01.680><c>cap</c>
+
+00:02:01.789 --> 00:02:01.799 align:start position:0%
+So, 3, I cap five, cap
+ 
+
+00:02:01.799 --> 00:02:03.770 align:start position:0%
+So, 3, I cap five, cap
+six, <00:02:01.999><c>cap </c><00:02:02.199><c>a </c><00:02:02.399><c>will </c><00:02:02.599><c>also </c><00:02:02.799><c>go. </c><00:02:02.999><c>I </c><00:02:03.199><c>think </c><00:02:03.399><c>I </c><00:02:03.599><c>should</c>
+
+00:02:03.770 --> 00:02:03.780 align:start position:0%
+six, cap a will also go. I think I should
+ 
+
+00:02:03.780 --> 00:02:05.389 align:start position:0%
+six, cap a will also go. I think I should
+n't <00:02:03.975><c>have </c><00:02:04.170><c>put </c><00:02:04.365><c>a </c><00:02:04.560><c>space. </c><00:02:04.755><c>Okay, </c><00:02:04.950><c>it </c><00:02:05.145><c>would </c><00:02:05.340><c>look</c>
+
+00:02:05.389 --> 00:02:05.399 align:start position:0%
+n't have put a space. Okay, it would look
+ 
+
+00:02:05.399 --> 00:02:06.889 align:start position:0%
+n't have put a space. Okay, it would look
+better <00:02:05.619><c>like </c><00:02:05.839><c>this. </c><00:02:06.059><c>Without </c><00:02:06.279><c>a </c><00:02:06.499><c>space, </c><00:02:06.719><c>so</c>
+
+00:02:06.889 --> 00:02:06.899 align:start position:0%
+better like this. Without a space, so
+ 
+
+00:02:06.899 --> 00:02:09.290 align:start position:0%
+better like this. Without a space, so
+this <00:02:07.099><c>is </c><00:02:07.299><c>a </c><00:02:07.499><c>factor. </c><00:02:07.699><c>So, </c><00:02:07.899><c>in </c><00:02:08.099><c>the </c><00:02:08.299><c>vector, </c><00:02:08.499><c>the </c><00:02:08.699><c>three</c>
+
+00:02:09.290 --> 00:02:09.300 align:start position:0%
+this is a factor. So, in the vector, the three
+ 
+
+00:02:09.300 --> 00:02:10.150 align:start position:0%
+this is a factor. So, in the vector, the three
+
+
+00:02:10.150 --> 00:02:10.160 align:start position:0%
+ 
+ 
+
+00:02:10.160 --> 00:02:14.150 align:start position:0%
+ 
+coordinates <00:02:10.466><c>on </c><00:02:10.772><c>our </c><00:02:11.078><c>side </c><00:02:11.384><c>can </c><00:02:11.690><c>have </c><00:02:11.996><c>a</c>
+
+00:02:14.150 --> 00:02:14.160 align:start position:0%
+coordinates on our side can have a
+ 
+
+00:02:14.160 --> 00:02:16.910 align:start position:0%
+coordinates on our side can have a
+length. <00:02:14.537><c>3, </c><00:02:14.914><c>5, </c><00:02:15.291><c>and </c><00:02:15.668><c>six </c><00:02:16.045><c>on </c><00:02:16.422><c>the </c><00:02:16.799><c>x</c>
+
+00:02:16.910 --> 00:02:16.920 align:start position:0%
+length. 3, 5, and six on the x
+ 
+
+00:02:16.920 --> 00:02:26.589 align:start position:0%
+length. 3, 5, and six on the x
+side, <00:02:17.280><c>on </c><00:02:17.640><c>the </c><00:02:18.000><c>a </c><00:02:18.360><c>side. </c><00:02:18.720><c>Okay, </c><00:02:19.080><c>I </c><00:02:19.440><c>don't </c><00:02:19.800><c>know </c><00:02:20.160><c>how, </c><00:02:20.520><c>no</c>
+
+00:02:26.589 --> 00:02:26.599 align:start position:0%
+ 
+ 
+
+00:02:26.599 --> 00:02:30.290 align:start position:0%
+ 
+problem.  <00:02:27.279><c>Friend, </c><00:02:27.959><c>let </c><00:02:28.639><c>me </c><00:02:29.319><c>tell </c><00:02:29.999><c>you</c>
+
+00:02:30.290 --> 00:02:30.300 align:start position:0%
+problem.  Friend, let me tell you
+ 
+
+00:02:30.300 --> 00:02:33.530 align:start position:0%
+problem.  Friend, let me tell you
+that <00:02:30.614><c>I </c><00:02:30.928><c>will </c><00:02:31.242><c>make </c><00:02:31.556><c>it </c><00:02:31.870><c>V1 </c><00:02:32.184><c>V2. </c><00:02:32.498><c>V2 </c><00:02:32.812><c>and</c>
+
+00:02:33.530 --> 00:02:33.540 align:start position:0%
+that I will make it V1 V2. V2 and
+ 
+
+00:02:33.540 --> 00:02:36.470 align:start position:0%
+that I will make it V1 V2. V2 and
+this <00:02:34.010><c>V1 </c><00:02:34.480><c>is </c><00:02:34.950><c>such </c><00:02:35.420><c>that </c><00:02:35.890><c>when </c><00:02:36.360><c>we</c>
+
+00:02:36.470 --> 00:02:36.480 align:start position:0%
+this V1 is such that when we
+ 
+
+00:02:36.480 --> 00:02:37.850 align:start position:0%
+this V1 is such that when we
+add <00:02:36.720><c>two </c><00:02:36.960><c>vectors, </c><00:02:37.200><c>we </c><00:02:37.440><c>have </c><00:02:37.680><c>to</c>
+
+00:02:37.850 --> 00:02:37.860 align:start position:0%
+add two vectors, we have to
+ 
+
+00:02:37.860 --> 00:02:39.350 align:start position:0%
+add two vectors, we have to
+add <00:02:38.280><c>their </c><00:02:38.700><c>individual </c><00:02:39.120><c>components,</c>
+
+00:02:39.350 --> 00:02:39.360 align:start position:0%
+add their individual components,
+ 
+
+00:02:39.360 --> 00:02:41.150 align:start position:0%
+add their individual components,
+but <00:02:39.570><c>Python </c><00:02:39.780><c>does </c><00:02:39.990><c>not </c><00:02:40.200><c>know </c><00:02:40.410><c>this. </c><00:02:40.620><c>Python </c><00:02:40.830><c>is </c><00:02:41.040><c>not</c>
+
+00:02:41.150 --> 00:02:41.160 align:start position:0%
+but Python does not know this. Python is not
+ 
+
+00:02:41.160 --> 00:02:43.970 align:start position:0%
+but Python does not know this. Python is not
+a <00:02:41.545><c>human </c><00:02:41.930><c>being, </c><00:02:42.315><c>okay, </c><00:02:42.700><c>it </c><00:02:43.085><c>is </c><00:02:43.470><c>a </c><00:02:43.855><c>snake,</c>
+
+00:02:43.970 --> 00:02:43.980 align:start position:0%
+a human being, okay, it is a snake,
+ 
+
+00:02:43.980 --> 00:02:46.970 align:start position:0%
+a human being, okay, it is a snake,
+so <00:02:44.246><c>what </c><00:02:44.512><c>will </c><00:02:44.778><c>we </c><00:02:45.044><c>do, </c><00:02:45.310><c>here </c><00:02:45.576><c>we </c><00:02:45.842><c>will </c><00:02:46.108><c>print </c><00:02:46.374><c>V1</c>
+
+00:02:46.970 --> 00:02:46.980 align:start position:0%
+so what will we do, here we will print V1
+ 
+
+00:02:46.980 --> 00:02:59.770 align:start position:0%
+so what will we do, here we will print V1
+plus <00:02:47.374><c>V2, </c><00:02:47.768><c>okay, </c><00:02:48.162><c>it </c><00:02:48.556><c>is </c><00:02:48.950><c>V1 </c><00:02:49.344><c>plus, </c><00:02:49.738><c>the</c>
+
+00:02:59.770 --> 00:02:59.780 align:start position:0%
+ 
+ 
+
+00:02:59.780 --> 00:03:02.809 align:start position:0%
+ 
+add <00:03:00.111><c>operation </c><00:03:00.442><c>is </c><00:03:00.773><c>not </c><00:03:01.104><c>defined </c><00:03:01.435><c>in </c><00:03:01.766><c>both </c><00:03:02.097><c>of </c><00:03:02.428><c>these, </c><00:03:02.759><c>so</c>
+
+00:03:02.809 --> 00:03:02.819 align:start position:0%
+add operation is not defined in both of these, so
+ 
+
+00:03:02.819 --> 00:03:05.449 align:start position:0%
+add operation is not defined in both of these, so
+brother, <00:03:03.989><c>you </c><00:03:05.159><c>say</c>
+
+00:03:05.449 --> 00:03:05.459 align:start position:0%
+brother, you say
+ 
+
+00:03:05.459 --> 00:03:07.790 align:start position:0%
+brother, you say
+add <00:03:05.705><c>the </c><00:03:05.951><c>mouse </c><00:03:06.197><c>to </c><00:03:06.443><c>the </c><00:03:06.689><c>keyboard, </c><00:03:06.935><c>what </c><00:03:07.181><c>does </c><00:03:07.427><c>this </c><00:03:07.673><c>mean,</c>
+
+00:03:07.790 --> 00:03:07.800 align:start position:0%
+add the mouse to the keyboard, what does this mean,
+ 
+
+00:03:07.800 --> 00:03:10.790 align:start position:0%
+add the mouse to the keyboard, what does this mean,
+add <00:03:08.280><c>it, </c><00:03:08.760><c>if </c><00:03:09.240><c>you </c><00:03:09.720><c>define </c><00:03:10.200><c>it, </c><00:03:10.680><c>then</c>
+
+00:03:10.790 --> 00:03:10.800 align:start position:0%
+add it, if you define it, then
+ 
+
+00:03:10.800 --> 00:03:12.470 align:start position:0%
+add it, if you define it, then
+adding <00:03:11.070><c>the </c><00:03:11.340><c>keyboard </c><00:03:11.610><c>to </c><00:03:11.880><c>the </c><00:03:12.150><c>mouse </c><00:03:12.420><c>means</c>
+
+00:03:12.470 --> 00:03:12.480 align:start position:0%
+adding the keyboard to the mouse means
+ 
+
+00:03:12.480 --> 00:03:14.089 align:start position:0%
+adding the keyboard to the mouse means
+sticking <00:03:12.694><c>both </c><00:03:12.908><c>of </c><00:03:13.122><c>them </c><00:03:13.336><c>with </c><00:03:13.550><c>fevicol, </c><00:03:13.764><c>you </c><00:03:13.978><c>have</c>
+
+00:03:14.089 --> 00:03:14.099 align:start position:0%
+sticking both of them with fevicol, you have
+ 
+
+00:03:14.099 --> 00:03:15.830 align:start position:0%
+sticking both of them with fevicol, you have
+defined <00:03:14.379><c>it, </c><00:03:14.659><c>you </c><00:03:14.939><c>have </c><00:03:15.219><c>given </c><00:03:15.499><c>its </c><00:03:15.779><c>definition,</c>
+
+00:03:15.830 --> 00:03:15.840 align:start position:0%
+defined it, you have given its definition,
+ 
+
+00:03:15.840 --> 00:03:17.930 align:start position:0%
+defined it, you have given its definition,
+but <00:03:16.059><c>if </c><00:03:16.278><c>you </c><00:03:16.497><c>do </c><00:03:16.716><c>not </c><00:03:16.935><c>define </c><00:03:17.154><c>it </c><00:03:17.373><c>at </c><00:03:17.592><c>all, </c><00:03:17.811><c>then</c>
+
+00:03:17.930 --> 00:03:19.850 align:start position:0%
+but if you do not define it at all, then
+ 
+
+00:03:19.850 --> 00:03:19.860 align:start position:0%
+ 
+ 
+
+00:03:19.860 --> 00:03:22.309 align:start position:0%
+ 
+obviously <00:03:20.177><c>you </c><00:03:20.494><c>will </c><00:03:20.811><c>have </c><00:03:21.128><c>an </c><00:03:21.445><c>error, </c><00:03:21.762><c>okay, </c><00:03:22.079><c>so</c>
+
+00:03:22.309 --> 00:03:22.319 align:start position:0%
+obviously you will have an error, okay, so
+ 
+
+00:03:22.319 --> 00:03:24.589 align:start position:0%
+obviously you will have an error, okay, so
+how <00:03:22.715><c>to </c><00:03:23.111><c>avoid </c><00:03:23.507><c>this </c><00:03:23.903><c>error, </c><00:03:24.299><c>so</c>
+
+00:03:24.589 --> 00:03:24.599 align:start position:0%
+how to avoid this error, so
+ 
+
+00:03:24.599 --> 00:03:26.089 align:start position:0%
+how to avoid this error, so
+what <00:03:24.731><c>you </c><00:03:24.863><c>have </c><00:03:24.995><c>to </c><00:03:25.127><c>do </c><00:03:25.259><c>to </c><00:03:25.391><c>avoid </c><00:03:25.523><c>this </c><00:03:25.655><c>error </c><00:03:25.787><c>is </c><00:03:25.919><c>to</c>
+
+00:03:26.089 --> 00:03:26.099 align:start position:0%
+what you have to do to avoid this error is to
+ 
+
+00:03:26.099 --> 00:03:29.089 align:start position:0%
+what you have to do to avoid this error is to
+define <00:03:26.599><c>an </c><00:03:27.099><c>add </c><00:03:27.599><c>operation </c><00:03:28.099><c>in </c><00:03:28.599><c>it, </c><00:03:29.099><c>okay,</c>
+
+00:03:29.089 --> 00:03:29.099 align:start position:0%
+define an add operation in it, okay,
+ 
+
+00:03:29.099 --> 00:03:31.850 align:start position:0%
+define an add operation in it, okay,
+now <00:03:29.399><c>if </c><00:03:29.699><c>this </c><00:03:29.999><c>add </c><00:03:30.299><c>operation </c><00:03:30.599><c>was </c><00:03:30.899><c>already </c><00:03:31.199><c>there, </c><00:03:31.499><c>okay, </c><00:03:31.799><c>the</c>
+
+00:03:31.850 --> 00:03:31.860 align:start position:0%
+now if this add operation was already there, okay, the
+ 
+
+00:03:31.860 --> 00:03:35.390 align:start position:0%
+now if this add operation was already there, okay, the
+add <00:03:32.142><c>operation </c><00:03:32.424><c>was </c><00:03:32.706><c>already </c><00:03:32.988><c>there, </c><00:03:33.270><c>then </c><00:03:33.552><c>it </c><00:03:33.834><c>would </c><00:03:34.116><c>have </c><00:03:34.398><c>got</c>
+
+00:03:35.390 --> 00:03:35.400 align:start position:0%
+add operation was already there, then it would have got
+ 
+
+00:03:35.400 --> 00:03:37.430 align:start position:0%
+add operation was already there, then it would have got
+overloaded, <00:03:35.795><c>okay, </c><00:03:36.190><c>but  </c><00:03:36.585><c>Right </c><00:03:36.980><c>now </c><00:03:37.375><c>I</c>
+
+00:03:37.430 --> 00:03:37.440 align:start position:0%
+overloaded, okay, but  Right now I
+ 
+
+00:03:37.440 --> 00:03:39.130 align:start position:0%
+overloaded, okay, but  Right now I
+am <00:03:37.720><c>defining </c><00:03:38.000><c>the </c><00:03:38.280><c>add </c><00:03:38.560><c>method </c><00:03:38.840><c>here, </c><00:03:39.120><c>okay,</c>
+
+00:03:39.130 --> 00:03:39.140 align:start position:0%
+am defining the add method here, okay,
+ 
+
+00:03:39.140 --> 00:03:42.050 align:start position:0%
+am defining the add method here, okay,
+so <00:03:39.556><c>look </c><00:03:39.972><c>here </c><00:03:40.388><c>I </c><00:03:40.804><c>wrote </c><00:03:41.220><c>left, </c><00:03:41.636><c>now</c>
+
+00:03:42.050 --> 00:03:42.060 align:start position:0%
+so look here I wrote left, now
+ 
+
+00:03:42.060 --> 00:03:45.110 align:start position:0%
+so look here I wrote left, now
+what <00:03:42.407><c>will </c><00:03:42.754><c>I </c><00:03:43.101><c>do, </c><00:03:43.448><c>brother, </c><00:03:43.795><c>return</c>
+
+00:03:45.110 --> 00:03:45.120 align:start position:0%
+what will I do, brother, return
+ 
+
+00:03:45.120 --> 00:03:47.210 align:start position:0%
+what will I do, brother, return
+something <00:03:45.320><c>like </c><00:03:45.520><c>this, </c><00:03:45.720><c>as </c><00:03:45.920><c>I </c><00:03:46.120><c>show </c><00:03:46.320><c>you, </c><00:03:46.520><c>I </c><00:03:46.720><c>have </c><00:03:46.920><c>taken</c>
+
+00:03:47.210 --> 00:03:47.220 align:start position:0%
+something like this, as I show you, I have taken
+ 
+
+00:03:47.220 --> 00:03:50.270 align:start position:0%
+something like this, as I show you, I have taken
+self <00:03:47.772><c>and </c><00:03:48.324><c>I </c><00:03:48.876><c>have </c><00:03:49.428><c>taken </c><00:03:49.980><c>x,</c>
+
+00:03:50.270 --> 00:03:50.280 align:start position:0%
+self and I have taken x,
+ 
+
+00:03:50.280 --> 00:03:53.390 align:start position:0%
+self and I have taken x,
+I <00:03:50.700><c>returned </c><00:03:51.120><c>it, </c><00:03:51.540><c>I </c><00:03:51.960><c>do </c><00:03:52.380><c>it </c><00:03:52.800><c>like </c><00:03:53.220><c>this,</c>
+
+00:03:53.390 --> 00:03:53.400 align:start position:0%
+I returned it, I do it like this,
+ 
+
+00:03:53.400 --> 00:03:55.250 align:start position:0%
+I returned it, I do it like this,
+what <00:03:53.723><c>will </c><00:03:54.046><c>I </c><00:03:54.369><c>return, </c><00:03:54.692><c>I </c><00:03:55.015><c>will</c>
+
+00:03:55.250 --> 00:03:55.260 align:start position:0%
+what will I return, I will
+ 
+
+00:03:55.260 --> 00:03:58.369 align:start position:0%
+what will I return, I will
+say, <00:03:55.680><c>brother, </c><00:03:56.100><c>look, </c><00:03:56.520><c>it </c><00:03:56.940><c>is </c><00:03:57.360><c>like </c><00:03:57.780><c>this, </c><00:03:58.200><c>you</c>
+
+00:03:58.369 --> 00:03:58.379 align:start position:0%
+say, brother, look, it is like this, you
+ 
+
+00:03:58.379 --> 00:04:00.470 align:start position:0%
+say, brother, look, it is like this, you
+create <00:03:58.662><c>a </c><00:03:58.945><c>little </c><00:03:59.228><c>space </c><00:03:59.511><c>here </c><00:03:59.794><c>in </c><00:04:00.077><c>self, </c><00:04:00.360><c>then</c>
+
+00:04:00.470 --> 00:04:00.480 align:start position:0%
+create a little space here in self, then
+ 
+
+00:04:00.480 --> 00:04:02.809 align:start position:0%
+create a little space here in self, then
+add <00:04:00.840><c>i, </c><00:04:01.200><c>okay, </c><00:04:01.560><c>sorry, </c><00:04:01.920><c>add </c><00:04:02.280><c>extra </c><00:04:02.640><c>time</c>
+
+00:04:02.809 --> 00:04:02.819 align:start position:0%
+add i, okay, sorry, add extra time
+ 
+
+00:04:02.819 --> 00:04:07.610 align:start position:0%
+add i, okay, sorry, add extra time
+and <00:04:03.707><c>add </c><00:04:04.595><c>it </c><00:04:05.483><c>to </c><00:04:06.371><c>this </c><00:04:07.259><c>and</c>
+
+00:04:07.610 --> 00:04:07.620 align:start position:0%
+and add it to this and
+ 
+
+00:04:07.620 --> 00:04:11.089 align:start position:0%
+and add it to this and
+add <00:04:07.986><c>x </c><00:04:08.352><c>dot </c><00:04:08.718><c>key </c><00:04:09.084><c>to </c><00:04:09.450><c>it, </c><00:04:09.816><c>okay, </c><00:04:10.182><c>now </c><00:04:10.548><c>if </c><00:04:10.914><c>we</c>
+
+00:04:11.089 --> 00:04:11.099 align:start position:0%
+add x dot key to it, okay, now if we
+ 
+
+00:04:11.099 --> 00:04:13.429 align:start position:0%
+add x dot key to it, okay, now if we
+run <00:04:11.369><c>this </c><00:04:11.639><c>here, </c><00:04:11.909><c>you </c><00:04:12.179><c>will </c><00:04:12.449><c>see </c><00:04:12.719><c>what </c><00:04:12.989><c>will </c><00:04:13.259><c>happen,</c>
+
+00:04:13.429 --> 00:04:13.439 align:start position:0%
+run this here, you will see what will happen,
+ 
+
+00:04:13.439 --> 00:04:15.170 align:start position:0%
+run this here, you will see what will happen,
+because <00:04:13.699><c>I </c><00:04:13.959><c>have </c><00:04:14.219><c>defined </c><00:04:14.479><c>the </c><00:04:14.739><c>operation, </c><00:04:14.999><c>here</c>
+
+00:04:15.170 --> 00:04:15.180 align:start position:0%
+because I have defined the operation, here
+ 
+
+00:04:15.180 --> 00:04:18.710 align:start position:0%
+because I have defined the operation, here
+I <00:04:15.840><c>said, </c><00:04:16.500><c>brother, </c><00:04:17.160><c>when </c><00:04:17.820><c>we</c>
+
+00:04:18.710 --> 00:04:18.720 align:start position:0%
+I said, brother, when we
+ 
+
+00:04:18.720 --> 00:04:22.129 align:start position:0%
+I said, brother, when we
+add <00:04:19.079><c>this </c><00:04:19.438><c>with </c><00:04:19.797><c>any </c><00:04:20.156><c>other </c><00:04:20.515><c>vector, </c><00:04:20.874><c>then </c><00:04:21.233><c>what </c><00:04:21.592><c>will </c><00:04:21.951><c>happen,</c>
+
+00:04:22.129 --> 00:04:22.139 align:start position:0%
+add this with any other vector, then what will happen,
+ 
+
+00:04:22.139 --> 00:04:24.950 align:start position:0%
+add this with any other vector, then what will happen,
+their <00:04:22.679><c>individual </c><00:04:23.219><c>components </c><00:04:23.759><c>and </c><00:04:24.299><c>it </c><00:04:24.839><c>will</c>
+
+00:04:24.950 --> 00:04:24.960 align:start position:0%
+their individual components and it will
+ 
+
+00:04:24.960 --> 00:04:27.230 align:start position:0%
+their individual components and it will
+look <00:04:25.215><c>something </c><00:04:25.470><c>like </c><00:04:25.725><c>this, </c><00:04:25.980><c>so </c><00:04:26.235><c>look, </c><00:04:26.490><c>when </c><00:04:26.745><c>both </c><00:04:27.000><c>are</c>
+
+00:04:27.230 --> 00:04:27.240 align:start position:0%
+look something like this, so look, when both are
+ 
+
+00:04:27.240 --> 00:04:30.890 align:start position:0%
+look something like this, so look, when both are
+added, <00:04:28.020><c>then </c><00:04:28.800><c>what </c><00:04:29.580><c>happened, </c><00:04:30.360><c>this</c>
+
+00:04:30.890 --> 00:04:30.900 align:start position:0%
+added, then what happened, this
+ 
+
+00:04:30.900 --> 00:04:32.870 align:start position:0%
+added, then what happened, this
+thing <00:04:31.132><c>is </c><00:04:31.364><c>printed </c><00:04:31.596><c>here, </c><00:04:31.828><c>now </c><00:04:32.060><c>look, </c><00:04:32.292><c>there </c><00:04:32.524><c>is </c><00:04:32.756><c>a</c>
+
+00:04:32.870 --> 00:04:32.880 align:start position:0%
+thing is printed here, now look, there is a
+ 
+
+00:04:32.880 --> 00:04:34.790 align:start position:0%
+thing is printed here, now look, there is a
+problem <00:04:33.105><c>here, </c><00:04:33.330><c>you </c><00:04:33.555><c>know </c><00:04:33.780><c>what </c><00:04:34.005><c>is </c><00:04:34.230><c>the </c><00:04:34.455><c>problem, </c><00:04:34.680><c>this</c>
+
+00:04:34.790 --> 00:04:34.800 align:start position:0%
+problem here, you know what is the problem, this
+ 
+
+00:04:34.800 --> 00:04:36.530 align:start position:0%
+problem here, you know what is the problem, this
+resulting <00:04:35.100><c>vector </c><00:04:35.400><c>will </c><00:04:35.700><c>be </c><00:04:36.000><c>a </c><00:04:36.300><c>string,</c>
+
+00:04:36.530 --> 00:04:36.540 align:start position:0%
+resulting vector will be a string,
+ 
+
+00:04:36.540 --> 00:04:38.689 align:start position:0%
+resulting vector will be a string,
+I <00:04:36.870><c>have </c><00:04:37.200><c>returned </c><00:04:37.530><c>a </c><00:04:37.860><c>string, </c><00:04:38.190><c>now </c><00:04:38.520><c>look,</c>
+
+00:04:38.689 --> 00:04:38.699 align:start position:0%
+I have returned a string, now look,
+ 
+
+00:04:38.699 --> 00:04:41.890 align:start position:0%
+I have returned a string, now look,
+if <00:04:38.834><c>I </c><00:04:38.969><c>do </c><00:04:39.104><c>it </c><00:04:39.239><c>here,</c>
+
+00:04:41.890 --> 00:04:41.900 align:start position:0%
+ 
+ 
+
+00:04:41.900 --> 00:04:45.050 align:start position:0%
+ 
+okay, <00:04:42.340><c>this </c><00:04:42.780><c>result </c><00:04:43.220><c>will </c><00:04:43.660><c>be </c><00:04:44.100><c>my</c>
+
+00:04:45.050 --> 00:04:45.060 align:start position:0%
+okay, this result will be my
+ 
+
+00:04:45.060 --> 00:04:46.909 align:start position:0%
+okay, this result will be my
+string, <00:04:45.408><c>but </c><00:04:45.756><c>we </c><00:04:46.104><c>want </c><00:04:46.452><c>it </c><00:04:46.800><c>to</c>
+
+00:04:46.909 --> 00:04:46.919 align:start position:0%
+string, but we want it to
+ 
+
+00:04:46.919 --> 00:04:49.249 align:start position:0%
+string, but we want it to
+be <00:04:47.071><c>a </c><00:04:47.223><c>vector, </c><00:04:47.375><c>the </c><00:04:47.527><c>vector </c><00:04:47.679><c>should </c><00:04:47.831><c>be </c><00:04:47.983><c>the </c><00:04:48.135><c>sum </c><00:04:48.287><c>vector </c><00:04:48.439><c>of </c><00:04:48.591><c>two </c><00:04:48.743><c>vectors, </c><00:04:48.895><c>right?</c>
+
+00:04:49.249 --> 00:04:49.259 align:start position:0%
+be a vector, the vector should be the sum vector of two vectors, right?
+ 
+
+00:04:49.259 --> 00:04:52.370 align:start position:0%
+be a vector, the vector should be the sum vector of two vectors, right?
+So
+
+00:04:52.370 --> 00:04:52.380 align:start position:0%
+So
+ 
+
+00:04:52.380 --> 00:04:54.290 align:start position:0%
+So
+what <00:04:52.532><c>do </c><00:04:52.684><c>we </c><00:04:52.836><c>need </c><00:04:52.988><c>to </c><00:04:53.140><c>do </c><00:04:53.292><c>to </c><00:04:53.444><c>do </c><00:04:53.596><c>this? </c><00:04:53.748><c>To </c><00:04:53.900><c>do </c><00:04:54.052><c>this,</c>
+
+00:04:54.290 --> 00:04:54.300 align:start position:0%
+what do we need to do to do this? To do this,
+ 
+
+00:04:54.300 --> 00:04:55.969 align:start position:0%
+what do we need to do to do this? To do this,
+we <00:04:54.612><c>will </c><00:04:54.924><c>use </c><00:04:55.236><c>the </c><00:04:55.548><c>vector </c><00:04:55.860><c>constructor.</c>
+
+00:04:55.969 --> 00:04:55.979 align:start position:0%
+we will use the vector constructor.
+ 
+
+00:04:55.979 --> 00:04:58.370 align:start position:0%
+we will use the vector constructor.
+We <00:04:56.154><c>will </c><00:04:56.329><c>say, </c><00:04:56.504><c>look, </c><00:04:56.679><c>this </c><00:04:56.854><c>is </c><00:04:57.029><c>how </c><00:04:57.204><c>the </c><00:04:57.379><c>vector</c>
+
+00:04:58.370 --> 00:04:58.380 align:start position:0%
+We will say, look, this is how the vector
+ 
+
+00:04:58.380 --> 00:04:59.870 align:start position:0%
+We will say, look, this is how the vector
+constructor <00:04:58.552><c>is. </c><00:04:58.724><c>By </c><00:04:58.896><c>doing </c><00:04:59.068><c>this, </c><00:04:59.240><c>let's </c><00:04:59.412><c>create </c><00:04:59.584><c>a </c><00:04:59.756><c>new</c>
+
+00:04:59.870 --> 00:04:59.880 align:start position:0%
+constructor is. By doing this, let's create a new
+ 
+
+00:04:59.880 --> 00:05:02.749 align:start position:0%
+constructor is. By doing this, let's create a new
+vector. <00:05:00.479><c>Let's</c>
+
+00:05:02.749 --> 00:05:02.759 align:start position:0%
+ 
+ 
+
+00:05:02.759 --> 00:05:05.810 align:start position:0%
+ 
+create <00:05:03.299><c>a </c><00:05:03.839><c>new </c><00:05:04.379><c>vector.</c>
+
+00:05:05.810 --> 00:05:05.820 align:start position:0%
+create a new vector.
+ 
+
+00:05:05.820 --> 00:05:07.430 align:start position:0%
+create a new vector.
+Now <00:05:05.986><c>I </c><00:05:06.152><c>will </c><00:05:06.318><c>show </c><00:05:06.484><c>you </c><00:05:06.650><c>how </c><00:05:06.816><c>it </c><00:05:06.982><c>will </c><00:05:07.148><c>be </c><00:05:07.314><c>done.</c>
+
+00:05:07.430 --> 00:05:07.440 align:start position:0%
+Now I will show you how it will be done.
+ 
+
+00:05:07.440 --> 00:05:09.590 align:start position:0%
+Now I will show you how it will be done.
+Basically, <00:05:07.694><c>what </c><00:05:07.948><c>we </c><00:05:08.202><c>are </c><00:05:08.456><c>doing </c><00:05:08.710><c>is </c><00:05:08.964><c>replacing </c><00:05:09.218><c>zik </c><00:05:09.472><c>with</c>
+
+00:05:09.590 --> 00:05:09.600 align:start position:0%
+Basically, what we are doing is replacing zik with
+ 
+
+00:05:09.600 --> 00:05:11.450 align:start position:0%
+Basically, what we are doing is replacing zik with
+these <00:05:09.890><c>values. </c><00:05:10.180><c>Okay, </c><00:05:10.470><c>so </c><00:05:10.760><c>I </c><00:05:11.050><c>need </c><00:05:11.340><c>to</c>
+
+00:05:11.450 --> 00:05:13.129 align:start position:0%
+these values. Okay, so I need to
+ 
+
+00:05:13.129 --> 00:05:13.139 align:start position:0%
+ 
+ 
+
+00:05:13.139 --> 00:05:15.590 align:start position:0%
+ 
+play <00:05:13.367><c>backspace </c><00:05:13.595><c>here </c><00:05:13.823><c>a </c><00:05:14.051><c>little </c><00:05:14.279><c>bit </c><00:05:14.507><c>and </c><00:05:14.735><c>replace </c><00:05:14.963><c>it </c><00:05:15.191><c>with </c><00:05:15.419><c>comm</c>
+
+00:05:15.590 --> 00:05:15.600 align:start position:0%
+play backspace here a little bit and replace it with comm
+ 
+
+00:05:15.600 --> 00:05:21.770 align:start position:0%
+play backspace here a little bit and replace it with comm
+and <00:05:16.800><c>here, </c><00:05:18.000><c>okay, </c><00:05:19.200><c>should </c><00:05:20.400><c>be </c><00:05:21.600><c>good.</c>
+
+00:05:21.770 --> 00:05:21.780 align:start position:0%
+and here, okay, should be good.
+ 
+
+00:05:21.780 --> 00:05:24.830 align:start position:0%
+and here, okay, should be good.
+Now <00:05:22.102><c>when </c><00:05:22.424><c>I </c><00:05:22.746><c>run </c><00:05:23.068><c>it, </c><00:05:23.390><c>there </c><00:05:23.712><c>will </c><00:05:24.034><c>be </c><00:05:24.356><c>a</c>
+
+00:05:24.830 --> 00:05:24.840 align:start position:0%
+Now when I run it, there will be a
+ 
+
+00:05:24.840 --> 00:05:27.050 align:start position:0%
+Now when I run it, there will be a
+small <00:05:25.060><c>change </c><00:05:25.280><c>in </c><00:05:25.500><c>the </c><00:05:25.720><c>output. </c><00:05:25.940><c>This </c><00:05:26.160><c>is </c><00:05:26.380><c>now </c><00:05:26.600><c>a </c><00:05:26.820><c>vector.</c>
+
+00:05:27.050 --> 00:05:27.060 align:start position:0%
+small change in the output. This is now a vector.
+ 
+
+00:05:27.060 --> 00:05:29.029 align:start position:0%
+small change in the output. This is now a vector.
+Okay, <00:05:27.325><c>this </c><00:05:27.590><c>is </c><00:05:27.855><c>a </c><00:05:28.120><c>vector. </c><00:05:28.385><c>Here </c><00:05:28.650><c>you </c><00:05:28.915><c>are</c>
+
+00:05:29.029 --> 00:05:29.039 align:start position:0%
+Okay, this is a vector. Here you are
+ 
+
+00:05:29.039 --> 00:05:30.830 align:start position:0%
+Okay, this is a vector. Here you are
+seeing <00:05:29.180><c>the </c><00:05:29.321><c>same </c><00:05:29.462><c>thing, </c><00:05:29.603><c>but </c><00:05:29.744><c>this </c><00:05:29.885><c>has </c><00:05:30.026><c>become </c><00:05:30.167><c>a </c><00:05:30.308><c>vector. </c><00:05:30.449><c>So, </c><00:05:30.590><c>I</c>
+
+00:05:30.830 --> 00:05:32.510 align:start position:0%
+seeing the same thing, but this has become a vector. So, I
+ 
+
+00:05:32.510 --> 00:05:32.520 align:start position:0%
+ 
+ 
+
+00:05:32.520 --> 00:05:34.370 align:start position:0%
+ 
+can <00:05:32.644><c>do </c><00:05:32.768><c>further </c><00:05:32.892><c>vector </c><00:05:33.016><c>operations </c><00:05:33.140><c>with </c><00:05:33.264><c>it, </c><00:05:33.388><c>that </c><00:05:33.512><c>is, </c><00:05:33.636><c>the </c><00:05:33.760><c>sum </c><00:05:33.884><c>of </c><00:05:34.008><c>two </c><00:05:34.132><c>vectors </c><00:05:34.256><c>will</c>
+
+00:05:34.370 --> 00:05:34.380 align:start position:0%
+can do further vector operations with it, that is, the sum of two vectors will
+ 
+
+00:05:34.380 --> 00:05:37.930 align:start position:0%
+can do further vector operations with it, that is, the sum of two vectors will
+now <00:05:35.120><c>be </c><00:05:35.860><c>a </c><00:05:36.600><c>vector.</c>
+
+00:05:37.930 --> 00:05:37.940 align:start position:0%
+now be a vector.
+ 
+
+00:05:37.940 --> 00:05:40.430 align:start position:0%
+now be a vector.
+You <00:05:38.280><c>will </c><00:05:38.620><c>not </c><00:05:38.960><c>see </c><00:05:39.300><c>a </c><00:05:39.640><c>string. </c><00:05:39.980><c>You </c><00:05:40.320><c>will</c>
+
+00:05:40.430 --> 00:05:40.440 align:start position:0%
+You will not see a string. You will
+ 
+
+00:05:40.440 --> 00:05:41.870 align:start position:0%
+You will not see a string. You will
+not <00:05:40.659><c>want </c><00:05:40.878><c>this, </c><00:05:41.097><c>obviously </c><00:05:41.316><c>you </c><00:05:41.535><c>will </c><00:05:41.754><c>not.</c>
+
+00:05:41.870 --> 00:05:41.880 align:start position:0%
+not want this, obviously you will not.
+ 
+
+00:05:41.880 --> 00:05:44.870 align:start position:0%
+not want this, obviously you will not.
+Now, <00:05:42.173><c>if </c><00:05:42.466><c>any </c><00:05:42.759><c>class </c><00:05:43.052><c>is </c><00:05:43.345><c>inheriting </c><00:05:43.638><c>from </c><00:05:43.931><c>this </c><00:05:44.224><c>class, </c><00:05:44.517><c>then</c>
+
+00:05:44.870 --> 00:05:44.880 align:start position:0%
+Now, if any class is inheriting from this class, then
+ 
+
+00:05:44.880 --> 00:05:47.990 align:start position:0%
+Now, if any class is inheriting from this class, then
+what <00:05:45.348><c>will </c><00:05:45.816><c>happen </c><00:05:46.284><c>is </c><00:05:46.752><c>simply </c><00:05:47.220><c>that</c>
+
+00:05:47.990 --> 00:05:48.000 align:start position:0%
+what will happen is simply that
+ 
+
+00:05:48.000 --> 00:05:50.570 align:start position:0%
+what will happen is simply that
+if <00:05:48.615><c>we </c><00:05:49.230><c>define </c><00:05:49.845><c>add </c><00:05:50.460><c>there,</c>
+
+00:05:50.570 --> 00:05:50.580 align:start position:0%
+if we define add there,
+ 
+
+00:05:50.580 --> 00:05:52.070 align:start position:0%
+if we define add there,
+it <00:05:50.683><c>will </c><00:05:50.786><c>be </c><00:05:50.889><c>overloaded, </c><00:05:50.992><c>hence </c><00:05:51.095><c>it </c><00:05:51.198><c>will </c><00:05:51.301><c>be </c><00:05:51.404><c>called </c><00:05:51.507><c>operator  </c><00:05:51.610><c>It's </c><00:05:51.713><c>called</c>
+
+00:05:52.070 --> 00:05:52.080 align:start position:0%
+it will be overloaded, hence it will be called operator  It's called
+ 
+
+00:05:52.080 --> 00:05:54.110 align:start position:0%
+it will be overloaded, hence it will be called operator  It's called
+overloading. <00:05:52.400><c>If </c><00:05:52.720><c>I </c><00:05:53.040><c>search </c><00:05:53.360><c>Python </c><00:05:53.680><c>on </c><00:05:54.000><c>Google,</c>
+
+00:05:54.110 --> 00:05:54.120 align:start position:0%
+overloading. If I search Python on Google,
+ 
+
+00:05:54.120 --> 00:05:57.550 align:start position:0%
+overloading. If I search Python on Google,
+
+
+00:05:57.550 --> 00:05:57.560 align:start position:0%
+ 
+ 
+
+00:05:57.560 --> 00:06:01.430 align:start position:0%
+ 
+you <00:05:58.275><c>guys </c><00:05:58.990><c>see, </c><00:05:59.705><c>here </c><00:06:00.420><c>I </c><00:06:01.135><c>would</c>
+
+00:06:01.430 --> 00:06:01.440 align:start position:0%
+you guys see, here I would
+ 
+
+00:06:01.440 --> 00:06:04.370 align:start position:0%
+you guys see, here I would
+like <00:06:02.114><c>to </c><00:06:02.788><c>open </c><00:06:03.462><c>dogs.python </c><00:06:04.136><c>because</c>
+
+00:06:04.370 --> 00:06:04.380 align:start position:0%
+like to open dogs.python because
+ 
+
+00:06:04.380 --> 00:06:07.490 align:start position:0%
+like to open dogs.python because
+you <00:06:04.680><c>will </c><00:06:04.980><c>see </c><00:06:05.280><c>everything </c><00:06:05.580><c>in </c><00:06:05.880><c>it </c><00:06:06.180><c>and </c><00:06:06.480><c>the </c><00:06:06.780><c>official</c>
+
+00:06:07.490 --> 00:06:07.500 align:start position:0%
+you will see everything in it and the official
+ 
+
+00:06:07.500 --> 00:06:10.370 align:start position:0%
+you will see everything in it and the official
+documentation <00:06:07.786><c>is </c><00:06:08.072><c>there. </c><00:06:08.358><c>If </c><00:06:08.644><c>I </c><00:06:08.930><c>search </c><00:06:09.216><c>for </c><00:06:09.502><c>underscore </c><00:06:09.788><c>underscore </c><00:06:10.074><c>ad,</c>
+
+00:06:10.370 --> 00:06:10.380 align:start position:0%
+documentation is there. If I search for underscore underscore ad,
+ 
+
+00:06:10.380 --> 00:06:13.670 align:start position:0%
+documentation is there. If I search for underscore underscore ad,
+see, <00:06:10.884><c>this </c><00:06:11.388><c>is </c><00:06:11.892><c>ad, </c><00:06:12.396><c>sub, </c><00:06:12.900><c>mal,</c>
+
+00:06:13.670 --> 00:06:13.680 align:start position:0%
+see, this is ad, sub, mal,
+ 
+
+00:06:13.680 --> 00:06:16.189 align:start position:0%
+see, this is ad, sub, mal,
+matmal, <00:06:13.987><c>so </c><00:06:14.294><c>it </c><00:06:14.601><c>is </c><00:06:14.908><c>written </c><00:06:15.215><c>about </c><00:06:15.522><c>all </c><00:06:15.829><c>these </c><00:06:16.136><c>operators</c>
+
+00:06:16.189 --> 00:06:16.199 align:start position:0%
+matmal, so it is written about all these operators
+ 
+
+00:06:16.199 --> 00:06:17.930 align:start position:0%
+matmal, so it is written about all these operators
+that <00:06:16.979><c>which </c><00:06:17.759><c>case</c>
+
+00:06:17.930 --> 00:06:17.940 align:start position:0%
+that which case
+ 
+
+00:06:17.940 --> 00:06:20.090 align:start position:0%
+that which case
+overwrites <00:06:18.324><c>the </c><00:06:18.708><c>operator, </c><00:06:19.092><c>so </c><00:06:19.476><c>now </c><00:06:19.860><c>definitely</c>
+
+00:06:20.090 --> 00:06:20.100 align:start position:0%
+overwrites the operator, so now definitely
+ 
+
+00:06:20.100 --> 00:06:21.469 align:start position:0%
+overwrites the operator, so now definitely
+explore <00:06:20.226><c>this, </c><00:06:20.352><c>friend, </c><00:06:20.478><c>okay, </c><00:06:20.604><c>for </c><00:06:20.730><c>example, </c><00:06:20.856><c>suppose </c><00:06:20.982><c>I </c><00:06:21.108><c>want </c><00:06:21.234><c>to </c><00:06:21.360><c>do</c>
+
+00:06:21.469 --> 00:06:21.479 align:start position:0%
+explore this, friend, okay, for example, suppose I want to do
+ 
+
+00:06:21.479 --> 00:06:23.629 align:start position:0%
+explore this, friend, okay, for example, suppose I want to do
+sub <00:06:22.499><c>track, </c><00:06:23.519><c>so</c>
+
+00:06:23.629 --> 00:06:23.639 align:start position:0%
+sub track, so
+ 
+
+00:06:23.639 --> 00:06:26.150 align:start position:0%
+sub track, so
+look <00:06:23.862><c>here, </c><00:06:24.085><c>I </c><00:06:24.308><c>clicked, </c><00:06:24.531><c>then </c><00:06:24.754><c>it </c><00:06:24.977><c>is </c><00:06:25.200><c>telling </c><00:06:25.423><c>me </c><00:06:25.646><c>what </c><00:06:25.869><c>will </c><00:06:26.092><c>happen</c>
+
+00:06:26.150 --> 00:06:26.160 align:start position:0%
+look here, I clicked, then it is telling me what will happen
+ 
+
+00:06:26.160 --> 00:06:28.010 align:start position:0%
+look here, I clicked, then it is telling me what will happen
+here, <00:06:26.420><c>underscore </c><00:06:26.680><c>underscore, </c><00:06:26.940><c>this </c><00:06:27.200><c>one </c><00:06:27.460><c>will </c><00:06:27.720><c>be</c>
+
+00:06:28.010 --> 00:06:30.770 align:start position:0%
+here, underscore underscore, this one will be
+ 
+
+00:06:30.770 --> 00:06:30.780 align:start position:0%
+ 
+ 
+
+00:06:30.780 --> 00:06:32.450 align:start position:0%
+ 
+
+
+00:06:32.450 --> 00:06:32.460 align:start position:0%
+ 
+ 
+
+00:06:32.460 --> 00:06:35.809 align:start position:0%
+ 
+overloaded, <00:06:32.980><c>this </c><00:06:33.500><c>is </c><00:06:34.020><c>mal </c><00:06:34.540><c>for </c><00:06:35.060><c>star, </c><00:06:35.580><c>then</c>
+
+00:06:35.809 --> 00:06:35.819 align:start position:0%
+overloaded, this is mal for star, then
+ 
+
+00:06:35.819 --> 00:06:38.409 align:start position:0%
+overloaded, this is mal for star, then
+after <00:06:36.179><c>that, </c><00:06:36.539><c>matrix </c><00:06:36.899><c>multiplication </c><00:06:37.259><c>for </c><00:06:37.619><c>this, </c><00:06:37.979><c>then</c>
+
+00:06:38.409 --> 00:06:38.419 align:start position:0%
+after that, matrix multiplication for this, then
+ 
+
+00:06:38.419 --> 00:06:41.330 align:start position:0%
+after that, matrix multiplication for this, then
+slash, <00:06:38.865><c>then </c><00:06:39.311><c>double </c><00:06:39.757><c>forward </c><00:06:40.203><c>slash, </c><00:06:40.649><c>so </c><00:06:41.095><c>friend,</c>
+
+00:06:41.330 --> 00:06:41.340 align:start position:0%
+slash, then double forward slash, so friend,
+ 
+
+00:06:41.340 --> 00:06:45.650 align:start position:0%
+slash, then double forward slash, so friend,
+look <00:06:41.641><c>at </c><00:06:41.942><c>all </c><00:06:42.243><c>these, </c><00:06:42.544><c>okay, </c><00:06:42.845><c>look </c><00:06:43.146><c>at </c><00:06:43.447><c>all </c><00:06:43.748><c>of </c><00:06:44.049><c>them </c><00:06:44.350><c>and </c><00:06:44.651><c>try,</c>
+
+00:06:45.650 --> 00:06:45.660 align:start position:0%
+look at all these, okay, look at all of them and try,
+ 
+
+00:06:45.660 --> 00:06:49.129 align:start position:0%
+look at all these, okay, look at all of them and try,
+okay, <00:06:45.953><c>if </c><00:06:46.246><c>you </c><00:06:46.539><c>can </c><00:06:46.832><c>do </c><00:06:47.125><c>something </c><00:06:47.418><c>with </c><00:06:47.711><c>it, </c><00:06:48.004><c>it </c><00:06:48.297><c>is</c>
+
+00:06:49.129 --> 00:06:49.139 align:start position:0%
+okay, if you can do something with it, it is
+ 
+
+00:06:49.139 --> 00:06:52.070 align:start position:0%
+okay, if you can do something with it, it is
+useful, <00:06:49.542><c>okay, </c><00:06:49.945><c>you </c><00:06:50.348><c>guys </c><00:06:50.751><c>have </c><00:06:51.154><c>come </c><00:06:51.557><c>to </c><00:06:51.960><c>know</c>
+
+00:06:52.070 --> 00:06:52.080 align:start position:0%
+useful, okay, you guys have come to know
+ 
+
+00:06:52.080 --> 00:06:53.689 align:start position:0%
+useful, okay, you guys have come to know
+what <00:06:52.332><c>operator </c><00:06:52.584><c>learning </c><00:06:52.836><c>is, </c><00:06:53.088><c>I </c><00:06:53.340><c>have</c>
+
+00:06:53.689 --> 00:06:53.699 align:start position:0%
+what operator learning is, I have
+ 
+
+00:06:53.699 --> 00:06:55.070 align:start position:0%
+what operator learning is, I have
+also <00:06:53.879><c>given </c><00:06:54.059><c>an </c><00:06:54.239><c>example </c><00:06:54.419><c>of </c><00:06:54.599><c>point </c><00:06:54.779><c>here, </c><00:06:54.959><c>so</c>
+
+00:06:55.070 --> 00:06:55.080 align:start position:0%
+also given an example of point here, so
+ 
+
+00:06:55.080 --> 00:06:57.050 align:start position:0%
+also given an example of point here, so
+you <00:06:55.254><c>guys </c><00:06:55.428><c>must </c><00:06:55.602><c>also </c><00:06:55.776><c>check </c><00:06:55.950><c>that </c><00:06:56.124><c>out, </c><00:06:56.298><c>and </c><00:06:56.472><c>if </c><00:06:56.646><c>you </c><00:06:56.820><c>guys </c><00:06:56.994><c>have</c>
+
+00:06:57.050 --> 00:06:57.060 align:start position:0%
+you guys must also check that out, and if you guys have
+ 
+
+00:06:57.060 --> 00:06:58.249 align:start position:0%
+you guys must also check that out, and if you guys have
+not <00:06:57.264><c>yet </c><00:06:57.468><c>accessed </c><00:06:57.672><c>the </c><00:06:57.876><c>playlist  </c><00:06:58.080><c>So</c>
+
+00:06:58.249 --> 00:06:58.259 align:start position:0%
+not yet accessed the playlist  So
+ 
+
+00:06:58.259 --> 00:06:59.749 align:start position:0%
+not yet accessed the playlist  So
+definitely <00:06:58.397><c>do </c><00:06:58.535><c>this </c><00:06:58.673><c>for </c><00:06:58.811><c>now </c><00:06:58.949><c>so </c><00:06:59.087><c>many </c><00:06:59.225><c>gas </c><00:06:59.363><c>in </c><00:06:59.501><c>this </c><00:06:59.639><c>video</c>
+
+00:06:59.749 --> 00:06:59.759 align:start position:0%
+definitely do this for now so many gas in this video
+ 
+
+00:06:59.759 --> 00:07:01.969 align:start position:0%
+definitely do this for now so many gas in this video
+thank <00:07:00.099><c>you </c><00:07:00.439><c>so </c><00:07:00.779><c>much </c><00:07:01.119><c>for </c><00:07:01.459><c>watching </c><00:07:01.799><c>this</c>
+
+00:07:01.969 --> 00:07:01.979 align:start position:0%
+thank you so much for watching this
+ 
+
+00:07:01.979 --> 00:07:05.370 align:start position:0%
+thank you so much for watching this
+video <00:07:02.347><c>and </c><00:07:02.715><c>I </c><00:07:03.083><c>will </c><00:07:03.451><c>see </c><00:07:03.819><c>you </c><00:07:04.187><c>next </c><00:07:04.555><c>time</c>
+
+00:07:05.370 --> 00:07:05.380 align:start position:0%
+video and I will see you next time
+ 
+
+00:07:05.380 --> 00:07:05.970 align:start position:0%
+video and I will see you next time
+[applause]
+
+00:07:05.970 --> 00:07:05.980 align:start position:0%
+[applause]
+ 
+
+00:07:05.980 --> 00:07:25.459 align:start position:0%
+[applause]
+[music]
+
