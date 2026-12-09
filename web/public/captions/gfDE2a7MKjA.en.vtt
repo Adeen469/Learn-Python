@@ -1,0 +1,4377 @@
+WEBVTT
+Kind: captions
+Language: en-IN
+
+00:00:00.037 --> 00:00:06.091
+In this complete Python course with notes I'll teach you
+Python from the very beginning to very end
+
+00:00:06.230 --> 00:00:09.765
+I've included my handwritten notes
+with this video
+
+00:00:09.790 --> 00:00:13.030
+So that you can do revision
+wisely after the video
+
+00:00:13.055 --> 00:00:15.447
+I've divided this video in 13 chapters
+
+00:00:15.471 --> 00:00:18.527
+And along with 13 chapters we're
+going to create 3 projects
+
+00:00:18.584 --> 00:00:21.108
+In which 2 projects are going to be games
+
+00:00:21.189 --> 00:00:24.777
+And the 3rd project will be LMS
+(Library Management System)
+
+00:00:24.802 --> 00:00:27.518
+I'll share my personal tips &amp; tricks with you
+
+00:00:27.543 --> 00:00:32.262
+And the people who face difficulties in logic building,
+after watching this video that'll all become history
+
+00:00:32.287 --> 00:00:34.123
+You'll be able to write good programs
+
+00:00:34.187 --> 00:00:37.445
+All the changes that I brought in me
+using these techniques
+
+00:00:37.470 --> 00:00:40.804
+Through this video I want you
+to do the same
+
+00:00:40.843 --> 00:00:43.954
+I'll provide all the links in the description
+
+00:00:43.979 --> 00:00:48.436
+From which you can download the notes &amp;
+PDF which I've included
+
+00:00:48.462 --> 00:00:57.133
+Along with that I'll also provide the link for
+the code that I've written in this video
+
+00:00:57.158 --> 00:00:59.847
+Now many of you might think that
+this video is quite long
+
+00:00:59.864 --> 00:01:06.444
+But actually this video is quite short because I've
+packed all my Python experience in this video
+
+00:01:06.546 --> 00:01:13.432
+For your information I'd like to tell you that this video,
+source code &amp; notes these all are absolutely free of cost
+
+00:01:13.457 --> 00:01:17.995
+And if you think this video is great &amp;
+helpful so hit the like button
+
+00:01:18.026 --> 00:01:22.323
+And tell me in the comments
+"This Python course is helpful"
+
+00:01:22.395 --> 00:01:26.035
+And I'll give 1 heart to everyone
+who will comment on this video
+
+00:01:26.106 --> 00:01:33.522
+I've done complete time stamping which means I've provided all
+the information about which topic is starting at what time
+
+00:01:33.576 --> 00:01:37.925
+So if you ever have to switch back to
+any topic for the revision
+
+00:01:38.053 --> 00:01:43.443
+That's why I've done the time stamping properly
+and you'll get that in the description
+
+00:01:43.507 --> 00:01:45.357
+So quickly hit the like button
+
+00:01:45.382 --> 00:01:49.304
+And let's get started with the Python
+
+00:01:49.329 --> 00:01:53.161
+So guys without wasting any time
+I'll switch to my browser
+
+00:01:53.186 --> 00:01:56.695
+And I'll search for " Python Install "
+
+00:01:56.869 --> 00:02:05.698
+And I've searched for it, as you can see a link has
+appeared to download Python from "python.org"
+
+00:02:05.825 --> 00:02:09.461
+And I'll download the Python
+by clicking on it
+
+00:02:09.902 --> 00:02:15.031
+I'll download the latest version
+which is v3.8.5
+
+00:02:15.103 --> 00:02:20.148
+But it is possible that when you're watching this video,
+more latest versions have been released
+
+00:02:20.208 --> 00:02:26.549
+So there won't be any difference you
+can download the latest version
+
+00:02:26.793 --> 00:02:33.617
+Once we've downloaded the Python Installer
+we'll then execute it
+
+00:02:33.661 --> 00:02:39.513
+But because it is still downloading so I'll open
+a new tab and install another software
+
+00:02:39.655 --> 00:02:44.624
+And I'll search for "VScode install"
+
+00:02:44.706 --> 00:02:47.627
+And as soon as I searched for "VScode install"
+
+00:02:47.796 --> 00:02:54.088
+Look here's a link "Download Visual Studio
+Code for Mac, Linux or PC"
+
+00:02:54.198 --> 00:03:00.380
+It means that I can download VScode from it's
+official website "code.visualstudio.com"
+
+00:03:00.522 --> 00:03:03.133
+So download the VScode
+
+00:03:03.278 --> 00:03:06.698
+"Visual Studio Code" this page must
+open while downloading
+
+00:03:06.723 --> 00:03:10.584
+Right now I'm working on Windows so
+I'll download VScode for Windows
+
+00:03:10.759 --> 00:03:17.888
+And if you are using Windows 64-bit operating
+system so click on 64-bit or else 32-bit
+
+00:03:17.944 --> 00:03:22.624
+So how will you know that you're
+using 64-bit or 32-bit?
+
+00:03:22.649 --> 00:03:26.155
+Go to "This PC &gt; Right Click &gt; Properties"
+
+00:03:26.242 --> 00:03:33.292
+And when you'll visit the properties of your PC
+you'll get to know if you're using 64-bit or 32-bit
+
+00:03:33.317 --> 00:03:39.253
+And mine is "64-bit Operating System
+x64-based processor"
+
+00:03:39.507 --> 00:03:42.054
+So I'll download VScode for 64-bit
+
+00:03:42.079 --> 00:03:46.955
+So I'll click on
+" Download for Windows "
+
+00:03:47.135 --> 00:03:51.785
+And now as you can see it is downloading
+
+00:03:51.845 --> 00:03:55.693
+In most of the cases it'll automatically
+sense your operating system
+
+00:03:55.718 --> 00:04:01.597
+And it'll download VScode according
+to your operating system
+
+00:04:01.622 --> 00:04:04.925
+And now you've to accept this agreement
+and then click on "Next"
+
+00:04:05.089 --> 00:04:08.922
+Now pay attention as I've
+checked these boxes
+
+00:04:08.947 --> 00:04:14.716
+' Add "Open with Code" action to windows explorer '
+' Add "Open with Code" to windows explorer directory context menu '
+
+00:04:14.912 --> 00:04:17.877
+And ' Register code as an editor
+for supported file types '
+
+00:04:17.997 --> 00:04:22.615
+When you'll do this so you'll gain some benefits which I'll tell you later
+
+00:04:22.650 --> 00:04:24.866
+But make sure to check these boxes
+
+00:04:24.939 --> 00:04:30.081
+I don't want some options to appear for me and not
+for you, so make sure to check these 4 boxes
+
+00:04:30.176 --> 00:04:32.105
+I cannot emphasize enough
+
+00:04:32.187 --> 00:04:34.711
+That's why I'm telling you again
+&amp; again to check these boxes
+
+00:04:34.736 --> 00:04:37.323
+Then click on "Next" and then on "Install"
+
+00:04:37.391 --> 00:04:41.264
+And it'll install your Visual Studio Code
+
+00:04:41.307 --> 00:04:48.033
+And as you can see my "python-3.8.5.exe"
+is also downloading
+
+00:04:48.143 --> 00:04:51.270
+And as it'll download we'll
+execute this too
+
+00:04:51.351 --> 00:04:55.909
+But look my VScode &amp; Python
+are installing right now
+
+00:04:55.995 --> 00:05:03.215
+Now by taking your time I want to tell you
+about Visual Studio Code and Python
+
+00:05:03.265 --> 00:05:08.157
+Because if we take some time and understand
+about them, so we'll get a good feeling
+
+00:05:08.252 --> 00:05:13.533
+Because learning Programming language just
+by installing the soft-wares is not good
+
+00:05:13.558 --> 00:05:17.722
+We've installed 2 soft-wares just like
+you install games
+
+00:05:17.747 --> 00:05:20.336
+Just like you install excel in your computer
+
+00:05:20.538 --> 00:05:24.602
+If you ever have installed any software
+in your computer or if you haven't
+
+00:05:24.748 --> 00:05:29.201
+So you can install that by following
+the steps I guided
+
+00:05:29.372 --> 00:05:32.659
+Now it is saying "Completing the
+Visual Studio Code setup wizard"
+
+00:05:32.684 --> 00:05:38.109
+So I'll uncheck the "Launch Visual Studio Code"
+because I don't want to open it right now
+
+00:05:38.289 --> 00:05:41.979
+Pay attention on the technique
+I'm going to use to open  it
+
+00:05:42.057 --> 00:05:44.232
+But for now let the Python install
+
+00:05:44.338 --> 00:05:46.663
+We'll work when the download will finish
+
+00:05:46.688 --> 00:05:50.055
+So I'll just say 2 lines about VScode
+
+00:05:50.187 --> 00:05:52.632
+And I'll also talk about Python
+
+00:05:52.657 --> 00:05:57.197
+The Visual Studio Code is a IDE
+cum source code editor
+
+00:05:57.222 --> 00:06:01.254
+Which means you can edit
+your source code in it
+
+00:06:01.305 --> 00:06:09.438
+So look it is displaying if you write half name
+of a function so it'll complete that function
+
+00:06:09.531 --> 00:06:13.689
+I'll also tell you the advantages of this
+
+00:06:13.852 --> 00:06:20.307
+But for now just understand "It is going to make our life
+easier when we'll do Python programming"
+
+00:06:20.385 --> 00:06:25.664
+So for now what we were supposed to do
+in Notepad, we'll do that in VScode
+
+00:06:25.809 --> 00:06:30.216
+Visual Studio Code is just like
+an advance Notepad
+
+00:06:30.529 --> 00:06:34.632
+What is Visual Studio Code?
+It is like an advance Notepad
+
+00:06:34.781 --> 00:06:42.999
+But it is a type of Notepad which provides some extra
+features to make your programming easy
+
+00:06:43.064 --> 00:06:48.860
+So I've opened my Download tab in Chrome
+
+00:06:48.885 --> 00:06:51.295
+And I'll run this 3.8.5
+
+00:06:51.372 --> 00:06:55.704
+What am I doing?
+I'm installing the " Python-3.8.5 "
+
+00:06:55.862 --> 00:07:01.927
+I'll emphasize enough on one thing
+that even you'll ask why?
+
+00:07:02.131 --> 00:07:07.816
+Make sure to check
+"add python-3.8.5 to path"
+
+00:07:07.893 --> 00:07:11.330
+And then you just have to
+click on " Install now "
+
+00:07:11.365 --> 00:07:14.428
+And after clicking on " Install now "
+you have to click on "Yes"
+
+00:07:14.463 --> 00:07:18.333
+And it'll be downloaded in your system
+
+00:07:18.429 --> 00:07:21.199
+And it already has told the
+path where it'll install
+
+00:07:21.305 --> 00:07:26.362
+So we don't have business with that
+we'll just wait for it to finish installing
+
+00:07:26.387 --> 00:07:28.279
+And it installs quite quickly
+
+00:07:28.304 --> 00:07:30.847
+I've SSD so it'll install faster
+
+00:07:30.872 --> 00:07:33.880
+And maybe it'll install slower in your system
+
+00:07:33.905 --> 00:07:35.914
+But I'll recommend you to wait a lil bit
+
+00:07:35.995 --> 00:07:40.157
+It has downloaded a little quickly
+because my system specs are...
+
+00:07:40.269 --> 00:07:41.840
+...Not so good but average
+
+00:07:41.865 --> 00:07:46.132
+But sometime I saw people use computer
+of 2GB or 4GB RAM
+
+00:07:46.260 --> 00:07:49.014
+So my computer might work
+faster than them
+
+00:07:49.161 --> 00:07:52.545
+So I'll open the "Windows PowerShell"
+because it is my terminal
+
+00:07:52.594 --> 00:07:56.651
+You might be using Linux or Mac
+
+00:07:56.822 --> 00:07:59.671
+You can use any computer or any OS
+
+00:07:59.770 --> 00:08:01.540
+Just keep following
+
+00:08:01.645 --> 00:08:04.155
+You have to write "Python"
+
+00:08:04.180 --> 00:08:07.775
+And as you've written "Python"
+it is displaying "Python-3.8.5"
+
+00:08:07.921 --> 00:08:12.088
+So now just write " Exit() " and make
+sure to add parenthesis
+
+00:08:12.171 --> 00:08:15.465
+After writing this when you'll press Enter
+you'll be exited from Python
+
+00:08:15.509 --> 00:08:21.852
+Another thing that you can do to check Python
+Installation is, just write "Python --version"
+
+00:08:21.959 --> 00:08:23.978
+And it'll tell you the version of your Python
+
+00:08:24.003 --> 00:08:29.290
+My version is 3.8.5
+
+00:08:29.435 --> 00:08:30.871
+It is displaying me the version
+
+00:08:30.896 --> 00:08:35.740
+And you can see the installation
+was successful
+
+00:08:35.770 --> 00:08:39.154
+We're all set to code
+
+00:08:39.275 --> 00:08:43.624
+As I'll write "pip" here,
+look it is displaying no error
+
+00:08:43.685 --> 00:08:49.091
+It means that Python &amp; pip are both ready.
+What are they? I'll tell you
+
+00:08:49.199 --> 00:08:54.135
+You can also write "pip --version"
+and it'll display your pip version
+
+00:08:54.230 --> 00:08:56.826
+And it'll also tell you the
+installation path of pip
+
+00:08:57.114 --> 00:08:58.780
+According to me we're all set
+
+00:08:58.878 --> 00:09:01.235
+Now we'll open this folder
+
+00:09:01.270 --> 00:09:04.024
+And we'll open the notes which
+I've made just for you
+
+00:09:04.049 --> 00:09:08.176
+I've made these notes with
+a lot of efforts
+
+00:09:08.373 --> 00:09:12.248
+When I make notes I make them wonderful
+otherwise I don't
+
+00:09:12.273 --> 00:09:18.015
+But this time I've made quite wonderful notes
+I've only added information you need
+
+00:09:18.174 --> 00:09:24.612
+So first of all I wanna talk about people who haven't code
+in their lifetime and Python is their first language
+
+00:09:24.747 --> 00:09:27.961
+And we'll first enlighten ourselves with
+"What is programming"
+
+00:09:28.156 --> 00:09:35.610
+When I'm in conversation with you I'm using
+Hindi or English as a language to talk
+
+00:09:35.749 --> 00:09:38.550
+I'm speaking Hindi &amp; sometimes
+English as well
+
+00:09:38.663 --> 00:09:43.990
+You may speak any language whether it
+is Punjabi, Marathi or Nepali
+
+00:09:44.028 --> 00:09:52.254
+To communicate with a fellow person you're using
+a language as a medium to communicate
+
+00:09:52.340 --> 00:09:57.255
+When you travel in a car you
+use road as a medium
+
+00:09:57.363 --> 00:09:59.950
+Which facilitate you in transportation
+
+00:10:00.104 --> 00:10:02.649
+So the medium between Me &amp; this Computer..
+
+00:10:02.697 --> 00:10:05.801
+If I have to command the Computer
+to do or don't do anything
+
+00:10:05.830 --> 00:10:07.536
+That medium is Python
+
+00:10:07.621 --> 00:10:11.986
+Which means Python is a way to give set
+of instructions to the computer
+
+00:10:12.069 --> 00:10:18.634
+Which will let the computer to understand
+what exactly am I tryna do
+
+00:10:19.616 --> 00:10:21.616
+Exactly which task I wanna perform
+
+00:10:21.674 --> 00:10:23.992
+That's about programming
+
+00:10:24.175 --> 00:10:29.302
+I've written here "Programming is a way to instruct
+the computer to perform various tasks"
+
+00:10:29.374 --> 00:10:31.016
+I want you to read the notes
+
+00:10:31.072 --> 00:10:34.247
+Once you watch this video &amp; read the
+notes everything will be cleared
+
+00:10:34.371 --> 00:10:37.204
+And I've made the notes quite wonderful
+
+00:10:37.229 --> 00:10:41.597
+So in my opinion there's no excuse for
+you not learn the Python
+
+00:10:41.744 --> 00:10:43.753
+What is Python?
+
+00:10:43.769 --> 00:10:45.920
+Python is a simple &amp; easy to
+understand language
+
+00:10:45.945 --> 00:10:47.464
+Mark the words
+"Easy to understand"
+
+00:10:47.489 --> 00:10:50.631
+Because this is the core reason for
+the popularity of Python
+
+00:10:50.817 --> 00:10:54.715
+Python is so easy that anyone
+can learn this
+
+00:10:54.750 --> 00:10:59.120
+It is possible that you haven't done programming
+and your maths is weak
+
+00:10:59.152 --> 00:11:06.363
+Even then you can learn the Python and
+take advantage of its power
+
+00:11:06.524 --> 00:11:08.969
+And you can use Python for
+your advantages
+
+00:11:09.082 --> 00:11:11.510
+Python works like Pseudo code
+
+00:11:11.537 --> 00:11:16.697
+Which means the readability of
+Python is quite good
+
+00:11:16.722 --> 00:11:19.011
+If you don't understand "Pseudo Code"
+then let me tell you
+
+00:11:19.059 --> 00:11:22.975
+Pseudo Code is a template of a code to
+command the computer what to do
+
+00:11:23.000 --> 00:11:26.709
+Which programmers translate
+in any language
+
+00:11:26.856 --> 00:11:31.822
+But if someone will take a look at the code of python, they
+can easily understand what that code is about
+
+00:11:31.847 --> 00:11:34.886
+Irrespective of whether he knows
+the programming or not
+
+00:11:34.929 --> 00:11:37.016
+They'll look on to the Python code
+
+00:11:37.114 --> 00:11:42.211
+And they'll say
+"Yes it is readable to me"
+
+00:11:42.365 --> 00:11:45.730
+The code in this line is about this
+and this code is about this
+
+00:11:46.426 --> 00:11:49.148
+These all things remain clear
+in Python
+
+00:11:49.460 --> 00:11:53.533
+Now I've told the features "Easy to understand"
+"Less development time"
+
+00:11:53.558 --> 00:11:58.324
+If you're creating a game in Python and on the other
+hand you're creating another game in C++
+
+00:11:58.438 --> 00:12:02.105
+If you create that in C++ then it'll take some
+time for you to learn that
+
+00:12:02.302 --> 00:12:04.715
+But in Python you can build
+that very quickly
+
+00:12:04.820 --> 00:12:07.265
+It is a free hand open source.
+You have to pay nothing
+
+00:12:07.370 --> 00:12:09.616
+Python is free &amp; this video too
+
+00:12:09.642 --> 00:12:11.142
+So there's no issue
+
+00:12:11.217 --> 00:12:13.752
+Now "Python is a high level language"
+
+00:12:13.789 --> 00:12:18.682
+Which means you don't have to
+perform memory management
+
+00:12:18.725 --> 00:12:23.941
+Just like you've to manage the
+memory in C and C++
+
+00:12:23.994 --> 00:12:27.591
+Python is build for the people who just
+want to focus on their work
+
+00:12:27.793 --> 00:12:34.588
+And along with that Data Scientist &amp; Machine
+learning enthusiast can take the advantages of Python
+
+00:12:34.945 --> 00:12:44.518
+Because it is the language in which you don't have to manage the
+memory and you don't have to be worried about the memory leakage
+
+00:12:44.731 --> 00:12:52.916
+So Python gives you the advantage of
+High Level Language if you're a beginner
+
+00:12:52.948 --> 00:12:55.918
+And while minding your own business...
+
+00:12:56.000 --> 00:12:58.238
+...If you don't want to dive deep in this
+
+00:12:58.313 --> 00:13:03.905
+And if you don't want to do the hardcore or below level
+system programming then the Python is for you
+
+00:13:04.279 --> 00:13:05.304
+It is portable
+
+00:13:05.329 --> 00:13:11.512
+Portable means it is supported in Windows, Linux &amp; Mac and if
+a code is written in Mac then it'll also work in Windows
+
+00:13:11.599 --> 00:13:13.639
+And along with that it is fun to work with
+
+00:13:13.760 --> 00:13:16.708
+And I would like to add a personal point,
+
+00:13:16.732 --> 00:13:21.589
+From Python you can do Data Science, Machine learning,
+Game Development &amp; websites development
+
+00:13:21.692 --> 00:13:24.589
+In fact I've build my personal website in Python
+
+00:13:24.646 --> 00:13:30.275
+I've build this using Python Django frame work.
+This will be a source of motivation for you
+
+00:13:30.497 --> 00:13:35.759
+And look how cool is this, It has so many visitors
+and I never face problems in it
+
+00:13:35.965 --> 00:13:37.679
+So this is the motivation for you
+
+00:13:37.719 --> 00:13:39.433
+And we've done the installation
+
+00:13:39.573 --> 00:13:44.058
+And after writing "Installation"
+I've written "just install it like a game"
+
+00:13:44.104 --> 00:13:48.684
+Just like you install a game or a setup
+
+00:13:48.709 --> 00:13:54.487
+Which you download from the internet just
+like Chrome Browser of VScode
+
+00:13:54.531 --> 00:13:59.747
+We just have to install it
+just as usual, that's it.
+
+00:13:59.949 --> 00:14:03.105
+So I hope you've liked this introduction
+
+00:14:03.130 --> 00:14:05.569
+I won't waste plenty of time
+on the introduction
+
+00:14:05.708 --> 00:14:09.003
+And I'll now directly jump to the
+Chapter - 1
+
+00:14:09.086 --> 00:14:17.140
+And in Chapter -1 I'll tel you how we can
+use Modules, Comments &amp; pip
+
+00:14:17.222 --> 00:14:21.785
+OK guys, welcome to chapter -1 in which we're going
+to learn about Modules, Comments &amp; pip
+
+00:14:21.952 --> 00:14:26.143
+But we haven't learned how we will
+write our first program
+
+00:14:26.210 --> 00:14:29.338
+So first of all I'd like to tell you
+
+00:14:29.507 --> 00:14:33.460
+How you can create your first
+Python Program
+
+00:14:33.496 --> 00:14:36.760
+So if you've followed my steps
+while installing VScode
+
+00:14:36.785 --> 00:14:42.577
+So you either create a folder in VScode by
+searching on "Type here to search"
+
+00:14:42.809 --> 00:14:44.725
+Or let me tell you a shortcut
+
+00:14:44.781 --> 00:14:46.408
+Just do right click here
+
+00:14:46.490 --> 00:14:51.333
+And if you've done the installation correctly then
+this "Open with Code" will appear here
+
+00:14:51.358 --> 00:14:54.141
+So just click on it
+
+00:14:54.225 --> 00:15:00.201
+So when you'll click on that then this VScode....
+
+00:15:00.241 --> 00:15:02.820
+Which you find weird if you're
+not familiar with it
+
+00:15:02.886 --> 00:15:06.634
+This will open in this folder
+
+00:15:06.659 --> 00:15:10.885
+Which you'll be able to see the
+content of this folder here
+
+00:15:10.992 --> 00:15:17.574
+But if you open the VScode from "type here to
+search" then no folder will be open already
+
+00:15:17.730 --> 00:15:22.143
+You've to open the folder manually by
+going to File&gt; Open Folder
+
+00:15:22.378 --> 00:15:26.402
+I don't want you to make so much efforts. That's why
+I've told you about the shortcut
+
+00:15:26.449 --> 00:15:31.632
+Do Right Click &gt; Open with Code
+and just open the folder
+
+00:15:31.684 --> 00:15:33.502
+And your folder will be opened
+
+00:15:33.527 --> 00:15:36.187
+Now by clicking here you can
+create a program
+
+00:15:36.219 --> 00:15:42.470
+So I'll make a program with a
+name "01_Hello.py"
+
+00:15:42.486 --> 00:15:44.128
+You can name it anything you like
+
+00:15:44.153 --> 00:15:46.065
+I'm naming it "01_ "
+
+00:15:46.187 --> 00:15:52.072
+What will the advantage by
+naming it in this format?
+
+00:15:52.110 --> 00:15:58.905
+The benefit is when I'll give you the code you can easily understand
+that this is the first program of the first chapter
+
+00:15:59.071 --> 00:16:01.102
+So this will be the advantage of
+naming them in this format
+
+00:16:01.135 --> 00:16:03.103
+I'll number them by 1 2 3 4.....
+
+00:16:03.128 --> 00:16:07.267
+It is inside the "Chapter-1" folder
+and I'll definitely give you this code
+
+00:16:07.292 --> 00:16:09.675
+So you won't face any problem ever
+
+00:16:09.700 --> 00:16:11.877
+So I've made this Python file
+
+00:16:11.982 --> 00:16:15.982
+Now I'll click on the "Extensions"
+
+00:16:16.007 --> 00:16:19.017
+Can you see the Extensions?
+You have to click here
+
+00:16:19.228 --> 00:16:21.261
+Now what are the extensions in VScode?
+
+00:16:21.333 --> 00:16:26.153
+Just like the extensions of Chrome which increase
+the functionality of your browser
+
+00:16:26.251 --> 00:16:29.180
+Just like you've installed a software
+in your computer
+
+00:16:29.277 --> 00:16:33.673
+What does that software do? It provides
+some extra functions to your computer
+
+00:16:33.729 --> 00:16:37.745
+Just like you install the Apps on your phone which
+helps you to perform various functions
+
+00:16:37.922 --> 00:16:41.327
+Just like that we can install
+the Extensions in VScode
+
+00:16:41.380 --> 00:16:45.062
+So I'll click on it &amp; write "Python"
+
+00:16:45.225 --> 00:16:49.694
+When I've searched for it look an extension
+appears from the Microsoft let's install it
+
+00:16:49.812 --> 00:16:52.002
+And as I clicked on it.
+it has been successfully installed
+
+00:16:52.071 --> 00:16:56.515
+So it is telling me that "You haven't
+selected the Python interpreter"
+
+00:16:56.551 --> 00:16:58.305
+"Kindly select the Python interpreter"
+
+00:16:58.421 --> 00:17:04.096
+So you either select the interpreter by clicking here or
+by clicking here where "Select Python interpreter" is written
+
+00:17:04.121 --> 00:17:08.568
+So when I clicked here it automatically sensed
+that my Python is installed here
+
+00:17:08.672 --> 00:17:09.950
+As you can see
+
+00:17:10.126 --> 00:17:13.245
+This setup may bother you sometimes
+
+00:17:13.393 --> 00:17:18.893
+So you don't have to worry if your Python
+interpreter in not being detected
+
+00:17:19.020 --> 00:17:22.960
+The reason for that is you haven't installed the
+Python correctly so please install it again
+
+00:17:22.992 --> 00:17:27.279
+Or else it always detect automatically
+in majority of cases
+
+00:17:27.428 --> 00:17:30.786
+You don't need to enter the interpreter path
+in majority of the cases
+
+00:17:30.868 --> 00:17:34.678
+Just check your Python Installation
+if you're facing this issue
+
+00:17:34.944 --> 00:17:38.761
+I'll click on "Python-3.8.5" and look
+here's my python version
+
+00:17:38.893 --> 00:17:41.726
+It is displaying 32-bit which means
+I'm using Python 32-bit
+
+00:17:41.751 --> 00:17:43.388
+And I'll dismiss this for now
+
+00:17:43.477 --> 00:17:46.643
+And they have mention this here
+
+00:17:46.752 --> 00:17:49.117
+And they've also mentioned here
+
+00:17:49.142 --> 00:17:51.736
+But what I told you was enough for now
+
+00:17:51.761 --> 00:17:55.423
+So I'll just click on these 2-pages Icon
+
+00:17:55.640 --> 00:17:59.148
+This is my explorer which means
+my files will appear here
+
+00:17:59.231 --> 00:18:02.065
+You might see a folder with name ".VScode"
+
+00:18:02.093 --> 00:18:04.677
+There are chances that you might see it
+but sometimes it gets hidden
+
+00:18:04.754 --> 00:18:06.365
+So mine is visible
+
+00:18:06.635 --> 00:18:12.149
+Do not panic there's no issue it just create
+its folder internally to work
+
+00:18:12.278 --> 00:18:15.264
+So what ".VScode" is?
+
+00:18:16.140 --> 00:18:21.114
+That's just a folder created by VScode to store its files
+
+00:18:21.139 --> 00:18:23.369
+So we don't have to be panic by that at all
+
+00:18:23.689 --> 00:18:27.992
+We've created a file with name "01_hello.py"
+
+00:18:28.042 --> 00:18:30.074
+And we're going to write code in it
+
+00:18:30.196 --> 00:18:38.664
+Without being tensed just write
+" print("hello world") " just like me
+
+00:18:38.954 --> 00:18:41.128
+Python doesn't contains semicolon(;)
+
+00:18:41.153 --> 00:18:44.344
+Now you can see as I'm scrolling
+the size of my font is changing
+
+00:18:44.505 --> 00:18:47.473
+And I've customized my VScode
+
+00:18:47.637 --> 00:18:49.311
+If I go to the setting
+
+00:18:49.584 --> 00:18:59.581
+And if I search for "Zoom" so look I've checked this "Zoom
+the font of the editor when using mouse wheel + holding Ctrl"
+
+00:18:59.787 --> 00:19:03.510
+For now just write "hello world"
+and click here
+
+00:19:03.625 --> 00:19:09.682
+To run this file you have to click here
+on your 'Run' button
+
+00:19:09.862 --> 00:19:13.679
+And look here "Run Python file in terminal"
+It'll run your file
+
+00:19:13.762 --> 00:19:17.206
+So look it produced my output
+for "hello world"
+
+00:19:17.328 --> 00:19:21.917
+So if I ever have to run my Python file I can do
+that just by clicking here directly
+
+00:19:22.024 --> 00:19:24.405
+By any chance if this doesn't work
+
+00:19:24.430 --> 00:19:26.161
+It'll work in 99% of the cases
+
+00:19:26.299 --> 00:19:32.848
+So the another way is just write "python 01 " and press
+the "Tab" key and it'll auto-complete the name
+
+00:19:32.887 --> 00:19:36.847
+Or you can also type the name
+manually "01_hello.py"
+
+00:19:36.979 --> 00:19:40.931
+And when you press the 'Enter' so look
+it has executed this file
+
+00:19:41.230 --> 00:19:45.182
+What does this file do?
+Just print "Hello world" , nothing more than that
+
+00:19:45.559 --> 00:19:48.146
+Now what we've learned till now?
+
+00:19:48.570 --> 00:19:52.300
+We've just learned about the Python that
+it is a programming language
+
+00:19:52.940 --> 00:19:56.337
+Which help us to communicate
+with the computer
+
+00:19:56.738 --> 00:20:03.756
+We've installed the Python &amp; VScode and we've
+put our complete setup here to do the code
+
+00:20:04.192 --> 00:20:05.463
+Now what we'll do is....
+
+00:20:05.545 --> 00:20:09.658
+Now we'll dive deep in to the code we've
+written &amp; in to the Python
+
+00:20:09.710 --> 00:20:12.202
+What is the meaning of this &amp; how can
+you write your own code?
+
+00:20:12.227 --> 00:20:15.657
+Now you'll say "I've been walking on your steps"
+you told me to write this I do so
+
+00:20:15.748 --> 00:20:17.453
+This code ran it is quite perfect
+
+00:20:17.478 --> 00:20:20.852
+So congratulations if you've written
+first code in your lifetime
+
+00:20:20.877 --> 00:20:23.450
+If this is the first line of code of your life
+
+00:20:23.501 --> 00:20:25.826
+I want you to write congratulations
+in the description
+
+00:20:25.965 --> 00:20:30.489
+Write Congratulations for yourself It'll make
+me happy when I'll see your comment
+
+00:20:30.572 --> 00:20:32.333
+Let's move forward
+
+00:20:32.358 --> 00:20:36.686
+And see what have I written "Let's write our very first
+Python program" which we already have written
+
+00:20:36.746 --> 00:20:39.310
+That file can consist of any name
+
+00:20:39.495 --> 00:20:47.299
+Just keep the file name such as it won't
+crash with the built-in module
+
+00:20:47.434 --> 00:20:51.269
+Don't name the file "ABC" or "Flask"
+
+00:20:51.294 --> 00:20:53.138
+We'll have a look on built-in modules
+
+00:20:53.189 --> 00:20:57.363
+For now you can name it "hello.py" or you can
+also name it what I've named
+
+00:20:57.486 --> 00:21:00.179
+Now look here,
+
+00:21:00.497 --> 00:21:02.568
+"Print" is a function
+
+00:21:02.770 --> 00:21:04.428
+What are functions?
+We'll discuss this later
+
+00:21:04.438 --> 00:21:09.908
+For now just take this line as a black box
+which prints "hello world"
+
+00:21:10.066 --> 00:21:13.383
+We'll learn how is this functioning
+
+00:21:13.417 --> 00:21:16.885
+We executed this file &amp; "Hello world"
+has been printed on screen
+
+00:21:17.375 --> 00:21:19.359
+Now we'll talk about 'Modules'
+
+00:21:19.384 --> 00:21:20.654
+What is Module?
+
+00:21:20.679 --> 00:21:25.685
+Module is a file containing code
+written by somebody else
+
+00:21:25.710 --> 00:21:30.624
+Which means I can download this file from
+internet &amp; install in my computer
+
+00:21:30.731 --> 00:21:34.516
+Program written by someone else
+
+00:21:34.604 --> 00:21:39.783
+Or I can use set of programs
+written by someone else
+
+00:21:39.808 --> 00:21:42.692
+How cool is this, that I can use it in my program
+
+00:21:42.795 --> 00:21:45.271
+Which means I can import some modules
+
+00:21:45.296 --> 00:21:48.030
+Let me give you some examples of Modules
+
+00:21:48.055 --> 00:21:52.459
+For eg. You do "import os".
+OS is a built-in module I don't have to install it
+
+00:21:52.568 --> 00:21:53.814
+It is a built-in module
+
+00:21:53.839 --> 00:21:56.409
+It was written by someone else but
+I get this along with Python
+
+00:21:56.445 --> 00:21:57.945
+But if I write "import flask"
+
+00:21:58.646 --> 00:22:00.757
+Let me save &amp; run it
+
+00:22:00.929 --> 00:22:04.278
+And look when I command "import os"
+so it didn't give any error
+
+00:22:04.535 --> 00:22:06.812
+And now if I write "import flask"
+
+00:22:07.538 --> 00:22:12.332
+Now when I ran this file by writing "import flask"
+so look it is displaying "module not found error"
+
+00:22:12.513 --> 00:22:14.394
+You haven't installed the module
+
+00:22:14.482 --> 00:22:16.427
+And now if I write "tensorflow" here
+
+00:22:16.565 --> 00:22:19.255
+Now you'll ask what am I writing?
+What 'tensorflow' is
+
+00:22:19.376 --> 00:22:22.018
+These are the name of some modules
+about which we'll talk
+
+00:22:22.070 --> 00:22:25.237
+And now if I run this so it is displaying "No module name 'tensorflow' "
+
+00:22:25.262 --> 00:22:27.303
+It is saying " I don't know
+what 'tensorflow' is "
+
+00:22:27.328 --> 00:22:28.599
+What have you given?
+
+00:22:28.720 --> 00:22:30.950
+I don't know any module with
+name 'tensorflow'
+
+00:22:31.136 --> 00:22:36.048
+So that's why we have to install the modules
+externally in our computers
+
+00:22:36.132 --> 00:22:38.442
+This was the built-in module that's why it worked
+
+00:22:38.467 --> 00:22:40.920
+Now let's have a look on
+"What is built-in modules"
+
+00:22:40.986 --> 00:22:44.621
+And what are external modules
+I've written in notes for you
+
+00:22:45.071 --> 00:22:47.608
+Now let's first talk about 'pip'
+
+00:22:47.633 --> 00:22:55.060
+I've talked about the modules that if I have to
+use someone else's code in my program
+
+00:22:55.512 --> 00:23:01.014
+Let me give you an example. Just like I'm using 'os'
+I didn't write those functions but I can still use them
+
+00:23:01.411 --> 00:23:06.109
+Same as that I can also download more external
+modules &amp; use their functionality
+
+00:23:06.352 --> 00:23:12.690
+'os' module provides functionality to list all
+the files &amp; folders of your directory
+
+00:23:12.876 --> 00:23:15.082
+And It also gives a lot of functionality
+
+00:23:15.156 --> 00:23:17.640
+But we'll not talk about them right now
+We'll head forward
+
+00:23:17.665 --> 00:23:22.389
+For now just understand that modules extends
+the functionality of your programs
+
+00:23:23.253 --> 00:23:24.094
+What is pip?
+
+00:23:24.119 --> 00:23:26.223
+'pip' is a package manager of Python
+
+00:23:26.367 --> 00:23:30.367
+And you get pip bu-default when you
+download the Python
+
+00:23:30.555 --> 00:23:34.476
+And you can install packages
+with the help of pip
+
+00:23:34.694 --> 00:23:36.631
+Do you remember that I wrote
+"import flask" here
+
+00:23:37.521 --> 00:23:38.592
+Like this
+
+00:23:40.668 --> 00:23:42.073
+And I got the error
+
+00:23:46.180 --> 00:23:50.307
+"You haven't downloaded the flask but
+you're trying to use it"
+
+00:23:50.874 --> 00:23:54.616
+Do you know what that error occurred? It is because
+I didn't installed the flask in my computer
+
+00:23:54.641 --> 00:23:58.672
+I can install flask in my computer
+by writing...
+
+00:23:59.243 --> 00:24:00.935
+"pip install flask"
+
+00:24:00.983 --> 00:24:03.165
+I repeat "pip install flask"
+
+00:24:03.239 --> 00:24:04.819
+"pip install flask" means
+
+00:24:05.369 --> 00:24:07.774
+Download the flask from internet...
+
+00:24:07.943 --> 00:24:09.903
+...And install it in my computer
+
+00:24:09.928 --> 00:24:11.911
+So it'll do all the work automatically
+
+00:24:12.051 --> 00:24:13.575
+As I'll press 'Enter'
+
+00:24:13.672 --> 00:24:16.886
+So look it started downloading 'Flask'
+
+00:24:16.913 --> 00:24:21.381
+And it has installed the flask for me
+
+00:24:21.513 --> 00:24:25.140
+So this is how I can install modules
+
+00:24:25.318 --> 00:24:28.254
+For now I'll remove 'Flask' because
+I'm not gonna use it
+
+00:24:28.279 --> 00:24:29.979
+'Flask' is used to build websites
+
+00:24:30.165 --> 00:24:31.887
+I'm not building any website
+
+00:24:32.052 --> 00:24:34.647
+So I'll now step back...
+
+00:24:35.740 --> 00:24:38.533
+And I'll talk about the types of modules
+
+00:24:38.599 --> 00:24:40.672
+So I've talked about the pip
+
+00:24:40.747 --> 00:24:46.367
+That if I ever have to download &amp; install
+any module so I can use pip
+
+00:24:46.612 --> 00:24:51.120
+There are two types of modules in Python
+
+00:24:51.379 --> 00:24:53.966
+Built-in Modules &amp; External Modules
+
+00:24:54.081 --> 00:24:59.759
+Built-in modules are the modules
+which you can use....
+
+00:24:59.784 --> 00:25:03.285
+Without downloading or installing them
+
+00:25:03.310 --> 00:25:06.505
+Because they are pre-installed with
+the installation of Python
+
+00:25:06.792 --> 00:25:10.681
+So you get them when you install Python
+
+00:25:10.765 --> 00:25:13.712
+But you've to install the external
+value with the help of pip
+
+00:25:13.737 --> 00:25:16.897
+You need to make some efforts
+they are absolutely free
+
+00:25:17.030 --> 00:25:21.062
+But you need to make efforts to
+install external modules
+
+00:25:21.087 --> 00:25:23.888
+You have to write "pip install" followed by
+the name of module
+
+00:25:24.083 --> 00:25:26.821
+And then you are able to use them
+
+00:25:26.846 --> 00:25:32.404
+Just as we saw the example of 'Flask'. I had to install
+the 'Flask' by writing "pip install flask"
+
+00:25:32.553 --> 00:25:36.021
+Now I've written some examples
+of built-in modules
+
+00:25:36.046 --> 00:25:37.675
+Like os and abc
+
+00:25:37.852 --> 00:25:41.463
+And some examples of external modules
+are 'tensorflow' 'flask'
+
+00:25:41.579 --> 00:25:46.876
+If you want to install 'tensorflow'' or 'flask'
+so you can do that with "pip install "
+
+00:25:46.966 --> 00:25:49.371
+Now let's search for...
+
+00:25:50.709 --> 00:25:53.868
+built-in modules like 'os' &amp; 'abc'
+
+00:25:54.086 --> 00:25:56.975
+So I've searched for
+"built-in modules in python"
+
+00:25:57.033 --> 00:26:01.763
+And a page "Python module index" has opened
+from the Python's official documentation
+
+00:26:02.014 --> 00:26:07.834
+In which I get all the names
+of built-in modules
+
+00:26:07.926 --> 00:26:10.021
+Which I can use
+
+00:26:10.238 --> 00:26:12.086
+So this was the story of modules
+
+00:26:12.142 --> 00:26:18.536
+In future we'll install, use &amp; learn how to
+take advantages from them
+
+00:26:18.702 --> 00:26:24.701
+So let's move forward &amp; see how we can
+use Python as a calculator
+
+00:26:24.749 --> 00:26:29.283
+We can use Python as a calculator
+
+00:26:29.405 --> 00:26:36.665
+Open your terminal, You can do that by
+Right Click&gt; Windows PowerShell
+
+00:26:36.717 --> 00:26:38.891
+And write "Python" here
+
+00:26:38.916 --> 00:26:44.863
+When you'll write "Python" here
+look "Python-3.8.5" has appeared here
+
+00:26:45.036 --> 00:26:47.615
+Your repel will be launched here
+
+00:26:47.640 --> 00:26:49.402
+And repel means...
+
+00:26:50.462 --> 00:26:53.089
+If you search for "R-E-P-L" on internet
+
+00:26:53.132 --> 00:26:56.404
+Read-Evaluate-Print-Loop
+
+00:26:56.478 --> 00:27:00.295
+It is written REPL means
+Read-Evaluate-Print-Loop
+
+00:27:00.421 --> 00:27:03.421
+Now what does
+Read-Evaluate-Print-Loop means?
+
+00:27:03.678 --> 00:27:06.749
+Read-Evaluate-Print-Loop means
+what it shows
+
+00:27:06.774 --> 00:27:10.564
+Read the code, Evaluate the code,
+Print the code and start the loop
+
+00:27:10.589 --> 00:27:12.280
+Let me explain you in brief
+
+00:27:12.337 --> 00:27:14.928
+I've opened repl of Python
+
+00:27:14.998 --> 00:27:17.476
+You'll see this interface when you'll write
+"Python" in terminal
+
+00:27:17.575 --> 00:27:20.781
+And if you write ( 6 + 5 ) here
+so you'll get 11
+
+00:27:20.958 --> 00:27:23.974
+What did it do? It read the ( 6 + 5 )
+
+00:27:24.115 --> 00:27:27.210
+It evaluates the ( 6 + 5 )
+
+00:27:27.285 --> 00:27:31.944
+And then it printed value &amp; returned to
+the loop for the next value
+
+00:27:31.969 --> 00:27:33.702
+I've written ( 3 + 9 )
+
+00:27:33.778 --> 00:27:34.961
+It'll print 12
+
+00:27:35.002 --> 00:27:40.886
+And now if I handover a bigger value so it'll definitely
+print the value quickly because it is a computer
+
+00:27:41.090 --> 00:27:42.567
+So no surprise is there
+
+00:27:42.641 --> 00:27:49.372
+But we can add any valid Python code in Repl
+and it'll execute that line-by-line
+
+00:27:49.514 --> 00:27:53.514
+Just like if I add "Print Hello World"
+which I wrote in VScode
+
+00:27:53.740 --> 00:27:58.525
+If I write "Hello World" in the same format as
+VScode so it'll print "Hello World"
+
+00:27:58.769 --> 00:28:02.428
+Now you'll ask why don't we use Repl
+and Why do we write python file?
+
+00:28:02.504 --> 00:28:07.385
+So we write Python file because as time
+goes on, our code will be so big...
+
+00:28:07.574 --> 00:28:09.527
+That we wouldn't we able to
+manage that in Repl
+
+00:28:09.600 --> 00:28:18.383
+And the second thing is when I'll close the terminal the
+sequence of codes from the Repl will be lost
+
+00:28:18.502 --> 00:28:22.470
+And it'll become inconvenient
+for me to keep that code
+
+00:28:22.617 --> 00:28:28.437
+And here it is saved in a file &amp; I can
+open &amp; run it whenever I want
+
+00:28:28.610 --> 00:28:33.080
+So it is quite convenient for me to use file
+
+00:28:33.277 --> 00:28:38.651
+But if I have to do something quickly and if I want
+to see how this thing works in Python
+
+00:28:38.750 --> 00:28:41.139
+So I use Repl as well
+
+00:28:41.237 --> 00:28:48.594
+So what is the use of Repl? "You open the terminal,
+wrote Python, executed 2-3 lines of code then closed it"
+
+00:28:48.674 --> 00:28:49.992
+This is the role of Repl
+
+00:28:50.233 --> 00:28:55.085
+To exit from Repl Write "exit()" &amp; don't forget
+to add parenthesis because it is a function
+
+00:28:55.224 --> 00:29:02.225
+To call the function we use Open &amp; Close parenthesis()
+
+00:29:02.263 --> 00:29:05.636
+When you'll press 'Enter' after writing "exit()"
+You'll be exited from your Repl
+
+00:29:05.661 --> 00:29:07.828
+You'll be back to your terminal
+
+00:29:07.898 --> 00:29:10.271
+So we've learned what Repl is...
+
+00:29:10.300 --> 00:29:14.363
+And this is how you can use
+Python as a calculator
+
+00:29:14.566 --> 00:29:16.050
+This was about Repl.
+
+00:29:16.290 --> 00:29:18.116
+Now what are Comments in Python?
+
+00:29:18.198 --> 00:29:21.182
+So guys we'll now have a look on
+"What are comments in Python"
+
+00:29:21.240 --> 00:29:28.569
+In Python 'Comment' is a text which you want to
+write but you don't want to execute
+
+00:29:28.594 --> 00:29:33.064
+I repeat "You want to write that text it in your
+program but you don't want to execute"
+
+00:29:33.089 --> 00:29:34.689
+Let me give you an example
+
+00:29:34.889 --> 00:29:37.408
+Let's suppose I want to mention
+"I created this file"
+
+00:29:37.433 --> 00:29:40.774
+So I'll write "Harry" in "Author"
+
+00:29:41.024 --> 00:29:45.707
+And let's suppose I want to write
+some more things here
+
+00:29:45.974 --> 00:29:53.713
+"Licensed to: ABC Company"
+
+00:29:53.752 --> 00:29:57.350
+So if I write this in my program....
+
+00:29:57.466 --> 00:30:01.624
+And I definitely want to write this so that whoever
+gets this file must be enlighten to this
+
+00:30:01.747 --> 00:30:07.061
+If I run this program right now so it'll ask
+"What's this?" "What have you written?"
+
+00:30:07.205 --> 00:30:10.991
+So a problem will be created here
+
+00:30:11.113 --> 00:30:15.496
+Now if I don't want these 2 lines
+to be executed.....
+
+00:30:15.611 --> 00:30:17.707
+So I'll add a pound(#) symbol
+
+00:30:17.740 --> 00:30:19.937
+Symbol(#) means 'Single Line Comments'
+
+00:30:19.970 --> 00:30:24.370
+And look when I added pound(#) symbol,
+VScode has turned it Green
+
+00:30:24.395 --> 00:30:26.938
+This means "This line won't be executed now"
+
+00:30:27.062 --> 00:30:29.895
+My Python interpreter will ignore this line
+
+00:30:29.977 --> 00:30:34.136
+And when I'll run this file so look my
+"Hello World" has successfully ran
+
+00:30:34.228 --> 00:30:36.466
+And I'll run it again...
+
+00:30:36.540 --> 00:30:39.691
+Now I can successfully run this program
+
+00:30:39.716 --> 00:30:42.416
+But if I don't comment this out
+
+00:30:42.498 --> 00:30:48.969
+So it'll think "Author: Harry" is a valid Python code
+And it'll try to execute "Author: Harry"
+
+00:30:49.263 --> 00:30:51.223
+And it'll fail while trying to
+execute that code
+
+00:30:51.726 --> 00:30:55.577
+And because it'll fail, so it won't be able to
+execute "Author: Harry"
+
+00:30:55.605 --> 00:30:59.946
+"Licensed to: ABC Company" is
+the second comment
+
+00:31:00.777 --> 00:31:03.119
+I can write comment in this manner too...
+
+00:31:04.121 --> 00:31:05.971
+"Importing the OS module"
+
+00:31:06.904 --> 00:31:09.975
+Sometimes you may want to write
+comment after the line of code
+
+00:31:10.010 --> 00:31:15.139
+So what it'll do? It'll read this code till here and when
+it'll get the pound(#)symbol, it'll ignore the line
+
+00:31:15.248 --> 00:31:19.106
+So this also is a valid Python code.
+You can do commenting like this
+
+00:31:19.252 --> 00:31:23.244
+Now we have two types of comments
+as I've written in notes
+
+00:31:23.414 --> 00:31:24.636
+1- Single Line Comments
+
+00:31:24.686 --> 00:31:25.742
+2- Multiple line comments
+
+00:31:25.783 --> 00:31:30.932
+You can write Multiple Line comments
+with Triple single quotes(''')
+
+00:31:30.966 --> 00:31:34.561
+I have written the single line comment just
+now with the help of pound(#) symbol
+
+00:31:34.796 --> 00:31:37.621
+And if you want to comment this out
+with Multiple Line Comments
+
+00:31:37.646 --> 00:31:39.061
+So its style will be this....
+
+00:31:39.470 --> 00:31:44.152
+So at first I've done the Single Line Comment
+with the help of pound(#) symbol
+
+00:31:44.293 --> 00:31:48.806
+Now I'll use triple single quote(''')
+for the opening
+
+00:31:48.831 --> 00:31:51.156
+And triple single quote(''') for the closing
+
+00:31:51.208 --> 00:31:55.185
+What I've written in between Triple Single
+Quote won't be executed
+
+00:31:55.253 --> 00:31:58.872
+Triple Single Quote will work as a
+Multiple Line Comments
+
+00:31:58.973 --> 00:32:01.172
+And I can write many other thing here
+
+00:32:01.197 --> 00:32:04.451
+I can write *****
+
+00:32:04.670 --> 00:32:08.821
+"Thanks for reading" or anything I want
+
+00:32:09.755 --> 00:32:11.350
+And when I'll run this...
+
+00:32:11.458 --> 00:32:13.736
+This will be ignored as it is a comment
+
+00:32:13.761 --> 00:32:17.237
+So comment means you can ignore the
+text whatever you want
+
+00:32:17.456 --> 00:32:20.988
+You can add as many comments
+in a single program
+
+00:32:21.086 --> 00:32:25.730
+You can also add Single-Line Comments &amp; Multi-Line
+Comments in a single program together
+
+00:32:25.755 --> 00:32:29.737
+So look I've used Single-Line Comment and
+here I've used Multi-Line Comments
+
+00:32:29.774 --> 00:32:34.011
+So I can use combination of Sing-Line
+&amp; Multi-Line comments
+
+00:32:34.043 --> 00:32:37.593
+I hope you've liked this chapter
+
+00:32:37.678 --> 00:32:39.025
+This is the end of this chapter
+
+00:32:39.045 --> 00:32:42.395
+A very short chapter in which we wrote
+our first Python Program
+
+00:32:42.501 --> 00:32:49.234
+And if this is the first program of your life so
+comment down below. I wanna know it too
+
+00:32:49.464 --> 00:32:57.623
+I feel more joyous than you, when I see the comments that
+someone has written their first program with me
+
+00:32:57.713 --> 00:32:59.221
+I want you all to comment
+
+00:32:59.460 --> 00:33:03.146
+And along with that we'll move to
+the chapter-1 Practice Set
+
+00:33:03.178 --> 00:33:06.424
+Where I've short listed some questions for you
+
+00:33:06.449 --> 00:33:10.023
+So let's do some practice of Chapter-1
+
+00:33:10.257 --> 00:33:13.078
+Guys it's time to solve the Practice Set
+
+00:33:13.103 --> 00:33:14.337
+So let's do this
+
+00:33:14.368 --> 00:33:19.802
+And I'll solve the practice set for
+chapter-1 which I've created
+
+00:33:19.852 --> 00:33:24.930
+As you can see I've opened the "chapter-1" folder
+
+00:33:24.955 --> 00:33:29.272
+And this is the Practice Set I've created for you
+make sure to download it
+
+00:33:29.360 --> 00:33:31.026
+I've created this for you
+
+00:33:31.123 --> 00:33:34.694
+Now let's have a look on the first question
+
+00:33:34.848 --> 00:33:39.675
+Write a program to print
+"Twinkle twinkle little star" poem
+
+00:33:39.714 --> 00:33:44.579
+So I'll search for
+"Twinkle twinkle little star"
+
+00:33:44.806 --> 00:33:46.250
+I'll also write "poem" here
+
+00:33:46.498 --> 00:33:50.566
+So I'll open this website
+
+00:33:50.591 --> 00:33:53.969
+"Twinkle, twinkle, little star,"
+"How I wonder what you are!"
+
+00:33:53.994 --> 00:33:58.160
+"Up above the world so high,
+" "Like a diamond in the sky."
+
+00:33:58.244 --> 00:34:03.357
+So we've copied the
+"Twinkle, twinkle, little star," poem
+
+00:34:03.471 --> 00:34:05.400
+"Program no. 2"
+
+00:34:05.435 --> 00:34:08.102
+"Sol for prob no. #1"
+
+00:34:08.168 --> 00:34:13.457
+And we'll name it "twinkle.py"
+
+00:34:13.649 --> 00:34:15.371
+And what I'll do here is....
+
+00:34:15.588 --> 00:34:17.757
+I'll simply write "print"
+
+00:34:17.829 --> 00:34:21.451
+And along with that I'll paste
+"Twinkle, twinkle, little star,"
+
+00:34:21.476 --> 00:34:22.027
+But....
+
+00:34:22.138 --> 00:34:29.855
+Pay attention when there is more
+than 1 line in a string
+
+00:34:30.144 --> 00:34:33.556
+It'll print whatever written
+when I'll add the double quotes(" ")
+
+00:34:33.581 --> 00:34:36.219
+But if I run this now...
+So look an error occurred here
+
+00:34:36.421 --> 00:34:41.884
+The reason for the error is... You can't write this
+string in the double quotes(" ") like this
+
+00:34:41.962 --> 00:34:48.270
+Whenever you have a string which is
+occupying more than 1 line
+
+00:34:48.342 --> 00:34:53.955
+You have to write the string as you write...
+
+00:34:54.500 --> 00:34:56.351
+...comments with triple single-quote(''')
+
+00:34:56.374 --> 00:35:01.687
+So if I print this poem by adding triple single-quote
+so look this poem has been printed
+
+00:35:01.847 --> 00:35:05.617
+And if I want my poem to print in this format
+
+00:35:05.748 --> 00:35:09.486
+So I can do that... and now I'll
+remove the extra lines
+
+00:35:09.602 --> 00:35:13.477
+So that my poem will print all
+together without these tabs
+
+00:35:13.577 --> 00:35:15.966
+So my poem has been printed
+
+00:35:16.199 --> 00:35:20.547
+So if I ask you "What was the take
+away from this question? "
+
+00:35:20.665 --> 00:35:22.324
+So the take away was....
+
+00:35:22.406 --> 00:35:28.995
+You can write a paragraph which occupies more
+than 1 line in single-quotes(' ')
+
+00:35:29.041 --> 00:35:32.049
+You may confuse that
+"Single-quote was used for comments?"
+
+00:35:32.091 --> 00:35:35.402
+It was used as comment when it was alone
+
+00:35:35.546 --> 00:35:38.476
+But if this is followed by "print" so it has
+become a string literal
+
+00:35:38.508 --> 00:35:42.748
+But when it is alone so it'll be
+classified as a comment
+
+00:35:42.773 --> 00:35:45.586
+So if I write....
+
+00:35:46.311 --> 00:35:53.026
+"This problem is a solution of...
+
+00:35:53.094 --> 00:35:55.538
+...Problem 1 of....
+
+00:35:57.858 --> 00:36:01.788
+...CodeWithHarry Practice Set"
+
+00:36:01.985 --> 00:36:05.358
+So this is the solution of problem-1
+of CodeWithHarry Practice Set
+
+00:36:05.385 --> 00:36:08.258
+I've pressed " Ctrl+ S" and now if I run this
+so the output will be the same
+
+00:36:08.283 --> 00:36:10.237
+Because I've added this as a comment
+
+00:36:10.265 --> 00:36:19.763
+So I can write "This is also a comment
+just like the above line"
+
+00:36:19.824 --> 00:36:21.991
+This is the multi-line comment
+
+00:36:22.144 --> 00:36:24.739
+I can span this in multiple lines
+
+00:36:24.846 --> 00:36:26.806
+And the one below is the single-line comment
+
+00:36:26.888 --> 00:36:29.928
+Which means there will only be a single
+comment in a single line
+
+00:36:29.963 --> 00:36:36.972
+I hope you've got the solution for problem-1
+and you've also got the point I was talking about
+
+00:36:37.028 --> 00:36:40.949
+And what I want to clarify by
+solution of problem-1
+
+00:36:41.040 --> 00:36:45.620
+Let's talk about problem-2. It is quite simple problem
+And I want you to solve this on your own
+
+00:36:45.863 --> 00:36:49.276
+"Use REPL and print the table of 5 using it"
+
+00:36:49.574 --> 00:36:51.574
+And now if you want to print...
+
+00:36:52.735 --> 00:36:54.434
+...table of 5 using REPL
+
+00:36:54.644 --> 00:36:57.607
+So you can run REPL just by writing "python"
+
+00:36:57.632 --> 00:36:59.228
+And if you don't know what REPL is....
+
+00:36:59.293 --> 00:37:02.174
+So I've told you in the last video
+and you must know it
+
+00:37:02.296 --> 00:37:08.235
+Look I've written here
+REPL = Read, Evaluate, Print, Loop
+
+00:37:08.559 --> 00:37:13.609
+And if you write something in it then at first
+it'll be evaluated &amp; then it'll be printed
+
+00:37:13.789 --> 00:37:15.900
+So now if I add 5*1
+
+00:37:17.697 --> 00:37:20.911
+So the answer is 5. Now you'll ask why have
+I added * in place of product sign
+
+00:37:21.566 --> 00:37:22.788
+Why I haven't used "x"
+
+00:37:23.029 --> 00:37:25.386
+I used (+) for the sum, (-) for the difference
+
+00:37:25.532 --> 00:37:27.087
+(/) for division
+
+00:37:27.208 --> 00:37:29.519
+But why use (*) for multiply
+
+00:37:29.543 --> 00:37:34.308
+So this is the rule of computer
+&amp; Python programming
+
+00:37:34.333 --> 00:37:38.534
+That if you want the product of number
+so you must use (*) as a product sign
+
+00:37:39.096 --> 00:37:42.334
+This is rule followed by many
+programming language
+
+00:37:42.988 --> 00:37:46.857
+And in most programming language (*)
+is used as a multiply operation
+
+00:37:46.882 --> 00:37:48.510
+So I've done 5*1
+
+00:37:48.608 --> 00:37:50.663
+And now I'll do 5*2
+
+00:37:50.801 --> 00:37:52.960
+And then 5*3
+
+00:37:53.018 --> 00:37:59.703
+And in the same way 5*4, 5*5, 5*6.
+Oh I accidentally added (%)
+
+00:37:59.976 --> 00:38:01.507
+I mistakenly pressed the 'Shift' key
+
+00:38:01.708 --> 00:38:07.345
+So I'll write 5*5 and then 5*6
+
+00:38:07.461 --> 00:38:09.612
+And then 5*7
+
+00:38:09.637 --> 00:38:15.280
+And in the same way I'll write
+the whole table 5*8, 5*9....
+
+00:38:15.305 --> 00:38:19.299
+....And along with 5*10 I'll finish the table
+
+00:38:19.339 --> 00:38:22.998
+I mistakenly added (%) sign here
+so please excuse me for that
+
+00:38:23.023 --> 00:38:24.106
+Don't use this
+
+00:38:24.117 --> 00:38:32.415
+So you've printed the table of 5.
+5, 10, 15, 20, 25, 30, 35, 40, 45 &amp; 50
+
+00:38:32.440 --> 00:38:34.120
+So many congratulations to you
+
+00:38:34.334 --> 00:38:37.977
+Now I've given the solution for question 1 &amp; 2
+
+00:38:38.114 --> 00:38:39.392
+Let's move to the third one
+
+00:38:39.490 --> 00:38:42.912
+"Install an external module &amp; use it to perform
+an operation of your interest"
+
+00:38:42.968 --> 00:38:44.613
+This is the very subjective question
+
+00:38:44.645 --> 00:38:48.042
+You can do anything.
+Possibilities are endless
+
+00:38:48.253 --> 00:38:51.102
+I'll show you something very interesting
+
+00:38:51.129 --> 00:38:55.908
+I'll go to the internet &amp; search
+for a module "Playsound"
+
+00:38:55.943 --> 00:38:58.371
+You may not know about this module
+
+00:38:58.431 --> 00:39:01.383
+But this module help you to play sound
+
+00:39:01.522 --> 00:39:06.800
+So I'll open the terminal &amp; install the
+"playsound" with 'pip install playsound'
+
+00:39:06.964 --> 00:39:08.987
+So my "Playsound" has been downloaded
+
+00:39:09.084 --> 00:39:11.727
+Now I'll see how I can use this
+
+00:39:11.817 --> 00:39:15.373
+They have mentioned
+"Just give the path of any .mp3 file"
+
+00:39:15.456 --> 00:39:20.559
+And.... These signs were from REPL
+so I've removed them
+
+00:39:20.878 --> 00:39:22.091
+I've saved it
+
+00:39:22.252 --> 00:39:27.302
+So look I've added "from playsound import playsound"
+And now I've add the .mp3's path
+
+00:39:27.435 --> 00:39:35.845
+So let me search for a .mp3 file on my computer
+and I'll add it's location here
+
+00:39:36.097 --> 00:39:40.034
+So for convenience I've moved
+this mp3 file here
+
+00:39:40.165 --> 00:39:44.467
+I'll copy this path and here's file
+with name "play.mp3"
+
+00:39:44.502 --> 00:39:47.865
+And I'll complete its path by adding
+another back-slash(/)
+
+00:39:47.890 --> 00:39:50.278
+So I've added the complete path for mp3
+
+00:39:50.321 --> 00:39:55.083
+So whenever you're giving the path in windows...
+I'm telling you something very important
+
+00:39:55.215 --> 00:40:01.813
+I want to tell you something that you've to
+use double back-slash(\\) here
+
+00:40:01.838 --> 00:40:05.196
+Now many of you might think
+"Why are we using these double back-slash(\\)"
+
+00:40:05.225 --> 00:40:07.685
+What's the meaning of using
+double back-slash(\\) ?
+
+00:40:07.760 --> 00:40:13.902
+When I add a character after a single back-slash( \ )
+so that character is classified as escape sequence
+
+00:40:13.950 --> 00:40:18.775
+I'll tell you more about this later but for now just
+remember that you've to add path in this manner
+
+00:40:18.978 --> 00:40:20.677
+Look when I'll run this program...
+
+00:40:21.004 --> 00:40:22.869
+[MUSICS PLAYS]
+
+00:40:22.894 --> 00:40:24.703
+Play.mp3 file.....
+
+00:40:24.953 --> 00:40:26.278
+[MUSIC CONTINUES]
+
+00:40:26.383 --> 00:40:30.351
+Play.mp3 file started playing
+So what I've done is...
+
+00:40:30.601 --> 00:40:31.895
+I picked a module
+
+00:40:32.072 --> 00:40:35.706
+And used it in 2 lines. Have you seen
+the power of modules?
+
+00:40:36.091 --> 00:40:39.408
+I didn't know how to play .mp3 file in Python
+
+00:40:39.518 --> 00:40:43.906
+But even then I was able to do this
+Do you know why?
+
+00:40:44.118 --> 00:40:49.454
+Because I was getting help from
+the 'playsound' module
+
+00:40:49.656 --> 00:40:51.792
+And this is quite awesome man
+
+00:40:51.817 --> 00:40:55.283
+So question #3 has been solved
+
+00:40:55.441 --> 00:40:56.941
+Now let's move to the question #4
+
+00:40:57.038 --> 00:41:00.601
+"Write a Python program to print the contents
+of a director using OS module"
+
+00:41:00.688 --> 00:41:03.370
+"Search online for the function that does that"
+
+00:41:03.414 --> 00:41:07.644
+They are trying to say "there's a module with name OS..."
+
+00:41:08.125 --> 00:41:12.220
+Using this OS module what we
+have to do is....
+
+00:41:12.312 --> 00:41:15.129
+We have to print the content of a directory
+
+00:41:15.213 --> 00:41:19.507
+Which means we'll be given the directory and
+we have to print its content
+
+00:41:19.551 --> 00:41:22.361
+So how I can print the content of directory?
+
+00:41:22.387 --> 00:41:24.514
+Let me check... I'll search...
+
+00:41:27.154 --> 00:41:29.487
+"content of a directory"
+
+00:41:29.958 --> 00:41:32.728
+So someone has asked about this
+on Stack Overflow
+
+00:41:32.779 --> 00:41:37.247
+And someone has replied that
+"os.listdir function can do this for you"
+
+00:41:37.473 --> 00:41:43.087
+By the way I already knew that but for
+your information I searched this
+
+00:41:43.252 --> 00:41:44.641
+Now if I open...
+
+00:41:45.332 --> 00:41:49.619
+"04_pr_04"
+
+00:41:51.116 --> 00:41:53.918
+And here I'll write "listdir.py"
+
+00:41:55.172 --> 00:41:57.029
+So I'll write "import os" here
+
+00:41:57.204 --> 00:42:01.490
+And then I'll write
+" print(os.listdir( ) ) "
+
+00:42:01.624 --> 00:42:06.135
+And I also have to add opening &amp; closing parenthesis
+as you can see they have mentioned here
+
+00:42:06.278 --> 00:42:08.342
+So when I'll run it...
+
+00:42:09.593 --> 00:42:14.133
+All files that were in that folder
+has been listed here
+
+00:42:14.321 --> 00:42:18.965
+Now " How is it working? "
+" What is square bracket? " we'll learn this later
+
+00:42:19.043 --> 00:42:21.495
+But for now we have had a look on
+the powers of modules
+
+00:42:21.520 --> 00:42:25.617
+That " We can do things which we haven't
+learned yet with the help of modules"
+
+00:42:25.747 --> 00:42:29.628
+So if you want to learn how to
+run code in python
+
+00:42:29.862 --> 00:42:31.791
+Even that would be very beneficial for you
+
+00:42:31.805 --> 00:42:37.247
+That you took the code from this website and
+your code has become very powerful
+
+00:42:37.493 --> 00:42:39.953
+Doing all these stuff is a skill
+
+00:42:40.164 --> 00:42:42.569
+And we learned this in this chapter
+
+00:42:42.842 --> 00:42:48.287
+So last question: "Label the program written
+in problem 4 with comments"
+
+00:42:48.644 --> 00:42:52.406
+It's super simple. So I'll label it here
+
+00:42:52.759 --> 00:42:54.568
+We've to label it in this manner
+
+00:42:54.815 --> 00:42:55.482
+I.....
+
+00:42:55.921 --> 00:43:00.461
+I personally prefer the single-Line Comments
+that is because I can write...
+
+00:43:00.865 --> 00:43:02.836
+"Author: Harry"
+
+00:43:03.130 --> 00:43:05.726
+"Location: Mars"
+
+00:43:05.984 --> 00:43:09.524
+And in date I'll add....
+
+00:43:09.673 --> 00:43:13.538
+23/09/2022
+
+00:43:13.652 --> 00:43:15.660
+So I've added the date
+
+00:43:15.798 --> 00:43:23.469
+And when I'll press the ( Ctrl + / )
+I repeat ( Ctrl + / )
+
+00:43:23.547 --> 00:43:25.809
+So I can do Commenting  &amp; Uncommenting
+
+00:43:25.954 --> 00:43:31.025
+Because this is the built-in feature of VScode
+so I find it quite convenient
+
+00:43:31.145 --> 00:43:34.090
+As you can see how I'm doing...
+
+00:43:34.293 --> 00:43:39.289
+...Commenting &amp; Uncommenting with ( Ctrl + / )
+
+00:43:39.314 --> 00:43:42.489
+So if you want to comment any
+line just press ( Ctrl + / )
+
+00:43:42.703 --> 00:43:45.497
+I hope you found this practice set helpful
+
+00:43:45.606 --> 00:43:48.352
+And now this line won't be executed
+
+00:43:48.981 --> 00:43:50.259
+Because it is a comment
+
+00:43:50.633 --> 00:43:51.665
+Let's run this
+
+00:43:52.629 --> 00:43:58.980
+Now look I tried to run this program
+and it is working as earlier
+
+00:43:59.923 --> 00:44:04.003
+With this I've completed the chapter-1
+
+00:44:04.240 --> 00:44:09.423
+Now I want you people to download these
+codes &amp; notes I've given everything
+
+00:44:09.619 --> 00:44:12.103
+You can find this on the website
+everything is ready
+
+00:44:12.249 --> 00:44:16.803
+You'll get the chapter-1 notes
+&amp; practice set
+
+00:44:16.828 --> 00:44:19.129
+And I'll also give you this "Play.mp3"
+
+00:44:19.251 --> 00:44:25.998
+You can add any music or song you want here
+
+00:44:26.130 --> 00:44:30.292
+And this is quite amazing. You can build a
+music player with the help of Python
+
+00:44:30.317 --> 00:44:33.912
+There are a lot of thing we've to learn
+So let's move to the Chapter-2
+
+00:44:34.021 --> 00:44:35.720
+And let's explore things
+
+00:44:35.907 --> 00:44:41.751
+Alright guys welcome to chapter-2
+And in chapter-2 we have Variables &amp; Data Types
+
+00:44:41.924 --> 00:44:46.153
+"What are Variables &amp; Data Types"
+I first want to explain you this
+
+00:44:46.178 --> 00:44:50.751
+So what I've done is... I've opened
+this folder in my VScode
+
+00:44:50.776 --> 00:44:52.852
+In which I've kept 2 PDFs
+
+00:44:52.877 --> 00:44:54.836
+First one is the chapter's PDF
+
+00:44:54.861 --> 00:44:57.457
+And the second one is Practice set's
+
+00:44:57.572 --> 00:45:01.572
+Now I first want to tell you what are
+Variables &amp; Data Types
+
+00:45:01.640 --> 00:45:05.275
+Let's keep aside the Data Types &amp;
+talk about Variables
+
+00:45:05.399 --> 00:45:08.851
+"Variable is a name given to a memory
+location in a program"
+
+00:45:08.876 --> 00:45:11.243
+Isn't this statement sounds scary?
+
+00:45:11.277 --> 00:45:12.793
+Let me make it easy
+
+00:45:12.935 --> 00:45:17.303
+Whenever you write "a = 30"
+in a python program
+
+00:45:17.424 --> 00:45:19.885
+So a variable is created
+
+00:45:19.926 --> 00:45:24.492
+Which means " a " works as a container
+which contains " 30 "
+
+00:45:24.687 --> 00:45:26.735
+Let me create a program and show it to you
+
+00:45:26.816 --> 00:45:32.763
+And I'll create a program with
+name "01_variable.py"
+
+00:45:33.362 --> 00:45:38.586
+In this program I'll write ( a = "harry" )
+
+00:45:39.045 --> 00:45:41.934
+And let me select my Python Interpreter
+
+00:45:42.119 --> 00:45:44.643
+Whenever you open a new folder in VScode
+
+00:45:45.242 --> 00:45:49.633
+So it ask you
+"Which Interpreter you wanna use? "
+
+00:45:49.658 --> 00:45:51.049
+Only if you have multiple interpreter
+
+00:45:51.074 --> 00:45:53.391
+That's why that pop-up appeared
+
+00:45:53.617 --> 00:45:58.333
+To fix that Click here and then select the
+Python interpreter and it'll be gone
+
+00:45:58.733 --> 00:46:00.598
+When I write ( a = "harry" )
+
+00:46:00.877 --> 00:46:04.266
+Now " a " contains " harry "
+
+00:46:04.350 --> 00:46:05.778
+"Harry" is a name
+
+00:46:06.002 --> 00:46:09.264
+When I write " b= 345 "
+
+00:46:09.339 --> 00:46:11.784
+So " b " contains "345"
+
+00:46:11.873 --> 00:46:13.937
+What is " b " ?
+" b " is a number
+
+00:46:14.090 --> 00:46:18.455
+If I write " c = 45.32 "
+
+00:46:18.685 --> 00:46:22.820
+So " c " contains "45.32"
+
+00:46:22.919 --> 00:46:25.847
+Which again is a number but a
+different kind of number
+
+00:46:25.891 --> 00:46:27.796
+Which means this number contains decimal
+
+00:46:27.954 --> 00:46:30.343
+So this is a different kind of number
+
+00:46:30.626 --> 00:46:33.435
+Now a question may pop in your mind
+
+00:46:33.913 --> 00:46:36.936
+" That how Python will know that it
+has to store a number? "
+
+00:46:37.080 --> 00:46:41.354
+You have to store string or what, in Python...
+
+00:46:41.379 --> 00:46:42.879
+Like "Harry" is a string
+
+00:46:43.309 --> 00:46:44.658
+And this is an integer
+
+00:46:44.907 --> 00:46:46.653
+This is a floating point number
+
+00:46:46.846 --> 00:46:52.221
+Whenever you write (a = "harry" ) in
+any programming language
+
+00:46:52.246 --> 00:46:56.351
+So a becomes a container which contains this
+
+00:46:56.850 --> 00:47:02.231
+It can be a number or a name or anything
+it'll be stored in " a "
+
+00:47:02.788 --> 00:47:03.987
+Now pay attention on my words
+
+00:47:04.338 --> 00:47:06.560
+If I write ( a = "harry" )
+
+00:47:06.856 --> 00:47:12.572
+So Python automatically identifies it as
+string literal because of double quotes(" ")
+
+00:47:12.655 --> 00:47:15.909
+Literal means it is a string by-default
+
+00:47:15.951 --> 00:47:19.896
+"harry" is a by-default string because it
+is written in double-quotes(" ")
+
+00:47:19.978 --> 00:47:24.049
+345 is written without double-quotes(" ")
+it means it is an integer
+
+00:47:24.196 --> 00:47:27.513
+And I haven't written something like .0
+
+00:47:27.589 --> 00:47:30.454
+That's why it is an integer by-default
+
+00:47:30.583 --> 00:47:33.313
+"45.32" is a float by-default
+
+00:47:33.338 --> 00:47:36.792
+So we've created 3 different kind of variables
+
+00:47:36.852 --> 00:47:37.955
+Now what is Data Type?
+
+00:47:38.020 --> 00:47:44.334
+Data Type is it's 'type' Just like a is
+an string type variable
+
+00:47:44.406 --> 00:47:49.265
+" b " is an integer type container
+
+00:47:49.290 --> 00:47:52.459
+for eg. if you go to your kitchen then
+you'll find containers
+
+00:47:52.525 --> 00:47:56.104
+You mom has put pulses &amp; rice in containers
+
+00:47:56.129 --> 00:48:00.405
+Salt &amp; pepper in different containers
+Water will be stored in bottles
+
+00:48:00.450 --> 00:48:03.441
+It is not like you've put pulses in water bottle
+
+00:48:03.548 --> 00:48:08.415
+Yes you can store pulses in water bottle
+but you don't usually do that
+
+00:48:08.465 --> 00:48:11.234
+Different kind of containers have different roles
+
+00:48:11.516 --> 00:48:15.309
+Same as that Python Programming
+Language contains Data Types
+
+00:48:15.341 --> 00:48:17.758
+Data Types means the type of a container
+
+00:48:17.783 --> 00:48:20.331
+For eg. It is an String, It is an Integer
+
+00:48:20.356 --> 00:48:21.484
+It is a Float
+
+00:48:21.597 --> 00:48:22.772
+Now back to the notes
+
+00:48:22.987 --> 00:48:27.090
+Now if you read " A variable is the name given
+to a memory location in a program"
+
+00:48:27.220 --> 00:48:32.015
+It means when we write
+"a = "harry" " or " b = 345 "
+
+00:48:32.124 --> 00:48:37.057
+So it stored in your memory and...
+
+00:48:37.703 --> 00:48:41.092
+And you can access in the name of " b "
+
+00:48:41.699 --> 00:48:44.008
+So we have given a name to that memory
+
+00:48:44.193 --> 00:48:46.598
+And that name is " b "
+Hence the definition
+
+00:48:46.855 --> 00:48:51.096
+I've written a = "harry"
+"b = 345" &amp; "c = 45.32"
+
+00:48:51.121 --> 00:48:52.964
+I've taken different variables here
+
+00:48:53.052 --> 00:48:56.306
+It's not mandatory for me to take the
+same example every-time
+
+00:48:56.492 --> 00:48:58.976
+What is variable?
+They are containers to store value.
+
+00:48:59.001 --> 00:49:02.628
+What are keywords?
+Reserved words in Python, for eg.
+
+00:49:02.775 --> 00:49:05.458
+There are some reserved words in Python
+Let me give you the example
+
+00:49:05.565 --> 00:49:09.772
+For eg. There's a word named "Deaf"
+in Python which....
+
+00:49:09.978 --> 00:49:15.609
+....You'll know why it is used
+only when you'll use it
+
+00:49:16.121 --> 00:49:18.732
+What is Class?
+Class is a different kind of Keyword
+
+00:49:18.854 --> 00:49:21.743
+Which is being used for oriented
+programming in Python
+
+00:49:21.897 --> 00:49:26.056
+And like this there are many keywords in
+Python that are reserved
+
+00:49:26.213 --> 00:49:30.443
+And when you'll search for "Reserved keywords in Python"
+
+00:49:30.591 --> 00:49:32.138
+So you'll get a lot of results
+
+00:49:32.260 --> 00:49:35.093
+If I get a result from "python.org"...
+
+00:49:35.128 --> 00:49:38.994
+So I'll open that because I'll get
+the updated list there
+
+00:49:39.092 --> 00:49:41.012
+If I open this....
+
+00:49:41.076 --> 00:49:43.568
+And if I select my Python version ( 3.8 )
+
+00:49:43.802 --> 00:49:44.826
+So look...
+
+00:49:44.974 --> 00:49:46.537
+"Keyword testing for Python keyword"
+
+00:49:46.562 --> 00:49:50.660
+So look they have mentioned here
+how you can test the Keywords
+
+00:49:50.762 --> 00:49:55.661
+But I want the list of keywords...
+So it is here
+
+00:49:55.784 --> 00:50:00.272
+These are keywords which you get in
+Python Programming Language
+
+00:50:00.297 --> 00:50:02.241
+"Import" is a keyword which we use.
+
+00:50:02.578 --> 00:50:06.737
+"In" is a key word &amp; "Is" as well which means they
+are the reserved keywords in Python
+
+00:50:06.918 --> 00:50:10.211
+You cannot make variables using their names
+
+00:50:10.437 --> 00:50:13.358
+And if you can make it...
+so it's not recommended
+
+00:50:13.400 --> 00:50:17.709
+If you create a variable with their names...
+
+00:50:17.840 --> 00:50:20.692
+So it might break the program
+
+00:50:20.718 --> 00:50:25.075
+That program may not function properly and
+that's why we avoid them
+
+00:50:25.303 --> 00:50:27.343
+So I'll move back to the notes
+
+00:50:27.472 --> 00:50:28.988
+Now let's talk about 'Datatypes'
+
+00:50:29.044 --> 00:50:32.719
+As I've told you "The type of the container
+is referred as Datatype"
+
+00:50:32.898 --> 00:50:36.398
+We have a lot of Datatypes in Python
+
+00:50:36.423 --> 00:50:40.204
+But primarily we'll talk about
+only 5 as a beginner
+
+00:50:40.486 --> 00:50:42.629
+'Integer'...... 'Floating Point Numbers'....
+
+00:50:42.960 --> 00:50:44.809
+....'Strings'...'Booleans' &amp; 'None'
+
+00:50:45.200 --> 00:50:46.231
+Let me explain one-by-one
+
+00:50:46.304 --> 00:50:49.296
+'Integer' means 1...2...4...8...
+
+00:50:49.521 --> 00:50:53.736
+-1...-8...-9... These are all 'Integers'
+same as Maths
+
+00:50:54.137 --> 00:50:55.423
+We're talking about the same 'Integers'
+
+00:50:56.028 --> 00:50:57.226
+What are 'Floating Point Numbers' ?
+
+00:50:57.251 --> 00:51:04.950
+It means the numbers which contains decimal(.)
+3.8...9.2...8.8...7.9...8.24...9.81...2.88
+
+00:51:04.975 --> 00:51:07.770
+These all are 'Floating Point Numbers'
+
+00:51:08.093 --> 00:51:09.205
+What are strings?
+
+00:51:09.312 --> 00:51:14.150
+'Strings' are collection of characters enclosed
+in Single Quote(' ') or Double-Quote(" ")
+
+00:51:14.294 --> 00:51:18.723
+And if I want string in Python so Double-Quote(" ")
+is not necessary I can also use Single Quote(' ')
+
+00:51:18.808 --> 00:51:20.530
+This also is a 'String'
+
+00:51:21.269 --> 00:51:24.261
+So whether I can add Single Quote(' ')
+or Double-Quote(" ")
+
+00:51:24.622 --> 00:51:28.416
+There's another way to write a 'String' in Python
+that you add that string in a triple Single Quote(''' ''')
+
+00:51:28.627 --> 00:51:30.611
+But we read triple Single Quote(''' ''')
+is use for comments
+
+00:51:30.804 --> 00:51:34.235
+"If something is enclosed in triple Single Quote(''' ''')
+so it'll be referred as a comment"
+
+00:51:34.260 --> 00:51:38.556
+But if you write "a = '''harry'''" so
+this will be a string
+
+00:51:38.832 --> 00:51:46.564
+And triple Single Quote(''' ''') is used when you want to include
+Single &amp; Double-Quote as a part of string in your string
+
+00:51:47.688 --> 00:51:51.363
+Let me give you an example. Let's suppose
+if you've written "harry" in this form...
+
+00:51:51.670 --> 00:51:54.107
+In double Quote(" ")
+
+00:51:54.244 --> 00:51:57.546
+We cannot use Double-Quote(" ")
+in this with that ease
+
+00:51:57.798 --> 00:52:01.964
+But if you want to use Double-Quote(" ")
+as long as you want
+
+00:52:02.230 --> 00:52:06.415
+So just enclose this in triple Single Quote(''' ''')
+
+00:52:06.626 --> 00:52:09.340
+And when you'll do it, this will
+be your valid 'String'
+
+00:52:09.365 --> 00:52:12.160
+So we've learned 3 methods to write 'Strings'
+
+00:52:12.306 --> 00:52:14.896
+Single Quote(' '), Double-Quote(" ")
+&amp; triple Single Quote(''' ''')
+
+00:52:14.921 --> 00:52:17.634
+Let's print them. I'll first print (a)
+
+00:52:17.815 --> 00:52:21.744
+And then print( b ) &amp; in last print ( c )
+
+00:52:22.177 --> 00:52:25.297
+I'll print ( c ) and then I'll show you
+
+00:52:25.355 --> 00:52:28.609
+Look "Harry, 345 &amp; 45.32" has been printed here
+
+00:52:28.724 --> 00:52:31.438
+Now if I enclose this in Double-Quote(" ")
+so what will happen?
+
+00:52:31.629 --> 00:52:34.199
+Even then the output will be the same
+
+00:52:34.224 --> 00:52:36.531
+And what if I enclose this in triple Single Quote(''' ''')?
+
+00:52:36.828 --> 00:52:41.137
+Even then the output will be the same
+
+00:52:41.284 --> 00:52:43.895
+So we've learned three methods
+
+00:52:43.978 --> 00:52:46.335
+To write a 'String'
+
+00:52:46.585 --> 00:52:51.633
+And now I want to tell you, When I'm
+enclosing it is Double-Quote(" ")
+
+00:52:51.736 --> 00:52:53.141
+So I cannot add a new line
+
+00:52:53.166 --> 00:52:55.514
+But when I'm enclosing in triple Single Quote(''' ''')
+
+00:52:55.740 --> 00:53:00.017
+So I can easily include a new line here
+
+00:53:00.116 --> 00:53:02.918
+"Is a good boy"
+
+00:53:03.064 --> 00:53:07.239
+And now if I run this, so look
+"Harry is a good boy" has appeared
+
+00:53:07.995 --> 00:53:12.079
+So writing 'String' become easy when I enclose
+the string in triple Single Quote(''' ''')
+
+00:53:12.349 --> 00:53:16.868
+We'll use triple Single Quote(''' ''') in our programs
+but for now let me make it normal
+
+00:53:16.916 --> 00:53:17.553
+Like this....
+
+00:53:18.690 --> 00:53:22.140
+You can use either method as  &amp; when required
+
+00:53:22.204 --> 00:53:24.926
+I've told you when to use which method
+
+00:53:25.342 --> 00:53:26.342
+Back to the notes
+
+00:53:26.859 --> 00:53:28.129
+We learned about 'Strings'
+
+00:53:28.248 --> 00:53:29.391
+Now let's talk about 'Booleans'
+
+00:53:29.464 --> 00:53:31.742
+'Booleans' means either 'True' or 'False'
+
+00:53:31.872 --> 00:53:35.812
+If I've made a talk, Either it is true or false
+nothing in between
+
+00:53:36.059 --> 00:53:38.416
+There's nothing like
+"Half wrong &amp; half right"
+
+00:53:38.481 --> 00:53:40.775
+Either it is all true or it is all false
+
+00:53:40.970 --> 00:53:45.461
+So 'Boolean' is the same in
+Python Programming Language
+
+00:53:45.768 --> 00:53:47.514
+Either it is true or false
+
+00:53:47.562 --> 00:53:50.943
+3 &gt; 5
+It is false
+
+00:53:51.322 --> 00:53:52.242
+It cannot be true
+
+00:53:52.267 --> 00:53:53.877
+Anything can either be true or false
+
+00:53:53.976 --> 00:54:00.373
+So if we ever want to deal in 2 values
+then we can use 'Boolean'
+
+00:54:00.565 --> 00:54:03.001
+Now let me show you a Boolean variable
+
+00:54:03.251 --> 00:54:05.465
+Let me create ( d )
+
+00:54:06.007 --> 00:54:07.324
+And we can write like this
+
+00:54:07.388 --> 00:54:10.832
+And I've written " True " here so
+when I'll print ( d ) so look...
+
+00:54:13.449 --> 00:54:14.592
+It'll print "True"
+
+00:54:14.617 --> 00:54:16.207
+And if I change this to "False"
+
+00:54:17.448 --> 00:54:19.337
+So look "False" will be printed
+
+00:54:19.394 --> 00:54:20.822
+So look "False" is printed here
+
+00:54:21.135 --> 00:54:24.254
+And this is what "Boolean" variables are
+
+00:54:24.520 --> 00:54:26.131
+Now what is "None" ?
+
+00:54:26.196 --> 00:54:31.721
+If you ever want to display
+"Nothing" in Python
+
+00:54:31.949 --> 00:54:36.391
+Let's suppose if I want to choose "None"
+from "True" , "False" &amp; "None"
+
+00:54:36.416 --> 00:54:38.876
+Which is neither True nor False
+which means it is unverified
+
+00:54:39.095 --> 00:54:42.483
+I'm giving a use case
+"None" can be use anywhere
+
+00:54:42.518 --> 00:54:46.788
+"None" is used to display...
+
+00:54:47.284 --> 00:54:48.538
+..."Nothing"
+
+00:54:48.563 --> 00:54:50.225
+"Nothing" is being called "None" in Python
+
+00:54:50.250 --> 00:54:52.900
+If you ever want to display "Nothing"
+
+00:54:53.031 --> 00:54:54.095
+So it is "none"
+
+00:54:54.126 --> 00:54:59.763
+When the function returns "nothing"
+so it displays that as "None"
+
+00:54:59.895 --> 00:55:06.469
+So "None" has been made a literal
+which denotes "nothing"
+
+00:55:06.539 --> 00:55:12.787
+If you ever want to display "nothing"
+so you can denote it as "None"
+
+00:55:13.143 --> 00:55:13.884
+Let's move forward
+
+00:55:13.940 --> 00:55:18.876
+Python is a fantastic language that automatically
+identifies the type of data for us
+
+00:55:19.028 --> 00:55:24.218
+If you made " a = 71" then it'll automatically
+identifies that " A " is of class 'Int'
+
+00:55:24.351 --> 00:55:31.535
+If you've made " b = 88.44 " so it'll automatically
+identify its type and stamp it as Float
+
+00:55:31.966 --> 00:55:36.529
+It is a Floating Point Number and
+I have to store it as a Float
+
+00:55:36.770 --> 00:55:41.214
+Similarly when I'll write ( name = "harry" )
+
+00:55:41.402 --> 00:55:47.013
+So it'll identifies it as a String type variable
+
+00:55:47.911 --> 00:55:52.538
+Let me tell you how you can check
+the type of a variable
+
+00:55:52.670 --> 00:55:57.321
+Let me first add a comment here
+"printing the variable"
+
+00:55:58.936 --> 00:55:59.595
+And...
+
+00:56:00.091 --> 00:56:04.393
+I've written "Printing the variables"
+and now I'll write...
+
+00:56:05.865 --> 00:56:10.063
+"Printing the type of variables"
+
+00:56:10.465 --> 00:56:14.330
+And "print-ing...."
+
+00:56:15.979 --> 00:56:18.407
+"printing"
+
+00:56:18.432 --> 00:56:22.465
+Now let me tell you about "type" function
+
+00:56:22.890 --> 00:56:27.054
+If you write something like this here
+" print(type(a)) "
+
+00:56:27.239 --> 00:56:32.358
+So "type" is a built-in function which will
+return the type of the given value
+
+00:56:32.579 --> 00:56:34.849
+( a ) is an integer...
+
+00:56:34.874 --> 00:56:35.973
+Sorry ( a ) is a string
+
+00:56:35.997 --> 00:56:37.925
+So it'll return me as a class "str"
+
+00:56:37.983 --> 00:56:41.530
+And in Python everything is an object of classes
+
+00:56:41.623 --> 00:56:44.905
+Now you'll be confused "What is class "
+"What is object"
+
+00:56:44.937 --> 00:56:49.882
+For now I'll ask you to ignore the word "Class"
+We'll learn about this later
+
+00:56:49.950 --> 00:56:51.308
+Ignore it just for now
+
+00:56:51.372 --> 00:56:55.928
+So look class "str" means it is an object of 'String' type
+Now what does Object means?
+
+00:56:55.983 --> 00:56:58.951
+It is a variable of "str" type
+just understand this for now
+
+00:56:59.089 --> 00:57:02.898
+We'll deep dive into Classes &amp; objects later
+
+00:57:03.048 --> 00:57:05.437
+Now if I run the same thing for ( b )
+
+00:57:05.503 --> 00:57:08.479
+So it won't be "Str" but "Int"
+because ( b ) is an integer
+
+00:57:08.872 --> 00:57:10.102
+Let me run it
+
+00:57:10.469 --> 00:57:13.024
+Look it is displaying Class "Int"
+"Int" for Integer
+
+00:57:13.940 --> 00:57:16.464
+Then we also have a "float" class
+
+00:57:16.650 --> 00:57:20.832
+Look what's the value in ( c ) ?
+It's 45.32
+
+00:57:20.999 --> 00:57:24.903
+And what is 45.32 ?
+
+00:57:24.930 --> 00:57:26.985
+It is a 'Float' by-default
+
+00:57:27.075 --> 00:57:30.003
+Now if I do the same with ( d )
+
+00:57:30.063 --> 00:57:31.523
+And run this program
+
+00:57:31.571 --> 00:57:33.452
+So you'll see it's type is 'None'
+
+00:57:33.477 --> 00:57:36.812
+( d ) is 'None' type
+
+00:57:37.126 --> 00:57:41.066
+So let me comment out the ( d )
+so ( d ) will become "True"
+
+00:57:41.091 --> 00:57:42.959
+So it'll be a variable of type 'boolean'
+
+00:57:42.984 --> 00:57:45.540
+So look it is printing Class 'bool' now
+
+00:57:45.648 --> 00:57:48.719
+When it was of type 'None' so it
+was printing type 'None'
+
+00:57:48.744 --> 00:57:51.667
+So I can use 'type' function in Python
+
+00:57:51.765 --> 00:57:55.035
+I can just simply print the type
+of any variable
+
+00:57:55.143 --> 00:57:57.579
+So I hope this is crystal clear to you
+
+00:57:57.714 --> 00:57:59.040
+And you understood what I told
+
+00:57:59.178 --> 00:58:06.326
+As I told you Python automatically
+identifies the type of variable
+
+00:58:06.351 --> 00:58:10.975
+For eg. '71' is an 'Integer', 88.44 is a
+'Floating Point Numbers' And "Harry" is a 'String'
+
+00:58:11.077 --> 00:58:12.672
+So it detects automatically
+
+00:58:12.784 --> 00:58:18.644
+Actually it doesn't identify but there are some rules,
+following which interpreter work behind the scenes
+
+00:58:18.785 --> 00:58:21.089
+You don't have to be tensed about that
+
+00:58:21.147 --> 00:58:26.720
+Just understand that if you write " a= 71 " in Python so
+there's no need for you to tell it is an 'Integer'
+
+00:58:27.466 --> 00:58:30.103
+It's the responsibility of Python to identify its type
+
+00:58:30.651 --> 00:58:32.659
+Now something very important
+
+00:58:33.560 --> 00:58:36.583
+Can you select any name for variable?
+
+00:58:36.642 --> 00:58:39.793
+For eg. I chose ( a ) here
+I wrote ( a = "harry" )
+
+00:58:39.908 --> 00:58:43.376
+Can I write ( 1a ) ?
+
+00:58:43.483 --> 00:58:44.324
+I'll....
+
+00:58:44.594 --> 00:58:45.951
+Look it turned red....
+
+00:58:46.208 --> 00:58:48.319
+VScode told this before me
+
+00:58:48.512 --> 00:58:52.703
+Python extension has told first that
+"there's something wrong here...
+
+00:58:52.802 --> 00:58:53.873
+...First fix it"
+
+00:58:54.208 --> 00:58:56.137
+Let's suppose I run this without fixing it
+
+00:58:56.193 --> 00:58:57.289
+So it is saying...
+
+00:58:57.425 --> 00:58:59.124
+"Invalid Syntax"
+
+00:58:59.149 --> 00:59:01.078
+What is it saying?
+"Invalid Syntax"
+
+00:59:01.152 --> 00:59:02.866
+It is saying "you've made a mistake"
+
+00:59:03.019 --> 00:59:06.511
+So you'll say you didn't make a mistake
+you just gave it a name
+
+00:59:06.792 --> 00:59:08.070
+But tell me something
+
+00:59:08.280 --> 00:59:11.581
+I wanna ask you all a question.
+Answer this question in comments
+
+00:59:12.125 --> 00:59:15.156
+Have you ever heard a name of human
+starting with number?
+
+00:59:15.181 --> 00:59:18.858
+Have you ever heard a name of human
+with "2788Ravi"
+
+00:59:19.126 --> 00:59:20.395
+"2722shankar"
+
+00:59:20.832 --> 00:59:21.975
+Have you heard of it?
+
+00:59:22.137 --> 00:59:24.352
+Or is there someone who's
+name is "2288"
+
+00:59:25.085 --> 00:59:26.823
+"2288 son, Come here have some lunch... "
+
+00:59:26.897 --> 00:59:29.286
+How will it sound?
+Quite weird
+
+00:59:29.422 --> 00:59:33.390
+It may not sound weird to someone but...
+
+00:59:33.581 --> 00:59:38.838
+But there's an in-general rule for naming
+humans in our society
+
+00:59:38.962 --> 00:59:40.827
+And there's this rule
+
+00:59:41.449 --> 00:59:45.060
+That no one's name will start with number
+Have you ever seen a man with name ( @ ) in it
+
+00:59:45.302 --> 00:59:46.437
+No one...
+
+00:59:46.518 --> 00:59:51.518
+So same like that there are some rules to name
+variables in Python Programming Language
+
+00:59:51.662 --> 00:59:54.204
+There are some rules for naming
+
+00:59:54.229 --> 00:59:57.299
+And let me tell you those rules
+
+00:59:57.509 --> 01:00:00.064
+I've written here the rules for naming
+
+01:00:00.147 --> 01:00:03.924
+A variable name can contain Alphabets,
+Digits &amp; Underscores(_)
+
+01:00:03.983 --> 01:00:07.579
+OK it can contain Alphabets,
+Digits &amp; Underscores(_)
+
+01:00:07.885 --> 01:00:13.028
+But a variable name can only starts with
+an Alphabet or an Underscore(_)
+
+01:00:13.136 --> 01:00:15.882
+Which means when you're starting
+a variable name
+
+01:00:16.076 --> 01:00:19.489
+So you can either start with an Alphabet
+or an Underscore(_)
+
+01:00:19.555 --> 01:00:24.517
+You cannot start it with a number or @
+
+01:00:25.304 --> 01:00:29.955
+So you can name it (_a) and it'll work
+
+01:00:30.023 --> 01:00:33.166
+If I replace it (_) so it'll work
+
+01:00:33.191 --> 01:00:35.255
+So let me replace it (_)
+
+01:00:35.409 --> 01:00:36.591
+I've to do it here too
+
+01:00:36.815 --> 01:00:38.410
+Or else it'll show error
+
+01:00:38.817 --> 01:00:42.671
+So if I run this so my program is working.
+
+01:00:42.696 --> 01:00:45.115
+I'll remove this (_) else it'll create
+unexpected confusion
+
+01:00:45.398 --> 01:00:46.033
+But....
+
+01:00:46.265 --> 01:00:52.051
+You understood the rules for making variables
+
+01:00:52.623 --> 01:00:54.910
+We only have looked at 2 rules till now
+let's move to the 3rd one
+
+01:00:55.261 --> 01:01:02.364
+A variable name can start with a digit
+Sorry "Cannot start with digit"
+
+01:01:02.389 --> 01:01:06.501
+I'm sorry I mentioned "can"
+But a variable name cannot start with a digit
+
+01:01:06.934 --> 01:01:12.674
+It cannot start with a digit we just tried that
+with ( 1a ) and it was throwing a syntax error
+
+01:01:13.244 --> 01:01:16.934
+No white space is allowed to use
+inside a variable name
+
+01:01:17.082 --> 01:01:23.029
+You cannot add a space in a variable name
+for eg. You can name it "a@122"
+
+01:01:23.131 --> 01:01:25.641
+Number can be in middle but not in starting
+
+01:01:25.697 --> 01:01:28.181
+So "a@122" is a valid variable name
+
+01:01:28.319 --> 01:01:31.247
+But you cannot add a space.
+It'll be wrong
+
+01:01:31.338 --> 01:01:34.242
+It is also marked as red and if I'll run it
+so look it'll throw Syntax error
+
+01:01:34.522 --> 01:01:35.610
+Look....
+
+01:01:36.566 --> 01:01:42.197
+So these are rules to create variables
+in Python programming
+
+01:01:42.222 --> 01:01:48.121
+These rules are quite similar in other programming
+language for eg. if you use C
+
+01:01:48.185 --> 01:01:51.169
+Now I've marked something with Red
+
+01:01:51.418 --> 01:01:53.338
+"Also applies to other identifiers"
+
+01:01:53.396 --> 01:01:54.436
+What is identifier?
+
+01:01:54.541 --> 01:01:59.559
+Identifier is a name of class,
+function or variable.....
+
+01:01:59.584 --> 01:02:03.523
+I'll tell you later about Class &amp; Function
+so leave this topic for later
+
+01:02:03.651 --> 01:02:07.938
+I just told you that Identifier is either
+a class, function or variable name
+
+01:02:07.963 --> 01:02:10.328
+We're only familiar with Variable name right now
+
+01:02:10.476 --> 01:02:14.214
+I don't want you to be confused by telling
+you more about Class &amp; Function
+
+01:02:14.536 --> 01:02:16.577
+Now what we'll do is...
+
+01:02:17.284 --> 01:02:19.625
+We'll look for some examples with
+the name of Variables
+
+01:02:19.803 --> 01:02:26.012
+"harry" "one8" "seven_" "_seven"
+these all are valid variable names
+
+01:02:26.360 --> 01:02:28.558
+And I want to point out one more thing here
+
+01:02:28.775 --> 01:02:32.735
+Let's suppose..... Let me invoke the
+Python Interpreter quickly
+
+01:02:32.939 --> 01:02:38.123
+If I want to explain you something very quickly in this course
+so I'll just write "python" and I'll press the 'Enter' key
+
+01:02:38.297 --> 01:02:40.329
+And I'll explain you that here
+
+01:02:40.405 --> 01:02:42.921
+So if I write " a = 34 "
+
+01:02:42.953 --> 01:02:45.223
+And " A = 67 "
+
+01:02:45.331 --> 01:02:47.434
+And if I command it to print(a)
+
+01:02:47.675 --> 01:02:49.175
+So It'll return 34
+
+01:02:49.200 --> 01:02:52.437
+And if I command it to print(A)
+so it'll return 67
+
+01:02:52.462 --> 01:02:53.624
+What does it mean?
+
+01:02:53.690 --> 01:02:57.039
+It means the variable names
+are case sensitive
+
+01:02:57.249 --> 01:03:00.987
+Which means if you've made a variable with
+uppercase &amp; second with the lowercase
+
+01:03:01.101 --> 01:03:03.585
+So they'll be considered as 2
+different variables
+
+01:03:03.699 --> 01:03:05.604
+They won't be considered same variables
+
+01:03:05.853 --> 01:03:08.424
+Let me exit this because I just
+wanted to tell you this
+
+01:03:08.848 --> 01:03:10.745
+And I haven't added this in notes
+
+01:03:10.787 --> 01:03:14.589
+But I think I should have added
+so I'll add if I got time
+
+01:03:14.776 --> 01:03:16.538
+And I'll update the notes
+
+01:03:16.665 --> 01:03:20.754
+But I think that's fine,
+I told you this through video
+
+01:03:21.321 --> 01:03:23.297
+Now let's talk about 'Operators in Python'
+
+01:03:23.539 --> 01:03:26.539
+Give a look at examples and try those on your own
+
+01:03:26.636 --> 01:03:29.747
+It'll all be cleared to you to choose variable
+
+01:03:30.284 --> 01:03:34.911
+If I talk about operators so let's talk about
+some common operators in Python
+
+01:03:34.936 --> 01:03:37.034
+There are 4 types of common
+operators in Python
+
+01:03:37.712 --> 01:03:39.815
+Arithmetic operators... Assignment operators...
+
+01:03:40.126 --> 01:03:42.071
+...Comparison operators &amp; Logical Operators
+
+01:03:42.096 --> 01:03:44.756
+So I'll quickly create a file here because
+it's an important topic
+
+01:03:45.242 --> 01:03:46.814
+I'll create a file with name...
+
+01:03:47.975 --> 01:03:50.634
+..."02_operators.py"
+
+01:03:51.401 --> 01:03:55.377
+And I'll write " a = 34 " &amp; " b = 45 "...
+
+01:03:55.582 --> 01:03:58.510
+Or let me make it simple
+let's change them to 3 &amp; 4
+
+01:03:58.783 --> 01:03:59.735
+I'll write this...
+
+01:04:00.476 --> 01:04:05.994
+If I write "The value of 3+4 is "
+
+01:04:06.389 --> 01:04:09.326
+And then if I write "3+4" like this...
+
+01:04:10.003 --> 01:04:11.590
+So if I write something like this....
+
+01:04:11.759 --> 01:04:14.298
+So the value of "3+4" will be printed
+
+01:04:14.341 --> 01:04:16.571
+This whole text that
+I've selected is a string
+
+01:04:16.719 --> 01:04:21.528
+By the way I can print as many things as
+I want by adding comma(,) in print function
+
+01:04:21.715 --> 01:04:22.946
+So I've added a comma(,) here
+
+01:04:23.091 --> 01:04:26.305
+So the output will be
+"The value of 3+4 is 7"
+
+01:04:26.643 --> 01:04:28.119
+What's the reason behind this output?
+
+01:04:28.301 --> 01:04:31.222
+Reason is, because it was printed as it is...
+
+01:04:31.685 --> 01:04:35.902
+And this was first calculated &amp; then printed
+
+01:04:35.984 --> 01:04:42.522
+As you all know that this "3+4" will printed after evaluation
+because it is not enclosed with double-quotes(" ")
+
+01:04:42.547 --> 01:04:45.962
+So it is not a 'String' and it is an 'Expression'
+and 'Expression' gets evaluated
+
+01:04:46.041 --> 01:04:48.422
+And "3+4" will result in 7
+
+01:04:48.670 --> 01:04:51.289
+"The value of 3+4 is 7" will be the output
+
+01:04:51.490 --> 01:04:53.752
+So this was the Arithmetic Operator
+
+01:04:53.944 --> 01:04:54.944
+Let me write here
+
+01:04:57.274 --> 01:05:09.940
+BTW I'll provide all the Programs, PDF, ZIP file
+&amp; Practice Sets. You'll get them all
+
+01:05:10.146 --> 01:05:11.860
+Don't be tensed about it
+
+01:05:12.005 --> 01:05:14.632
+Be with me in this course &amp; enjoy
+
+01:05:14.913 --> 01:05:21.742
+And you don't even need to write these notes these all
+are for you I'll provide you and your job is to print them
+
+01:05:21.899 --> 01:05:27.439
+Enjoy this course &amp; I hope this course will
+become very enjoyable for you
+
+01:05:27.610 --> 01:05:32.197
+We were talking about the Arithmetic Operators
+and let me tell you about more Arithmetic Operators
+
+01:05:32.340 --> 01:05:35.951
+And if I print(3-4) so "-1" should be printed
+
+01:05:36.019 --> 01:05:40.146
+And if I multiply a couple of numbers
+so I want it to print 12
+
+01:05:40.349 --> 01:05:42.722
+And if I want to divide them..
+
+01:05:42.747 --> 01:05:46.273
+And if I write (3/4) so the answer will be 0.75
+
+01:05:46.379 --> 01:05:47.418
+So 0.75 will be printed
+
+01:05:47.515 --> 01:05:52.356
+So these were the Arithmetic Operators
+"3+4=7" "3-4=-1"
+
+01:05:52.512 --> 01:05:55.496
+"3*4=12" &amp; "3/4=0.75"
+
+01:05:55.571 --> 01:05:58.339
+You may have notices that I've
+used star(*) operator
+
+01:05:58.364 --> 01:06:06.017
+In most of the programming language like Python,
+star(*) is used for the multiplication
+
+01:06:06.049 --> 01:06:08.358
+Other programming language also
+follow the same rule
+
+01:06:08.503 --> 01:06:10.210
+In most of the programming languages
+
+01:06:10.720 --> 01:06:12.974
+But we're concerned for Python right now
+
+01:06:13.262 --> 01:06:15.635
+In Python star(*) means multiplication
+
+01:06:15.798 --> 01:06:17.044
+So there's nothing to be tensed about
+
+01:06:17.228 --> 01:06:19.569
+Whenever you see a star(*) it
+means the multiplication
+
+01:06:19.594 --> 01:06:23.159
+I hope you've understood "3*4" means
+3 multiply by 4
+
+01:06:23.426 --> 01:06:28.421
+We've done all the operations and
+we've printed the answers
+
+01:06:28.572 --> 01:06:32.406
+So now have a look at 'Assignment Operators'
+What are 'Assignment Operators' ?
+
+01:06:32.544 --> 01:06:34.639
+We already have used 'Assignment Operators'
+
+01:06:36.881 --> 01:06:38.169
+Operators.....
+
+01:06:39.011 --> 01:06:42.908
+We already have use 'Assignment Operators'
+They are like....
+
+01:06:43.047 --> 01:06:45.872
+When I'll write " a = 34 "
+
+01:06:46.121 --> 01:06:48.129
+So ' a ' will contain " 34 "
+
+01:06:48.330 --> 01:06:52.324
+And now if I want to add 2 in ' a '
+
+01:06:52.424 --> 01:06:56.424
+So I can use ( += ) operator and
+it'll change ' a ' to 36
+
+01:06:56.620 --> 01:06:59.128
+This line of code will change ' a ' to 36
+
+01:06:59.265 --> 01:07:03.199
+Now if I print(a)
+
+01:07:03.469 --> 01:07:05.382
+So look the output will be 36
+
+01:07:05.522 --> 01:07:06.569
+Why 36?
+
+01:07:06.752 --> 01:07:10.283
+It is because I've added 2 in it
+
+01:07:10.399 --> 01:07:13.398
+Let me show you I've added 2 in ' a '
+
+01:07:13.529 --> 01:07:17.762
+It was 34 earlier and I've added 2 in it
+so it has become 36
+
+01:07:17.803 --> 01:07:20.692
+If I had added 12, it would have been 46.
+
+01:07:20.784 --> 01:07:22.601
+What does (+=) do?
+
+01:07:22.714 --> 01:07:25.881
+It change the number by adding the given value
+
+01:07:26.083 --> 01:07:29.115
+So it is the shortcut for addition
+
+01:07:29.372 --> 01:07:32.642
+If I write " a = 34 " and then I write ( -= )
+
+01:07:32.915 --> 01:07:38.181
+So the output will be 22 because ( 34 - 12 = 22 )
+
+01:07:38.350 --> 01:07:44.479
+So it's just the shortcut method and a
+gift from Python Programming
+
+01:07:44.713 --> 01:07:47.700
+In Python Programming you can use ( -= )
+
+01:07:47.748 --> 01:07:53.378
+Similarly you can use ( *= ) it'll multiply
+the original number with 12
+
+01:07:53.622 --> 01:07:55.519
+And you can also use ( /= )
+
+01:07:55.647 --> 01:07:59.528
+It'll print whatever the result will be,
+after dividing original number with 12
+
+01:07:59.845 --> 01:08:03.226
+Now if I print this so the value of
+( a ) will be quite weird
+
+01:08:03.454 --> 01:08:06.755
+The value of ( a ) will be....
+
+01:08:06.781 --> 01:08:15.552
+[34 - 12 (12)/12 ] = 22
+And I got 22
+
+01:08:15.753 --> 01:08:17.673
+Now why I got "22.0" ?
+
+01:08:17.809 --> 01:08:23.316
+Because when I divided it with 12 so
+I got the floating point value
+
+01:08:23.437 --> 01:08:27.643
+And in Python Programming whenever
+you divide 22 with 2
+
+01:08:27.694 --> 01:08:29.861
+Or 44 divided by 2
+
+01:08:29.897 --> 01:08:32.063
+So always got a Floating point Number
+
+01:08:32.095 --> 01:08:35.369
+Let me show you if I write "Python"
+and if I divide 33 with 3
+
+01:08:35.449 --> 01:08:40.378
+Which is divisible so I'll get 11.0
+which is a floating Point Number
+
+01:08:40.677 --> 01:08:44.558
+These are the things you've to
+note for Python
+
+01:08:44.673 --> 01:08:50.038
+If you use a different Programming language or
+you've plan to learn different language in future
+
+01:08:50.221 --> 01:08:52.007
+So these were the assignment operators
+
+01:08:52.081 --> 01:08:54.247
+Now what does Comparison Operators do?
+
+01:08:54.376 --> 01:09:00.688
+They compare the two entities and
+tell us if this is true or false
+
+01:09:00.811 --> 01:09:04.557
+For eg. If I write comparison operator here
+
+01:09:06.713 --> 01:09:13.599
+And if I write b = 4&gt;7 And I'll also
+add brackets b = (4&gt;7)
+
+01:09:14.406 --> 01:09:18.077
+If ( 4&gt;7 ) is true so...
+
+01:09:18.493 --> 01:09:21.364
+...I'll get "True" printed
+
+01:09:21.601 --> 01:09:24.213
+Or if it is false so I'll get "False" printed
+
+01:09:24.601 --> 01:09:27.270
+So look I got the "False" printed
+because it was false
+
+01:09:27.447 --> 01:09:30.196
+But if I change this to ( 14&gt;7 )
+
+01:09:30.318 --> 01:09:32.331
+So I'll got "True" because it is true
+
+01:09:32.496 --> 01:09:36.311
+Comparison Operators returns 'Boolean'
+
+01:09:36.721 --> 01:09:41.638
+And if I add ( &gt;= )
+so it means either ( &gt; ) or ( = )
+
+01:09:41.667 --> 01:09:45.504
+So it also is 'True'
+( 14 &gt;= 7 ) will be true
+
+01:09:45.663 --> 01:09:49.617
+Because one out of 2 is 'True'
+which is (14 &gt; 7)
+
+01:09:49.947 --> 01:09:52.667
+But if I change this to ( &lt;= ) so the
+output will be 'False'
+
+01:09:53.877 --> 01:09:58.428
+Let me list all the operators I
+remember, for you here
+
+01:09:58.637 --> 01:10:00.202
+There are many other operators
+
+01:10:00.490 --> 01:10:03.780
+And you don't have to memorize
+all these operators
+
+01:10:04.089 --> 01:10:05.231
+Let me tell you some important operators
+
+01:10:05.267 --> 01:10:10.522
+( == ) means if 14 = 7 then it'll be true
+
+01:10:10.595 --> 01:10:14.757
+Here 14 ≠ 7, so 'False' will be printed
+
+01:10:15.288 --> 01:10:18.174
+Similarly if I change this to...
+
+01:10:18.594 --> 01:10:21.538
+...(14 != 7 ) which is a true statement
+
+01:10:21.666 --> 01:10:22.532
+What will happen?...
+
+01:10:23.166 --> 01:10:26.367
+( 14 != 7 ) is true so 'True' has been printed
+
+01:10:26.403 --> 01:10:31.936
+And all these extra text is because of
+the program I've written
+
+01:10:32.519 --> 01:10:36.490
+Many of you ask me in the comments "how
+I comment out the line so quickly"
+
+01:10:36.527 --> 01:10:38.352
+So I use ( Ctrl + / ) for this
+
+01:10:38.445 --> 01:10:42.168
+And I use the same key to uncomment ( Ctrl + / )
+
+01:10:42.538 --> 01:10:45.842
+I use these keys for commenting
+&amp; uncommenting the lines
+
+01:10:46.645 --> 01:10:47.757
+I hope this was helpful
+
+01:10:47.879 --> 01:10:50.556
+( 14 != 7 ) will print 'True'
+
+01:10:50.836 --> 01:10:56.282
+And I've told you about the mostly used
+Comparison Operators here
+
+01:10:56.640 --> 01:10:58.241
+Now what are Logical Operators?
+
+01:10:58.363 --> 01:11:02.707
+Logical Operators contains 'And' , 'Or' &amp; 'Not
+
+01:11:02.899 --> 01:11:07.854
+There are more but these are
+the most commonly use
+
+01:11:08.096 --> 01:11:11.715
+Now these Logical Operators
+operates on Booleans
+
+01:11:11.802 --> 01:11:12.747
+Let me tell you
+
+01:11:13.502 --> 01:11:15.530
+I'll write here...
+
+01:11:17.260 --> 01:11:18.385
+"Logical Operators"
+
+01:11:18.731 --> 01:11:21.696
+Let's suppose we've 2 Boolean variables
+
+01:11:22.170 --> 01:11:24.616
+I'll make a "bool1" and I'll make it 'true'
+
+01:11:25.077 --> 01:11:28.309
+And I'll create a "bool2" and I'll make it 'False'
+
+01:11:29.036 --> 01:11:30.677
+If I print it...
+
+01:11:30.844 --> 01:11:35.901
+And if I write
+"The value of bool1 and bool2 is" ,
+
+01:11:36.644 --> 01:11:40.411
+And if I add a bracket....
+
+01:11:41.174 --> 01:11:43.526
+And in that bracket I'll write
+( bool1 and bool2 )
+
+01:11:44.153 --> 01:11:48.200
+So look 'False' is being printed
+
+01:11:48.846 --> 01:11:50.823
+Now how is it calculated?
+
+01:11:50.952 --> 01:11:53.693
+Similarly I can do this for 'Or'
+
+01:11:54.089 --> 01:11:56.199
+And I can do the same for not
+
+01:11:56.224 --> 01:12:02.716
+But 'Not' is used for a single variable
+
+01:12:03.034 --> 01:12:05.407
+So here you can use 'Not'
+
+01:12:05.432 --> 01:12:08.119
+And when you'll run "Not bool2" so
+its opposite will be printed
+
+01:12:08.485 --> 01:12:11.025
+Which 'True' will be printed
+
+01:12:11.297 --> 01:12:14.075
+So I'll write ( not bool1 ) here
+
+01:12:14.329 --> 01:12:16.703
+"The value of not bool2 is"
+
+01:12:17.308 --> 01:12:19.018
+And here I'll change it to 'or'
+
+01:12:19.694 --> 01:12:22.025
+Now how they works, let me tell you
+
+01:12:22.817 --> 01:12:25.018
+If you are not familiar with Boolean algebra
+
+01:12:25.385 --> 01:12:28.898
+So it's the topic of Boolean algebra
+
+01:12:29.012 --> 01:12:30.468
+But let me give you a small hint
+
+01:12:30.512 --> 01:12:33.831
+'And' return 'True' only when 
+both these 2 are true
+
+01:12:34.064 --> 01:12:37.026
+And it'll return false in all the other cases
+
+01:12:37.051 --> 01:12:41.852
+Here, one is true and another one is false
+so it is returning false
+
+01:12:42.262 --> 01:12:43.262
+And.....
+
+01:12:43.502 --> 01:12:46.915
+If either of two is true so it'll return 'True'
+
+01:12:48.292 --> 01:12:54.088
+You can add any value, If either of two is true
+so it'll return 'True' else it'll return 'False'
+
+01:12:54.381 --> 01:12:55.722
+What does 'Not' function do?
+
+01:12:55.866 --> 01:12:57.192
+It reverses the output
+
+01:12:57.377 --> 01:13:00.012
+If the output is true so it'll return 'False'
+And vice versa
+
+01:13:00.070 --> 01:13:02.149
+You may find this complex
+
+01:13:02.329 --> 01:13:04.416
+So you can skip it safely
+
+01:13:04.568 --> 01:13:07.901
+But you must be aware about
+the Logical Operators
+
+01:13:08.621 --> 01:13:10.264
+There's something named 'And' &amp; 'Or'
+
+01:13:10.663 --> 01:13:16.522
+I'll suggest you to practice this &amp; you can also rewind
+the video if you didn't understand quite well
+
+01:13:16.688 --> 01:13:21.307
+But for now you can skip it because I'll repeat this one
+more time when I'll explain (If/Else) function
+
+01:13:21.407 --> 01:13:22.923
+And you'll get to know it again
+
+01:13:23.076 --> 01:13:25.472
+'And' is called 'Or' in Hindi
+
+01:13:25.665 --> 01:13:27.927
+And 'Or' is called 'Ya' in Hindi
+
+01:13:28.017 --> 01:13:29.414
+Either this or this
+
+01:13:29.542 --> 01:13:31.641
+If one of either 2 is true so it'll return 'True'
+
+01:13:31.689 --> 01:13:36.700
+'And' means I'm referring that 'bool1' &amp; 'bool2'
+both must be true
+
+01:13:36.846 --> 01:13:39.188
+Or the output will be false in
+rest of the cases
+
+01:13:39.754 --> 01:13:41.397
+As you can see here the output is 'False'
+
+01:13:41.495 --> 01:13:43.575
+Here, one from these 2 was true
+so the output is 'True'
+
+01:13:43.887 --> 01:13:47.093
+'bool2' was false so the output was
+reversed and it became 'True'
+
+01:13:47.204 --> 01:13:50.346
+So this is how this program is functioning
+
+01:13:50.421 --> 01:13:52.786
+I hope this thing is cleared to you
+
+01:13:52.890 --> 01:13:55.080
+I hope you understood Logical Operators
+
+01:13:57.118 --> 01:14:00.904
+Now we'll talk about
+Type Casting &amp; Type Functioning
+
+01:14:00.996 --> 01:14:05.992
+"What is Type Casting &amp; Type Functioning? "
+And why we use it?
+
+01:14:06.017 --> 01:14:08.415
+So pay attention on my words
+
+01:14:08.824 --> 01:14:13.852
+I already have told you that the
+variables are like containers
+
+01:14:13.877 --> 01:14:19.190
+When we created our first file, we learned
+that if we are creating an Integer...
+
+01:14:19.354 --> 01:14:25.086
+So we write " a = 123 " or " b = 345 " and it
+automatically gets detected as an Integer
+
+01:14:25.505 --> 01:14:28.385
+But when I write " b = 345 "
+
+01:14:28.756 --> 01:14:32.041
+So I also want to make it as a
+'Floating Point Number'
+
+01:14:32.066 --> 01:14:36.989
+Which means I want to store it as "345.0"
+and as a 'Float Number'
+
+01:14:37.669 --> 01:14:39.019
+So am I unable to do this?
+
+01:14:39.481 --> 01:14:41.290
+This is what we do with Type Casting
+
+01:14:41.451 --> 01:14:43.800
+And Type Casting was made to do this
+
+01:14:44.368 --> 01:14:47.337
+To explain you Type Casting
+I'll create a new program
+
+01:14:47.458 --> 01:14:52.246
+And I'll name it "03_typecasting.py"
+
+01:14:53.349 --> 01:14:56.968
+To explain you Type Casting I'll print...
+
+01:14:58.304 --> 01:15:00.614
+"a = 34343"
+
+01:15:01.470 --> 01:15:05.765
+If you think this is an 'Integer'.
+So you're wrong
+
+01:15:05.911 --> 01:15:08.776
+It is not an 'Integer'
+but a 'String' in Double-Quote(" ")
+
+01:15:09.082 --> 01:15:12.479
+Yes, the number in this Double-Quote(" ")
+is a valid 'Integer'
+
+01:15:12.705 --> 01:15:15.490
+But isn't 'a' a 'String'?
+
+01:15:15.570 --> 01:15:16.665
+Yes it is
+
+01:15:16.789 --> 01:15:20.003
+It is not an 'Integer' you can print
+its type if you want
+
+01:15:20.108 --> 01:15:22.267
+So you can firstly print a's type
+
+01:15:22.468 --> 01:15:25.341
+And you'll get to know that it is a 'String'
+
+01:15:25.528 --> 01:15:27.338
+Class = 'Str' Hence confirmed
+
+01:15:27.565 --> 01:15:28.930
+Suppose you don't do this...
+
+01:15:29.153 --> 01:15:36.767
+And you mistakenly prints any number in ' a '
+It can either be 45, 345 or 5
+
+01:15:37.069 --> 01:15:43.833
+And you expect it to return the output 3539
+because the sum of 3534 &amp; 5 is 3539
+
+01:15:44.198 --> 01:15:46.858
+It'll be your wrong perception if you expect this
+
+01:15:46.932 --> 01:15:49.614
+Because if you try to add an 'Int' in an 'Str'
+
+01:15:49.639 --> 01:15:53.447
+So it'll ask you why you're trying
+to add an 'Int' in an 'Str'.
+
+01:15:53.495 --> 01:15:54.654
+What's wrong with you?
+
+01:15:54.989 --> 01:15:57.116
+This is what your Python
+Interpreter is asking you
+
+01:15:57.348 --> 01:16:01.078
+So you'll say "what should I do, I want 3539"
+
+01:16:01.171 --> 01:16:02.497
+What should I do for that?
+
+01:16:02.800 --> 01:16:07.165
+So your Python interpreter will suggest
+you to do Type casting
+
+01:16:07.453 --> 01:16:11.596
+Which you should change change
+a's type from 'int' to 'str'
+

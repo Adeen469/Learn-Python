@@ -1,0 +1,1020 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.840
+In my last video, I told you about
+Abstraction and Incapsulation.
+
+00:00:03.840 --> 00:00:06.840
+We had completed many more concepts there.
+
+00:00:06.840 --> 00:00:12.295
+We had seen what is the class, the static
+method, the constructor, what is the
+
+00:00:12.295 --> 00:00:14.840
+meaning of self, we had seen everything.
+
+00:00:14.840 --> 00:00:17.340
+Now I will explain you the concepts of
+inheritance.
+
+00:00:17.340 --> 00:00:20.840
+First of all, let me talk about the basics
+of inheritance.
+
+00:00:20.840 --> 00:00:25.340
+If you have studied the science of
+inheritance, you would know.
+
+00:00:25.340 --> 00:00:27.640
+Anuvanshikta is also mentioned in Hindi.
+
+00:00:27.640 --> 00:00:33.640
+This means that parents and mothers are
+good at giving birth to children.
+
+00:00:33.640 --> 00:00:35.640
+Your parents are good at giving birth to
+children.
+
+00:00:35.640 --> 00:00:39.640
+Suppose your father is an engineer and
+your father is good at maths.
+
+00:00:39.640 --> 00:00:41.640
+You too will be good at maths.
+
+00:00:41.640 --> 00:00:45.640
+If your father has a thin nose, then you
+too will have a thin nose.
+
+00:00:45.640 --> 00:00:48.640
+If your father has a lot of fairies, then
+you too may have a lot of fairies.
+
+00:00:48.640 --> 00:00:52.418
+If your father has no hair, then it is
+possible that the child does not have a
+
+00:00:52.418 --> 00:00:52.818
+hair.
+
+00:00:52.828 --> 00:00:56.640
+This is what happens in object-oriented
+programming.
+
+00:00:56.640 --> 00:01:00.926
+In object-oriented programming,
+inheritance means that you copy the class
+
+00:01:00.926 --> 00:01:02.640
+and add more things.
+
+00:01:02.640 --> 00:01:04.640
+Let me show you a new file here.
+
+00:01:04.640 --> 00:01:06.640
+Let me show you the meaning of
+inheritance.
+
+00:01:06.640 --> 00:01:10.640
+We will read the three types of
+inheritance.
+
+00:01:10.640 --> 00:01:12.640
+I will make a class with 7.py.
+
+00:01:12.640 --> 00:01:16.640
+I will copy the two methods I have made
+here.
+
+00:01:16.640 --> 00:01:19.640
+We made an employee class.
+
+00:01:19.640 --> 00:01:23.640
+We made a class variable number of leaves
+in the employee class.
+
+00:01:23.640 --> 00:01:27.640
+We initialized name, salary and role by
+making a constructor.
+
+00:01:27.640 --> 00:01:31.640
+To see what is in the object, we made a
+function called print details.
+
+00:01:31.640 --> 00:01:33.640
+We made a function of change leaves.
+
+00:01:33.640 --> 00:01:35.640
+There was a class method.
+
+00:01:35.640 --> 00:01:39.640
+We made a form-class method which was
+working as an alternative constructor.
+
+00:01:39.640 --> 00:01:41.640
+I made a false static method called
+print-good.
+
+00:01:41.640 --> 00:01:47.640
+We made two objects called Harry and
+Rohan.
+
+00:01:47.640 --> 00:01:49.640
+We made these two objects.
+
+00:01:49.640 --> 00:01:51.640
+Let me show you the concept of
+inheritance.
+
+00:01:51.640 --> 00:01:56.640
+Let's say that Harry and Rohan do
+programming.
+
+00:01:56.640 --> 00:02:01.640
+Let's say that Rohan also does
+programming.
+
+00:02:01.640 --> 00:02:04.640
+Let's say that I am a class programmer.
+
+00:02:04.640 --> 00:02:08.640
+I want a programmer to be an employee.
+
+00:02:08.640 --> 00:02:11.640
+But I want to add some other things to the
+programmer.
+
+00:02:11.640 --> 00:02:17.640
+I want to tell the language and then I can
+tell the language.
+
+00:02:17.640 --> 00:02:22.640
+Or to tell the programmer how much salary
+will be paid by the programmer.
+
+00:02:22.640 --> 00:02:25.640
+We can add more things to the programmer.
+
+00:02:25.640 --> 00:02:27.640
+Like an employee class.
+
+00:02:27.640 --> 00:02:32.640
+One of the very hard methods I have to do
+is..
+
+00:02:32.640 --> 00:02:33.640
+Copy the character.
+
+00:02:33.640 --> 00:02:35.640
+Paste it here.
+
+00:02:35.640 --> 00:02:36.640
+And modify it.
+
+00:02:36.640 --> 00:02:38.640
+But what is the problem in doing it?
+
+00:02:38.640 --> 00:02:40.640
+It is really important to understand this.
+
+00:02:40.640 --> 00:02:45.801
+If I copy it from the employee and paste
+it, the biggest problem is that the
+
+00:02:45.801 --> 00:02:50.640
+concept of code reusability is that we
+have finished it and we have shot it.
+
+00:02:50.640 --> 00:02:55.011
+I don't want to repeat my code, so I will
+not accept any method in which the
+
+00:02:55.011 --> 00:02:58.869
+employee's code will come in the
+programmer and the one I am going to add
+
+00:02:58.869 --> 00:02:59.640
+will also come.
+
+00:02:59.640 --> 00:03:01.640
+So for this we do inheritance.
+
+00:03:01.640 --> 00:03:07.240
+What I am going to do here is single
+inheritance. Single inheritance means one
+
+00:03:07.240 --> 00:03:09.640
+class is inheriting from one class.
+
+00:03:09.640 --> 00:03:13.640
+Here the programmer class is inheriting
+from the employee class.
+
+00:03:13.640 --> 00:03:16.640
+So what will I do here? I will write
+employee.
+
+00:03:16.640 --> 00:03:22.640
+So the programmer has inherited all the
+attributes of the employee.
+
+00:03:22.640 --> 00:03:24.640
+Now I will write pass.
+
+00:03:24.640 --> 00:03:28.640
+Now I will make Harry and Rohan the
+programmer of the employee.
+
+00:03:28.640 --> 00:03:32.405
+Now I will show you that the employee
+class will work the same way it was
+
+00:03:32.405 --> 00:03:32.805
+working.
+
+00:03:32.815 --> 00:03:35.640
+So here I will run this program, so
+obviously there will be no error.
+
+00:03:35.640 --> 00:03:37.640
+Because we have only made a new class.
+
+00:03:37.640 --> 00:03:39.640
+We have not scattered the old class.
+
+00:03:39.640 --> 00:03:41.640
+Now let's do one thing.
+
+00:03:41.640 --> 00:03:44.640
+Here we will make Harry and Rohan and make
+one more.
+
+00:03:44.640 --> 00:03:47.640
+Shubham will be our programmer.
+
+00:03:47.640 --> 00:03:50.640
+And we will keep Harry as a regular
+employee.
+
+00:03:50.640 --> 00:03:53.640
+Shubham and I will do its salary.
+
+00:03:53.640 --> 00:03:55.640
+I will do a little more salary.
+
+00:03:56.640 --> 00:03:58.640
+And this is the programmer.
+
+00:03:58.640 --> 00:04:00.640
+This is the role of the programmer.
+
+00:04:03.640 --> 00:04:05.640
+And here I will make it in the name of
+Karan.
+
+00:04:05.640 --> 00:04:07.640
+Karan is equal to programmer.
+
+00:04:09.640 --> 00:04:11.640
+And after that I will write Karan.
+
+00:04:11.640 --> 00:04:15.640
+And why am I doing wrong in the spelling
+of programmer.
+
+00:04:15.640 --> 00:04:17.640
+I have put an extra programmer.
+
+00:04:17.640 --> 00:04:19.640
+And here I will write Karan.
+
+00:04:19.640 --> 00:04:22.640
+And let's do a little more salary than
+Shubham.
+
+00:04:22.640 --> 00:04:24.640
+I will do 777 in the salary.
+
+00:04:24.640 --> 00:04:26.640
+And here I will write programmer.
+
+00:04:26.640 --> 00:04:29.640
+Now I have made Shubham and Karan as a
+programmer.
+
+00:04:29.640 --> 00:04:32.640
+Obviously there will be no error if I run
+it.
+
+00:04:32.640 --> 00:04:35.640
+Suppose I want to add something else in
+the programmer.
+
+00:04:35.640 --> 00:04:39.640
+First I want to add a method in the
+programmer.
+
+00:04:39.640 --> 00:04:43.640
+Which will print all the details of the
+programmer.
+
+00:04:43.640 --> 00:04:47.640
+So I will write def and I will write print
+prog.
+
+00:04:47.640 --> 00:04:50.640
+That is print the details of the
+programmer.
+
+00:04:50.640 --> 00:04:52.640
+And what will I do here?
+
+00:04:52.640 --> 00:04:54.640
+I will remove the pass.
+
+00:04:54.640 --> 00:04:57.640
+Because I wrote pass because I did not
+implement anything.
+
+00:04:57.640 --> 00:05:01.640
+Suppose the employee has all the qualities
+of the programmer.
+
+00:05:01.640 --> 00:05:03.640
+Along with that there is a function called
+print prog.
+
+00:05:03.640 --> 00:05:05.640
+So what will he do?
+
+00:05:05.640 --> 00:05:06.640
+He will write here.
+
+00:05:06.640 --> 00:05:08.640
+Programmer's name is
+
+00:05:08.640 --> 00:05:10.640
+Programmer's name is
+
+00:05:10.640 --> 00:05:11.640
+Salve.name
+
+00:05:11.640 --> 00:05:13.640
+Salary is salary and role is
+
+00:05:13.640 --> 00:05:14.640
+Salve.role.
+
+00:05:14.640 --> 00:05:16.640
+So if I run it rightly then there will be
+no error.
+
+00:05:16.640 --> 00:05:18.640
+But if I print now
+
+00:05:18.640 --> 00:05:21.640
+and then I will have to print
+
+00:05:21.640 --> 00:05:22.640
+because I am returning.
+
+00:05:22.640 --> 00:05:25.640
+And I will run print prog here.
+
+00:05:25.640 --> 00:05:27.640
+I will run it on Karan.
+
+00:05:27.640 --> 00:05:29.640
+So I will write karan.printprog
+
+00:05:29.640 --> 00:05:31.640
+printprog
+
+00:05:31.640 --> 00:05:33.640
+Now see what I can run on it.
+
+00:05:33.640 --> 00:05:34.640
+He is telling me.
+
+00:05:34.640 --> 00:05:37.640
+He is saying that Karan can run print
+good.
+
+00:05:37.640 --> 00:05:38.640
+Who can get it from the employee.
+
+00:05:38.640 --> 00:05:40.640
+He can run print details.
+
+00:05:40.640 --> 00:05:41.640
+Who can get it from the employee.
+
+00:05:41.640 --> 00:05:43.640
+Who can run print prog.
+
+00:05:43.640 --> 00:05:45.640
+Who can get it from his programmer.
+
+00:05:45.640 --> 00:05:47.640
+So what do you want to do?
+
+00:05:47.640 --> 00:05:49.640
+I want to run print prog.
+
+00:05:49.640 --> 00:05:51.640
+And as soon as I will run it
+
+00:05:51.640 --> 00:05:52.640
+Now see what he is saying.
+
+00:05:52.640 --> 00:05:54.640
+Programmer's name is karan
+
+00:05:54.640 --> 00:05:55.640
+Salary777
+
+00:05:55.640 --> 00:05:56.640
+And role is programmer.
+
+00:05:56.640 --> 00:05:59.640
+This does not mean that I cannot run the
+function of the employee.
+
+00:05:59.640 --> 00:06:01.640
+I can run print details too.
+
+00:06:01.640 --> 00:06:03.640
+I will run it and show you.
+
+00:06:03.640 --> 00:06:05.640
+If I run print details here.
+
+00:06:05.640 --> 00:06:06.640
+I can run print details too.
+
+00:06:06.640 --> 00:06:08.640
+He will say that name is karan
+
+00:06:08.640 --> 00:06:09.640
+Salary777
+
+00:06:09.640 --> 00:06:11.640
+And role is programmer.
+
+00:06:11.640 --> 00:06:14.640
+So what is here is that I have made a
+different class.
+
+00:06:14.640 --> 00:06:16.640
+Programmer's name is
+
+00:06:16.640 --> 00:06:19.640
+All the methods and attributes are from
+the employee.
+
+00:06:19.640 --> 00:06:21.640
+And along with that
+
+00:06:21.640 --> 00:06:23.640
+I am adding more things.
+
+00:06:23.640 --> 00:06:26.640
+Now I want to add a new method.
+
+00:06:26.640 --> 00:06:28.640
+And I want to add a new list too.
+
+00:06:28.640 --> 00:06:30.640
+So what will I do here?
+
+00:06:30.640 --> 00:06:32.640
+I will make a constructor of it.
+
+00:06:32.640 --> 00:06:35.640
+I will write def underscore underscore
+
+00:06:35.640 --> 00:06:36.640
+In it.
+
+00:06:36.640 --> 00:06:38.640
+I will make it in it.
+
+00:06:38.640 --> 00:06:40.640
+And I will make a constructor of it.
+
+00:06:40.640 --> 00:06:42.640
+And along with making a constructor of it.
+
+00:06:42.640 --> 00:06:43.640
+What will I do here?
+
+00:06:43.640 --> 00:06:45.640
+As soon as it will be constructed.
+
+00:06:45.640 --> 00:06:47.640
+First of all, it will take 3 arguments.
+
+00:06:47.640 --> 00:06:49.640
+So don't take 3 arguments.
+
+00:06:49.640 --> 00:06:51.640
+That means this constructor
+
+00:06:51.640 --> 00:06:53.640
+will work like that.
+
+00:06:53.640 --> 00:06:55.640
+I will copy it.
+
+00:06:55.640 --> 00:06:57.640
+And paste it here.
+
+00:06:57.640 --> 00:06:59.640
+I am going to take the same argument.
+
+00:06:59.640 --> 00:07:01.640
+But I want to take another argument here.
+
+00:07:01.640 --> 00:07:03.640
+I want to take the list of languages.
+
+00:07:03.640 --> 00:07:05.640
+Which languages are available to the
+programmer.
+
+00:07:05.640 --> 00:07:07.640
+What will I do to do this?
+
+00:07:07.640 --> 00:07:09.640
+First of all I will do this.
+
+00:07:09.640 --> 00:07:11.640
+I will print name, salary and role.
+
+00:07:11.640 --> 00:07:13.640
+So I will copy and paste it here.
+
+00:07:13.640 --> 00:07:15.640
+But no.
+
+00:07:15.640 --> 00:07:17.640
+No, no, no.
+
+00:07:17.640 --> 00:07:19.640
+We will not shoot the concept of code
+reusability.
+
+00:07:19.640 --> 00:07:21.640
+We will use super here.
+
+00:07:21.640 --> 00:07:23.640
+What does super mean?
+
+00:07:23.640 --> 00:07:25.640
+I will tell you.
+
+00:07:25.640 --> 00:07:27.640
+Super means that run any
+
+00:07:27.640 --> 00:07:29.640
+function of the super class
+
+00:07:29.640 --> 00:07:31.640
+of the instructor.
+
+00:07:31.640 --> 00:07:33.640
+So I am going to tell you
+
+00:07:33.640 --> 00:07:35.640
+some more details about it.
+
+00:07:35.640 --> 00:07:37.640
+But just understand that
+
+00:07:37.640 --> 00:07:39.640
+I want to make another variable here.
+
+00:07:39.640 --> 00:07:41.640
+So I can make this
+
+00:07:41.640 --> 00:07:43.640
+and after making another constructor
+
+00:07:43.640 --> 00:07:45.640
+I can run the old constructor
+
+00:07:45.640 --> 00:07:47.640
+like this. But I will not use
+
+00:07:47.640 --> 00:07:49.640
+super here.
+
+00:07:49.640 --> 00:07:51.640
+I will tell you in the coming time.
+
+00:07:51.640 --> 00:07:53.640
+Now I will copy it.
+
+00:07:53.640 --> 00:07:55.640
+But I am pasting this copy
+
+00:07:55.640 --> 00:07:57.640
+with Chitaavani.
+
+00:07:57.640 --> 00:07:59.640
+I will tell you about overriding
+
+00:07:59.640 --> 00:08:01.640
+in the coming videos.
+
+00:08:01.640 --> 00:08:03.640
+And when I will tell you about overriding
+
+00:08:03.640 --> 00:08:05.640
+I will clear this thing.
+
+00:08:05.640 --> 00:08:07.640
+That why it is necessary to use the super
+keyword here.
+
+00:08:07.640 --> 00:08:09.640
+And what does super do?
+
+00:08:09.640 --> 00:08:11.640
+I will write
+
+00:08:11.640 --> 00:08:13.640
+self.languages is equal to
+
+00:08:13.640 --> 00:08:15.640
+languages.
+
+00:08:15.640 --> 00:08:17.640
+And whenever I will make
+
+00:08:17.640 --> 00:08:19.640
+the object of this programmer.
+
+00:08:19.640 --> 00:08:21.640
+So I will put a list here.
+
+00:08:21.640 --> 00:08:23.640
+And in the list I will write
+
+00:08:23.640 --> 00:08:25.640
+python.
+
+00:08:25.640 --> 00:08:27.640
+This is python.
+
+00:08:27.640 --> 00:08:29.640
+And I will write
+
+00:08:29.640 --> 00:08:31.640
+python.
+
+00:08:31.640 --> 00:08:33.640
+Now I will run it.
+
+00:08:33.640 --> 00:08:35.640
+I did it like this.
+
+00:08:35.640 --> 00:08:37.640
+I did the employee object.
+
+00:08:37.640 --> 00:08:39.640
+I will give the structure.
+
+00:08:39.640 --> 00:08:41.640
+But how did I initialize these two?
+
+00:08:41.640 --> 00:08:43.640
+I had to give another argument to
+initialize these two.
+
+00:08:43.640 --> 00:08:45.640
+Why? Because the
+
+00:08:45.640 --> 00:08:47.640
+unit of it is different.
+
+00:08:47.640 --> 00:08:49.640
+The unit of it was different.
+
+00:08:49.640 --> 00:08:51.640
+So it is called call to unit of super
+class.
+
+00:08:51.640 --> 00:08:53.640
+It is giving me a warning.
+
+00:08:53.640 --> 00:08:55.640
+It is saying that you have to run
+
+00:08:55.640 --> 00:08:57.640
+the old unit.
+
+00:08:57.640 --> 00:08:59.640
+But it is not running. So it is giving me
+a warning.
+
+00:08:59.640 --> 00:09:01.640
+But even if I don't run it
+
+00:09:01.640 --> 00:09:03.640
+it will still work.
+
+00:09:03.640 --> 00:09:05.640
+Now I know the details of this
+
+00:09:05.640 --> 00:09:07.640
+I will add more things in it.
+
+00:09:07.640 --> 00:09:09.640
+The languages are written.
+
+00:09:09.640 --> 00:09:11.640
+Languages are.
+
+00:09:11.640 --> 00:09:13.640
+And I will do the work.
+
+00:09:13.640 --> 00:09:15.640
+I will print the same list.
+
+00:09:15.640 --> 00:09:17.640
+Self.languages.
+
+00:09:17.640 --> 00:09:19.640
+Now I will run it.
+
+00:09:19.640 --> 00:09:21.640
+You can see here.
+
+00:09:21.640 --> 00:09:23.640
+I will run the programmer function.
+
+00:09:23.640 --> 00:09:25.640
+So I should have run the printprog.
+
+00:09:25.640 --> 00:09:27.640
+I will run the printprog.
+
+00:09:27.640 --> 00:09:29.640
+So here it is saying languages are python.
+
+00:09:29.640 --> 00:09:31.640
+Like I have run the
+
+00:09:31.640 --> 00:09:33.640
+printprog of karan here.
+
+00:09:33.640 --> 00:09:35.640
+If I change it.
+
+00:09:35.640 --> 00:09:37.640
+I will write c++ in it.
+
+00:09:37.640 --> 00:09:39.640
+I will write cpp.
+
+00:09:39.640 --> 00:09:41.640
+And I will run it.
+
+00:09:41.640 --> 00:09:43.640
+Like I will run it.
+
+00:09:43.640 --> 00:09:45.640
+Python and cpp are here.
+
+00:09:45.640 --> 00:09:47.640
+So in this video we saw how
+
+00:09:47.640 --> 00:09:49.640
+inheritance is done.
+
+00:09:49.640 --> 00:09:51.640
+First we saw what is inheritance.
+
+00:09:51.640 --> 00:09:53.640
+Then we saw how single level
+
+00:09:53.640 --> 00:09:55.640
+inheritance is done.
+
+00:09:55.640 --> 00:09:57.640
+It is also called single inheritance.
+
+00:09:57.640 --> 00:09:59.640
+And I have shown you single inheritance.
+
+00:09:59.640 --> 00:10:01.640
+You can practice this.
+
+00:10:01.640 --> 00:10:03.640
+I have made another constructor here.
+
+00:10:03.640 --> 00:10:05.640
+I have not given you the idea
+
+00:10:05.640 --> 00:10:07.640
+that I will tell you what is the right way
+
+00:10:07.640 --> 00:10:09.640
+to do this.
+
+00:10:09.640 --> 00:10:11.640
+But I have just told you how
+
+00:10:11.640 --> 00:10:13.640
+it can be done.
+
+00:10:13.640 --> 00:10:15.640
+Just to explain the concept.
+
+00:10:15.640 --> 00:10:17.640
+So basically what we do.
+
+00:10:17.640 --> 00:10:19.640
+We can run the constructor
+
+00:10:19.640 --> 00:10:21.640
+and do the work.
+
+00:10:21.640 --> 00:10:23.640
+We call it.
+
+00:10:23.640 --> 00:10:25.640
+We do it from super.
+
+00:10:25.640 --> 00:10:27.640
+We call the constructor of super class.
+
+00:10:27.640 --> 00:10:29.640
+I will tell you later.
+
+00:10:29.640 --> 00:10:31.640
+We have changed the constructor
+
+00:10:31.640 --> 00:10:33.640
+in the new class.
+
+00:10:33.640 --> 00:10:35.640
+And we have added a new method.
+
+00:10:35.640 --> 00:10:37.640
+Here we could add a new class
+
+00:10:37.640 --> 00:10:39.640
+variable.
+
+00:10:39.640 --> 00:10:41.640
+I want to change the number
+
+00:10:41.640 --> 00:10:43.640
+of leaves.
+
+00:10:43.640 --> 00:10:45.640
+I want to do 56.
+
+00:10:45.640 --> 00:10:47.640
+So I have overrided this variable.
+
+00:10:47.640 --> 00:10:49.640
+But I will not tell much about overriding.
+
+00:10:49.640 --> 00:10:51.640
+So instead of number of leaves
+
+00:10:51.640 --> 00:10:53.640
+I will do number of holiday packages.
+
+00:10:53.640 --> 00:10:55.640
+They are going to get 56.
+
+00:10:55.640 --> 00:10:57.640
+So if I print the number
+
+00:10:57.640 --> 00:10:59.640
+of holiday packages.
+
+00:10:59.640 --> 00:11:01.640
+I will print number of holiday.
+
+00:11:01.640 --> 00:11:03.640
+And I will run it.
+
+00:11:03.640 --> 00:11:05.640
+So I can add new class methods.
+
+00:11:05.640 --> 00:11:07.640
+I can add new instance
+
+00:11:07.640 --> 00:11:09.640
+methods with the help of the constructor.
+
+00:11:09.640 --> 00:11:11.640
+And I can also do it.
+
+00:11:11.640 --> 00:11:13.640
+If I write something with current.
+
+00:11:13.640 --> 00:11:15.640
+I can make new methods.
+
+00:11:15.640 --> 00:11:17.640
+I can make new static methods.
+
+00:11:17.640 --> 00:11:19.640
+I can make new class methods.
+
+00:11:19.640 --> 00:11:21.640
+I can do everything that I was doing with
+my old class.
+
+00:11:21.640 --> 00:11:23.640
+I will get the benefit that
+
+00:11:23.640 --> 00:11:25.640
+whatever was in the employee
+
+00:11:25.640 --> 00:11:27.640
+I will get it for free.
+
+00:11:27.640 --> 00:11:29.640
+And then I will add
+
+00:11:29.640 --> 00:11:31.640
+what I want to add.
+
+00:11:31.640 --> 00:11:33.640
+So I hope you have understood the concept
+
+00:11:33.640 --> 00:11:35.640
+of this editance.
+
+00:11:35.640 --> 00:11:37.640
+If you haven't accessed this playlist yet.
+
+00:11:37.640 --> 00:11:39.640
+Then access it.
+
+00:11:39.640 --> 00:11:41.640
+And watch the videos from the beginning.
+
+00:11:41.640 --> 00:11:43.640
+If you are watching this series from the
+beginning.
+
+00:11:43.640 --> 00:11:45.640
+Do let me know in the comments.
+
+00:11:45.640 --> 00:11:47.640
+How many of you have watched this 57
+videos.
+
+00:11:47.640 --> 00:11:49.640
+Because 57 videos is a big journey.
+
+00:11:49.640 --> 00:11:51.640
+From 1 to 57.
+
+00:11:51.640 --> 00:11:53.640
+If you have come to know about it.
+
+00:11:53.640 --> 00:11:55.640
+If you like the video.
+
+00:11:55.640 --> 00:11:57.640
+Don't forget to like it.
+
+00:11:57.640 --> 00:11:59.640
+But do let me know in the comments.
+
+00:11:59.640 --> 00:12:01.640
+How many of you have come from 1 to 57.
+
+00:12:01.640 --> 00:12:03.640
+From 57 to 67.
+
+00:12:03.640 --> 00:12:05.640
+There are going to be more than 60 videos.
+
+00:12:05.640 --> 00:12:07.640
+I am adding it in all the videos.
+
+00:12:07.640 --> 00:12:09.640
+So let me know in the comments.
+
+00:12:09.640 --> 00:12:11.640
+So that is it for this video.
+
+00:12:11.640 --> 00:12:13.640
+Thank you so much for watching this video.
+
+00:12:13.640 --> 00:12:15.640
+And I will see you in the next one.

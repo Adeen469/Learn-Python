@@ -1,0 +1,1243 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.000
+What is above you guys?
+
+00:00:02.000 --> 00:00:04.000
+We are going to make a solution here
+
+00:00:04.000 --> 00:00:06.000
+Problem number
+
+00:00:06.000 --> 00:00:08.000
+Problem number 8
+
+00:00:08.000 --> 00:00:10.000
+I don't remember the number
+
+00:00:10.000 --> 00:00:14.000
+So now we are going to make a solution of
+problem number 8
+
+00:00:14.000 --> 00:00:16.000
+To make a solution
+
+00:00:16.000 --> 00:00:18.000
+I have opened a visual studio code
+
+00:00:18.000 --> 00:00:20.000
+And I am going to write problem number 8
+
+00:00:20.000 --> 00:00:22.000
+8.py
+
+00:00:22.000 --> 00:00:24.000
+And I have already given you the statement
+
+00:00:24.000 --> 00:00:26.000
+But along with that
+
+00:00:26.000 --> 00:00:28.000
+I am going to write it starting
+
+00:00:28.000 --> 00:00:30.000
+This is problem number 8
+
+00:00:30.000 --> 00:00:32.000
+I am going to open problem number 8
+
+00:00:32.000 --> 00:00:34.000
+And I have opened the statement of problem
+number 8
+
+00:00:34.000 --> 00:00:36.000
+And I am going to close the statement of 9
+
+00:00:36.000 --> 00:00:38.000
+It is going to come very soon
+
+00:00:38.000 --> 00:00:40.000
+So problem number 8
+
+00:00:40.000 --> 00:00:42.000
+I have opened it
+
+00:00:42.000 --> 00:00:44.000
+This is called Rohan Das is a fraud
+
+00:00:44.000 --> 00:00:46.000
+And we have read it carefully
+
+00:00:46.000 --> 00:00:48.000
+You can read the whole problem
+
+00:00:48.000 --> 00:00:50.000
+I have given it in the description
+
+00:00:50.000 --> 00:00:52.000
+So what we will do first is
+
+00:00:52.000 --> 00:00:54.000
+We will copy the whole problem
+
+00:00:54.000 --> 00:00:56.000
+And paste it here
+
+00:00:56.000 --> 00:00:58.000
+What we will do is
+
+00:00:58.000 --> 00:01:00.000
+We will put it in a comment
+
+00:01:00.000 --> 00:01:02.000
+I have made a comment
+
+00:01:02.000 --> 00:01:04.000
+Now I will read it
+
+00:01:04.000 --> 00:01:06.000
+I will understand it
+
+00:01:06.000 --> 00:01:08.000
+And I will toggle the world wrap
+
+00:01:08.000 --> 00:01:10.000
+So that you can see what I am doing
+
+00:01:10.000 --> 00:01:12.000
+I will close it
+
+00:01:12.000 --> 00:01:14.000
+So that you can see the big screen
+
+00:01:14.000 --> 00:01:16.000
+So what we have to do is
+
+00:01:16.000 --> 00:01:18.000
+First we have to write a function
+
+00:01:18.000 --> 00:01:20.000
+Which will return a multiplication table
+
+00:01:20.000 --> 00:01:22.000
+So Rohan Das will write the function
+
+00:01:22.000 --> 00:01:24.000
+I will tell you the problem here
+
+00:01:24.000 --> 00:01:26.000
+Rohan Das writes the function of a
+multiplication table
+
+00:01:26.000 --> 00:01:28.000
+But instead of writing it correctly
+
+00:01:28.000 --> 00:01:30.000
+He writes it wrong
+
+00:01:30.000 --> 00:01:32.000
+And it has an input
+
+00:01:32.000 --> 00:01:34.000
+It has a number
+
+00:01:34.000 --> 00:01:36.000
+What else we have to do is
+
+00:01:36.000 --> 00:01:38.000
+We have to generate a table
+
+00:01:38.000 --> 00:01:40.000
+Of multiplication
+
+00:01:40.000 --> 00:01:42.000
+And we have to do something wrong
+
+00:01:42.000 --> 00:01:44.000
+So what I will do is
+
+00:01:44.000 --> 00:01:46.000
+I will write Rohan multiplication
+
+00:01:46.000 --> 00:01:48.000
+And then I will write number
+
+00:01:48.000 --> 00:01:50.000
+And I will import random
+
+00:01:50.000 --> 00:01:52.000
+And I will import random
+
+00:01:52.000 --> 00:01:54.000
+There is no good practice here
+
+00:01:54.000 --> 00:01:56.000
+So I will write
+
+00:01:56.000 --> 00:01:58.000
+Import random
+
+00:01:58.000 --> 00:02:00.000
+Now I have written Rohan multiplication
+table
+
+00:02:00.000 --> 00:02:02.000
+Rohan multiplication table number
+
+00:02:02.000 --> 00:02:04.000
+Here
+
+00:02:04.000 --> 00:02:06.000
+I will make an index with the name wrong
+
+00:02:06.000 --> 00:02:08.000
+And I will write random dot
+
+00:02:08.000 --> 00:02:10.000
+Random and 0 to 9
+
+00:02:10.000 --> 00:02:12.000
+So this will generate an index between 0
+to 9
+
+00:02:12.000 --> 00:02:14.000
+I am not doing 10
+
+00:02:14.000 --> 00:02:16.000
+Because if someone
+
+00:02:16.000 --> 00:02:18.000
+Did something like this
+
+00:02:18.000 --> 00:02:20.000
+If someone did 6, 10 or 61
+
+00:02:20.000 --> 00:02:22.000
+This is some kind of fraud
+
+00:02:22.000 --> 00:02:24.000
+Rohan Das is a smart person
+
+00:02:24.000 --> 00:02:26.000
+So I have generated random number between
+0 to 9
+
+00:02:26.000 --> 00:02:28.000
+And I will make a mistake
+
+00:02:28.000 --> 00:02:30.000
+See how I will make a mistake
+
+00:02:30.000 --> 00:02:32.000
+So what we have to do here is
+
+00:02:32.000 --> 00:02:34.000
+We have to generate fake multiplication
+table
+
+00:02:34.000 --> 00:02:36.000
+All the numbers and entries will be
+correct
+
+00:02:36.000 --> 00:02:38.000
+Only one entry will be wrong
+
+00:02:38.000 --> 00:02:40.000
+So the name of that is wrong
+
+00:02:40.000 --> 00:02:42.000
+The name of that index is wrong
+
+00:02:42.000 --> 00:02:44.000
+So all the indexes will be correct
+
+00:02:44.000 --> 00:02:46.000
+The wrong will be wrong
+
+00:02:46.000 --> 00:02:48.000
+I will write table
+
+00:02:48.000 --> 00:02:50.000
+I will write
+
+00:02:50.000 --> 00:02:52.000
+I into number
+
+00:02:52.000 --> 00:02:54.000
+For I in range
+
+00:02:54.000 --> 00:02:56.000
+1 to 11
+
+00:02:56.000 --> 00:02:58.000
+This will create a table
+
+00:02:58.000 --> 00:03:00.000
+From 1 to 10 will be our loop
+
+00:03:00.000 --> 00:03:02.000
+And the multiplication table will be made
+
+00:03:02.000 --> 00:03:04.000
+There is no issue here
+
+00:03:04.000 --> 00:03:06.000
+Now I will spoil the table
+
+00:03:06.000 --> 00:03:08.000
+I will say the wrong index of the table
+
+00:03:08.000 --> 00:03:10.000
+Make a mistake
+
+00:03:10.000 --> 00:03:12.000
+How to make a mistake
+
+00:03:12.000 --> 00:03:14.000
+That table is wrong
+
+00:03:14.000 --> 00:03:16.000
+And what I will do in it
+
+00:03:16.000 --> 00:03:18.000
+I will leave it
+
+00:03:18.000 --> 00:03:20.000
+Random.randint
+
+00:03:20.000 --> 00:03:22.000
+I will connect it
+
+00:03:22.000 --> 00:03:24.000
+I will connect it between 0 to 10
+
+00:03:24.000 --> 00:03:26.000
+I have connected it between 0 to 10
+
+00:03:26.000 --> 00:03:28.000
+I want to mention one thing
+
+00:03:28.000 --> 00:03:30.000
+I will mention it in a while
+
+00:03:30.000 --> 00:03:32.000
+That is very important
+
+00:03:32.000 --> 00:03:34.000
+I will mention it in a while
+
+00:03:34.000 --> 00:03:36.000
+Return table
+
+00:03:36.000 --> 00:03:38.000
+This is Rohan's multiplication table
+
+00:03:38.000 --> 00:03:40.000
+What will he do
+
+00:03:40.000 --> 00:03:42.000
+He will return the multiplication table
+
+00:03:42.000 --> 00:03:44.000
+I will write here
+
+00:03:44.000 --> 00:03:46.000
+I will write here
+
+00:03:46.000 --> 00:03:48.000
+Print
+
+00:03:48.000 --> 00:03:50.000
+I will write here
+
+00:03:50.000 --> 00:03:52.000
+Rohan multiplication
+
+00:03:52.000 --> 00:03:54.000
+I will write 7
+
+00:03:54.000 --> 00:03:56.000
+I will run it
+
+00:03:56.000 --> 00:03:58.000
+See what happened
+
+00:03:58.000 --> 00:04:00.000
+This is Rohan's multiplication table
+
+00:04:00.000 --> 00:04:02.000
+I will give 7
+
+00:04:02.000 --> 00:04:03.000
+7
+
+00:04:03.000 --> 00:04:04.000
+7
+
+00:04:04.000 --> 00:04:05.000
+7
+
+00:04:05.000 --> 00:04:06.000
+7
+
+00:04:06.000 --> 00:04:07.000
+7
+
+00:04:07.000 --> 00:04:08.000
+7
+
+00:04:08.000 --> 00:04:09.000
+7
+
+00:04:09.000 --> 00:04:10.000
+7
+
+00:04:10.000 --> 00:04:11.000
+7
+
+00:04:11.000 --> 00:04:12.000
+7
+
+00:04:12.000 --> 00:04:13.000
+7
+
+00:04:13.000 --> 00:04:14.000
+7
+
+00:04:14.000 --> 00:04:15.000
+7
+
+00:04:15.000 --> 00:04:16.000
+7
+
+00:04:16.000 --> 00:04:17.000
+7
+
+00:04:17.000 --> 00:04:18.000
+7
+
+00:04:18.000 --> 00:04:19.000
+7
+
+00:04:19.000 --> 00:04:20.000
+7
+
+00:04:20.000 --> 00:04:21.000
+7
+
+00:04:21.000 --> 00:04:22.000
+7
+
+00:04:22.000 --> 00:04:23.000
+7
+
+00:04:23.000 --> 00:04:24.000
+7
+
+00:04:24.000 --> 00:04:25.000
+7
+
+00:04:25.000 --> 00:04:26.000
+7
+
+00:04:26.000 --> 00:04:27.000
+7
+
+00:04:27.000 --> 00:04:28.000
+7
+
+00:04:28.000 --> 00:04:29.000
+7
+
+00:04:29.000 --> 00:04:30.000
+7
+
+00:04:30.000 --> 00:04:31.000
+7
+
+00:04:31.000 --> 00:04:32.000
+7
+
+00:04:32.000 --> 00:04:33.000
+7
+
+00:04:33.000 --> 00:04:34.000
+7
+
+00:04:34.000 --> 00:04:35.000
+7
+
+00:04:35.000 --> 00:04:36.000
+7
+
+00:04:36.000 --> 00:04:37.000
+7
+
+00:04:37.000 --> 00:04:38.000
+7
+
+00:04:38.000 --> 00:04:39.000
+7
+
+00:04:39.000 --> 00:04:40.000
+7
+
+00:04:40.000 --> 00:04:41.000
+7
+
+00:04:41.000 --> 00:04:42.000
+7
+
+00:04:42.000 --> 00:04:46.000
+in this video, we are going to this course
+of Python Rural for Absolute Beginners
+
+00:04:46.000 --> 00:04:48.000
+if you haven't done it yet, you can do it
+
+00:04:48.000 --> 00:04:52.000
+and I am going to add more practice
+problems for you
+
+00:04:52.000 --> 00:04:56.000
+now what I am going to do is, I am going
+to make an isCorrect name
+
+00:04:56.000 --> 00:04:59.000
+I am going to say isCorrectTableNumber
+
+00:04:59.000 --> 00:05:03.000
+and what it will do is, it will take a
+number and a list
+
+00:05:03.000 --> 00:05:07.000
+and it will tell you whether the table is
+correct or not
+
+00:05:07.000 --> 00:05:10.000
+if it is correct, it will return none
+
+00:05:10.000 --> 00:05:12.000
+I am going to add a return here
+
+00:05:12.000 --> 00:05:16.000
+but if it is wrong, it will return the
+index where it is wrong
+
+00:05:16.000 --> 00:05:19.000
+so making it is very simple, I will run a
+for loop
+
+00:05:19.000 --> 00:05:24.000
+for i in range and after that I will write
+for i in range 1 to 11
+
+00:05:24.000 --> 00:05:28.000
+and after writing i in range 1 to 11, I
+will write
+
+00:05:28.000 --> 00:05:31.000
+if table and after that I will write
+
+00:05:31.000 --> 00:05:34.000
+i-1, I will say 9t questions
+
+00:05:34.000 --> 00:05:38.000
+if it is not correct, i into number
+
+00:05:38.000 --> 00:05:41.000
+I will write i into number
+
+00:05:41.000 --> 00:05:43.000
+then what will happen?
+
+00:05:43.000 --> 00:05:44.000
+then what will happen?
+
+00:05:44.000 --> 00:05:46.000
+it will return i-1
+
+00:05:46.000 --> 00:05:48.000
+now what are you doing?
+
+00:05:48.000 --> 00:05:49.000
+I don't understand
+
+00:05:49.000 --> 00:05:50.000
+what will happen?
+
+00:05:50.000 --> 00:05:52.000
+I ran a for loop from 1 to 10
+
+00:05:52.000 --> 00:05:55.000
+I said that if table
+
+00:05:55.000 --> 00:05:59.000
+the 0th index of table will be one table
+
+00:05:59.000 --> 00:06:01.000
+if I talk about 9, it will be 9-9
+
+00:06:01.000 --> 00:06:03.000
+so that table will be stored in 0
+
+00:06:03.000 --> 00:06:06.000
+so I will say that it should be equal to i
+multiplied by number
+
+00:06:06.000 --> 00:06:09.000
+if it is wrong, then return i-1
+
+00:06:09.000 --> 00:06:12.000
+because we have to return that index
+
+00:06:12.000 --> 00:06:14.000
+which is wrong
+
+00:06:14.000 --> 00:06:17.000
+and after running this loop, if we don't
+reach the return
+
+00:06:17.000 --> 00:06:18.000
+that means table is correct
+
+00:06:18.000 --> 00:06:20.000
+so it will return
+
+00:06:20.000 --> 00:06:22.000
+so after that what will we do here?
+
+00:06:22.000 --> 00:06:24.000
+we will generate a number
+
+00:06:24.000 --> 00:06:25.000
+so I will write here
+
+00:06:25.000 --> 00:06:26.000
+I commented this
+
+00:06:26.000 --> 00:06:30.000
+I will write number is equal to
+
+00:06:30.000 --> 00:06:34.000
+and I will write int input
+
+00:06:34.000 --> 00:06:36.000
+and here I will write
+
+00:06:36.000 --> 00:06:39.000
+enter a number
+
+00:06:39.000 --> 00:06:42.000
+and after that I will write
+
+00:06:42.000 --> 00:06:45.000
+my table is equal to
+
+00:06:45.000 --> 00:06:48.000
+oops, I pressed something wrong
+
+00:06:48.000 --> 00:06:51.000
+so I will write my table is equal to
+
+00:06:51.000 --> 00:06:53.000
+Rohan multiplication number
+
+00:06:53.000 --> 00:06:55.000
+I asked a user for a number
+
+00:06:55.000 --> 00:06:58.000
+and after taking that number
+
+00:06:58.000 --> 00:07:00.000
+I generated its multiplication table
+
+00:07:00.000 --> 00:07:02.000
+now I will print that table
+
+00:07:03.000 --> 00:07:05.000
+and it was T capital
+
+00:07:05.000 --> 00:07:08.000
+so here I have written my table
+
+00:07:08.000 --> 00:07:11.000
+now I have put a python code in my user
+snippets
+
+00:07:11.000 --> 00:07:13.000
+I will put it in front of you
+
+00:07:13.000 --> 00:07:15.000
+this is print to console
+
+00:07:15.000 --> 00:07:17.000
+I might have put it to demonstrate
+
+00:07:17.000 --> 00:07:19.000
+in some tutorial
+
+00:07:19.000 --> 00:07:21.000
+but it is so suffocating in my nose
+
+00:07:21.000 --> 00:07:22.000
+sometimes I write print
+
+00:07:22.000 --> 00:07:23.000
+so this snippet comes
+
+00:07:23.000 --> 00:07:25.000
+and I can't use indelicence in it
+
+00:07:25.000 --> 00:07:27.000
+so I have removed the false snippet
+
+00:07:27.000 --> 00:07:29.000
+I hope that the print will run properly
+
+00:07:29.000 --> 00:07:31.000
+let me see if the print is running
+properly
+
+00:07:31.000 --> 00:07:34.000
+so if I write print
+
+00:07:34.000 --> 00:07:37.000
+and after that I will write my table
+
+00:07:37.000 --> 00:07:39.000
+see how I am showing you
+
+00:07:39.000 --> 00:07:41.000
+I have written print my table
+
+00:07:41.000 --> 00:07:42.000
+if I run it
+
+00:07:42.000 --> 00:07:44.000
+so I have written 5
+
+00:07:44.000 --> 00:07:46.000
+I will have to write 5 in it
+
+00:07:46.000 --> 00:07:48.000
+so 5k table is printed
+
+00:07:48.000 --> 00:07:50.000
+now what will happen
+
+00:07:50.000 --> 00:07:52.000
+but 5k table is not printed properly
+
+00:07:52.000 --> 00:07:53.000
+I am telling you again
+
+00:07:53.000 --> 00:07:55.000
+see it is 18, 530, 18
+
+00:07:55.000 --> 00:07:56.000
+which is wrong
+
+00:07:56.000 --> 00:07:58.000
+so I have told you all this
+
+00:07:58.000 --> 00:08:00.000
+now we have to test
+
+00:08:00.000 --> 00:08:01.000
+012
+
+00:08:01.000 --> 00:08:02.000
+we want 2
+
+00:08:02.000 --> 00:08:04.000
+so we have to find out
+
+00:08:04.000 --> 00:08:07.000
+the wrong index on the second index
+
+00:08:07.000 --> 00:08:09.000
+and what is our function
+
+00:08:09.000 --> 00:08:10.000
+it is telling us
+
+00:08:10.000 --> 00:08:11.000
+in this correct function
+
+00:08:11.000 --> 00:08:13.000
+what does this correct function take
+
+00:08:13.000 --> 00:08:14.000
+one takes my table
+
+00:08:14.000 --> 00:08:15.000
+and one takes number
+
+00:08:15.000 --> 00:08:17.000
+and returns wrong index
+
+00:08:17.000 --> 00:08:19.000
+so what will I do here
+
+00:08:19.000 --> 00:08:21.000
+I will write print
+
+00:08:21.000 --> 00:08:23.000
+and here I will write
+
+00:08:23.000 --> 00:08:26.000
+this table is wrong at index
+
+00:08:26.000 --> 00:08:29.000
+and here I will write wrong index
+
+00:08:29.000 --> 00:08:31.000
+so this is an F string
+
+00:08:31.000 --> 00:08:33.000
+so I will write F
+
+00:08:33.000 --> 00:08:35.000
+if you don't have all these concepts
+
+00:08:35.000 --> 00:08:37.000
+then go and do the course
+
+00:08:37.000 --> 00:08:39.000
+and if you will do the course
+
+00:08:39.000 --> 00:08:41.000
+then you won't ask all these questions
+
+00:08:41.000 --> 00:08:43.000
+many people ask questions in comments
+
+00:08:43.000 --> 00:08:45.000
+I don't want to say anything like this
+
+00:08:45.000 --> 00:08:47.000
+that I won't tell you
+
+00:08:47.000 --> 00:08:48.000
+but I will tell you
+
+00:08:48.000 --> 00:08:50.000
+before asking any question
+
+00:08:50.000 --> 00:08:52.000
+you will see
+
+00:08:52.000 --> 00:08:54.000
+if it is already in the course
+
+00:08:54.000 --> 00:08:56.000
+99.99%
+
+00:08:56.000 --> 00:08:58.000
+what you are asking is in this course
+
+00:08:58.000 --> 00:09:00.000
+so if you take some time
+
+00:09:00.000 --> 00:09:02.000
+if you are so busy on weekends
+
+00:09:02.000 --> 00:09:04.000
+if you don't want to invest in yourself
+
+00:09:04.000 --> 00:09:06.000
+then at least on weekends
+
+00:09:06.000 --> 00:09:08.000
+see this course from the beginning
+
+00:09:08.000 --> 00:09:10.000
+then the entire python will come
+
+00:09:10.000 --> 00:09:11.000
+without any topic
+
+00:09:11.000 --> 00:09:12.000
+I have completed this course
+
+00:09:12.000 --> 00:09:14.000
+in 103 round videos
+
+00:09:14.000 --> 00:09:16.000
+so if you have seen these 103 videos
+
+00:09:16.000 --> 00:09:17.000
+then it is guaranteed that
+
+00:09:17.000 --> 00:09:18.000
+yes I know python
+
+00:09:18.000 --> 00:09:20.000
+now I can do problems
+
+00:09:20.000 --> 00:09:22.000
+so you guys
+
+00:09:22.000 --> 00:09:23.000
+do this
+
+00:09:23.000 --> 00:09:25.000
+this is the correct way
+
+00:09:25.000 --> 00:09:27.000
+now I will save it from underless
+
+00:09:27.000 --> 00:09:29.000
+I have run it
+
+00:09:29.000 --> 00:09:30.000
+press F3 and write 4
+
+00:09:30.000 --> 00:09:31.000
+and it is called index 5
+
+00:09:31.000 --> 00:09:33.000
+0, 1, 2, 3, 4, 5
+
+00:09:33.000 --> 00:09:35.000
+see go to 4, 5
+
+00:09:35.000 --> 00:09:37.000
+go to 24, 6, 30
+
+00:09:37.000 --> 00:09:39.000
+it is called 4, 6, 24
+
+00:09:39.000 --> 00:09:41.000
+our function is
+
+00:09:41.000 --> 00:09:43.000
+table is wrong at
+
+00:09:43.000 --> 00:09:45.000
+index 5
+
+00:09:45.000 --> 00:09:46.000
+so
+
+00:09:46.000 --> 00:09:47.000
+in this way
+
+00:09:47.000 --> 00:09:49.000
+you have caught Rohan's fraud
+
+00:09:49.000 --> 00:09:51.000
+very well
+
+00:09:51.000 --> 00:09:52.000
+I will tell you
+
+00:09:52.000 --> 00:09:54.000
+and if you
+
+00:09:54.000 --> 00:09:56.000
+solve it then you will get a shoutout
+
+00:09:56.000 --> 00:09:57.000
+obviously
+
+00:09:57.000 --> 00:09:58.000
+so here I
+
+00:09:58.000 --> 00:10:00.000
+see
+
+00:10:00.000 --> 00:10:02.000
+which shoutout
+
+00:10:02.000 --> 00:10:04.000
+is right
+
+00:10:04.000 --> 00:10:06.000
+I will stop the video
+
+00:10:06.000 --> 00:10:08.000
+so I will come down
+
+00:10:08.000 --> 00:10:10.000
+and here I will sort
+
+00:10:10.000 --> 00:10:12.000
+from the newest first
+
+00:10:12.000 --> 00:10:14.000
+sort by newest first
+
+00:10:14.000 --> 00:10:16.000
+now what I will do
+
+00:10:16.000 --> 00:10:18.000
+that by doing all
+
+00:10:18.000 --> 00:10:20.000
+first and 400 videos are completed
+
+00:10:20.000 --> 00:10:21.000
+it is absolutely correct
+
+00:10:21.000 --> 00:10:22.000
+we have completed 400 videos
+
+00:10:22.000 --> 00:10:23.000
+on this channel
+
+00:10:23.000 --> 00:10:24.000
+Hindustani supporter
+
+00:10:24.000 --> 00:10:25.000
+brother
+
+00:10:25.000 --> 00:10:26.000
+congratulations to you too
+
+00:10:26.000 --> 00:10:27.000
+and to all the people
+
+00:10:27.000 --> 00:10:28.000
+who have not shared
+
+00:10:28.000 --> 00:10:29.000
+share the course
+
+00:10:29.000 --> 00:10:30.000
+I have made so many videos
+
+00:10:30.000 --> 00:10:32.000
+and in this joy
+
+00:10:32.000 --> 00:10:34.000
+share the course
+
+00:10:34.000 --> 00:10:35.000
+of our
+
+00:10:35.000 --> 00:10:36.000
+Python Tutorial for Absolute Beginners
+
+00:10:36.000 --> 00:10:37.000
+so that it reaches more people
+
+00:10:37.000 --> 00:10:38.000
+I know
+
+00:10:38.000 --> 00:10:39.000
+a lot of people will listen to this
+
+00:10:39.000 --> 00:10:40.000
+and leave it
+
+00:10:40.000 --> 00:10:41.000
+no one will be interested
+
+00:10:41.000 --> 00:10:42.000
+but
+
+00:10:42.000 --> 00:10:43.000
+I just say
+
+00:10:43.000 --> 00:10:44.000
+that you have just picked up the phone
+
+00:10:44.000 --> 00:10:45.000
+before forgetting
+
+00:10:45.000 --> 00:10:46.000
+and WhatsApp, Facebook
+
+00:10:46.000 --> 00:10:47.000
+wherever you have
+
+00:10:47.000 --> 00:10:48.000
+contact with the programmer
+
+00:10:48.000 --> 00:10:50.000
+you post it
+
+00:10:50.000 --> 00:10:51.000
+it takes just a minute
+
+00:10:51.000 --> 00:10:53.000
+you have to pick up the link from the
+description
+
+00:10:53.000 --> 00:10:55.000
+and you have to post it
+
+00:10:55.000 --> 00:10:56.000
+now about the shout out
+
+00:10:56.000 --> 00:10:57.000
+Hindustani supporter
+
+00:10:57.000 --> 00:10:59.000
+Danish Mohammad Hasan
+
+00:10:59.000 --> 00:11:00.000
+SM Gaming
+
+00:11:00.000 --> 00:11:01.000
+Givaraj Singh
+
+00:11:01.000 --> 00:11:02.000
+Akshay Mangalpara
+
+00:11:02.000 --> 00:11:03.000
+then Anish Jain
+
+00:11:03.000 --> 00:11:04.000
+then Amuse channel
+
+00:11:04.000 --> 00:11:06.000
+Rohan Das has also commented
+
+00:11:06.000 --> 00:11:07.000
+and he says
+
+00:11:07.000 --> 00:11:08.000
+in 21 days
+
+00:11:08.000 --> 00:11:09.000
+invest in Rohan Das state fund
+
+00:11:09.000 --> 00:11:11.000
+so don't invest in the state fund
+
+00:11:11.000 --> 00:11:12.000
+by mistake
+
+00:11:12.000 --> 00:11:13.000
+lyrics made
+
+00:11:13.000 --> 00:11:14.000
+Maula Madina
+
+00:11:14.000 --> 00:11:15.000
+Vijay Khapung
+
+00:11:15.000 --> 00:11:16.000
+Anonymous
+
+00:11:16.000 --> 00:11:17.000
+what is the name of Anonymous
+
+00:11:17.000 --> 00:11:18.000
+Suraj Singh
+
+00:11:18.000 --> 00:11:19.000
+I remember the name of everyone
+
+00:11:19.000 --> 00:11:21.000
+and Anil Patel
+
+00:11:22.000 --> 00:11:23.000
+so
+
+00:11:23.000 --> 00:11:25.000
+the shout out is getting less
+
+00:11:25.000 --> 00:11:27.000
+and people are getting less
+
+00:11:27.000 --> 00:11:28.000
+in the coming time
+
+00:11:28.000 --> 00:11:29.000
+I don't know why
+
+00:11:29.000 --> 00:11:31.000
+people don't want to solve the problem
+
+00:11:31.000 --> 00:11:32.000
+but I will say
+
+00:11:32.000 --> 00:11:34.000
+that the best way to learn
+
+00:11:34.000 --> 00:11:35.000
+from any thing
+
+00:11:35.000 --> 00:11:36.000
+is to solve the problems
+
+00:11:36.000 --> 00:11:37.000
+that's why I will say
+
+00:11:37.000 --> 00:11:38.000
+you don't leave solving the problems
+
+00:11:38.000 --> 00:11:39.000
+you solve the problems
+
+00:11:39.000 --> 00:11:41.000
+and to complete the course
+
+00:11:41.000 --> 00:11:42.000
+it's not like
+
+00:11:42.000 --> 00:11:43.000
+you leave the course
+
+00:11:43.000 --> 00:11:44.000
+completing the course
+
+00:11:44.000 --> 00:11:45.000
+is a very important thing
+
+00:11:45.000 --> 00:11:46.000
+so I will say
+
+00:11:46.000 --> 00:11:47.000
+complete the course
+
+00:11:47.000 --> 00:11:48.000
+and also solve the problems
+
+00:11:48.000 --> 00:11:50.000
+both things are very important
+
+00:11:50.000 --> 00:11:51.000
+share with that
+
+00:11:51.000 --> 00:11:53.000
+is also very important
+
+00:11:53.000 --> 00:11:54.000
+because if you share
+
+00:11:54.000 --> 00:11:55.000
+then I will be able to
+
+00:11:55.000 --> 00:11:56.000
+get videos like this
+
+00:11:56.000 --> 00:11:57.000
+new courses
+
+00:11:57.000 --> 00:11:58.000
+like this
+
+00:11:58.000 --> 00:12:00.000
+so don't forget to like this video
+
+00:12:00.000 --> 00:12:01.000
+don't forget at all
+
+00:12:01.000 --> 00:12:02.000
+that's all for now
+
+00:12:02.000 --> 00:12:03.000
+thank you so much guys
+
+00:12:03.000 --> 00:12:05.000
+for watching this video
+
+00:12:05.000 --> 00:12:07.000
+and I will see you next time

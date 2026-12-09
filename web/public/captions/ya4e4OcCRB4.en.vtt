@@ -1,0 +1,1269 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.577
+So guys in our previous videos, we saw
+many things, we saw how we can create an
+
+00:00:04.577 --> 00:00:07.000
+employee object and then we can create
+instance variables
+
+00:00:07.000 --> 00:00:11.909
+Then what we did was, we put a class
+variable in it and we saw that the class
+
+00:00:11.909 --> 00:00:13.000
+variable can be changed
+
+00:00:13.000 --> 00:00:18.714
+Then we saw that if we use dotdict
+attribute after the name of the class,
+
+00:00:18.714 --> 00:00:21.000
+then we get a dictionary return
+
+00:00:21.000 --> 00:00:24.000
+And it shows which class variables are
+made
+
+00:00:24.000 --> 00:00:29.600
+Along with that, if we use dotdict on
+instance, then we get the instance
+
+00:00:29.600 --> 00:00:30.000
+variables
+
+00:00:30.000 --> 00:00:35.000
+And we saw how we can change the class
+variable
+
+00:00:35.000 --> 00:00:41.500
+You can directly change the instance
+variable but you can't change the class
+
+00:00:41.500 --> 00:00:42.000
+variable
+
+00:00:42.000 --> 00:00:44.000
+But you can access the instance
+
+00:00:44.000 --> 00:00:49.000
+If you want to know more, then you can
+access my python tutorial playlist
+
+00:00:49.000 --> 00:00:52.818
+You can watch the videos from the
+beginning because from the top to the
+
+00:00:52.818 --> 00:00:55.000
+bottom, I have told you everything about
+python
+
+00:00:55.000 --> 00:00:57.000
+About the entire python family
+
+00:00:57.000 --> 00:01:01.000
+I have made 55 videos and the videos are
+being added
+
+00:01:01.000 --> 00:01:03.000
+Let's talk about the topic
+
+00:01:03.000 --> 00:01:07.000
+I don't waste your time here as you know,
+I will make a new python file
+
+00:01:07.000 --> 00:01:13.000
+I will name it Ups3 and I will cheat a
+little and copy the employee class
+
+00:01:13.000 --> 00:01:18.000
+And after copying the employee class, I
+have made the number of leaves equal to 8
+
+00:01:18.000 --> 00:01:20.000
+I will make two instances of it
+
+00:01:20.000 --> 00:01:24.000
+I have made Harry, Rohan and Harry and
+Rohan's salary
+
+00:01:24.000 --> 00:01:27.000
+I will do the same thing again
+
+00:01:27.000 --> 00:01:34.000
+I have made a instance named Harry and
+Rohan's name
+
+00:01:34.000 --> 00:01:39.000
+I have named Harry's salary, role of Harry
+and Rohan's name
+
+00:01:39.000 --> 00:01:44.000
+Now I can access Rohan's instance variable
+
+00:01:44.000 --> 00:01:47.000
+And I can access Harry's instance variable
+
+00:01:47.000 --> 00:01:49.000
+Now I have made a new thing here
+
+00:01:49.000 --> 00:01:52.000
+I want to show you the methods here
+
+00:01:52.000 --> 00:01:55.000
+If I make any method here, let me remove
+the pass
+
+00:01:55.000 --> 00:02:01.000
+I will make a method called deaf print
+details
+
+00:02:01.000 --> 00:02:04.000
+So as soon as I opened the bracket, you
+will see that self has come
+
+00:02:04.000 --> 00:02:07.000
+Now you will think about what is self
+
+00:02:07.000 --> 00:02:09.000
+Self means yourself
+
+00:02:09.000 --> 00:02:12.000
+Wow, so what have you talked about Harry,
+I don't understand
+
+00:02:12.000 --> 00:02:14.000
+What is self?
+
+00:02:14.000 --> 00:02:17.000
+Self means the object that you are talking
+about
+
+00:02:17.000 --> 00:02:19.000
+I will tell you to explain it
+
+00:02:19.000 --> 00:02:22.000
+Suppose I run this function on Rohan
+
+00:02:22.000 --> 00:02:24.000
+I will run Rohan dot print details
+
+00:02:24.000 --> 00:02:26.000
+Then what will be self? It will be Rohan
+
+00:02:26.000 --> 00:02:28.000
+You just have to take care of it
+
+00:02:28.000 --> 00:02:31.000
+And when I will write it, I will implement
+this function
+
+00:02:31.000 --> 00:02:33.000
+Then I will use self
+
+00:02:33.000 --> 00:02:35.000
+So I will access Rohan with self
+
+00:02:35.000 --> 00:02:37.000
+I mean what will be self here
+
+00:02:37.000 --> 00:02:42.000
+Self will be the instance where this
+function is being implemented
+
+00:02:42.000 --> 00:02:44.000
+Now let's try to understand
+
+00:02:44.000 --> 00:02:48.000
+What will I do here? I will return an F
+string
+
+00:02:48.000 --> 00:02:52.000
+What will I do in F string? I will write
+name is
+
+00:02:52.000 --> 00:02:57.000
+And here I will write self dot name
+
+00:02:57.000 --> 00:03:00.000
+After that I will write dot
+
+00:03:00.000 --> 00:03:03.000
+Here salary is
+
+00:03:03.000 --> 00:03:06.000
+After that I will write F string variable
+again
+
+00:03:06.000 --> 00:03:08.000
+Self dot salary
+
+00:03:08.000 --> 00:03:10.000
+And after that I will write
+
+00:03:10.000 --> 00:03:12.000
+And role is
+
+00:03:12.000 --> 00:03:15.000
+Again I will write a variable here
+
+00:03:15.000 --> 00:03:17.000
+Self dot role
+
+00:03:17.000 --> 00:03:19.000
+Now what have I done here?
+
+00:03:19.000 --> 00:03:21.000
+I have not done anything here
+
+00:03:21.000 --> 00:03:23.000
+Self means the object that will be the
+function
+
+00:03:23.000 --> 00:03:25.000
+Let me show you
+
+00:03:25.000 --> 00:03:27.000
+Suppose I write here print
+
+00:03:27.000 --> 00:03:29.000
+Print by print
+
+00:03:29.000 --> 00:03:32.000
+And here I will write Rohan dot print
+details
+
+00:03:32.000 --> 00:03:34.000
+Rohan dot print details
+
+00:03:34.000 --> 00:03:36.000
+I want to print Rohan details
+
+00:03:36.000 --> 00:03:38.000
+So what will be here?
+
+00:03:38.000 --> 00:03:40.000
+Automatic Rohan will go here
+
+00:03:40.000 --> 00:03:42.000
+As an argument in this function
+
+00:03:42.000 --> 00:03:43.000
+Rohan will go
+
+00:03:43.000 --> 00:03:44.000
+So what will be my self? Rohan
+
+00:03:44.000 --> 00:03:46.000
+Now Rohan dot name will be printed
+
+00:03:46.000 --> 00:03:47.000
+Rohan dot salary will be printed
+
+00:03:47.000 --> 00:03:48.000
+Rohan dot role will be printed
+
+00:03:48.000 --> 00:03:50.000
+If there was a Harry here
+
+00:03:50.000 --> 00:03:52.000
+So Harry dot name
+
+00:03:52.000 --> 00:03:54.000
+I will run it and show it
+
+00:03:54.000 --> 00:03:57.000
+Then I will talk to you again
+
+00:03:57.000 --> 00:03:58.000
+See name is Rohan
+
+00:03:58.000 --> 00:03:59.000
+Salary is this much
+
+00:03:59.000 --> 00:04:00.000
+And role is student
+
+00:04:00.000 --> 00:04:02.000
+Now you must be thinking
+
+00:04:02.000 --> 00:04:04.000
+How did I not give anything here?
+
+00:04:04.000 --> 00:04:06.000
+This is a rule
+
+00:04:06.000 --> 00:04:08.000
+Suppose I remove myself here
+
+00:04:08.000 --> 00:04:10.000
+Suppose I did not put myself here
+
+00:04:10.000 --> 00:04:12.000
+Now if I run here
+
+00:04:12.000 --> 00:04:14.000
+I am proving that here self automatic
+
+00:04:14.000 --> 00:04:16.000
+Rohan goes automatically here
+
+00:04:16.000 --> 00:04:17.000
+I will run
+
+00:04:17.000 --> 00:04:18.000
+So what happened?
+
+00:04:18.000 --> 00:04:20.000
+It says print details do not take an
+argument
+
+00:04:20.000 --> 00:04:21.000
+But you gave one
+
+00:04:21.000 --> 00:04:23.000
+But one was given
+
+00:04:23.000 --> 00:04:25.000
+Means you have given an argument
+
+00:04:25.000 --> 00:04:26.000
+If I have not given it
+
+00:04:26.000 --> 00:04:27.000
+I have proved it
+
+00:04:27.000 --> 00:04:29.000
+Rohan has gone in print details
+
+00:04:29.000 --> 00:04:31.000
+When I am putting print details
+
+00:04:31.000 --> 00:04:33.000
+This means Rohan has gone in print details
+
+00:04:33.000 --> 00:04:35.000
+Now how will I handle it?
+
+00:04:35.000 --> 00:04:37.000
+I am handling it by writing self
+
+00:04:37.000 --> 00:04:40.000
+This is the convention of object oriented
+programming in Python
+
+00:04:40.000 --> 00:04:42.000
+Now here I have explained
+
+00:04:42.000 --> 00:04:44.000
+What is this self
+
+00:04:44.000 --> 00:04:46.000
+I hope you have understood
+
+00:04:46.000 --> 00:04:48.000
+If I had put this function on Harry
+
+00:04:48.000 --> 00:04:49.000
+Then what would have happened?
+
+00:04:49.000 --> 00:04:50.000
+I would have printed about Harry
+
+00:04:50.000 --> 00:04:51.000
+I would have put it on Rohan
+
+00:04:51.000 --> 00:04:53.000
+So it was printed about Rohan
+
+00:04:53.000 --> 00:04:54.000
+ROHA
+
+00:04:54.000 --> 00:04:57.000
+So this is the beauty of our object
+oriented programming
+
+00:04:57.000 --> 00:04:59.000
+That we can put the function on anyone
+
+00:04:59.000 --> 00:05:02.000
+And we can modify it in any way
+
+00:05:02.000 --> 00:05:05.000
+Suppose we have 150 students here
+
+00:05:05.000 --> 00:05:07.000
+We want to print details about anyone
+
+00:05:07.000 --> 00:05:09.000
+We can do dot print details
+
+00:05:09.000 --> 00:05:11.000
+Now here I can make a function
+
+00:05:11.000 --> 00:05:12.000
+To change the details
+
+00:05:12.000 --> 00:05:13.000
+Here I can make a function
+
+00:05:13.000 --> 00:05:14.000
+To do something else
+
+00:05:14.000 --> 00:05:17.000
+So it will depend
+
+00:05:17.000 --> 00:05:18.000
+What I want to do
+
+00:05:18.000 --> 00:05:20.000
+But for now you have to show me the
+methods
+
+00:05:20.000 --> 00:05:23.000
+Because I have not shown you the methods
+yet
+
+00:05:23.000 --> 00:05:25.000
+So we implement the methods
+
+00:05:25.000 --> 00:05:26.000
+In the class
+
+00:05:26.000 --> 00:05:27.000
+We do it like this
+
+00:05:27.000 --> 00:05:28.000
+There can be 10 more methods
+
+00:05:28.000 --> 00:05:29.000
+According to your ease
+
+00:05:29.000 --> 00:05:30.000
+I have told you
+
+00:05:30.000 --> 00:05:32.000
+There is a way to do object oriented
+programming
+
+00:05:32.000 --> 00:05:33.000
+It is not necessary
+
+00:05:33.000 --> 00:05:35.000
+That you have to do object oriented
+programming
+
+00:05:35.000 --> 00:05:36.000
+We can do all these things
+
+00:05:36.000 --> 00:05:37.000
+By writing normal programs
+
+00:05:37.000 --> 00:05:39.000
+But what does object oriented programming
+do?
+
+00:05:39.000 --> 00:05:41.000
+It makes things organized
+
+00:05:41.000 --> 00:05:43.000
+Suppose you have to use the print detail
+function
+
+00:05:43.000 --> 00:05:44.000
+You don't want the name is written
+
+00:05:44.000 --> 00:05:45.000
+The name is written
+
+00:05:45.000 --> 00:05:47.000
+So you don't have to do anything
+
+00:05:47.000 --> 00:05:48.000
+You have to write like this
+
+00:05:48.000 --> 00:05:49.000
+The name is Rohan
+
+00:05:49.000 --> 00:05:50.000
+And after that
+
+00:05:50.000 --> 00:05:52.000
+Wherever the print details are running
+
+00:05:52.000 --> 00:05:54.000
+The name will be Rohan
+
+00:05:54.000 --> 00:05:57.000
+There is a very good way to increase the
+code reusability
+
+00:05:57.000 --> 00:05:58.000
+Object oriented programming
+
+00:05:58.000 --> 00:05:59.000
+Now here
+
+00:05:59.000 --> 00:06:01.000
+I will tell you about the class variables
+
+00:06:01.000 --> 00:06:02.000
+About the number of leaves
+
+00:06:02.000 --> 00:06:05.000
+I will show you that concept again
+
+00:06:05.000 --> 00:06:07.000
+If I print Rohan dot number of leaves
+
+00:06:07.000 --> 00:06:10.000
+I will write number of leaves
+
+00:06:10.000 --> 00:06:11.000
+Then you see
+
+00:06:11.000 --> 00:06:12.000
+What is coming here
+
+00:06:12.000 --> 00:06:13.000
+It is coming here
+
+00:06:13.000 --> 00:06:15.000
+But if I change Rohan dot number of leaves
+
+00:06:15.000 --> 00:06:17.000
+Then the variable of class will not change
+
+00:06:17.000 --> 00:06:19.000
+Rather a new variable of Rohan
+
+00:06:19.000 --> 00:06:20.000
+Will be created
+
+00:06:20.000 --> 00:06:21.000
+Rohan's new instance variable
+
+00:06:21.000 --> 00:06:22.000
+Will be created
+
+00:06:22.000 --> 00:06:24.000
+In this video I explained the instance
+
+00:06:24.000 --> 00:06:25.000
+In the class variable
+
+00:06:25.000 --> 00:06:27.000
+So I will not repeat the concept
+
+00:06:27.000 --> 00:06:28.000
+But the class variables
+
+00:06:28.000 --> 00:06:30.000
+Can be accessed from the instance
+
+00:06:30.000 --> 00:06:32.000
+So we have already done all these things
+
+00:06:32.000 --> 00:06:34.000
+Now what we will do here
+
+00:06:34.000 --> 00:06:36.000
+Let's see about the constructor
+
+00:06:36.000 --> 00:06:38.000
+What is the constructor
+
+00:06:38.000 --> 00:06:40.000
+Now I will tell you the name of the
+constructor
+
+00:06:40.000 --> 00:06:42.000
+When I made this employee object
+
+00:06:42.000 --> 00:06:44.000
+Then I had to write it manually
+
+00:06:44.000 --> 00:06:46.000
+Name, salary
+
+00:06:46.000 --> 00:06:47.000
+450
+
+00:06:47.000 --> 00:06:48.000
+Role Instructor
+
+00:06:48.000 --> 00:06:50.000
+If something happens
+
+00:06:50.000 --> 00:06:52.000
+I would give the employee an argument
+
+00:06:52.000 --> 00:06:54.000
+And in the employee's argument
+
+00:06:54.000 --> 00:06:56.000
+I would put Harry 450
+
+00:06:56.000 --> 00:06:57.000
+Instructor
+
+00:06:57.000 --> 00:06:59.000
+I will tell you what I want to say
+
+00:06:59.000 --> 00:07:00.000
+If something happens
+
+00:07:00.000 --> 00:07:02.000
+That I would write something like this
+
+00:07:02.000 --> 00:07:03.000
+Employee would write
+
+00:07:03.000 --> 00:07:04.000
+And after that
+
+00:07:04.000 --> 00:07:05.000
+I would give the first argument
+
+00:07:05.000 --> 00:07:06.000
+Harry
+
+00:07:06.000 --> 00:07:07.000
+Second argument
+
+00:07:07.000 --> 00:07:08.000
+450
+
+00:07:08.000 --> 00:07:09.000
+And in the third argument
+
+00:07:09.000 --> 00:07:10.000
+Instructor
+
+00:07:10.000 --> 00:07:12.000
+How much fun it was
+
+00:07:12.000 --> 00:07:14.000
+What would have happened then
+
+00:07:14.000 --> 00:07:16.000
+But now if I run it
+
+00:07:16.000 --> 00:07:17.000
+Then what will happen
+
+00:07:17.000 --> 00:07:18.000
+You will see here
+
+00:07:18.000 --> 00:07:19.000
+I will get an error
+
+00:07:19.000 --> 00:07:21.000
+The way to give the employee arguments
+
+00:07:21.000 --> 00:07:22.000
+Is called constructor
+
+00:07:22.000 --> 00:07:23.000
+For that
+
+00:07:23.000 --> 00:07:25.000
+We have to make an init function
+
+00:07:25.000 --> 00:07:27.000
+Its name is underscore underscore
+
+00:07:27.000 --> 00:07:28.000
+I-N-I-T
+
+00:07:28.000 --> 00:07:29.000
+See I entered here
+
+00:07:29.000 --> 00:07:31.000
+I can see the benefit of using pyjamaid
+
+00:07:31.000 --> 00:07:32.000
+How much benefit is there
+
+00:07:32.000 --> 00:07:33.000
+I have just written
+
+00:07:33.000 --> 00:07:34.000
+Enter
+
+00:07:34.000 --> 00:07:35.000
+And look here
+
+00:07:35.000 --> 00:07:36.000
+I have come here
+
+00:07:36.000 --> 00:07:37.000
+Now I will enter
+
+00:07:37.000 --> 00:07:38.000
+What I will do here
+
+00:07:38.000 --> 00:07:39.000
+I can accept arguments
+
+00:07:39.000 --> 00:07:41.000
+I can accept name, salary
+
+00:07:41.000 --> 00:07:42.000
+And role
+
+00:07:42.000 --> 00:07:43.000
+So I will say
+
+00:07:43.000 --> 00:07:44.000
+Name, salary
+
+00:07:44.000 --> 00:07:45.000
+And after that
+
+00:07:45.000 --> 00:07:46.000
+Role
+
+00:07:46.000 --> 00:07:47.000
+Now what I will do
+
+00:07:47.000 --> 00:07:49.000
+What is self here
+
+00:07:49.000 --> 00:07:50.000
+Self here
+
+00:07:50.000 --> 00:07:51.000
+That object is being made
+
+00:07:51.000 --> 00:07:52.000
+That is, Harry
+
+00:07:52.000 --> 00:07:53.000
+If I am writing
+
+00:07:53.000 --> 00:07:54.000
+Harry is equal to employee
+
+00:07:54.000 --> 00:07:55.000
+Harry is 450
+
+00:07:55.000 --> 00:07:56.000
+Instructor
+
+00:07:56.000 --> 00:07:57.000
+What will happen as self
+
+00:07:57.000 --> 00:07:58.000
+It will go as self
+
+00:07:58.000 --> 00:07:59.000
+Harry
+
+00:07:59.000 --> 00:08:00.000
+That is the object
+
+00:08:00.000 --> 00:08:01.000
+So Harry will come here
+
+00:08:01.000 --> 00:08:02.000
+Now what I will do
+
+00:08:02.000 --> 00:08:03.000
+I will write here
+
+00:08:03.000 --> 00:08:04.000
+Self.name
+
+00:08:04.000 --> 00:08:05.000
+That is
+
+00:08:05.000 --> 00:08:06.000
+Make a name in Harry
+
+00:08:06.000 --> 00:08:07.000
+And set it
+
+00:08:07.000 --> 00:08:08.000
+For name
+
+00:08:08.000 --> 00:08:09.000
+Now this name
+
+00:08:09.000 --> 00:08:10.000
+And this name is different
+
+00:08:10.000 --> 00:08:11.000
+I will change it here
+
+00:08:11.000 --> 00:08:12.000
+Suppose
+
+00:08:12.000 --> 00:08:14.000
+I am taking arguments
+
+00:08:14.000 --> 00:08:15.000
+I will put A
+
+00:08:15.000 --> 00:08:16.000
+I will put A
+
+00:08:16.000 --> 00:08:17.000
+So that there is no confusion
+
+00:08:17.000 --> 00:08:18.000
+You will know
+
+00:08:18.000 --> 00:08:19.000
+Which one is
+
+00:08:19.000 --> 00:08:20.000
+So name
+
+00:08:20.000 --> 00:08:21.000
+This is my instance variable
+
+00:08:21.000 --> 00:08:22.000
+Name
+
+00:08:22.000 --> 00:08:23.000
+And my argument
+
+00:08:23.000 --> 00:08:24.000
+Which I am taking
+
+00:08:24.000 --> 00:08:25.000
+In the same way
+
+00:08:25.000 --> 00:08:26.000
+I can write here
+
+00:08:26.000 --> 00:08:27.000
+Self.salary
+
+00:08:27.000 --> 00:08:29.000
+Is equal to A salary
+
+00:08:29.000 --> 00:08:30.000
+And in the same way
+
+00:08:30.000 --> 00:08:31.000
+I can write
+
+00:08:31.000 --> 00:08:32.000
+Self.role
+
+00:08:32.000 --> 00:08:34.000
+Is equal to A role
+
+00:08:34.000 --> 00:08:35.000
+So now
+
+00:08:35.000 --> 00:08:36.000
+What will happen here
+
+00:08:36.000 --> 00:08:37.000
+What will happen
+
+00:08:37.000 --> 00:08:38.000
+Will happen here
+
+00:08:38.000 --> 00:08:39.000
+This self.name
+
+00:08:39.000 --> 00:08:40.000
+Will do
+
+00:08:40.000 --> 00:08:41.000
+A name
+
+00:08:41.000 --> 00:08:42.000
+Self.salary
+
+00:08:42.000 --> 00:08:43.000
+Will do
+
+00:08:43.000 --> 00:08:44.000
+A role
+
+00:08:44.000 --> 00:08:46.000
+We did not run the init function
+
+00:08:46.000 --> 00:08:47.000
+Then how did Harry come
+
+00:08:47.000 --> 00:08:49.000
+This is Harry 455 Constructor
+
+00:08:49.000 --> 00:08:51.000
+Guys this is the speciality of init
+function
+
+00:08:51.000 --> 00:08:53.000
+Its name is Constructor
+
+00:08:53.000 --> 00:08:55.000
+And Constructor means
+
+00:08:55.000 --> 00:08:56.000
+Which constructs
+
+00:08:56.000 --> 00:08:58.000
+They say construction is going on the road
+
+00:08:58.000 --> 00:09:00.000
+Construction is going on the road
+
+00:09:00.000 --> 00:09:01.000
+Means it is working
+
+00:09:01.000 --> 00:09:02.000
+Similarly
+
+00:09:02.000 --> 00:09:03.000
+What happens here
+
+00:09:03.000 --> 00:09:04.000
+It automatically works
+
+00:09:04.000 --> 00:09:06.000
+In this employee function
+
+00:09:06.000 --> 00:09:07.000
+All the variables
+
+00:09:07.000 --> 00:09:08.000
+Whatever work you want to do
+
+00:09:08.000 --> 00:09:09.000
+While making objects
+
+00:09:09.000 --> 00:09:10.000
+Time
+
+00:09:10.000 --> 00:09:11.000
+It gives you
+
+00:09:11.000 --> 00:09:13.000
+So what do I want to do
+
+00:09:13.000 --> 00:09:14.000
+What do I want to do
+
+00:09:14.000 --> 00:09:15.000
+I want it to be
+
+00:09:15.000 --> 00:09:16.000
+A place of name
+
+00:09:16.000 --> 00:09:17.000
+This is Harry
+
+00:09:17.000 --> 00:09:18.000
+A place of salary
+
+00:09:18.000 --> 00:09:19.000
+455
+
+00:09:19.000 --> 00:09:20.000
+A place of role
+
+00:09:20.000 --> 00:09:21.000
+Instructor
+
+00:09:21.000 --> 00:09:22.000
+I passed this argument
+
+00:09:22.000 --> 00:09:24.000
+These arguments came here
+
+00:09:24.000 --> 00:09:25.000
+Then what happened
+
+00:09:25.000 --> 00:09:26.000
+Self.name
+
+00:09:26.000 --> 00:09:27.000
+I did this
+
+00:09:27.000 --> 00:09:28.000
+Self.salary
+
+00:09:28.000 --> 00:09:29.000
+I did this
+
+00:09:29.000 --> 00:09:30.000
+Self.role
+
+00:09:30.000 --> 00:09:31.000
+Now after this
+
+00:09:31.000 --> 00:09:32.000
+If I print
+
+00:09:32.000 --> 00:09:33.000
+I do one thing
+
+00:09:33.000 --> 00:09:35.000
+Harry.salary
+
+00:09:35.000 --> 00:09:36.000
+I print here
+
+00:09:36.000 --> 00:09:38.000
+So my Harry.salary
+
+00:09:38.000 --> 00:09:39.000
+455
+
+00:09:39.000 --> 00:09:40.000
+Will print
+
+00:09:40.000 --> 00:09:41.000
+So you can see
+
+00:09:41.000 --> 00:09:43.000
+Now if I take it as 455
+
+00:09:43.000 --> 00:09:44.000
+If I print 200
+
+00:09:44.000 --> 00:09:45.000
+Then it will be 255
+
+00:09:45.000 --> 00:09:47.000
+So what is happening here
+
+00:09:47.000 --> 00:09:48.000
+How is this working
+
+00:09:48.000 --> 00:09:49.000
+This argument is going to the unit
+
+00:09:49.000 --> 00:09:51.000
+This always goes to the unit
+
+00:09:51.000 --> 00:09:52.000
+Guys remember this thing
+
+00:09:52.000 --> 00:09:53.000
+This thing is very important
+
+00:09:53.000 --> 00:09:55.000
+If I give an argument
+
+00:09:55.000 --> 00:09:57.000
+In the name of my class
+
+00:09:57.000 --> 00:09:58.000
+Who will handle it
+
+00:09:58.000 --> 00:09:59.000
+He will handle the unit
+
+00:09:59.000 --> 00:10:00.000
+If I delete this
+
+00:10:00.000 --> 00:10:02.000
+If I make this unit function
+
+00:10:02.000 --> 00:10:03.000
+Or destroy it
+
+00:10:03.000 --> 00:10:04.000
+If I destroy it
+
+00:10:04.000 --> 00:10:05.000
+Then there will be an error
+
+00:10:05.000 --> 00:10:06.000
+So I work here
+
+00:10:06.000 --> 00:10:08.000
+I comment it out to the unit function
+
+00:10:08.000 --> 00:10:09.000
+Then what will happen
+
+00:10:09.000 --> 00:10:10.000
+Then there will be a problem
+
+00:10:10.000 --> 00:10:11.000
+I will tell you
+
+00:10:11.000 --> 00:10:12.000
+Takes no argument
+
+00:10:12.000 --> 00:10:13.000
+Deploy
+
+00:10:13.000 --> 00:10:14.000
+You don't take the argument
+
+00:10:14.000 --> 00:10:16.000
+How did you catch the argument
+
+00:10:16.000 --> 00:10:18.000
+So I hope you
+
+00:10:18.000 --> 00:10:19.000
+The concept of this constructor
+
+00:10:19.000 --> 00:10:20.000
+Must have come
+
+00:10:20.000 --> 00:10:22.000
+Now I will tell you a fact
+
+00:10:22.000 --> 00:10:24.000
+Until you write the code yourself
+
+00:10:24.000 --> 00:10:26.000
+Until you write the code yourself
+
+00:10:26.000 --> 00:10:28.000
+Until then you will not understand
+
+00:10:28.000 --> 00:10:30.000
+That I can guarantee you
+
+00:10:30.000 --> 00:10:32.000
+So if you understand
+
+00:10:32.000 --> 00:10:33.000
+Then you will forget
+
+00:10:33.000 --> 00:10:34.000
+Until you write the code
+
+00:10:34.000 --> 00:10:35.000
+Until then it will not work
+
+00:10:35.000 --> 00:10:36.000
+So I will say
+
+00:10:36.000 --> 00:10:38.000
+Grab the code from the description
+
+00:10:38.000 --> 00:10:40.000
+I am giving all the code
+
+00:10:40.000 --> 00:10:41.000
+All the videos
+
+00:10:41.000 --> 00:10:42.000
+Access the playlist
+
+00:10:42.000 --> 00:10:43.000
+And if possible
+
+00:10:43.000 --> 00:10:44.000
+Bookmark the playlist
+
+00:10:44.000 --> 00:10:45.000
+You should come here
+
+00:10:45.000 --> 00:10:46.000
+Your playlist
+
+00:10:46.000 --> 00:10:47.000
+Like I have done here
+
+00:10:47.000 --> 00:10:48.000
+Dashboard, YouTube
+
+00:10:48.000 --> 00:10:49.000
+Bookmark
+
+00:10:49.000 --> 00:10:50.000
+Now bookmark here
+
+00:10:50.000 --> 00:10:51.000
+Set it as your priority
+
+00:10:51.000 --> 00:10:53.000
+So that whenever you open the chrome
+
+00:10:53.000 --> 00:10:54.000
+To waste your time
+
+00:10:54.000 --> 00:10:55.000
+Then you will see
+
+00:10:55.000 --> 00:10:56.000
+Write it in capital
+
+00:10:56.000 --> 00:10:57.000
+Bookmark it
+
+00:10:57.000 --> 00:10:59.000
+That I have to learn python programming
+
+00:10:59.000 --> 00:11:00.000
+And here
+
+00:11:00.000 --> 00:11:01.000
+This is priority
+
+00:11:01.000 --> 00:11:03.000
+So it will be like this
+
+00:11:03.000 --> 00:11:05.000
+I prioritize things like this
+
+00:11:05.000 --> 00:11:06.000
+If I want to see something
+
+00:11:06.000 --> 00:11:07.000
+Then I bookmark it
+
+00:11:07.000 --> 00:11:09.000
+I put reminder
+
+00:11:09.000 --> 00:11:10.000
+Here sometimes
+
+00:11:10.000 --> 00:11:12.000
+I do a lot of things
+
+00:11:12.000 --> 00:11:13.000
+I tell you
+
+00:11:13.000 --> 00:11:14.000
+So according to yourself
+
+00:11:14.000 --> 00:11:16.000
+You should prioritize things
+
+00:11:16.000 --> 00:11:18.000
+And try new things
+
+00:11:18.000 --> 00:11:21.000
+And you should access these videos
+
+00:11:21.000 --> 00:11:22.000
+And see the playlist
+
+00:11:22.000 --> 00:11:24.000
+And grab the code from the description
+
+00:11:24.000 --> 00:11:25.000
+If you have any doubts
+
+00:11:25.000 --> 00:11:26.000
+Then tell me in the comment section
+
+00:11:26.000 --> 00:11:28.000
+And do like this video
+
+00:11:28.000 --> 00:11:29.000
+Thank you so much guys
+
+00:11:29.000 --> 00:11:30.000
+For watching this video
+
+00:11:30.000 --> 00:11:32.000
+And I will see you next time

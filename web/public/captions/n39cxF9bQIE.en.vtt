@@ -1,0 +1,939 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.000
+when python 2.7 was released, the
+popularity of python 2.7 was very high
+
+00:00:05.000 --> 00:00:08.000
+and many people started using it
+
+00:00:08.000 --> 00:00:10.000
+and many people started liking it
+
+00:00:10.000 --> 00:00:14.000
+and the popularity of python 2.7 started
+from there
+
+00:00:14.000 --> 00:00:16.000
+and then the development started and
+people said
+
+00:00:16.000 --> 00:00:19.000
+that no, this language is very dangerous
+and very good
+
+00:00:19.000 --> 00:00:21.000
+and it has a very good future scope
+
+00:00:21.000 --> 00:00:24.000
+so let's work on it and improve it
+
+00:00:24.000 --> 00:00:27.000
+and in today's time python 3.8 is going to
+come
+
+00:00:27.000 --> 00:00:30.000
+so now we have to compare python 2.8 and
+3.8
+
+00:00:30.000 --> 00:00:31.000
+why is it important?
+
+00:00:31.000 --> 00:00:33.000
+I will tell you in today's video
+
+00:00:33.000 --> 00:00:35.000
+so today you have to watch this video
+
+00:00:35.000 --> 00:00:36.000
+and we will see
+
+00:00:36.000 --> 00:00:40.000
+what is the difference between python 2.8
+and python 3.8
+
+00:00:40.000 --> 00:00:43.000
+and what is the difference between python
+2.7 and python 3.8
+
+00:00:43.000 --> 00:00:45.000
+and what is the difference between python
+2.7 and python 3.8
+
+00:00:50.000 --> 00:00:53.000
+so python 2.7 is a language with many
+codes
+
+00:00:53.000 --> 00:00:57.000
+guys I have made this python tutorial for
+absolute beginner series
+
+00:00:57.000 --> 00:00:59.000
+these videos and all these
+
+00:00:59.000 --> 00:01:02.000
+I will tell you, I have made it using the
+latest versions
+
+00:01:02.000 --> 00:01:04.000
+so what is the difference between python
+2.7 and python 3.8
+
+00:01:04.000 --> 00:01:06.000
+there are major differences between python
+2.7 and python 3.8
+
+00:01:06.000 --> 00:01:09.000
+and I have the great difference between
+the print statement
+
+00:01:09.000 --> 00:01:12.000
+print statement is such a thing which is
+used by python programmers
+
+00:01:12.000 --> 00:01:16.000
+and maybe there is a program in which you
+have not used print
+
+00:01:16.000 --> 00:01:19.000
+I have many programs in which I don't use
+print
+
+00:01:19.000 --> 00:01:23.000
+I don't know why I am making a flask
+website
+
+00:01:23.000 --> 00:01:27.000
+I just print things on the console
+
+00:01:27.000 --> 00:01:29.000
+Now when we do print in Python 2
+
+00:01:29.000 --> 00:01:31.000
+We do something like this
+
+00:01:31.000 --> 00:01:33.000
+We write the print and then do it like
+this
+
+00:01:33.000 --> 00:01:35.000
+And then we write whatever is to be
+written here
+
+00:01:35.000 --> 00:01:37.000
+Now I will run it here
+
+00:01:37.000 --> 00:01:39.000
+It will say that this is a missing parent
+
+00:01:39.000 --> 00:01:41.000
+This isn't called to print radio
+
+00:01:41.000 --> 00:01:45.000
+Now if you are using Python 3
+
+00:01:45.000 --> 00:01:47.000
+Then print is a function
+
+00:01:47.000 --> 00:01:49.000
+You have to use it properly
+
+00:01:49.000 --> 00:01:51.000
+You have to use it in the argument of
+parenthesis
+
+00:01:51.000 --> 00:01:53.000
+Now this change
+
+00:01:53.000 --> 00:01:55.000
+There must be some reason
+
+00:01:55.000 --> 00:01:57.000
+There must be some reason
+
+00:01:57.000 --> 00:01:59.000
+The reason for their change
+
+00:01:59.000 --> 00:02:01.000
+Will be a very legitimate reason
+
+00:02:01.000 --> 00:02:03.000
+And will be an improvement
+
+00:02:03.000 --> 00:02:05.000
+So similarly
+
+00:02:05.000 --> 00:02:07.000
+We had an x-range function
+
+00:02:07.000 --> 00:02:09.000
+In Python 2.x
+
+00:02:09.000 --> 00:02:11.000
+Now in Python 3.x
+
+00:02:11.000 --> 00:02:13.000
+We can't see it
+
+00:02:13.000 --> 00:02:15.000
+More than that
+
+00:02:15.000 --> 00:02:17.000
+So we can do it without as
+
+00:02:17.000 --> 00:02:19.000
+But if we don't write as e
+
+00:02:19.000 --> 00:02:21.000
+Then our error will come
+
+00:02:21.000 --> 00:02:23.000
+We can't do it without it
+
+00:02:23.000 --> 00:02:25.000
+So what is the solution
+
+00:02:25.000 --> 00:02:27.000
+First of all I will tell you
+
+00:02:27.000 --> 00:02:29.000
+Is the code of 2.7 important
+
+00:02:29.000 --> 00:02:31.000
+Now the code of 2.7
+
+00:02:31.000 --> 00:02:33.000
+Someone wrote it
+
+00:02:33.000 --> 00:02:35.000
+Suppose someone has done something like
+this
+
+00:02:35.000 --> 00:02:37.000
+Which he didn't do in 3.7
+
+00:02:37.000 --> 00:02:39.000
+Suppose there is a person named Shubham
+
+00:02:39.000 --> 00:02:41.000
+And Shubham was born in that time
+
+00:02:41.000 --> 00:02:43.000
+When Python 2.7 was popular
+
+00:02:43.000 --> 00:02:45.000
+There was no such name
+
+00:02:45.000 --> 00:02:47.000
+Shubham wrote a very good code
+
+00:02:47.000 --> 00:02:49.000
+Did some good work
+
+00:02:49.000 --> 00:02:51.000
+And after that Shubham
+
+00:02:51.000 --> 00:02:53.000
+Left the software industry
+
+00:02:53.000 --> 00:02:55.000
+Now the people who saw
+
+00:02:55.000 --> 00:02:57.000
+Shubham's code running in Python 2
+
+00:02:57.000 --> 00:02:59.000
+So what should you do
+
+00:02:59.000 --> 00:03:01.000
+Should you use Shubham's code
+
+00:03:01.000 --> 00:03:03.000
+Should write what Shubham did
+
+00:03:03.000 --> 00:03:05.000
+Shouldn't write what Shubham did
+
+00:03:05.000 --> 00:03:07.000
+In this case you have to do
+
+00:03:07.000 --> 00:03:09.000
+That you should see
+
+00:03:09.000 --> 00:03:11.000
+The guide of Python 2-3 portability
+
+00:03:11.000 --> 00:03:13.000
+You should see this guide
+
+00:03:13.000 --> 00:03:15.000
+Porting Python 2-3
+
+00:03:15.000 --> 00:03:17.000
+There is some explanation
+
+00:03:17.000 --> 00:03:19.000
+That Python 3 is the future
+
+00:03:19.000 --> 00:03:21.000
+We won't do much development
+
+00:03:21.000 --> 00:03:23.000
+But there is some code
+
+00:03:23.000 --> 00:03:25.000
+Which is written in Python 2
+
+00:03:25.000 --> 00:03:27.000
+So only worry about supporting Python 2.7
+
+00:03:27.000 --> 00:03:29.000
+Make sure you have good test coverage
+
+00:03:29.000 --> 00:03:31.000
+They have told me
+
+00:03:31.000 --> 00:03:33.000
+That you should try
+
+00:03:33.000 --> 00:03:35.000
+To update your code
+
+00:03:35.000 --> 00:03:37.000
+But if you can't do that
+
+00:03:37.000 --> 00:03:39.000
+We have made a guide for you
+
+00:03:39.000 --> 00:03:41.000
+That you should keep an eye on
+
+00:03:41.000 --> 00:03:43.000
+When you are changing
+
+00:03:43.000 --> 00:03:45.000
+Python 2 code to Python 3
+
+00:03:45.000 --> 00:03:47.000
+First thing you should try
+
+00:03:47.000 --> 00:03:49.000
+That what you can write
+
+00:03:49.000 --> 00:03:51.000
+That how much time it will take
+
+00:03:51.000 --> 00:03:53.000
+You should first estimate
+
+00:03:53.000 --> 00:03:55.000
+The time comes out
+
+00:03:55.000 --> 00:03:57.000
+And you don't want to work so hard
+
+00:03:57.000 --> 00:03:59.000
+Your reward is not that much
+
+00:03:59.000 --> 00:04:01.000
+What you should do
+
+00:04:01.000 --> 00:04:03.000
+Either you can run in Python 2
+
+00:04:03.000 --> 00:04:05.000
+You should ask yourself
+
+00:04:05.000 --> 00:04:07.000
+But if your answer comes out
+
+00:04:07.000 --> 00:04:09.000
+What you should do
+
+00:04:09.000 --> 00:04:11.000
+Because we have to
+
+00:04:11.000 --> 00:04:13.000
+Use the existing code
+
+00:04:13.000 --> 00:04:15.000
+Of Python 3
+
+00:04:15.000 --> 00:04:17.000
+What you can do
+
+00:04:17.000 --> 00:04:19.000
+To do this
+
+00:04:19.000 --> 00:04:21.000
+You can port the code of Python 2
+
+00:04:21.000 --> 00:04:23.000
+By using this guide
+
+00:04:23.000 --> 00:04:25.000
+One more thing
+
+00:04:25.000 --> 00:04:27.000
+Which I want to tell you
+
+00:04:27.000 --> 00:04:29.000
+Future imports
+
+00:04:29.000 --> 00:04:31.000
+You can modify the code
+
+00:04:31.000 --> 00:04:33.000
+Of Python 2
+
+00:04:33.000 --> 00:04:35.000
+And run it
+
+00:04:35.000 --> 00:04:37.000
+You can run it from Python 2.7
+
+00:04:37.000 --> 00:04:39.000
+So here are the differences
+
+00:04:39.000 --> 00:04:41.000
+There are a lot of differences
+
+00:04:41.000 --> 00:04:43.000
+And time to time differences
+
+00:04:43.000 --> 00:04:45.000
+Are going to come in Python 3.7 and 3.8
+
+00:04:45.000 --> 00:04:47.000
+So they don't have to remember
+
+00:04:47.000 --> 00:04:49.000
+The small differences
+
+00:04:49.000 --> 00:04:51.000
+If you are porting here
+
+00:04:51.000 --> 00:04:53.000
+You have to use this guide
+
+00:04:53.000 --> 00:04:55.000
+One more thing I want to tell you
+
+00:04:55.000 --> 00:04:57.000
+Use any software
+
+00:04:57.000 --> 00:04:59.000
+For what you are using
+
+00:04:59.000 --> 00:05:01.000
+For testing
+
+00:05:01.000 --> 00:05:03.000
+What you want to use
+
+00:05:03.000 --> 00:05:05.000
+For purpose
+
+00:05:05.000 --> 00:05:07.000
+And for testing
+
+00:05:07.000 --> 00:05:09.000
+Put as much emphasis as
+
+00:05:09.000 --> 00:05:11.000
+The cost of your service being down
+
+00:05:11.000 --> 00:05:13.000
+If you have a service like this
+
+00:05:13.000 --> 00:05:15.000
+If your service is down for 2-3 minutes
+
+00:05:15.000 --> 00:05:17.000
+Say you have made a website
+
+00:05:17.000 --> 00:05:19.000
+A website on Django
+
+00:05:19.000 --> 00:05:21.000
+And it is down for 2 minutes
+
+00:05:21.000 --> 00:05:23.000
+Say you have lost 1 million users
+
+00:05:23.000 --> 00:05:25.000
+I am saying that if you have
+
+00:05:25.000 --> 00:05:27.000
+Scaled at that level
+
+00:05:27.000 --> 00:05:29.000
+So here we should
+
+00:05:29.000 --> 00:05:31.000
+Keep these things in mind
+
+00:05:31.000 --> 00:05:33.000
+When we were testing
+
+00:05:33.000 --> 00:05:35.000
+The biggest question
+
+00:05:35.000 --> 00:05:37.000
+The main question of this video
+
+00:05:37.000 --> 00:05:39.000
+Which version should we use
+
+00:05:39.000 --> 00:05:41.000
+If you are starting to write
+
+00:05:41.000 --> 00:05:43.000
+A code from today
+
+00:05:43.000 --> 00:05:45.000
+If you ask me this question
+
+00:05:45.000 --> 00:05:47.000
+Which version should I use
+
+00:05:47.000 --> 00:05:49.000
+If you are using it from the beginning
+
+00:05:49.000 --> 00:05:51.000
+If you are using it for the first time
+
+00:05:51.000 --> 00:05:53.000
+Then obviously use the latest version
+
+00:05:53.000 --> 00:05:55.000
+Because it is the latest for a reason
+
+00:05:55.000 --> 00:05:57.000
+There can be some exceptions
+
+00:05:57.000 --> 00:05:59.000
+I want to talk about some exceptions
+
+00:05:59.000 --> 00:06:01.000
+There are libraries
+
+00:06:01.000 --> 00:06:03.000
+When they are made
+
+00:06:03.000 --> 00:06:05.000
+Their wheel files
+
+00:06:05.000 --> 00:06:07.000
+Their builds
+
+00:06:07.000 --> 00:06:09.000
+They are not able to ship so fast
+
+00:06:09.000 --> 00:06:11.000
+For example, Python 3.7 came today
+
+00:06:11.000 --> 00:06:13.000
+So from tomorrow
+
+00:06:13.000 --> 00:06:15.000
+You will get a tensorflow for Python 3.7
+
+00:06:15.000 --> 00:06:17.000
+There may be some issues
+
+00:06:17.000 --> 00:06:19.000
+So you have to make sure that
+
+00:06:19.000 --> 00:06:21.000
+Python 3.6 is made
+
+00:06:21.000 --> 00:06:23.000
+Until the tensorflow announces well
+
+00:06:23.000 --> 00:06:25.000
+We support Python 3.7 fully
+
+00:06:25.000 --> 00:06:27.000
+So here you can take some time
+
+00:06:27.000 --> 00:06:29.000
+Because it is a big Python module
+
+00:06:29.000 --> 00:06:31.000
+So you can rely on it
+
+00:06:31.000 --> 00:06:33.000
+Here
+
+00:06:33.000 --> 00:06:35.000
+There can be more exceptions
+
+00:06:35.000 --> 00:06:37.000
+Like Pye Installer
+
+00:06:37.000 --> 00:06:39.000
+I told you about Pye Installer
+
+00:06:39.000 --> 00:06:41.000
+Until the developer community of Pye
+Installer
+
+00:06:41.000 --> 00:06:43.000
+Doesn't do anything good
+
+00:06:43.000 --> 00:06:45.000
+To support the new version of Python
+
+00:06:45.000 --> 00:06:47.000
+You can't do anything about it
+
+00:06:47.000 --> 00:06:49.000
+You have to use the old version
+
+00:06:49.000 --> 00:06:51.000
+Until the old version is working for you
+
+00:06:51.000 --> 00:06:53.000
+You have to use it
+
+00:06:53.000 --> 00:06:55.000
+Until the new version comes
+
+00:06:55.000 --> 00:06:57.000
+So don't blindly upgrade
+
+00:06:57.000 --> 00:06:59.000
+See what you are getting
+
+00:06:59.000 --> 00:07:01.000
+You will lose something after upgrading
+
+00:07:01.000 --> 00:07:03.000
+So you have to analyze it
+
+00:07:03.000 --> 00:07:05.000
+carefully
+
+00:07:05.000 --> 00:07:07.000
+Updates are always good
+
+00:07:07.000 --> 00:07:09.000
+So I don't disagree
+
+00:07:09.000 --> 00:07:11.000
+Upgrades are always good
+
+00:07:11.000 --> 00:07:13.000
+For any software
+
+00:07:13.000 --> 00:07:15.000
+Whether it is Python
+
+00:07:15.000 --> 00:07:17.000
+Whether it is a package
+
+00:07:17.000 --> 00:07:19.000
+But what are those upgrades
+
+00:07:19.000 --> 00:07:21.000
+What are they doing
+
+00:07:21.000 --> 00:07:23.000
+They are not stopping
+
+00:07:23.000 --> 00:07:25.000
+It is not a code that will stop you
+
+00:07:25.000 --> 00:07:27.000
+You have to see everything
+
+00:07:27.000 --> 00:07:29.000
+The purpose of making this video
+
+00:07:29.000 --> 00:07:31.000
+I will tell you
+
+00:07:31.000 --> 00:07:33.000
+What is the difference between Python 2
+and Python 3
+
+00:07:33.000 --> 00:07:35.000
+What is the difference between Python 2
+and Python 3
+
+00:07:35.000 --> 00:07:37.000
+What should you use
+
+00:07:37.000 --> 00:07:39.000
+I would like to mention one more time
+
+00:07:39.000 --> 00:07:41.000
+That you don't have to remember
+
+00:07:41.000 --> 00:07:43.000
+What is the change in which version
+
+00:07:43.000 --> 00:07:45.000
+You have to do
+
+00:07:45.000 --> 00:07:47.000
+You have to read it
+
+00:07:47.000 --> 00:07:49.000
+If you are working with a thorough
+software
+
+00:07:49.000 --> 00:07:51.000
+If you can afford the errors
+
+00:07:51.000 --> 00:07:53.000
+You can port it
+
+00:07:53.000 --> 00:07:55.000
+If it stops
+
+00:07:55.000 --> 00:07:57.000
+You have to read the error
+
+00:07:57.000 --> 00:07:59.000
+You have to log in
+
+00:07:59.000 --> 00:08:01.000
+Everything will be fine
+
+00:08:01.000 --> 00:08:03.000
+No tension will come
+
+00:08:03.000 --> 00:08:05.000
+Until the service is down
+
+00:08:05.000 --> 00:08:07.000
+But if the service is down
+
+00:08:07.000 --> 00:08:09.000
+You have to read it thoroughly
+
+00:08:09.000 --> 00:08:11.000
+You have to learn from the experience
+developer
+
+00:08:11.000 --> 00:08:13.000
+What is my code
+
+00:08:13.000 --> 00:08:15.000
+How should I port it
+
+00:08:15.000 --> 00:08:17.000
+Whether I should do it or not
+
+00:08:17.000 --> 00:08:19.000
+Whether Python 2.7 is running
+
+00:08:19.000 --> 00:08:21.000
+It depends on your code
+
+00:08:21.000 --> 00:08:23.000
+You should analyze it
+
+00:08:23.000 --> 00:08:25.000
+If you haven't accessed my Python
+programming
+
+00:08:25.000 --> 00:08:27.000
+So do it
+
+00:08:27.000 --> 00:08:29.000
+Because when you wake up
+
+00:08:29.000 --> 00:08:31.000
+Many people come here
+
+00:08:31.000 --> 00:08:33.000
+They come in the 22nd video
+
+00:08:33.000 --> 00:08:35.000
+They search for operators on YouTube
+
+00:08:35.000 --> 00:08:37.000
+They come on this video
+
+00:08:37.000 --> 00:08:39.000
+So you tell me in the comments
+
+00:08:39.000 --> 00:08:41.000
+Why are you studying operators
+
+00:08:41.000 --> 00:08:43.000
+First study the LSIF
+
+00:08:43.000 --> 00:08:45.000
+First study the sets
+
+00:08:45.000 --> 00:08:47.000
+First tell me the basics
+
+00:08:47.000 --> 00:08:49.000
+It is your problem
+
+00:08:49.000 --> 00:08:51.000
+I have put the number
+
+00:08:51.000 --> 00:08:53.000
+If you can't see the number
+
+00:08:53.000 --> 00:08:55.000
+I have put the number in the thumbnail
+
+00:08:55.000 --> 00:08:57.000
+I am mentioning this because
+
+00:08:57.000 --> 00:08:59.000
+There are many people who comment like
+this
+
+00:08:59.000 --> 00:09:01.000
+Sometimes people get rude
+
+00:09:01.000 --> 00:09:03.000
+They tell me wrong things
+
+00:09:03.000 --> 00:09:05.000
+That you are telling F-Strings
+
+00:09:05.000 --> 00:09:07.000
+I couldn't teach you the basics
+
+00:09:07.000 --> 00:09:09.000
+I have put the video on F-String
+
+00:09:09.000 --> 00:09:11.000
+You checked the channel
+
+00:09:11.000 --> 00:09:13.000
+You are checking the channel
+
+00:09:13.000 --> 00:09:15.000
+And you will see what I have put
+
+00:09:15.000 --> 00:09:17.000
+Most of the 99.9% people
+
+00:09:17.000 --> 00:09:19.000
+Like this series
+
+00:09:19.000 --> 00:09:21.000
+Views are rising day by day
+
+00:09:21.000 --> 00:09:23.000
+I like it
+
+00:09:23.000 --> 00:09:25.000
+I have put some effort
+
+00:09:25.000 --> 00:09:27.000
+And people have appreciated it
+
+00:09:27.000 --> 00:09:29.000
+People are getting benefit
+
+00:09:29.000 --> 00:09:31.000
+People are learning from this series
+
+00:09:31.000 --> 00:09:33.000
+So do like this video
+
+00:09:33.000 --> 00:09:35.000
+So guys now we will do a task
+
+00:09:35.000 --> 00:09:37.000
+The task is
+
+00:09:37.000 --> 00:09:39.000
+What you have to do on the internet
+
+00:09:39.000 --> 00:09:41.000
+From anywhere you have to
+
+00:09:41.000 --> 00:09:43.000
+Take out a small code snippet of Python 2
+
+00:09:43.000 --> 00:09:45.000
+I have to put it in Python 3
+
+00:09:45.000 --> 00:09:47.000
+The snippet should be small
+
+00:09:47.000 --> 00:09:49.000
+This exercise
+
+00:09:49.000 --> 00:09:51.000
+I know very few people will solve it
+
+00:09:51.000 --> 00:09:53.000
+But the people who will do it
+
+00:09:53.000 --> 00:09:55.000
+The people who will comment
+
+00:09:55.000 --> 00:09:57.000
+The 100 people who will comment
+
+00:09:57.000 --> 00:09:59.000
+I will give them a heart
+
+00:09:59.000 --> 00:10:01.000
+If you want a heart
+
+00:10:01.000 --> 00:10:03.000
+If you want a mirror reply
+
+00:10:03.000 --> 00:10:05.000
+I will appreciate you by replying
+
+00:10:05.000 --> 00:10:07.000
+If you want a heart reply
+
+00:10:07.000 --> 00:10:09.000
+Guaranteed
+
+00:10:09.000 --> 00:10:11.000
+Kindly comment below
+
+00:10:11.000 --> 00:10:13.000
+I will give you a heart and reply
+
+00:10:13.000 --> 00:10:15.000
+110% guarantee
+
+00:10:15.000 --> 00:10:17.000
+You have to take a code from the internet
+
+00:10:17.000 --> 00:10:19.000
+Python 2 is small
+
+00:10:19.000 --> 00:10:21.000
+Comment below
+
+00:10:21.000 --> 00:10:23.000
+Comment below
+
+00:10:23.000 --> 00:10:25.000
+So guys do like this video
+
+00:10:25.000 --> 00:10:27.000
+If you haven't subscribed yet
+
+00:10:27.000 --> 00:10:29.000
+Do subscribe
+
+00:10:29.000 --> 00:10:31.000
+Thank you so much guys
+
+00:10:31.000 --> 00:10:33.000
+For watching this video
+
+00:10:33.000 --> 00:10:35.000
+And I will see you next time

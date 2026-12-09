@@ -1,0 +1,1072 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:06.156
+Guys in my last video, I told you a lot of
+things like how to use for loops and
+
+00:00:06.156 --> 00:00:06.556
+comprehensions, etc.
+
+00:00:06.566 --> 00:00:11.146
+And along with that, I also put a dark
+theme for you because you guys requested a
+
+00:00:11.146 --> 00:00:11.546
+lot
+
+00:00:11.556 --> 00:00:14.120
+And I put a dark theme to watch videos in
+dark theme
+
+00:00:14.120 --> 00:00:16.820
+Now what I will do here is I will tell you
+about Function Caching
+
+00:00:16.820 --> 00:00:20.580
+And the concept of Function Caching which
+you might not be able to ignore
+
+00:00:20.580 --> 00:00:25.192
+Function Caching will help you so much
+that I can't tell you how much it will
+
+00:00:25.192 --> 00:00:25.592
+help
+
+00:00:27.980 --> 00:00:36.204
+I will tell you that when Python 3.2 came,
+after that there was a decorator called
+
+00:00:36.204 --> 00:00:38.260
+LRU cache called Functool
+
+00:00:38.260 --> 00:00:41.260
+Because of which you guys could do
+Function Caching
+
+00:00:41.260 --> 00:00:44.727
+And before Python 3.2, people used to
+write their custom implementation which is
+
+00:00:44.727 --> 00:00:45.260
+very easy
+
+00:00:45.260 --> 00:00:48.260
+Now let me tell you about Function Caching
+first
+
+00:00:48.260 --> 00:00:51.260
+Suppose there is a function, it is doing
+something like this in the beginning
+
+00:00:51.260 --> 00:00:53.260
+What does it do in the beginning?
+
+00:00:53.260 --> 00:00:57.260
+It is doing something like this in the era
+of running time which is taking 10 seconds
+
+00:00:57.260 --> 00:01:00.260
+If it is more than 10 seconds, I will tell
+you after doing it for 3-4 seconds
+
+00:01:00.260 --> 00:01:02.260
+So I will write a function here
+
+00:01:02.260 --> 00:01:05.260
+And I am writing a function with the name
+of some underscore work
+
+00:01:05.260 --> 00:01:09.260
+You can do any work, you can get data from
+the function, or you can read a file
+
+00:01:09.260 --> 00:01:11.260
+If that file is too big, it will take time
+
+00:01:11.260 --> 00:01:14.260
+What will I do here? I will import the
+time module
+
+00:01:14.260 --> 00:01:19.260
+I told you about time dot sleep, I will
+import time
+
+00:01:19.260 --> 00:01:23.260
+I have imported the time module, let me
+correct the spelling of the import
+
+00:01:23.260 --> 00:01:26.260
+I have imported the time module here and
+what I will do in this function
+
+00:01:26.260 --> 00:01:29.260
+I will put the number I will return it
+
+00:01:29.260 --> 00:01:32.260
+It is a very simple function, but I will
+give you a catch
+
+00:01:32.260 --> 00:01:35.260
+The catch is that I will put time dot
+sleep
+
+00:01:35.260 --> 00:01:40.260
+I will put time dot sleep and the number I
+will put in the second
+
+00:01:40.260 --> 00:01:43.260
+So time dot sleep means that this function
+is doing something like this
+
+00:01:43.260 --> 00:01:45.260
+Which takes n seconds
+
+00:01:45.260 --> 00:01:48.260
+So I will write a comment here
+
+00:01:48.260 --> 00:01:51.260
+Some task taking n seconds
+
+00:01:51.260 --> 00:01:54.260
+Now that task can be anything, I am not
+showing you any real function
+
+00:01:54.260 --> 00:01:56.260
+You should try it on your function
+
+00:01:56.260 --> 00:01:58.260
+Suppose there is a function which is doing
+something like this in the beginning
+
+00:01:58.260 --> 00:02:00.260
+Which is taking a lot of time
+
+00:02:00.260 --> 00:02:02.260
+And after that it is returning n
+
+00:02:02.260 --> 00:02:06.260
+So now I have run it for n is equal to 10
+
+00:02:06.260 --> 00:02:09.260
+Suppose my program looks like this, I will
+make a main
+
+00:02:09.260 --> 00:02:12.260
+I have told you about the main in my
+Python 2.0 for absolute beginners
+
+00:02:12.260 --> 00:02:15.260
+So you can see there
+
+00:02:15.260 --> 00:02:18.260
+So I told you about the main, there were
+all these things
+
+00:02:18.260 --> 00:02:22.260
+Now what I was saying is that if I run
+some work in the main
+
+00:02:22.260 --> 00:02:24.260
+Suppose I have printed
+
+00:02:24.260 --> 00:02:26.260
+Now running some work
+
+00:02:26.260 --> 00:02:30.260
+Now after running some work, what will I
+do?
+
+00:02:30.260 --> 00:02:32.260
+Time, sorry some work
+
+00:02:32.260 --> 00:02:34.260
+I will run some work
+
+00:02:34.260 --> 00:02:37.260
+And what will I do? I will put a delay of
+3 seconds
+
+00:02:37.260 --> 00:02:41.260
+3 seconds means my some work 3 will take 3
+seconds
+
+00:02:41.260 --> 00:02:44.260
+Now suppose I have printed here
+
+00:02:44.260 --> 00:02:46.260
+Done
+
+00:02:46.260 --> 00:02:48.260
+Now suppose I need it again
+
+00:02:48.260 --> 00:02:50.260
+The same call
+
+00:02:50.260 --> 00:02:52.260
+There is nothing big in it
+
+00:02:52.260 --> 00:02:54.260
+So will I have to wait for 3 seconds?
+
+00:02:54.260 --> 00:02:56.260
+So what is this optimization?
+
+00:02:56.260 --> 00:02:59.260
+If I save all these values
+
+00:02:59.260 --> 00:03:01.260
+Then how easy it will be
+
+00:03:01.260 --> 00:03:03.260
+If you don't understand me then I am
+telling you again
+
+00:03:03.260 --> 00:03:05.260
+Suppose I am calling some work 3 10 times
+
+00:03:05.260 --> 00:03:07.260
+So if I call 10 times
+
+00:03:07.260 --> 00:03:09.260
+Then how many seconds will it take me?
+
+00:03:09.260 --> 00:03:11.260
+If it takes me 3 seconds in one call
+
+00:03:11.260 --> 00:03:13.260
+Then it will take me 30 seconds in 10
+calls
+
+00:03:13.260 --> 00:03:15.260
+But if I save this 30 seconds
+
+00:03:15.260 --> 00:03:17.260
+Then run some work only once
+
+00:03:17.260 --> 00:03:19.260
+And store it somewhere
+
+00:03:19.260 --> 00:03:22.260
+Or store it in some variable
+
+00:03:22.260 --> 00:03:25.260
+And replace all the calls from below
+
+00:03:25.260 --> 00:03:27.260
+Then it will be good
+
+00:03:27.260 --> 00:03:29.260
+But if I don't manually do this
+
+00:03:29.260 --> 00:03:31.260
+I want to give it to python
+
+00:03:31.260 --> 00:03:33.260
+So it is called function caching
+
+00:03:33.260 --> 00:03:35.260
+Means it becomes cache
+
+00:03:35.260 --> 00:03:37.260
+Now what is cache? I will tell you
+
+00:03:37.260 --> 00:03:39.260
+Suppose I access some page from internet
+
+00:03:39.260 --> 00:03:42.260
+Suppose I have accessed this page
+
+00:03:42.260 --> 00:03:44.260
+Now this page will go to my local
+
+00:03:44.260 --> 00:03:46.260
+What will you do? My computer
+
+00:03:46.260 --> 00:03:48.260
+Chrome browser will go to internet
+
+00:03:48.260 --> 00:03:50.260
+But it will take out this playlist
+
+00:03:50.260 --> 00:03:52.260
+And will ask for the data
+
+00:03:52.260 --> 00:03:54.260
+And will save it somewhere in my disk
+
+00:03:54.260 --> 00:03:56.260
+Now if I reload it
+
+00:03:56.260 --> 00:03:58.260
+Then I will ask for the same data from
+youtube.com
+
+00:03:58.260 --> 00:04:00.260
+What will it do? It will save
+
+00:04:00.260 --> 00:04:02.260
+It will show you the same data again
+
+00:04:02.260 --> 00:04:04.260
+Till it doesn't realize that the data can
+be updated
+
+00:04:04.260 --> 00:04:06.260
+Till then what will it do?
+
+00:04:06.260 --> 00:04:08.260
+It will show you the same thing
+
+00:04:08.260 --> 00:04:10.260
+It will show you the same local disk
+
+00:04:10.260 --> 00:04:12.260
+And it will be faster
+
+00:04:12.260 --> 00:04:14.260
+So the images and the big files
+
+00:04:14.260 --> 00:04:16.260
+Cache our system
+
+00:04:16.260 --> 00:04:18.260
+The input value
+
+00:04:18.260 --> 00:04:20.260
+And the output value
+
+00:04:20.260 --> 00:04:22.260
+Will save it
+
+00:04:22.260 --> 00:04:24.260
+If we run it later
+
+00:04:24.260 --> 00:04:26.260
+If we run it later
+
+00:04:26.260 --> 00:04:28.260
+Then we will get the value
+
+00:04:28.260 --> 00:04:30.260
+So we won't have to wait for 3 seconds
+
+00:04:30.260 --> 00:04:32.260
+The work that we did
+
+00:04:32.260 --> 00:04:34.260
+To get the value
+
+00:04:34.260 --> 00:04:36.260
+We won't have to waste time
+
+00:04:36.260 --> 00:04:38.260
+We know the value of sum work n
+
+00:04:38.260 --> 00:04:40.260
+So I have done sum work n
+
+00:04:40.260 --> 00:04:42.260
+I have done sum work n
+
+00:04:42.260 --> 00:04:44.260
+So I will print here
+
+00:04:44.260 --> 00:04:46.260
+Called again
+
+00:04:46.260 --> 00:04:48.260
+So I have done
+
+00:04:48.260 --> 00:04:50.260
+So I will write done
+
+00:04:50.260 --> 00:04:52.260
+And I will write calling again
+
+00:04:52.260 --> 00:04:54.260
+I will explain what I am doing
+
+00:04:54.260 --> 00:04:56.260
+First I am calling sum work
+
+00:04:56.260 --> 00:04:58.260
+Then I am saying done calling again
+
+00:04:58.260 --> 00:05:00.260
+Then I am calling sum work
+
+00:05:00.260 --> 00:05:02.260
+Then I am printing called again
+
+00:05:02.260 --> 00:05:04.260
+If I will run it
+
+00:05:04.260 --> 00:05:06.260
+Then you will see what will happen
+
+00:05:06.260 --> 00:05:08.260
+The delay of 3 seconds will come
+
+00:05:08.260 --> 00:05:10.260
+Then it will be printed again
+
+00:05:10.260 --> 00:05:12.260
+Then it will be printed again
+
+00:05:12.260 --> 00:05:14.260
+Then I will write
+
+00:05:14.260 --> 00:05:16.260
+1,2,3
+
+00:05:16.260 --> 00:05:18.260
+1,2,3
+
+00:05:18.260 --> 00:05:20.260
+So the delay of 3 seconds came
+
+00:05:20.260 --> 00:05:22.260
+Now what happened here
+
+00:05:22.260 --> 00:05:24.260
+That I don't want this delay
+
+00:05:24.260 --> 00:05:26.260
+Then I can use LRU cache
+
+00:05:26.260 --> 00:05:28.260
+Now what you have to do
+
+00:05:28.260 --> 00:05:30.260
+From FungTools
+
+00:05:30.260 --> 00:05:32.260
+A built-in module is FungTools
+
+00:05:32.260 --> 00:05:34.260
+You have to import LRU cache
+
+00:05:34.260 --> 00:05:36.260
+LRU cache is a decorator
+
+00:05:36.260 --> 00:05:38.260
+And what is decorator
+
+00:05:38.260 --> 00:05:40.260
+I have told you about
+
+00:05:40.260 --> 00:05:42.260
+You can read about decorators
+
+00:05:42.260 --> 00:05:44.260
+I have made a video of decorators
+
+00:05:44.260 --> 00:05:46.260
+There are so many videos
+
+00:05:46.260 --> 00:05:48.260
+That you have to control F
+
+00:05:48.260 --> 00:05:50.260
+Decorators are here
+
+00:05:50.260 --> 00:05:52.260
+So watch the video of 52 and number
+
+00:05:52.260 --> 00:05:54.260
+There were so many videos
+
+00:05:54.260 --> 00:05:56.260
+Of course I had to complete
+
+00:05:56.260 --> 00:05:58.260
+And now I will use this decorator
+
+00:05:58.260 --> 00:06:00.260
+Before the function
+
+00:06:00.260 --> 00:06:02.260
+I will write at the rate of LRU cache
+
+00:06:02.260 --> 00:06:04.260
+And in this I will give an argument
+
+00:06:04.260 --> 00:06:06.260
+Max size is equal to
+
+00:06:06.260 --> 00:06:08.260
+How much value you want to cache
+
+00:06:08.260 --> 00:06:10.260
+How much value you want to cache
+
+00:06:10.260 --> 00:06:12.260
+I will give 3 values
+
+00:06:12.260 --> 00:06:14.260
+If I cache 3 values
+
+00:06:14.260 --> 00:06:16.260
+Then 1 value will be cache
+
+00:06:16.260 --> 00:06:18.260
+So save the last 3
+
+00:06:18.260 --> 00:06:20.260
+Latest 3 calls
+
+00:06:20.260 --> 00:06:22.260
+Now I will run it
+
+00:06:22.260 --> 00:06:24.260
+Now it will take 3 seconds
+
+00:06:24.260 --> 00:06:26.260
+But next time it is done
+
+00:06:26.260 --> 00:06:28.260
+So here what I have to
+
+00:06:28.260 --> 00:06:30.260
+Eat the delay of 3 seconds
+
+00:06:30.260 --> 00:06:32.260
+This function is done immediately
+
+00:06:32.260 --> 00:06:34.260
+So I wanted to tell you this
+
+00:06:34.260 --> 00:06:36.260
+From this video
+
+00:06:36.260 --> 00:06:38.260
+Now many people will not understand
+
+00:06:38.260 --> 00:06:40.260
+So I will tell them one more time
+
+00:06:40.260 --> 00:06:42.260
+What I did here
+
+00:06:42.260 --> 00:06:44.260
+I imported LRU cache from fun tool
+
+00:06:44.260 --> 00:06:46.260
+And after importing LRU cache
+
+00:06:46.260 --> 00:06:48.260
+I said save the last 3 calls
+
+00:06:48.260 --> 00:06:50.260
+Save it because
+
+00:06:50.260 --> 00:06:52.260
+Because I don't want to run it again and
+again
+
+00:06:52.260 --> 00:06:54.260
+And waste my time
+
+00:06:54.260 --> 00:06:56.260
+Now I have put time dot sleep
+
+00:06:56.260 --> 00:06:58.260
+To show you
+
+00:06:58.260 --> 00:07:00.260
+But here time dot sleep won't be there
+
+00:07:00.260 --> 00:07:02.260
+Here time dot sleep
+
+00:07:02.260 --> 00:07:04.260
+I have accepted such a thing
+
+00:07:04.260 --> 00:07:06.260
+So 3 seconds time dot sleep
+
+00:07:06.260 --> 00:07:08.260
+So what I am doing here
+
+00:07:08.260 --> 00:07:10.260
+I am putting delay of 3 seconds
+
+00:07:10.260 --> 00:07:12.260
+Now I will show you
+
+00:07:12.260 --> 00:07:14.260
+If we use LRU cache decorator
+
+00:07:14.260 --> 00:07:16.260
+Then what will happen
+
+00:07:16.260 --> 00:07:18.260
+That I had to wait for 3 seconds here
+
+00:07:18.260 --> 00:07:20.260
+I don't have to do it here
+
+00:07:20.260 --> 00:07:22.260
+Why don't I have to do it here
+
+00:07:22.260 --> 00:07:24.260
+Because my last 3 values have been saved
+
+00:07:24.260 --> 00:07:26.260
+Suppose I put some false 3 values
+
+00:07:26.260 --> 00:07:28.260
+Sum work 1
+
+00:07:28.260 --> 00:07:30.260
+Sum work 6
+
+00:07:30.260 --> 00:07:32.260
+Sum work 9
+
+00:07:32.260 --> 00:07:34.260
+So which value will be saved
+
+00:07:34.260 --> 00:07:36.260
+This one, this one and this one
+
+00:07:36.260 --> 00:07:38.260
+Which I have selected here
+
+00:07:38.260 --> 00:07:40.260
+And it won't save 3
+
+00:07:40.260 --> 00:07:42.260
+So it will save 3 seconds here
+
+00:07:42.260 --> 00:07:44.260
+Because I have given 3 max size here
+
+00:07:44.260 --> 00:07:46.260
+And max size means it will save only 3
+calls
+
+00:07:46.260 --> 00:07:48.260
+Now I will run it
+
+00:07:48.260 --> 00:07:50.260
+And you will see the delay coming on both
+sides
+
+00:07:50.260 --> 00:07:52.260
+Now the delay is coming here
+
+00:07:52.260 --> 00:07:54.260
+Then after that it will come again
+
+00:07:54.260 --> 00:07:56.260
+I will show you
+
+00:07:56.260 --> 00:07:58.260
+Let the delay come
+
+00:07:58.260 --> 00:08:00.260
+The delay came here first
+
+00:08:00.260 --> 00:08:02.260
+Sum work 6
+
+00:08:02.260 --> 00:08:04.260
+Sum work 9
+
+00:08:04.260 --> 00:08:06.260
+The delay will keep coming here
+
+00:08:06.260 --> 00:08:08.260
+Let it be 9 seconds
+
+00:08:08.260 --> 00:08:10.260
+When all these seconds will be complete
+
+00:08:10.260 --> 00:08:12.260
+Now it is done calling again
+
+00:08:12.260 --> 00:08:14.260
+It didn't happen immediately
+
+00:08:14.260 --> 00:08:16.260
+See it took 3 seconds delay again
+
+00:08:16.260 --> 00:08:18.260
+Because 3 values were not saved
+
+00:08:18.260 --> 00:08:20.260
+Because I have done max size 3 of LRU
+cache
+
+00:08:20.260 --> 00:08:22.260
+And it will save only 3 latest values
+
+00:08:22.260 --> 00:08:24.260
+So which 3 latest values are there
+
+00:08:24.260 --> 00:08:26.260
+9, 6 and 1
+
+00:08:26.260 --> 00:08:28.260
+This 3 values will be saved when it is
+running
+
+00:08:28.260 --> 00:08:30.260
+Then it will come immediately
+
+00:08:30.260 --> 00:08:32.260
+As soon as it is done calling
+
+00:08:32.260 --> 00:08:34.260
+It will be called again
+
+00:08:34.260 --> 00:08:36.260
+Because now it is able to store 32 values
+
+00:08:36.260 --> 00:08:38.260
+So it will store 32 values
+
+00:08:38.260 --> 00:08:40.260
+So all these values will come
+
+00:08:40.260 --> 00:08:42.260
+So the sum work 3 value
+
+00:08:42.260 --> 00:08:44.260
+Will be saved in cache
+
+00:08:44.260 --> 00:08:46.260
+So it will be returned immediately
+
+00:08:46.260 --> 00:08:48.260
+If you haven't seen it
+
+00:08:48.260 --> 00:08:50.260
+Then watch the video
+
+00:08:50.260 --> 00:08:52.260
+I hope you have understood the function
+caching
+
+00:08:52.260 --> 00:08:54.260
+And you have understood why this function
+caching is used
+
+00:08:54.260 --> 00:08:56.260
+And I just wanted to tell you
+
+00:08:56.260 --> 00:08:58.260
+Now in this place
+
+00:08:58.260 --> 00:09:00.260
+You can also add input tag
+
+00:09:00.260 --> 00:09:02.260
+If you want to take a good demonstration
+
+00:09:02.260 --> 00:09:04.260
+Then you can write input
+
+00:09:04.260 --> 00:09:06.260
+And if you write input
+
+00:09:06.260 --> 00:09:08.260
+Then as soon as it is done calling again
+
+00:09:08.260 --> 00:09:10.260
+Then you will have to press something
+
+00:09:10.260 --> 00:09:12.260
+As soon as you press any value
+
+00:09:12.260 --> 00:09:14.260
+You will be immediately called again
+
+00:09:14.260 --> 00:09:16.260
+So you can do this too
+
+00:09:16.260 --> 00:09:18.260
+To see how much time it takes
+
+00:09:18.260 --> 00:09:20.260
+Means how much time it takes from here
+
+00:09:20.260 --> 00:09:22.260
+So I hope you have understood
+
+00:09:22.260 --> 00:09:24.260
+You don't have to do this
+
+00:09:24.260 --> 00:09:26.260
+As soon as I press any key
+
+00:09:26.260 --> 00:09:28.260
+And enter
+
+00:09:28.260 --> 00:09:30.260
+So it just cached here
+
+00:09:30.260 --> 00:09:32.260
+If I don't use the decorator
+
+00:09:32.260 --> 00:09:34.260
+It takes as much time as sum work 3
+
+00:09:34.260 --> 00:09:36.260
+So by doing this automatically
+
+00:09:36.260 --> 00:09:38.260
+Our program gets fast
+
+00:09:38.260 --> 00:09:40.260
+And sometimes we don't realize
+
+00:09:40.260 --> 00:09:42.260
+That we are repeating similar calls
+
+00:09:42.260 --> 00:09:44.260
+And sometimes we don't know
+
+00:09:44.260 --> 00:09:46.260
+Which calls are going to be used
+
+00:09:46.260 --> 00:09:48.260
+Because our function calls
+
+00:09:48.260 --> 00:09:50.260
+Are based on user input
+
+00:09:50.260 --> 00:09:52.260
+Sometimes
+
+00:09:52.260 --> 00:09:54.260
+How the function is working
+
+00:09:54.260 --> 00:09:56.260
+And if something is generating
+
+00:09:56.260 --> 00:09:58.260
+Randomly in our other programs
+
+00:09:58.260 --> 00:10:00.260
+We don't know when it will be generated
+
+00:10:00.260 --> 00:10:02.260
+So what we do
+
+00:10:02.260 --> 00:10:04.260
+Solve this
+
+00:10:04.260 --> 00:10:06.260
+In the hands of LRU cache
+
+00:10:06.260 --> 00:10:08.260
+Say LRU cache div
+
+00:10:08.260 --> 00:10:10.260
+You take care of our cache
+
+00:10:10.260 --> 00:10:12.260
+You take some memory
+
+00:10:12.260 --> 00:10:14.260
+And after taking this memory
+
+00:10:14.260 --> 00:10:16.260
+You save as many function calls
+
+00:10:16.260 --> 00:10:18.260
+The latest function calls
+
+00:10:18.260 --> 00:10:20.260
+And save them
+
+00:10:20.260 --> 00:10:22.260
+So instead of running
+
+00:10:22.260 --> 00:10:24.260
+You retrieve it
+
+00:10:24.260 --> 00:10:26.260
+In return value
+
+00:10:26.260 --> 00:10:28.260
+Instead of running it
+
+00:10:28.260 --> 00:10:30.260
+It will retrieve the return value
+
+00:10:30.260 --> 00:10:32.260
+So I hope you have understood
+
+00:10:32.260 --> 00:10:34.260
+About LRU cache
+
+00:10:34.260 --> 00:10:36.260
+For a small task
+
+00:10:36.260 --> 00:10:38.260
+You have to make a function
+
+00:10:38.260 --> 00:10:40.260
+Which first
+
+00:10:40.260 --> 00:10:42.260
+Will ask
+
+00:10:42.260 --> 00:10:44.260
+How many of you
+
+00:10:44.260 --> 00:10:46.260
+You have to make the main function
+
+00:10:46.260 --> 00:10:48.260
+I didn't frame the question
+
+00:10:48.260 --> 00:10:50.260
+Let me frame it again
+
+00:10:50.260 --> 00:10:52.260
+First you have to make the main function
+
+00:10:52.260 --> 00:10:54.260
+You have to ask the user
+
+00:10:54.260 --> 00:10:56.260
+How many values you want to cache
+
+00:10:56.260 --> 00:10:58.260
+After that what you have to do
+
+00:10:58.260 --> 00:11:00.260
+Make a function here
+
+00:11:00.260 --> 00:11:02.260
+It is not necessary that you use the main
+function
+
+00:11:02.260 --> 00:11:04.260
+You can directly make a function
+
+00:11:04.260 --> 00:11:06.260
+Make a function and give LRU cache
+
+00:11:06.260 --> 00:11:08.260
+In the input
+
+00:11:08.260 --> 00:11:10.260
+And tell me in the comment section
+
+00:11:10.260 --> 00:11:12.260
+What is happening
+
+00:11:12.260 --> 00:11:14.260
+If your LRU cache is running
+
+00:11:14.260 --> 00:11:16.260
+And if it is running
+
+00:11:16.260 --> 00:11:18.260
+And you are getting the result
+
+00:11:18.260 --> 00:11:20.260
+So if you want to accept this challenge
+
+00:11:20.260 --> 00:11:22.260
+So first of all
+
+00:11:22.260 --> 00:11:24.260
+I am not expecting you to accept the code
+
+00:11:24.260 --> 00:11:26.260
+I want you to
+
+00:11:26.260 --> 00:11:28.260
+How many people will solve it
+
+00:11:28.260 --> 00:11:30.260
+If you want to solve it
+
+00:11:30.260 --> 00:11:32.260
+Tell me in the comment section
+
+00:11:32.260 --> 00:11:34.260
+And all the people who will accept the
+challenge
+
+00:11:34.260 --> 00:11:36.260
+I will give them one by one
+
+00:11:36.260 --> 00:11:38.260
+So if you want me to give you a comment
+
+00:11:38.260 --> 00:11:40.260
+Accept this challenge
+
+00:11:40.260 --> 00:11:42.260
+By any means if you don't want to accept
+it
+
+00:11:42.260 --> 00:11:44.260
+Accepting a challenge doesn't mean
+
+00:11:44.260 --> 00:11:46.260
+You just have to give an answer
+
+00:11:46.260 --> 00:11:48.260
+If it is wrong then I will tell you
+
+00:11:48.260 --> 00:11:50.260
+Why is it wrong
+
+00:11:50.260 --> 00:11:52.260
+But first of all if you want to accept the
+challenge
+
+00:11:52.260 --> 00:11:54.260
+If you want to accept the challenge
+
+00:11:54.260 --> 00:11:56.260
+So you can comment and everyone will be
+happy
+
+00:11:56.260 --> 00:11:58.260
+This is my guarantee
+
+00:11:58.260 --> 00:12:00.260
+So this is it for now
+
+00:12:00.260 --> 00:12:02.260
+If you haven't like this video yet
+
+00:12:02.260 --> 00:12:04.260
+So do like it
+
+00:12:04.260 --> 00:12:06.260
+Many people ignore it
+
+00:12:06.260 --> 00:12:08.260
+I know but
+
+00:12:08.260 --> 00:12:10.260
+If you want me to bring more series like
+this
+
+00:12:10.260 --> 00:12:12.260
+If you want to see
+
+00:12:12.260 --> 00:12:14.260
+I will bring videos like this for you
+
+00:12:14.260 --> 00:12:16.260
+So thank you so much guys
+
+00:12:16.260 --> 00:12:18.260
+For watching this video
+
+00:12:18.260 --> 00:12:20.260
+And I will see you next time

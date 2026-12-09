@@ -1,0 +1,1480 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.694
+What is up everybody, guys. In the
+previous video, I told you about Trials,
+
+00:00:04.694 --> 00:00:05.700
+XF, Finaly, Concert.
+
+00:00:05.700 --> 00:00:10.662
+And if you remember some videos, I told
+you about generators, where I told you
+
+00:00:10.662 --> 00:00:14.300
+about how to generate on-the-fly values by
+using the Yield Keyword.
+
+00:00:14.300 --> 00:00:18.659
+Today's video is about coroutines. And
+what are coroutines and why they are
+
+00:00:18.659 --> 00:00:20.000
+useful in this video.
+
+00:00:20.000 --> 00:00:22.500
+But let's roll the intro first.
+
+00:00:23.500 --> 00:00:30.000
+So, guys, before telling you about
+coroutines, I'll make a file here.
+
+00:00:30.000 --> 00:00:33.000
+And while making the file, I'll tell you
+one thing.
+
+00:00:33.000 --> 00:00:37.000
+Sometimes, when we are going in our car, I
+do what I do.
+
+00:00:37.000 --> 00:00:39.000
+When there is a signal, I let the car stay
+on its start.
+
+00:00:39.000 --> 00:00:41.000
+Suppose 10-15 seconds are left.
+
+00:00:41.000 --> 00:00:42.500
+I say, it will get a little bit of oil.
+
+00:00:42.500 --> 00:00:46.000
+But with the help of oil, you don't have
+to start the car.
+
+00:00:46.000 --> 00:00:48.500
+And what is good for the engine is that if
+the car keeps running.
+
+00:00:48.500 --> 00:00:51.500
+Now, I'll tell you why I'm doing this
+nonsense here.
+
+00:00:51.500 --> 00:00:55.000
+So, I'm making a file in the name of
+coroutines.
+
+00:00:55.000 --> 00:00:59.500
+And I'll tell you how this concept is
+applicable in Python programming.
+
+00:00:59.500 --> 00:01:02.000
+Guys, sometimes, suppose there is a
+function.
+
+00:01:02.000 --> 00:01:05.000
+And in that function, you have to do
+something like this.
+
+00:01:05.000 --> 00:01:07.000
+Suppose we have to read a machine learning
+model.
+
+00:01:07.000 --> 00:01:09.000
+Let's leave the machine learning model.
+
+00:01:09.000 --> 00:01:11.500
+We have to do something like this, which
+will take a lot of time.
+
+00:01:11.500 --> 00:01:16.500
+And after taking time, we want to run a
+function once.
+
+00:01:16.500 --> 00:01:19.000
+And after that, whenever we run it.
+
+00:01:19.000 --> 00:01:20.500
+Then it runs from the middle.
+
+00:01:20.500 --> 00:01:22.500
+Now, what did you say, Hari Bhai?
+
+00:01:22.500 --> 00:01:26.500
+I'll show you an example of such a
+function here.
+
+00:01:26.500 --> 00:01:30.000
+Suppose I make a function searcher.
+
+00:01:30.000 --> 00:01:34.500
+Which will search in a book whether there
+is any text or not.
+
+00:01:34.500 --> 00:01:37.500
+Suppose I make a function like this.
+
+00:01:37.500 --> 00:01:39.500
+Suppose I'm reading my book.
+
+00:01:39.500 --> 00:01:42.500
+Suppose I'm reading a file somewhere.
+
+00:01:42.500 --> 00:01:44.500
+And that file is taking me time.
+
+00:01:44.500 --> 00:01:48.000
+Suppose I import time here and put time
+dot sleep.
+
+00:01:48.000 --> 00:01:50.000
+Suppose I'm not going to take a big book
+here.
+
+00:01:50.000 --> 00:01:52.000
+And I'm not going to put any book in the
+text file.
+
+00:01:52.000 --> 00:01:53.500
+And I'm going to read it with text files.
+
+00:01:53.500 --> 00:01:55.000
+Really, I'll put time dot sleep 4.
+
+00:01:55.000 --> 00:01:57.000
+This will cause a delay of 4 seconds.
+
+00:01:57.000 --> 00:02:00.000
+Just understand where I have written time
+dot sleep.
+
+00:02:00.000 --> 00:02:02.500
+There, I'm reading a very big book.
+
+00:02:02.500 --> 00:02:04.500
+Or I'm reading a machine learning model.
+
+00:02:04.500 --> 00:02:07.000
+Or I'm reading a file which takes a lot of
+time.
+
+00:02:07.000 --> 00:02:08.500
+Now, I'll give a link here.
+
+00:02:08.500 --> 00:02:14.500
+Some 4 seconds time consuming task.
+
+00:02:14.500 --> 00:02:16.500
+Consuming task.
+
+00:02:17.000 --> 00:02:19.000
+What will happen now? I'll comment it out.
+
+00:02:19.000 --> 00:02:21.000
+Some 4 seconds time consuming task.
+
+00:02:21.000 --> 00:02:23.000
+I'm doing something like this which takes
+4 seconds.
+
+00:02:23.000 --> 00:02:25.000
+Now, what will I do here?
+
+00:02:25.000 --> 00:02:28.000
+I want to give anything in this function
+after this.
+
+00:02:28.000 --> 00:02:30.000
+To tell whether it's in the book or not.
+
+00:02:30.000 --> 00:02:32.000
+Suppose I'm reading the book.
+
+00:02:32.000 --> 00:02:34.000
+It looks something like this.
+
+00:02:34.000 --> 00:02:36.000
+This is a book.
+
+00:02:36.000 --> 00:02:42.000
+A book on Harry and Code with Harry and
+Good.
+
+00:02:42.000 --> 00:02:44.000
+I've written a very weird statement.
+
+00:02:44.000 --> 00:02:45.000
+What is written in it?
+
+00:02:45.000 --> 00:02:46.500
+Don't go to the book.
+
+00:02:46.500 --> 00:02:48.500
+I'll use a string.
+
+00:02:48.500 --> 00:02:51.500
+As you can see, this string is 10, 15,
+20,000 pages.
+
+00:02:51.500 --> 00:02:52.500
+It's a big string.
+
+00:02:52.500 --> 00:02:53.500
+You're reading it.
+
+00:02:53.500 --> 00:02:54.500
+It takes time.
+
+00:02:54.500 --> 00:02:55.500
+4 seconds time consuming task.
+
+00:02:55.500 --> 00:02:56.500
+You're reading it from a file.
+
+00:02:56.500 --> 00:02:58.500
+Suppose you're downloading it from the
+internet.
+
+00:02:58.500 --> 00:03:00.500
+It takes time here.
+
+00:03:00.500 --> 00:03:02.500
+Now, I want to run it once.
+
+00:03:02.500 --> 00:03:03.500
+This is how much it runs.
+
+00:03:03.500 --> 00:03:04.500
+After that, I'll run it again.
+
+00:03:04.500 --> 00:03:06.500
+From here, the function will run.
+
+00:03:06.500 --> 00:03:08.500
+To reach here, I'll use coroutines.
+
+00:03:08.500 --> 00:03:10.500
+The searcher I've made.
+
+00:03:10.500 --> 00:03:12.500
+I've made a coroutine.
+
+00:03:12.500 --> 00:03:14.500
+This is a coroutine.
+
+00:03:14.500 --> 00:03:16.500
+This is not a normal function.
+
+00:03:16.500 --> 00:03:17.500
+I'll tell you.
+
+00:03:17.500 --> 00:03:19.500
+I'll put a while here.
+
+00:03:19.500 --> 00:03:21.500
+I've put an infinite while here.
+
+00:03:21.500 --> 00:03:25.500
+I'll say that text is equal to yield.
+
+00:03:25.500 --> 00:03:27.500
+What was yield keyword?
+
+00:03:27.500 --> 00:03:29.500
+When we used to use generator,
+
+00:03:29.500 --> 00:03:30.500
+we used to say,
+
+00:03:30.500 --> 00:03:32.500
+generate this value on the fly.
+
+00:03:32.500 --> 00:03:33.500
+We used to say yield i.
+
+00:03:33.500 --> 00:03:35.500
+The meaning of yield i is
+
+00:03:35.500 --> 00:03:37.500
+generate value on the fly.
+
+00:03:37.500 --> 00:03:40.500
+But when I'm writing in a bracket,
+
+00:03:40.500 --> 00:03:43.500
+it means that I'm going to use this
+searcher
+
+00:03:43.500 --> 00:03:45.500
+like a coroutine.
+
+00:03:45.500 --> 00:03:47.500
+After that, I'll send it.
+
+00:03:47.500 --> 00:03:50.500
+I'll tell you how I'll send it in a while.
+
+00:03:50.500 --> 00:03:52.500
+I'll send it here.
+
+00:03:52.500 --> 00:03:53.500
+It'll come in text.
+
+00:03:53.500 --> 00:03:55.500
+So, as soon as I start this searcher,
+
+00:03:55.500 --> 00:03:56.500
+I'll send it.
+
+00:03:56.500 --> 00:03:59.500
+It'll start here and stop the car.
+
+00:03:59.500 --> 00:04:01.500
+After that, it'll come here.
+
+00:04:01.500 --> 00:04:03.500
+And it'll keep running from here.
+
+00:04:03.500 --> 00:04:05.500
+That's why I've put a while loop here.
+
+00:04:05.500 --> 00:04:07.500
+This is a difficult concept to understand.
+
+00:04:07.500 --> 00:04:09.500
+But you're making it in this video.
+
+00:04:09.500 --> 00:04:11.500
+I'm going to make it very easy here.
+
+00:04:11.500 --> 00:04:13.500
+So, I've written text is equal to yield.
+
+00:04:13.500 --> 00:04:14.500
+I've written it here.
+
+00:04:14.500 --> 00:04:16.500
+I want you to keep an eye on it.
+
+00:04:16.500 --> 00:04:17.500
+Now I'll write,
+
+00:04:17.500 --> 00:04:20.500
+if text in book.
+
+00:04:20.500 --> 00:04:21.500
+Then what will it do?
+
+00:04:21.500 --> 00:04:22.500
+Print.
+
+00:04:22.500 --> 00:04:23.500
+Print.
+
+00:04:23.500 --> 00:04:26.500
+Your text is in the book.
+
+00:04:26.500 --> 00:04:27.500
+Otherwise,
+
+00:04:27.500 --> 00:04:29.500
+if there's no text in the book,
+
+00:04:29.500 --> 00:04:31.500
+else,
+
+00:04:31.500 --> 00:04:32.500
+what will it do?
+
+00:04:32.500 --> 00:04:33.500
+It'll print.
+
+00:04:33.500 --> 00:04:35.500
+Text is not in the book.
+
+00:04:35.500 --> 00:04:36.500
+Okay.
+
+00:04:36.500 --> 00:04:38.500
+I'll do it like this.
+
+00:04:38.500 --> 00:04:40.500
+And text is not in the book.
+
+00:04:40.500 --> 00:04:41.500
+Okay.
+
+00:04:41.500 --> 00:04:42.500
+Now, here comes the question,
+
+00:04:42.500 --> 00:04:43.500
+how to run this coroutine.
+
+00:04:43.500 --> 00:04:45.500
+Now, keep in mind that
+
+00:04:45.500 --> 00:04:46.500
+this is not a function.
+
+00:04:46.500 --> 00:04:47.500
+This is a coroutine.
+
+00:04:47.500 --> 00:04:49.500
+If I write here,
+
+00:04:49.500 --> 00:04:50.500
+L is equal to,
+
+00:04:50.500 --> 00:04:51.500
+or I write here,
+
+00:04:51.500 --> 00:04:53.500
+search is equal to,
+
+00:04:53.500 --> 00:04:54.500
+and I write here,
+
+00:04:54.500 --> 00:04:55.500
+searcher.
+
+00:04:55.500 --> 00:04:56.500
+So, what did I do?
+
+00:04:56.500 --> 00:04:57.500
+I've made an instance of this coroutine.
+
+00:04:57.500 --> 00:04:58.500
+I said, search is equal to,
+
+00:04:58.500 --> 00:04:59.500
+searcher.
+
+00:04:59.500 --> 00:05:01.500
+Now, what am I going to do here?
+
+00:05:01.500 --> 00:05:02.500
+I'm going to send it.
+
+00:05:02.500 --> 00:05:03.500
+Some values.
+
+00:05:03.500 --> 00:05:04.500
+Now, how will I do that?
+
+00:05:04.500 --> 00:05:06.500
+What will I do to do that?
+
+00:05:06.500 --> 00:05:07.500
+First of all,
+
+00:05:07.500 --> 00:05:09.500
+I'll start it.
+
+00:05:09.500 --> 00:05:10.500
+And to start it,
+
+00:05:10.500 --> 00:05:12.500
+I'll have to run the next method.
+
+00:05:12.500 --> 00:05:14.500
+So, I'll have to run the next one.
+
+00:05:14.500 --> 00:05:16.500
+And I'll run the next one on my search.
+
+00:05:16.500 --> 00:05:18.500
+And as soon as I run the next one on the
+search,
+
+00:05:18.500 --> 00:05:19.500
+it's C-A-R-C-H.
+
+00:05:19.500 --> 00:05:20.500
+It's the spelling of the search.
+
+00:05:20.500 --> 00:05:21.500
+Don't write the wrong spelling.
+
+00:05:21.500 --> 00:05:22.500
+Now, here,
+
+00:05:22.500 --> 00:05:23.500
+if I write here,
+
+00:05:23.500 --> 00:05:24.500
+search.send.
+
+00:05:24.500 --> 00:05:25.500
+I write here,
+
+00:05:25.500 --> 00:05:28.500
+search.send.
+
+00:05:28.500 --> 00:05:29.500
+And after this,
+
+00:05:29.500 --> 00:05:30.500
+I write here,
+
+00:05:30.500 --> 00:05:31.500
+I write here,
+
+00:05:31.500 --> 00:05:32.500
+Harry.
+
+00:05:32.500 --> 00:05:33.500
+If I run it here,
+
+00:05:33.500 --> 00:05:35.500
+I'll run it and show you.
+
+00:05:35.500 --> 00:05:36.500
+You see, here,
+
+00:05:36.500 --> 00:05:38.500
+it's taking a delay of three seconds.
+
+00:05:38.500 --> 00:05:39.500
+It's taking a delay.
+
+00:05:39.500 --> 00:05:40.500
+It's taking a delay.
+
+00:05:40.500 --> 00:05:41.500
+And it says,
+
+00:05:41.500 --> 00:05:42.500
+your text is in the book.
+
+00:05:42.500 --> 00:05:43.500
+Because it's Harry.
+
+00:05:43.500 --> 00:05:44.500
+It's here.
+
+00:05:44.500 --> 00:05:46.500
+But if I print something here,
+
+00:05:46.500 --> 00:05:47.500
+I'll do something here.
+
+00:05:47.500 --> 00:05:48.500
+I'll take input.
+
+00:05:48.500 --> 00:05:49.500
+I'll take input.
+
+00:05:49.500 --> 00:05:51.500
+And press any key.
+
+00:05:51.500 --> 00:05:52.500
+And after this,
+
+00:05:52.500 --> 00:05:54.500
+I'll send the search again.
+
+00:05:54.500 --> 00:05:55.500
+I'll send the search again.
+
+00:05:55.500 --> 00:05:57.500
+And I'll write here,
+
+00:05:57.500 --> 00:05:58.500
+after Harry,
+
+00:05:58.500 --> 00:05:59.500
+let's see what's written.
+
+00:05:59.500 --> 00:06:01.500
+I'll search for Harry.
+
+00:06:01.500 --> 00:06:03.500
+And as soon as I'll run it,
+
+00:06:03.500 --> 00:06:04.500
+you see here.
+
+00:06:04.500 --> 00:06:05.500
+First of all,
+
+00:06:05.500 --> 00:06:06.500
+it's taking a delay.
+
+00:06:06.500 --> 00:06:07.500
+When it runs for the first time,
+
+00:06:07.500 --> 00:06:09.500
+it's taking a delay of four times.
+
+00:06:09.500 --> 00:06:10.500
+After this,
+
+00:06:10.500 --> 00:06:11.500
+it says press any key.
+
+00:06:11.500 --> 00:06:12.500
+And as soon as I press any key,
+
+00:06:12.500 --> 00:06:13.500
+it goes so fast.
+
+00:06:13.500 --> 00:06:14.500
+So for the first time,
+
+00:06:14.500 --> 00:06:15.500
+it'll do this.
+
+00:06:15.500 --> 00:06:17.500
+When I'll do this,
+
+00:06:17.500 --> 00:06:18.500
+it'll do this for the first time.
+
+00:06:18.500 --> 00:06:19.500
+And next time,
+
+00:06:19.500 --> 00:06:20.500
+it'll go from here.
+
+00:06:20.500 --> 00:06:21.500
+It'll go from here.
+
+00:06:21.500 --> 00:06:22.500
+And after that,
+
+00:06:22.500 --> 00:06:24.500
+all the calls on the function,
+
+00:06:24.500 --> 00:06:26.500
+it'll start from here.
+
+00:06:26.500 --> 00:06:27.500
+So directly,
+
+00:06:27.500 --> 00:06:28.500
+it'll come here.
+
+00:06:28.500 --> 00:06:29.500
+My text is equal to 2.
+
+00:06:29.500 --> 00:06:30.500
+And here,
+
+00:06:30.500 --> 00:06:31.500
+it'll execute it.
+
+00:06:31.500 --> 00:06:32.500
+And as soon as I'll send it,
+
+00:06:32.500 --> 00:06:33.500
+I'll send it,
+
+00:06:33.500 --> 00:06:34.500
+I'll send it,
+
+00:06:34.500 --> 00:06:35.500
+I'll send it.
+
+00:06:35.500 --> 00:06:36.500
+It'll tell me.
+
+00:06:36.500 --> 00:06:37.500
+I'll show you.
+
+00:06:37.500 --> 00:06:38.500
+I've sent the search.
+
+00:06:38.500 --> 00:06:39.500
+I've done the Harry end.
+
+00:06:39.500 --> 00:06:40.500
+I'll do the press any key.
+
+00:06:40.500 --> 00:06:41.500
+I'll put the press any key.
+
+00:06:41.500 --> 00:06:43.500
+So that you can keep up with the time.
+
+00:06:43.500 --> 00:06:44.500
+So instead of Harry end,
+
+00:06:44.500 --> 00:06:46.500
+I'll search this time.
+
+00:06:46.500 --> 00:06:47.500
+This is.
+
+00:06:47.500 --> 00:06:48.500
+This is Vini.
+
+00:06:48.500 --> 00:06:49.500
+I've searched something else.
+
+00:06:49.500 --> 00:06:50.500
+Here.
+
+00:06:50.500 --> 00:06:51.500
+I'll search here.
+
+00:06:51.500 --> 00:06:52.500
+Joker.
+
+00:06:52.500 --> 00:06:53.500
+And here,
+
+00:06:53.500 --> 00:06:54.500
+I'll search.
+
+00:06:54.500 --> 00:06:55.500
+Like this video.
+
+00:06:55.500 --> 00:06:56.500
+After that,
+
+00:06:56.500 --> 00:06:57.500
+I'll run it.
+
+00:06:57.500 --> 00:06:58.500
+You see here.
+
+00:06:58.500 --> 00:06:59.500
+As soon as I've run it,
+
+00:06:59.500 --> 00:07:00.500
+it says.
+
+00:07:00.500 --> 00:07:01.500
+It'll start for 4 seconds.
+
+00:07:01.500 --> 00:07:02.500
+Why is it starting for 4 seconds?
+
+00:07:02.500 --> 00:07:03.500
+Because
+
+00:07:03.500 --> 00:07:05.500
+this coroutine is starting, guys.
+
+00:07:05.500 --> 00:07:06.500
+I'll show you.
+
+00:07:06.500 --> 00:07:08.500
+I'll put comments here.
+
+00:07:08.500 --> 00:07:09.500
+I'll put print statement here.
+
+00:07:09.500 --> 00:07:10.500
+I'm sorry,
+
+00:07:10.500 --> 00:07:11.500
+print statement.
+
+00:07:11.500 --> 00:07:13.500
+Search started.
+
+00:07:13.500 --> 00:07:14.500
+And after this,
+
+00:07:14.500 --> 00:07:16.500
+I'll put a statement.
+
+00:07:16.500 --> 00:07:17.500
+And I'll put here.
+
+00:07:17.500 --> 00:07:18.500
+Next method run.
+
+00:07:18.500 --> 00:07:20.500
+I'll run it as soon as I'll run it.
+
+00:07:20.500 --> 00:07:21.500
+I'm running it here.
+
+00:07:21.500 --> 00:07:23.500
+And I'll call it stop and read it.
+
+00:07:23.500 --> 00:07:24.500
+Search started.
+
+00:07:24.500 --> 00:07:25.500
+After this,
+
+00:07:25.500 --> 00:07:26.500
+it'll take 3 seconds.
+
+00:07:26.500 --> 00:07:27.500
+Next method when I'll run it.
+
+00:07:27.500 --> 00:07:28.500
+Now next method.
+
+00:07:28.500 --> 00:07:29.500
+Once it's run,
+
+00:07:29.500 --> 00:07:31.500
+then it'll run from here.
+
+00:07:31.500 --> 00:07:32.500
+So my first call.
+
+00:07:32.500 --> 00:07:34.500
+My first call is also taking less time.
+
+00:07:34.500 --> 00:07:35.500
+Last time,
+
+00:07:35.500 --> 00:07:37.500
+my first call was taking more time.
+
+00:07:37.500 --> 00:07:38.500
+So I was waiting.
+
+00:07:38.500 --> 00:07:39.500
+Because this line,
+
+00:07:39.500 --> 00:07:41.500
+search is equal to searcher.
+
+00:07:41.500 --> 00:07:43.500
+And when I was running it next,
+
+00:07:43.500 --> 00:07:44.500
+I was taking this time.
+
+00:07:44.500 --> 00:07:45.500
+I'll stop it once.
+
+00:07:45.500 --> 00:07:47.500
+I'll start it again.
+
+00:07:47.500 --> 00:07:49.500
+See, search started.
+
+00:07:49.500 --> 00:07:51.500
+As soon as it started,
+
+00:07:51.500 --> 00:07:52.500
+after that,
+
+00:07:52.500 --> 00:07:53.500
+whatever it was,
+
+00:07:53.500 --> 00:07:54.500
+you must have seen it.
+
+00:07:54.500 --> 00:07:56.500
+So I'll show you one more time.
+
+00:07:56.500 --> 00:07:57.500
+Search started first.
+
+00:07:57.500 --> 00:07:58.500
+Then this next method,
+
+00:07:58.500 --> 00:07:59.500
+when I run it,
+
+00:07:59.500 --> 00:08:02.500
+then it runs all these codes.
+
+00:08:02.500 --> 00:08:04.500
+So as soon as the next method runs,
+
+00:08:04.500 --> 00:08:05.500
+then what happened?
+
+00:08:05.500 --> 00:08:06.500
+This time taking code,
+
+00:08:06.500 --> 00:08:07.500
+4 seconds,
+
+00:08:07.500 --> 00:08:08.500
+that's it.
+
+00:08:08.500 --> 00:08:09.500
+After this,
+
+00:08:09.500 --> 00:08:10.500
+I'll send it as many times as I can.
+
+00:08:10.500 --> 00:08:12.500
+The values will come here in text.
+
+00:08:12.500 --> 00:08:15.500
+And this will go on and on and on.
+
+00:08:15.500 --> 00:08:16.500
+And I won't press here.
+
+00:08:16.500 --> 00:08:17.500
+I won't press here.
+
+00:08:17.500 --> 00:08:18.500
+If I press here,
+
+00:08:18.500 --> 00:08:19.500
+it'll exit at the end of the program.
+
+00:08:19.500 --> 00:08:20.500
+And if I want,
+
+00:08:20.500 --> 00:08:22.500
+I saved you a lot.
+
+00:08:22.500 --> 00:08:24.500
+I just did it to show you.
+
+00:08:24.500 --> 00:08:26.500
+The input statements are here.
+
+00:08:26.500 --> 00:08:27.500
+Search starts and ends.
+
+00:08:27.500 --> 00:08:28.500
+I'll remove them a little.
+
+00:08:28.500 --> 00:08:29.500
+Now I'll run it.
+
+00:08:29.500 --> 00:08:30.500
+First,
+
+00:08:30.500 --> 00:08:31.500
+search started.
+
+00:08:31.500 --> 00:08:32.500
+Then the next method
+
+00:08:32.500 --> 00:08:33.500
+took 4 seconds.
+
+00:08:33.500 --> 00:08:34.500
+After that,
+
+00:08:34.500 --> 00:08:35.500
+the next method,
+
+00:08:35.500 --> 00:08:36.500
+as soon as it runs,
+
+00:08:36.500 --> 00:08:37.500
+it starts searching.
+
+00:08:37.500 --> 00:08:38.500
+So coroutines,
+
+00:08:38.500 --> 00:08:40.500
+I'll summarize it for you.
+
+00:08:40.500 --> 00:08:41.500
+When do we use coroutines?
+
+00:08:41.500 --> 00:08:42.500
+When we use coroutines,
+
+00:08:42.500 --> 00:08:45.500
+when our function is something like this,
+
+00:08:45.500 --> 00:08:47.500
+which takes a lot of time to initialize
+it.
+
+00:08:47.500 --> 00:08:48.500
+And once it initializes,
+
+00:08:48.500 --> 00:08:49.500
+after that it works.
+
+00:08:49.500 --> 00:08:50.500
+For example,
+
+00:08:50.500 --> 00:08:51.500
+our searcher,
+
+00:08:51.500 --> 00:08:52.500
+first reads this book,
+
+00:08:52.500 --> 00:08:54.500
+I've put a delay here.
+
+00:08:54.500 --> 00:08:56.500
+You can consider the delay as
+
+00:08:56.500 --> 00:08:58.500
+the time to read the book,
+
+00:08:58.500 --> 00:09:00.500
+or the time to download the book,
+
+00:09:00.500 --> 00:09:01.500
+or any work like
+
+00:09:01.500 --> 00:09:04.500
+the time to read the machine learning
+model.
+
+00:09:04.500 --> 00:09:06.500
+All those things are there.
+
+00:09:06.500 --> 00:09:07.500
+After that,
+
+00:09:07.500 --> 00:09:08.500
+after the while true,
+
+00:09:08.500 --> 00:09:10.500
+it goes on and on.
+
+00:09:10.500 --> 00:09:11.500
+Now,
+
+00:09:11.500 --> 00:09:12.500
+suppose you want
+
+00:09:12.500 --> 00:09:14.500
+to release all the resources
+
+00:09:14.500 --> 00:09:15.500
+of this function.
+
+00:09:15.500 --> 00:09:17.500
+Then what can you do here?
+
+00:09:17.500 --> 00:09:18.500
+You can close it.
+
+00:09:18.500 --> 00:09:19.500
+To close it.
+
+00:09:19.500 --> 00:09:20.500
+For example,
+
+00:09:20.500 --> 00:09:22.500
+you can close search.close
+
+00:09:22.500 --> 00:09:24.500
+and close this coroutine.
+
+00:09:24.500 --> 00:09:25.500
+Now, as soon as I run here,
+
+00:09:25.500 --> 00:09:26.500
+search started,
+
+00:09:26.500 --> 00:09:27.500
+entered.
+
+00:09:28.500 --> 00:09:29.500
+Not entered yet.
+
+00:09:29.500 --> 00:09:30.500
+It's still going on.
+
+00:09:30.500 --> 00:09:32.500
+Your text is in the book.
+
+00:09:32.500 --> 00:09:34.500
+Now, I've closed it.
+
+00:09:34.500 --> 00:09:35.500
+Now, if you know that
+
+00:09:35.500 --> 00:09:37.500
+I try to send it by mistake,
+
+00:09:37.500 --> 00:09:38.500
+then you'll see
+
+00:09:38.500 --> 00:09:39.500
+what's coming here.
+
+00:09:39.500 --> 00:09:40.500
+I'll run it.
+
+00:09:40.500 --> 00:09:41.500
+Search started.
+
+00:09:41.500 --> 00:09:42.500
+It takes only 4 seconds
+
+00:09:42.500 --> 00:09:44.500
+because I'm running it on the next method.
+
+00:09:44.500 --> 00:09:45.500
+After this,
+
+00:09:45.500 --> 00:09:46.500
+it's called stop iteration error.
+
+00:09:46.500 --> 00:09:47.500
+In stop iteration error,
+
+00:09:47.500 --> 00:09:48.500
+I told you in the generator
+
+00:09:48.500 --> 00:09:49.500
+how it works.
+
+00:09:49.500 --> 00:09:50.500
+Here,
+
+00:09:50.500 --> 00:09:52.500
+you've closed the coroutine.
+
+00:09:52.500 --> 00:09:53.500
+So,
+
+00:09:53.500 --> 00:09:54.500
+your coroutine
+
+00:09:54.500 --> 00:09:56.500
+has released all the resources.
+
+00:09:56.500 --> 00:09:57.500
+Now, what's going to happen?
+
+00:09:57.500 --> 00:09:58.500
+You won't be able to do
+
+00:09:58.500 --> 00:09:59.500
+search.send.
+
+00:09:59.500 --> 00:10:00.500
+So,
+
+00:10:00.500 --> 00:10:01.500
+use search.close
+
+00:10:01.500 --> 00:10:02.500
+when you think
+
+00:10:02.500 --> 00:10:04.500
+you don't want to use this coroutine.
+
+00:10:04.500 --> 00:10:05.500
+And
+
+00:10:05.500 --> 00:10:06.500
+you want to free
+
+00:10:06.500 --> 00:10:08.500
+the resources for that time.
+
+00:10:08.500 --> 00:10:09.500
+Suppose,
+
+00:10:09.500 --> 00:10:10.500
+you want to use it
+
+00:10:10.500 --> 00:10:11.500
+somewhere in the program.
+
+00:10:11.500 --> 00:10:12.500
+You can start the coroutine
+
+00:10:12.500 --> 00:10:13.500
+again.
+
+00:10:13.500 --> 00:10:14.500
+But,
+
+00:10:14.500 --> 00:10:15.500
+there's a challenge
+
+00:10:15.500 --> 00:10:16.500
+to start the coroutine.
+
+00:10:16.500 --> 00:10:17.500
+Once you've started the coroutine
+
+00:10:17.500 --> 00:10:19.500
+and run it on the next method,
+
+00:10:19.500 --> 00:10:20.500
+the next method
+
+00:10:20.500 --> 00:10:21.500
+will run the code snippet again.
+
+00:10:21.500 --> 00:10:22.500
+And it can take your time.
+
+00:10:22.500 --> 00:10:23.500
+So,
+
+00:10:23.500 --> 00:10:25.500
+I hope you understand.
+
+00:10:25.500 --> 00:10:26.500
+And
+
+00:10:26.500 --> 00:10:27.500
+you must have
+
+00:10:27.500 --> 00:10:28.500
+fully understood
+
+00:10:28.500 --> 00:10:29.500
+the coroutine.
+
+00:10:29.500 --> 00:10:30.500
+Now,
+
+00:10:30.500 --> 00:10:31.500
+when you're listening to the coroutine
+
+00:10:31.500 --> 00:10:32.500
+for the first time,
+
+00:10:32.500 --> 00:10:33.500
+there's a little challenging.
+
+00:10:33.500 --> 00:10:34.500
+So,
+
+00:10:34.500 --> 00:10:35.500
+let's write a challenge here.
+
+00:10:35.500 --> 00:10:36.500
+I'm going to
+
+00:10:36.500 --> 00:10:37.500
+give you a very good question.
+
+00:10:37.500 --> 00:10:38.500
+The question is
+
+00:10:38.500 --> 00:10:39.500
+that you have
+
+00:10:39.500 --> 00:10:40.500
+15 letters.
+
+00:10:40.500 --> 00:10:41.500
+Now,
+
+00:10:41.500 --> 00:10:42.500
+you've given 15 letters
+
+00:10:42.500 --> 00:10:43.500
+in the text file.
+
+00:10:43.500 --> 00:10:44.500
+And you have to write
+
+00:10:44.500 --> 00:10:45.500
+a coroutine
+
+00:10:45.500 --> 00:10:46.500
+which reads
+
+00:10:46.500 --> 00:10:47.500
+those 15 letters.
+
+00:10:47.500 --> 00:10:48.500
+And it reads
+
+00:10:48.500 --> 00:10:49.500
+those 15 letters
+
+00:10:49.500 --> 00:10:50.500
+and tells you
+
+00:10:50.500 --> 00:10:51.500
+which one of them
+
+00:10:51.500 --> 00:10:52.500
+has your name
+
+00:10:52.500 --> 00:10:53.500
+and if you don't have it,
+
+00:10:53.500 --> 00:10:55.500
+you have to print it.
+
+00:10:55.500 --> 00:10:56.500
+You don't have a name.
+
+00:10:56.500 --> 00:10:57.500
+So,
+
+00:10:57.500 --> 00:10:58.500
+you'll take the name
+
+00:10:58.500 --> 00:10:59.500
+and make the coroutine.
+
+00:10:59.500 --> 00:11:00.500
+And the way
+
+00:11:00.500 --> 00:11:01.500
+I've shown you.
+
+00:11:01.500 --> 00:11:02.500
+If you
+
+00:11:02.500 --> 00:11:03.500
+accept this challenge,
+
+00:11:03.500 --> 00:11:05.500
+then write in the comment.
+
+00:11:05.500 --> 00:11:06.500
+I accept the challenge.
+
+00:11:06.500 --> 00:11:07.500
+I'll give
+
+00:11:07.500 --> 00:11:08.500
+a heart to all the people
+
+00:11:08.500 --> 00:11:09.500
+who will comment.
+
+00:11:09.500 --> 00:11:10.500
+Because I love them
+
+00:11:10.500 --> 00:11:11.500
+very much.
+
+00:11:11.500 --> 00:11:12.500
+Those
+
+00:11:12.500 --> 00:11:13.500
+who know
+
+00:11:13.500 --> 00:11:14.500
+to accept the challenge,
+
+00:11:14.500 --> 00:11:15.500
+who are following
+
+00:11:15.500 --> 00:11:16.500
+the tutorials
+
+00:11:16.500 --> 00:11:17.500
+very well
+
+00:11:17.500 --> 00:11:18.500
+and who are trying
+
+00:11:18.500 --> 00:11:19.500
+to learn
+
+00:11:19.500 --> 00:11:20.500
+day by day.
+
+00:11:20.500 --> 00:11:21.500
+So,
+
+00:11:21.500 --> 00:11:22.500
+if you
+
+00:11:22.500 --> 00:11:23.500
+comment that
+
+00:11:23.500 --> 00:11:24.500
+I accept the challenge,
+
+00:11:24.500 --> 00:11:25.500
+you can post it later.
+
+00:11:25.500 --> 00:11:26.500
+You just have to
+
+00:11:26.500 --> 00:11:27.500
+comment that
+
+00:11:27.500 --> 00:11:28.500
+I accept this challenge.
+
+00:11:28.500 --> 00:11:29.500
+And I'll give
+
+00:11:29.500 --> 00:11:30.500
+a heart
+
+00:11:30.500 --> 00:11:31.500
+to all the people
+
+00:11:31.500 --> 00:11:32.500
+who will comment.
+
+00:11:32.500 --> 00:11:33.500
+So,
+
+00:11:33.500 --> 00:11:34.500
+if you
+
+00:11:34.500 --> 00:11:35.500
+want a heart,
+
+00:11:35.500 --> 00:11:36.500
+then
+
+00:11:36.500 --> 00:11:37.500
+write in the comment.
+
+00:11:37.500 --> 00:11:38.500
+And
+
+00:11:38.500 --> 00:11:39.500
+definitely,
+
+00:11:39.500 --> 00:11:40.500
+I'll give you a heart.
+
+00:11:40.500 --> 00:11:41.500
+And if you
+
+00:11:41.500 --> 00:11:42.500
+haven't
+
+00:11:42.500 --> 00:11:43.500
+accepted the challenge,
+
+00:11:43.500 --> 00:11:44.500
+then I'll give you a heart.
+
+00:11:44.500 --> 00:11:45.500
+So,
+
+00:11:45.500 --> 00:11:46.500
+don't forget to
+
+00:11:46.500 --> 00:11:47.500
+like this video.
+
+00:11:47.500 --> 00:11:48.500
+And
+
+00:11:48.500 --> 00:11:49.500
+definitely,
+
+00:11:49.500 --> 00:11:50.500
+I'll give a heart
+
+00:11:50.500 --> 00:11:51.500
+to all the people
+
+00:11:51.500 --> 00:11:52.500
+who will comment.
+
+00:11:52.500 --> 00:11:53.500
+So,
+
+00:11:53.500 --> 00:11:54.500
+thank you so much
+
+00:11:54.500 --> 00:11:55.500
+for watching this video.
+
+00:11:55.500 --> 00:11:56.500
+And
+
+00:11:56.500 --> 00:11:57.500
+I'll see you next time.

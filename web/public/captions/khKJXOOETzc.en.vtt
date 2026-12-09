@@ -1,0 +1,963 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.000
+Guys, it's time for an exercise.
+
+00:00:02.000 --> 00:00:06.000
+Guys, do you know that a programmer is
+very important to be healthy?
+
+00:00:06.000 --> 00:00:08.000
+In fact, every person is important to be
+healthy.
+
+00:00:08.000 --> 00:00:10.000
+But when it comes to a programmer,
+
+00:00:10.000 --> 00:00:14.000
+the thing is that programmers are always
+sitting on the chair.
+
+00:00:14.000 --> 00:00:18.000
+And if you are watching this channel, and
+obviously you are also a programmer.
+
+00:00:18.000 --> 00:00:22.000
+So, if you are a programmer, then you know
+that you need to drink water.
+
+00:00:22.000 --> 00:00:24.000
+You have to take care of your eyes.
+
+00:00:24.000 --> 00:00:28.000
+I have a mirror, but its number shouldn't
+increase.
+
+00:00:28.000 --> 00:00:30.000
+I don't have a lot of numbers.
+
+00:00:30.000 --> 00:00:32.000
+But there are a lot of people who have a
+lot of numbers.
+
+00:00:32.000 --> 00:00:36.000
+And nowadays, the number of people changes
+a lot.
+
+00:00:36.000 --> 00:00:40.000
+After 40 years, the vision of the past
+gets ruined.
+
+00:00:40.000 --> 00:00:42.000
+For a healthy programmer,
+
+00:00:42.000 --> 00:00:46.000
+I am going to make a programmatic solution
+in this exercise.
+
+00:00:46.000 --> 00:00:48.000
+So, welcome to this exercise.
+
+00:00:48.000 --> 00:00:52.000
+This exercise is called exercise 7.
+
+00:00:52.000 --> 00:00:54.000
+Exercise 7.
+
+00:00:54.000 --> 00:00:56.000
+And I am writing exercise 7 here.
+
+00:00:56.000 --> 00:00:58.000
+And its name is Healthy Programmer.
+
+00:00:58.000 --> 00:01:00.000
+Let's write it here.
+
+00:01:00.000 --> 00:01:02.000
+Healthy Programmer.
+
+00:01:02.000 --> 00:01:04.000
+In this Healthy Programmer guide,
+
+00:01:04.000 --> 00:01:06.000
+you have to tell,
+
+00:01:06.000 --> 00:01:08.000
+you don't have to tell, you have to make a
+program.
+
+00:01:08.000 --> 00:01:10.000
+You will do one thing.
+
+00:01:10.000 --> 00:01:12.000
+What are we going to do through this
+program?
+
+00:01:12.000 --> 00:01:14.000
+We will give you 3.5 liters of water,
+
+00:01:14.000 --> 00:01:18.000
+which is 15-18 ml glasses.
+
+00:01:18.000 --> 00:01:20.000
+And after that every 30 minutes,
+
+00:01:20.000 --> 00:01:22.000
+whenever you are watching on the computer
+screen,
+
+00:01:22.000 --> 00:01:24.000
+every 30 minutes you have to exercise your
+eyes.
+
+00:01:24.000 --> 00:01:26.000
+You have to do some physical activity in
+every 45 minutes.
+
+00:01:26.000 --> 00:01:28.000
+To remind you of this,
+
+00:01:28.000 --> 00:01:30.000
+we will make a computer program.
+
+00:01:30.000 --> 00:01:32.000
+If you don't understand,
+
+00:01:32.000 --> 00:01:34.000
+watch this video calmly.
+
+00:01:34.000 --> 00:01:36.000
+I am writing 3 things here.
+
+00:01:36.000 --> 00:01:38.000
+One is writing water,
+
+00:01:38.000 --> 00:01:40.000
+one is writing eyes,
+
+00:01:40.000 --> 00:01:42.000
+and one is writing physical activity.
+
+00:01:42.000 --> 00:01:44.000
+Now, let me tell you what we will do in
+these 3.
+
+00:01:44.000 --> 00:01:46.000
+What will happen in water?
+
+00:01:46.000 --> 00:01:48.000
+We will make a program
+
+00:01:48.000 --> 00:01:50.000
+which will play water.mp3.
+
+00:01:50.000 --> 00:01:52.000
+A file named water.mp3
+
+00:01:52.000 --> 00:01:54.000
+will be in the directory.
+
+00:01:54.000 --> 00:01:56.000
+You have to assume it.
+
+00:01:56.000 --> 00:01:58.000
+After that you have to assume
+
+00:01:58.000 --> 00:02:00.000
+an is.mp3 file
+
+00:02:00.000 --> 00:02:02.000
+in the same directory.
+
+00:02:02.000 --> 00:02:04.000
+And a physical.mp3 file
+
+00:02:04.000 --> 00:02:06.000
+in the same directory.
+
+00:02:06.000 --> 00:02:08.000
+What we have to do is
+
+00:02:08.000 --> 00:02:10.000
+after every time,
+
+00:02:10.000 --> 00:02:12.000
+we have to do something
+
+00:02:12.000 --> 00:02:14.000
+that you have to drink 3.5 liters of water
+
+00:02:14.000 --> 00:02:16.000
+in a day.
+
+00:02:16.000 --> 00:02:18.000
+You have to drink 3.5 liters of water in a
+day.
+
+00:02:18.000 --> 00:02:20.000
+And given, you have to assume
+
+00:02:20.000 --> 00:02:22.000
+from 9 a.m. to
+
+00:02:22.000 --> 00:02:24.000
+5 p.m.
+
+00:02:24.000 --> 00:02:26.000
+which is our job
+
+00:02:26.000 --> 00:02:28.000
+in 9 to 5.
+
+00:02:28.000 --> 00:02:30.000
+And you have to
+
+00:02:30.000 --> 00:02:32.000
+drink 3.5 liters of water
+
+00:02:32.000 --> 00:02:34.000
+in this duration.
+
+00:02:34.000 --> 00:02:36.000
+So this is our assumption.
+
+00:02:36.000 --> 00:02:38.000
+Now 3.5 liters can be more
+
+00:02:38.000 --> 00:02:40.000
+because you will say that a person will go
+home
+
+00:02:40.000 --> 00:02:42.000
+and drink water there.
+
+00:02:42.000 --> 00:02:44.000
+But we have to assume that we have to
+drink 3.5 liters of water.
+
+00:02:44.000 --> 00:02:46.000
+So what you have to do is
+
+00:02:46.000 --> 00:02:48.000
+that you have to play water.mp3
+
+00:02:48.000 --> 00:02:50.000
+anything that can be an mp3
+
+00:02:50.000 --> 00:02:52.000
+can be a song of drinking water
+
+00:02:52.000 --> 00:02:54.000
+but you have to
+
+00:02:54.000 --> 00:02:56.000
+remember that you have to drink water.
+
+00:02:56.000 --> 00:02:58.000
+What he will do is he will drink a glass
+of 200 ml
+
+00:02:58.000 --> 00:03:00.000
+or he will keep a bottle on his side
+
+00:03:00.000 --> 00:03:02.000
+and sip water from it.
+
+00:03:02.000 --> 00:03:04.000
+He will remember that he has to drink
+water.
+
+00:03:04.000 --> 00:03:06.000
+And after drinking water, what he has to
+do is
+
+00:03:06.000 --> 00:03:08.000
+to close this mp3, he will have to type an
+input.
+
+00:03:08.000 --> 00:03:10.000
+He will have to write
+
+00:03:10.000 --> 00:03:12.000
+drink or
+
+00:03:12.000 --> 00:03:14.000
+drink.
+
+00:03:14.000 --> 00:03:16.000
+Drink water.
+
+00:03:16.000 --> 00:03:18.000
+He will have to write this and enter.
+
+00:03:18.000 --> 00:03:20.000
+Then what will happen?
+
+00:03:20.000 --> 00:03:22.000
+You will generate a log in a text file
+
+00:03:22.000 --> 00:03:24.000
+a timestamp
+
+00:03:24.000 --> 00:03:26.000
+that how much time a person drank water
+
+00:03:26.000 --> 00:03:28.000
+at this time.
+
+00:03:28.000 --> 00:03:30.000
+After that, the exercise time will come
+
+00:03:30.000 --> 00:03:32.000
+that it will be played in every 30
+minutes.
+
+00:03:32.000 --> 00:03:34.000
+As soon as it will be played in 30 minutes
+
+00:03:34.000 --> 00:03:36.000
+then he will have to write it done.
+
+00:03:36.000 --> 00:03:38.000
+Open that program.
+
+00:03:38.000 --> 00:03:40.000
+A python program will continue here.
+
+00:03:40.000 --> 00:03:42.000
+Like he is working here, a python program
+will continue here.
+
+00:03:42.000 --> 00:03:44.000
+He will open that python program
+
+00:03:44.000 --> 00:03:46.000
+and then what will he do?
+
+00:03:46.000 --> 00:03:48.000
+He will reset the timer again.
+
+00:03:48.000 --> 00:03:50.000
+Now it is not like once he has written it
+done,
+
+00:03:50.000 --> 00:03:52.000
+he will not forget it after 30 minutes.
+
+00:03:52.000 --> 00:03:54.000
+Or 3.5 liters of water,
+
+00:03:54.000 --> 00:03:56.000
+how much you want to drink, I leave it on
+you.
+
+00:03:56.000 --> 00:03:58.000
+You drink it on a regular interval, it
+will be very good.
+
+00:03:58.000 --> 00:04:00.000
+You distribute the time.
+
+00:04:00.000 --> 00:04:02.000
+How many liters you have to drink every
+hour.
+
+00:04:02.000 --> 00:04:04.000
+How many glasses you have to drink.
+
+00:04:04.000 --> 00:04:06.000
+There are 15-18 glasses and you have this
+much time.
+
+00:04:06.000 --> 00:04:08.000
+So after how many minutes you have to do
+this.
+
+00:04:08.000 --> 00:04:10.000
+You calculate the minute.
+
+00:04:10.000 --> 00:04:12.000
+After every minute you are free.
+
+00:04:12.000 --> 00:04:14.000
+You can use any type of module.
+
+00:04:14.000 --> 00:04:16.000
+Now how to play mp3.
+
+00:04:16.000 --> 00:04:18.000
+How to play mp3.
+
+00:04:18.000 --> 00:04:20.000
+I will tell you this.
+
+00:04:20.000 --> 00:04:22.000
+We will use pi game module to play mp3.
+
+00:04:22.000 --> 00:04:24.000
+But before that I will tell you about
+physical activity.
+
+00:04:24.000 --> 00:04:26.000
+Physical activity will be done in 45
+minutes.
+
+00:04:26.000 --> 00:04:28.000
+I will write it here.
+
+00:04:28.000 --> 00:04:30.000
+Every 30 minutes.
+
+00:04:30.000 --> 00:04:32.000
+Every 30 minutes is exercise of ice.
+
+00:04:32.000 --> 00:04:34.000
+And every 45 minutes is
+
+00:04:34.000 --> 00:04:36.000
+45 minutes.
+
+00:04:36.000 --> 00:04:38.000
+45, not 45.
+
+00:04:38.000 --> 00:04:40.000
+45.
+
+00:04:40.000 --> 00:04:42.000
+What will he do in 45 minutes.
+
+00:04:42.000 --> 00:04:44.000
+He will jump a little.
+
+00:04:44.000 --> 00:04:46.000
+He will shake his hand.
+
+00:04:46.000 --> 00:04:48.000
+He will turn around.
+
+00:04:48.000 --> 00:04:50.000
+His physical activity will be done.
+
+00:04:50.000 --> 00:04:52.000
+This is not a big deal for any person.
+
+00:04:52.000 --> 00:04:54.000
+Because he will be healthy.
+
+00:04:54.000 --> 00:04:56.000
+He is sitting on a chair all day.
+
+00:04:56.000 --> 00:04:58.000
+From morning till evening.
+
+00:04:58.000 --> 00:05:00.000
+He needs to do this kind of exercise.
+
+00:05:00.000 --> 00:05:02.000
+After doing this he will write done again.
+
+00:05:02.000 --> 00:05:04.000
+And as soon as he will write done.
+
+00:05:04.000 --> 00:05:06.000
+What will happen.
+
+00:05:06.000 --> 00:05:08.000
+I know the work.
+
+00:05:08.000 --> 00:05:10.000
+I will write done again.
+
+00:05:10.000 --> 00:05:12.000
+So that I know what he has done.
+
+00:05:12.000 --> 00:05:14.000
+When he will type with his hands.
+
+00:05:14.000 --> 00:05:16.000
+And here he will write drank.
+
+00:05:16.000 --> 00:05:18.000
+Drank, EY done, EX done.
+
+00:05:18.000 --> 00:05:20.000
+He has to type.
+
+00:05:20.000 --> 00:05:22.000
+And as long as he doesn't type and enter.
+
+00:05:22.000 --> 00:05:24.000
+Till then he will keep singing.
+
+00:05:24.000 --> 00:05:26.000
+So he will have to type to stop singing.
+
+00:05:26.000 --> 00:05:28.000
+And no one is so bad.
+
+00:05:28.000 --> 00:05:30.000
+That he doesn't do the exercise.
+
+00:05:30.000 --> 00:05:32.000
+He will start working secretly.
+
+00:05:32.000 --> 00:05:34.000
+If he does that.
+
+00:05:34.000 --> 00:05:36.000
+He will be at least aware.
+
+00:05:36.000 --> 00:05:38.000
+That he didn't do the exercise.
+
+00:05:38.000 --> 00:05:40.000
+So I hope this question will be clear.
+
+00:05:40.000 --> 00:05:42.000
+Listen again.
+
+00:05:42.000 --> 00:05:44.000
+What we have to do.
+
+00:05:44.000 --> 00:05:46.000
+We have to assume a programmer.
+
+00:05:46.000 --> 00:05:48.000
+Who works from 9 am to 5 pm in his office.
+
+00:05:48.000 --> 00:05:50.000
+Now we have to take care of his three
+things.
+
+00:05:50.000 --> 00:05:52.000
+Water.
+
+00:05:52.000 --> 00:05:54.000
+We have to give him water.
+
+00:05:54.000 --> 00:05:56.000
+We have to take care of his eyes.
+
+00:05:56.000 --> 00:05:58.000
+And we have to get him physical activity.
+
+00:05:58.000 --> 00:06:00.000
+First comes water.
+
+00:06:00.000 --> 00:06:02.000
+What will he do.
+
+00:06:02.000 --> 00:06:04.000
+He will play water.
+
+00:06:04.000 --> 00:06:06.000
+He has to give him 3.5 liter of water.
+
+00:06:06.000 --> 00:06:08.000
+Now you calculate the glass of 200 ml.
+
+00:06:08.000 --> 00:06:10.000
+It is 15 to 18 glasses.
+
+00:06:10.000 --> 00:06:12.000
+And when do you want to give him.
+
+00:06:12.000 --> 00:06:14.000
+In every half an hour or 20 minutes.
+
+00:06:14.000 --> 00:06:16.000
+Whatever the time comes.
+
+00:06:16.000 --> 00:06:18.000
+You take out the time.
+
+00:06:18.000 --> 00:06:20.000
+Put the loop of every minute.
+
+00:06:20.000 --> 00:06:22.000
+Water and MP3 will play.
+
+00:06:22.000 --> 00:06:24.000
+As soon as water and MP3 plays.
+
+00:06:24.000 --> 00:06:26.000
+He will drink water.
+
+00:06:26.000 --> 00:06:28.000
+After that he will write a drink.
+
+00:06:28.000 --> 00:06:30.000
+And as soon as he enters.
+
+00:06:30.000 --> 00:06:32.000
+He will log into a file.
+
+00:06:32.000 --> 00:06:34.000
+If he drinks a cup of water.
+
+00:06:34.000 --> 00:06:36.000
+Then he will get a time stamp.
+
+00:06:36.000 --> 00:06:38.000
+And he will write a drink.
+
+00:06:38.000 --> 00:06:40.000
+Now he will come to his eyes.
+
+00:06:40.000 --> 00:06:42.000
+Whenever a person works.
+
+00:06:42.000 --> 00:06:44.000
+If he focuses on the screen.
+
+00:06:44.000 --> 00:06:46.000
+Then he will get a strain in his eyes.
+
+00:06:46.000 --> 00:06:48.000
+We have to play the MP3 every 30 minutes.
+
+00:06:48.000 --> 00:06:50.000
+And as soon as we play the MP3.
+
+00:06:50.000 --> 00:06:52.000
+We will do it.
+
+00:06:52.000 --> 00:06:54.000
+Then he will write EYDUN.
+
+00:06:54.000 --> 00:06:56.000
+As soon as he will write EYDUN.
+
+00:06:56.000 --> 00:06:58.000
+He will log in.
+
+00:06:58.000 --> 00:07:00.000
+That you have accessed the eyes at this
+time.
+
+00:07:00.000 --> 00:07:02.000
+Similarly you have to log in here.
+
+00:07:02.000 --> 00:07:04.000
+You have to exercise in every 45 minutes.
+
+00:07:04.000 --> 00:07:06.000
+You have to do physical activity.
+
+00:07:06.000 --> 00:07:08.000
+He will say that he has exercised.
+
+00:07:08.000 --> 00:07:10.000
+He will move from his seat.
+
+00:07:10.000 --> 00:07:12.000
+He will give a towel.
+
+00:07:12.000 --> 00:07:14.000
+He will be healthy.
+
+00:07:14.000 --> 00:07:16.000
+If nothing else.
+
+00:07:16.000 --> 00:07:18.000
+He will go and get water.
+
+00:07:18.000 --> 00:07:20.000
+He will go to 45 minutes.
+
+00:07:20.000 --> 00:07:22.000
+He will exercise and drink water.
+
+00:07:22.000 --> 00:07:24.000
+He will be healthy.
+
+00:07:24.000 --> 00:07:26.000
+And there is a program.
+
+00:07:26.000 --> 00:07:28.000
+Which will remind him.
+
+00:07:28.000 --> 00:07:30.000
+He will do it.
+
+00:07:30.000 --> 00:07:32.000
+You have to make this program for a
+healthy programmer.
+
+00:07:32.000 --> 00:07:34.000
+Let me tell you the challenges.
+
+00:07:34.000 --> 00:07:36.000
+When he is drinking water.
+
+00:07:36.000 --> 00:07:38.000
+And when he is exercising his eyes.
+
+00:07:38.000 --> 00:07:40.000
+And when he is exercising his physical
+activity.
+
+00:07:40.000 --> 00:07:42.000
+Then what will happen?
+
+00:07:42.000 --> 00:07:44.000
+Time can be clashed.
+
+00:07:44.000 --> 00:07:46.000
+You have to handle it.
+
+00:07:46.000 --> 00:07:48.000
+If both the times come together.
+
+00:07:48.000 --> 00:07:50.000
+You have to wait.
+
+00:07:50.000 --> 00:07:52.000
+Like he has written EYDUN.
+
+00:07:52.000 --> 00:07:54.000
+You have to take care of it.
+
+00:07:54.000 --> 00:07:56.000
+I will show you the rules.
+
+00:07:56.000 --> 00:07:58.000
+You have to use pi game module.
+
+00:08:00.000 --> 00:08:02.000
+To play audio.
+
+00:08:02.000 --> 00:08:04.000
+I will not tell you how to use the module.
+
+00:08:04.000 --> 00:08:06.000
+To play pi game audio.
+
+00:08:06.000 --> 00:08:08.000
+You have to search it.
+
+00:08:08.000 --> 00:08:10.000
+It is a very simple code.
+
+00:08:10.000 --> 00:08:12.000
+Go to module documentation.
+
+00:08:12.000 --> 00:08:14.000
+See how MP3 audio is played.
+
+00:08:14.000 --> 00:08:16.000
+With the help of pi game.
+
+00:08:16.000 --> 00:08:18.000
+And what you have to do.
+
+00:08:18.000 --> 00:08:20.000
+And don't change the name of these files.
+
+00:08:20.000 --> 00:08:22.000
+I will disqualify.
+
+00:08:22.000 --> 00:08:24.000
+You don't have to submit the file.
+
+00:08:24.000 --> 00:08:26.000
+I will add water.mp3.
+
+00:08:26.000 --> 00:08:28.000
+I will add eyes.mp3.
+
+00:08:28.000 --> 00:08:30.000
+And I will add physical.mp3.
+
+00:08:30.000 --> 00:08:32.000
+And what you have to do.
+
+00:08:32.000 --> 00:08:34.000
+As soon as I open this program.
+
+00:08:34.000 --> 00:08:36.000
+I will not go to PyCharm.
+
+00:08:36.000 --> 00:08:38.000
+In fact I will double click on this
+program.
+
+00:08:38.000 --> 00:08:40.000
+Then it will continue here.
+
+00:08:40.000 --> 00:08:42.000
+And I will continue my work.
+
+00:08:42.000 --> 00:08:44.000
+As soon as I will get a reminder.
+
+00:08:44.000 --> 00:08:46.000
+I will write it.
+
+00:08:46.000 --> 00:08:48.000
+And to be very honest.
+
+00:08:48.000 --> 00:08:50.000
+I am going to use this program.
+
+00:08:50.000 --> 00:08:52.000
+I am drinking less water.
+
+00:08:52.000 --> 00:08:54.000
+I am drinking less water.
+
+00:08:54.000 --> 00:08:56.000
+Every 30 minutes.
+
+00:08:56.000 --> 00:08:58.000
+And in 45 minutes I do not do physical
+activity.
+
+00:08:58.000 --> 00:09:00.000
+I work by hiding.
+
+00:09:00.000 --> 00:09:02.000
+And we all do this.
+
+00:09:02.000 --> 00:09:04.000
+But if we get a reminder.
+
+00:09:04.000 --> 00:09:06.000
+Then maybe we should take care of our
+health.
+
+00:09:06.000 --> 00:09:08.000
+This program will also help you.
+
+00:09:08.000 --> 00:09:10.000
+It is not that you left the program.
+
+00:09:10.000 --> 00:09:12.000
+I hope you understood the program.
+
+00:09:12.000 --> 00:09:14.000
+And all of you must write this program.
+
+00:09:14.000 --> 00:09:16.000
+Let's see who answers this question first.
+
+00:09:16.000 --> 00:09:18.000
+And make this program fast so that you
+don't get an announcement.
+
+00:09:18.000 --> 00:09:20.000
+Don't get an announcement.
+
+00:09:20.000 --> 00:09:24.500
+This is not a big achievement, but if you
+think about it, if you have done the first
+
+00:09:24.500 --> 00:09:28.250
+program, you will get a boost of
+confidence, you will get to know that yes,
+
+00:09:28.250 --> 00:09:32.250
+I have done something, all the people who
+are watching this video, at least I have
+
+00:09:32.250 --> 00:09:34.000
+made the first program out of them.
+
+00:09:34.000 --> 00:09:40.176
+So a small, small confidence boost should
+be taken from you, it is very beneficial
+
+00:09:40.176 --> 00:09:41.000
+from them.
+
+00:09:41.000 --> 00:09:46.938
+So I hope you will give a solution to
+this, and yes, I am talking to you who are
+
+00:09:46.938 --> 00:09:51.000
+watching this video, you will be the first
+person who will answer this.
+
+00:09:51.000 --> 00:09:56.000
+Now let's come here and I will tell you to
+access the playlist, because if you are
+
+00:09:56.000 --> 00:10:00.118
+not accessing the playlist, then the
+slappers are not on your side and you
+
+00:10:00.118 --> 00:10:01.000
+don't know everything.
+
+00:10:01.000 --> 00:10:04.750
+And watch this video from the beginning,
+if you are watching the videos from the
+
+00:10:04.750 --> 00:10:08.000
+middle, then don't do this at all, this is
+not a good practice.
+
+00:10:08.000 --> 00:10:12.923
+So watch this video from the beginning,
+watch it with time, sit on a Sunday or
+
+00:10:12.923 --> 00:10:16.000
+wherever you are, watch it carefully, no
+one is there.
+
+00:10:16.000 --> 00:10:20.696
+So I hope you will like this video, if you
+have any suggestions for me, then let me
+
+00:10:20.696 --> 00:10:22.000
+know in the comment section.
+
+00:10:22.000 --> 00:10:27.000
+If you like this problem, if you find this
+problem unique, then like this video.
+
+00:10:27.000 --> 00:10:31.000
+Then I will get to know what is the
+quality of the exercises I am making.
+
+00:10:31.000 --> 00:10:35.500
+If you like it, then I will get to know
+that yes, I have made this question, I
+
+00:10:35.500 --> 00:10:37.000
+have thought it through my mind.
+
+00:10:37.000 --> 00:10:41.000
+In fact, I had been thinking for a long
+time, but today I got the chance to tell
+
+00:10:41.000 --> 00:10:43.000
+this to you and give it as an exercise.
+
+00:10:43.000 --> 00:10:46.000
+And to be very honest, I have not written
+the program myself.
+
+00:10:46.000 --> 00:10:52.957
+So I want you to write this program and if
+you have not been able to write it, then I
+
+00:10:52.957 --> 00:10:54.000
+will write it.
+
+00:10:54.000 --> 00:11:00.000
+So I hope you will submit it and you will
+actively participate.
+
+00:11:00.000 --> 00:11:07.000
+Till now, thank you for watching all the
+videos, like, share and subscribe.
+
+00:11:07.000 --> 00:11:10.000
+And keep supporting us in the same way.
+
+00:11:10.000 --> 00:11:14.000
+Thank you so much for watching this video
+and I will see you next time.

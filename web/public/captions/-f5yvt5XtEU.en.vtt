@@ -1,0 +1,1050 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.210 --> 00:00:05.022
+Guys, in my Python 2.12 for absolute
+beginner series, I had told you about
+
+00:00:05.022 --> 00:00:05.710
+inheritance before
+
+00:00:05.710 --> 00:00:08.210
+and I had told you about single
+inheritance.
+
+00:00:08.210 --> 00:00:11.210
+And I had told you about the benefits of
+inheritance.
+
+00:00:11.210 --> 00:00:17.210
+And how we can use all the methods of a
+class and attributes in the same class.
+
+00:00:17.210 --> 00:00:22.210
+We had made an employee name class, then
+we had made a programmer name class.
+
+00:00:22.210 --> 00:00:26.710
+And after that we had made objects of it.
+
+00:00:26.710 --> 00:00:30.710
+Now I will tell you how we can do multiple
+inheritance.
+
+00:00:30.710 --> 00:00:35.710
+First of all, I will make a new Python
+file in its name.
+
+00:00:35.710 --> 00:00:37.710
+Ops8.py.
+
+00:00:37.710 --> 00:00:39.710
+Ops8.py.
+
+00:00:39.710 --> 00:00:42.710
+There is nothing in Ops8. I don't know
+what it is.
+
+00:00:42.710 --> 00:00:44.710
+I am just giving the number.
+
+00:00:44.710 --> 00:00:47.710
+I will give all the code in the
+description.
+
+00:00:47.710 --> 00:00:49.710
+There is nothing to worry about.
+
+00:00:49.710 --> 00:00:52.710
+I have copied and pasted the old file.
+
+00:00:52.710 --> 00:00:54.710
+We had made an employee name class.
+
+00:00:54.710 --> 00:00:56.710
+We had made a programmer name class.
+
+00:00:56.710 --> 00:00:59.710
+I will make the program a little smaller.
+
+00:00:59.710 --> 00:01:01.710
+I will remove the programmer name class.
+
+00:01:01.710 --> 00:01:04.710
+I am finishing the program name class.
+
+00:01:04.710 --> 00:01:09.710
+And now I have a class employee and I have
+two methods.
+
+00:01:09.710 --> 00:01:12.710
+I have two instances.
+
+00:01:12.710 --> 00:01:15.710
+I have made two objects, Harry and Rohan.
+
+00:01:15.710 --> 00:01:17.710
+Now I will make a player name class.
+
+00:01:17.710 --> 00:01:20.710
+If someone is an employee, then he can be
+a part-time player.
+
+00:01:20.710 --> 00:01:24.710
+If someone is an employee, then he can
+play tennis.
+
+00:01:24.710 --> 00:01:28.710
+I will tell you why I am saying this.
+
+00:01:28.710 --> 00:01:32.710
+I will tell you why I am saying this.
+
+00:01:32.710 --> 00:01:35.710
+I will make a player name class first.
+
+00:01:35.710 --> 00:01:37.710
+If someone is an employee, then he will be
+an employee.
+
+00:01:37.710 --> 00:01:40.710
+But if someone is a player, then what will
+happen?
+
+00:01:40.710 --> 00:01:42.710
+I am not editing this.
+
+00:01:42.710 --> 00:01:44.710
+I am making a different class.
+
+00:01:44.710 --> 00:01:46.710
+A player name class.
+
+00:01:46.710 --> 00:01:49.710
+If someone is a player, then it will be a
+game.
+
+00:01:49.710 --> 00:01:53.710
+So I will allow the number of games to be
+played.
+
+00:01:53.710 --> 00:01:58.710
+If someone is a player, then he can play
+four games.
+
+00:01:58.710 --> 00:02:01.710
+If he can play more than that, then we
+will not accept this.
+
+00:02:01.710 --> 00:02:02.710
+What can I do after this?
+
+00:02:02.710 --> 00:02:04.710
+I can make a constructor for this.
+
+00:02:04.710 --> 00:02:07.710
+I will write def, underscore, inate.
+
+00:02:07.710 --> 00:02:12.710
+I will write self.name is equal to name.
+
+00:02:12.710 --> 00:02:14.710
+I will take a name argument.
+
+00:02:14.710 --> 00:02:18.710
+I will take a name argument.
+
+00:02:18.710 --> 00:02:23.530
+I will write self.game is equal to game
+and game can be listed
+
+00:02:23.530 --> 00:02:26.870
+So here I have given it two attributes
+
+00:02:26.870 --> 00:02:28.630
+Then there can be a function
+
+00:02:28.630 --> 00:02:30.270
+What can that function do?
+
+00:02:30.270 --> 00:02:32.150
+You can print about it
+
+00:02:32.150 --> 00:02:35.390
+Suppose I want to print details
+
+00:02:35.390 --> 00:02:37.250
+Suppose I write print details
+
+00:02:37.250 --> 00:02:39.030
+And what will I do after that?
+
+00:02:39.030 --> 00:02:40.350
+I will write
+
+00:02:40.350 --> 00:02:42.950
+I will do one thing, I will copy this
+f-string
+
+00:02:42.950 --> 00:02:47.630
+I know that copying and pasting is a sin
+in the world these days
+
+00:02:47.630 --> 00:02:49.870
+But I can copy and paste it with my own
+program
+
+00:02:49.870 --> 00:02:54.510
+So I will write self.name, game is equal
+to self.game
+
+00:02:54.510 --> 00:02:59.390
+I will write game is equal to self.game
+
+00:02:59.390 --> 00:03:02.030
+And the role is not here
+
+00:03:02.030 --> 00:03:03.390
+So I will just do this
+
+00:03:03.390 --> 00:03:04.910
+I will make a class named player
+
+00:03:04.910 --> 00:03:06.630
+I will write
+
+00:03:06.630 --> 00:03:08.910
+Shubham is equal to
+
+00:03:08.910 --> 00:03:10.190
+And he is a player
+
+00:03:10.190 --> 00:03:11.470
+Shubham is a player
+
+00:03:11.470 --> 00:03:13.750
+And he is a player and what is he taking?
+
+00:03:13.750 --> 00:03:14.910
+He is taking a name
+
+00:03:14.910 --> 00:03:16.070
+BHAM
+
+00:03:16.070 --> 00:03:17.310
+And what is happening after that?
+
+00:03:17.430 --> 00:03:19.070
+Shubham is taking an argument
+
+00:03:19.070 --> 00:03:20.670
+The second argument is that he is taking a
+game
+
+00:03:20.670 --> 00:03:22.350
+Suppose I am giving him a list
+
+00:03:22.350 --> 00:03:23.510
+And I have given it
+
+00:03:23.510 --> 00:03:25.070
+I will give him a cricket
+
+00:03:25.070 --> 00:03:27.350
+People are crazy for cricket
+
+00:03:27.350 --> 00:03:28.670
+So I will give him a cricket
+
+00:03:28.670 --> 00:03:29.870
+And football is also played these days
+
+00:03:29.870 --> 00:03:31.830
+People don't do anything from any US game
+
+00:03:31.830 --> 00:03:32.870
+Now I have made two classes
+
+00:03:32.870 --> 00:03:33.990
+I have made a player
+
+00:03:33.990 --> 00:03:34.910
+I have made an employee
+
+00:03:34.910 --> 00:03:37.430
+Now I will make a class named Cool
+Programmer
+
+00:03:37.430 --> 00:03:39.190
+Who is this Cool Programmer?
+
+00:03:39.190 --> 00:03:40.750
+Cool Programmer is such a person
+
+00:03:40.750 --> 00:03:41.870
+Who is also an employee
+
+00:03:41.870 --> 00:03:43.110
+He is also a programmer
+
+00:03:43.110 --> 00:03:44.790
+And why am I calling him a programmer?
+
+00:03:44.790 --> 00:03:45.230
+I don't know
+
+00:03:45.230 --> 00:03:46.310
+I should call him a cool employee
+
+00:03:46.630 --> 00:03:48.630
+So let's make a class named Cool Employee
+
+00:03:48.630 --> 00:03:50.230
+So I will write a class here
+
+00:03:50.230 --> 00:03:52.830
+Now I will write Cool Employee
+
+00:03:52.830 --> 00:03:55.030
+Now what is this Cool Employee?
+
+00:03:55.030 --> 00:03:56.910
+First of all, all the players
+
+00:03:56.910 --> 00:03:59.390
+All the players who will bring it
+
+00:03:59.390 --> 00:04:02.070
+And I will write Cool Programmer
+
+00:04:02.070 --> 00:04:03.070
+I am not a Cool Employee
+
+00:04:03.070 --> 00:04:04.230
+I am a Cool Programmer
+
+00:04:04.230 --> 00:04:05.670
+I will tell you why I am doing this
+
+00:04:05.670 --> 00:04:07.670
+I am writing this as a programmer
+
+00:04:07.670 --> 00:04:09.830
+Because a programmer is an employee
+
+00:04:09.830 --> 00:04:11.030
+There is also a player
+
+00:04:11.030 --> 00:04:12.310
+If there is an employee
+
+00:04:12.310 --> 00:04:13.510
+There is also a player and a programmer
+
+00:04:13.510 --> 00:04:15.670
+Then I will say I will give the name of
+Cool Programmer
+
+00:04:15.670 --> 00:04:17.670
+So first of all I will write Employee
+
+00:04:17.670 --> 00:04:19.990
+After that I will write Player
+
+00:04:19.990 --> 00:04:21.990
+Now you will ask whether this is an
+important order
+
+00:04:21.990 --> 00:04:23.430
+I will write Player or Employee
+
+00:04:23.430 --> 00:04:25.030
+Yes, this is an important order
+
+00:04:25.030 --> 00:04:27.030
+I will prove this for a while
+
+00:04:27.030 --> 00:04:28.030
+So what will I do now?
+
+00:04:28.030 --> 00:04:30.030
+I will make a class named Cool Programmer
+
+00:04:30.030 --> 00:04:32.030
+And after making a class named Cool
+Programmer
+
+00:04:32.030 --> 00:04:33.030
+What will I do?
+
+00:04:33.030 --> 00:04:35.030
+I will just write a pass here
+
+00:04:35.030 --> 00:04:36.030
+I will just write a pass
+
+00:04:36.030 --> 00:04:37.030
+And what will I do here?
+
+00:04:37.030 --> 00:04:39.030
+I will make Karan a Cool Employee
+
+00:04:39.030 --> 00:04:40.030
+So what will I do?
+
+00:04:40.030 --> 00:04:42.030
+I will write Cool Employee
+
+00:04:42.030 --> 00:04:45.030
+And why is a Cool Programmer not writing a
+question?
+
+00:04:45.030 --> 00:04:47.030
+So what will I do here?
+
+00:04:47.030 --> 00:04:49.030
+I will just run this
+
+00:04:49.030 --> 00:04:51.030
+I pressed insert
+
+00:04:51.030 --> 00:04:53.030
+There is no problem
+
+00:04:53.030 --> 00:04:55.030
+I will run it and it says
+
+00:04:55.030 --> 00:04:57.030
+You have not given name, salary and role
+
+00:04:57.030 --> 00:04:59.030
+Now what is this?
+
+00:04:59.030 --> 00:05:01.030
+I will tell you
+
+00:05:01.030 --> 00:05:03.030
+I wrote Employee
+
+00:05:03.030 --> 00:05:05.030
+Then I wrote Player
+
+00:05:05.030 --> 00:05:07.030
+Whenever I inherit a class
+
+00:05:07.030 --> 00:05:09.030
+From two classes
+
+00:05:09.030 --> 00:05:11.030
+I am inheriting Cool Programmer
+
+00:05:11.030 --> 00:05:13.030
+From Employee and Player
+
+00:05:13.030 --> 00:05:14.030
+First of all
+
+00:05:14.030 --> 00:05:15.030
+Where will the Constructor find?
+
+00:05:15.030 --> 00:05:16.030
+He will find in Employee
+
+00:05:16.030 --> 00:05:18.030
+Because I have written Employee first
+
+00:05:18.030 --> 00:05:20.030
+So when I made Karan here
+
+00:05:20.030 --> 00:05:22.030
+He will take Cool Programmer here
+
+00:05:22.030 --> 00:05:23.030
+He will say
+
+00:05:23.030 --> 00:05:26.030
+I will initialize Cool Programmer from
+here
+
+00:05:26.030 --> 00:05:28.030
+So he will ask for name, salary and role
+
+00:05:28.030 --> 00:05:30.030
+Now if I give him name, salary and role
+
+00:05:30.030 --> 00:05:32.030
+That is, I will write name here
+
+00:05:32.030 --> 00:05:34.030
+That is, I will write Karan here
+
+00:05:34.030 --> 00:05:36.030
+And after that Karan's salary
+
+00:05:36.030 --> 00:05:38.030
+Because he is such a Cool Programmer
+
+00:05:38.030 --> 00:05:40.030
+He is doing a lot of salary
+
+00:05:40.030 --> 00:05:41.030
+And what is that?
+
+00:05:41.030 --> 00:05:43.030
+I will write Cool Prog
+
+00:05:43.030 --> 00:05:45.030
+I will write Cool Prog
+
+00:05:45.030 --> 00:05:47.030
+I don't have much salary
+
+00:05:47.030 --> 00:05:49.030
+I will complete it
+
+00:05:49.030 --> 00:05:51.030
+Now I will run it
+
+00:05:51.030 --> 00:05:53.030
+It is obvious that it will not give this
+error
+
+00:05:53.030 --> 00:05:55.030
+And after that
+
+00:05:55.030 --> 00:05:57.030
+I can use all its functions
+
+00:05:57.030 --> 00:05:59.030
+And I can use the functions
+
+00:05:59.030 --> 00:06:01.030
+in the player
+
+00:06:01.030 --> 00:06:03.030
+And I can do everything here
+
+00:06:03.030 --> 00:06:05.030
+What I used to do
+
+00:06:05.030 --> 00:06:07.030
+With my old objects
+
+00:06:07.030 --> 00:06:09.030
+Like Employee object
+
+00:06:09.030 --> 00:06:11.030
+Which I used to run
+
+00:06:11.030 --> 00:06:13.030
+I will run methods
+
+00:06:13.030 --> 00:06:15.030
+I will access its attributes
+
+00:06:15.030 --> 00:06:17.030
+I can do anything with it
+
+00:06:17.030 --> 00:06:19.030
+But I will show you one more thing
+
+00:06:19.030 --> 00:06:21.030
+I will show you a method
+
+00:06:21.030 --> 00:06:23.030
+I will run print details
+
+00:06:23.030 --> 00:06:25.030
+I will write Karan dot print details
+
+00:06:25.030 --> 00:06:27.030
+And I will see what Karan dot print
+details are doing
+
+00:06:27.030 --> 00:06:29.030
+He is returning it, he is not printing
+
+00:06:29.030 --> 00:06:31.030
+So I will write
+
+00:06:31.030 --> 00:06:33.030
+Det is equal to
+
+00:06:33.030 --> 00:06:35.030
+Det is equal to Karan dot print details
+
+00:06:35.030 --> 00:06:37.030
+And after that I will do
+
+00:06:37.030 --> 00:06:39.030
+I will run this program
+
+00:06:39.030 --> 00:06:41.030
+So Karan name is
+
+00:06:41.030 --> 00:06:43.030
+So here
+
+00:06:43.030 --> 00:06:45.030
+We made a class
+
+00:06:45.030 --> 00:06:47.030
+Employee
+
+00:06:47.030 --> 00:06:49.030
+After that we made a class
+
+00:06:49.030 --> 00:06:51.030
+Player
+
+00:06:51.030 --> 00:06:53.030
+We said that it can be a person
+
+00:06:53.030 --> 00:06:55.030
+Which is also an employee
+
+00:06:55.030 --> 00:06:57.030
+So an employee and player
+
+00:06:57.030 --> 00:06:59.030
+Which are both
+
+00:06:59.030 --> 00:07:01.030
+Is a Cool Programmer
+
+00:07:01.030 --> 00:07:03.030
+And I can add my new variables
+
+00:07:03.030 --> 00:07:05.030
+Languages
+
+00:07:05.030 --> 00:07:07.030
+I can write
+
+00:07:07.030 --> 00:07:09.030
+Languages
+
+00:07:09.030 --> 00:07:11.030
+I will write C++
+
+00:07:11.030 --> 00:07:13.030
+And as soon as I write C++
+
+00:07:13.030 --> 00:07:15.030
+Then what will happen
+
+00:07:15.030 --> 00:07:17.030
+That I will have C++
+
+00:07:17.030 --> 00:07:19.030
+In the language
+
+00:07:19.030 --> 00:07:21.030
+I can make a new function
+
+00:07:21.030 --> 00:07:23.030
+What can I do
+
+00:07:23.030 --> 00:07:25.030
+I can write print language
+
+00:07:25.030 --> 00:07:27.030
+I am a dev print language
+
+00:07:27.030 --> 00:07:29.030
+Print language
+
+00:07:29.030 --> 00:07:31.030
+I can make a method
+
+00:07:31.030 --> 00:07:33.030
+And what will I do
+
+00:07:33.030 --> 00:07:35.030
+I will print language
+
+00:07:35.030 --> 00:07:37.030
+Now I am returning
+
+00:07:37.030 --> 00:07:39.030
+Sorry I will do self dot language
+
+00:07:39.030 --> 00:07:41.030
+I will print self dot language
+
+00:07:41.030 --> 00:07:43.030
+Now I can write
+
+00:07:43.030 --> 00:07:45.030
+Karan dot
+
+00:07:45.030 --> 00:07:47.030
+And I will write print language
+
+00:07:47.030 --> 00:07:49.030
+Print details not print language
+
+00:07:49.030 --> 00:07:51.030
+So I will do print language
+
+00:07:51.030 --> 00:07:53.030
+So here the print language of Karan
+
+00:07:53.030 --> 00:07:55.030
+Is already printed on C++
+
+00:07:55.030 --> 00:07:57.030
+So what can I do
+
+00:07:57.030 --> 00:07:59.030
+If I have inherited a class
+
+00:07:59.030 --> 00:08:01.030
+With two classes
+
+00:08:01.030 --> 00:08:03.030
+All the methods of this class
+
+00:08:03.030 --> 00:08:05.030
+All the attributes of this class
+
+00:08:05.030 --> 00:08:07.030
+If I attribute one name
+
+00:08:07.030 --> 00:08:09.030
+Like I gave a name
+
+00:08:09.030 --> 00:08:11.030
+Which name will it take
+
+00:08:11.030 --> 00:08:13.030
+Employee or player
+
+00:08:13.030 --> 00:08:15.030
+If there is any variable that I set
+
+00:08:15.030 --> 00:08:17.030
+I set 4 from the number of games
+
+00:08:17.030 --> 00:08:19.030
+Now I have made a variable
+
+00:08:19.030 --> 00:08:21.030
+4 of the number of games
+
+00:08:21.030 --> 00:08:23.030
+I will make a variable
+
+00:08:23.030 --> 00:08:25.030
+So var is equal to 8
+
+00:08:25.030 --> 00:08:27.030
+And in this I will do
+
+00:08:27.030 --> 00:08:29.030
+var is equal to 9
+
+00:08:29.030 --> 00:08:31.030
+In this program
+
+00:08:31.030 --> 00:08:33.030
+Var is equal to 10
+
+00:08:33.030 --> 00:08:35.030
+Now if I print here
+
+00:08:35.030 --> 00:08:37.030
+All the print statements
+
+00:08:37.030 --> 00:08:39.030
+I am commenting here
+
+00:08:39.030 --> 00:08:41.030
+I will just print
+
+00:08:41.030 --> 00:08:43.030
+Karan dot var
+
+00:08:43.030 --> 00:08:45.030
+If I print karan dot var
+
+00:08:45.030 --> 00:08:47.030
+Then obviously the var of karan will come
+
+00:08:47.030 --> 00:08:49.030
+Which is 10
+
+00:08:49.030 --> 00:08:51.030
+But if there is no var
+
+00:08:51.030 --> 00:08:53.030
+Then what will I print
+
+00:08:53.030 --> 00:08:55.030
+If I remove it
+
+00:08:55.030 --> 00:08:57.030
+Then where will the var be printed
+
+00:08:57.030 --> 00:08:59.030
+The var of this class will be printed
+
+00:08:59.030 --> 00:09:01.030
+Employee will be printed here
+
+00:09:01.030 --> 00:09:03.030
+If I change the order
+
+00:09:03.030 --> 00:09:05.030
+I will work
+
+00:09:05.030 --> 00:09:07.030
+I will change the order and show you
+
+00:09:07.030 --> 00:09:09.030
+I will do it in player.employee
+
+00:09:09.030 --> 00:09:11.030
+If I run it
+
+00:09:11.030 --> 00:09:13.030
+Then what will happen
+
+00:09:13.030 --> 00:09:15.030
+If I have done player.employee
+
+00:09:15.030 --> 00:09:17.030
+Then the constructor has turned upside
+down
+
+00:09:17.030 --> 00:09:19.030
+So here the error is thrown
+
+00:09:19.030 --> 00:09:21.030
+Because the constructor has turned upside
+down
+
+00:09:21.030 --> 00:09:23.030
+Because I have written
+
+00:09:23.030 --> 00:09:25.030
+What is written here
+
+00:09:25.030 --> 00:09:27.030
+The player will use the constructor
+
+00:09:27.030 --> 00:09:29.030
+Because the constructor
+
+00:09:29.030 --> 00:09:31.030
+Only takes two arguments
+
+00:09:31.030 --> 00:09:33.030
+Name and game
+
+00:09:33.030 --> 00:09:35.030
+I will give it only two arguments
+
+00:09:35.030 --> 00:09:37.030
+I will give it a cricket
+
+00:09:37.030 --> 00:09:39.030
+I will give it a cricket
+
+00:09:39.030 --> 00:09:41.030
+And the cool programmer
+
+00:09:41.030 --> 00:09:43.030
+Is taking karan and cricket as an argument
+
+00:09:43.030 --> 00:09:45.030
+Because it was a list
+
+00:09:45.030 --> 00:09:47.030
+Now if I run it
+
+00:09:47.030 --> 00:09:49.030
+Then you have to see what is being printed
+
+00:09:49.030 --> 00:09:51.030
+Here 9 is being printed
+
+00:09:51.030 --> 00:09:53.030
+Earlier 8 was being printed
+
+00:09:53.030 --> 00:09:55.030
+Which class I have written
+
+00:09:55.030 --> 00:09:57.030
+So if any attribute
+
+00:09:57.030 --> 00:09:59.030
+Or any method
+
+00:09:59.030 --> 00:10:01.030
+Is being used
+
+00:10:01.030 --> 00:10:03.030
+Which class will it be
+
+00:10:03.030 --> 00:10:05.030
+Which one is written first
+
+00:10:05.030 --> 00:10:07.030
+So here we have to
+
+00:10:07.030 --> 00:10:09.030
+Take a lot of attention
+
+00:10:09.030 --> 00:10:11.030
+So I will summarize once
+
+00:10:11.030 --> 00:10:13.030
+What we did in this video
+
+00:10:13.030 --> 00:10:15.030
+We saw multiple inheritance
+
+00:10:15.030 --> 00:10:17.030
+We made two classes
+
+00:10:17.030 --> 00:10:19.030
+An employee name class
+
+00:10:19.030 --> 00:10:21.030
+An employee name class
+
+00:10:21.030 --> 00:10:23.030
+We made another class
+
+00:10:23.030 --> 00:10:25.030
+In that we added a language class
+
+00:10:25.030 --> 00:10:27.030
+And we made a method
+
+00:10:27.030 --> 00:10:29.030
+A print language name
+
+00:10:29.030 --> 00:10:31.030
+We made a print language name
+
+00:10:31.030 --> 00:10:33.030
+And the language name class
+
+00:10:33.030 --> 00:10:35.030
+These two were new
+
+00:10:35.030 --> 00:10:37.030
+But along with them
+
+00:10:37.030 --> 00:10:39.030
+All the variables and methods
+
+00:10:39.030 --> 00:10:41.030
+Which are present in the player
+
+00:10:41.030 --> 00:10:43.030
+And in the employee
+
+00:10:43.030 --> 00:10:45.030
+But if any such method
+
+00:10:45.030 --> 00:10:47.030
+Is an attribute in the employee
+
+00:10:47.030 --> 00:10:49.030
+And in the player
+
+00:10:49.030 --> 00:10:51.030
+That method will be used
+
+00:10:51.030 --> 00:10:53.030
+Or that function
+
+00:10:53.030 --> 00:10:55.030
+Or the attribute will be used
+
+00:10:55.030 --> 00:10:57.030
+Which is in the first written class
+
+00:10:57.030 --> 00:10:59.030
+Whether it is a constructor
+
+00:10:59.030 --> 00:11:01.030
+Whether it is a class method
+
+00:11:01.030 --> 00:11:03.030
+Whether it is any other method
+
+00:11:03.030 --> 00:11:05.030
+Or any other attribute
+
+00:11:05.030 --> 00:11:07.030
+So I hope you have clear multiple
+inheritance
+
+00:11:07.030 --> 00:11:09.030
+Multiple inheritance is not a big deal
+
+00:11:09.030 --> 00:11:11.030
+Single inheritance means
+
+00:11:11.030 --> 00:11:13.030
+One class was derived from it
+
+00:11:13.030 --> 00:11:15.030
+Multiple inheritance means
+
+00:11:15.030 --> 00:11:17.030
+There were two classes
+
+00:11:17.030 --> 00:11:19.030
+And a third class was made
+
+00:11:19.030 --> 00:11:21.030
+Or there could be more classes
+
+00:11:21.030 --> 00:11:23.030
+Which were used to make one class
+
+00:11:23.030 --> 00:11:25.030
+We could have made it in a cool program
+
+00:11:25.030 --> 00:11:27.030
+We would have added 10 more classes
+
+00:11:27.030 --> 00:11:29.030
+So the concept would be very similar
+
+00:11:29.030 --> 00:11:31.030
+So I hope you have understood
+
+00:11:31.030 --> 00:11:33.030
+If you have not yet
+
+00:11:33.030 --> 00:11:35.030
+Bought any chance to access
+
+00:11:35.030 --> 00:11:37.030
+Python 225 Absolute Beginner Playlist
+
+00:11:37.030 --> 00:11:39.030
+And along with that
+
+00:11:39.030 --> 00:11:41.030
+If you have not like this video
+
+00:11:41.030 --> 00:11:43.030
+Then do like this video
+
+00:11:43.030 --> 00:11:45.030
+If you like it and tell me in the comment
+
+00:11:45.030 --> 00:11:47.030
+So thank you so much guys for watching
+this video
+
+00:11:47.030 --> 00:11:49.030
+And I will see you next time
