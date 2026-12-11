@@ -1352,7 +1352,7 @@ export default function CodeEditorPage() {
       <AppNavbar />
 
       <main
-        className="flex-1 min-h-0 max-w-[1600px] w-full mx-auto p-4 flex flex-col gap-2"
+        className="flex-1 min-h-0 w-full p-4 flex flex-col gap-2"
         style={
           {
             "--explorer-w": `${explorerWidth}px`,
