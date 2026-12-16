@@ -22,6 +22,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/modules`, lastModified, changeFrequency: monthly, priority: 0.7 },
     { url: `${SITE_URL}/logic-builder`, lastModified, changeFrequency: monthly, priority: 0.7 },
     { url: `${SITE_URL}/github`, lastModified, changeFrequency: monthly, priority: 0.5 },
+    { url: `${SITE_URL}/privacy`, lastModified, changeFrequency: monthly, priority: 0.3 },
+    { url: `${SITE_URL}/terms`, lastModified, changeFrequency: monthly, priority: 0.3 },
   ];
 
   // 812 topics (268 tutorials + 544 reference entries).

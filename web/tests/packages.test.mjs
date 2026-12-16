@@ -77,7 +77,7 @@ test("import names differ from PyPI names where they must", () => {
 });
 
 test("CSP allows micropip's PyPI hosts", () => {
-  const config = readFileSync(join(root, "next.config.ts"), "utf8");
+  const config = readFileSync(join(root, "next.config.ts"), "utf8") + readFileSync(join(root, "src/lib/csp.ts"), "utf8");
   assert.ok(config.includes("https://pypi.org"), "pypi.org missing from connect-src");
   assert.ok(config.includes("https://files.pythonhosted.org"), "files.pythonhosted.org missing");
 });
@@ -592,7 +592,7 @@ test("CSP allows WebAssembly instantiation for the self-hosted Pyodide runtime",
   // WebAssembly.instantiateStreaming() with a CompileError and the
   // runtime download succeeds but the engine never starts. This was
   // hidden while the CDN download failed first; self-hosting exposed it.
-  const config = read("next.config.ts");
+  const config = read("next.config.ts") + read("src/lib/csp.ts");
   assert.ok(
     config.includes("'wasm-unsafe-eval'"),
     "script-src must include 'wasm-unsafe-eval' so Pyodide can instantiate its wasm module"

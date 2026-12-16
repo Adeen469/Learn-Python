@@ -911,7 +911,7 @@ test("viewer fix: blob: URLs are stripped when a workspace is restored", () => {
 });
 
 test("viewer fix: dropped binary files keep raw bytes, PDF renders on pdf.js (no embed, CSP tight again), viewers fit the frame", () => {
-  const config = read("next.config.ts");
+  const config = read("next.config.ts") + read("src/lib/csp.ts");
   const fileViewer = read("src/app/editor/components/FileViewer.tsx");
   const types = read("src/app/editor/lib/editor-types.ts");
   assert.ok(config.includes('"object-src \'none\'"'), "with the <embed> gone (pdf.js renders to canvas), object-src goes back to 'none'");
@@ -1059,7 +1059,7 @@ test("pdf fix: pdf.js worker loads as a real same-origin asset (no ?url default-
 });
 
 test("pdf fix: CSP connect-src allows blob: (the viewer fetches the file's bytes)", () => {
-  const config = read("next.config.ts");
+  const config = read("next.config.ts") + read("src/lib/csp.ts");
   assert.ok(
     config.includes('"connect-src \'self\' blob:'),
     "fetch(blob:) is governed by connect-src, not img/media-src — without blob: here every dropped/repo PDF is CSP-blocked and fails with 'Could not preview this file.'",

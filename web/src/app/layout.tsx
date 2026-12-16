@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { headers } from "next/headers";
 import "./globals.css";
 import { LanguageProvider } from "@/lib/i18n";
+import { Analytics } from "@vercel/analytics/next";
 import OfflineRegister from "@/components/OfflineRegister";
 import OfflineBanner from "@/components/OfflineBanner";
 import OfflineWarmer from "@/components/OfflineWarmer";
 import { VirtualTutor } from "@/components/VirtualTutor";
 import { ProgressSync } from "@/components/ProgressSync";
-import { cspMeta } from "../../next.config";
+import { cspMeta } from "@/lib/csp";
 
 import { SITE_URL, SITE_NAME } from "@/lib/site";
 
@@ -116,6 +117,9 @@ export default async function RootLayout({
           <VirtualTutor />
           <ProgressSync />
           {children}
+          {/* Cookieless page-view analytics (Vercel). No-op until
+              enabled in the Vercel dashboard. */}
+          <Analytics />
         </LanguageProvider>
       </body>
     </html>

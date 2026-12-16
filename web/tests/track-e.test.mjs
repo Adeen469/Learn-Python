@@ -63,13 +63,13 @@ test("M8: middleware runs on /api/* and rejects cross-site state-changing calls"
 });
 
 test("M19: CSP gains frame-ancestors 'none', keeps X-Frame-Options DENY", () => {
-  const src = read("next.config.ts");
+  const src = read("next.config.ts") + read("src/lib/csp.ts");
   assert.ok(src.includes(`"frame-ancestors 'none'"`), "frame-ancestors 'none' must be set");
   assert.ok(src.includes('key: "X-Frame-Options", value: "DENY"'), "X-Frame-Options DENY must stay");
 });
 
 test("M19: img-src keeps data: because the 2FA QR code is a data: URL", () => {
-  const config = read("next.config.ts");
+  const config = read("next.config.ts") + read("src/lib/csp.ts");
   assert.ok(config.includes('"img-src \'self\' data:'), "img-src must still allow data:");
   // The justification must be real, not just a comment: the 2FA
   // setup route returns a data-URL QR code rendered in an <img>.
@@ -81,7 +81,7 @@ test("M19: img-src keeps data: because the 2FA QR code is a data: URL", () => {
 });
 
 test("M19: unsafe-inline stays, with the nonce follow-up spelled out", () => {
-  const src = read("next.config.ts");
+  const src = read("next.config.ts") + read("src/lib/csp.ts");
   assert.ok(src.includes("'unsafe-inline'"), "unsafe-inline must stay until nonces land");
   // The reason must be recorded in the file, not just the report:
   // the layout theme script needs a nonce, and layout.tsx is out

@@ -1381,11 +1381,11 @@ test("R2-L7: the legacy lp_session cookie is never read as a session", () => {
 
 test("R2-L8: 2FA email codes have their own budget, separate from signup/signin", () => {
   const routes = read("src/lib/auth-routes.ts");
-  // The own-budget branch covers 2FA (and delete-repo, which needs
-  // the same isolation) and counts against the purpose passed in,
-  // not the shared signup/signin budget.
+  // The own-budget branch covers 2FA (and delete-repo/delete-account,
+  // which need the same isolation) and counts against the purpose
+  // passed in, not the shared signup/signin budget.
   assert.ok(
-    routes.includes('if (purpose === "2fa" || purpose === "delete-repo")'),
+    routes.includes('if (purpose === "2fa" || purpose === "delete-repo" || purpose === "delete-account")'),
     "2FA codes must go through the own-budget branch"
   );
   assert.ok(

@@ -31,6 +31,7 @@ import {
   type Theme,
 } from "@/lib/theme";
 import TwoFactorSettings from "@/components/TwoFactorSettings";
+import AccountDataSettings from "@/components/AccountDataSettings";
 import {
   LOCAL_RUNNER_DOWNLOAD_URL,
   pingLocalRunner,
@@ -757,6 +758,11 @@ export default function SettingsPage() {
           {t.settingsPage.accountSecurity}
         </h2>
         <TwoFactorSettings />
+
+        <h2 className="mb-3 mt-8 text-xs font-semibold uppercase tracking-wider text-neutral-500">
+          Privacy &amp; your data
+        </h2>
+        <AccountDataSettings />
       </main>
     </>
   );

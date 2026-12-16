@@ -12,7 +12,7 @@
 // session themselves via /api/auth/me); auth.ts stays the source of
 // truth for the cookie name on the API side.
 import { NextRequest, NextResponse } from "next/server";
-import { buildCspWithNonce } from "../next.config";
+import { buildCspWithNonce } from "@/lib/csp";
 
 export const config = {
   matcher: [

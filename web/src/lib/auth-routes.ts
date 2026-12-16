@@ -431,9 +431,9 @@ import {
   normalizeEmail,
   storeOtp,
 } from "@/lib/auth-store";
-import { deleteRepoEmail, otpEmail, sendMail, twoFaEmail } from "@/lib/email";
+import { deleteAccountEmail, deleteRepoEmail, otpEmail, sendMail, twoFaEmail } from "@/lib/email";
 
-export type OtpPurpose = "signup" | "signin" | "2fa" | "delete-repo";
+export type OtpPurpose = "signup" | "signin" | "2fa" | "delete-repo" | "delete-account";
 
 export type IssueOtpResult =
   | { ok: true }
@@ -495,7 +495,7 @@ export async function issueOtpCode(
   // after, outside the lock — the stored row is what the next send
   // in line counts.
   const prepared = await enqueueOtpSend(normalized, async () => {
-    if (purpose === "2fa" || purpose === "delete-repo") {
+    if (purpose === "2fa" || purpose === "delete-repo" || purpose === "delete-account") {
       const recentOwn = await countRecentOtps(
         normalized,
         purpose,
@@ -559,6 +559,8 @@ export async function issueOtpCode(
       ? twoFaEmail(prepared.code)
       : purpose === "delete-repo"
         ? deleteRepoEmail(prepared.code)
+        : purpose === "delete-account"
+          ? deleteAccountEmail(prepared.code)
         : otpEmail(prepared.code, purpose);
   const sent = await sendMail({ to: normalized, ...message });
   if (!sent.ok) {

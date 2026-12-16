@@ -261,7 +261,7 @@ describe("editor fixes — static checks", () => {
   });
 
   test("CSP allows the Monaco stylesheet from jsDelivr", () => {
-    const config = read("next.config.ts");
+    const config = read("next.config.ts") + read("src/lib/csp.ts");
     const styleSrc = config.match(/"style-src[^"]*"/)?.[0] ?? "";
     assert.ok(
       styleSrc.includes("https://cdn.jsdelivr.net"),

@@ -135,6 +135,26 @@ export function twoFaEmail(code: string): {
 }
 
 /** Repo-deletion email code (valid 10 minutes). */
+export function deleteAccountEmail(code: string): {
+  subject: string;
+  text: string;
+  html: string;
+} {
+  return {
+    subject: "Your Learn Python account deletion code",
+    text:
+      `Your Learn Python account deletion code is ${code}.\n` +
+      `Enter it to permanently delete your account and all its data. ` +
+      `The code expires in 10 minutes. If you did not ask for this, ignore this email.` +
+      authEmailFooterText(),
+    html:
+      `<p>Your Learn Python account deletion code is:</p>` +
+      codeBlockHtml(code) +
+      `<p>Enter it to permanently delete your account and all its data. The code expires in 10 minutes. If you did not ask for this, ignore this email.</p>` +
+      authEmailFooterHtml(),
+  };
+}
+
 export function deleteRepoEmail(code: string): {
   subject: string;
   text: string;

@@ -274,7 +274,7 @@ test("voiceErrorMessage maps each recognition error", () => {
 });
 
 test("Mic permission: site allows microphone and requests it on gesture", () => {
-  const config = readSrc("next.config.ts");
+  const config = readSrc("next.config.ts") + readSrc("src/lib/csp.ts");
   assert.ok(config.includes("microphone=(self)"));
   assert.equal(config.includes("microphone=()"), false);
   const tutor = readSrc("src/components/VirtualTutor.tsx");

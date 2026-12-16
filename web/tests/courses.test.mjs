@@ -187,7 +187,7 @@ test("video lengths read h:m:s once past an hour, m:ss below", () => {
 });
 
 test("CSP allows YouTube embeds (frame-src)", () => {
-  const config = read(join(webDir, "next.config.ts"));
+  const config = read(join(webDir, "next.config.ts")) + read(join(webDir, "src/lib/csp.ts"));
   assert.ok(
     config.includes("frame-src https://www.youtube-nocookie.com"),
     "CSP frame-src must allow the YouTube nocookie embed"

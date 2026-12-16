@@ -10,7 +10,7 @@ const web = join(repoRoot, "web");
 const read = (p) => readFileSync(join(web, p), "utf8");
 
 test("static export gets a meta-CSP fallback (R2-M15)", () => {
-  const config = read("next.config.ts");
+  const config = read("src/lib/csp.ts");
   // Next ignores headers() for output: "export", so the desktop /
   // static build shipped ZERO security headers. The same policy is
   // exported for the layout's <meta> tag.
@@ -22,8 +22,8 @@ test("static export gets a meta-CSP fallback (R2-M15)", () => {
   );
   assert.ok(layout.includes("content={cspMeta}"));
   assert.ok(
-    layout.includes('from "../../next.config"'),
-    "meta CSP must come from next.config, not a duplicated string",
+    layout.includes('from "@/lib/csp"'),
+    "meta CSP must come from lib/csp, not a duplicated string",
   );
   // The meta tag sits first in <head>, before the theme script it
   // also governs.
@@ -36,7 +36,7 @@ test("static export gets a meta-CSP fallback (R2-M15)", () => {
 });
 
 test("meta CSP carries the full policy except frame-ancestors (R2-M15 gap)", () => {
-  const config = read("next.config.ts");
+  const config = read("src/lib/csp.ts");
   // frame-ancestors cannot be expressed in a meta tag (browsers
   // ignore it there) and there is no meta equivalent of
   // X-Frame-Options — the export build still has NO framing
@@ -50,11 +50,12 @@ test("meta CSP carries the full policy except frame-ancestors (R2-M15 gap)", () 
     config.includes("NO framing") ||
       config.includes("no framing") ||
       config.includes("NO framing\n"),
-    "the framing gap must be named in next.config.ts",
+    "the framing gap must be named in lib/csp.ts",
   );
   // The export path itself is NOT removed.
-  assert.ok(config.includes('LP_DESKTOP_EXPORT === "1"'));
-  assert.ok(config.includes('"export"'));
+  const nextConfig = read("next.config.ts");
+  assert.ok(nextConfig.includes('LP_DESKTOP_EXPORT === "1"'));
+  assert.ok(nextConfig.includes('"export"'));
 });
 
 test("middleware mints a per-request nonce and hands it to Next + layout (R2-L17)", () => {
@@ -83,7 +84,7 @@ test("middleware mints a per-request nonce and hands it to Next + layout (R2-L17
 });
 
 test("nonce CSP drops unsafe-inline from script-src only (R2-L17)", () => {
-  const config = read("next.config.ts");
+  const config = read("src/lib/csp.ts");
   assert.ok(config.includes("export function buildCspWithNonce"));
   // The nonce replaces 'unsafe-inline' in script-src, and nowhere else.
   assert.ok(config.includes("d.replace(\"'unsafe-inline'\""));

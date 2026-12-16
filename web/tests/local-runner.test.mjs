@@ -46,7 +46,7 @@ test("local-runner source: localhost-only, Origin allow-list, no new deps", asyn
   // The site's CSP must let the editor fetch the loopback runner —
   // without this the browser blocks the call (CSP violation) and the
   // run silently reports "runner not running".
-  const config = readFileSync(join(webRoot, "next.config.ts"), "utf8");
+  const config = readFileSync(join(webRoot, "next.config.ts"), "utf8") + readFileSync(join(webRoot, "src/lib/csp.ts"), "utf8");
   assert.match(config, /connect-src[^"]*http:\/\/127\.0\.0\.1:8765/);
   assert.match(config, /connect-src[^"]*http:\/\/localhost:8765/);
 });
@@ -196,7 +196,7 @@ test("download route: streams runner.py; guidance points at the card / Settings"
   assert.match(route, /attachment; filename="runner\.py"/);
   // The file is never imported, so the tracer would not ship it —
   // the route would 404 on the deployment without this include.
-  const config = readFileSync(join(webRoot, "next.config.ts"), "utf8");
+  const config = readFileSync(join(webRoot, "next.config.ts"), "utf8") + readFileSync(join(webRoot, "src/lib/csp.ts"), "utf8");
   assert.match(config, /outputFileTracingIncludes/);
   assert.match(config, /\/api\/local-runner/);
   assert.match(config, /local-runner\/runner\.py/);

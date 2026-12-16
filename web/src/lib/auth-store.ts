@@ -928,3 +928,91 @@ export async function deleteExpiredPendingSignups(): Promise<void> {
     // Best-effort cleanup only.
   }
 }
+
+// ---------------------------------------------------------------------------
+// Account data export + deletion (DPDP/GDPR rights, Settings page)
+// ---------------------------------------------------------------------------
+
+export interface AccountExport {
+  exported_at: string;
+  account: {
+    email: string;
+    name: string;
+    email_verified: boolean;
+    two_factor_enabled: boolean;
+    created_at: string;
+    last_sign_in_at: string | null;
+  } | null;
+  progress: unknown[];
+  daily_activity: unknown[];
+  saved_ai_providers: string[];
+  github_connected: boolean;
+}
+
+/**
+ * Everything stored about one account, minus secrets: no password
+ * hash, no TOTP secret, no saved API keys or GitHub token (only
+ * which providers are saved / whether GitHub is connected).
+ * Returns null on a database error.
+ */
+export async function exportAccountData(
+  email: string
+): Promise<AccountExport | null> {
+  const supabase = getSupabaseAdmin();
+  if (!supabase) return null;
+  const normalized = normalizeEmail(email);
+  const [user, progress, daily, byok, github] = await Promise.all([
+    supabase.from("lp_auth_users").select("*").eq("email", normalized).maybeSingle(),
+    supabase.from("lp_user_progress").select("*").eq("user_email", normalized),
+    supabase.from("lp_user_daily").select("*").eq("user_email", normalized),
+    supabase.from("lp_byok_keys").select("provider").eq("user_email", normalized),
+    supabase.from("lp_github_tokens").select("user_email").eq("user_email", normalized).maybeSingle(),
+  ]);
+  if (progress.error || daily.error || byok.error) return null;
+  const row = user.data as unknown as AuthUser | null;
+  return {
+    exported_at: new Date().toISOString(),
+    account: row
+      ? {
+          email: row.email,
+          name: row.name,
+          email_verified: row.email_verified,
+          two_factor_enabled: row.totp_enabled,
+          created_at: row.created_at,
+          last_sign_in_at: row.last_sign_in_at,
+        }
+      : null,
+    progress: progress.data ?? [],
+    daily_activity: daily.data ?? [],
+    saved_ai_providers: (byok.data ?? []).map(
+      (r) => (r as { provider: string }).provider
+    ),
+    github_connected: Boolean(github.data),
+  };
+}
+
+/**
+ * Permanently delete every row belonging to one account. Reset
+ * tokens cascade from the user row. Returns false if any delete
+ * fails, so the route can answer 503 instead of claiming success.
+ */
+export async function deleteAccountData(email: string): Promise<boolean> {
+  const supabase = getSupabaseAdmin();
+  if (!supabase) return false;
+  const normalized = normalizeEmail(email);
+  const tables: Array<[string, string]> = [
+    ["lp_user_progress", "user_email"],
+    ["lp_user_daily", "user_email"],
+    ["lp_byok_keys", "user_email"],
+    ["lp_github_tokens", "user_email"],
+    ["lp_github_token_audit", "user_email"],
+    ["lp_auth_otp", "email"],
+    ["lp_auth_pending_signups", "email"],
+    ["lp_auth_users", "email"],
+  ];
+  for (const [table, column] of tables) {
+    const { error } = await supabase.from(table).delete().eq(column, normalized);
+    if (error) return false;
+  }
+  return true;
+}
