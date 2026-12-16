@@ -149,6 +149,8 @@ const nextConfig: NextConfig = {
   // LP_DESKTOP_EXPORT=1 switches the output to 'export'. The normal
   // Vercel build is untouched (output stays 'standalone').
   output: process.env.LP_DESKTOP_EXPORT === "1" ? "export" : "standalone",
+  // No framework fingerprint header on live responses.
+  poweredByHeader: false,
   // The /api/local-runner download route reads web/local-runner/runner.py
   // from disk at request time; the file is never imported, so the file
   // tracer would not ship it without this.

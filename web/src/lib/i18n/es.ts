@@ -160,7 +160,7 @@ export const es: Strings = {
     signInOrCreateAccount: "Inicia sesión o crea una cuenta",
     signingIn: "Iniciando sesión…",
     continueWithEmailCode: "Continuar con un código por correo electrónico",
-    passwordWithMinPlaceholder: "Contraseña (al menos 8 caracteres)",
+    passwordWithMinPlaceholder: "Contraseña (al menos 12 caracteres)",
     creatingAccount: "Creando cuenta…",
     verifying: "Verificando…",
     verifyAndContinue: "Verificar y continuar",
@@ -181,7 +181,7 @@ export const es: Strings = {
     setNewPasswordTitle: "Establecer una nueva contraseña",
     setNewPasswordSubtitle: "Elige una nueva contraseña para tu cuenta.",
     passwordUpdated: "Contraseña actualizada. Inicia sesión con tu nueva contraseña.",
-    newPasswordPlaceholder: "Nueva contraseña (al menos 8 caracteres)",
+    newPasswordPlaceholder: "Nueva contraseña (al menos 12 caracteres)",
     confirmNewPasswordPlaceholder: "Confirmar nueva contraseña",
     resetting: "Restableciendo…",
     codeSentToYourEmailWithExpiry:

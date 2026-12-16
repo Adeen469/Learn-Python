@@ -124,7 +124,7 @@ export default function ResetPasswordPage() {
           <input
             type="password"
             required
-            minLength={8}
+            minLength={12}
             placeholder={t.auth.newPasswordPlaceholder}
             autoComplete="new-password"
             value={password}
@@ -134,7 +134,7 @@ export default function ResetPasswordPage() {
           <input
             type="password"
             required
-            minLength={8}
+            minLength={12}
             placeholder={t.auth.confirmNewPasswordPlaceholder}
             autoComplete="new-password"
             value={confirm}

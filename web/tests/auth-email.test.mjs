@@ -64,31 +64,34 @@ function decideOtp(row, code, nowMs) {
   return { ok: true };
 }
 
-const PASSWORD_MIN_LENGTH = 8;
+const PASSWORD_MIN_LENGTH = 12;
 const PASSWORD_MAX_LENGTH = 128;
 
 function isValidPassword(password) {
   return (
     typeof password === "string" &&
     password.length >= PASSWORD_MIN_LENGTH &&
-    password.length <= PASSWORD_MAX_LENGTH &&
-    /[a-z]/.test(password) &&
-    /[A-Z]/.test(password) &&
-    /[0-9]/.test(password)
+    password.length <= PASSWORD_MAX_LENGTH
   );
+}
+
+function needsPasswordRehash(stored) {
+  const parts = stored.split("$");
+  if (parts.length !== 6 || parts[0] !== "scrypt") return false;
+  return Number(parts[1]) < 65536 || Number(parts[2]) < 8 || Number(parts[3]) < 1;
 }
 
 function hashPassword(password) {
   const salt = randomBytes(16);
   const key = scryptSync(password, salt, 64, {
-    N: 16384,
+    N: 65536,
     r: 8,
     p: 1,
-    maxmem: 64 * 1024 * 1024,
+    maxmem: 128 * 1024 * 1024,
   });
   return [
     "scrypt",
-    "16384",
+    "65536",
     "8",
     "1",
     salt.toString("base64url"),
@@ -120,7 +123,7 @@ function verifyPassword(password, stored) {
       N: n,
       r,
       p,
-      maxmem: 64 * 1024 * 1024,
+      maxmem: 128 * 1024 * 1024,
     });
   } catch {
     return false;
@@ -362,7 +365,7 @@ test("OTP decisions cover expiry, consumption, attempts, and bad input", () => {
 
 test("scrypt hashes verify the right password and reject the wrong one", async () => {
   const hash = hashPassword("correct horse battery staple");
-  assert.match(hash, /^scrypt\$16384\$8\$1\$/);
+  assert.match(hash, /^scrypt\$65536\$8\$1\$/);
   assert.equal(await verifyPassword("correct horse battery staple", hash), true);
   assert.equal(await verifyPassword("correct horse battery staples", hash), false);
   assert.equal(await verifyPassword("", hash), false);
@@ -374,18 +377,22 @@ test("scrypt hashes verify the right password and reject the wrong one", async (
   }
 });
 
-test("password validation enforces length plus upper/lower/digit", () => {
-  assert.equal(isValidPassword("Abcdef12"), true);
-  assert.equal(isValidPassword("aB1" + "x".repeat(125)), true); // 128
-  assert.equal(isValidPassword("aB1" + "x".repeat(126)), false); // 129
-  // Length alone is not enough anymore (M5).
-  assert.equal(isValidPassword("12345678"), false); // no letters
-  assert.equal(isValidPassword("abcdefgh"), false); // no upper/digit
-  assert.equal(isValidPassword("ABCDEFGH"), false); // no lower/digit
-  assert.equal(isValidPassword("Abcdefgh"), false); // no digit
-  assert.equal(isValidPassword("Abcdef1"), false); // 7 chars
+test("password validation is length-only, 12+ (NIST 800-63B)", () => {
+  assert.equal(isValidPassword("correct horse battery staple"), true);
+  assert.equal(isValidPassword("abcdefghijkl"), true); // 12, no composition rules
+  assert.equal(isValidPassword("Abcdef12"), false); // 8 chars: too short now
+  assert.equal(isValidPassword("x".repeat(128)), true);
+  assert.equal(isValidPassword("x".repeat(129)), false);
   assert.equal(isValidPassword(""), false);
   assert.equal(isValidPassword(null), false);
+});
+
+test("needsPasswordRehash flags only weaker scrypt parameters", () => {
+  assert.equal(needsPasswordRehash("scrypt$16384$8$1$c2FsdA$aGFzaA"), true);
+  assert.equal(needsPasswordRehash("scrypt$65536$8$1$c2FsdA$aGFzaA"), false);
+  assert.equal(needsPasswordRehash("scrypt$131072$8$1$c2FsdA$aGFzaA"), false);
+  assert.equal(needsPasswordRehash("not-a-hash"), false);
+  assert.equal(needsPasswordRehash(""), false);
 });
 
 // --- reset tokens --------------------------------------------------------------
@@ -515,7 +522,7 @@ test("backup codes are scrypt-hashed now, legacy SHA-256 still verifies", async 
   const codes = generateBackupCodes();
   const stored = await hashBackupCodes(codes);
   for (const hash of stored) {
-    assert.match(hash, /^scrypt\$16384\$8\$1\$/);
+    assert.match(hash, /^scrypt\$65536\$8\$1\$/);
   }
   // Same code, different salt each time.
   assert.equal(new Set(stored).size, 10);
@@ -1018,11 +1025,11 @@ test("M4: backup attempts are capped and TOTP codes cannot be replayed", () => {
   assert.ok(migration.includes("totp_last_step"), "008 must add the last-step column");
 });
 
-test("M5: passwords need complexity and sign-in locks out progressively", () => {
+test("M5: passwords are length-only 12+ (NIST) and sign-in locks out progressively", () => {
   const lib = read("src/lib/auth-email.ts");
-  assert.ok(lib.includes("/[a-z]/"), "a lowercase letter must be required");
-  assert.ok(lib.includes("/[A-Z]/"), "an uppercase letter must be required");
-  assert.ok(lib.includes("/[0-9]/"), "a digit must be required");
+  assert.ok(lib.includes("PASSWORD_MIN_LENGTH = 12"), "minimum length must be 12");
+  assert.ok(lib.includes("SCRYPT_N = 65536"), "scrypt cost must be raised");
+  assert.ok(lib.includes("needsPasswordRehash"), "old hashes must upgrade on sign-in");
   assert.ok(lib.includes("SIGNIN_LOCKOUT_THRESHOLD = 10"), "the lockout threshold must be 10");
   assert.ok(lib.includes("SIGNIN_LOCKOUT_MS = 15 * 60 * 1000"), "the lockout must last 15 minutes");
   const signin = read("src/app/api/auth/email/signin/route.ts");

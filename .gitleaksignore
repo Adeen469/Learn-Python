@@ -1,0 +1,14 @@
+# Verified false positives (2026-12-12 full-history scan, 216 commits):
+# fake test keys in web/tests/*, RFC 4226 TOTP test vector, and
+# Microsoft's public Edge TTS trusted-client token constant.
+3f1c9e844c72468af1957e1e2ab47a4e31a29dcf:web/src/lib/ai-tts-legs.ts:generic-api-key:97
+3f1c9e844c72468af1957e1e2ab47a4e31a29dcf:web/tests/ai-tts-legs.test.mjs:generic-api-key:19
+6502b298d07fd1028f4586b712079f756b9ac22a:web/tests/ai.test.mjs:generic-api-key:1675
+a886625f71c8995f5595c6b1e418e9d83c88cba5:web/tests/ai.test.mjs:generic-api-key:1064
+a886625f71c8995f5595c6b1e418e9d83c88cba5:web/tests/ai.test.mjs:generic-api-key:1075
+a886625f71c8995f5595c6b1e418e9d83c88cba5:web/tests/ai.test.mjs:generic-api-key:1480
+a886625f71c8995f5595c6b1e418e9d83c88cba5:web/tests/ai.test.mjs:generic-api-key:1584
+1567de798fa1e6d5b95f3eaf0e06528e25a8d77f:web/tests/ai.test.mjs:generic-api-key:704
+1567de798fa1e6d5b95f3eaf0e06528e25a8d77f:web/tests/ai.test.mjs:generic-api-key:708
+1567de798fa1e6d5b95f3eaf0e06528e25a8d77f:web/tests/ai.test.mjs:generic-api-key:712
+17ad7401fca9f2e805bca35aad2d4441b802d2a6:web/tests/auth-email.test.mjs:generic-api-key:433

@@ -230,7 +230,7 @@ test("fit to screen: viewport-height layout on desktop, each panel scrolls on it
   // The page is exactly one viewport tall on desktop (md+) — the
   // whole page never scrolls; each panel scrolls internally.
   assert.ok(page.includes("md:h-dvh md:overflow-hidden"), "page root must be exactly viewport height on desktop");
-  assert.ok(page.includes("flex-1 min-h-0 max-w-[1600px]"), "main must shrink inside the viewport-height root");
+  assert.ok(page.includes("flex-1 min-h-0 w-full"), "main must shrink inside the viewport-height root (full width, no max-width cap)");
   assert.ok(page.includes("relative flex min-h-[620px] flex-1 flex-col gap-2 md:min-h-0"), "dock must shrink on desktop (no 620px floor)");
   assert.ok(page.includes("flex min-h-[620px] flex-1 flex-col gap-2 md:flex-row md:min-h-0"), "dock row must shrink on desktop");
   assert.ok(menuBar.includes("shrink-0"), "menu bar must not be squeezed when the viewport is short");

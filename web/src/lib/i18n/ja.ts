@@ -165,7 +165,7 @@ export const ja: Strings = {
     signInOrCreateAccount: "サインインまたはアカウント作成",
     signingIn: "サインイン中…",
     continueWithEmailCode: "代わりにメールアドレスのコードで続ける",
-    passwordWithMinPlaceholder: "パスワード（8文字以上）",
+    passwordWithMinPlaceholder: "パスワード（12文字以上）",
     creatingAccount: "アカウントを作成中…",
     verifying: "確認中…",
     verifyAndContinue: "確認して続ける",
@@ -185,7 +185,7 @@ export const ja: Strings = {
     setNewPasswordTitle: "新しいパスワードを設定",
     setNewPasswordSubtitle: "アカウントの新しいパスワードを選択してください。",
     passwordUpdated: "パスワードを更新しました。新しいパスワードでサインインしてください。",
-    newPasswordPlaceholder: "新しいパスワード（8文字以上）",
+    newPasswordPlaceholder: "新しいパスワード（12文字以上）",
     confirmNewPasswordPlaceholder: "新しいパスワードを確認",
     resetting: "リセット中…",
     codeSentToYourEmailWithExpiry:

@@ -162,7 +162,7 @@ export const ar: Strings = {
     signInOrCreateAccount: "سجّل الدخول أو أنشئ حساباً",
     signingIn: "جارٍ تسجيل الدخول…",
     continueWithEmailCode: "المتابعة برمز البريد الإلكتروني بدلاً من ذلك",
-    passwordWithMinPlaceholder: "كلمة المرور (8 أحرف على الأقل)",
+    passwordWithMinPlaceholder: "كلمة المرور (12 أحرف على الأقل)",
     creatingAccount: "جارٍ إنشاء الحساب…",
     verifying: "جارٍ التحقق…",
     verifyAndContinue: "تحقق ومتابعة",
@@ -183,7 +183,7 @@ export const ar: Strings = {
     setNewPasswordTitle: "تعيين كلمة مرور جديدة",
     setNewPasswordSubtitle: "اختر كلمة مرور جديدة لحسابك.",
     passwordUpdated: "تم تحديث كلمة المرور. سجّل الدخول بكلمة مرورك الجديدة.",
-    newPasswordPlaceholder: "كلمة مرور جديدة (8 أحرف على الأقل)",
+    newPasswordPlaceholder: "كلمة مرور جديدة (12 أحرف على الأقل)",
     confirmNewPasswordPlaceholder: "تأكيد كلمة المرور الجديدة",
     resetting: "جارٍ إعادة التعيين…",
     codeSentToYourEmailWithExpiry:

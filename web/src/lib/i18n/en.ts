@@ -172,7 +172,7 @@ export const en: Strings = {
     signInOrCreateAccount: "Sign in or create account",
     signingIn: "Signing in…",
     continueWithEmailCode: "Continue with an email code instead",
-    passwordWithMinPlaceholder: "Password (at least 8 characters)",
+    passwordWithMinPlaceholder: "Password (at least 12 characters)",
     creatingAccount: "Creating account…",
     verifying: "Verifying…",
     verifyAndContinue: "Verify and continue",
@@ -193,7 +193,7 @@ export const en: Strings = {
     setNewPasswordTitle: "Set a new password",
     setNewPasswordSubtitle: "Choose a new password for your account.",
     passwordUpdated: "Password updated. Sign in with your new password.",
-    newPasswordPlaceholder: "New password (at least 8 characters)",
+    newPasswordPlaceholder: "New password (at least 12 characters)",
     confirmNewPasswordPlaceholder: "Confirm new password",
     resetting: "Resetting…",
     codeSentToYourEmailWithExpiry:

@@ -157,7 +157,7 @@ export const zh: Strings = {
     signInOrCreateAccount: "登录或创建账号",
     signingIn: "登录中…",
     continueWithEmailCode: "改用邮箱验证码继续",
-    passwordWithMinPlaceholder: "密码（至少 8 个字符）",
+    passwordWithMinPlaceholder: "密码（至少 12 个字符）",
     creatingAccount: "正在创建账号…",
     verifying: "验证中…",
     verifyAndContinue: "验证并继续",
@@ -177,7 +177,7 @@ export const zh: Strings = {
     setNewPasswordTitle: "设置新密码",
     setNewPasswordSubtitle: "请为您的账号选择一个新密码。",
     passwordUpdated: "密码已更新，请使用新密码登录。",
-    newPasswordPlaceholder: "新密码（至少 8 个字符）",
+    newPasswordPlaceholder: "新密码（至少 12 个字符）",
     confirmNewPasswordPlaceholder: "确认新密码",
     resetting: "重置中…",
     codeSentToYourEmailWithExpiry:

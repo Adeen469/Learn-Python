@@ -139,7 +139,12 @@ test("R4-INFRA: SQL search_path migration 015, hardened Dockerfile/CI, and clean
   const npmrc = readWeb(".npmrc");
   assert.ok(npmrc.includes("ignore-scripts=true"), "disables lifecycle install scripts by default");
 
+  // Stale Fly/Tauri workflows removed (website-only, Fly abandoned);
+  // the CI gate is the only workflow and keeps the same hardening.
   for (const wf of [".github/workflows/fly.yml", ".github/workflows/build-sign-windows.yml"]) {
+    assert.equal(existsSync(join(repoRoot, wf)), false, `${wf} stale workflow removed`);
+  }
+  for (const wf of [".github/workflows/ci.yml"]) {
     const yml = readRepo(wf);
     assert.ok(yml.includes("permissions:\n  contents: read") || yml.includes("permissions:\r\n  contents: read"), `${wf} sets least-privilege permissions`);
     assert.ok(!yml.includes("@master"), `${wf} must not use mutable @master ref`);

@@ -358,7 +358,7 @@ export default function EmailAuthPage() {
               <input
                 type="password"
                 required
-                minLength={8}
+                minLength={12}
                 placeholder={t.auth.passwordWithMinPlaceholder}
                 autoComplete="new-password"
                 value={password}

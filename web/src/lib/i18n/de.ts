@@ -162,7 +162,7 @@ export const de: Strings = {
     signInOrCreateAccount: "Anmelden oder Konto erstellen",
     signingIn: "Anmeldung läuft…",
     continueWithEmailCode: "Stattdessen mit einem E-Mail-Code fortfahren",
-    passwordWithMinPlaceholder: "Passwort (mindestens 8 Zeichen)",
+    passwordWithMinPlaceholder: "Passwort (mindestens 12 Zeichen)",
     creatingAccount: "Konto wird erstellt…",
     verifying: "Wird geprüft…",
     verifyAndContinue: "Bestätigen und fortfahren",
@@ -183,7 +183,7 @@ export const de: Strings = {
     setNewPasswordTitle: "Neues Passwort festlegen",
     setNewPasswordSubtitle: "Wähle ein neues Passwort für dein Konto.",
     passwordUpdated: "Passwort aktualisiert. Melde dich mit deinem neuen Passwort an.",
-    newPasswordPlaceholder: "Neues Passwort (mindestens 8 Zeichen)",
+    newPasswordPlaceholder: "Neues Passwort (mindestens 12 Zeichen)",
     confirmNewPasswordPlaceholder: "Neues Passwort bestätigen",
     resetting: "Wird zurückgesetzt…",
     codeSentToYourEmailWithExpiry:

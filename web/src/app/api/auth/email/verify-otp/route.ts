@@ -42,7 +42,7 @@ const SIGNUP_PASSWORD_REQUIRED =
   "To finish creating your account, go back to the sign-up form and enter the password you chose, then enter the code again.";
 
 const PASSWORD_REQUIREMENTS =
-  "Password must be at least 8 characters and include upper- and lowercase letters and a number.";
+  "Password must be at least 12 characters.";
 
 const verifyOtpSchema = z.object({
   email: z.string().min(3).max(254),

@@ -107,9 +107,9 @@ export function decideOtp(row: OtpRow, code: string, nowMs: number): OtpDecision
 // Passwords (scrypt, no new dependency)
 // ---------------------------------------------------------------------------
 
-export const PASSWORD_MIN_LENGTH = 8;
+export const PASSWORD_MIN_LENGTH = 12;
 export const PASSWORD_MAX_LENGTH = 128;
-export const SCRYPT_N = 16384;
+export const SCRYPT_N = 65536;
 export const SCRYPT_R = 8;
 export const SCRYPT_P = 1;
 export const SCRYPT_KEY_LENGTH = 64;
@@ -124,20 +124,28 @@ export const SIGNIN_LOCKOUT_THRESHOLD = 10;
 export const SIGNIN_LOCKOUT_MS = 15 * 60 * 1000; // 15 minutes
 
 /**
- * Length alone is not a policy: a password needs an upper- and a
- * lowercase letter and a digit, so "password" and "12345678" both
- * fail. Existing (weaker) passwords keep signing in — the rule
- * only bites when a password is set or reset.
+ * NIST SP 800-63B policy: length is the policy (12+), no
+ * composition rules — "correct horse battery staple" beats
+ * "P@ssw0rd1". Existing (shorter) passwords keep signing in;
+ * the rule only bites when a password is set or reset.
  */
 export function isValidPassword(password: unknown): password is string {
   return (
     typeof password === "string" &&
     password.length >= PASSWORD_MIN_LENGTH &&
-    password.length <= PASSWORD_MAX_LENGTH &&
-    /[a-z]/.test(password) &&
-    /[A-Z]/.test(password) &&
-    /[0-9]/.test(password)
+    password.length <= PASSWORD_MAX_LENGTH
   );
+}
+
+/**
+ * True when a stored hash was made with weaker scrypt parameters
+ * than current policy, so sign-in can transparently rehash it
+ * (the plaintext is only available at that moment).
+ */
+export function needsPasswordRehash(stored: string): boolean {
+  const parts = stored.split("$");
+  if (parts.length !== 6 || parts[0] !== "scrypt") return false;
+  return Number(parts[1]) < SCRYPT_N || Number(parts[2]) < SCRYPT_R || Number(parts[3]) < SCRYPT_P;
 }
 
 /** Stored form: scrypt$N$r$p$<salt base64url>$<hash base64url>. */
@@ -147,7 +155,7 @@ export async function hashPassword(password: string): Promise<string> {
     password,
     salt,
     SCRYPT_KEY_LENGTH,
-    { N: SCRYPT_N, r: SCRYPT_R, p: SCRYPT_P, maxmem: 64 * 1024 * 1024 }
+    { N: SCRYPT_N, r: SCRYPT_R, p: SCRYPT_P, maxmem: 128 * 1024 * 1024 }
   )) as Buffer;
   return [
     "scrypt",
@@ -186,7 +194,7 @@ export async function verifyPassword(
       N: n,
       r,
       p,
-      maxmem: 64 * 1024 * 1024,
+      maxmem: 128 * 1024 * 1024,
     })) as Buffer;
   } catch {
     return false;

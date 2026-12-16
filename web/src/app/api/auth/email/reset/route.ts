@@ -95,7 +95,7 @@ export async function POST(req: NextRequest) {
     return jsonError(
       isValidPassword(password)
         ? GENERIC_TOKEN_ERROR
-        : "Password must be at least 8 characters and include upper- and lowercase letters and a number.",
+        : "Password must be at least 12 characters.",
       400
     );
   }

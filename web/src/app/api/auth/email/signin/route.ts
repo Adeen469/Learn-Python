@@ -1,7 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { isValidEmail } from "@/lib/auth";
-import { verifyPassword } from "@/lib/auth-email";
+import {
+  hashPassword,
+  needsPasswordRehash,
+  verifyPassword,
+} from "@/lib/auth-email";
 import {
   clearSigninFailures,
   getUserByEmail,
@@ -38,9 +42,9 @@ const GENERIC_CREDENTIALS_ERROR = "Invalid email or password.";
 // must cost the same scrypt verification as a real account, or the
 // response time alone reveals whether the email exists. This is a
 // hash of a random password nobody knows — it verifies nothing, it
-// only burns the same ~100ms.
+// only burns the same scrypt cost.
 const DUMMY_PASSWORD_HASH =
-  "scrypt$16384$8$1$gfRCHUJjd6I4GJXlcvywSw$Q7Rnq-KI6CqIaWYUz7p40M3SSU33SMJ15ekdKkWg4GwD7-N5HsTWfNN8Gy1rwGw_xzQk8OnoXqXx2b0v9-YarA";
+  "scrypt$65536$8$1$40Cn0_bhX7GmTdx48KIJMA$EMdHQ6qxU3uJ_kOSF9LhgpnjNm5LerMTNTx3_phM9Ma_sYd1vrjO7cAmT0otduRurnQd-y12-GjXPhraOILD_w";
 
 export async function POST(req: NextRequest) {
   const limited = await rateLimit(req, "auth-email-signin", 10, 60_000, {
@@ -118,6 +122,18 @@ export async function POST(req: NextRequest) {
     return jsonError(GENERIC_CREDENTIALS_ERROR, 401);
   }
   await clearSigninFailures(user.id);
+  // Transparent cost upgrade: hashes made under the old scrypt
+  // parameters are rehashed now, while the plaintext is at hand.
+  // Best-effort — a failed write must not block a valid sign-in.
+  if (user.password_hash && needsPasswordRehash(user.password_hash)) {
+    try {
+      await updateUser(user.id, {
+        password_hash: await hashPassword(password),
+      });
+    } catch {
+      // Next sign-in retries the upgrade.
+    }
+  }
   if (!user.email_verified) {
     // Same 401 as bad credentials (M1): a distinct 403 here tells
     // anyone who guesses the password whether the email is
