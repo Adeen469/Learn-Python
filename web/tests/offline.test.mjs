@@ -161,7 +161,9 @@ test("lessons warm after sign-in, never in Tauri", () => {
   assert.ok(warmer.includes("maybeWarmLessons"));
   assert.ok(warmer.includes("isTauri()"));
   const layout = readFileSync(join(web, "src", "app", "layout.tsx"), "utf8");
-  assert.ok(layout.includes("<OfflineWarmer />"));
+  assert.ok(layout.includes("<DeferredChrome />"), "warmer mounts via DeferredChrome");
+  const chrome = readFileSync(join(web, "src", "components", "DeferredChrome.tsx"), "utf8");
+  assert.ok(chrome.includes("<OfflineWarmer />"));
 });
 
 test("selecting a video does NOT auto-save it offline", () => {
@@ -425,7 +427,7 @@ test("per-lesson breadcrumb button saves that one lesson offline", () => {
   // the button to Saved.
   assert.ok(btn.includes("WARM_EVENT"));
   const page = readFileSync(
-    join(web, "src", "app", "learn", "[slug]", "page.tsx"),
+    join(web, "src", "app", "learn", "[slug]", "LessonClient.tsx"),
     "utf8",
   );
   assert.ok(page.includes("<LessonOfflineButton slug={slug} />"));

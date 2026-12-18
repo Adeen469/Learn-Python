@@ -18,7 +18,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const creator = COURSE_CREATORS.find((c) => c.slug === slug);
   if (!creator) return {};
-  const title = `${creator.name} Python Course — Video Lessons & Offline Practice | LP`;
+  const title = `${creator.name} Python Course — Free Video Lessons | LP`;
   const description = metaDescription(
     `${creator.tagline} Free ${creator.language} Python video course on LP — watch, practise in the editor, and save videos offline.`,
   );
@@ -33,13 +33,13 @@ export async function generateMetadata({
       url,
       siteName: SITE_NAME,
       type: "website",
-      images: [{ url: "/lp-logo.png", width: 1535, height: 1535, alt: "Learn Python logo" }],
+      images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Learn Python — free interactive Python lessons" }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: ["/lp-logo.png"],
+      images: ["/opengraph-image"],
     },
   };
 }

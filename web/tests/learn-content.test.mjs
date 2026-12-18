@@ -159,7 +159,7 @@ test("lesson pages show a text-selection toolbar (Ask to AI, Translate dropdown,
   assert.ok(toolbar.includes("t.selectionToolbar.translationTitle"), "the AI card must title translation errors");
   assert.ok(toolbar.includes("t.selectionToolbar.thinking"), "the AI card must show a thinking state");
   // The lesson page renders the toolbar.
-  const page = readFileSync(join(webDir, "src/app/learn/[slug]/page.tsx"), "utf8");
+  const page = readFileSync(join(webDir, "src/app/learn/[slug]/LessonClient.tsx"), "utf8");
   assert.ok(page.includes("TextSelectionToolbar"), "the lesson page must render the selection toolbar");
   assert.ok(page.includes('from "@/components/TextSelectionToolbar"'), "the lesson page must import the toolbar");
   // i18n: the keys must exist in the type and all 11 languages.
@@ -187,7 +187,7 @@ test("lesson pages are full width (no width caps)", () => {
   const layout = readFileSync(join(webDir, "src/app/learn/layout.tsx"), "utf8");
   assert.ok(!layout.includes("max-w-6xl"), "the learn container must not cap the width at max-w-6xl");
   assert.ok(!layout.includes("max-w-"), "the learn container must not have any max-w cap");
-  const page = readFileSync(join(webDir, "src/app/learn/[slug]/page.tsx"), "utf8");
+  const page = readFileSync(join(webDir, "src/app/learn/[slug]/LessonClient.tsx"), "utf8");
   assert.ok(!page.includes("<article className=\"mx-auto max-w-3xl\">"), "the lesson article must not cap the width at max-w-3xl");
   assert.ok(page.includes("<article>"), "the lesson article must render without a width cap");
 });
@@ -209,7 +209,7 @@ test("lesson code blocks are syntax-highlighted and carry a Try-it button", () =
   // text) and must carry its own "Try it in the editor" button that
   // opens that exact snippet in the editor — the single top-of-lesson
   // button is gone (Maalik's order, 2026-11-19).
-  const page = readFileSync(join(webDir, "src/app/learn/[slug]/page.tsx"), "utf8");
+  const page = readFileSync(join(webDir, "src/app/learn/[slug]/LessonClient.tsx"), "utf8");
   assert.ok(page.includes("highlightPython"), "the lesson page must use the Python highlighter");
   assert.ok(page.includes("{highlightPython(code)}"), "each code block must render highlighted code");
   assert.ok(page.includes('sessionStorage.setItem("lp_try_it_code"'), "the Try-it button must hand the snippet to the editor via sessionStorage");
@@ -239,14 +239,14 @@ test("the lesson header puts Mark as complete on the same row as the title (righ
   // Maalik's order, 2026-11-19: the button must sit on the same
   // vertical line as the lesson name, on the opposite (right) side —
   // not in a row below the intro.
-  const page = readFileSync(join(webDir, "src/app/learn/[slug]/page.tsx"), "utf8");
+  const page = readFileSync(join(webDir, "src/app/learn/[slug]/LessonClient.tsx"), "utf8");
   assert.ok(page.includes('className="flex flex-wrap items-center justify-between gap-3"'), "the header must be a flex row with the title left and the button right");
   assert.ok(!page.includes('<div className="mt-4 flex flex-wrap items-center gap-2">'), "the old below-the-intro button row must be gone");
 });
 
 test("the code-block output is white, not green", () => {
   // Maalik's order, 2026-11-19: keep the OUTPUT text white.
-  const page = readFileSync(join(webDir, "src/app/learn/[slug]/page.tsx"), "utf8");
+  const page = readFileSync(join(webDir, "src/app/learn/[slug]/LessonClient.tsx"), "utf8");
   assert.ok(page.includes('text-neutral-100">{output}</code>') || page.includes('text-neutral-100">'), "the output must be white");
   assert.ok(!page.includes('text-emerald-300/90">{output}'), "the output must not be green");
 });
@@ -269,7 +269,7 @@ test("the breadcrumb row carries a Next button to the lesson after the last comp
   // and jumps to the lesson after the last completed one (in
   // curriculum order — no timestamps needed). It hides when there is
   // no next lesson, or when it would point at the page itself.
-  const page = readFileSync(join(webDir, "src/app/learn/[slug]/page.tsx"), "utf8");
+  const page = readFileSync(join(webDir, "src/app/learn/[slug]/LessonClient.tsx"), "utf8");
   assert.ok(page.includes("lastCompletedIdx"), "the page must find the furthest-along completed lesson");
   assert.ok(page.includes("continueTopic"), "the page must compute the lesson after the last completed one");
   assert.ok(page.includes("showContinue"), "the button must hide when there is no next lesson");
@@ -286,7 +286,7 @@ test("the breadcrumb row carries a Resume button to the lesson left off — only
   // tracking: the visit is recorded on arrival, but the button keeps
   // the value from BEFORE this visit, so it never vanishes the moment
   // the page is recorded.
-  const page = readFileSync(join(webDir, "src/app/learn/[slug]/page.tsx"), "utf8");
+  const page = readFileSync(join(webDir, "src/app/learn/[slug]/LessonClient.tsx"), "utf8");
   assert.ok(page.includes("lp_last_visited"), "visits must be recorded under lp_last_visited");
   assert.ok(page.includes("resumeSlug"), "the page must keep the pre-visit lesson as the resume target");
   assert.ok(page.includes("resumeTopic"), "the page must resolve the resume slug to a topic");
@@ -434,7 +434,7 @@ test("lazy learn corpus: one chunk per slug, resolved from the sidebar", () => {
 });
 
 test("lesson page awaits the lesson chunk and keeps the not-written case", () => {
-  const page = readFileSync(join(webDir, "src/app/learn/[slug]/page.tsx"), "utf8");
+  const page = readFileSync(join(webDir, "src/app/learn/[slug]/LessonClient.tsx"), "utf8");
   assert.ok(page.includes("await getLearnTutorial(slug)"), "the page must await the tutorial chunk");
   assert.ok(page.includes("await getLearnReference(slug)"), "the page must await the reference chunk when there is no tutorial");
   assert.ok(!page.includes("const rawTutorial = getLearnTutorial(slug)"), "the page must not call the loader synchronously during render");

@@ -1,0 +1,1136 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.340 --> 00:00:06.562
+Guys in this video we will talk about the
+previous videos of I Traders, I Tramplers
+
+00:00:06.562 --> 00:00:07.340
+and Generators
+
+00:00:07.340 --> 00:00:10.067
+If you have done my Python programming
+playlist you must have seen that I have
+
+00:00:10.067 --> 00:00:11.340
+not told you all these things before
+
+00:00:11.340 --> 00:00:15.340
+Because all these things I wanted to tell
+you after the Object 28 programming
+
+00:00:15.340 --> 00:00:17.340
+So that you can understand a little more
+
+00:00:17.340 --> 00:00:20.340
+So here I can talk about objects from you
+
+00:00:20.340 --> 00:00:22.340
+I can say that objects are like this,
+objects are like this
+
+00:00:22.340 --> 00:00:25.340
+So what I will do here is I will make a
+Python file
+
+00:00:25.340 --> 00:00:28.340
+I will make a file in the name of
+Generators
+
+00:00:28.340 --> 00:00:31.340
+Generators spelling is wrong so I have
+written it
+
+00:00:31.340 --> 00:00:36.340
+If I am making a program name then I write
+some wrong spelling
+
+00:00:36.340 --> 00:00:41.046
+Sometimes it happens that I am using Flask
+module in some file and I am making
+
+00:00:41.046 --> 00:00:41.446
+Flask.py
+
+00:00:41.456 --> 00:00:45.340
+So I get an error there so I have made a
+mistake
+
+00:00:45.340 --> 00:00:47.340
+I sometimes write the name of the program
+in the wrong spelling
+
+00:00:47.340 --> 00:00:50.340
+Or I write a capital in a letter
+
+00:00:50.340 --> 00:00:53.340
+Anyways we will talk about I Trader, I
+Tramplers and Generators
+
+00:00:54.340 --> 00:00:56.340
+I am making a multi-line comment here
+
+00:00:56.340 --> 00:00:59.340
+I will talk about these three things
+
+00:00:59.340 --> 00:01:03.340
+I Trader, I Tramplers sorry not I Trader
+
+00:01:03.340 --> 00:01:08.340
+After that I Trader and after that I
+Tration
+
+00:01:08.340 --> 00:01:11.340
+These are three things, what are these
+three things
+
+00:01:11.340 --> 00:01:13.340
+I will take some time to tell you
+
+00:01:13.340 --> 00:01:15.340
+What is I Tramplers?
+
+00:01:15.340 --> 00:01:18.340
+I Tramplers is a Python object
+
+00:01:18.340 --> 00:01:23.340
+In which this method or this method
+
+00:01:23.340 --> 00:01:26.340
+underscore underscore getItem
+
+00:01:26.340 --> 00:01:28.340
+This method is defined
+
+00:01:28.340 --> 00:01:30.340
+What does this method do?
+
+00:01:30.340 --> 00:01:33.340
+If we run this method on that object
+
+00:01:33.340 --> 00:01:34.340
+Then what will it do?
+
+00:01:34.340 --> 00:01:36.340
+It will create an I Trator
+
+00:01:36.340 --> 00:01:38.340
+What is I Trator?
+
+00:01:38.340 --> 00:01:40.340
+I Trator is a Python object
+
+00:01:40.340 --> 00:01:43.340
+In which underscore underscore next is
+defined
+
+00:01:43.340 --> 00:01:45.340
+In which this function is defined
+
+00:01:45.340 --> 00:01:47.340
+And what is I Tration?
+
+00:01:47.340 --> 00:01:50.340
+The method of I Trate is called I Tration
+
+00:01:50.340 --> 00:01:52.340
+I will tell you one more time what I have
+said
+
+00:01:52.340 --> 00:01:56.340
+If I want to traverse any Python object
+
+00:01:56.340 --> 00:01:58.340
+Like it can be a List
+
+00:01:58.340 --> 00:02:00.340
+Or it can be a String
+
+00:02:00.340 --> 00:02:02.340
+It is H-A-R-R-Y
+
+00:02:02.340 --> 00:02:06.340
+And I will try to access it in a for loop
+
+00:02:06.340 --> 00:02:09.340
+So will I be able to do it or not?
+
+00:02:09.340 --> 00:02:12.340
+It will tell if that object is I Trable or
+not
+
+00:02:12.340 --> 00:02:15.340
+It will tell if I can I Trate or not
+
+00:02:15.340 --> 00:02:17.340
+If I can I Trate it
+
+00:02:17.340 --> 00:02:19.340
+It means it is I Trable
+
+00:02:19.340 --> 00:02:21.340
+If I can't do it then it is not I Trable
+
+00:02:21.340 --> 00:02:23.340
+If it is I Trable then how will I Trate?
+
+00:02:23.340 --> 00:02:25.340
+What will it do?
+
+00:02:25.340 --> 00:02:27.340
+It will run this function
+
+00:02:27.340 --> 00:02:29.340
+And generate an I Trator
+
+00:02:29.340 --> 00:02:30.340
+This
+
+00:02:30.340 --> 00:02:34.340
+And when I will continue running this
+method on I Trator
+
+00:02:34.340 --> 00:02:35.340
+Then what will it do?
+
+00:02:35.340 --> 00:02:38.340
+It will keep presenting the next item
+
+00:02:38.340 --> 00:02:40.340
+What is Generator?
+
+00:02:40.340 --> 00:02:44.340
+Generator is one type of I Trators
+
+00:02:44.340 --> 00:02:46.340
+This one, I Trator
+
+00:02:46.340 --> 00:02:50.340
+It is one type of I Trator that we can
+traverse only once
+
+00:02:50.340 --> 00:02:52.340
+What have I said here?
+
+00:02:52.340 --> 00:02:54.340
+I will show you here
+
+00:02:54.340 --> 00:02:57.340
+If I write here for I in Range
+
+00:02:57.340 --> 00:02:59.340
+Suppose I write 78
+
+00:02:59.340 --> 00:03:01.340
+And after that I write here print I
+
+00:03:01.340 --> 00:03:03.340
+And I run this program
+
+00:03:03.340 --> 00:03:06.340
+Then you will see that it has printed me
+from 0 to 77
+
+00:03:06.340 --> 00:03:08.340
+And there is nothing new about it
+
+00:03:09.340 --> 00:03:12.340
+In the third, fourth, fifth videos we
+discussed
+
+00:03:12.340 --> 00:03:14.340
+And now we are close to 70-80 videos
+
+00:03:14.340 --> 00:03:17.340
+But the thing I want to tell you here
+
+00:03:17.340 --> 00:03:21.340
+Is that it has generated values on the fly
+
+00:03:21.340 --> 00:03:24.340
+It is not that it generated 78 values and
+prepared
+
+00:03:24.340 --> 00:03:26.340
+And after that it printed you
+
+00:03:26.340 --> 00:03:28.340
+No, it was not like that
+
+00:03:28.340 --> 00:03:30.340
+Suppose I put a lot of zeros
+
+00:03:30.340 --> 00:03:31.340
+Suppose I have put so many zeros
+
+00:03:31.340 --> 00:03:32.340
+I have gone mad
+
+00:03:32.340 --> 00:03:33.340
+I have done this
+
+00:03:33.340 --> 00:03:35.340
+So it is going on
+
+00:03:35.340 --> 00:03:37.340
+It is not that it has stored
+
+00:03:37.340 --> 00:03:39.340
+It is possible that the number I write
+here
+
+00:03:39.340 --> 00:03:41.340
+I do not have that much RAM
+
+00:03:41.340 --> 00:03:43.340
+I do not have that much memory
+
+00:03:43.340 --> 00:03:45.340
+But after that I am writing the number
+
+00:03:45.340 --> 00:03:47.340
+And I am iterating it
+
+00:03:47.340 --> 00:03:48.340
+And as soon as I am iterating it
+
+00:03:48.340 --> 00:03:49.340
+I am printing it
+
+00:03:49.340 --> 00:03:51.340
+So it is generating values on the fly
+
+00:03:51.340 --> 00:03:53.340
+I am iterating it and generating it
+
+00:03:53.340 --> 00:03:55.340
+Then generating the next iteration
+
+00:03:55.340 --> 00:03:57.340
+Generating, generating, generating
+
+00:03:57.340 --> 00:03:59.340
+It is going on and on
+
+00:03:59.340 --> 00:04:01.340
+And once I have iterated it
+
+00:04:01.340 --> 00:04:03.340
+Then what will happen?
+
+00:04:03.340 --> 00:04:05.340
+Then I will not be able to iterate it
+
+00:04:05.340 --> 00:04:07.340
+But I will be able to iterate it
+
+00:04:07.340 --> 00:04:09.340
+If it is a generator
+
+00:04:09.340 --> 00:04:11.340
+So the range is a generator
+
+00:04:11.340 --> 00:04:13.340
+So I can iterate it only once
+
+00:04:13.340 --> 00:04:15.340
+Now I will give you an example of it
+
+00:04:15.340 --> 00:04:17.340
+But I want to tell you how to make a
+generator
+
+00:04:17.340 --> 00:04:19.340
+I will make a gen here
+
+00:04:19.340 --> 00:04:21.340
+And I will give it an argument
+
+00:04:21.340 --> 00:04:23.340
+And I will say that I have a number
+
+00:04:23.340 --> 00:04:25.340
+This is an argument
+
+00:04:25.340 --> 00:04:27.340
+Now I will write 4i in range
+
+00:04:27.340 --> 00:04:29.340
+And I will write n
+
+00:04:29.340 --> 00:04:31.340
+And what I will do here
+
+00:04:31.340 --> 00:04:33.340
+I will write yield i
+
+00:04:33.340 --> 00:04:35.340
+So what will happen?
+
+00:04:35.340 --> 00:04:37.340
+It will yield i
+
+00:04:37.340 --> 00:04:39.340
+Now what is the yield keyword?
+
+00:04:39.340 --> 00:04:41.340
+We need to understand this
+
+00:04:41.340 --> 00:04:43.340
+Should I return or should I yield or
+should I print
+
+00:04:43.340 --> 00:04:45.340
+These are different things
+
+00:04:45.340 --> 00:04:47.340
+If I return
+
+00:04:47.340 --> 00:04:49.340
+It means that it is the return value of
+the function
+
+00:04:49.340 --> 00:04:51.340
+And the function will go back to the
+return statement
+
+00:04:51.340 --> 00:04:53.340
+It means that it does not have to do
+anything
+
+00:04:53.340 --> 00:04:55.340
+Write anything after returning
+
+00:04:55.340 --> 00:04:57.340
+Now what is print?
+
+00:04:57.340 --> 00:04:59.340
+It is printed on the console
+
+00:04:59.340 --> 00:05:01.340
+It means that it will see me here
+
+00:05:01.340 --> 00:05:03.340
+What will it do?
+
+00:05:03.340 --> 00:05:05.340
+It will generate value on the fly
+
+00:05:05.340 --> 00:05:07.340
+It means that it is a generator
+
+00:05:07.340 --> 00:05:09.340
+I will give you an example
+
+00:05:09.340 --> 00:05:11.340
+I will make a generator
+
+00:05:11.340 --> 00:05:13.340
+I have made it with the name of G
+
+00:05:13.340 --> 00:05:15.340
+G is equal to gen of
+
+00:05:15.340 --> 00:05:17.340
+And I am giving you a very big number
+
+00:05:17.340 --> 00:05:19.340
+Now if I print here
+
+00:05:19.340 --> 00:05:21.340
+Then you will see what it will give me
+
+00:05:21.340 --> 00:05:23.340
+This is not a function
+
+00:05:23.340 --> 00:05:25.340
+It is a generator
+
+00:05:25.340 --> 00:05:27.340
+If I return instead of yield
+
+00:05:27.340 --> 00:05:29.340
+Suppose I return
+
+00:05:29.340 --> 00:05:31.340
+Now if I run it
+
+00:05:31.340 --> 00:05:33.340
+It says that it has printed me zero
+
+00:05:33.340 --> 00:05:35.340
+Because it is returning zero
+
+00:05:35.340 --> 00:05:37.340
+For i in range
+
+00:05:37.340 --> 00:05:39.340
+Its value has returned zero
+
+00:05:39.340 --> 00:05:41.340
+But
+
+00:05:41.340 --> 00:05:43.340
+Because I have written yield here
+
+00:05:43.340 --> 00:05:45.340
+And because this is not a function
+
+00:05:45.340 --> 00:05:47.340
+It is a generator
+
+00:05:47.340 --> 00:05:49.340
+So what does the generator object do?
+
+00:05:49.340 --> 00:05:51.340
+Generate on the fly value
+
+00:05:51.340 --> 00:05:53.340
+And why do we do this?
+
+00:05:53.340 --> 00:05:55.340
+We do it because we want to save RAM
+
+00:05:55.340 --> 00:05:57.340
+I do not want such a big number
+
+00:05:57.340 --> 00:05:59.340
+Or bigger than this
+
+00:05:59.340 --> 00:06:01.340
+Or a thousand, two thousand
+
+00:06:01.340 --> 00:06:03.340
+Big number
+
+00:06:03.340 --> 00:06:05.340
+I store it in my memory
+
+00:06:05.340 --> 00:06:07.340
+I will make a generator
+
+00:06:07.340 --> 00:06:09.340
+I will say that this generator
+
+00:06:09.340 --> 00:06:11.340
+Is capable of generating
+
+00:06:11.340 --> 00:06:13.340
+I have made a generator
+
+00:06:13.340 --> 00:06:15.340
+Which
+
+00:06:15.340 --> 00:06:17.340
+Is capable of generating from zero
+
+00:06:17.340 --> 00:06:19.340
+To this number
+
+00:06:19.340 --> 00:06:21.340
+But I do not want to generate
+
+00:06:21.340 --> 00:06:23.340
+I do not want to store it in my RAM
+
+00:06:23.340 --> 00:06:25.340
+So I will make it ready
+
+00:06:25.340 --> 00:06:27.340
+As soon as I need you
+
+00:06:27.340 --> 00:06:29.340
+Then I will iterate
+
+00:06:29.340 --> 00:06:31.340
+So what happened if I do it
+
+00:06:31.340 --> 00:06:33.340
+With a regular method
+
+00:06:33.340 --> 00:06:35.340
+I made such a big number
+
+00:06:35.340 --> 00:06:37.340
+I made such a thing
+
+00:06:37.340 --> 00:06:39.340
+Which is
+
+00:06:39.340 --> 00:06:41.340
+A hen that gives gold
+
+00:06:41.340 --> 00:06:43.340
+When I want it
+
+00:06:43.340 --> 00:06:45.340
+When I want it
+
+00:06:45.340 --> 00:06:47.340
+I will take it
+
+00:06:47.340 --> 00:06:49.340
+I hope you have understood this generator
+
+00:06:49.340 --> 00:06:51.340
+Now I will give an example of this
+generator
+
+00:06:51.340 --> 00:06:53.340
+Where can this work
+
+00:06:53.340 --> 00:06:55.340
+I will tell you
+
+00:06:55.340 --> 00:06:57.340
+That you accept this challenge
+
+00:06:57.340 --> 00:06:59.340
+Which I am going to give you
+
+00:06:59.340 --> 00:07:01.340
+And I have made a program in the comment
+
+00:07:01.340 --> 00:07:03.340
+I will tell you what program
+
+00:07:03.340 --> 00:07:05.340
+You have to make two programs
+
+00:07:05.340 --> 00:07:07.340
+The first program is the Fibonacci series
+
+00:07:07.340 --> 00:07:09.340
+The first one is the factorial
+
+00:07:09.340 --> 00:07:11.340
+And you have to make a generator
+
+00:07:11.340 --> 00:07:13.340
+Which will generate
+
+00:07:13.340 --> 00:07:15.340
+From zero to that number
+
+00:07:15.340 --> 00:07:17.340
+Fibonacci series
+
+00:07:17.340 --> 00:07:19.340
+And factorial
+
+00:07:19.340 --> 00:07:21.340
+If I ask for factorial
+
+00:07:21.340 --> 00:07:23.340
+Then it is capable of generating that
+factorial
+
+00:07:23.340 --> 00:07:25.340
+So make these two programs
+
+00:07:25.340 --> 00:07:27.340
+In the comment section
+
+00:07:27.340 --> 00:07:29.340
+Make me a program
+
+00:07:29.340 --> 00:07:31.340
+Now I have told you one thing
+
+00:07:31.340 --> 00:07:33.340
+I have told you that generators are
+iterators
+
+00:07:33.340 --> 00:07:35.340
+Such iterators
+
+00:07:35.340 --> 00:07:37.340
+Which you can iterate only once
+
+00:07:37.340 --> 00:07:39.340
+But I did not prove it
+
+00:07:39.340 --> 00:07:41.340
+So I will reduce the value of this
+generator
+
+00:07:41.340 --> 00:07:43.340
+I will print it
+
+00:07:43.340 --> 00:07:45.340
+I will print it
+
+00:07:45.340 --> 00:07:47.340
+It is obvious
+
+00:07:47.340 --> 00:07:49.340
+I had told you
+
+00:07:49.340 --> 00:07:51.340
+That in iterator
+
+00:07:51.340 --> 00:07:53.340
+The next method is defined
+
+00:07:53.340 --> 00:07:55.340
+So if I write
+
+00:07:55.340 --> 00:07:57.340
+G dot underscore
+
+00:07:57.340 --> 00:07:59.340
+Next
+
+00:07:59.340 --> 00:08:01.340
+I have suggested this method
+
+00:08:01.340 --> 00:08:03.340
+Now if I print it
+
+00:08:03.340 --> 00:08:05.340
+G dot next
+
+00:08:05.340 --> 00:08:07.340
+Then it gave me zero
+
+00:08:07.340 --> 00:08:09.340
+But if I run it again
+
+00:08:09.340 --> 00:08:11.340
+Then it gave me one
+
+00:08:11.340 --> 00:08:13.340
+If I do it again
+
+00:08:13.340 --> 00:08:15.340
+Then it will give two
+
+00:08:15.340 --> 00:08:17.340
+This one gave zero
+
+00:08:17.340 --> 00:08:19.340
+If I do it again
+
+00:08:19.340 --> 00:08:21.340
+What will it give me
+
+00:08:21.340 --> 00:08:23.340
+Control D
+
+00:08:23.340 --> 00:08:25.340
+If I do it again
+
+00:08:25.340 --> 00:08:27.340
+It will give me an error
+
+00:08:27.340 --> 00:08:29.340
+It is saying that your generator
+
+00:08:29.340 --> 00:08:31.340
+Is capable of generating from zero to two
+
+00:08:31.340 --> 00:08:33.340
+How did you do it
+
+00:08:33.340 --> 00:08:35.340
+Now where should I generate it
+
+00:08:35.340 --> 00:08:37.340
+The next generator cannot be
+
+00:08:37.340 --> 00:08:39.340
+Now you will say that we will run for loop
+
+00:08:39.340 --> 00:08:41.340
+If we write something like this
+
+00:08:41.340 --> 00:08:43.340
+For I in G
+
+00:08:43.340 --> 00:08:45.340
+If we iterate it like this
+
+00:08:45.340 --> 00:08:47.340
+Because I have to give you the code
+
+00:08:47.340 --> 00:08:49.340
+If I write for I in G
+
+00:08:49.340 --> 00:08:51.340
+And if I write print I
+
+00:08:51.340 --> 00:08:53.340
+Then I will not get an error
+
+00:08:53.340 --> 00:08:55.340
+Then why I did not get stop iteration
+error
+
+00:08:55.340 --> 00:08:57.340
+So you did not get stop iteration error
+
+00:08:57.340 --> 00:08:59.340
+Because for loop automatically handles it
+
+00:08:59.340 --> 00:09:01.340
+For loop design is something like
+
+00:09:01.340 --> 00:09:03.340
+That it handles stop iteration
+
+00:09:03.340 --> 00:09:05.340
+And as soon as the generator ends
+
+00:09:05.340 --> 00:09:07.340
+It stops there
+
+00:09:07.340 --> 00:09:09.340
+So this was my way of telling you
+
+00:09:09.340 --> 00:09:11.340
+That you can iterate the generator
+
+00:09:11.340 --> 00:09:13.340
+Now I had told you
+
+00:09:13.340 --> 00:09:15.340
+About this
+
+00:09:15.340 --> 00:09:17.340
+So I will show you here
+
+00:09:17.340 --> 00:09:19.340
+If I write a string here
+
+00:09:19.340 --> 00:09:21.340
+I will write h is equal to Harry
+
+00:09:21.340 --> 00:09:23.340
+So I will do the work
+
+00:09:23.340 --> 00:09:25.340
+I will comment it out
+
+00:09:25.340 --> 00:09:27.340
+And I will make this Harry here
+
+00:09:27.340 --> 00:09:29.340
+Because I have to give you the code
+
+00:09:29.340 --> 00:09:31.340
+I do not know how many of you
+
+00:09:31.340 --> 00:09:33.340
+Are accessing the code in the comment
+section
+
+00:09:33.340 --> 00:09:35.340
+But I have given the link in the comment
+section
+
+00:09:35.340 --> 00:09:37.340
+I am giving you the whole code
+
+00:09:37.340 --> 00:09:39.340
+If I write here for item
+
+00:09:39.340 --> 00:09:41.340
+Or for care
+
+00:09:41.340 --> 00:09:43.340
+H print C
+
+00:09:43.340 --> 00:09:45.340
+So what will happen
+
+00:09:45.340 --> 00:09:47.340
+H A R R Y will be printed
+
+00:09:47.340 --> 00:09:49.340
+Because it is iterable
+
+00:09:49.340 --> 00:09:51.340
+The string is iterable
+
+00:09:51.340 --> 00:09:53.340
+You can iterate it
+
+00:09:53.340 --> 00:09:55.340
+It defines the underscore underscore
+
+00:09:55.340 --> 00:09:57.340
+If I do not do this
+
+00:09:57.340 --> 00:09:59.340
+Do something like this
+
+00:09:59.340 --> 00:10:01.340
+I write print here
+
+00:10:01.340 --> 00:10:03.340
+And I write h is 0
+
+00:10:03.340 --> 00:10:05.340
+So the obvious thing is
+
+00:10:05.340 --> 00:10:07.340
+That I am going to get h
+
+00:10:07.340 --> 00:10:09.340
+So what can I do
+
+00:10:09.340 --> 00:10:11.340
+I can call itir method
+
+00:10:11.340 --> 00:10:13.340
+I have read the object 28 programming
+
+00:10:13.340 --> 00:10:15.340
+So I can do itir
+
+00:10:15.340 --> 00:10:17.340
+And I will give it h
+
+00:10:17.340 --> 00:10:19.340
+I will write something like this
+
+00:10:19.340 --> 00:10:21.340
+And what will I do
+
+00:10:21.340 --> 00:10:23.340
+I will give a string iterator
+
+00:10:23.340 --> 00:10:25.340
+And what will I do after that
+
+00:10:25.340 --> 00:10:27.340
+I will define the next method
+
+00:10:27.340 --> 00:10:29.340
+I will run the next method
+
+00:10:29.340 --> 00:10:31.340
+I will show you how I will do this
+
+00:10:31.340 --> 00:10:33.340
+I write it is equal to
+
+00:10:33.340 --> 00:10:35.340
+Now I will write
+
+00:10:35.340 --> 00:10:37.340
+I R dot underscore underscore
+
+00:10:37.340 --> 00:10:39.340
+Next
+
+00:10:39.340 --> 00:10:41.340
+As soon as I will run the next
+
+00:10:41.340 --> 00:10:43.340
+Then it will give h
+
+00:10:43.340 --> 00:10:45.340
+If I will do it again
+
+00:10:45.340 --> 00:10:47.340
+Then it will give me a
+
+00:10:47.340 --> 00:10:49.340
+If I will do it again
+
+00:10:49.340 --> 00:10:51.340
+Then it will give me a
+
+00:10:51.340 --> 00:10:53.340
+And it will give me a
+
+00:10:53.340 --> 00:10:55.340
+Until the string is complete
+
+00:10:55.340 --> 00:10:57.340
+So this is my iterable
+
+00:10:57.340 --> 00:10:59.340
+I have given an iterator
+
+00:10:59.340 --> 00:11:01.340
+I will show you but there is an integer
+here
+
+00:11:01.340 --> 00:11:03.340
+Which is not iterable
+
+00:11:03.340 --> 00:11:05.340
+Then I will get an error
+
+00:11:05.340 --> 00:11:07.340
+The object is not iterable
+
+00:11:07.340 --> 00:11:09.340
+Because in this
+
+00:11:09.340 --> 00:11:11.340
+It is not defined
+
+00:11:11.340 --> 00:11:13.340
+And you cannot give an iterator
+
+00:11:13.340 --> 00:11:15.340
+That is why you cannot iterate
+
+00:11:15.340 --> 00:11:17.340
+So I hope this video will be clear
+
+00:11:17.340 --> 00:11:19.340
+You must have understood
+
+00:11:19.340 --> 00:11:21.340
+What are generators
+
+00:11:21.340 --> 00:11:23.340
+What are iterables
+
+00:11:23.340 --> 00:11:25.340
+Generator is the electricity
+
+00:11:25.340 --> 00:11:27.340
+We used to say that
+
+00:11:27.340 --> 00:11:29.340
+If you run the generator
+
+00:11:29.340 --> 00:11:31.340
+Then the generator is completely different
+
+00:11:31.340 --> 00:11:33.340
+If you are confused
+
+00:11:33.340 --> 00:11:35.340
+Because this generator was used to
+
+00:11:35.340 --> 00:11:37.340
+Generate electricity
+
+00:11:37.340 --> 00:11:39.340
+This is the reason for generating
+
+00:11:39.340 --> 00:11:41.340
+For example, a generator
+
+00:11:41.340 --> 00:11:43.340
+You can take an analogy
+
+00:11:43.340 --> 00:11:45.340
+That the generator
+
+00:11:45.340 --> 00:11:47.340
+The diesel in the generator
+
+00:11:47.340 --> 00:11:49.340
+Is capable of producing electricity
+
+00:11:49.340 --> 00:11:51.340
+We do not need to run it for 24 hours
+
+00:11:51.340 --> 00:11:53.340
+Similarly, our generator is still closed
+
+00:11:53.340 --> 00:11:55.340
+And as soon as I iterate it
+
+00:11:55.340 --> 00:11:57.340
+The generator is gone
+
+00:11:57.340 --> 00:11:59.340
+If the light is gone, then run it
+
+00:11:59.340 --> 00:12:01.340
+So I can iterate it
+
+00:12:01.340 --> 00:12:03.340
+Take an example and make yourself happy
+
+00:12:03.340 --> 00:12:05.340
+And motivate yourself
+
+00:12:05.340 --> 00:12:07.340
+And give an example like this
+
+00:12:07.340 --> 00:12:09.340
+Because there should be some fun
+
+00:12:09.340 --> 00:12:11.340
+And I hope that you have seen this course
+
+00:12:11.340 --> 00:12:13.340
+And many people will be like this
+
+00:12:13.340 --> 00:12:15.340
+Who are coming from the beginning
+
+00:12:15.340 --> 00:12:17.340
+Because they have seen this course from
+the teaser
+
+00:12:17.340 --> 00:12:19.340
+So I hope that you
+
+00:12:19.340 --> 00:12:21.340
+Will be able to understand
+
+00:12:21.340 --> 00:12:23.340
+Everything is not coming
+
+00:12:23.340 --> 00:12:25.340
+Give me feedback
+
+00:12:25.340 --> 00:12:27.340
+Write in the comment section
+
+00:12:27.340 --> 00:12:29.340
+Or make a video on this topic
+
+00:12:29.340 --> 00:12:31.340
+I have designed the whole course
+
+00:12:31.340 --> 00:12:33.340
+But if you want to do anything
+
+00:12:33.340 --> 00:12:35.340
+I will make a video outside this course
+
+00:12:35.340 --> 00:12:37.340
+And tell you
+
+00:12:37.340 --> 00:12:39.340
+So write in the comment section
+
+00:12:39.340 --> 00:12:41.340
+And I will reply to you
+
+00:12:41.340 --> 00:12:43.340
+And if you have any video
+
+00:12:43.340 --> 00:12:45.340
+I will make it
+
+00:12:45.340 --> 00:12:47.340
+So if you like the video, do like it
+
+00:12:47.340 --> 00:12:49.340
+And hit the bell icon
+
+00:12:49.340 --> 00:12:51.340
+If you are watching the course
+
+00:12:51.340 --> 00:12:53.340
+And you want to watch my upcoming videos
+
+00:12:53.340 --> 00:12:55.340
+Thank you so much guys for watching this
+video
+
+00:12:55.340 --> 00:12:57.340
+And I will see you next time

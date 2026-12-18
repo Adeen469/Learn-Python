@@ -1,0 +1,1169 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.900
+Guys, Dishnary is used by both of us.
+
+00:00:02.900 --> 00:00:06.300
+It can be Oxford Dishnary, if you have an
+app in your computer,
+
+00:00:06.300 --> 00:00:10.800
+or if you have a Dishnary that is 10
+rupees small,
+
+00:00:10.800 --> 00:00:13.600
+we all have used Dishnary in our lives,
+
+00:00:13.600 --> 00:00:15.500
+in English to Hindi, English to English,
+
+00:00:15.500 --> 00:00:17.800
+we also use Hindi to Hindi, and some
+people use it.
+
+00:00:17.800 --> 00:00:20.600
+Dishnary is basically the value of the
+camera.
+
+00:00:20.600 --> 00:00:23.100
+If there is something, if there is a
+camera,
+
+00:00:23.100 --> 00:00:24.100
+then what is it?
+
+00:00:24.100 --> 00:00:25.300
+It is light, so what is it?
+
+00:00:25.300 --> 00:00:28.400
+No one can see it so easily, we see it
+apparently.
+
+00:00:28.500 --> 00:00:31.900
+Here you have a custom, here you have an
+app and done.
+
+00:00:31.900 --> 00:00:36.000
+There are such dangerous words, which may
+be very few people know.
+
+00:00:36.000 --> 00:00:39.500
+And some people have their own level of
+English.
+
+00:00:39.500 --> 00:00:41.100
+Mine is one level, yours is one level.
+
+00:00:41.100 --> 00:00:43.800
+There is a level in Hindi, so if we want
+to see a word,
+
+00:00:43.800 --> 00:00:45.300
+then we use Dishnary.
+
+00:00:45.300 --> 00:00:50.000
+Similarly, in Python, such a data
+structure is called Dishnary.
+
+00:00:50.000 --> 00:00:52.500
+And it maps the key value pairs.
+
+00:00:52.500 --> 00:00:54.800
+Now how is this less, why is this less,
+
+00:00:54.800 --> 00:00:57.000
+what will you have to do to make Dishnary,
+
+00:00:57.000 --> 00:01:00.100
+to access it, to update it, to delete the
+elements,
+
+00:01:00.100 --> 00:01:04.100
+and what is the benefit of this, I will
+tell you in this video.
+
+00:01:04.100 --> 00:01:05.100
+Keep watching.
+
+00:01:09.460 --> 00:01:12.760
+So guys, without wasting time, let's go to
+the computer screen
+
+00:01:12.760 --> 00:01:17.260
+and write the program, because writing the
+program is the key to success in Python.
+
+00:01:17.260 --> 00:01:19.260
+So guys, as you can see in your computer,
+
+00:01:19.260 --> 00:01:23.260
+today I will tell you how to use Dishnary,
+
+00:01:23.260 --> 00:01:25.260
+how to make it and what you can do.
+
+00:01:25.560 --> 00:01:28.160
+So guys, it takes a lot of effort to get
+into the computer.
+
+00:01:28.160 --> 00:01:30.560
+You have to open the page, I get into the
+computer,
+
+00:01:30.560 --> 00:01:32.860
+I get out of the monitor, and I will show
+you.
+
+00:01:32.860 --> 00:01:35.560
+So guys, I will stop talking and come to
+my PyCharm.
+
+00:01:35.560 --> 00:01:38.960
+And I will make a new file here, whose
+name I will name,
+
+00:01:38.960 --> 00:01:40.760
+tute10.py.
+
+00:01:40.760 --> 00:01:43.760
+Okay, so this is tute 10, we have come a
+long way.
+
+00:01:43.760 --> 00:01:45.760
+There are already 11 videos in the
+playlist.
+
+00:01:45.760 --> 00:01:47.960
+And I hope you get to learn a lot.
+
+00:01:47.960 --> 00:01:49.960
+Without wasting time, I will define
+Dishnary.
+
+00:01:49.960 --> 00:01:52.860
+As I already told you, the key value pairs
+are,
+
+00:01:53.360 --> 00:01:54.360
+word meaning.
+
+00:01:54.360 --> 00:01:57.960
+The key value pair is like the dictionary
+of our normal life,
+
+00:01:57.960 --> 00:01:59.960
+the word meaning, the word key,
+
+00:01:59.960 --> 00:02:01.960
+and what it means is the value.
+
+00:02:01.960 --> 00:02:03.960
+So the key value pair is our dictionary.
+
+00:02:03.960 --> 00:02:05.960
+So the dictionary is nothing.
+
+00:02:05.960 --> 00:02:10.760
+Dictionary is nothing but key value pairs.
+
+00:02:10.760 --> 00:02:14.060
+And to make the work easier for the key
+value pairs,
+
+00:02:14.060 --> 00:02:16.560
+Python has given a data type.
+
+00:02:16.560 --> 00:02:18.560
+So what do we do to make it?
+
+00:02:18.560 --> 00:02:20.960
+Suppose I write D1, I make a dictionary
+named D1.
+
+00:02:21.060 --> 00:02:23.060
+And this will be the type of dictionary.
+
+00:02:23.060 --> 00:02:25.060
+And this will be a blank dictionary.
+
+00:02:25.060 --> 00:02:27.060
+I will tell you to prove it.
+
+00:02:27.060 --> 00:02:29.060
+I will use type function as I told you.
+
+00:02:29.060 --> 00:02:31.060
+And I will write D1.
+
+00:02:31.060 --> 00:02:33.060
+And I will run it.
+
+00:02:33.060 --> 00:02:35.060
+This is a dictionary.
+
+00:02:35.060 --> 00:02:37.060
+If I make it something like this,
+
+00:02:37.060 --> 00:02:39.060
+then what will be its class?
+
+00:02:39.060 --> 00:02:41.060
+Then its class list will come as we saw.
+
+00:02:41.060 --> 00:02:43.060
+And if I put a parenthesis like this,
+
+00:02:43.060 --> 00:02:45.060
+then it will become a blank tuple.
+
+00:02:45.060 --> 00:02:47.060
+But blank tuple doesn't mean much.
+
+00:02:47.060 --> 00:02:49.060
+And all these things we will not focus on
+
+00:02:49.160 --> 00:02:51.160
+So if I put a parenthesis like this,
+
+00:02:51.160 --> 00:02:53.160
+then it will become a tuple for me.
+
+00:02:53.160 --> 00:02:55.160
+So I will come back to dictionary mode.
+
+00:02:55.160 --> 00:02:57.160
+I was making a blank dictionary.
+
+00:02:57.160 --> 00:02:59.160
+So its class was dict printed.
+
+00:02:59.160 --> 00:03:01.160
+Now suppose I don't want to make blank.
+
+00:03:01.160 --> 00:03:03.160
+I want to make it like this.
+
+00:03:03.160 --> 00:03:05.160
+I am commenting out because I have to give
+you a code.
+
+00:03:05.160 --> 00:03:07.160
+You can delete the code.
+
+00:03:07.160 --> 00:03:09.160
+It is not necessary to keep a lot of
+comments.
+
+00:03:09.160 --> 00:03:11.160
+If I do something like this.
+
+00:03:11.160 --> 00:03:13.160
+Which one eats?
+
+00:03:13.160 --> 00:03:15.160
+Then what does Harry eat?
+
+00:03:15.160 --> 00:03:17.160
+Harry eats a burger.
+
+00:03:17.260 --> 00:03:19.260
+And then what does Rohan eat?
+
+00:03:19.260 --> 00:03:21.260
+Rohan eats a Bengal.
+
+00:03:21.260 --> 00:03:23.260
+So what does he eat?
+
+00:03:23.260 --> 00:03:25.260
+He eats fish.
+
+00:03:25.260 --> 00:03:27.260
+And after this, suppose there is a veg.
+
+00:03:27.260 --> 00:03:29.260
+Suppose there is a guy named SkillF
+
+00:03:29.260 --> 00:03:31.260
+who is a veg.
+
+00:03:31.260 --> 00:03:33.260
+So what will he eat?
+
+00:03:33.260 --> 00:03:35.260
+He will eat roti.
+
+00:03:35.260 --> 00:03:37.260
+I am giving a very strange example.
+
+00:03:37.260 --> 00:03:39.260
+If you forgive someone, it will not look
+bad.
+
+00:03:39.260 --> 00:03:41.260
+If I didn't print anything,
+
+00:03:41.260 --> 00:03:43.260
+then nothing happened here.
+
+00:03:43.260 --> 00:03:45.260
+And there is no error.
+
+00:03:45.360 --> 00:03:47.360
+I will print the dictionary.
+
+00:03:47.360 --> 00:03:49.360
+I will write D2.
+
+00:03:49.360 --> 00:03:51.360
+Then what will happen?
+
+00:03:51.360 --> 00:03:53.360
+This dictionary will be printed.
+
+00:03:53.360 --> 00:03:55.360
+Harry eats a burger.
+
+00:03:55.360 --> 00:03:57.360
+Rohan eats a fish.
+
+00:03:57.360 --> 00:03:59.360
+SkillF eats a roti.
+
+00:03:59.360 --> 00:04:01.360
+If I want Harry to eat,
+
+00:04:01.360 --> 00:04:03.360
+then I can query this dictionary.
+
+00:04:03.360 --> 00:04:05.360
+So what will be the print?
+
+00:04:05.360 --> 00:04:07.360
+So there is an error here.
+
+00:04:07.360 --> 00:04:09.360
+Because it has H capital.
+
+00:04:09.360 --> 00:04:11.360
+So I will run it.
+
+00:04:11.360 --> 00:04:13.360
+Now it will be a burger.
+
+00:04:13.460 --> 00:04:15.460
+So this fish is here.
+
+00:04:15.460 --> 00:04:17.460
+So what are the value pairs of our
+dictionary?
+
+00:04:17.460 --> 00:04:19.460
+Now what happens?
+
+00:04:19.460 --> 00:04:21.460
+We can keep the dictionary in the
+dictionary.
+
+00:04:21.460 --> 00:04:23.460
+Suppose there is a person who eats a
+dictionary.
+
+00:04:23.460 --> 00:04:25.460
+Suppose his name is Shubham.
+
+00:04:25.460 --> 00:04:27.460
+Now what does Shubham do?
+
+00:04:27.460 --> 00:04:29.460
+He has a strange hobby of eating a
+dictionary.
+
+00:04:29.460 --> 00:04:31.460
+So he eats a dictionary.
+
+00:04:31.460 --> 00:04:33.460
+Let's do one thing.
+
+00:04:33.460 --> 00:04:35.460
+Let's make a dictionary of Shubham.
+
+00:04:35.460 --> 00:04:37.210
+Let's write in that dictionary that what
+will Shubham eat in the morning, afternoon
+
+00:04:37.210 --> 00:04:37.610
+and evening.
+
+00:04:37.620 --> 00:04:39.460
+So Shubham will eat in breakfast.
+
+00:04:39.460 --> 00:04:41.460
+Maggi.
+
+00:04:41.560 --> 00:04:43.560
+Shubham will eat in lunch.
+
+00:04:43.560 --> 00:04:45.560
+Like SkillF, it will be a roti.
+
+00:04:45.560 --> 00:04:47.560
+And what will he eat in dinner?
+
+00:04:47.560 --> 00:04:49.560
+Chicken.
+
+00:04:49.560 --> 00:04:51.560
+Now I will run it rightly.
+
+00:04:51.560 --> 00:04:53.560
+There will be no error.
+
+00:04:53.560 --> 00:04:55.560
+But if I make Shubham of D2.
+
+00:04:55.560 --> 00:04:57.560
+Then what will happen?
+
+00:04:57.560 --> 00:04:59.560
+He will say that Shubham's value is a
+dictionary.
+
+00:04:59.560 --> 00:05:01.560
+So we can put the value in the dictionary.
+
+00:05:01.560 --> 00:05:03.560
+We can put the list in it.
+
+00:05:03.560 --> 00:05:05.560
+We can put anything.
+
+00:05:05.560 --> 00:05:07.560
+Like I made a dictionary of Shubham.
+
+00:05:07.560 --> 00:05:09.560
+So the dictionary has been printed.
+
+00:05:09.660 --> 00:05:11.660
+In the dictionary, I can query it more.
+
+00:05:11.660 --> 00:05:13.660
+I can write it as B.
+
+00:05:13.660 --> 00:05:15.660
+Now what will happen? Maggi will be
+printed.
+
+00:05:15.660 --> 00:05:17.660
+First of all, Shubham's whole dictionary
+will come from here.
+
+00:05:17.660 --> 00:05:19.660
+After that, what will happen?
+
+00:05:19.660 --> 00:05:21.660
+It will be the value of B.
+
+00:05:21.660 --> 00:05:23.660
+So I just wanted to tell you that
+
+00:05:23.660 --> 00:05:25.660
+The value of your dictionary
+
+00:05:25.660 --> 00:05:27.660
+i.e. the key value of any key
+
+00:05:27.660 --> 00:05:29.660
+can be a dictionary.
+
+00:05:29.660 --> 00:05:31.660
+It can be a list.
+
+00:05:31.660 --> 00:05:33.660
+It can be a double.
+
+00:05:33.660 --> 00:05:35.660
+But your keys should be
+
+00:05:35.660 --> 00:05:37.660
+of your immutable type.
+
+00:05:37.760 --> 00:05:39.760
+What do you mean by immutable?
+
+00:05:39.760 --> 00:05:41.760
+I didn't change it.
+
+00:05:41.760 --> 00:05:43.760
+So let's not interfere in this.
+
+00:05:43.760 --> 00:05:45.760
+Just keep the number or the string.
+
+00:05:45.760 --> 00:05:47.760
+So what will happen?
+
+00:05:47.760 --> 00:05:49.760
+Now I have told you the elements.
+
+00:05:49.760 --> 00:05:51.760
+Now believe me.
+
+00:05:51.760 --> 00:05:53.760
+I want to increase this dictionary.
+
+00:05:53.760 --> 00:05:55.760
+I say that someone complained.
+
+00:05:55.760 --> 00:05:57.760
+We have a subscriber.
+
+00:05:57.760 --> 00:05:59.760
+We have a self-update.
+
+00:05:59.760 --> 00:06:01.760
+We have a self-update name.
+
+00:06:01.760 --> 00:06:03.760
+You didn't put my name.
+
+00:06:03.760 --> 00:06:05.760
+And his name is Ankit.
+
+00:06:05.860 --> 00:06:07.860
+You didn't put my name.
+
+00:06:07.860 --> 00:06:09.860
+Sorry, Ankit.
+
+00:06:09.860 --> 00:06:11.860
+So I will write D2 Ankit is equal to
+
+00:06:11.860 --> 00:06:13.860
+And Ankit eats junk food.
+
+00:06:13.860 --> 00:06:15.860
+So I will write junk food.
+
+00:06:15.860 --> 00:06:17.860
+Now I will run it.
+
+00:06:17.860 --> 00:06:19.860
+Look here.
+
+00:06:19.860 --> 00:06:21.860
+I will print D2.
+
+00:06:21.860 --> 00:06:23.860
+And I will comment it.
+
+00:06:23.860 --> 00:06:25.860
+I will write a new print statement.
+
+00:06:25.860 --> 00:06:27.860
+So that I can give you the code.
+
+00:06:27.860 --> 00:06:29.860
+Now I will run it.
+
+00:06:29.860 --> 00:06:31.860
+Ankit is also added.
+
+00:06:31.860 --> 00:06:33.860
+Then believe me.
+
+00:06:33.960 --> 00:06:35.960
+The subscriber is saying that
+
+00:06:35.960 --> 00:06:37.960
+You are absolutely right.
+
+00:06:37.960 --> 00:06:39.960
+So I will tell you.
+
+00:06:39.960 --> 00:06:41.960
+The subscriber of Aurangzeb.
+
+00:06:41.960 --> 00:06:43.960
+I will also say that
+
+00:06:43.960 --> 00:06:45.960
+You eat kebabs.
+
+00:06:45.960 --> 00:06:47.960
+Aurangzeb, are you happy?
+
+00:06:47.960 --> 00:06:49.960
+Yes, I am happy.
+
+00:06:49.960 --> 00:06:51.960
+So we can add items like this.
+
+00:06:51.960 --> 00:06:53.960
+Now I have written Aurangzeb here.
+
+00:06:53.960 --> 00:06:55.960
+I don't want to call it Aurangzeb.
+
+00:06:55.960 --> 00:06:57.960
+I want to call it 420.
+
+00:06:57.960 --> 00:06:59.960
+Then what will happen?
+
+00:06:59.960 --> 00:07:01.960
+I can do that too.
+
+00:07:02.060 --> 00:07:04.060
+So we can call the dictionary here.
+
+00:07:04.060 --> 00:07:06.060
+Or string it.
+
+00:07:06.060 --> 00:07:08.060
+So there should be no issue in that.
+
+00:07:08.060 --> 00:07:10.060
+Now believe me.
+
+00:07:10.060 --> 00:07:12.060
+Aurangzeb says that I don't want to keep
+it now.
+
+00:07:12.060 --> 00:07:14.060
+So I will say what happened?
+
+00:07:14.060 --> 00:07:16.060
+No, I am upset.
+
+00:07:16.060 --> 00:07:18.060
+Remove my name from my dictionary.
+
+00:07:18.060 --> 00:07:20.060
+I am telling you.
+
+00:07:20.060 --> 00:07:22.060
+Then I will run the function.
+
+00:07:22.060 --> 00:07:24.060
+I will say del function.
+
+00:07:24.060 --> 00:07:26.060
+And remove the 420 of D2.
+
+00:07:26.060 --> 00:07:28.060
+This is getting too much.
+
+00:07:28.060 --> 00:07:30.060
+I will say del D2 420.
+
+00:07:30.160 --> 00:07:32.160
+And after that,
+
+00:07:32.160 --> 00:07:34.160
+My Aurangzeb will be deleted here.
+
+00:07:34.160 --> 00:07:36.160
+So before that, I will print D2.
+
+00:07:36.160 --> 00:07:38.160
+Then you will see that.
+
+00:07:38.160 --> 00:07:40.160
+The 420 will be there.
+
+00:07:40.160 --> 00:07:42.160
+But after that, the 420 is gone.
+
+00:07:42.160 --> 00:07:44.160
+So it is so simple to add and remove
+things in the dictionary.
+
+00:07:44.160 --> 00:07:46.160
+So it is so simple to add and remove
+things in the dictionary.
+
+00:07:46.160 --> 00:07:48.160
+Now what will I do?
+
+00:07:48.160 --> 00:07:50.160
+Whatever I have run, printed, deleted, and
+added,
+
+00:07:50.160 --> 00:07:52.160
+I will comment it.
+
+00:07:52.160 --> 00:07:54.160
+And simply my dictionary will print like
+this.
+
+00:07:54.160 --> 00:07:56.160
+Because it is not good to take a big
+dictionary.
+
+00:07:56.160 --> 00:07:58.160
+Now I will show you some functions of the
+dictionary.
+
+00:07:58.760 --> 00:08:00.760
+The first function is copy.
+
+00:08:00.760 --> 00:08:02.760
+What will copy do?
+
+00:08:02.760 --> 00:08:04.760
+I will show you.
+
+00:08:04.760 --> 00:08:06.760
+If I copy D2.
+
+00:08:06.760 --> 00:08:08.760
+And run it.
+
+00:08:08.760 --> 00:08:10.760
+Then you will say what is this?
+
+00:08:10.760 --> 00:08:12.760
+But this copy is written in the
+dictionary.
+
+00:08:12.760 --> 00:08:14.760
+So I can copy D3 is equal to D2.
+
+00:08:14.760 --> 00:08:16.760
+But if I do D3 is equal to D2.
+
+00:08:16.760 --> 00:08:18.760
+And after that I will change D3.
+
+00:08:18.760 --> 00:08:20.760
+Then D2 will also change.
+
+00:08:20.760 --> 00:08:22.760
+I will show you.
+
+00:08:22.760 --> 00:08:24.760
+I did not use the dot copy function.
+
+00:08:24.760 --> 00:08:26.760
+I did not use the dot copy function.
+
+00:08:27.360 --> 00:08:29.360
+Now you will think that D3 is equal to D2.
+
+00:08:29.360 --> 00:08:31.360
+So here I did del D3 Harry.
+
+00:08:31.360 --> 00:08:33.360
+That is to delete Harry.
+
+00:08:33.360 --> 00:08:35.360
+Then I will print D2.
+
+00:08:35.360 --> 00:08:37.360
+And after that I will delete D2.
+
+00:08:37.360 --> 00:08:39.360
+So here Harry disappeared.
+
+00:08:39.360 --> 00:08:41.360
+So that is why you should use the dot copy
+function.
+
+00:08:41.360 --> 00:08:43.360
+Now you will get confused.
+
+00:08:43.360 --> 00:08:45.360
+I will correct the confusion.
+
+00:08:45.360 --> 00:08:47.360
+D3 is a pointer.
+
+00:08:47.360 --> 00:08:49.360
+Which is pointing on the dictionary.
+
+00:08:49.360 --> 00:08:51.360
+D2 is also a pointer.
+
+00:08:51.360 --> 00:08:53.360
+Which is pointing on itself.
+
+00:08:53.360 --> 00:08:55.360
+So D3 is not a new dictionary.
+
+00:08:55.360 --> 00:08:57.360
+It does not make a new dictionary.
+
+00:08:57.360 --> 00:08:59.360
+It does not make a copy.
+
+00:08:59.360 --> 00:09:01.360
+It references it.
+
+00:09:01.360 --> 00:09:03.360
+So if I remove Harry from D3 then Harry
+will also be removed from D2.
+
+00:09:03.360 --> 00:09:05.360
+So that is not the case.
+
+00:09:05.360 --> 00:09:07.360
+That is why I use the copy function.
+
+00:09:07.360 --> 00:09:09.360
+So what will happen? It will return a
+shallow copy.
+
+00:09:09.360 --> 00:09:11.360
+So see Harry is present here.
+
+00:09:11.360 --> 00:09:13.360
+If this part is not understood by chance.
+
+00:09:13.360 --> 00:09:15.360
+Then you can watch the video.
+
+00:09:15.360 --> 00:09:17.360
+Or wait for a while.
+
+00:09:17.360 --> 00:09:19.360
+You will understand from time.
+
+00:09:19.360 --> 00:09:21.360
+But what I have told you, I hope you will
+understand.
+
+00:09:21.360 --> 00:09:23.360
+Like that there are other functions.
+
+00:09:23.360 --> 00:09:25.360
+Like I will show it to you.
+
+00:09:25.360 --> 00:09:27.360
+I will comment it out.
+
+00:09:27.360 --> 00:09:29.360
+Like D2.get Harry.
+
+00:09:29.360 --> 00:09:31.360
+So what will happen?
+
+00:09:31.360 --> 00:09:33.360
+So nothing.
+
+00:09:33.360 --> 00:09:35.360
+Here the Harry value will come.
+
+00:09:35.360 --> 00:09:37.360
+So I will run it rightly.
+
+00:09:37.360 --> 00:09:39.360
+So see here the burger is here.
+
+00:09:39.360 --> 00:09:41.360
+Now if I update Harry here.
+
+00:09:41.360 --> 00:09:43.360
+So I will do D2.update.
+
+00:09:43.360 --> 00:09:45.360
+Sorry, not Harry.update.
+
+00:09:45.360 --> 00:09:47.360
+D2.update.
+
+00:09:47.360 --> 00:09:49.360
+And then I will add one more.
+
+00:09:49.360 --> 00:09:51.360
+I will put it in the description.
+
+00:09:51.360 --> 00:09:53.360
+I will run it rightly.
+
+00:09:53.360 --> 00:09:55.360
+So you will see.
+
+00:09:55.360 --> 00:09:57.360
+Because it is returning none.
+
+00:09:57.360 --> 00:09:59.360
+So what will I have to do?
+
+00:09:59.360 --> 00:10:01.360
+I will have to press X here.
+
+00:10:01.360 --> 00:10:03.360
+Here I will have to run this update
+function.
+
+00:10:03.360 --> 00:10:05.360
+Then I will have to print D2.
+
+00:10:05.360 --> 00:10:07.360
+So I will print D2.
+
+00:10:07.360 --> 00:10:09.360
+So here Leena has also been added.
+
+00:10:09.360 --> 00:10:11.360
+So in this way we will update.
+
+00:10:11.360 --> 00:10:13.360
+I have already told you this.
+
+00:10:13.360 --> 00:10:15.360
+So either you use the update function.
+
+00:10:15.360 --> 00:10:17.360
+Or you update like this.
+
+00:10:17.360 --> 00:10:19.360
+Like line number 7.
+
+00:10:19.360 --> 00:10:21.360
+I will print this line number 14.
+
+00:10:21.360 --> 00:10:23.360
+Now I will print keys.
+
+00:10:23.360 --> 00:10:25.360
+All keys will be printed.
+
+00:10:25.360 --> 00:10:27.360
+So Harry is left of Rohan and Shubham.
+
+00:10:27.360 --> 00:10:29.360
+See here these are our keys.
+
+00:10:29.360 --> 00:10:31.360
+So I will take it in a new line.
+
+00:10:31.360 --> 00:10:33.360
+So in this way you can take it in a new
+line.
+
+00:10:33.360 --> 00:10:35.360
+If I write items instead of keys.
+
+00:10:35.360 --> 00:10:37.360
+So I will comment this.
+
+00:10:37.360 --> 00:10:39.360
+And here I will write print D2.items.
+
+00:10:39.360 --> 00:10:41.360
+And I will run it rightly.
+
+00:10:41.360 --> 00:10:43.360
+And here
+
+00:10:43.360 --> 00:10:45.360
+I have printed all the items here.
+
+00:10:45.360 --> 00:10:47.360
+So dot items
+
+00:10:47.360 --> 00:10:49.360
+That is what our key value pairs print.
+
+00:10:49.360 --> 00:10:51.360
+So these were the functions of our
+dictionary.
+
+00:10:51.360 --> 00:10:53.360
+I hope you have understood.
+
+00:10:53.360 --> 00:10:55.360
+If you want to see additional functions
+
+00:10:55.360 --> 00:10:57.360
+of the dictionary.
+
+00:10:57.360 --> 00:10:59.360
+Then you go to the net.
+
+00:10:59.360 --> 00:11:01.360
+And search for additional functions
+python.
+
+00:11:01.360 --> 00:11:03.360
+Before that I will tell you.
+
+00:11:03.360 --> 00:11:05.360
+If you have not accessed this playlist.
+
+00:11:05.360 --> 00:11:07.360
+Then kindly go and watch this playlist on
+my channel.
+
+00:11:07.360 --> 00:11:09.360
+Because here we will be in the series.
+
+00:11:09.360 --> 00:11:11.360
+And if you click on the play.
+
+00:11:11.360 --> 00:11:13.360
+So what happens is that you get an idea.
+
+00:11:13.360 --> 00:11:15.360
+You get an idea of what you are looking
+at.
+
+00:11:15.360 --> 00:11:17.360
+The entire playlist is in front of you.
+
+00:11:17.360 --> 00:11:19.360
+So you are watching this.
+
+00:11:19.360 --> 00:11:21.360
+And here you are watching the videos.
+
+00:11:21.360 --> 00:11:23.360
+So what happens is that you can easily
+
+00:11:23.360 --> 00:11:25.360
+see it.
+
+00:11:25.360 --> 00:11:27.360
+And it will be a little easier for you.
+
+00:11:27.360 --> 00:11:29.360
+So kindly watch it from the playlist.
+
+00:11:29.360 --> 00:11:31.360
+I am telling you the things from my
+experience.
+
+00:11:31.360 --> 00:11:33.360
+So what will be your benefit.
+
+00:11:33.360 --> 00:11:35.360
+You will not be lost.
+
+00:11:35.360 --> 00:11:37.360
+Or else watch the video by video.
+
+00:11:37.360 --> 00:11:39.360
+You will be lost. You will not get the
+next video.
+
+00:11:39.360 --> 00:11:41.360
+So in the description I have given the
+playlist link.
+
+00:11:41.360 --> 00:11:43.360
+You can go to any video description.
+
+00:11:43.360 --> 00:11:45.360
+So you will click on the playlist link.
+
+00:11:45.360 --> 00:11:47.360
+And you will get my playlist.
+
+00:11:47.360 --> 00:11:49.360
+So watch from there.
+
+00:11:49.360 --> 00:11:51.360
+And what you are doing here.
+
+00:11:51.360 --> 00:11:53.360
+Dictionary function python.
+
+00:11:53.360 --> 00:11:55.360
+Dictionary function python.
+
+00:11:55.360 --> 00:11:57.360
+As soon as you get it.
+
+00:11:57.360 --> 00:11:59.360
+You can do it yourself.
+
+00:11:59.360 --> 00:12:01.360
+I have not told you all the functions.
+
+00:12:01.360 --> 00:12:03.360
+But I have told you the most important
+functions.
+
+00:12:03.360 --> 00:12:05.360
+This is almost complete dictionary in this
+video.
+
+00:12:05.360 --> 00:12:07.360
+But despite that you will see one more
+function.
+
+00:12:07.360 --> 00:12:09.360
+You will understand it well.
+
+00:12:09.360 --> 00:12:11.360
+But the most important function.
+
+00:12:11.360 --> 00:12:13.360
+Is not to take tension.
+
+00:12:13.360 --> 00:12:15.360
+So I hope you have understood.
+
+00:12:15.360 --> 00:12:17.360
+If you have not liked the video.
+
+00:12:17.360 --> 00:12:19.360
+Then do like the video.
+
+00:12:19.360 --> 00:12:21.360
+Because you are making motivation to
+upload more videos.
+
+00:12:21.360 --> 00:12:23.360
+So guys as you have seen in the
+dictionary.
+
+00:12:23.360 --> 00:12:25.360
+I hope you have understood the dictionary.
+
+00:12:25.360 --> 00:12:27.360
+And you will be enjoying this video.
+
+00:12:27.360 --> 00:12:29.360
+In the comment section.
+
+00:12:29.360 --> 00:12:31.360
+Do tell me how many videos you have seen
+from the studio.
+
+00:12:31.360 --> 00:12:33.360
+This is very important for me.
+
+00:12:33.360 --> 00:12:35.360
+Because if you have not told me.
+
+00:12:35.360 --> 00:12:37.360
+Then I have to decide.
+
+00:12:37.360 --> 00:12:39.360
+How much I should take from this video.
+
+00:12:39.360 --> 00:12:41.360
+How many people are interested.
+
+00:12:41.360 --> 00:12:43.360
+If I have to know all these things.
+
+00:12:43.360 --> 00:12:45.360
+Then please do tell me in the comment
+section.
+
+00:12:45.360 --> 00:12:47.360
+How many videos you have seen from this
+video.
+
+00:12:47.360 --> 00:12:49.360
+So thank you so much guys for watching
+this video.
+
+00:12:49.360 --> 00:12:51.360
+And I will see you next time.

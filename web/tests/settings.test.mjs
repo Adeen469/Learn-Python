@@ -160,10 +160,10 @@ describe("settings is public for guests; account sections gate themselves", () =
   test("middleware does not bounce guests, and no server gate blocks /settings", () => {
     const mw = read("src/middleware.ts");
     assert.ok(!mw.includes('new URL("/", req.url)'), "the middleware must not bounce guests to the landing page");
-    assert.ok(
-      !existsSync(new URL("../src/app/settings/layout.tsx", import.meta.url)),
-      "the old server-side settings gate must be gone — guests can view settings"
-    );
+    // A metadata-only layout is fine (SEO); a server gate is not.
+    const layout = read("src/app/settings/layout.tsx");
+    assert.ok(!layout.includes("redirect"), "no server-side settings gate — guests can view settings");
+    assert.ok(layout.includes("index: false"), "settings stays out of search results");
   });
 
   test("account-only sections prompt guests to sign in inline", () => {

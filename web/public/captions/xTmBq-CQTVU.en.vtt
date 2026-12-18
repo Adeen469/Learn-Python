@@ -1,0 +1,1144 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.500
+Welcome back everybody. In this video I am
+going to talk to you about Functions.
+
+00:00:04.500 --> 00:00:09.090
+In the last video we talked a lot. We are
+taking this series forward and you guys
+
+00:00:09.090 --> 00:00:09.900
+are enjoying it.
+
+00:00:09.900 --> 00:00:10.900
+It's a very good thing.
+
+00:00:10.900 --> 00:00:13.800
+Now what are we going to do here? We are
+going to talk about Functions.
+
+00:00:13.800 --> 00:00:18.000
+So let's go and explore Functions in this
+video.
+
+00:00:18.000 --> 00:00:25.510
+So guys, I am not interested in wasting
+time.
+
+00:00:25.510 --> 00:00:32.540
+So I will make a new Python file. I will
+name it Functions and I will zoom in that
+
+00:00:32.540 --> 00:00:32.940
+file.
+
+00:00:32.950 --> 00:00:35.310
+And then I will tell you about Functions.
+
+00:00:35.310 --> 00:00:38.810
+Now what are Functions? We have already
+used Functions.
+
+00:00:38.810 --> 00:00:41.310
+So you guys will say what are Functions?
+
+00:00:41.310 --> 00:00:44.810
+So if I write A is equal to sum A comma B.
+
+00:00:44.810 --> 00:00:48.610
+So what did we do? I will write C is equal
+to sum A comma B.
+
+00:00:48.610 --> 00:00:52.510
+And A is equal to 9, B is equal to 8.
+
+00:00:52.510 --> 00:00:54.310
+So 9 and 8 should be 17.
+
+00:00:54.310 --> 00:00:57.510
+And if I run it by printing C right click.
+
+00:00:57.610 --> 00:01:03.410
+So what happened here is that our sum
+Function should have a list here.
+
+00:01:03.410 --> 00:01:05.410
+It should be I triple.
+
+00:01:05.410 --> 00:01:07.410
+I will tell you what is I triple.
+
+00:01:07.410 --> 00:01:09.910
+But as you can understand the syntax is
+like this.
+
+00:01:09.910 --> 00:01:11.910
+Now if I run it, it should be run.
+
+00:01:11.910 --> 00:01:12.910
+9, 8, 17.
+
+00:01:12.910 --> 00:01:14.910
+As you can see 17 is printed here.
+
+00:01:14.910 --> 00:01:16.910
+And here it is printed.
+
+00:01:16.910 --> 00:01:18.910
+So these are our simple Functions.
+
+00:01:18.910 --> 00:01:19.910
+If you are in PyCharm.
+
+00:01:19.910 --> 00:01:21.910
+If you are not in PyCharm, then no
+worries.
+
+00:01:21.910 --> 00:01:24.910
+But if you are in PyCharm, then control
+your keyboard.
+
+00:01:24.910 --> 00:01:26.910
+And click on it.
+
+00:01:27.310 --> 00:01:30.310
+As you click on the sum, you will see the
+def sum here.
+
+00:01:30.310 --> 00:01:33.310
+The built-ins.py, that is the built-in
+Functions.
+
+00:01:33.310 --> 00:01:35.310
+They will open up to you.
+
+00:01:35.310 --> 00:01:39.310
+Look here the sum is given here.
+
+00:01:39.310 --> 00:01:41.310
+I will tell you what is the doctype here.
+
+00:01:41.310 --> 00:01:45.310
+But this is the way to open the
+implementation of Functions.
+
+00:01:45.310 --> 00:01:48.310
+But here the sum Function is already made
+in Python.
+
+00:01:48.310 --> 00:01:51.310
+And as I told you earlier that we can use
+Functions.
+
+00:01:51.310 --> 00:01:53.310
+It makes it easier for us.
+
+00:01:53.310 --> 00:01:55.310
+Like 9 and 8 was 9 plus 8.
+
+00:01:55.710 --> 00:01:57.710
+So there was no tension in that.
+
+00:01:57.710 --> 00:01:59.710
+But if I use some other function instead
+of the sum.
+
+00:01:59.710 --> 00:02:01.710
+Then it helps a lot.
+
+00:02:01.710 --> 00:02:03.710
+Sometimes Functions come from our module.
+
+00:02:03.710 --> 00:02:05.710
+But I will tell you that later.
+
+00:02:05.710 --> 00:02:07.710
+What we will mainly learn in this video.
+
+00:02:07.710 --> 00:02:11.710
+Is how to make user defined Functions.
+
+00:02:11.710 --> 00:02:14.710
+As I told you, there is a user defined
+Function.
+
+00:02:14.710 --> 00:02:16.710
+One is our built-in Function.
+
+00:02:16.710 --> 00:02:18.710
+This was the example of our built-in
+Function.
+
+00:02:18.710 --> 00:02:20.710
+So built-in Function.
+
+00:02:20.710 --> 00:02:22.710
+Now what is the user defined Function?
+
+00:02:22.710 --> 00:02:24.710
+User defined Function is what the user
+defines himself.
+
+00:02:25.110 --> 00:02:27.110
+For that you have to use a Def Keyword.
+
+00:02:27.110 --> 00:02:30.110
+And you have to write the name of that
+function.
+
+00:02:30.110 --> 00:02:32.110
+Like I wrote Def, Func1.
+
+00:02:32.110 --> 00:02:34.110
+I wrote this function.
+
+00:02:34.110 --> 00:02:36.110
+After that I will put a colon to enter it.
+
+00:02:36.110 --> 00:02:38.110
+And I will enter it.
+
+00:02:38.110 --> 00:02:40.110
+I have entered this function.
+
+00:02:40.110 --> 00:02:42.110
+It is called indentation.
+
+00:02:42.110 --> 00:02:44.110
+Like we entered in Fells, Wiles.
+
+00:02:44.110 --> 00:02:46.110
+Now I will print it.
+
+00:02:46.110 --> 00:02:48.110
+And write here, Hello you are in Function.
+
+00:02:48.110 --> 00:02:50.110
+You are in Function 1.
+
+00:02:50.110 --> 00:02:52.110
+Now what will happen here?
+
+00:02:52.110 --> 00:02:54.110
+Like I wrote you are in Function 1.
+
+00:02:54.510 --> 00:02:56.510
+Now I will print it.
+
+00:02:56.510 --> 00:02:58.510
+Function 1.
+
+00:02:58.510 --> 00:03:00.510
+After that I will have to write an open
+and close parenthesis.
+
+00:03:00.510 --> 00:03:02.510
+This is a syntax.
+
+00:03:02.510 --> 00:03:04.510
+This is a rule.
+
+00:03:04.510 --> 00:03:06.510
+Now I will comment on it.
+
+00:03:06.510 --> 00:03:08.510
+Only we have a function.
+
+00:03:08.510 --> 00:03:10.510
+And it is written as print function.
+
+00:03:10.510 --> 00:03:12.510
+So what will print here?
+
+00:03:12.510 --> 00:03:14.510
+Hello you are in Function 1.
+
+00:03:14.510 --> 00:03:16.510
+And none.
+
+00:03:16.510 --> 00:03:18.510
+Now I will tell you what return value is.
+
+00:03:18.510 --> 00:03:20.510
+Now if I don't print it.
+
+00:03:20.510 --> 00:03:22.510
+You see.
+
+00:03:22.910 --> 00:03:24.910
+I will tell you what return value is.
+
+00:03:24.910 --> 00:03:26.910
+But if I don't print it.
+
+00:03:26.910 --> 00:03:28.910
+Then only hello you are in Function 1 will
+be printed.
+
+00:03:28.910 --> 00:03:30.910
+That means it will go on this function.
+
+00:03:30.910 --> 00:03:32.910
+And it will execute whatever it is.
+
+00:03:32.910 --> 00:03:34.910
+So what is the benefit of this?
+
+00:03:34.910 --> 00:03:36.910
+Now I have to print 10 places.
+
+00:03:36.910 --> 00:03:38.910
+So I don't need to write this much.
+
+00:03:38.910 --> 00:03:40.910
+I will only write Function 1.
+
+00:03:40.910 --> 00:03:42.910
+If I write it 10 times.
+
+00:03:42.910 --> 00:03:44.910
+Then my hello you are in Function 1.
+
+00:03:44.910 --> 00:03:46.910
+And if I want to execute another code
+segment
+
+00:03:46.910 --> 00:03:48.910
+10 times.
+
+00:03:48.910 --> 00:03:50.910
+Then I can use Function.
+
+00:03:51.310 --> 00:03:53.310
+I will show you that Function input is
+also possible.
+
+00:03:53.310 --> 00:03:55.310
+Now as I have made this function.
+
+00:03:55.310 --> 00:03:57.310
+Which doesn't take any input or output.
+
+00:03:57.310 --> 00:03:59.310
+Suppose it takes input A and B.
+
+00:03:59.310 --> 00:04:01.310
+And after that it says hello you are in
+Function 1.
+
+00:04:01.310 --> 00:04:03.310
+And after that it is printing.
+
+00:04:03.310 --> 00:04:05.310
+Suppose A plus B.
+
+00:04:05.310 --> 00:04:07.310
+Suppose it is printing something like
+this.
+
+00:04:07.310 --> 00:04:09.310
+So if I write Function 1 5.7.
+
+00:04:09.310 --> 00:04:11.310
+Then it will print 12.
+
+00:04:11.310 --> 00:04:13.310
+After printing it.
+
+00:04:13.310 --> 00:04:15.310
+It says you are in Function 1.
+
+00:04:15.310 --> 00:04:17.310
+And it has printed 12.
+
+00:04:17.310 --> 00:04:19.310
+Sometimes I want to write a function.
+
+00:04:19.310 --> 00:04:21.310
+With which I want to take value.
+
+00:04:21.310 --> 00:04:23.310
+Now it didn't give me 12 values.
+
+00:04:23.310 --> 00:04:25.310
+Suppose I have to store these 12 values in
+some variable.
+
+00:04:25.310 --> 00:04:27.310
+What would I do then?
+
+00:04:27.310 --> 00:04:29.310
+Now forget Function 1.
+
+00:04:29.310 --> 00:04:31.310
+I am going to make a new function.
+
+00:04:31.310 --> 00:04:33.310
+Whose name I will name it.
+
+00:04:33.310 --> 00:04:35.310
+Function 2.
+
+00:04:35.310 --> 00:04:37.310
+And what will Function 2 do?
+
+00:04:37.310 --> 00:04:39.310
+It will take the average number.
+
+00:04:39.310 --> 00:04:41.310
+So I will write A and B.
+
+00:04:41.310 --> 00:04:43.310
+And what will I write here?
+
+00:04:43.310 --> 00:04:45.310
+Average is equal to A plus B.
+
+00:04:45.310 --> 00:04:47.310
+I take A plus B in the bracket.
+
+00:04:47.310 --> 00:04:49.310
+And I will write A divided by 2.
+
+00:04:49.310 --> 00:04:51.310
+And after that I will print the average.
+
+00:04:51.310 --> 00:04:53.310
+Now if I run Function 1.
+
+00:04:53.310 --> 00:04:55.310
+Function 2.5.7.
+
+00:04:55.310 --> 00:04:57.310
+Then it will give me 5 and 7.
+
+00:04:57.310 --> 00:04:59.310
+Which is 6.
+
+00:04:59.310 --> 00:05:01.310
+I will run and show you.
+
+00:05:01.310 --> 00:05:03.310
+It has given me 6.
+
+00:05:03.310 --> 00:05:05.310
+But if I want to store it in some
+variable.
+
+00:05:05.310 --> 00:05:07.310
+Then what will I do?
+
+00:05:07.310 --> 00:05:09.310
+Then I will not get any variable.
+
+00:05:09.310 --> 00:05:11.310
+Suppose I store it in V.
+
+00:05:11.310 --> 00:05:13.310
+And print V here.
+
+00:05:13.310 --> 00:05:15.310
+What will it do?
+
+00:05:15.310 --> 00:05:17.310
+It says none.
+
+00:05:17.310 --> 00:05:19.310
+When I run Function 1.
+
+00:05:19.310 --> 00:05:21.310
+Function 2.5.7.
+
+00:05:21.310 --> 00:05:23.310
+Means nothing.
+
+00:05:23.310 --> 00:05:25.310
+So if I want this function to give me
+something in return.
+
+00:05:25.310 --> 00:05:27.310
+Means it will give me something.
+
+00:05:27.310 --> 00:05:29.310
+Then I will write return average.
+
+00:05:29.310 --> 00:05:31.310
+Now I will write return average.
+
+00:05:31.310 --> 00:05:33.310
+So whenever I will write something like
+this.
+
+00:05:33.310 --> 00:05:35.310
+V is equal to Function 2.5.7.
+
+00:05:35.310 --> 00:05:37.310
+So what will happen?
+
+00:05:37.310 --> 00:05:39.310
+This return value will be stored in V.
+
+00:05:39.310 --> 00:05:41.310
+So I will show you.
+
+00:05:41.310 --> 00:05:43.310
+This will be stored in V.
+
+00:05:43.310 --> 00:05:45.310
+Why was it printed twice?
+
+00:05:45.310 --> 00:05:47.310
+This was because of this print statement.
+
+00:05:47.310 --> 00:05:49.310
+And this was because of this return
+function.
+
+00:05:49.310 --> 00:05:51.310
+This was because of this print function.
+
+00:05:51.310 --> 00:05:53.310
+So if I remove this print function.
+
+00:05:53.310 --> 00:05:55.310
+Then what will happen?
+
+00:05:55.310 --> 00:05:57.310
+My function will be stored in V.
+
+00:05:57.310 --> 00:05:59.310
+That is 6.
+
+00:05:59.310 --> 00:06:01.310
+And then I will print it.
+
+00:06:01.310 --> 00:06:03.310
+I will run it.
+
+00:06:03.310 --> 00:06:05.310
+I will summarize it.
+
+00:06:05.310 --> 00:06:07.310
+I have told you.
+
+00:06:07.310 --> 00:06:09.310
+Function is made with the help of Deaf
+Keyword.
+
+00:06:09.310 --> 00:06:11.310
+Function can be simple.
+
+00:06:11.310 --> 00:06:13.310
+Just run it.
+
+00:06:13.310 --> 00:06:15.310
+Like I made it without input and without
+output.
+
+00:06:15.310 --> 00:06:17.310
+Which was printed.
+
+00:06:17.310 --> 00:06:19.310
+But generally we take some input from
+function.
+
+00:06:19.310 --> 00:06:21.310
+Now that function does some processing
+with input.
+
+00:06:21.310 --> 00:06:23.310
+And gives some output.
+
+00:06:23.310 --> 00:06:25.310
+Like our function is in the match.
+
+00:06:25.310 --> 00:06:27.310
+X2 plus X plus 1.
+
+00:06:27.310 --> 00:06:29.310
+Or XQ plus X2 plus 2 X plus 1.
+
+00:06:29.310 --> 00:06:31.310
+It takes some input.
+
+00:06:31.310 --> 00:06:33.310
+It gives some value of X and gives some
+output.
+
+00:06:33.310 --> 00:06:35.310
+Similarly the function is in the input.
+
+00:06:35.310 --> 00:06:37.310
+It took A and B.
+
+00:06:37.310 --> 00:06:39.310
+Now what I am doing is I am adding A and
+B.
+
+00:06:39.310 --> 00:06:41.310
+The value of A plus B will be executed
+here.
+
+00:06:41.310 --> 00:06:43.310
+Because it does not have any return
+statement.
+
+00:06:43.310 --> 00:06:45.310
+So it will return none.
+
+00:06:45.310 --> 00:06:47.310
+That means it will not return anything.
+
+00:06:47.310 --> 00:06:49.310
+And it will run back here.
+
+00:06:49.310 --> 00:06:51.310
+So my program's execution will start from
+here.
+
+00:06:51.310 --> 00:06:53.310
+It will ignore Deaf people.
+
+00:06:53.310 --> 00:06:55.310
+It will say V is equal to function 2.
+
+00:06:55.310 --> 00:06:57.310
+So it will go to function 2.
+
+00:06:57.310 --> 00:06:59.310
+And it will take A and B value 5 and 7.
+
+00:06:59.310 --> 00:07:01.310
+And when it will take 5 and 7.
+
+00:07:01.310 --> 00:07:03.310
+It will get an average of 6.
+
+00:07:03.310 --> 00:07:05.310
+Then it will return 6.
+
+00:07:05.310 --> 00:07:07.310
+Now it will return 6.
+
+00:07:07.310 --> 00:07:09.310
+And it will replace it with 6.
+
+00:07:09.310 --> 00:07:11.310
+The one I have selected will replace it
+with 6.
+
+00:07:11.310 --> 00:07:13.310
+So this line will be equal to V is equal
+to 6.
+
+00:07:13.310 --> 00:07:15.310
+And it will print 6.
+
+00:07:15.310 --> 00:07:17.310
+So what will happen after that?
+
+00:07:17.310 --> 00:07:19.310
+It will print 6.
+
+00:07:19.310 --> 00:07:21.310
+So I have not used function 1 in this
+program.
+
+00:07:21.310 --> 00:07:23.310
+So I will write or not write function 1.
+
+00:07:23.310 --> 00:07:25.310
+So I will run it.
+
+00:07:25.310 --> 00:07:27.310
+And if I run it without function 1.
+
+00:07:27.310 --> 00:07:29.310
+Even then my output will be 6.
+
+00:07:29.310 --> 00:07:31.310
+Because I am not using function 1.
+
+00:07:31.310 --> 00:07:33.310
+But if I try to remove function 2.
+
+00:07:33.310 --> 00:07:35.310
+Then it will be fixed.
+
+00:07:35.310 --> 00:07:37.310
+Because I am using function 2.
+
+00:07:37.310 --> 00:07:39.310
+And how can I remove the function that I
+am using.
+
+00:07:39.310 --> 00:07:41.310
+So it will say that name function 2 is not
+defined.
+
+00:07:41.310 --> 00:07:43.310
+So I hope that you have understood the
+function.
+
+00:07:43.310 --> 00:07:45.310
+What will happen.
+
+00:07:45.310 --> 00:07:47.310
+Now what is here.
+
+00:07:47.310 --> 00:07:49.310
+What I have told you.
+
+00:07:49.310 --> 00:07:51.310
+You might already know.
+
+00:07:51.310 --> 00:07:53.310
+And some of you might not know.
+
+00:07:53.310 --> 00:07:55.310
+But now let's talk about some things.
+
+00:07:55.310 --> 00:07:57.310
+Which many people do not know.
+
+00:07:57.310 --> 00:07:59.310
+Now what is the function that you know.
+
+00:07:59.310 --> 00:08:01.310
+It is used for code reusability.
+
+00:08:01.310 --> 00:08:03.310
+If you have to take out the average.
+
+00:08:03.310 --> 00:08:05.310
+Average function.
+
+00:08:05.310 --> 00:08:07.310
+Or if you have to take out the standard
+division.
+
+00:08:07.310 --> 00:08:09.310
+Then you will do it.
+
+00:08:09.310 --> 00:08:11.310
+In this machine learning data science.
+
+00:08:11.310 --> 00:08:13.310
+We have to calculate all these things.
+
+00:08:13.310 --> 00:08:15.310
+Precision. Recall. R-squared.
+
+00:08:15.310 --> 00:08:17.310
+F-score. Probability. Logouts.
+
+00:08:17.310 --> 00:08:19.310
+All these things have to be calculated.
+
+00:08:19.310 --> 00:08:21.310
+Now what we have to do.
+
+00:08:21.310 --> 00:08:23.310
+We have to calculate them at different
+places.
+
+00:08:23.310 --> 00:08:25.310
+With different values.
+
+00:08:25.310 --> 00:08:27.310
+So will we write those rules again and
+again.
+
+00:08:27.310 --> 00:08:29.310
+Which will not help us in obtaining them.
+
+00:08:29.310 --> 00:08:31.310
+We will write it once.
+
+00:08:31.310 --> 00:08:33.310
+We will write it once.
+
+00:08:33.310 --> 00:08:35.310
+Then if I write a function of logouts.
+
+00:08:35.310 --> 00:08:37.310
+Then I will go to probability.
+
+00:08:37.310 --> 00:08:39.310
+And I will get logouts.
+
+00:08:39.310 --> 00:08:41.310
+So I will not have any problem.
+
+00:08:41.310 --> 00:08:43.310
+What is this. I have to write again and
+again.
+
+00:08:43.310 --> 00:08:45.310
+There will be no problem.
+
+00:08:45.310 --> 00:08:47.310
+So all these things.
+
+00:08:47.310 --> 00:08:49.310
+Now I have told you that return is
+optional.
+
+00:08:49.310 --> 00:08:51.310
+And the input is optional.
+
+00:08:51.310 --> 00:08:53.310
+Function can be user defined.
+
+00:08:53.310 --> 00:08:55.310
+Or built in. But what few people know.
+
+00:08:55.310 --> 00:08:57.310
+And what you will make different.
+
+00:08:57.310 --> 00:08:59.310
+From a basic programmer.
+
+00:08:59.310 --> 00:09:01.310
+From an average programmer.
+
+00:09:01.310 --> 00:09:03.310
+Function can be dog string.
+
+00:09:03.310 --> 00:09:05.310
+Now what is dog string.
+
+00:09:05.310 --> 00:09:07.310
+Suppose you write function 2.
+
+00:09:07.310 --> 00:09:09.310
+I could have given the name of function 2.
+
+00:09:09.310 --> 00:09:11.310
+That is a good practice.
+
+00:09:11.310 --> 00:09:13.310
+If I tell the name of function.
+
+00:09:13.310 --> 00:09:15.310
+Then children name looksikandar.
+
+00:09:15.310 --> 00:09:17.310
+They are thin.
+
+00:09:17.310 --> 00:09:19.310
+So anyways.
+
+00:09:19.310 --> 00:09:21.310
+Now if I want.
+
+00:09:21.310 --> 00:09:23.310
+To know about function 2.
+
+00:09:23.310 --> 00:09:25.310
+If you are not one of them.
+
+00:09:25.310 --> 00:09:27.310
+Who ate last week.
+
+00:09:27.310 --> 00:09:29.310
+This is also not a man.
+
+00:09:29.310 --> 00:09:31.310
+So you need to write dog string.
+
+00:09:31.310 --> 00:09:33.310
+Now what is dog string.
+
+00:09:33.310 --> 00:09:35.310
+You have to write 3 like this.
+
+00:09:35.310 --> 00:09:37.310
+And after that.
+
+00:09:37.310 --> 00:09:39.310
+This is a function.
+
+00:09:39.310 --> 00:09:41.310
+Which will calculate.
+
+00:09:41.310 --> 00:09:43.310
+Average of 2 numbers.
+
+00:09:43.310 --> 00:09:45.310
+And let's capital T.
+
+00:09:45.310 --> 00:09:47.310
+Now what I have written.
+
+00:09:47.310 --> 00:09:49.310
+Are you happy.
+
+00:09:49.310 --> 00:09:51.310
+No. This is not a comment.
+
+00:09:51.310 --> 00:09:53.310
+This is dog string.
+
+00:09:53.310 --> 00:09:55.310
+I have written the first line.
+
+00:09:55.310 --> 00:09:57.310
+And it is called dog string.
+
+00:09:57.310 --> 00:09:59.310
+Now what is dog string.
+
+00:09:59.310 --> 00:10:01.310
+Suppose someone has given you function 2.
+
+00:10:01.310 --> 00:10:03.310
+So I have kept something in it.
+
+00:10:03.310 --> 00:10:05.310
+So what I will do.
+
+00:10:05.310 --> 00:10:07.310
+I am commenting this.
+
+00:10:07.310 --> 00:10:09.310
+I will do it here.
+
+00:10:09.310 --> 00:10:11.310
+The name of function.
+
+00:10:11.310 --> 00:10:13.310
+And don't use open close parenthesis.
+
+00:10:13.310 --> 00:10:15.310
+If you want.
+
+00:10:15.310 --> 00:10:17.310
+Print dog string.
+
+00:10:17.310 --> 00:10:19.310
+Now I will print this.
+
+00:10:19.310 --> 00:10:21.310
+Then you will tell me.
+
+00:10:21.310 --> 00:10:23.310
+Now you will say.
+
+00:10:23.310 --> 00:10:25.310
+I will see this in function.
+
+00:10:25.310 --> 00:10:27.310
+When your python program.
+
+00:10:27.310 --> 00:10:29.310
+Will have more than 100 functions.
+
+00:10:29.310 --> 00:10:31.310
+Will be importing from different files.
+
+00:10:31.310 --> 00:10:33.310
+Things will be coming from different
+classes.
+
+00:10:33.310 --> 00:10:35.310
+Then you will have a problem.
+
+00:10:35.310 --> 00:10:37.310
+So you should understand.
+
+00:10:37.310 --> 00:10:39.310
+That you will need it.
+
+00:10:39.310 --> 00:10:41.310
+And it is very important for you to learn.
+
+00:10:41.310 --> 00:10:43.310
+So it is very important for you to come.
+
+00:10:43.310 --> 00:10:45.310
+How to print dog string.
+
+00:10:45.310 --> 00:10:47.310
+If you are using any professional package.
+
+00:10:47.310 --> 00:10:49.310
+Or if you are reading a professional
+program.
+
+00:10:49.310 --> 00:10:51.310
+Then you must have put dog string.
+
+00:10:51.310 --> 00:10:53.310
+So before using this function.
+
+00:10:53.310 --> 00:10:55.310
+Print the dog string.
+
+00:10:55.310 --> 00:10:57.310
+You will know.
+
+00:10:57.310 --> 00:10:59.310
+What it wants to say.
+
+00:10:59.310 --> 00:11:01.310
+What it has done.
+
+00:11:01.310 --> 00:11:03.310
+Maybe it has warned you.
+
+00:11:03.310 --> 00:11:05.310
+Maybe it has told you.
+
+00:11:05.310 --> 00:11:07.310
+How we can make this function good.
+
+00:11:07.310 --> 00:11:09.310
+Suppose I can write.
+
+00:11:09.310 --> 00:11:11.310
+This function doesn't work.
+
+00:11:11.310 --> 00:11:13.310
+For 3 numbers.
+
+00:11:13.310 --> 00:11:15.310
+Suppose I write.
+
+00:11:15.310 --> 00:11:17.310
+Which is true.
+
+00:11:17.310 --> 00:11:19.310
+For 3 numbers.
+
+00:11:19.310 --> 00:11:21.310
+Next person will not get tensed.
+
+00:11:21.310 --> 00:11:23.310
+He will say.
+
+00:11:23.310 --> 00:11:25.310
+It is done for 2 numbers.
+
+00:11:25.310 --> 00:11:27.310
+This is our dog string.
+
+00:11:27.310 --> 00:11:29.310
+I have told you in this video.
+
+00:11:29.310 --> 00:11:31.310
+What are the functions.
+
+00:11:31.310 --> 00:11:33.310
+Users can be defined.
+
+00:11:33.310 --> 00:11:35.310
+I have told you the function syntax.
+
+00:11:35.310 --> 00:11:37.310
+I have told you the return statement.
+
+00:11:37.310 --> 00:11:39.310
+It is optional.
+
+00:11:39.310 --> 00:11:41.310
+You have to return something.
+
+00:11:41.310 --> 00:11:43.310
+Along with that.
+
+00:11:43.310 --> 00:11:45.310
+I have told you.
+
+00:11:45.310 --> 00:11:47.310
+How to use code reuse.
+
+00:11:47.310 --> 00:11:49.310
+If you have to change the code.
+
+00:11:49.310 --> 00:11:51.310
+You are using 10 places.
+
+00:11:51.310 --> 00:11:53.310
+After that.
+
+00:11:53.310 --> 00:11:55.310
+You have to change it.
+
+00:11:55.310 --> 00:11:57.310
+Suppose you use a library.
+
+00:11:57.310 --> 00:11:59.310
+To connect with internet.
+
+00:11:59.310 --> 00:12:01.310
+Suppose there is a better library.
+
+00:12:01.310 --> 00:12:03.310
+You don't have to change the code.
+
+00:12:03.310 --> 00:12:05.310
+If you make a function.
+
+00:12:05.310 --> 00:12:07.310
+To connect with internet.
+
+00:12:07.310 --> 00:12:09.310
+You will change the function.
+
+00:12:09.310 --> 00:12:11.310
+And the rest will change automatically.
+
+00:12:11.310 --> 00:12:13.310
+I have made functions.
+
+00:12:13.310 --> 00:12:15.310
+I have told you about dog string.
+
+00:12:15.310 --> 00:12:17.310
+I hope you like the video.
+
+00:12:17.310 --> 00:12:19.310
+If you have subscribed to the channel.
+
+00:12:19.310 --> 00:12:21.310
+Press the bell icon.
+
+00:12:21.310 --> 00:12:23.310
+If you want to be notified.
+
+00:12:23.310 --> 00:12:25.310
+From my videos.
+
+00:12:25.310 --> 00:12:27.310
+I am going to take this video to the end.
+
+00:12:27.310 --> 00:12:29.310
+To a professional level.
+
+00:12:29.310 --> 00:12:31.310
+Share this tutorial with your friends.
+
+00:12:31.310 --> 00:12:33.310
+So that I can upload videos.
+
+00:12:33.310 --> 00:12:35.310
+And many of you are responding well.
+
+00:12:35.310 --> 00:12:37.310
+Keep learning.
+
+00:12:37.310 --> 00:12:39.310
+Keep practicing.
+
+00:12:39.310 --> 00:12:41.310
+If you have any doubt.
+
+00:12:41.310 --> 00:12:43.310
+Do let me know in the comment section.
+
+00:12:43.310 --> 00:12:45.310
+I will see you next time.

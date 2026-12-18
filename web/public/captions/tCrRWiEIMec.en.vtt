@@ -1,0 +1,1425 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.680
+So guys, it's time to make a solution
+
+00:00:02.680 --> 00:00:03.960
+For Pickling Iris K
+
+00:00:03.960 --> 00:00:06.640
+And what I will do here, I will open
+YouTube first
+
+00:00:06.640 --> 00:00:08.520
+YouTube.com
+
+00:00:08.520 --> 00:00:11.440
+And after opening YouTube, I will simply
+open my channel
+
+00:00:11.440 --> 00:00:12.640
+Obviously man
+
+00:00:12.640 --> 00:00:14.280
+Right now I will get a video there
+
+00:00:14.280 --> 00:00:17.800
+So how many of you have done it, how did
+you do it, I will see
+
+00:00:17.800 --> 00:00:22.360
+I will do the work, Pickling Iris code
+with Harry
+
+00:00:22.360 --> 00:00:23.760
+I will see whether it comes or not
+
+00:00:23.760 --> 00:00:26.640
+It is not that sensible, it is not
+YouTube, it is absolutely sensible
+
+00:00:26.640 --> 00:00:28.480
+And our video has been opened
+
+00:00:28.480 --> 00:00:30.880
+So I will sort it according to the newest
+first case
+
+00:00:30.880 --> 00:00:33.280
+And after sorting it, I will come down
+here
+
+00:00:33.280 --> 00:00:35.560
+And I will see how many people have solved
+it
+
+00:00:35.560 --> 00:00:37.920
+So here, hello, how are you, they have
+asked me about my condition
+
+00:00:37.920 --> 00:00:40.480
+But they haven't solved anything yet
+
+00:00:40.480 --> 00:00:42.400
+Along with that, I can't see the solution
+
+00:00:42.400 --> 00:00:44.200
+I have given everything to everyone
+
+00:00:44.200 --> 00:00:48.000
+Despite that, a lot of people have started
+
+00:00:48.000 --> 00:00:48.840
+They are going back
+
+00:00:48.840 --> 00:00:51.320
+Or those who are going back, you guys
+kindly start here
+
+00:00:51.320 --> 00:00:53.440
+And after that, if you will submit the
+solution
+
+00:00:53.440 --> 00:00:54.680
+You will be given the heart
+
+00:00:54.680 --> 00:00:57.600
+Now here Ram Krishnan has given the
+solution first
+
+00:00:57.680 --> 00:00:59.080
+But before that, I am looking here
+
+00:00:59.080 --> 00:01:00.840
+I haven't missed anyone's solution
+
+00:01:00.840 --> 00:01:02.040
+But before that, I will do one thing
+
+00:01:02.040 --> 00:01:03.080
+I will solve it and show you
+
+00:01:03.080 --> 00:01:04.640
+I had to do it, you have to go to Iris
+
+00:01:04.640 --> 00:01:06.200
+What is Iris? Iris is a data state
+
+00:01:06.200 --> 00:01:09.480
+I will write the Iris data set on Google
+
+00:01:09.480 --> 00:01:11.800
+So the UCI machine learning repository
+opens up
+
+00:01:11.800 --> 00:01:15.080
+And there you can go inside the data
+folder
+
+00:01:15.080 --> 00:01:18.120
+And after opening the data folder, you can
+go to Iris.data
+
+00:01:18.120 --> 00:01:20.400
+As soon as you go to Iris.data, you will
+get data
+
+00:01:20.400 --> 00:01:20.960
+What will I do?
+
+00:01:20.960 --> 00:01:23.240
+Because I have read your request module
+
+00:01:23.240 --> 00:01:24.840
+So I will write here
+
+00:01:24.840 --> 00:01:25.880
+First of all, let's import
+
+00:01:25.880 --> 00:01:27.240
+I will import
+
+00:01:27.280 --> 00:01:27.960
+Import
+
+00:01:27.960 --> 00:01:29.080
+Now import
+
+00:01:29.080 --> 00:01:30.440
+Import requests
+
+00:01:30.440 --> 00:01:32.560
+Requests
+
+00:01:32.560 --> 00:01:33.880
+And I will import
+
+00:01:33.880 --> 00:01:34.680
+Pickle obviously
+
+00:01:34.680 --> 00:01:35.960
+Because I have to do pickle
+
+00:01:35.960 --> 00:01:36.840
+Now I will write you
+
+00:01:36.840 --> 00:01:39.720
+Data is equal to request.get
+
+00:01:39.720 --> 00:01:41.560
+And by doing this, I will put the URL
+
+00:01:41.560 --> 00:01:43.240
+And I will text it
+
+00:01:43.240 --> 00:01:44.720
+Because the URL by default
+
+00:01:44.720 --> 00:01:46.680
+The request.get function
+
+00:01:46.680 --> 00:01:48.040
+It gives a response
+
+00:01:48.040 --> 00:01:49.320
+I want text
+
+00:01:49.320 --> 00:01:51.200
+I will print the data
+
+00:01:51.200 --> 00:01:52.120
+I will do this much
+
+00:01:52.120 --> 00:01:53.600
+At least I will order the data
+
+00:01:53.600 --> 00:01:55.520
+Sorry, I will write it and run
+
+00:01:55.560 --> 00:01:56.520
+I will run my data
+
+00:01:56.520 --> 00:01:57.520
+It should come here
+
+00:01:57.520 --> 00:01:58.440
+So my data has come
+
+00:01:58.440 --> 00:01:59.160
+What I have to do is
+
+00:01:59.160 --> 00:02:01.080
+To make a list of the data
+
+00:02:01.080 --> 00:02:02.160
+That is, I have to make a list
+
+00:02:02.160 --> 00:02:03.520
+All these items should be there
+
+00:02:03.520 --> 00:02:04.840
+And that should be a list
+
+00:02:04.840 --> 00:02:06.800
+That is, a list of lists should be there
+
+00:02:06.800 --> 00:02:09.040
+And the list inside my outer list
+
+00:02:09.040 --> 00:02:10.680
+All these items should be there
+
+00:02:10.680 --> 00:02:12.440
+Now I have to remove a comma
+
+00:02:12.440 --> 00:02:14.120
+See how I solve it
+
+00:02:14.120 --> 00:02:15.760
+What will I do first?
+
+00:02:15.760 --> 00:02:16.920
+I will write here
+
+00:02:16.920 --> 00:02:17.640
+Simply
+
+00:02:17.640 --> 00:02:18.760
+What will I do first?
+
+00:02:18.760 --> 00:02:20.000
+I will make a list
+
+00:02:20.000 --> 00:02:21.120
+I will make a list first
+
+00:02:21.120 --> 00:02:22.480
+I will write here but L1
+
+00:02:22.480 --> 00:02:23.600
+I will make my solution compact
+
+00:02:23.600 --> 00:02:24.120
+How will I do it?
+
+00:02:24.120 --> 00:02:24.720
+You will see
+
+00:02:24.720 --> 00:02:27.720
+I will write L1 is equal to
+
+00:02:27.720 --> 00:02:29.720
+Data.split
+
+00:02:29.720 --> 00:02:31.600
+And how will I do it?
+
+00:02:31.600 --> 00:02:32.720
+I will split it
+
+00:02:32.720 --> 00:02:34.040
+You have a new line character
+
+00:02:34.040 --> 00:02:35.800
+After that I will print L1
+
+00:02:35.800 --> 00:02:37.040
+This will be my list
+
+00:02:37.040 --> 00:02:38.760
+I am not printing the data here
+
+00:02:38.760 --> 00:02:40.040
+I will return it
+
+00:02:40.040 --> 00:02:40.920
+So you see
+
+00:02:40.920 --> 00:02:42.520
+What will be my L1
+
+00:02:42.520 --> 00:02:43.440
+That will be a list
+
+00:02:43.440 --> 00:02:46.040
+Now I have got a list
+
+00:02:46.040 --> 00:02:47.960
+Now I want to make another list
+
+00:02:47.960 --> 00:02:49.360
+What will I do to make another list?
+
+00:02:49.360 --> 00:02:50.720
+I will write L2 is equal to
+
+00:02:50.720 --> 00:02:52.440
+I will use list comprehension
+
+00:02:52.440 --> 00:02:53.480
+I will write item
+
+00:02:53.600 --> 00:02:57.200
+For item in L1.split
+
+00:02:57.200 --> 00:02:58.640
+And I will give comma
+
+00:02:58.640 --> 00:03:00.480
+So I will give L1.split
+
+00:03:00.480 --> 00:03:01.920
+And I will give comma
+
+00:03:01.920 --> 00:03:04.080
+And now I will print L2
+
+00:03:04.080 --> 00:03:06.440
+And I will comment on L1
+
+00:03:06.440 --> 00:03:07.600
+So as soon as I will run it
+
+00:03:07.600 --> 00:03:08.320
+You will see here
+
+00:03:08.320 --> 00:03:09.640
+I will get a new list
+
+00:03:09.640 --> 00:03:10.920
+I will get a list
+
+00:03:10.920 --> 00:03:11.960
+No Attributes
+
+00:03:11.960 --> 00:03:12.800
+Split
+
+00:03:12.800 --> 00:03:14.360
+So I should split item.split
+
+00:03:14.360 --> 00:03:15.200
+I made a mistake
+
+00:03:15.200 --> 00:03:16.880
+Item for item in
+
+00:03:16.880 --> 00:03:19.440
+Sorry I should write item.split
+
+00:03:19.440 --> 00:03:21.560
+So I have to split item.split
+
+00:03:21.560 --> 00:03:23.000
+And I will split item
+
+00:03:23.040 --> 00:03:24.200
+For item in L1
+
+00:03:24.200 --> 00:03:25.000
+Now it should go
+
+00:03:25.000 --> 00:03:26.600
+I split it in wrong place
+
+00:03:26.600 --> 00:03:27.400
+So I will write it
+
+00:03:27.400 --> 00:03:28.120
+As soon as I will run it
+
+00:03:28.120 --> 00:03:29.680
+Now I should get my L2
+
+00:03:29.680 --> 00:03:31.000
+So my L2 will be
+
+00:03:31.000 --> 00:03:31.760
+List of list
+
+00:03:31.760 --> 00:03:33.160
+But there is a problem here
+
+00:03:33.160 --> 00:03:34.920
+Due to some new line characters
+
+00:03:34.920 --> 00:03:35.360
+What is here
+
+00:03:35.360 --> 00:03:36.000
+Two empty
+
+00:03:36.000 --> 00:03:36.640
+I have come
+
+00:03:36.640 --> 00:03:38.280
+So I will write an if statement here
+
+00:03:38.280 --> 00:03:39.320
+I will get a list comprehension
+
+00:03:39.320 --> 00:03:41.360
+My if statement is also there
+
+00:03:41.360 --> 00:03:43.600
+I will say if length of item
+
+00:03:43.600 --> 00:03:45.120
+Not equal to 0
+
+00:03:45.120 --> 00:03:47.200
+So when it will be not equal to 0
+
+00:03:47.200 --> 00:03:47.880
+Then you will see
+
+00:03:47.880 --> 00:03:49.120
+The last two empty
+
+00:03:49.120 --> 00:03:50.520
+Will not come now
+
+00:03:50.520 --> 00:03:52.040
+So I will see it carefully
+
+00:03:52.040 --> 00:03:53.360
+And what I have done
+
+00:03:53.360 --> 00:03:54.640
+I will see it carefully
+
+00:03:54.640 --> 00:03:55.600
+Go to the end
+
+00:03:55.600 --> 00:03:57.760
+So my list of list has been made
+
+00:03:57.760 --> 00:03:59.840
+Now because I have to pickle it
+
+00:03:59.840 --> 00:04:00.400
+What I will do
+
+00:04:00.400 --> 00:04:01.840
+I will pickle it
+
+00:04:01.840 --> 00:04:03.160
+And to pickle
+
+00:04:03.160 --> 00:04:04.680
+I will have to do it simply
+
+00:04:04.680 --> 00:04:05.520
+I will write
+
+00:04:05.520 --> 00:04:06.680
+Waydopane
+
+00:04:06.680 --> 00:04:07.200
+And then
+
+00:04:07.200 --> 00:04:08.040
+File
+
+00:04:08.040 --> 00:04:09.280
+MyPk
+
+00:04:09.280 --> 00:04:12.560
+MyIris.pkl
+
+00:04:12.560 --> 00:04:13.520
+This is my file name
+
+00:04:13.520 --> 00:04:14.640
+I am giving this file
+
+00:04:14.640 --> 00:04:15.640
+And I will do it
+
+00:04:15.640 --> 00:04:16.400
+In right mode
+
+00:04:16.400 --> 00:04:18.280
+And in binary
+
+00:04:18.280 --> 00:04:19.280
+Asf
+
+00:04:19.280 --> 00:04:20.600
+And I will do it simply
+
+00:04:20.600 --> 00:04:22.000
+I will write
+
+00:04:22.040 --> 00:04:22.800
+Pickle.load
+
+00:04:22.800 --> 00:04:24.960
+Pickle.load
+
+00:04:24.960 --> 00:04:25.920
+And what does load
+
+00:04:25.920 --> 00:04:26.920
+It takes a file object
+
+00:04:26.920 --> 00:04:27.640
+Simply
+
+00:04:27.640 --> 00:04:28.600
+End of story
+
+00:04:28.600 --> 00:04:30.160
+My Iris.pkl will be generated
+
+00:04:30.160 --> 00:04:30.840
+You will see
+
+00:04:30.840 --> 00:04:32.000
+A file will be generated here
+
+00:04:32.880 --> 00:04:34.200
+It will be generated
+
+00:04:34.200 --> 00:04:35.200
+I am saying here
+
+00:04:35.200 --> 00:04:37.640
+Unsupported operation read
+
+00:04:37.640 --> 00:04:39.400
+So what happened here
+
+00:04:39.400 --> 00:04:41.240
+I am seeing what is the issue here
+
+00:04:41.240 --> 00:04:43.480
+I have opened my Iris.pkl
+
+00:04:43.480 --> 00:04:45.640
+And after that I have done it
+
+00:04:45.640 --> 00:04:46.600
+WB
+
+00:04:46.600 --> 00:04:47.800
+Then SF
+
+00:04:47.800 --> 00:04:49.680
+Now I am seeing what is the issue here
+
+00:04:49.680 --> 00:04:51.480
+Sorry I don't want to load pickle.load
+
+00:04:51.480 --> 00:04:53.360
+Pickle.dump
+
+00:04:53.360 --> 00:04:54.760
+And what I have to dump
+
+00:04:54.760 --> 00:04:55.840
+I will have to write this first
+
+00:04:55.840 --> 00:04:57.440
+So I have to dump L2
+
+00:04:57.440 --> 00:04:59.240
+And after that I have to dump F
+
+00:04:59.240 --> 00:05:01.240
+So here I am making a video while sleeping
+
+00:05:01.240 --> 00:05:03.520
+I will have to add some water on my head
+
+00:05:03.520 --> 00:05:05.520
+And see a pickle file will come here
+
+00:05:05.520 --> 00:05:06.720
+Like you will see here
+
+00:05:06.720 --> 00:05:08.480
+Pickle file will be found somewhere
+
+00:05:08.480 --> 00:05:09.880
+MyIris.pkl
+
+00:05:09.880 --> 00:05:11.480
+MyIris.pkl
+
+00:05:11.480 --> 00:05:12.520
+I will do this
+
+00:05:12.520 --> 00:05:14.320
+I will comment out all this
+
+00:05:14.320 --> 00:05:15.920
+And after commenting out all this
+
+00:05:15.920 --> 00:05:17.120
+I will do it simply
+
+00:05:17.120 --> 00:05:18.120
+I will write a code
+
+00:05:18.120 --> 00:05:18.640
+It is simple
+
+00:05:18.640 --> 00:05:19.560
+Once to read
+
+00:05:19.560 --> 00:05:20.520
+At least
+
+00:05:21.080 --> 00:05:23.080
+The code I have given you
+
+00:05:23.080 --> 00:05:23.920
+It is not running
+
+00:05:23.920 --> 00:05:25.520
+It is not running
+
+00:05:25.520 --> 00:05:28.320
+Iris.pkl
+
+00:05:28.320 --> 00:05:29.680
+SF
+
+00:05:29.680 --> 00:05:31.680
+And I will read it as bytes
+
+00:05:31.680 --> 00:05:33.680
+So I will do it RB
+
+00:05:33.680 --> 00:05:35.440
+RB, R small
+
+00:05:35.440 --> 00:05:37.440
+And after that I will write print
+
+00:05:37.440 --> 00:05:40.440
+And I will write pickle.load
+
+00:05:40.440 --> 00:05:42.440
+And after that I will put F
+
+00:05:42.440 --> 00:05:44.920
+And I will have to do import
+
+00:05:44.920 --> 00:05:46.920
+Pickle, you heard it right
+
+00:05:46.920 --> 00:05:48.240
+Now as soon as I will run it
+
+00:05:48.240 --> 00:05:49.720
+See my IDC has come
+
+00:05:49.920 --> 00:05:50.920
+So anyway
+
+00:05:50.920 --> 00:05:53.920
+I have told you the bonus
+
+00:05:53.920 --> 00:05:55.920
+To read
+
+00:05:55.920 --> 00:05:58.920
+To read this pickle file
+
+00:05:58.920 --> 00:06:01.920
+You can use this code
+
+00:06:01.920 --> 00:06:02.920
+I will give you the code
+
+00:06:02.920 --> 00:06:03.920
+What will happen is
+
+00:06:03.920 --> 00:06:04.920
+It will be easier for you
+
+00:06:04.920 --> 00:06:06.920
+And I have commented
+
+00:06:06.920 --> 00:06:07.920
+I will do it like this
+
+00:06:07.920 --> 00:06:08.920
+What will happen is
+
+00:06:08.920 --> 00:06:09.920
+It will be easier for you
+
+00:06:09.920 --> 00:06:10.920
+You will run
+
+00:06:10.920 --> 00:06:11.920
+MyIris.pkl
+
+00:06:11.920 --> 00:06:12.920
+It will be overrided
+
+00:06:12.920 --> 00:06:14.920
+So this was my solution
+
+00:06:14.920 --> 00:06:15.920
+Of this problem
+
+00:06:15.920 --> 00:06:16.920
+There was no difficult problem
+
+00:06:16.920 --> 00:06:18.920
+But you have made it so difficult
+
+00:06:19.120 --> 00:06:21.120
+No one has submitted a solution
+
+00:06:21.120 --> 00:06:23.120
+I will see the solution
+
+00:06:23.120 --> 00:06:25.120
+And I will do one thing
+
+00:06:25.120 --> 00:06:27.120
+I will make a temp file
+
+00:06:27.120 --> 00:06:29.120
+I am making a new temp file
+
+00:06:29.120 --> 00:06:31.120
+I will keep its name
+
+00:06:31.120 --> 00:06:33.120
+Exercise 10 temp
+
+00:06:33.120 --> 00:06:35.120
+I have made a temp ready file
+
+00:06:35.120 --> 00:06:37.120
+I will run the solution
+
+00:06:37.120 --> 00:06:39.120
+And I think
+
+00:06:39.120 --> 00:06:41.120
+They have taken exactly the same approach
+
+00:06:41.120 --> 00:06:43.120
+And even better code
+
+00:06:43.120 --> 00:06:45.120
+They have not used the list comprehension
+
+00:06:45.120 --> 00:06:47.120
+You use the list comprehension
+
+00:06:47.320 --> 00:06:49.320
+Even if I talk about compacting this code
+
+00:06:49.320 --> 00:06:51.320
+I never write it like this
+
+00:06:51.320 --> 00:06:53.320
+Where I have used L1
+
+00:06:53.320 --> 00:06:55.320
+I write it directly
+
+00:06:55.320 --> 00:06:57.320
+Because I have to show you step by step
+
+00:06:57.320 --> 00:06:59.320
+So I have done it like this
+
+00:06:59.320 --> 00:07:01.320
+I will comment it like this
+
+00:07:01.320 --> 00:07:03.320
+And I will do it in L1
+
+00:07:03.320 --> 00:07:05.320
+If I write it like this
+
+00:07:05.320 --> 00:07:07.320
+Then it will work
+
+00:07:07.320 --> 00:07:09.320
+You have seen the video
+
+00:07:09.320 --> 00:07:11.320
+So you will know
+
+00:07:11.320 --> 00:07:13.320
+I will comment it like this
+
+00:07:13.320 --> 00:07:15.320
+You can do it like this
+
+00:07:15.520 --> 00:07:17.520
+I will comment it
+
+00:07:17.520 --> 00:07:19.520
+There is no point in printing
+
+00:07:19.520 --> 00:07:21.520
+There are two import statements
+
+00:07:21.520 --> 00:07:23.520
+One, two, three, four
+
+00:07:23.520 --> 00:07:25.520
+Exercise is over in four lines
+
+00:07:25.520 --> 00:07:27.520
+You have written such a big problem
+
+00:07:27.520 --> 00:07:29.520
+You can use the list comprehension
+
+00:07:29.520 --> 00:07:31.520
+But whatever it is
+
+00:07:31.520 --> 00:07:33.520
+I will open it
+
+00:07:33.520 --> 00:07:35.520
+Look at the number of items
+
+00:07:35.520 --> 00:07:37.520
+They have not made a list of lists
+
+00:07:37.520 --> 00:07:39.520
+You have made a list of lists
+
+00:07:39.520 --> 00:07:41.520
+And I will see if you have made a pickle
+
+00:07:41.520 --> 00:07:43.520
+You have also made a pickle and a load
+
+00:07:43.520 --> 00:07:45.520
+You have not made a list of lists
+
+00:07:45.520 --> 00:07:47.520
+You have not made what I wanted
+
+00:07:47.520 --> 00:07:49.520
+You have replaced your backslash
+
+00:07:49.520 --> 00:07:51.520
+You have done a lot of work here
+
+00:07:51.520 --> 00:07:53.520
+You have used the real lines function
+
+00:07:53.520 --> 00:07:55.520
+But there will be some advantages
+
+00:07:55.520 --> 00:07:57.520
+Where you will not be able to use the real
+lines
+
+00:07:57.520 --> 00:07:59.520
+Because there is a backslash
+
+00:07:59.520 --> 00:08:01.520
+So I would like you to see my solution
+
+00:08:01.520 --> 00:08:03.520
+And you have not made a list of lists
+
+00:08:03.520 --> 00:08:05.520
+You have made a lot of lists
+
+00:08:05.520 --> 00:08:07.520
+If you will see the question again
+
+00:08:07.520 --> 00:08:09.520
+You will know that you have to do the list
+of lists
+
+00:08:09.520 --> 00:08:11.520
+Now what I will do is
+
+00:08:11.520 --> 00:08:13.520
+I am not logged in yet
+
+00:08:13.520 --> 00:08:15.520
+I have not logged in
+
+00:08:15.520 --> 00:08:17.520
+But I will definitely give my heart
+
+00:08:17.520 --> 00:08:19.520
+This is my guarantee
+
+00:08:19.520 --> 00:08:21.520
+I mean 110% guarantee
+
+00:08:21.520 --> 00:08:23.520
+Now let me see the solution
+
+00:08:23.520 --> 00:08:25.520
+of uneach chen
+
+00:08:25.520 --> 00:08:27.520
+I will copy it
+
+00:08:27.520 --> 00:08:29.520
+I will put it in the time file
+
+00:08:29.520 --> 00:08:31.520
+I will run it in the time file
+
+00:08:31.520 --> 00:08:33.520
+There is an invalid character
+
+00:08:33.520 --> 00:08:35.520
+I will run it
+
+00:08:35.520 --> 00:08:37.520
+So you are going to see
+
+00:08:37.520 --> 00:08:39.520
+This has become a winner
+
+00:08:39.520 --> 00:08:41.520
+I have given it in the list
+
+00:08:41.520 --> 00:08:43.520
+But they did not remove the empty ones
+
+00:08:43.520 --> 00:08:45.520
+But I agree with the solution
+
+00:08:45.520 --> 00:08:47.520
+Correct solution
+
+00:08:47.520 --> 00:08:49.520
+So I will announce the winner
+
+00:08:49.520 --> 00:08:51.520
+And I will comment
+
+00:08:51.520 --> 00:08:53.520
+Because I will log in
+
+00:08:53.520 --> 00:08:55.520
+And I will give my heart
+
+00:08:55.520 --> 00:08:57.520
+I will give my heart to everyone
+
+00:08:57.520 --> 00:08:59.520
+Until this video
+
+00:08:59.520 --> 00:09:01.520
+You will get your heart
+
+00:09:01.520 --> 00:09:03.520
+And I will pin you
+
+00:09:03.520 --> 00:09:05.520
+That you are the winner
+
+00:09:05.520 --> 00:09:07.520
+So very good
+
+00:09:07.520 --> 00:09:09.520
+I have achieved success
+
+00:09:09.520 --> 00:09:11.520
+In this exercise
+
+00:09:11.520 --> 00:09:13.520
+I will copy it
+
+00:09:13.520 --> 00:09:15.520
+And I will paste it
+
+00:09:15.520 --> 00:09:17.520
+And this program is written
+
+00:09:17.520 --> 00:09:19.520
+Akash Gupta
+
+00:09:19.520 --> 00:09:21.520
+So very good
+
+00:09:21.520 --> 00:09:23.520
+Akash Gupta
+
+00:09:23.520 --> 00:09:25.520
+And
+
+00:09:25.520 --> 00:09:27.520
+I will run it
+
+00:09:27.520 --> 00:09:29.520
+I will give the winner
+
+00:09:29.520 --> 00:09:31.520
+So that I remember
+
+00:09:31.520 --> 00:09:33.520
+And Akash Gupta has also caught
+
+00:09:33.520 --> 00:09:35.520
+The list of lists
+
+00:09:35.520 --> 00:09:37.520
+I have never used it
+
+00:09:37.520 --> 00:09:39.520
+So use the list
+
+00:09:39.520 --> 00:09:41.520
+I want to give it as a suggestion
+
+00:09:41.520 --> 00:09:43.520
+You will get your heart
+
+00:09:43.520 --> 00:09:45.520
+If you reach
+
+00:09:45.520 --> 00:09:47.520
+Do tell me in the comment section
+
+00:09:47.520 --> 00:09:49.520
+That you have got your heart
+
+00:09:49.520 --> 00:09:51.520
+And this is for Anijan
+
+00:09:51.520 --> 00:09:53.520
+And this is for Ram Krishna
+
+00:09:53.520 --> 00:09:55.520
+Tell me down below
+
+00:09:55.520 --> 00:09:57.520
+That you have reached the heart
+
+00:09:57.520 --> 00:09:59.520
+Sometimes the heart gets torn
+
+00:09:59.520 --> 00:10:01.520
+So tell me
+
+00:10:01.520 --> 00:10:03.520
+Deepak Tiwari
+
+00:10:03.520 --> 00:10:05.520
+What did he do?
+
+00:10:05.520 --> 00:10:07.520
+He put it in the try-accept
+
+00:10:07.520 --> 00:10:09.520
+If you believe there is no internet
+connection
+
+00:10:09.520 --> 00:10:11.520
+People are doing new things
+
+00:10:11.520 --> 00:10:13.520
+I am feeling very good here
+
+00:10:13.520 --> 00:10:15.520
+And I am not saying this for sarcastic
+
+00:10:15.520 --> 00:10:17.520
+They are doing new things
+
+00:10:17.520 --> 00:10:19.520
+They are doing very good
+
+00:10:19.520 --> 00:10:21.520
+They have made a function of the
+un-pickled data
+
+00:10:21.520 --> 00:10:23.520
+They have used name, equals to mean
+
+00:10:23.520 --> 00:10:25.520
+They have used good practices
+
+00:10:25.520 --> 00:10:27.520
+You don't need to do it too complicated
+
+00:10:27.520 --> 00:10:29.520
+And here I have given you a space
+
+00:10:29.520 --> 00:10:31.520
+And follow the Puppet guideline
+
+00:10:31.520 --> 00:10:33.520
+How to do formatting
+
+00:10:33.520 --> 00:10:35.520
+They tell you everything
+
+00:10:35.520 --> 00:10:37.520
+Anyways
+
+00:10:37.520 --> 00:10:39.520
+Let me run their file
+
+00:10:39.520 --> 00:10:41.520
+And see if they have done un-pickling
+
+00:10:41.520 --> 00:10:43.520
+Yes they have done un-pickling
+
+00:10:43.520 --> 00:10:45.520
+And Deepak Tiwari's solution
+
+00:10:45.520 --> 00:10:47.520
+Is working perfectly
+
+00:10:47.520 --> 00:10:49.520
+They have used the list comprehension
+
+00:10:49.520 --> 00:10:51.520
+The first person who used the list
+comprehension
+
+00:10:51.520 --> 00:10:53.520
+I liked it
+
+00:10:53.520 --> 00:10:55.520
+I liked it very much
+
+00:10:55.520 --> 00:10:57.520
+They split it before the backslash end
+
+00:10:57.520 --> 00:10:59.520
+And they put it directly
+
+00:10:59.520 --> 00:11:01.520
+They have put it directly
+
+00:11:01.520 --> 00:11:03.520
+But here
+
+00:11:03.520 --> 00:11:05.520
+This is the list of list data
+
+00:11:05.520 --> 00:11:07.520
+This is the string list of list
+
+00:11:07.520 --> 00:11:09.520
+Anyways I will do one more
+
+00:11:09.520 --> 00:11:11.520
+If I give you a chance to update
+
+00:11:11.520 --> 00:11:13.520
+Your list comprehension
+
+00:11:13.520 --> 00:11:15.520
+I will write here
+
+00:11:15.520 --> 00:11:19.520
+If length of i is not equals to 0
+
+00:11:19.520 --> 00:11:21.520
+If this happens
+
+00:11:21.520 --> 00:11:23.520
+Your last two are coming
+
+00:11:23.520 --> 00:11:25.520
+Deepak, your last two were empty
+
+00:11:25.520 --> 00:11:27.520
+They will be fine
+
+00:11:27.520 --> 00:11:31.520
+So here your heart will reach you
+
+00:11:31.520 --> 00:11:33.520
+Deepak
+
+00:11:33.520 --> 00:11:35.520
+Like I can't do it
+
+00:11:35.520 --> 00:11:37.520
+I have logged out for some reason
+
+00:11:37.520 --> 00:11:39.520
+And then health solution
+
+00:11:39.520 --> 00:11:41.520
+Let's see the solution of health
+
+00:11:41.520 --> 00:11:43.520
+Is the solution of health healthy or not
+
+00:11:43.520 --> 00:11:45.520
+And here
+
+00:11:45.520 --> 00:11:47.520
+They have given me the output
+
+00:11:47.520 --> 00:11:49.520
+I have python interpreter
+
+00:11:49.520 --> 00:11:51.520
+And it is free
+
+00:11:51.520 --> 00:11:53.520
+So I will take out its output
+
+00:11:53.520 --> 00:11:55.520
+They gave me the output
+
+00:11:55.520 --> 00:11:57.520
+They have given me the output
+
+00:11:57.520 --> 00:11:59.520
+They have given me the output
+
+00:11:59.520 --> 00:12:01.520
+They have given me the output
+
+00:12:01.520 --> 00:12:03.520
+They have given me python request
+
+00:12:03.520 --> 00:12:05.520
+What have you done
+
+00:12:05.520 --> 00:12:07.520
+Why did you give me three
+
+00:12:07.520 --> 00:12:09.520
+I don't know what have you done
+
+00:12:09.520 --> 00:12:11.520
+And allowed redirect stroke
+
+00:12:11.520 --> 00:12:13.520
+You have done r.content
+
+00:12:13.520 --> 00:12:15.520
+And after doing r.content
+
+00:12:15.520 --> 00:12:17.520
+You have done it in read mode
+
+00:12:17.520 --> 00:12:19.520
+Where have you done pickle
+
+00:12:19.520 --> 00:12:21.520
+I hope you have seen the video health
+solution
+
+00:12:21.520 --> 00:12:23.520
+Your name
+
+00:12:23.520 --> 00:12:25.520
+So if you have seen this video
+
+00:12:25.520 --> 00:12:27.520
+Then you will understand
+
+00:12:27.520 --> 00:12:29.520
+How pickle goes
+
+00:12:29.520 --> 00:12:31.520
+I will tell you to learn how to pickle
+
+00:12:31.520 --> 00:12:33.520
+And make the solution
+
+00:12:33.520 --> 00:12:35.520
+Again submit me
+
+00:12:35.520 --> 00:12:37.520
+In the comment section
+
+00:12:37.520 --> 00:12:39.520
+I will like to see
+
+00:12:39.520 --> 00:12:41.520
+And I will give you if you give
+
+00:12:41.520 --> 00:12:43.520
+So this is a special offer for you
+
+00:12:43.520 --> 00:12:45.520
+Deepak Tiwari
+
+00:12:45.520 --> 00:12:47.520
+Anish Jain
+
+00:12:47.520 --> 00:12:49.520
+Ram Krishna
+
+00:12:49.520 --> 00:12:51.520
+These four people have solved
+
+00:12:51.520 --> 00:12:53.520
+And I have given them my heart
+
+00:12:53.520 --> 00:12:55.520
+So my heart is so big
+
+00:12:55.520 --> 00:12:57.520
+I have told you through this video
+
+00:12:57.520 --> 00:12:59.520
+And I have also told you the solution
+
+00:12:59.520 --> 00:13:01.520
+I hope you have given the link
+
+00:13:01.520 --> 00:13:03.520
+In the playlist and description
+
+00:13:03.520 --> 00:13:05.520
+I have given
+
+00:13:05.520 --> 00:13:07.520
+You must have followed
+
+00:13:07.520 --> 00:13:09.520
+I don't know what have I done in mouse
+wheel
+
+00:13:09.520 --> 00:13:11.520
+When I click on mouse wheel
+
+00:13:11.520 --> 00:13:13.520
+I don't know if you will click on mouse
+wheel
+
+00:13:13.520 --> 00:13:15.520
+Then it opens in new tab
+
+00:13:15.520 --> 00:13:17.520
+But for me when I open in new tab
+
+00:13:17.520 --> 00:13:19.520
+Sometimes two opens
+
+00:13:19.520 --> 00:13:21.520
+But sometimes when I click
+
+00:13:21.520 --> 00:13:23.520
+Then one or two opens
+
+00:13:23.520 --> 00:13:25.520
+So I don't know why
+
+00:13:25.520 --> 00:13:27.520
+If anyone knows
+
+00:13:27.520 --> 00:13:29.520
+Then tell me
+
+00:13:29.520 --> 00:13:31.520
+I will fix the mouse
+
+00:13:31.520 --> 00:13:33.520
+So I hope you will like this video
+
+00:13:33.520 --> 00:13:35.520
+In the comment section
+
+00:13:35.520 --> 00:13:37.520
+Tell me who is excited for the solution
+
+00:13:37.520 --> 00:13:39.520
+For the next exercise
+
+00:13:39.520 --> 00:13:41.520
+The number of people will be given
+
+00:13:41.520 --> 00:13:43.520
+This offer is only for you
+
+00:13:43.520 --> 00:13:45.520
+Until January 31st, 2019
+
+00:13:45.520 --> 00:13:47.520
+So the number of people
+
+00:13:47.520 --> 00:13:49.520
+Avail this offer
+
+00:13:49.520 --> 00:13:51.520
+Limited edition offer
+
+00:13:51.520 --> 00:13:53.520
+So that's all for now
+
+00:13:53.520 --> 00:13:55.520
+Thank you so much for watching this video
+
+00:13:55.520 --> 00:13:57.520
+And I will see you next time

@@ -1,0 +1,1098 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.842
+Welcome back to the Python Programming
+Series and in today's video we are going
+
+00:00:04.842 --> 00:00:08.300
+to talk about comments, print statements
+and escape sequence characters.
+
+00:00:13.470 --> 00:00:17.115
+What are the comments and print statements
+that I have told you, but I have extended
+
+00:00:17.115 --> 00:00:18.710
+it a little bit in that video.
+
+00:00:18.710 --> 00:00:21.470
+And the escape sequence character is a
+very important thing.
+
+00:00:21.470 --> 00:00:25.498
+So I will go to practice a little bit in
+the computer and I will tell you what it
+
+00:00:25.498 --> 00:00:25.898
+is.
+
+00:00:25.908 --> 00:00:30.206
+So guys, I have come to my computer and I
+will tell you what kind of print
+
+00:00:30.206 --> 00:00:30.606
+statement,
+
+00:00:30.616 --> 00:00:34.470
+escape sequence characters and single
+multi line comments work.
+
+00:00:34.470 --> 00:00:36.470
+We are going to finish this topic very
+quickly.
+
+00:00:36.470 --> 00:00:40.106
+So guys, before we move on to this video,
+if you haven't subscribed to this channel
+
+00:00:40.106 --> 00:00:41.470
+yet and haven't liked this video,
+
+00:00:41.470 --> 00:00:43.470
+then please do it. It makes me motivated.
+
+00:00:43.470 --> 00:00:48.470
+And you will get to see more videos like
+this, if you do so, kindly support.
+
+00:00:48.470 --> 00:00:52.470
+Now I will open my PyCharm without wasting
+my time.
+
+00:00:52.470 --> 00:00:56.470
+As you can see, I am just invoking the
+PyCharm that we have installed.
+
+00:00:56.470 --> 00:00:58.470
+If you are in Windows 10, then there will
+be a similar procedure.
+
+00:00:58.470 --> 00:01:03.192
+If you are in Windows 7 or any other
+operating system, then I hope you will do
+
+00:01:03.192 --> 00:01:03.592
+adjustments.
+
+00:01:03.602 --> 00:01:06.470
+If there is any problem, then there is a
+comment section.
+
+00:01:06.470 --> 00:01:09.470
+As a result, I have made a project called
+firstproject.
+
+00:01:09.470 --> 00:01:11.470
+I will cancel it because I don't want to
+open that project.
+
+00:01:11.470 --> 00:01:16.192
+If you open that project, then you simply
+have to go to the file and close the
+
+00:01:16.192 --> 00:01:16.592
+project.
+
+00:01:16.602 --> 00:01:17.470
+Let me show you how.
+
+00:01:17.470 --> 00:01:21.470
+For now, I will create a new project and I
+will write the name of that project here.
+
+00:01:21.470 --> 00:01:23.470
+Python Tudes.
+
+00:01:23.470 --> 00:01:26.470
+That will make it a new project and all
+the code will be organized.
+
+00:01:26.470 --> 00:01:30.891
+Now you will see that in the previous
+video, my Python 3.7 interpreter was
+
+00:01:30.891 --> 00:01:32.470
+selected as an existing interpreter.
+
+00:01:32.470 --> 00:01:35.470
+If I click on that, then how will it come
+like this?
+
+00:01:35.470 --> 00:01:37.470
+If I click on create, then look at this.
+
+00:01:37.470 --> 00:01:40.470
+My Python interpreter has been invoked.
+
+00:01:40.470 --> 00:01:42.470
+Things have been set perfectly.
+
+00:01:42.470 --> 00:01:46.012
+Now what happens is, if you want to close
+the project, then you can click on the
+
+00:01:46.012 --> 00:01:47.470
+file and click on the closed project.
+
+00:01:47.470 --> 00:01:49.470
+And that project will be closed.
+
+00:01:49.470 --> 00:01:53.259
+If you want to open it, then simply click
+on the name of that project and it will
+
+00:01:53.259 --> 00:01:53.659
+open.
+
+00:01:53.669 --> 00:01:54.470
+As simple as that.
+
+00:01:54.470 --> 00:01:58.220
+What I will do here is that because of our
+Python programming card, tutorial number
+
+00:01:58.220 --> 00:01:58.620
+6.
+
+00:01:58.630 --> 00:02:01.470
+I will make a file named tudes6.py.
+
+00:02:01.470 --> 00:02:04.470
+And we will do all the coding in the file
+named tudes6.py.
+
+00:02:04.470 --> 00:02:07.470
+Now because our early stage of writing a
+Python code,
+
+00:02:07.470 --> 00:02:10.470
+First of all, I will tell you about the
+comments.
+
+00:02:10.470 --> 00:02:14.470
+If I had told you in the previous video,
+if I write a print hello world here,
+
+00:02:14.470 --> 00:02:17.470
+then I will write print subscribe now.
+
+00:02:17.470 --> 00:02:20.470
+And by right-clicking it, I click on run.
+
+00:02:20.470 --> 00:02:22.470
+So you see here, subscribe now is printed.
+
+00:02:22.470 --> 00:02:25.470
+Now if I write here, subscribe code
+without any delay.
+
+00:02:25.470 --> 00:02:29.220
+And if I run it by right-clicking it, then
+see here, subscribe code without any
+
+00:02:29.220 --> 00:02:29.620
+delay.
+
+00:02:29.630 --> 00:02:32.470
+So as soon as I write it, it comes here.
+
+00:02:32.470 --> 00:02:35.470
+Now if you believe me, I am working on
+this code.
+
+00:02:35.470 --> 00:02:37.470
+And believe me, a person named Rohan is
+also working on this code.
+
+00:02:37.470 --> 00:02:40.470
+And I want to leave it when I work.
+
+00:02:40.470 --> 00:02:42.470
+It is not necessary that my code will be
+of the same line.
+
+00:02:43.470 --> 00:02:46.470
+And believe me, I want to tell Rohan that
+
+00:02:46.470 --> 00:02:48.470
+Brother, you should be careful.
+
+00:02:48.470 --> 00:02:50.470
+Don't do something like this.
+
+00:02:50.470 --> 00:02:53.470
+Believe me, I write that please don't
+remove this line.
+
+00:02:53.470 --> 00:02:54.470
+I want to write here.
+
+00:02:54.470 --> 00:02:58.470
+I want to write here, please don't remove
+this line.
+
+00:02:58.470 --> 00:03:01.470
+Now if I write in between the code, then
+the problem will be solved.
+
+00:03:01.470 --> 00:03:03.470
+Because this will obviously make an error.
+
+00:03:03.470 --> 00:03:06.470
+As you can see, it is saying that this is
+invalid syntax.
+
+00:03:06.470 --> 00:03:08.470
+So I will use the comments here.
+
+00:03:08.470 --> 00:03:10.470
+Now what is the comment?
+
+00:03:10.470 --> 00:03:13.470
+These are the lines that your python
+interpreter ignores.
+
+00:03:13.470 --> 00:03:16.470
+And to indicate the comment, I will put a
+hash in python.
+
+00:03:16.470 --> 00:03:18.470
+As you can see here, I have put a hash.
+
+00:03:18.470 --> 00:03:21.470
+And here it has taken as a comment this
+thing.
+
+00:03:21.470 --> 00:03:24.470
+Now if I write it right-clicking it, then
+I will write run-dude 6-fit.
+
+00:03:24.470 --> 00:03:27.470
+So you see here, subscribe code without
+any delay.
+
+00:03:27.470 --> 00:03:29.470
+And it is not doing any error-throw.
+
+00:03:29.470 --> 00:03:31.470
+So this is our single line comment.
+
+00:03:31.470 --> 00:03:34.470
+And what happens now is that sometimes we
+have to write too much.
+
+00:03:34.470 --> 00:03:36.470
+Believe me, I want to write like this.
+
+00:03:36.470 --> 00:03:38.470
+Believe me, I want to put an article.
+
+00:03:38.470 --> 00:03:40.470
+Believe me, I want to write something big.
+
+00:03:40.470 --> 00:03:42.470
+So I will put a hash in every line.
+
+00:03:42.470 --> 00:03:44.470
+No, I will not put a hash in every line.
+
+00:03:44.470 --> 00:03:47.470
+I have another way to ignore multiple
+lines.
+
+00:03:47.470 --> 00:03:51.470
+Suppose here I write multi-line ignore
+now.
+
+00:03:51.470 --> 00:03:53.470
+Ignore and after that I write now.
+
+00:03:53.470 --> 00:03:57.470
+As soon as I click on run, then you see
+here it will make an error.
+
+00:03:57.470 --> 00:03:59.470
+Because this is the 4th line.
+
+00:03:59.470 --> 00:04:03.470
+Now I want to make a multi-line comment.
+
+00:04:03.470 --> 00:04:05.470
+So to do this, I will have to do
+something.
+
+00:04:05.470 --> 00:04:10.470
+To make this a multi-line comment, I will
+simply have to put triple quotes here.
+
+00:04:10.470 --> 00:04:15.470
+And after putting triple quotes, I will
+also close it with triple quotes.
+
+00:04:15.470 --> 00:04:17.470
+So you see what I am doing here.
+
+00:04:17.470 --> 00:04:21.470
+Now as soon as I put a triple quote here,
+then what does my pijam do here?
+
+00:04:21.470 --> 00:04:24.470
+It automatically helps me to complete it
+automatically.
+
+00:04:24.470 --> 00:04:26.470
+Let me tell you what I said.
+
+00:04:26.470 --> 00:04:29.470
+As soon as I put a triple quote here, it
+also closes along with it.
+
+00:04:29.470 --> 00:04:34.470
+Now if I write this as a comment, or I
+will do anything like this.
+
+00:04:34.470 --> 00:04:38.470
+Then you see here, as soon as I write this
+as a comment,
+
+00:04:38.470 --> 00:04:42.470
+then you see here it is writing subscribe
+code with Harry now and nothing else.
+
+00:04:42.470 --> 00:04:44.470
+This is my multi-line comment.
+
+00:04:44.470 --> 00:04:46.470
+I have made some wrong spellings here.
+
+00:04:46.470 --> 00:04:49.470
+So I will call it C-O-M-E-N-T.
+
+00:04:49.470 --> 00:04:53.470
+And this multi-line ignore now is a
+multi-line comment.
+
+00:04:53.470 --> 00:04:54.470
+There can be something else here.
+
+00:04:54.470 --> 00:04:56.470
+And it could have been any other line.
+
+00:04:56.470 --> 00:04:58.470
+I will show it to you once again.
+
+00:04:58.470 --> 00:05:01.470
+So you see here it is writing subscribe
+code with Harry now.
+
+00:05:01.470 --> 00:05:04.470
+Now if I put another print statement along
+with it,
+
+00:05:04.470 --> 00:05:06.470
+I will make a multi-line comment here.
+
+00:05:06.470 --> 00:05:10.470
+I write this as a multi-line comment.
+
+00:05:10.470 --> 00:05:12.470
+And this too because it is a multi-line
+comment.
+
+00:05:12.470 --> 00:05:14.470
+So I will put a new line here.
+
+00:05:14.470 --> 00:05:16.470
+By the way, this comment is also enough.
+
+00:05:16.470 --> 00:05:19.470
+And you can write something like this if
+you write a long comment.
+
+00:05:19.470 --> 00:05:21.470
+And if you don't know what the comment is,
+
+00:05:21.470 --> 00:05:24.470
+then the comment is simply that line which
+you want to ignore in Python.
+
+00:05:24.470 --> 00:05:27.470
+Now if I put a new print statement here,
+
+00:05:27.470 --> 00:05:30.470
+I will write here that you should like the
+video too.
+
+00:05:30.470 --> 00:05:31.470
+Suppose I write something like this.
+
+00:05:31.470 --> 00:05:34.470
+Brother, video, like it too.
+
+00:05:34.470 --> 00:05:36.470
+Now if I run it correctly,
+
+00:05:36.470 --> 00:05:38.470
+then you can see the brother's line is
+coming in the new line.
+
+00:05:38.470 --> 00:05:41.470
+Now look, it has automatically added a new
+line.
+
+00:05:41.470 --> 00:05:43.470
+Like I have put a new print statement.
+
+00:05:43.470 --> 00:05:46.470
+Now if you want this new statement not to
+come.
+
+00:05:46.470 --> 00:05:50.470
+After every print, you see here a new new
+line has been added.
+
+00:05:50.470 --> 00:05:52.470
+After this line, a new line has been
+added.
+
+00:05:52.470 --> 00:05:54.470
+That is why this other statement came
+down.
+
+00:05:54.470 --> 00:05:56.470
+Now if I want this new line not to be
+added,
+
+00:05:56.470 --> 00:05:58.470
+then what will I do here?
+
+00:05:58.470 --> 00:06:02.470
+I will write here, comma and is equal to
+blank.
+
+00:06:02.470 --> 00:06:04.470
+That is, don't connect anything at the end
+of this.
+
+00:06:04.470 --> 00:06:06.470
+What should I connect at the end of this?
+
+00:06:06.470 --> 00:06:08.470
+I will connect blank, that is, don't
+connect anything.
+
+00:06:08.470 --> 00:06:10.470
+I will run it correctly and then you will
+know.
+
+00:06:10.470 --> 00:06:13.470
+Look here, this print statement has ended.
+
+00:06:13.470 --> 00:06:17.470
+And after that, the second print statement
+has started.
+
+00:06:17.470 --> 00:06:20.470
+Now if I write comma here,
+
+00:06:20.470 --> 00:06:22.470
+I will show you by running.
+
+00:06:22.470 --> 00:06:23.470
+See here comma has come.
+
+00:06:23.470 --> 00:06:25.470
+Now if I write something else here,
+
+00:06:25.470 --> 00:06:27.470
+Suppose I have written a joker here.
+
+00:06:27.470 --> 00:06:29.470
+I will run it correctly.
+
+00:06:29.470 --> 00:06:31.470
+After this print statement, there will be
+a joker here.
+
+00:06:31.470 --> 00:06:32.470
+You can see.
+
+00:06:32.470 --> 00:06:34.470
+So whatever you write, it will come.
+
+00:06:34.470 --> 00:06:36.470
+And if you want something not to come,
+
+00:06:36.470 --> 00:06:38.470
+then you should blank this end.
+
+00:06:38.470 --> 00:06:40.470
+If I do space, then space will come.
+
+00:06:40.470 --> 00:06:44.470
+So you can put anything in your mind at
+the end of any print statement.
+
+00:06:44.470 --> 00:06:47.470
+And by default, this end is a new line
+character.
+
+00:06:47.470 --> 00:06:50.470
+I will tell you about the new line
+character in a while.
+
+00:06:50.470 --> 00:06:52.470
+Now I will show you one more thing.
+
+00:06:52.470 --> 00:06:55.470
+Suppose I have put these two print
+statements.
+
+00:06:55.470 --> 00:06:59.470
+I want to write these two print statements
+from one print statement.
+
+00:06:59.470 --> 00:07:00.470
+So what will I do?
+
+00:07:00.470 --> 00:07:01.470
+I will cut it from here.
+
+00:07:01.470 --> 00:07:04.470
+After cutting it, I will cut it first.
+
+00:07:04.470 --> 00:07:06.470
+And I will paste it here.
+
+00:07:06.470 --> 00:07:08.470
+And I will put one more comma here.
+
+00:07:08.470 --> 00:07:10.470
+I will zoom out so that you can see the
+whole code.
+
+00:07:10.470 --> 00:07:12.470
+Now I will remove this print statement
+from the other one.
+
+00:07:12.470 --> 00:07:14.470
+So you see, this also works.
+
+00:07:14.470 --> 00:07:16.470
+Like I am running it.
+
+00:07:16.470 --> 00:07:18.470
+See here exactly one thing has come here.
+
+00:07:18.470 --> 00:07:20.470
+And the end is equal to this.
+
+00:07:20.470 --> 00:07:22.470
+Now it has connected to space.
+
+00:07:22.470 --> 00:07:24.470
+Now suppose I remove this end is equal to
+this.
+
+00:07:24.470 --> 00:07:26.470
+And run it again.
+
+00:07:26.470 --> 00:07:28.470
+So by default it has connected to space.
+
+00:07:28.470 --> 00:07:30.470
+So keep one thing in mind.
+
+00:07:30.470 --> 00:07:32.470
+If I write the next print statement.
+
+00:07:32.470 --> 00:07:34.470
+That means what is going to come at the
+end of a print statement.
+
+00:07:34.470 --> 00:07:36.470
+That new line character will come.
+
+00:07:36.470 --> 00:07:38.470
+But if I put comma here, then there will
+be space.
+
+00:07:38.470 --> 00:07:41.470
+You have to keep this thing in mind.
+
+00:07:41.470 --> 00:07:43.470
+Like I will tell you by doing it.
+
+00:07:43.470 --> 00:07:45.470
+If I write a print here.
+
+00:07:45.470 --> 00:07:47.470
+And write the next line here.
+
+00:07:47.470 --> 00:07:49.470
+It will automatically come in the next
+line.
+
+00:07:49.470 --> 00:07:51.470
+This is the second print statement.
+
+00:07:51.470 --> 00:07:53.470
+You can see it here.
+
+00:07:53.470 --> 00:07:55.470
+So you can experiment with all these
+things.
+
+00:07:55.470 --> 00:07:57.470
+I want you to do it yourself.
+
+00:07:57.470 --> 00:07:59.470
+And you will understand more.
+
+00:07:59.470 --> 00:08:01.470
+You can put the code in the description.
+
+00:08:01.470 --> 00:08:03.470
+You can write the code.
+
+00:08:03.470 --> 00:08:05.470
+And I am not writing any big code.
+
+00:08:05.470 --> 00:08:07.470
+But if I write a big code in the coming
+time.
+
+00:08:07.470 --> 00:08:09.470
+Even then you will get all the code.
+
+00:08:09.470 --> 00:08:11.470
+So don't worry.
+
+00:08:11.470 --> 00:08:13.470
+You will get all the code.
+
+00:08:13.470 --> 00:08:15.470
+I will put the link in the description.
+
+00:08:15.470 --> 00:08:17.470
+Or I will put it in the print comment.
+
+00:08:17.470 --> 00:08:19.470
+So this is the end of the print statement.
+
+00:08:19.470 --> 00:08:21.470
+And is equal to 2.
+
+00:08:21.470 --> 00:08:23.470
+Now I will tell you one thing.
+
+00:08:23.470 --> 00:08:25.470
+I will comment these two lines.
+
+00:08:25.470 --> 00:08:27.470
+And I am writing the comment so that I can
+give you the code.
+
+00:08:27.470 --> 00:08:29.470
+Now if I write a new print statement.
+
+00:08:29.470 --> 00:08:31.470
+And in that print statement.
+
+00:08:31.470 --> 00:08:33.470
+I will write escape.
+
+00:08:33.470 --> 00:08:35.470
+Suppose I write escape.
+
+00:08:35.470 --> 00:08:37.470
+And I want or leave the escape.
+
+00:08:37.470 --> 00:08:39.470
+I want to write a path.
+
+00:08:39.470 --> 00:08:41.470
+I say that my python is installed.
+
+00:08:41.470 --> 00:08:43.470
+And I write backslash.
+
+00:08:43.470 --> 00:08:45.470
+And after that I write Harry.
+
+00:08:45.470 --> 00:08:47.470
+Let's see if it will be printed or not.
+
+00:08:47.470 --> 00:08:49.470
+As soon as I will try to print it.
+
+00:08:49.470 --> 00:08:51.470
+It will be printed very easily.
+
+00:08:51.470 --> 00:08:53.470
+So you can see.
+
+00:08:53.470 --> 00:08:55.470
+Now if this is not Harry's place.
+
+00:08:55.470 --> 00:08:57.470
+Then what would have happened?
+
+00:08:57.470 --> 00:08:59.470
+Then you see here we get into trouble.
+
+00:08:59.470 --> 00:09:01.470
+Then he has printed something weird.
+
+00:09:01.470 --> 00:09:03.470
+Now you are thinking why he has printed
+this.
+
+00:09:03.470 --> 00:09:05.470
+He didn't print it.
+
+00:09:05.470 --> 00:09:07.470
+He printed it because our forward slash.
+
+00:09:07.470 --> 00:09:09.470
+That completes the forward slash n.
+
+00:09:09.470 --> 00:09:11.470
+So this forward slash.
+
+00:09:11.470 --> 00:09:13.470
+If we want to put it in the string.
+
+00:09:13.470 --> 00:09:15.470
+If we can put it safely.
+
+00:09:15.470 --> 00:09:17.470
+Then we don't have to put a single.
+
+00:09:17.470 --> 00:09:19.470
+We will have to put a double.
+
+00:09:19.470 --> 00:09:21.470
+Why? Because the backward slash
+
+00:09:21.470 --> 00:09:23.470
+n is a new line character.
+
+00:09:23.470 --> 00:09:25.470
+And it is called escape sequence
+character.
+
+00:09:25.470 --> 00:09:27.470
+I will tell you what it is.
+
+00:09:27.470 --> 00:09:29.470
+Before that I will show you this.
+
+00:09:29.470 --> 00:09:31.470
+And you see our print.
+
+00:09:31.470 --> 00:09:33.470
+This was not a double slash print.
+
+00:09:33.470 --> 00:09:35.470
+I used one slash to escape.
+
+00:09:35.470 --> 00:09:37.470
+Similarly if you want a single code.
+
+00:09:37.470 --> 00:09:39.470
+Then you can't write like this.
+
+00:09:39.470 --> 00:09:41.470
+Suppose you want a double code here.
+
+00:09:41.470 --> 00:09:43.470
+Then you can't write like this.
+
+00:09:43.470 --> 00:09:45.470
+You will have to double code to escape.
+
+00:09:45.470 --> 00:09:47.470
+You will have to write backward slash
+
+00:09:47.470 --> 00:09:49.470
+and double code.
+
+00:09:49.470 --> 00:09:51.470
+Now I will run it.
+
+00:09:51.470 --> 00:09:53.470
+If you want a single code.
+
+00:09:53.470 --> 00:09:55.470
+Then you can write backward slash single
+code.
+
+00:09:55.470 --> 00:09:57.470
+Now you will run it.
+
+00:09:57.470 --> 00:09:59.470
+Then it will come like this.
+
+00:09:59.470 --> 00:10:01.470
+So you have to remember that you are using
+
+00:10:01.470 --> 00:10:03.470
+the right escape sequence character.
+
+00:10:03.470 --> 00:10:05.470
+I will tell you the name of some escape
+sequence character.
+
+00:10:05.470 --> 00:10:07.470
+First we have backslash n.
+
+00:10:07.470 --> 00:10:09.470
+It is a new line character.
+
+00:10:09.470 --> 00:10:11.470
+I will comment on it.
+
+00:10:11.470 --> 00:10:13.470
+And I will write a new print statement.
+
+00:10:13.470 --> 00:10:15.470
+And I will write print.
+
+00:10:15.470 --> 00:10:17.470
+And I will write harry is.
+
+00:10:17.470 --> 00:10:19.470
+Suppose I wrote backslash n.
+
+00:10:19.470 --> 00:10:21.470
+And after that I wrote good boy.
+
+00:10:21.470 --> 00:10:23.470
+And after that I wrote backslash t.
+
+00:10:23.470 --> 00:10:25.470
+Right click and I will run it.
+
+00:10:25.470 --> 00:10:27.470
+See harry is backslash n.
+
+00:10:27.470 --> 00:10:29.470
+Means we have new line.
+
+00:10:29.470 --> 00:10:31.470
+So it came in new line.
+
+00:10:31.470 --> 00:10:33.470
+After that after writing good boy.
+
+00:10:33.470 --> 00:10:35.470
+It means a tab.
+
+00:10:35.470 --> 00:10:37.470
+It gave a tab after a good boy.
+
+00:10:37.470 --> 00:10:39.470
+And after that I will write one.
+
+00:10:39.470 --> 00:10:41.470
+And after that I will print it.
+
+00:10:41.470 --> 00:10:43.470
+Means run the program.
+
+00:10:43.470 --> 00:10:45.470
+See there is a tab here.
+
+00:10:45.470 --> 00:10:47.470
+So we have the escape sequence characters.
+
+00:10:47.470 --> 00:10:49.470
+They are some special kind of characters.
+
+00:10:49.470 --> 00:10:51.470
+Which we can put them in the middle of the
+string.
+
+00:10:51.470 --> 00:10:53.470
+And when we put them in the middle of the
+string.
+
+00:10:53.470 --> 00:10:55.470
+So they behave in a special way.
+
+00:10:55.470 --> 00:10:57.470
+Like backslash.
+
+00:10:57.470 --> 00:10:59.470
+Means it gives us a new line.
+
+00:10:59.470 --> 00:11:01.470
+It gives us a new tab.
+
+00:11:01.470 --> 00:11:03.470
+It gives us backslash code.
+
+00:11:03.470 --> 00:11:05.470
+It gives us code.
+
+00:11:05.470 --> 00:11:07.470
+Go to google search.
+
+00:11:07.470 --> 00:11:09.470
+Write escape sequence characters.
+
+00:11:09.470 --> 00:11:11.470
+And you can write escape sequence in
+python.
+
+00:11:11.470 --> 00:11:13.470
+See here.
+
+00:11:13.470 --> 00:11:15.470
+Python 2.7 is here.
+
+00:11:15.470 --> 00:11:17.470
+I will look at python 3.
+
+00:11:17.470 --> 00:11:19.470
+You will get python's escape sequence
+characters.
+
+00:11:19.470 --> 00:11:21.470
+You can try it there.
+
+00:11:21.470 --> 00:11:23.470
+So you will get escape sequence
+characters.
+
+00:11:23.470 --> 00:11:25.470
+We have backslash p.
+
+00:11:25.470 --> 00:11:27.470
+Backslash f.
+
+00:11:27.470 --> 00:11:29.470
+Backslash n.
+
+00:11:29.470 --> 00:11:31.470
+There are a lot of them.
+
+00:11:31.470 --> 00:11:33.470
+Go and explore them.
+
+00:11:33.470 --> 00:11:35.470
+If you like this video.
+
+00:11:35.470 --> 00:11:37.470
+I want to tell you one more thing.
+
+00:11:37.470 --> 00:11:39.470
+I will come back to my pycharm.
+
+00:11:39.470 --> 00:11:41.470
+You can put your print comment here.
+
+00:11:41.470 --> 00:11:43.470
+Here after any statement.
+
+00:11:43.470 --> 00:11:45.470
+Like I am putting here.
+
+00:11:45.470 --> 00:11:47.470
+Comment after statement.
+
+00:11:47.470 --> 00:11:49.470
+And you can put comment before statement.
+
+00:11:49.470 --> 00:11:51.470
+I will run and show you.
+
+00:11:51.470 --> 00:11:53.470
+There will be no error.
+
+00:11:53.470 --> 00:11:55.470
+And if I put a comment here.
+
+00:11:55.470 --> 00:11:57.470
+I will write here.
+
+00:11:57.470 --> 00:11:59.470
+Comment before statement.
+
+00:11:59.470 --> 00:12:01.470
+So what will happen?
+
+00:12:01.470 --> 00:12:03.470
+So you can put it later.
+
+00:12:03.470 --> 00:12:05.470
+Or you can put it in a new line.
+
+00:12:05.470 --> 00:12:07.470
+Or you can put it in a new line.
+
+00:12:07.470 --> 00:12:09.470
+So you can comment like this.
+
+00:12:09.470 --> 00:12:11.470
+I will tell you here.
+
+00:12:11.470 --> 00:12:13.470
+So guys I hope that you have understood
+
+00:12:13.470 --> 00:12:17.470
+the comment, print statement and escape
+sequence characters.
+
+00:12:17.470 --> 00:12:19.470
+And I want you to like this video.
+
+00:12:19.470 --> 00:12:21.470
+And tell me in the comment section.
+
+00:12:21.470 --> 00:12:23.470
+What are the topics.
+
+00:12:23.470 --> 00:12:25.470
+Which I have told you just now.
+
+00:12:25.470 --> 00:12:27.470
+I don't think there are any topics.
+
+00:12:27.470 --> 00:12:29.470
+So please tell me.
+
+00:12:29.470 --> 00:12:31.470
+Are you going easy?
+
+00:12:31.470 --> 00:12:33.470
+Are you going medium?
+
+00:12:33.470 --> 00:12:35.470
+Are you going difficult?
+
+00:12:35.470 --> 00:12:37.470
+Do tell me in the comment section.
+
+00:12:37.470 --> 00:12:39.470
+Don't do that.
+
+00:12:39.470 --> 00:12:41.470
+So guys thank you so much for liking this
+video.
+
+00:12:41.470 --> 00:12:43.470
+Subscribe to the channel and hit the bell
+icon.
+
+00:12:43.470 --> 00:12:45.470
+So that you don't miss my videos.
+
+00:12:45.470 --> 00:12:47.470
+Thank you so much for watching this video.
+
+00:12:47.470 --> 00:12:49.470
+And I will see you next time.

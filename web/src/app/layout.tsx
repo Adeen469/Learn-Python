@@ -5,14 +5,13 @@ import { LanguageProvider } from "@/lib/i18n";
 import { Analytics } from "@vercel/analytics/next";
 import OfflineRegister from "@/components/OfflineRegister";
 import OfflineBanner from "@/components/OfflineBanner";
-import OfflineWarmer from "@/components/OfflineWarmer";
-import { VirtualTutor } from "@/components/VirtualTutor";
+import DeferredChrome from "@/components/DeferredChrome";
 import { ProgressSync } from "@/components/ProgressSync";
 import { cspMeta } from "@/lib/csp";
 
 import { SITE_URL, SITE_NAME } from "@/lib/site";
 
-const TITLE = "LP — Learn & Practice Python Offline | Interactive Python Course";
+const TITLE = "Learn Python Free — Interactive Lessons, Offline Practice";
 const DESCRIPTION =
   "Learn Python free — interactive lessons, offline practice, a built-in code editor, video courses and daily streaks. No install, works offline.";
 
@@ -55,10 +54,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/lp-logo.png",
-        width: 1535,
-        height: 1535,
-        alt: "Learn Python logo",
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Learn Python — free interactive Python lessons",
       },
     ],
   },
@@ -66,7 +65,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/lp-logo.png"],
+    images: ["/opengraph-image"],
   },
 };
 
@@ -113,8 +112,7 @@ export default async function RootLayout({
         <LanguageProvider>
           <OfflineRegister />
           <OfflineBanner />
-          <OfflineWarmer />
-          <VirtualTutor />
+          <DeferredChrome />
           <ProgressSync />
           {children}
           {/* Cookieless page-view analytics (Vercel). No-op until

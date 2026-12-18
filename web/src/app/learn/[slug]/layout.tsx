@@ -36,7 +36,16 @@ export async function generateMetadata({
   const topic = ALL_LEARN_TOPICS.find((t) => t.slug === slug);
   const lesson = await lessonFor(slug);
   const title = lesson?.title ?? topic?.title ?? slug;
-  const pageTitle = `${title} in Python — Interactive Lesson & Offline Practice | LP`;
+  const isTest = slug.includes("-test-") || slug.startsWith("python-test");
+  // Short, keyword-first, no doubled "Python" ("Python Variables in
+  // Python" was the old template bug). Test pages are noindex.
+  const base = /python/i.test(title) ? title : `Python ${title}`;
+  const long = `${base} — Examples & Practice | Learn Python`;
+  const pageTitle = isTest
+    ? `${base} Test | Learn Python`
+    : long.length <= 60
+      ? long
+      : `${base} | Learn Python`;
   const description = metaDescription(
     lesson?.description ??
       `Learn ${title} in Python — free interactive lesson with examples you can run offline in the LP code editor.`,
@@ -46,19 +55,20 @@ export async function generateMetadata({
     title: pageTitle,
     description,
     alternates: { canonical: `/learn/${slug}` },
+    ...(isTest ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       title: pageTitle,
       description,
       url,
       siteName: SITE_NAME,
       type: "article",
-      images: [{ url: "/lp-logo.png", width: 1535, height: 1535, alt: "Learn Python logo" }],
+      images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Learn Python — free interactive Python lessons" }],
     },
     twitter: {
       card: "summary_large_image",
       title: pageTitle,
       description,
-      images: ["/lp-logo.png"],
+      images: ["/opengraph-image"],
     },
   };
 }
@@ -79,13 +89,13 @@ export default async function LearnSlugLayout({
   // crawlers through generateMetadata above (meta description + OG).
   const topic = ALL_LEARN_TOPICS.find((t) => t.slug === slug);
   const title = topic?.title ?? slug;
-  const description = `Learn ${title} in Python — free interactive lesson with examples you can run offline in the LP code editor.`;
+  const description = `Learn ${/python/i.test(title) ? title : `Python ${title}`} — free interactive lesson with examples you can run offline in the LP code editor.`;
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "TechArticle",
-        headline: `${title} in Python`,
+        headline: /python/i.test(title) ? title : `Python ${title}`,
         description,
         programmingLanguage: "Python",
         isAccessibleForFree: true,

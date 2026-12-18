@@ -40,13 +40,13 @@ export async function generateMetadata({
       url,
       siteName: SITE_NAME,
       type: "website",
-      images: [{ url: "/lp-logo.png", width: 1535, height: 1535, alt: "Learn Python logo" }],
+      images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Learn Python — free interactive Python lessons" }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: ["/lp-logo.png"],
+      images: ["/opengraph-image"],
     },
   };
 }

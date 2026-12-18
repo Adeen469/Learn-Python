@@ -1,0 +1,1206 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:06.343
+In my last video, I told you about the
+basics of file I.O, i.e. why do you use
+
+00:00:06.343 --> 00:00:07.400
+files in Python?
+
+00:00:07.400 --> 00:00:09.900
+And finally, what is the reason for using
+files?
+
+00:00:09.900 --> 00:00:12.900
+What is binary mode? What is read mode?
+What is write mode?
+
+00:00:12.900 --> 00:00:16.200
+And why do we work with all these things?
+
+00:00:16.200 --> 00:00:17.700
+I told you all these things.
+
+00:00:17.700 --> 00:00:19.900
+In this video, I want to add 2-3 things.
+
+00:00:19.900 --> 00:00:24.691
+First of all, I want to add, which I did
+not tell in the last video, that the read
+
+00:00:24.691 --> 00:00:25.700
+mode is default mode.
+
+00:00:25.700 --> 00:00:29.000
+And the text mode is also default mode.
+
+00:00:29.000 --> 00:00:31.500
+Now you will know what this means.
+
+00:00:31.500 --> 00:00:33.500
+So let's do this without wasting time.
+
+00:00:33.500 --> 00:00:35.000
+Let's make a Python file here.
+
+00:00:35.000 --> 00:00:37.500
+The name of the Python file is going to be
+here.
+
+00:00:37.500 --> 00:00:39.500
+File Writing.
+
+00:00:39.500 --> 00:00:41.500
+After writing the file, what will I do
+here?
+
+00:00:41.500 --> 00:00:44.500
+I will tell you how to write in a file.
+
+00:00:44.500 --> 00:00:46.500
+Now I will make a TXT file.
+
+00:00:46.500 --> 00:00:49.500
+So I will write here and make a file.
+
+00:00:49.500 --> 00:00:52.000
+I will name it Harry.txt.
+
+00:00:52.000 --> 00:00:54.500
+I will name it Harry.txt.
+
+00:00:54.500 --> 00:00:56.500
+Now I will name it Harry.txt.
+
+00:00:56.500 --> 00:00:59.000
+I will write a truth that Harry is a good
+boy.
+
+00:00:59.000 --> 00:01:01.000
+Okay, whatever it is.
+
+00:01:01.000 --> 00:01:03.000
+Okay, I am a good boy.
+
+00:01:03.000 --> 00:01:04.500
+That's why I will write here.
+
+00:01:04.500 --> 00:01:08.000
+Harry is the king of this universe.
+
+00:01:08.000 --> 00:01:10.000
+Now I don't know if this is right or
+wrong.
+
+00:01:10.000 --> 00:01:12.000
+But I will write.
+
+00:01:12.000 --> 00:01:14.000
+After that, I will write one more thing.
+
+00:01:14.000 --> 00:01:17.000
+That Harry is very smart.
+
+00:01:17.000 --> 00:01:19.000
+I have written these 3 lines in this file.
+
+00:01:19.000 --> 00:01:23.000
+Now I will come back to my file in
+FileWriting.py.
+
+00:01:23.000 --> 00:01:26.000
+So the basic syntax of reading any file is
+
+00:01:26.000 --> 00:01:28.000
+Open.
+
+00:01:28.000 --> 00:01:30.000
+I will write the name of the file here.
+
+00:01:30.000 --> 00:01:31.000
+Harry.txt.
+
+00:01:31.000 --> 00:01:32.000
+That's it.
+
+00:01:32.000 --> 00:01:35.000
+Now if I run this open function, it will
+run properly.
+
+00:01:35.000 --> 00:01:36.000
+You can see it.
+
+00:01:36.000 --> 00:01:37.000
+But now what?
+
+00:01:37.000 --> 00:01:38.000
+Now what should I do?
+
+00:01:38.000 --> 00:01:39.000
+So what do we do?
+
+00:01:39.000 --> 00:01:41.000
+We make a FilePointer.
+
+00:01:41.000 --> 00:01:42.000
+What is FilePointer?
+
+00:01:42.000 --> 00:01:44.000
+FilePointer is returned by Open.
+
+00:01:44.000 --> 00:01:48.000
+So the function of Open is returned by
+FilePointer.
+
+00:01:48.000 --> 00:01:52.000
+After returning this pointer, we play some
+games with this pointer.
+
+00:01:52.000 --> 00:01:57.000
+After playing that game, we can do our
+desired things.
+
+00:01:57.000 --> 00:02:02.000
+So if I write content is equal to f.read,
+which is a function.
+
+00:02:02.000 --> 00:02:04.000
+And then print this content.
+
+00:02:04.000 --> 00:02:08.000
+Then you can see here that I can read this
+file very easily.
+
+00:02:08.000 --> 00:02:10.000
+The content of this file has come here.
+
+00:02:10.000 --> 00:02:12.000
+But here I would like to mention one more
+thing.
+
+00:02:12.000 --> 00:02:17.000
+If you have opened any file here, then you
+will have to close it.
+
+00:02:17.000 --> 00:02:19.000
+It is a very good practice to close that
+file.
+
+00:02:19.000 --> 00:02:20.000
+I will tell you why.
+
+00:02:20.000 --> 00:02:22.000
+Suppose you came to my house.
+
+00:02:22.000 --> 00:02:24.000
+You said that you are very hungry.
+
+00:02:24.000 --> 00:02:25.000
+Eat something.
+
+00:02:25.000 --> 00:02:26.000
+I told you to do one thing.
+
+00:02:26.000 --> 00:02:28.000
+Go to my fridge and keep something there.
+
+00:02:28.000 --> 00:02:30.000
+And some Pepsi bottles are lying there.
+
+00:02:30.000 --> 00:02:31.000
+Go and take them.
+
+00:02:31.000 --> 00:02:34.000
+And if you open that refrigerator.
+
+00:02:34.000 --> 00:02:37.000
+And after drinking your Pepsi, you will
+leave the door of the refrigerator open.
+
+00:02:37.000 --> 00:02:39.000
+So will I leave you alive?
+
+00:02:39.000 --> 00:02:40.000
+Answer this question.
+
+00:02:40.000 --> 00:02:41.000
+Not at all.
+
+00:02:41.000 --> 00:02:42.000
+I will not leave you.
+
+00:02:42.000 --> 00:02:46.000
+Because if you have opened the door of the
+refrigerator, then you have to close it.
+
+00:02:46.000 --> 00:02:47.000
+It becomes a responsibility.
+
+00:02:47.000 --> 00:02:49.000
+Similarly, if you open a file with it.
+
+00:02:49.000 --> 00:02:50.000
+You can also do it.
+
+00:02:50.000 --> 00:02:52.000
+You can eat Pepsi, drink it, throw it.
+
+00:02:52.000 --> 00:02:54.000
+But you have to close the door of the
+refrigerator.
+
+00:02:54.000 --> 00:02:55.000
+Like you understand.
+
+00:02:55.000 --> 00:02:57.000
+Now if I come here in technical terms and
+reason.
+
+00:02:57.000 --> 00:02:59.000
+Then it happens that if we open a file.
+
+00:02:59.000 --> 00:03:03.000
+So whatever resources we need to deal with
+after opening that file.
+
+00:03:03.000 --> 00:03:05.000
+We want to free that.
+
+00:03:05.000 --> 00:03:07.000
+And if someone wants to read another
+program on that file.
+
+00:03:07.000 --> 00:03:09.000
+Then he can do it.
+
+00:03:09.000 --> 00:03:11.000
+So that is why we do it.
+
+00:03:11.000 --> 00:03:12.000
+We should close the file.
+
+00:03:12.000 --> 00:03:13.000
+It is a good practice.
+
+00:03:13.000 --> 00:03:18.000
+And if you do it, then your programs will
+behave as expected.
+
+00:03:18.000 --> 00:03:20.000
+So this was a basic program.
+
+00:03:20.000 --> 00:03:25.000
+Which tells us how we can read the content
+of the file.
+
+00:03:25.000 --> 00:03:28.000
+Now assume that I have not specified the
+mode here.
+
+00:03:28.000 --> 00:03:31.000
+I have not done anything in the previous
+video.
+
+00:03:31.000 --> 00:03:36.000
+Like I have told you that the read mode is
+the default mode.
+
+00:03:36.000 --> 00:03:38.000
+So if I want to read a file.
+
+00:03:38.000 --> 00:03:39.000
+Now I will write R here.
+
+00:03:39.000 --> 00:03:43.000
+The second argument of our open function
+is the mode.
+
+00:03:43.000 --> 00:03:44.000
+Which mode do you want to open?
+
+00:03:44.000 --> 00:03:47.000
+Now if I do R, then my output is not going
+to change here.
+
+00:03:47.000 --> 00:03:50.000
+Now the R here can be in binary form.
+
+00:03:50.000 --> 00:03:51.000
+Or it can be in text form.
+
+00:03:51.000 --> 00:03:52.000
+If I do RB here.
+
+00:03:52.000 --> 00:03:53.000
+I mean I am doing it.
+
+00:03:53.000 --> 00:03:55.000
+Now see what is going to happen here.
+
+00:03:55.000 --> 00:03:56.000
+As soon as I do it.
+
+00:03:56.000 --> 00:03:58.000
+So this is a binary form.
+
+00:03:58.000 --> 00:03:59.000
+It has read it.
+
+00:03:59.000 --> 00:04:00.000
+It has read it in a binary form.
+
+00:04:00.000 --> 00:04:01.000
+It is a binary string.
+
+00:04:01.000 --> 00:04:03.000
+It has written B here.
+
+00:04:03.000 --> 00:04:05.000
+But the default is not binary.
+
+00:04:05.000 --> 00:04:06.000
+The default is our text mode.
+
+00:04:06.000 --> 00:04:07.000
+So RT.
+
+00:04:07.000 --> 00:04:09.000
+So the RT mode is our default.
+
+00:04:09.000 --> 00:04:12.000
+And see if I write it in RT mode or not.
+
+00:04:12.000 --> 00:04:13.000
+The thing is going to read it.
+
+00:04:13.000 --> 00:04:16.000
+Now I am going to tell you one or two
+things here.
+
+00:04:16.000 --> 00:04:17.000
+The thing is that.
+
+00:04:17.000 --> 00:04:19.000
+For example I have taken AbdoTread in the
+content.
+
+00:04:19.000 --> 00:04:21.000
+If I do AbdoTread3.
+
+00:04:21.000 --> 00:04:22.000
+Then run it.
+
+00:04:22.000 --> 00:04:25.000
+See here it has read three characters.
+
+00:04:25.000 --> 00:04:27.000
+And after that I am going to run this
+function again.
+
+00:04:27.000 --> 00:04:30.000
+Meaning content is equal to this.
+
+00:04:30.000 --> 00:04:31.000
+If I write it like this.
+
+00:04:31.000 --> 00:04:33.000
+So it will not give me the same result.
+
+00:04:33.000 --> 00:04:35.000
+I will tell you what I mean.
+
+00:04:35.000 --> 00:04:36.000
+As soon as I run it.
+
+00:04:36.000 --> 00:04:38.000
+So first it will read three characters.
+
+00:04:38.000 --> 00:04:40.000
+After that it will read the next three
+characters.
+
+00:04:40.000 --> 00:04:42.000
+In fact it has read three characters.
+
+00:04:42.000 --> 00:04:44.000
+The last character is blank.
+
+00:04:44.000 --> 00:04:46.000
+Meaning it has read this.
+
+00:04:46.000 --> 00:04:47.000
+HRRY.
+
+00:04:47.000 --> 00:04:48.000
+First it has read this.
+
+00:04:48.000 --> 00:04:50.000
+After that it has read RY and SPACE.
+
+00:04:50.000 --> 00:04:51.000
+So here you are not confused.
+
+00:04:51.000 --> 00:04:52.000
+This is a space after RY.
+
+00:04:52.000 --> 00:04:53.000
+So three characters are here.
+
+00:04:53.000 --> 00:04:54.000
+And three characters are here.
+
+00:04:54.000 --> 00:04:55.000
+It has read this.
+
+00:04:55.000 --> 00:04:56.000
+So as soon as I run this function.
+
+00:04:56.000 --> 00:04:58.000
+The characters will read it.
+
+00:04:58.000 --> 00:05:00.000
+Now let me run 344 and 344 here.
+
+00:05:00.000 --> 00:05:02.000
+So what will happen then.
+
+00:05:02.000 --> 00:05:04.000
+344 is not in this file.
+
+00:05:04.000 --> 00:05:06.000
+Or if I write a big number.
+
+00:05:06.000 --> 00:05:08.000
+There are not so many characters in this
+file.
+
+00:05:08.000 --> 00:05:09.000
+So what will happen.
+
+00:05:09.000 --> 00:05:11.000
+In this same function.
+
+00:05:11.000 --> 00:05:14.000
+It will dump all the characters.
+
+00:05:14.000 --> 00:05:16.000
+And it will ignore it.
+
+00:05:16.000 --> 00:05:18.000
+Meaning it will not print anything else.
+
+00:05:18.000 --> 00:05:20.000
+So if I write something like this.
+
+00:05:20.000 --> 00:05:21.000
+One.
+
+00:05:21.000 --> 00:05:22.000
+And after that I put comma.
+
+00:05:22.000 --> 00:05:24.000
+And here I write two.
+
+00:05:24.000 --> 00:05:26.000
+And let's see what is printed in two.
+
+00:05:26.000 --> 00:05:28.000
+And after that I put comma like this.
+
+00:05:28.000 --> 00:05:29.000
+And I will run it.
+
+00:05:29.000 --> 00:05:31.000
+So here you can see that after two.
+
+00:05:31.000 --> 00:05:32.000
+It has not printed anything.
+
+00:05:32.000 --> 00:05:33.000
+It has ignored it.
+
+00:05:33.000 --> 00:05:35.000
+Meaning it is completely blank.
+
+00:05:35.000 --> 00:05:37.000
+So this is what I wanted to tell you.
+
+00:05:37.000 --> 00:05:40.000
+So if you leave blank function.
+
+00:05:40.000 --> 00:05:41.000
+Then what will happen.
+
+00:05:41.000 --> 00:05:43.000
+It will not give any argument to it.
+
+00:05:43.000 --> 00:05:44.000
+So what will happen.
+
+00:05:44.000 --> 00:05:46.000
+It will dump all the file content.
+
+00:05:46.000 --> 00:05:48.000
+I will write it back.
+
+00:05:48.000 --> 00:05:50.000
+And if you give any argument in it.
+
+00:05:50.000 --> 00:05:51.000
+Give any number.
+
+00:05:51.000 --> 00:05:53.000
+Then it will read all the characters.
+
+00:05:53.000 --> 00:05:55.000
+So I will print content.
+
+00:05:55.000 --> 00:05:56.000
+And f dot read.
+
+00:05:56.000 --> 00:05:57.000
+And f dot.
+
+00:05:57.000 --> 00:05:58.000
+Sorry.
+
+00:05:58.000 --> 00:05:59.000
+Print content.
+
+00:05:59.000 --> 00:06:00.000
+So what will happen.
+
+00:06:00.000 --> 00:06:01.000
+All this content will be printed.
+
+00:06:01.000 --> 00:06:03.000
+And you have to close f dot.
+
+00:06:03.000 --> 00:06:04.000
+Because you have not closed the fridge.
+
+00:06:04.000 --> 00:06:06.000
+So your friend will not leave you.
+
+00:06:06.000 --> 00:06:08.000
+So you have to close the fridge.
+
+00:06:08.000 --> 00:06:09.000
+Okay.
+
+00:06:09.000 --> 00:06:11.000
+So this is all I am giving you.
+
+00:06:11.000 --> 00:06:13.000
+You will not get any sense.
+
+00:06:13.000 --> 00:06:15.000
+And it will help you to remember more.
+
+00:06:15.000 --> 00:06:18.000
+So you guys have to take funny examples in
+your life.
+
+00:06:18.000 --> 00:06:20.000
+So all you have to do is,
+
+00:06:20.000 --> 00:06:22.000
+You have a good memory.
+
+00:06:22.000 --> 00:06:24.000
+And when there is much fun,
+
+00:06:24.000 --> 00:06:26.000
+Your heart also starts to get excited.
+
+00:06:26.000 --> 00:06:27.000
+So what I came to say here,
+
+00:06:27.000 --> 00:06:29.000
+I will tell you about one more function.
+
+00:06:29.000 --> 00:06:31.000
+It is called ReadLine.
+
+00:06:31.000 --> 00:06:32.000
+But before that,
+
+00:06:32.000 --> 00:06:33.000
+I want to tell you,
+
+00:06:33.000 --> 00:06:35.000
+If you want to read line by line.
+
+00:06:35.000 --> 00:06:37.000
+Then what will you do.
+
+00:06:37.000 --> 00:06:40.000
+Now we can iterate the content
+
+00:06:40.000 --> 00:06:43.000
+i.e. you can write for line in content
+
+00:06:43.000 --> 00:06:46.000
+and then you can write print line
+
+00:06:46.000 --> 00:06:49.000
+Now here is the line
+
+00:06:49.000 --> 00:06:52.000
+this file is a line
+
+00:06:52.000 --> 00:06:54.000
+then there is a new line character
+
+00:06:54.000 --> 00:06:56.000
+then there is another line
+
+00:06:56.000 --> 00:06:58.000
+then there is another line
+
+00:06:58.000 --> 00:07:00.000
+Now what happens is that if I write it
+here
+
+00:07:00.000 --> 00:07:03.000
+I will show you the print line
+
+00:07:03.000 --> 00:07:05.000
+then what will happen? This character by
+character
+
+00:07:06.000 --> 00:07:08.000
+but I don't want this character by
+character
+
+00:07:08.000 --> 00:07:10.000
+I want to print the line
+
+00:07:10.000 --> 00:07:12.000
+so if I want to print the line
+
+00:07:12.000 --> 00:07:14.000
+then I will iterate the line
+
+00:07:14.000 --> 00:07:16.000
+so if I iterate the line
+
+00:07:16.000 --> 00:07:18.000
+then it will not give me anything
+
+00:07:18.000 --> 00:07:20.000
+because the content has already read the
+file
+
+00:07:20.000 --> 00:07:22.000
+then I will have to comment here
+
+00:07:22.000 --> 00:07:24.000
+Now I will run it
+
+00:07:24.000 --> 00:07:26.000
+then it gave me a line
+
+00:07:26.000 --> 00:07:28.000
+then it will print by default
+
+00:07:28.000 --> 00:07:30.000
+I will work here
+
+00:07:30.000 --> 00:07:32.000
+and is equal to blank
+
+00:07:32.000 --> 00:07:34.000
+it seems I confused you
+
+00:07:34.000 --> 00:07:36.000
+but I will revise it again
+
+00:07:36.000 --> 00:07:38.000
+but I will run it and show you
+
+00:07:38.000 --> 00:07:40.000
+that by default a new line character is
+being printed
+
+00:07:40.000 --> 00:07:42.000
+new line character is not printing my
+print statement
+
+00:07:42.000 --> 00:07:44.000
+the new line character
+
+00:07:44.000 --> 00:07:46.000
+is being printed by default
+
+00:07:46.000 --> 00:07:48.000
+so one by one it is being printed
+
+00:07:48.000 --> 00:07:50.000
+first line, second line and third line
+
+00:07:50.000 --> 00:07:52.000
+Now what did I do here
+
+00:07:52.000 --> 00:07:54.000
+Whenever you read
+
+00:07:54.000 --> 00:07:56.000
+when you have read the if dot
+
+00:07:56.000 --> 00:07:58.000
+then our file pointer is empty
+
+00:07:58.000 --> 00:08:00.000
+then next time you will iterate it
+
+00:08:00.000 --> 00:08:02.000
+then nothing will happen to you
+
+00:08:02.000 --> 00:08:04.000
+so you don't have to read
+
+00:08:04.000 --> 00:08:06.000
+so you have to do
+
+00:08:06.000 --> 00:08:08.000
+line in F
+
+00:08:08.000 --> 00:08:10.000
+you can take the file line by line
+
+00:08:10.000 --> 00:08:12.000
+so I will comment here
+
+00:08:12.000 --> 00:08:14.000
+so these are few things that I didn't want
+to tell you
+
+00:08:14.000 --> 00:08:16.000
+now I will talk about the read line
+function
+
+00:08:16.000 --> 00:08:18.000
+now if I write
+
+00:08:18.000 --> 00:08:20.000
+print f dot
+
+00:08:20.000 --> 00:08:22.000
+read line
+
+00:08:22.000 --> 00:08:24.000
+I will run the read line function
+
+00:08:24.000 --> 00:08:26.000
+and print it
+
+00:08:26.000 --> 00:08:28.000
+then you see here Harry is a good boy
+
+00:08:28.000 --> 00:08:30.000
+is printed but if I run it again
+
+00:08:30.000 --> 00:08:32.000
+then Harry is a good boy
+
+00:08:32.000 --> 00:08:34.000
+Harry is the king of this universe
+
+00:08:34.000 --> 00:08:36.000
+and a new line is already being printed
+
+00:08:36.000 --> 00:08:38.000
+because it is already in the file
+
+00:08:38.000 --> 00:08:40.000
+so when you do the read line
+
+00:08:40.000 --> 00:08:42.000
+then this new line character will also be
+taken
+
+00:08:42.000 --> 00:08:44.000
+because the new line character is in the
+first line
+
+00:08:44.000 --> 00:08:46.000
+you should pay attention to this
+
+00:08:46.000 --> 00:08:48.000
+and if I run it again then the third line
+will also come
+
+00:08:48.000 --> 00:08:50.000
+so you can use this read line function
+
+00:08:50.000 --> 00:08:52.000
+along with that
+
+00:08:52.000 --> 00:08:54.000
+I will tell you about another function
+
+00:08:54.000 --> 00:08:56.000
+as the name is read lines
+
+00:08:56.000 --> 00:08:58.000
+I have told you about many functions
+
+00:08:58.000 --> 00:09:00.000
+so it would be great if you take notes
+
+00:09:00.000 --> 00:09:02.000
+because I have told you a lot in a short
+video
+
+00:09:02.000 --> 00:09:04.000
+but all these things
+
+00:09:04.000 --> 00:09:06.000
+whenever you deal with files
+
+00:09:06.000 --> 00:09:08.000
+you will have so many options
+
+00:09:08.000 --> 00:09:10.000
+that what you have to do
+
+00:09:10.000 --> 00:09:12.000
+you can read the character
+
+00:09:12.000 --> 00:09:14.000
+you can read the line by line
+
+00:09:14.000 --> 00:09:16.000
+and I have told you two ways to read the
+line
+
+00:09:16.000 --> 00:09:18.000
+now I will tell you that if you want to
+
+00:09:18.000 --> 00:09:20.000
+store all the lines in a list
+
+00:09:20.000 --> 00:09:22.000
+then there is a read lines function
+
+00:09:22.000 --> 00:09:24.000
+this was a read line
+
+00:09:24.000 --> 00:09:26.000
+not only an ally but also an S function
+
+00:09:26.000 --> 00:09:28.000
+then I will print
+
+00:09:28.000 --> 00:09:30.000
+F dot read lines
+
+00:09:30.000 --> 00:09:32.000
+then a list will be printed
+
+00:09:32.000 --> 00:09:34.000
+and what will be in that list
+
+00:09:34.000 --> 00:09:36.000
+now you can see the new line character
+
+00:09:36.000 --> 00:09:38.000
+that is why it is coming from the
+backslash
+
+00:09:38.000 --> 00:09:40.000
+and there this new line character was
+printed
+
+00:09:40.000 --> 00:09:42.000
+before when I showed you
+
+00:09:42.000 --> 00:09:44.000
+and last line there is no new line
+character
+
+00:09:44.000 --> 00:09:46.000
+you can see this line is not a new line
+character
+
+00:09:46.000 --> 00:09:48.000
+so these were the ways
+
+00:09:48.000 --> 00:09:50.000
+to read the file
+
+00:09:50.000 --> 00:09:52.000
+these read functions are the most useful
+
+00:09:52.000 --> 00:09:54.000
+I will tell you about writing and
+appending
+
+00:09:54.000 --> 00:09:56.000
+to a file
+
+00:09:56.000 --> 00:09:58.000
+but this video
+
+00:09:58.000 --> 00:10:00.000
+is important in that video
+
+00:10:00.000 --> 00:10:02.000
+but this reading thing is the most useful
+
+00:10:02.000 --> 00:10:04.000
+I want to tell you this
+
+00:10:04.000 --> 00:10:06.000
+so watch this video carefully
+
+00:10:06.000 --> 00:10:08.000
+if you have not understood by chance
+
+00:10:08.000 --> 00:10:10.000
+then you can consider this video again
+
+00:10:10.000 --> 00:10:12.000
+there is no shame in that
+
+00:10:12.000 --> 00:10:14.000
+if you have to watch videos once or twice
+
+00:10:14.000 --> 00:10:16.000
+I will tell you a very fun fact
+
+00:10:16.000 --> 00:10:18.000
+I never have to do anything
+
+00:10:18.000 --> 00:10:20.000
+I watch my videos
+
+00:10:20.000 --> 00:10:22.000
+seriously I watch my videos
+
+00:10:22.000 --> 00:10:24.000
+it will be a little weird
+
+00:10:24.000 --> 00:10:26.000
+I don't remember many things
+
+00:10:26.000 --> 00:10:28.000
+so I will watch my videos
+
+00:10:28.000 --> 00:10:30.000
+recently I had to work on PHP
+
+00:10:30.000 --> 00:10:32.000
+because of some work
+
+00:10:32.000 --> 00:10:34.000
+so I said I will watch my learn php in one
+video
+
+00:10:34.000 --> 00:10:36.000
+it is a small video
+
+00:10:36.000 --> 00:10:38.000
+it is less than an hour
+
+00:10:38.000 --> 00:10:40.000
+and I watched it for an hour
+
+00:10:40.000 --> 00:10:42.000
+and after watching it for an hour
+
+00:10:42.000 --> 00:10:44.000
+I got completely fresh
+
+00:10:44.000 --> 00:10:46.000
+my mind came up
+
+00:10:46.000 --> 00:10:48.000
+I used to work
+
+00:10:48.000 --> 00:10:50.000
+I forgot everything
+
+00:10:50.000 --> 00:10:52.000
+but the concept
+
+00:10:52.000 --> 00:10:54.000
+if someone speaks with you
+
+00:10:54.000 --> 00:10:56.000
+in an hour
+
+00:10:56.000 --> 00:10:58.000
+that is what I have done
+
+00:10:58.000 --> 00:11:00.000
+so if you have not considered
+
+00:11:00.000 --> 00:11:02.000
+I have made a learn python in one video
+
+00:11:02.000 --> 00:11:04.000
+once you complete this playlist
+
+00:11:04.000 --> 00:11:06.000
+python tutorial
+
+00:11:06.000 --> 00:11:08.000
+absolute bigness
+
+00:11:08.000 --> 00:11:10.000
+you will get one thing from python
+
+00:11:10.000 --> 00:11:12.000
+because I am going to cover everything
+
+00:11:12.000 --> 00:11:14.000
+I will give you a challenge
+
+00:11:14.000 --> 00:11:16.000
+I will cover everything
+
+00:11:16.000 --> 00:11:18.000
+and if you consider I am a human
+
+00:11:18.000 --> 00:11:20.000
+I will cover the topic
+
+00:11:20.000 --> 00:11:22.000
+I will cover the topic
+
+00:11:22.000 --> 00:11:24.000
+if the topic is relevant
+
+00:11:24.000 --> 00:11:26.000
+but if I don't cover the topic
+
+00:11:26.000 --> 00:11:28.000
+I will cover the topic
+
+00:11:28.000 --> 00:11:30.000
+because it helps you to explore the topic
+
+00:11:30.000 --> 00:11:32.000
+so I would like to share this with you
+
+00:11:32.000 --> 00:11:34.000
+I hope you are enjoying this video
+
+00:11:34.000 --> 00:11:36.000
+if there is any problem
+
+00:11:36.000 --> 00:11:38.000
+or something
+
+00:11:38.000 --> 00:11:40.000
+please let me know in the comment section
+
+00:11:40.000 --> 00:11:42.000
+I will reply to you
+
+00:11:42.000 --> 00:11:44.000
+I want you to make your own files
+
+00:11:44.000 --> 00:11:46.000
+and use the files
+
+00:11:46.000 --> 00:11:48.000
+I have told you in the previous video
+
+00:11:48.000 --> 00:11:50.000
+what will happen
+
+00:11:50.000 --> 00:11:52.000
+that you will have a hands on experience
+
+00:11:52.000 --> 00:11:54.000
+and it is very important to take hands on
+experience
+
+00:11:54.000 --> 00:11:56.000
+so thank you so much guys for watching
+this video
+
+00:11:56.000 --> 00:11:58.000
+keep watching this playlist
+
+00:11:58.000 --> 00:12:00.000
+if you haven't accessed it yet
+
+00:12:00.000 --> 00:12:02.000
+I will tell you to bookmark this playlist
+
+00:12:02.000 --> 00:12:04.000
+in your computer
+
+00:12:04.000 --> 00:12:06.000
+like I have done this bookmark
+
+00:12:06.000 --> 00:12:08.000
+bookmark it in the same way
+
+00:12:08.000 --> 00:12:10.000
+if you don't get the notification of the
+video
+
+00:12:10.000 --> 00:12:12.000
+then you will know
+
+00:12:12.000 --> 00:12:14.000
+that you have to learn python
+
+00:12:14.000 --> 00:12:16.000
+and click on it
+
+00:12:16.000 --> 00:12:18.000
+as soon as you click on it
+
+00:12:18.000 --> 00:12:20.000
+your playlist will be opened
+
+00:12:20.000 --> 00:12:22.000
+if you take it seriously
+
+00:12:22.000 --> 00:12:24.000
+if you want to learn it seriously
+
+00:12:24.000 --> 00:12:26.000
+then you can do it
+
+00:12:26.000 --> 00:12:28.000
+otherwise it is your choice
+
+00:12:28.000 --> 00:12:30.000
+and you already have a lot of people
+
+00:12:30.000 --> 00:12:32.000
+who are following you strictly
+
+00:12:32.000 --> 00:12:34.000
+and I am sure
+
+00:12:34.000 --> 00:12:36.000
+that many people are commenting
+
+00:12:36.000 --> 00:12:38.000
+and practicing in all the videos
+
+00:12:38.000 --> 00:12:40.000
+which I am talking about
+
+00:12:40.000 --> 00:12:42.000
+they are taking it seriously
+
+00:12:42.000 --> 00:12:44.000
+I will keep putting videos like this
+
+00:12:44.000 --> 00:12:46.000
+thank you so much guys for watching this
+video
+
+00:12:46.000 --> 00:12:48.000
+and I will see you next time

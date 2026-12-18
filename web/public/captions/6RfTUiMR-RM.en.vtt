@@ -1,0 +1,1499 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.270 --> 00:00:06.219
+I guess that person who always tells you
+not to make a program in the name of any
+
+00:00:06.219 --> 00:00:06.619
+module
+
+00:00:06.629 --> 00:00:13.314
+And I am the same person who always tells
+you not to believe in anything until you
+
+00:00:13.314 --> 00:00:14.110
+prove it
+
+00:00:14.110 --> 00:00:18.270
+So these are the different things that
+happen in the face of a person
+
+00:00:18.270 --> 00:00:22.630
+So in today's video I will tell you how
+does Import statement python work
+
+00:00:22.630 --> 00:00:25.510
+And you need to know why it is important
+for you
+
+00:00:25.510 --> 00:00:29.654
+And you watch this video completely and
+after that all the confusion will be
+
+00:00:29.654 --> 00:00:30.054
+cleared
+
+00:00:30.064 --> 00:00:31.950
+Till then I will do the intro
+
+00:00:37.260 --> 00:00:39.420
+So guys here in Pyjama I am here
+
+00:00:39.420 --> 00:00:41.060
+I will write a new file here
+
+00:00:41.060 --> 00:00:45.300
+I will do the first one and what I will do
+here is file 1
+
+00:00:45.300 --> 00:00:47.740
+Now the file 1 that I have made
+
+00:00:47.740 --> 00:00:52.660
+If I write import pandas as pd
+
+00:00:52.660 --> 00:00:55.380
+Now after this I have imported pandas
+
+00:00:55.380 --> 00:00:57.460
+Now I can use pd.readcsv
+
+00:00:57.460 --> 00:00:59.180
+By the way I have not installed pandas
+
+00:00:59.180 --> 00:01:04.380
+So I will do such a module that I have
+installed
+
+00:01:04.380 --> 00:01:06.540
+I have done import escalon
+
+00:01:06.540 --> 00:01:09.980
+It has brought escalon for me
+
+00:01:09.980 --> 00:01:12.140
+Now where did I get this escalon from?
+
+00:01:12.140 --> 00:01:14.540
+I have not told you about this yet
+
+00:01:14.540 --> 00:01:16.940
+I have not told you about where it will
+come from
+
+00:01:16.940 --> 00:01:19.500
+Why it will come from, how it will come
+from, how it works
+
+00:01:19.500 --> 00:01:21.820
+Look, when we know this
+
+00:01:21.820 --> 00:01:24.100
+Most of the beginners know what it is
+
+00:01:24.100 --> 00:01:25.940
+Install the module
+
+00:01:25.940 --> 00:01:27.780
+Once the module has been installed
+
+00:01:27.940 --> 00:01:30.540
+Then what will happen that you will be
+able to use the module
+
+00:01:30.540 --> 00:01:32.140
+But what is the meaning of this module?
+
+00:01:32.140 --> 00:01:35.340
+Where does Python Interpreter work?
+
+00:01:35.340 --> 00:01:37.820
+I have shown you the video of the scope
+
+00:01:37.820 --> 00:01:41.420
+I have told you about local and global
+scoops
+
+00:01:41.420 --> 00:01:44.500
+Now it happens that whenever we import the
+module
+
+00:01:44.500 --> 00:01:47.860
+The module comes into our Python program
+
+00:01:47.860 --> 00:01:51.860
+And the module that imports it is assigned
+to the current scope
+
+00:01:51.860 --> 00:01:53.260
+Now what is the scope?
+
+00:01:53.260 --> 00:01:54.660
+I have told you in the first video
+
+00:01:54.660 --> 00:01:57.220
+If you have not seen the video of my
+Python programming
+
+00:01:57.460 --> 00:01:59.460
+You can see it in the playlist
+
+00:01:59.460 --> 00:02:01.940
+I have told you about local and global
+variables
+
+00:02:01.940 --> 00:02:04.420
+I have told you about scope
+
+00:02:04.420 --> 00:02:07.300
+So that is basically nothing in the
+current scope
+
+00:02:07.300 --> 00:02:08.740
+For example, I do H is equal to 1
+
+00:02:08.740 --> 00:02:10.420
+So H has come into my current scope
+
+00:02:10.420 --> 00:02:11.260
+As simple as that
+
+00:02:11.260 --> 00:02:13.780
+The scope is also called as local scope,
+global scope
+
+00:02:13.780 --> 00:02:16.180
+This has come into my global scope of the
+program
+
+00:02:16.180 --> 00:02:18.820
+Now what is escalon also comes into my
+global scope
+
+00:02:18.820 --> 00:02:20.020
+I do as SK
+
+00:02:20.020 --> 00:02:21.060
+So SK comes into my scope
+
+00:02:21.060 --> 00:02:23.460
+Now if I print here
+
+00:02:23.460 --> 00:02:26.220
+And after printing I write here
+
+00:02:26.220 --> 00:02:29.500
+SK.underscore.version
+
+00:02:29.500 --> 00:02:32.020
+Then I will print the version of the
+escalon
+
+00:02:32.020 --> 00:02:35.340
+So you can see
+
+00:02:35.340 --> 00:02:37.300
+This is also importing the module
+
+00:02:37.300 --> 00:02:40.500
+After that it has printed the version of
+it
+
+00:02:40.500 --> 00:02:41.820
+Where did it come from?
+
+00:02:41.820 --> 00:02:43.300
+And how is it working?
+
+00:02:43.300 --> 00:02:44.500
+I will tell you this
+
+00:02:44.500 --> 00:02:46.700
+But before that I would like to tell you
+
+00:02:46.700 --> 00:02:49.700
+Where will this module come from?
+
+00:02:49.700 --> 00:02:50.500
+How will it come from?
+
+00:02:50.500 --> 00:02:53.100
+This is a module to know
+
+00:02:53.100 --> 00:02:55.700
+So I will do import sys
+
+00:02:55.700 --> 00:03:00.770
+And here I will print sys.path
+
+00:03:00.770 --> 00:03:02.050
+Now what is sys.path?
+
+00:03:02.050 --> 00:03:03.890
+I will tell you in a minute
+
+00:03:03.890 --> 00:03:07.170
+Sys.path is our path
+
+00:03:07.170 --> 00:03:10.450
+Which will come from where it will come
+from modules
+
+00:03:10.450 --> 00:03:12.770
+If you have written import.escalon
+
+00:03:12.770 --> 00:03:14.010
+Then where will it find first?
+
+00:03:14.010 --> 00:03:15.250
+First it will find here
+
+00:03:15.250 --> 00:03:16.570
+And which directory is this?
+
+00:03:16.570 --> 00:03:18.570
+This is the same directory in which we are
+
+00:03:18.570 --> 00:03:19.570
+That is why I say
+
+00:03:19.570 --> 00:03:22.730
+Never make a module in that name
+
+00:03:22.730 --> 00:03:24.810
+Never make a file in that name
+
+00:03:24.810 --> 00:03:26.090
+Use the module in that
+
+00:03:26.130 --> 00:03:28.130
+For example if you make a module in the
+name of sys
+
+00:03:28.130 --> 00:03:30.850
+Then you will get a mess
+
+00:03:30.850 --> 00:03:32.330
+Suppose people make an app in Flask
+
+00:03:32.330 --> 00:03:33.810
+Its name is flask.py
+
+00:03:33.810 --> 00:03:35.330
+It is a very bad practice
+
+00:03:35.330 --> 00:03:37.650
+After that if you don't find the module
+here
+
+00:03:37.650 --> 00:03:39.850
+For example if you try to find the module
+here
+
+00:03:39.850 --> 00:03:40.850
+You won't find it here
+
+00:03:40.850 --> 00:03:42.330
+Then it will go here
+
+00:03:42.330 --> 00:03:44.090
+If you don't find it here
+
+00:03:44.090 --> 00:03:46.090
+Then it will go to the next one
+
+00:03:46.090 --> 00:03:47.330
+If you don't find it in the next one
+
+00:03:47.330 --> 00:03:48.490
+Then it will go to the next one
+
+00:03:48.490 --> 00:03:49.490
+If you don't find it in the next one
+
+00:03:49.490 --> 00:03:50.490
+Then it will go to the next one
+
+00:03:50.490 --> 00:03:51.690
+So this is its hierarchy
+
+00:03:51.690 --> 00:03:54.490
+Obviously you can change things in it
+
+00:03:54.890 --> 00:03:57.890
+But I don't want you to play with it
+
+00:03:57.890 --> 00:04:00.890
+And let it stay like this
+
+00:04:00.890 --> 00:04:02.890
+Now I will tell you
+
+00:04:02.890 --> 00:04:05.890
+Suppose you made a file with the name of
+file2
+
+00:04:05.890 --> 00:04:08.890
+Suppose I made a file with the name of
+eskelearn
+
+00:04:08.890 --> 00:04:10.890
+So I will do the control z
+
+00:04:10.890 --> 00:04:12.890
+And I will bring the eskelearn one
+
+00:04:12.890 --> 00:04:14.890
+Now I will write here
+
+00:04:14.890 --> 00:04:15.890
+Print
+
+00:04:15.890 --> 00:04:16.890
+I will write
+
+00:04:16.890 --> 00:04:22.890
+From eskelearn.ensemble import random
+forest classifier
+
+00:04:23.290 --> 00:04:27.290
+Now I have imported random forest
+classifier
+
+00:04:27.290 --> 00:04:30.290
+Now if I write random forest classifier
+here
+
+00:04:30.290 --> 00:04:31.290
+I will print it
+
+00:04:31.290 --> 00:04:34.290
+Now see this print is importing it
+
+00:04:34.290 --> 00:04:36.290
+It takes some time to import
+
+00:04:36.290 --> 00:04:37.290
+Till then what will I do?
+
+00:04:37.290 --> 00:04:38.290
+I have done this
+
+00:04:38.290 --> 00:04:40.290
+If I write something like this
+
+00:04:40.290 --> 00:04:41.290
+And run it again
+
+00:04:41.290 --> 00:04:44.290
+So this is basically a class of random
+forest classifier
+
+00:04:44.290 --> 00:04:47.290
+Random forest classifier is used in
+machine learning
+
+00:04:47.290 --> 00:04:49.290
+It is an ensemble classifier
+
+00:04:49.290 --> 00:04:50.290
+Ensemble means
+
+00:04:50.690 --> 00:04:54.690
+By using different classifiers of voting
+
+00:04:54.690 --> 00:04:56.690
+This decision is taken on a data
+
+00:04:56.690 --> 00:04:58.690
+But I am not studying machine learning
+
+00:04:58.690 --> 00:04:59.690
+I will do the work
+
+00:04:59.690 --> 00:05:03.690
+Here I will make a file with the name of
+file2.py
+
+00:05:03.690 --> 00:05:06.690
+If I made a file with the name of file2.py
+
+00:05:06.690 --> 00:05:09.690
+Then obviously I can import the content of
+file2.py
+
+00:05:09.690 --> 00:05:10.690
+In file1
+
+00:05:10.690 --> 00:05:13.690
+So if I make a file2.py
+
+00:05:13.690 --> 00:05:15.690
+Then I made a file2.py
+
+00:05:15.690 --> 00:05:17.690
+And after that I will write
+
+00:05:17.690 --> 00:05:21.690
+Import import import
+
+00:05:21.690 --> 00:05:22.690
+File2
+
+00:05:22.690 --> 00:05:24.690
+And after that I will write
+
+00:05:24.690 --> 00:05:25.690
+File2.a
+
+00:05:25.690 --> 00:05:26.690
+And if I run it
+
+00:05:26.690 --> 00:05:29.690
+Obviously there is no variable named a in
+file2
+
+00:05:29.690 --> 00:05:31.690
+And I should also do error throw
+
+00:05:31.690 --> 00:05:32.690
+What is this a?
+
+00:05:32.690 --> 00:05:34.690
+But if I write in file2
+
+00:05:34.690 --> 00:05:35.690
+a is equal to 7
+
+00:05:35.690 --> 00:05:37.690
+And after that I should run it in file1
+
+00:05:37.690 --> 00:05:38.690
+Then you see here
+
+00:05:38.690 --> 00:05:39.690
+As I will run
+
+00:05:39.690 --> 00:05:43.690
+This file2.a manager is not going to error
+throw me
+
+00:05:43.690 --> 00:05:44.690
+If I print it
+
+00:05:44.690 --> 00:05:45.690
+File2.a
+
+00:05:45.690 --> 00:05:49.690
+Then it will print the a variable of file2
+
+00:05:49.690 --> 00:05:51.690
+So simply what I did
+
+00:05:51.690 --> 00:05:53.690
+I took all the variables of file2
+
+00:05:53.690 --> 00:05:56.690
+Here I can access these variables by doing
+file2.
+
+00:05:56.690 --> 00:05:58.690
+If I write here
+
+00:05:58.690 --> 00:06:01.690
+From file2 import a
+
+00:06:01.690 --> 00:06:03.690
+Then I can use a directly
+
+00:06:03.690 --> 00:06:06.690
+Then I can use a directly
+
+00:06:06.690 --> 00:06:08.690
+Then I don't need to write file2.a
+
+00:06:08.690 --> 00:06:10.690
+But I will not suggest you
+
+00:06:10.690 --> 00:06:12.690
+You guys import by doing file2.a
+
+00:06:12.690 --> 00:06:15.690
+Now here it is going to a little advanced
+level
+
+00:06:15.690 --> 00:06:17.690
+So listen carefully
+
+00:06:17.690 --> 00:06:19.690
+A lot of people will listen with the same
+delay
+
+00:06:19.690 --> 00:06:21.690
+The delay they were watching this video
+
+00:06:21.690 --> 00:06:23.690
+First 2nd, 3rd, 4th, 8th way video
+
+00:06:23.690 --> 00:06:24.690
+But what is here
+
+00:06:24.690 --> 00:06:26.690
+Slowly I will read in advanced level
+
+00:06:26.690 --> 00:06:28.690
+I am taking you out of my comfort zone
+
+00:06:28.690 --> 00:06:31.690
+And you guys take me out of my comfort
+zone
+
+00:06:31.690 --> 00:06:32.690
+Listen to me
+
+00:06:32.690 --> 00:06:33.690
+When I wrote
+
+00:06:33.690 --> 00:06:34.690
+From file2 import a
+
+00:06:34.690 --> 00:06:36.690
+Then I can access one directly
+
+00:06:36.690 --> 00:06:37.690
+So now you go
+
+00:06:37.690 --> 00:06:38.690
+We will do the same
+
+00:06:38.690 --> 00:06:40.690
+What we needed to write file2.a
+
+00:06:40.690 --> 00:06:42.690
+Why should I write import file2
+
+00:06:42.690 --> 00:06:44.690
+And then write file2.a
+
+00:06:44.690 --> 00:06:45.690
+I will do this
+
+00:06:45.690 --> 00:06:46.690
+If I do this
+
+00:06:46.690 --> 00:06:48.690
+It is very easy to take the variables
+
+00:06:48.690 --> 00:06:50.690
+But if you take
+
+00:06:50.690 --> 00:06:51.690
+From file2 import a
+
+00:06:51.690 --> 00:06:52.690
+And in file3
+
+00:06:52.690 --> 00:06:53.690
+A is also there
+
+00:06:53.690 --> 00:06:55.690
+From file3 import a
+
+00:06:55.690 --> 00:06:56.690
+So file2 a will come
+
+00:06:56.690 --> 00:06:57.690
+Or file3 a will come
+
+00:06:57.690 --> 00:06:58.690
+So here
+
+00:06:58.690 --> 00:06:59.690
+An ambiguity will come
+
+00:06:59.690 --> 00:07:01.690
+Here a collision will come
+
+00:07:01.690 --> 00:07:02.690
+A problem will come
+
+00:07:02.690 --> 00:07:03.690
+And we don't want
+
+00:07:03.690 --> 00:07:04.690
+Such a problem
+
+00:07:04.690 --> 00:07:05.690
+So what we do
+
+00:07:05.690 --> 00:07:06.690
+Import file2
+
+00:07:06.690 --> 00:07:07.690
+This is a good practice
+
+00:07:07.690 --> 00:07:09.690
+So this is a good practice
+
+00:07:09.690 --> 00:07:11.690
+If you are a good advanced programmer
+
+00:07:11.690 --> 00:07:12.690
+And you understand
+
+00:07:12.690 --> 00:07:13.690
+What you are doing
+
+00:07:13.690 --> 00:07:15.690
+If you understand this
+
+00:07:15.690 --> 00:07:16.690
+Then you can think
+
+00:07:16.690 --> 00:07:18.690
+But if you are a beginner
+
+00:07:18.690 --> 00:07:20.690
+Then write file2.a
+
+00:07:20.690 --> 00:07:21.690
+This is a good practice
+
+00:07:21.690 --> 00:07:22.690
+Listen to me
+
+00:07:22.690 --> 00:07:23.690
+But if you understand
+
+00:07:23.690 --> 00:07:25.690
+Like I told you in this video
+
+00:07:25.690 --> 00:07:26.690
+What will happen if you
+
+00:07:26.690 --> 00:07:27.690
+Will do from
+
+00:07:27.690 --> 00:07:28.690
+And what will happen if you
+
+00:07:28.690 --> 00:07:29.690
+Will use direct import variables
+
+00:07:29.690 --> 00:07:30.690
+Or will use classes
+
+00:07:30.690 --> 00:07:31.690
+Then
+
+00:07:31.690 --> 00:07:33.690
+You can do like this
+
+00:07:33.690 --> 00:07:34.690
+So this is
+
+00:07:34.690 --> 00:07:35.690
+With all the variables of file2
+
+00:07:35.690 --> 00:07:37.690
+How can I use it
+
+00:07:37.690 --> 00:07:38.690
+Now if I know
+
+00:07:38.690 --> 00:07:40.690
+I will make a function
+
+00:07:40.690 --> 00:07:42.690
+In the name of a print joke
+
+00:07:42.690 --> 00:07:43.690
+And what I will do
+
+00:07:43.690 --> 00:07:44.690
+I will write a string
+
+00:07:44.690 --> 00:07:46.690
+And I will print
+
+00:07:46.690 --> 00:07:48.690
+This function
+
+00:07:48.690 --> 00:07:50.690
+Is a joke
+
+00:07:50.690 --> 00:07:51.690
+And after that
+
+00:07:51.690 --> 00:07:52.690
+I will do one thing
+
+00:07:52.690 --> 00:07:54.690
+I use f strings
+
+00:07:54.690 --> 00:07:56.690
+I want to use f strings a lot
+
+00:07:56.690 --> 00:07:57.690
+And after that
+
+00:07:57.690 --> 00:07:59.690
+I will write str here
+
+00:07:59.690 --> 00:08:00.690
+Now if I write
+
+00:08:00.690 --> 00:08:04.690
+File2.printjoke
+
+00:08:04.690 --> 00:08:05.690
+And after that
+
+00:08:05.690 --> 00:08:06.690
+I will write
+
+00:08:06.690 --> 00:08:07.690
+This is me
+
+00:08:07.690 --> 00:08:08.690
+Then what will he do
+
+00:08:08.690 --> 00:08:09.690
+I will be able to use
+
+00:08:09.690 --> 00:08:11.690
+File2.printjoke
+
+00:08:11.690 --> 00:08:12.690
+Now what happens
+
+00:08:12.690 --> 00:08:13.690
+Whenever you see
+
+00:08:13.690 --> 00:08:14.690
+This is printed
+
+00:08:14.690 --> 00:08:15.690
+Whenever you want
+
+00:08:15.690 --> 00:08:16.690
+That you have made
+
+00:08:16.690 --> 00:08:17.690
+Some 10-15 functions
+
+00:08:17.690 --> 00:08:18.690
+You want that function
+
+00:08:18.690 --> 00:08:19.690
+To be very useful
+
+00:08:19.690 --> 00:08:21.690
+And you will use it in the coming time
+
+00:08:21.690 --> 00:08:23.690
+Feel free to put it in a file
+
+00:08:23.690 --> 00:08:24.690
+Keep it in a file
+
+00:08:24.690 --> 00:08:25.690
+And after keeping it in a file
+
+00:08:25.690 --> 00:08:27.690
+You can import it from somewhere
+
+00:08:27.690 --> 00:08:28.690
+After that
+
+00:08:28.690 --> 00:08:29.690
+You just have to do
+
+00:08:29.690 --> 00:08:30.690
+Put it in that directory
+
+00:08:30.690 --> 00:08:31.690
+If not in that directory
+
+00:08:31.690 --> 00:08:32.690
+You can put it
+
+00:08:32.690 --> 00:08:33.690
+In any path
+
+00:08:33.690 --> 00:08:34.690
+You can put it
+
+00:08:34.690 --> 00:08:35.690
+After putting it
+
+00:08:35.690 --> 00:08:36.690
+You can import it from there
+
+00:08:36.690 --> 00:08:37.690
+But this is not a good practice
+
+00:08:37.690 --> 00:08:38.690
+I will tell you
+
+00:08:38.690 --> 00:08:39.690
+How the real package
+
+00:08:39.690 --> 00:08:40.690
+Is made
+
+00:08:40.690 --> 00:08:41.690
+In the coming videos
+
+00:08:41.690 --> 00:08:42.690
+But here
+
+00:08:42.690 --> 00:08:43.690
+You can do this
+
+00:08:43.690 --> 00:08:44.690
+You can put it in the current directory
+
+00:08:44.690 --> 00:08:45.690
+You can import it
+
+00:08:45.690 --> 00:08:46.690
+And use it
+
+00:08:46.690 --> 00:08:48.690
+There is no harm in it
+
+00:08:48.690 --> 00:08:49.690
+Now I have told you
+
+00:08:49.690 --> 00:08:50.690
+How to import
+
+00:08:50.690 --> 00:08:51.690
+And use it
+
+00:08:51.690 --> 00:08:52.690
+How it is done
+
+00:08:52.690 --> 00:08:53.690
+How it is done
+
+00:08:53.690 --> 00:08:54.690
+Now I will tell you
+
+00:08:54.690 --> 00:08:55.690
+How I can change
+
+00:08:55.690 --> 00:08:57.690
+The existing package
+
+00:08:57.690 --> 00:08:58.690
+And how
+
+00:08:58.690 --> 00:09:01.690
+I can fool the next people
+
+00:09:01.690 --> 00:09:02.690
+And suppose
+
+00:09:02.690 --> 00:09:03.690
+I have written here
+
+00:09:03.690 --> 00:09:04.690
+File3.printjoke
+
+00:09:04.690 --> 00:09:05.690
+I made
+
+00:09:05.690 --> 00:09:06.690
+And I will write
+
+00:09:06.690 --> 00:09:07.690
+This line in it
+
+00:09:07.690 --> 00:09:09.690
+From sqlarn.insample
+
+00:09:09.690 --> 00:09:11.690
+Import random forest
+
+00:09:11.690 --> 00:09:12.690
+Suppose I write this
+
+00:09:12.690 --> 00:09:13.690
+First of all
+
+00:09:13.690 --> 00:09:14.690
+Where he will give
+
+00:09:14.690 --> 00:09:15.690
+Obviously
+
+00:09:15.690 --> 00:09:16.690
+First of all
+
+00:09:16.690 --> 00:09:17.690
+He will see it in this directory
+
+00:09:17.690 --> 00:09:18.690
+If I run it
+
+00:09:18.690 --> 00:09:19.690
+Then he will say
+
+00:09:19.690 --> 00:09:20.690
+No module named
+
+00:09:20.690 --> 00:09:22.690
+Sqlarn.insample
+
+00:09:22.690 --> 00:09:23.690
+Sqlarn is not a package
+
+00:09:23.690 --> 00:09:24.690
+Then the person will go crazy
+
+00:09:24.690 --> 00:09:25.690
+He will say
+
+00:09:25.690 --> 00:09:26.690
+How did he understand
+
+00:09:26.690 --> 00:09:27.690
+Sqlarn is a package
+
+00:09:27.690 --> 00:09:28.690
+But he will not see
+
+00:09:28.690 --> 00:09:29.690
+That he has named
+
+00:09:29.690 --> 00:09:30.690
+His file name
+
+00:09:30.690 --> 00:09:31.690
+Sqlarn
+
+00:09:31.690 --> 00:09:32.690
+And because
+
+00:09:32.690 --> 00:09:33.690
+He has written
+
+00:09:33.690 --> 00:09:34.690
+Sqlarn
+
+00:09:34.690 --> 00:09:35.690
+So first of all
+
+00:09:35.690 --> 00:09:36.690
+He will look for
+
+00:09:36.690 --> 00:09:37.690
+Sqlarn in this
+
+00:09:37.690 --> 00:09:38.690
+He will look for it
+
+00:09:38.690 --> 00:09:39.690
+And he will not find it
+
+00:09:39.690 --> 00:09:40.690
+Sqlarn.insample
+
+00:09:40.690 --> 00:09:41.690
+He will get confused
+
+00:09:41.690 --> 00:09:42.690
+And throw this error
+
+00:09:42.690 --> 00:09:43.690
+And even if
+
+00:09:43.690 --> 00:09:44.690
+I run this file
+
+00:09:44.690 --> 00:09:45.690
+Even then
+
+00:09:45.690 --> 00:09:46.690
+I will get the same error
+
+00:09:46.690 --> 00:09:47.690
+Because
+
+00:09:47.690 --> 00:09:48.690
+Where he will look
+
+00:09:48.690 --> 00:09:49.690
+He will not find
+
+00:09:49.690 --> 00:09:50.690
+Sqlarn in side packages
+
+00:09:50.690 --> 00:09:51.690
+He will look for it here
+
+00:09:51.690 --> 00:09:52.690
+He will look for
+
+00:09:52.690 --> 00:09:53.690
+Sqlarn in the side packages
+
+00:09:53.690 --> 00:09:54.690
+He will look for it here
+
+00:09:54.690 --> 00:09:55.690
+And he will not find it here
+
+00:09:55.690 --> 00:09:56.690
+So he will throw this error
+
+00:09:56.690 --> 00:09:57.690
+So sometimes
+
+00:09:57.690 --> 00:09:58.690
+I will delete this file
+
+00:09:58.690 --> 00:09:59.690
+I will read the problem
+
+00:09:59.690 --> 00:10:00.690
+Tomorrow
+
+00:10:00.690 --> 00:10:01.690
+I will read the problem
+
+00:10:01.690 --> 00:10:02.690
+You don't keep any
+
+00:10:02.690 --> 00:10:03.690
+File in the name of the module
+
+00:10:03.690 --> 00:10:05.690
+And I will delete it anyway
+
+00:10:05.690 --> 00:10:06.690
+After refactoring
+
+00:10:06.690 --> 00:10:07.690
+Now what is it
+
+00:10:07.690 --> 00:10:08.690
+I have told you
+
+00:10:08.690 --> 00:10:09.690
+How to import
+
+00:10:09.690 --> 00:10:10.690
+But it works
+
+00:10:10.690 --> 00:10:11.690
+Now there are some variables here
+
+00:10:11.690 --> 00:10:12.690
+Which are already
+
+00:10:12.690 --> 00:10:14.690
+In the global scope of the program
+
+00:10:14.690 --> 00:10:15.690
+Which variables are there
+
+00:10:15.690 --> 00:10:16.690
+Which classes are there
+
+00:10:16.690 --> 00:10:17.690
+Int
+
+00:10:17.690 --> 00:10:18.690
+Float
+
+00:10:18.690 --> 00:10:19.690
+Which we use
+
+00:10:19.690 --> 00:10:20.690
+To do type casting
+
+00:10:20.690 --> 00:10:21.690
+There are many other things
+
+00:10:21.690 --> 00:10:23.690
+There is a name
+
+00:10:23.690 --> 00:10:24.690
+Which I will tell you
+
+00:10:24.690 --> 00:10:25.690
+In the upcoming videos
+
+00:10:25.690 --> 00:10:26.690
+There are many things
+
+00:10:26.690 --> 00:10:28.690
+There are many variables
+
+00:10:28.690 --> 00:10:29.690
+And
+
+00:10:29.690 --> 00:10:31.690
+You can use them here
+
+00:10:31.690 --> 00:10:32.690
+But
+
+00:10:32.690 --> 00:10:33.690
+If you want to bring
+
+00:10:33.690 --> 00:10:34.690
+From some other module
+
+00:10:34.690 --> 00:10:35.690
+Variables
+
+00:10:35.690 --> 00:10:36.690
+Classes
+
+00:10:36.690 --> 00:10:37.690
+Functions
+
+00:10:37.690 --> 00:10:38.690
+I will tell you in the upcoming videos
+
+00:10:38.690 --> 00:10:39.690
+What happens
+
+00:10:39.690 --> 00:10:40.690
+So what you will do
+
+00:10:40.690 --> 00:10:41.690
+Import them
+
+00:10:41.690 --> 00:10:42.690
+You can bring them here
+
+00:10:42.690 --> 00:10:43.690
+And they can be used as usual
+
+00:10:43.690 --> 00:10:44.690
+So this is how
+
+00:10:44.690 --> 00:10:45.690
+The import function works
+
+00:10:45.690 --> 00:10:46.690
+I have taught you
+
+00:10:46.690 --> 00:10:48.690
+To install modules from PIP
+
+00:10:48.690 --> 00:10:49.690
+But I have not told you
+
+00:10:49.690 --> 00:10:50.690
+How to
+
+00:10:50.690 --> 00:10:51.690
+You can bring modules
+
+00:10:51.690 --> 00:10:53.690
+From a different file
+
+00:10:53.690 --> 00:10:54.690
+And
+
+00:10:54.690 --> 00:10:56.690
+You can use them
+
+00:10:56.690 --> 00:10:57.690
+For example
+
+00:10:57.690 --> 00:10:58.690
+You were able to use
+
+00:10:58.690 --> 00:10:59.690
+Functions in file 2
+
+00:10:59.690 --> 00:11:00.690
+And in file 1
+
+00:11:00.690 --> 00:11:01.690
+You can use the function
+
+00:11:01.690 --> 00:11:02.690
+You can do it
+
+00:11:02.690 --> 00:11:03.690
+So I hope
+
+00:11:03.690 --> 00:11:04.690
+It will be clear
+
+00:11:04.690 --> 00:11:05.690
+Now you will never
+
+00:11:05.690 --> 00:11:06.690
+In your life
+
+00:11:06.690 --> 00:11:07.690
+No function like this
+
+00:11:07.690 --> 00:11:08.690
+Will not be made
+
+00:11:08.690 --> 00:11:09.690
+Like this
+
+00:11:09.690 --> 00:11:10.690
+No file like this
+
+00:11:10.690 --> 00:11:11.690
+Will not be made
+
+00:11:11.690 --> 00:11:12.690
+For the name of the module
+
+00:11:12.690 --> 00:11:13.690
+And if you
+
+00:11:13.690 --> 00:11:14.690
+Have to ruin someone's life
+
+00:11:14.690 --> 00:11:15.690
+Have to ruin it completely
+
+00:11:15.690 --> 00:11:16.690
+So you
+
+00:11:16.690 --> 00:11:18.690
+Keep the name of the program
+
+00:11:18.690 --> 00:11:19.690
+The name of the module
+
+00:11:19.690 --> 00:11:20.690
+And don't tell it
+
+00:11:20.690 --> 00:11:22.690
+The import module
+
+00:11:22.690 --> 00:11:23.690
+Which is imported by any
+
+00:11:23.690 --> 00:11:24.690
+Model
+
+00:11:24.690 --> 00:11:25.690
+What is its hierarchy
+
+00:11:25.690 --> 00:11:26.690
+What is ss.path
+
+00:11:26.690 --> 00:11:27.690
+Don't tell it
+
+00:11:27.690 --> 00:11:28.690
+It will go crazy
+
+00:11:28.690 --> 00:11:29.690
+By looking at this error
+
+00:11:29.690 --> 00:11:30.690
+According to many
+
+00:11:30.690 --> 00:11:31.690
+Daily
+
+00:11:31.690 --> 00:11:32.690
+At least 5-6 emails
+
+00:11:32.690 --> 00:11:33.690
+Will come
+
+00:11:33.690 --> 00:11:34.690
+That
+
+00:11:34.690 --> 00:11:35.690
+The flask is not working
+
+00:11:35.690 --> 00:11:36.690
+The flask is not a module
+
+00:11:36.690 --> 00:11:37.690
+No module name
+
+00:11:37.690 --> 00:11:38.690
+Flask is coming
+
+00:11:38.690 --> 00:11:39.690
+Model flask is attributing
+
+00:11:39.690 --> 00:11:40.690
+It is coming
+
+00:11:40.690 --> 00:11:41.690
+It is coming
+
+00:11:41.690 --> 00:11:42.690
+It is coming
+
+00:11:42.690 --> 00:11:43.690
+I
+
+00:11:43.690 --> 00:11:44.690
+I say in every video
+
+00:11:44.690 --> 00:11:45.690
+Almost
+
+00:11:45.690 --> 00:11:46.690
+In fact
+
+00:11:46.690 --> 00:11:47.690
+In this series of videos
+
+00:11:47.690 --> 00:11:48.690
+I have said
+
+00:11:48.690 --> 00:11:49.690
+Don't keep the name
+
+00:11:49.690 --> 00:11:50.690
+And I have given
+
+00:11:50.690 --> 00:11:51.690
+Proof in this video
+
+00:11:51.690 --> 00:11:52.690
+So now
+
+00:11:52.690 --> 00:11:53.690
+You don't have to worry
+
+00:11:53.690 --> 00:11:54.690
+About this
+
+00:11:54.690 --> 00:11:55.690
+Why it happens
+
+00:11:55.690 --> 00:11:56.690
+Because you have
+
+00:11:56.690 --> 00:11:57.690
+Clear things
+
+00:11:57.690 --> 00:11:58.690
+It works
+
+00:11:58.690 --> 00:11:59.690
+I don't want to do anything
+
+00:11:59.690 --> 00:12:00.690
+Deep dive
+
+00:12:00.690 --> 00:12:02.690
+I am keeping things simple
+
+00:12:02.690 --> 00:12:04.690
+And I am increasing the level of DJD
+
+00:12:04.690 --> 00:12:05.690
+I hope
+
+00:12:05.690 --> 00:12:06.690
+You will understand all this
+
+00:12:06.690 --> 00:12:07.690
+And
+
+00:12:07.690 --> 00:12:08.690
+One more thing
+
+00:12:08.690 --> 00:12:09.690
+I want to tell you
+
+00:12:09.690 --> 00:12:10.690
+There are some social media links
+
+00:12:10.690 --> 00:12:11.690
+In the description
+
+00:12:11.690 --> 00:12:12.690
+If you want
+
+00:12:12.690 --> 00:12:13.690
+You can check them out
+
+00:12:13.690 --> 00:12:14.690
+Instagram
+
+00:12:14.690 --> 00:12:15.690
+Facebook
+
+00:12:15.690 --> 00:12:16.690
+I have put everything
+
+00:12:16.690 --> 00:12:17.690
+In the description
+
+00:12:17.690 --> 00:12:18.690
+Because many people write
+
+00:12:18.690 --> 00:12:19.690
+In the comments
+
+00:12:19.690 --> 00:12:20.690
+And don't read the description
+
+00:12:20.690 --> 00:12:21.690
+And one more thing
+
+00:12:21.690 --> 00:12:22.690
+People are writing in the comments
+
+00:12:22.690 --> 00:12:23.690
+That
+
+00:12:23.690 --> 00:12:24.690
+Give me the code
+
+00:12:24.690 --> 00:12:25.690
+Give me the code
+
+00:12:25.690 --> 00:12:26.690
+In the description
+
+00:12:26.690 --> 00:12:27.690
+Check out the code
+
+00:12:27.690 --> 00:12:28.690
+And like this video
+
+00:12:28.690 --> 00:12:29.690
+And
+
+00:12:29.690 --> 00:12:30.690
+Be happy
+
+00:12:30.690 --> 00:12:31.690
+Be happy
+
+00:12:31.690 --> 00:12:32.690
+Be happy
+
+00:12:32.690 --> 00:12:33.690
+Be happy
+
+00:12:33.690 --> 00:12:34.690
+Be happy
+
+00:12:34.690 --> 00:12:35.690
+Thank you so much guys
+
+00:12:35.690 --> 00:12:36.690
+For watching this video
+
+00:12:36.690 --> 00:12:37.690
+And I will see you next time

@@ -36,10 +36,12 @@ test("site origin is the live Vercel domain, never a Fly host", () => {
 test("robots.ts allows all crawlers, blocks internal routes, points at the sitemap", () => {
   assert.match(robots, /userAgent: "\*"/);
   assert.match(robots, /allow: "\/"/);
-  for (const blocked of ["/api/", "/_next/", "/auth/", "/courses"]) {
+  for (const blocked of ["/api/", "/auth/", "/courses", "/editor", "/github"]) {
     assert.ok(robots.includes(`"${blocked}"`), `robots must disallow ${blocked}`);
   }
   assert.ok(robots.includes("`${SITE_URL}/sitemap.xml`"));
+  // /_next/ must stay crawlable or Google cannot render JS/CSS.
+  assert.ok(!robots.includes('"/_next/"'), "robots must not block /_next/");
 });
 
 test("sitemap.ts enumerates every lesson; gated course pages stay out", () => {
@@ -55,7 +57,7 @@ test("sitemap.ts enumerates every lesson; gated course pages stay out", () => {
 
 test("root layout carries the canonical home title + metadataBase", () => {
   assert.ok(layout.includes('metadataBase: new URL(SITE_URL)'));
-  assert.ok(layout.includes("LP — Learn & Practice Python Offline | Interactive Python Course"));
+  assert.ok(layout.includes("Learn Python Free — Interactive Lessons, Offline Practice"));
   assert.ok(layout.includes('alternates: { canonical: "/" }'));
   assert.ok(layout.includes("application/ld+json"), "home JSON-LD must be present");
   assert.ok(!layout.includes("CodeWithHarry"), "landing metadata must not name a creator");
@@ -64,7 +66,7 @@ test("root layout carries the canonical home title + metadataBase", () => {
 
 test("lesson layout has per-lesson metadata + TechArticle JSON-LD", () => {
   assert.ok(learnLayout.includes("generateMetadata"));
-  assert.ok(learnLayout.includes("Interactive Lesson & Offline Practice | LP"));
+  assert.ok(learnLayout.includes("Examples & Practice | Learn Python"));
   assert.ok(learnLayout.includes('canonical: `/learn/${slug}`'));
   assert.ok(learnLayout.includes('"@type": "TechArticle"'));
   assert.ok(learnLayout.includes('programmingLanguage: "Python"'));
@@ -78,4 +80,20 @@ test("llms.txt indexes every lesson", () => {
   const links = [...llms.matchAll(/\(<https:\/\/learnpythonprogram\.vercel\.app\/learn\/([^>]+)>\)/g)];
   assert.equal(links.length, 812, `expected 812 lesson links, got ${links.length}`);
   assert.equal(new Set(links.map((m) => m[1])).size, 812, "lesson links must be unique");
+});
+
+test("sitemap lists only public, rankable URLs", () => {
+  for (const gated of ['"/courses"', '"/editor"', '"/github"', '"/modules"', '"/logic-builder"']) {
+    assert.ok(!sitemap.includes(`{ url: \`\${SITE_URL}${gated}\``), `sitemap must not list ${gated}`);
+  }
+  assert.ok(sitemap.includes('"-test-"'), "test pages stay out of the sitemap");
+  assert.ok(!sitemap.includes("lastModified,"), "no fake lastmod dates");
+});
+
+test("lesson page server-renders content; OG banner is 1200x630", () => {
+  const page = readFileSync(new URL("../src/app/learn/[slug]/page.tsx", import.meta.url), "utf8");
+  assert.ok(page.includes("getLearnTutorial"), "server wrapper loads the lesson");
+  assert.ok(page.includes("initialTutorial"), "lesson text reaches initial HTML");
+  assert.ok(existsSync(new URL("../src/app/opengraph-image.tsx", import.meta.url)), "opengraph-image exists");
+  assert.ok(layout.includes('"/opengraph-image"') && layout.includes("width: 1200"));
 });
