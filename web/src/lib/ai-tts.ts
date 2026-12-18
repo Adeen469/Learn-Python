@@ -12,14 +12,18 @@ export const TTS_TIMEOUT_MS = 15000;
 export const TTS_SAMPLE_RATE_HZ = 24000;
 
 export type TtsBodyValidation =
-  | { ok: true; body: { text: string; lang?: string } }
+  | { ok: true; body: { text: string; lang?: string; fast?: boolean } }
   | { ok: false; error: string };
 
 export function validateTtsBody(rawBody: unknown): TtsBodyValidation {
   if (typeof rawBody !== "object" || rawBody === null || Array.isArray(rawBody)) {
     return { ok: false, error: "Request body must be an object." };
   }
-  const { text, lang } = rawBody as { text?: unknown; lang?: unknown };
+  const { text, lang, fast } = rawBody as {
+    text?: unknown;
+    lang?: unknown;
+    fast?: unknown;
+  };
   if (typeof text !== "string" || !text.trim()) {
     return { ok: false, error: "Text is required." };
   }
@@ -29,7 +33,13 @@ export function validateTtsBody(rawBody: unknown): TtsBodyValidation {
   if (lang !== undefined && typeof lang !== "string") {
     return { ok: false, error: "Language must be a string." };
   }
-  return { ok: true, body: { text, ...(lang ? { lang } : {}) } };
+  if (fast !== undefined && typeof fast !== "boolean") {
+    return { ok: false, error: "fast must be a boolean." };
+  }
+  return {
+    ok: true,
+    body: { text, ...(lang ? { lang } : {}), ...(fast ? { fast } : {}) },
+  };
 }
 
 // Make a tutor reply speakable: code fences become a short spoken
@@ -43,6 +53,41 @@ export function stripForSpeech(text: string): string {
     .replace(/\s+/g, " ")
     .trim()
     .slice(0, TTS_MAX_CHARS);
+}
+
+// Split a streaming reply buffer into finished sentences the tutor
+// can speak NOW, keeping the unfinished tail in `rest`. A boundary
+// is ., !, ? or । followed by whitespace; short fragments ("e.g.")
+// and anything inside a ``` code fence do not split. The first
+// sentence is released as soon as it ends — that is what gets
+// first audio down to ~1-2s instead of after the whole reply.
+export function takeCompleteSentences(buffer: string): {
+  sentences: string[];
+  rest: string;
+} {
+  const sentences: string[] = [];
+  let rest = buffer;
+  for (;;) {
+    const match = /[.!?।](?=\s)/.exec(rest);
+    if (!match || match.index === undefined) break;
+    const end = match.index + 1;
+    const candidate = rest.slice(0, end);
+    // Inside an unclosed code fence: wait for the fence to close.
+    if ((candidate.match(/```/g) ?? []).length % 2 === 1) break;
+    if (candidate.trim().length < 8) {
+      // Too short to be a real sentence (abbreviation/decimal):
+      // only release it once more text proves where it ends.
+      const next = /[.!?।](?=\s)/.exec(rest.slice(end));
+      if (!next || next.index === undefined) break;
+      const mergedEnd = end + next.index + 1;
+      sentences.push(rest.slice(0, mergedEnd).trim());
+      rest = rest.slice(mergedEnd).trimStart();
+      continue;
+    }
+    sentences.push(candidate.trim());
+    rest = rest.slice(end).trimStart();
+  }
+  return { sentences, rest };
 }
 
 // Wrap raw PCM (signed 16-bit little-endian, mono, 24 kHz) in a

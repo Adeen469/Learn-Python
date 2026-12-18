@@ -86,7 +86,16 @@ export async function POST(req: NextRequest) {
   // malformed requests burn nothing.
   try {
     const userKey = perUserRateKey("tts-user:", user.email);
-    const userLimit = await checkRateLimit(userKey, TTS_DAILY_LIMIT_PER_USER, TTS_DAILY_WINDOW_MS, Date.now(), { failClosed: true });
+    // Sentence-wise tutor speech sends one short request per
+    // sentence, so the fast (Edge-first, free) path gets a
+    // sentence-sized daily budget instead of the whole-reply one.
+    const userLimit = await checkRateLimit(
+      validated.body.fast ? `tts-fast-user:${userKey}` : userKey,
+      validated.body.fast ? 300 : TTS_DAILY_LIMIT_PER_USER,
+      TTS_DAILY_WINDOW_MS,
+      Date.now(),
+      { failClosed: true }
+    );
     if (!userLimit.allowed) {
       return NextResponse.json(
         { error: "Daily speech limit reached — please try again tomorrow." },
@@ -103,12 +112,16 @@ export async function POST(req: NextRequest) {
   const text = stripForSpeech(validated.body.text);
   const lang = detectSpeechLang(text, validated.body.lang);
   const failures: string[] = [];
+  type Spoken = { audio: Buffer; contentType: string; provider: string };
 
-  // Leg 1: Gemini TTS. A missing key skips the leg — it no longer
-  // 503s, the fallback legs below still get their turn.
-  const geminiKey = process.env.GEMINI_API_KEY || null;
-  let spoken: { audio: Buffer; contentType: string; provider: string } | null = null;
-  if (geminiKey) {
+  // Gemini TTS leg. A missing key skips the leg — it no longer
+  // 503s, the fallback legs still get their turn.
+  const tryGemini = async (): Promise<Spoken | null> => {
+    const geminiKey = process.env.GEMINI_API_KEY || null;
+    if (!geminiKey) {
+      failures.push("gemini (no key)");
+      return null;
+    }
     let res: Response | null = null;
     try {
       res = await fetch(
@@ -136,31 +149,28 @@ export async function POST(req: NextRequest) {
     if (!res) {
       console.error(JSON.stringify({ event: "tts_failed", endpoint: "ai/tts", reason: "no response" }));
       failures.push("gemini");
-    } else {
-      const data = await res.json().catch(() => null);
-      if (!res.ok) {
-        // Status only — a provider error body could contain a key or
-        // token, so it is never logged or echoed.
-        console.error(JSON.stringify({ event: "tts_failed", endpoint: "ai/tts", status: res.status }));
-        failures.push("gemini");
-      } else {
-        const pcm = extractTtsAudio(data);
-        if (!pcm || pcm.length === 0) {
-          console.error(JSON.stringify({ event: "tts_failed", endpoint: "ai/tts", reason: "bad audio shape" }));
-          failures.push("gemini");
-        } else {
-          spoken = { audio: wrapPcmInWav(pcm), contentType: "audio/wav", provider: "gemini" };
-        }
-      }
+      return null;
     }
-  } else {
-    failures.push("gemini (no key)");
-  }
+    const data = await res.json().catch(() => null);
+    if (!res.ok) {
+      // Status only — a provider error body could contain a key or
+      // token, so it is never logged or echoed.
+      console.error(JSON.stringify({ event: "tts_failed", endpoint: "ai/tts", status: res.status }));
+      failures.push("gemini");
+      return null;
+    }
+    const pcm = extractTtsAudio(data);
+    if (!pcm || pcm.length === 0) {
+      console.error(JSON.stringify({ event: "tts_failed", endpoint: "ai/tts", reason: "bad audio shape" }));
+      failures.push("gemini");
+      return null;
+    }
+    return { audio: wrapPcmInWav(pcm), contentType: "audio/wav", provider: "gemini" };
+  };
 
-  // Legs 2..n: free fallbacks, in language order. Each leg is
-  // skipped when unconfigured and returns null on failure, so the
-  // chain keeps moving until something speaks.
-  if (!spoken) {
+  // Free fallback legs, in language order. Each leg is skipped when
+  // unconfigured and returns null on failure.
+  const tryFreeLegs = async (): Promise<Spoken | null> => {
     const env = {
       kokoroTtsUrl: process.env.KOKORO_TTS_URL || undefined,
       sarvamApiKey: process.env.SARVAM_API_KEY || undefined,
@@ -169,16 +179,22 @@ export async function POST(req: NextRequest) {
     for (const leg of ttsLegsForLang(lang)) {
       try {
         const out = await callTtsLeg(leg, text, lang, env);
-        if (out) {
-          spoken = { ...out, provider: leg };
-          break;
-        }
+        if (out) return { ...out, provider: leg };
         failures.push(leg);
       } catch {
         failures.push(leg);
       }
     }
-  }
+    return null;
+  };
+
+  // Fast path (sentence-wise tutor speech): Edge TTS first — free,
+  // no key, and it answers a short sentence far quicker than
+  // Gemini TTS, which is what makes first audio ~1-2s. Gemini is
+  // still the fallback. Whole-reply read-aloud keeps Gemini first.
+  const spoken = validated.body.fast
+    ? ((await tryFreeLegs()) ?? (await tryGemini()))
+    : ((await tryGemini()) ?? (await tryFreeLegs()));
 
   if (!spoken) {
     console.error(JSON.stringify({ event: "tts_failed", endpoint: "ai/tts", failures }));

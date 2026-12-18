@@ -299,8 +299,11 @@ test("Wake word starts a voice-only session and never opens the panel", () => {
 
 test("Voice session asks the tutor and speaks the reply, then goes idle", () => {
   const tutor = readSrc("src/components/VirtualTutor.tsx");
-  assert.ok(tutor.includes("fetchTutorReply(question, history)"));
-  assert.ok(tutor.includes('speak(result.reply, -1, () => endVoiceSession())'));
+  // Streamed reply: sentences are spoken as they finish, then
+  // the session ends once the speech queue drains.
+  assert.ok(tutor.includes("fetchTutorReplyStreaming(question, history,"));
+  assert.ok(tutor.includes("enqueueSpeech(sentence, -1)"));
+  assert.ok(tutor.includes("await speechQueueRef.current"));
   assert.ok(tutor.includes('setVoicePhase("listening")'));
   assert.ok(tutor.includes('setVoicePhase("thinking")'));
   assert.ok(tutor.includes('setVoicePhase("speaking")'));
@@ -463,5 +466,6 @@ test("Panel replies are spoken aloud, not text-only", () => {
   const end = tutor.indexOf("return (", sendAt);
   assert.ok(end > sendAt);
   const block = tutor.slice(sendAt, end);
-  assert.ok(block.includes("speak(result.reply,"));
+  assert.ok(block.includes("fetchTutorReplyStreaming(question, history,"));
+  assert.ok(block.includes("enqueueSpeech(sentence, replyIndex)"));
 });

@@ -7,6 +7,7 @@ import { fetchLessonById } from "@/lib/lessons";
 import { getByokKey, isValidByokProvider } from "@/lib/byok-store";
 import {
   askAi,
+  streamVirtualTutorReply,
   getVirtualTutorAiConfig,
   getAiConfig,
   hasAiConfig,
@@ -251,7 +252,10 @@ export async function POST(req: NextRequest) {
   // their behaviour is unchanged.
   let skills: AiSkill[] = [];
   let customSkills: AiSkill[] = [];
-  {
+  // Virtual Tutor latency: editor skills (ponytail etc., ~6k chars)
+  // are dead weight in a spoken reply and slow the first token, so
+  // the tutor never carries them. Editor AI is unchanged.
+  if (!body.virtualTutor) {
     const catalogue = BUILTIN_AI_SKILLS.map(
       (s) => `${s.name} — ${s.description}`
     ).join("\n");
@@ -387,6 +391,64 @@ export async function POST(req: NextRequest) {
   }
 
   const failures: string[] = [];
+  // Virtual Tutor streaming: SSE deltas as the model generates, so
+  // the client speaks sentence 1 while the rest is still coming.
+  // Same auth, rate limits and daily quota above; only the reply
+  // transport differs. Non-stream requests are untouched.
+  if (body.virtualTutor && body.stream) {
+    const encoder = new TextEncoder();
+    const stream = new ReadableStream<Uint8Array>({
+      async start(controller) {
+        const send = (event: unknown) =>
+          controller.enqueue(
+            encoder.encode(`data: ${JSON.stringify(event)}\n\n`)
+          );
+        let provider: string | null = null;
+        try {
+          for await (const event of streamVirtualTutorReply(
+            {
+              lesson,
+              transcript,
+              question,
+              history: body.history ?? [],
+              virtualTutor: true,
+            },
+            aiConfig,
+            failures
+          )) {
+            provider = event.provider;
+            if (event.type === "delta") send(event);
+          }
+        } catch {
+          // Fall through to the error event below.
+        }
+        if (provider) {
+          send({
+            type: "done",
+            provider,
+            grounded: transcript !== null,
+            topicGrounded: tutorTopicContext !== null,
+          });
+        } else {
+          console.error(
+            JSON.stringify({ event: "ai_stream_failed", failures })
+          );
+          send({
+            type: "error",
+            error: "AI is unavailable right now — please try again in a moment.",
+          });
+        }
+        controller.close();
+      },
+    });
+    return new Response(stream, {
+      headers: {
+        "Content-Type": "text/event-stream; charset=utf-8",
+        "Cache-Control": "no-store",
+        "X-Accel-Buffering": "no",
+      },
+    });
+  }
   const result = await askAi(
     {
       lesson,

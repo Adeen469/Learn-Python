@@ -5,7 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Loader2, Mic, MicOff, Send, Volume2, X } from "lucide-react";
 import { fetchSessionUser, type SessionUser } from "@/lib/auth-client";
-import { stripForSpeech } from "@/lib/ai-tts";
+import { stripForSpeech, takeCompleteSentences } from "@/lib/ai-tts";
 import { applyTheme } from "@/lib/theme";
 import {
   executeVoiceCommand,
@@ -153,6 +153,13 @@ export function VirtualTutor() {
   const openRef = useRef(open);
   const wakeEnabledRef = useRef(wakeEnabled);
   const ttsAbortRef = useRef<AbortController | null>(null);
+  // Sentence-wise speech queue: TTS for the next sentence is
+  // fetched (prefetched) while the current one plays, so speech
+  // never gaps waiting on the network. speechGenRef invalidates
+  // queued sentences when speech is stopped/replaced.
+  const speechQueueRef = useRef<Promise<void>>(Promise.resolve());
+  const speechGenRef = useRef(0);
+  const ttsControllersRef = useRef<Set<AbortController>>(new Set());
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const audioUrlRef = useRef<string | null>(null);
   const voicePhaseRef = useRef<VoicePhase>("idle");
@@ -255,6 +262,10 @@ export function VirtualTutor() {
   }
 
   function stopSpeech() {
+    speechGenRef.current += 1;
+    speechQueueRef.current = Promise.resolve();
+    for (const controller of ttsControllersRef.current) controller.abort();
+    ttsControllersRef.current.clear();
     ttsAbortRef.current?.abort();
     ttsAbortRef.current = null;
     cleanupAudio();
@@ -710,7 +721,7 @@ export function VirtualTutor() {
     setVoicePhase("thinking");
     const history = messages.slice(-4).map(({ role, text }) => ({ role, text }));
     setMessages((current) => [...current, { role: "user", text: question }]);
-    // Voice site control (130): a command runs instead of an AI
+  // Voice site control (130): a command runs instead of an AI
     // answer — the wake-word voice session never opens the panel,
     // so the confirmation is spoken and the session ends.
     const confirmation = await handleVoiceCommand(question);
@@ -721,7 +732,17 @@ export function VirtualTutor() {
       return;
     }
     try {
-      const result = await fetchTutorReply(question, history);
+      // Streamed: speech starts on the first finished sentence,
+      // not after the whole reply + whole TTS audio.
+      stopSpeech();
+      let spoke = false;
+      const result = await fetchTutorReplyStreaming(question, history, {
+        onSentence: (sentence) => {
+          spoke = true;
+          setVoicePhase("speaking");
+          enqueueSpeech(sentence, -1);
+        },
+      });
       if (!result.ok) throw new Error("tutor reply failed");
       const message: TutorMessage = {
         role: "assistant",
@@ -730,8 +751,10 @@ export function VirtualTutor() {
         topicGrounded: result.topicGrounded,
       };
       setMessages((current) => [...current, message]);
-      setVoicePhase("speaking");
-      speak(result.reply, -1, () => endVoiceSession());
+      if (!spoke) enqueueSpeech(result.reply, -1);
+      await speechQueueRef.current;
+      setSpeakingMessage(null);
+      endVoiceSession();
     } catch {
       setMessages((current) => current.slice(0, -1));
       setVoicePhase("speaking");
@@ -801,73 +824,83 @@ export function VirtualTutor() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  function speakWithBrowser(text: string, index: number, onDone?: () => void) {
-    if (!("speechSynthesis" in window)) {
-      setError("Speech playback is not supported in this browser.");
-      onDone?.();
-      return;
-    }
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = SPEECH_LOCALES[lang] ?? navigator.language ?? "en-IN";
-    utterance.onstart = () => setSpeakingMessage(index);
-    utterance.onend = () => {
-      setSpeakingMessage(null);
-      onDone?.();
-    };
-    utterance.onerror = () => {
-      setSpeakingMessage(null);
-      onDone?.();
-    };
-    window.speechSynthesis.speak(utterance);
+  function speakWithBrowserAsync(text: string, index: number): Promise<void> {
+    return new Promise((resolve) => {
+      if (!("speechSynthesis" in window)) {
+        setError("Speech playback is not supported in this browser.");
+        resolve();
+        return;
+      }
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = SPEECH_LOCALES[lang] ?? navigator.language ?? "en-IN";
+      utterance.onstart = () => setSpeakingMessage(index);
+      utterance.onend = () => resolve();
+      utterance.onerror = () => resolve();
+      window.speechSynthesis.speak(utterance);
+    });
   }
 
-  async function speak(text: string, index: number, onDone?: () => void) {
+  // Queue one sentence for speech. The TTS fetch starts NOW
+  // (prefetch) even if earlier sentences are still playing; the
+  // fast path asks the server for Edge TTS first, which answers a
+  // short sentence far quicker than Gemini TTS. Any failure falls
+  // back to the browser voice for that sentence.
+  function enqueueSpeech(text: string, index: number) {
+    const spoken = stripForSpeech(text);
+    if (!spoken) return;
+    const gen = speechGenRef.current;
+    const controller = new AbortController();
+    ttsControllersRef.current.add(controller);
+    const audioPromise: Promise<Blob | null> = fetch("/api/ai/tts", {
+      method: "POST",
+      credentials: "same-origin",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text: spoken, fast: true }),
+      signal: controller.signal,
+    })
+      .then(async (response) => (response.ok ? response.blob() : null))
+      .catch(() => null)
+      .finally(() => ttsControllersRef.current.delete(controller));
+    speechQueueRef.current = speechQueueRef.current.then(async () => {
+      if (gen !== speechGenRef.current) return;
+      const blob = await audioPromise;
+      if (gen !== speechGenRef.current) return;
+      if (!blob) {
+        await speakWithBrowserAsync(text, index);
+        return;
+      }
+      const url = URL.createObjectURL(blob);
+      const audio = new Audio(url);
+      audioRef.current = audio;
+      audioUrlRef.current = url;
+      await new Promise<void>((resolve) => {
+        audio.onplaying = () => setSpeakingMessage(index);
+        audio.onended = () => resolve();
+        audio.onerror = () => resolve();
+        audio.play().catch(() => resolve());
+      });
+      if (audioUrlRef.current === url) cleanupAudio();
+      else URL.revokeObjectURL(url);
+    });
+  }
+
+  function speak(text: string, index: number, onDone?: () => void) {
     if (speakingMessage === index) {
       stopSpeech();
       onDone?.();
       return;
     }
     stopSpeech();
-    // Gemini TTS first; any failure falls back to the browser voice.
-    const spoken = stripForSpeech(text);
-    if (spoken) {
-      const controller = new AbortController();
-      ttsAbortRef.current = controller;
-      try {
-        const response = await fetch("/api/ai/tts", {
-          method: "POST",
-          credentials: "same-origin",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ text: spoken }),
-          signal: controller.signal,
-        });
-        if (response.ok) {
-          const blob = await response.blob();
-          const url = URL.createObjectURL(blob);
-          const audio = new Audio(url);
-          audioRef.current = audio;
-          audioUrlRef.current = url;
-          audio.onplaying = () => setSpeakingMessage(index);
-          audio.onended = () => {
-            setSpeakingMessage(null);
-            cleanupAudio();
-            onDone?.();
-          };
-          audio.onerror = () => {
-            cleanupAudio();
-            speakWithBrowser(text, index, onDone);
-          };
-          await audio.play();
-          return;
-        }
-      } catch {
-        // Aborted on purpose (stopSpeech) — do not restart speech.
-        if (controller.signal.aborted) return;
-      } finally {
-        ttsAbortRef.current = null;
-      }
-    }
-    speakWithBrowser(text, index, onDone);
+    // Split long read-alouds too: first sentence speaks while the
+    // rest prefetches, instead of one long TTS wait.
+    const { sentences, rest } = takeCompleteSentences(text);
+    for (const sentence of sentences) enqueueSpeech(sentence, index);
+    if (rest.trim()) enqueueSpeech(rest, index);
+    if (sentences.length === 0 && !rest.trim()) enqueueSpeech(text, index);
+    void speechQueueRef.current.then(() => {
+      setSpeakingMessage(null);
+      onDone?.();
+    });
   }
 
   // Shared by the panel form and the voice-only session: ask the
@@ -920,6 +953,94 @@ export function VirtualTutor() {
     };
   }
 
+  // Streaming tutor reply: SSE deltas from /api/ai. Each finished
+  // sentence is handed to onSentence immediately (speech starts
+  // ~1-2s in, while the model is still writing the rest) and
+  // onDelta carries the full text so far for the panel. Falls back
+  // to the plain request only if the server does not speak SSE.
+  async function fetchTutorReplyStreaming(
+    question: string,
+    history: { role: "user" | "assistant"; text: string }[],
+    hooks: {
+      onDelta?: (fullText: string) => void;
+      onSentence?: (sentence: string) => void;
+    }
+  ): Promise<TutorReplyResult> {
+    const response = await fetch("/api/ai", {
+      method: "POST",
+      credentials: "same-origin",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        virtualTutor: true,
+        stream: true,
+        ...(topicSlug ? { topicSlug } : {}),
+        question,
+        history,
+      }),
+    });
+    if (response.status === 401) return { ok: false, expired: true, error: null };
+    const contentType = response.headers.get("content-type") ?? "";
+    if (!response.ok || !response.body || !contentType.includes("text/event-stream")) {
+      return fetchTutorReply(question, history);
+    }
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = "";
+    let fullText = "";
+    let sentenceBuffer = "";
+    let provider: string | undefined;
+    let topicGrounded: boolean | undefined;
+    let streamError: string | null = null;
+    const handleFrame = (frame: string) => {
+      for (const line of frame.split("\n")) {
+        const data = line.startsWith("data:") ? line.slice(5).trim() : "";
+        if (!data) continue;
+        let event: {
+          type?: string;
+          text?: string;
+          provider?: string;
+          topicGrounded?: boolean;
+          error?: string;
+        };
+        try {
+          event = JSON.parse(data);
+        } catch {
+          continue;
+        }
+        if (event.type === "delta" && typeof event.text === "string") {
+          fullText += event.text;
+          sentenceBuffer += event.text;
+          hooks.onDelta?.(fullText);
+          const { sentences, rest } = takeCompleteSentences(sentenceBuffer);
+          sentenceBuffer = rest;
+          for (const sentence of sentences) hooks.onSentence?.(sentence);
+        } else if (event.type === "done") {
+          provider = event.provider;
+          topicGrounded = event.topicGrounded === true;
+        } else if (event.type === "error") {
+          streamError = event.error ?? null;
+        }
+      }
+    };
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, { stream: true });
+      let cut = buffer.indexOf("\n\n");
+      while (cut !== -1) {
+        handleFrame(buffer.slice(0, cut));
+        buffer = buffer.slice(cut + 2);
+        cut = buffer.indexOf("\n\n");
+      }
+    }
+    if (buffer.trim()) handleFrame(buffer);
+    if (sentenceBuffer.trim()) hooks.onSentence?.(sentenceBuffer.trim());
+    if (!fullText.trim()) {
+      return { ok: false, expired: false, error: streamError };
+    }
+    return { ok: true, reply: fullText.trim(), provider, topicGrounded };
+  }
+
   // Voice site control (130): "open strings lesson", "play the
   // video", "run the code". Returns the spoken confirmation, or null
   // when the text is not a command (then the AI answers it). Used by
@@ -954,32 +1075,55 @@ export function VirtualTutor() {
       return;
     }
     setSending(true);
+    // Streamed reply: text appears token by token and each
+    // finished sentence is spoken while the rest generates. The
+    // reply lands at messages.length + 1 (the user message just
+    // appended sits at messages.length).
+    const replyIndex = messages.length + 1;
+    stopSpeech();
+    setMessages((current) => [...current, { role: "assistant", text: "" }]);
+    let partial = "";
     try {
-      const result = await fetchTutorReply(question, history);
+      const result = await fetchTutorReplyStreaming(question, history, {
+        onDelta: (fullText) => {
+          partial = fullText;
+          setMessages((current) =>
+            current.map((m, i) =>
+              i === replyIndex ? { ...m, text: fullText } : m
+            )
+          );
+        },
+        onSentence: (sentence) => enqueueSpeech(sentence, replyIndex),
+      });
       if (!result.ok) {
         setError(
           result.expired ? t.tutor.errorSessionExpired : result.error ?? t.tutor.errorGeneric
         );
-        setMessages((current) => current.slice(0, -1));
-        setInput(question);
+        if (!partial.trim()) {
+          setMessages((current) => current.slice(0, -2));
+          setInput(question);
+        }
         return;
       }
-      const message: TutorMessage = {
-        role: "assistant",
-        text: result.reply,
-        provider: result.provider,
-        topicGrounded: result.topicGrounded,
-      };
-      setMessages((current) => [...current, message]);
-      // Every tutor reply is also spoken aloud via the TTS chain
-      // — panel replies were text-only before this. The reply
-      // lands at messages.length + 1 (the user message just
-      // appended sits at messages.length).
-      void speak(result.reply, messages.length + 1);
+      setMessages((current) =>
+        current.map((m, i) =>
+          i === replyIndex
+            ? {
+                role: "assistant",
+                text: result.reply,
+                provider: result.provider,
+                topicGrounded: result.topicGrounded,
+              }
+            : m
+        )
+      );
+      void speechQueueRef.current.then(() => setSpeakingMessage(null));
     } catch {
       setError(t.tutor.errorGeneric);
-      setMessages((current) => current.slice(0, -1));
-      setInput(question);
+      if (!partial.trim()) {
+        setMessages((current) => current.slice(0, -2));
+        setInput(question);
+      }
     } finally {
       setSending(false);
     }
