@@ -1,0 +1,1267 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.684
+So guys, our Python Detail for Absolute
+Bekna has almost finished, here I am
+
+00:00:03.684 --> 00:00:07.632
+discussing with you, I have discussed with
+you about learning path, if you want to
+
+00:00:07.632 --> 00:00:12.632
+develop a web, or if it is time to discuss
+learning path, if you want to be a GY
+
+00:00:12.632 --> 00:00:15.000
+developer, but I want to tell you one
+thing,
+
+00:00:15.000 --> 00:00:21.175
+If you want to be a good GY developer in
+Python, then you have to be good in logic,
+
+00:00:21.175 --> 00:00:26.700
+and to be good in logic, you have to give
+a lot of focus on basic Python
+
+00:00:26.700 --> 00:00:28.000
+programming, basic Python scripting.
+
+00:00:28.000 --> 00:00:33.780
+Now you can disappoint these people, but
+this is a tough truth, if you are not able
+
+00:00:33.780 --> 00:00:39.900
+to make logic, then you have to pack your
+logic, if you are not able to do logic,
+
+00:00:39.900 --> 00:00:45.000
+then how will you pack your logic, it will
+be a little difficult for you.
+
+00:00:45.000 --> 00:00:54.500
+Here Python comes with a lot of tools to
+make GY, so that we can make GY, one of
+
+00:00:54.500 --> 00:01:03.000
+them is Kintar, now what is GY, it comes
+on basic, like windows, Linux, Linux has a
+
+00:01:03.000 --> 00:01:05.000
+lot of distributions, Mac,
+
+00:01:05.000 --> 00:01:12.714
+and there is a new operating system, so it
+will expose a set of APIs, it will say
+
+00:01:12.714 --> 00:01:19.571
+that this is my API, it can call my
+operating system, it can call kernel, and
+
+00:01:19.571 --> 00:01:23.000
+kernel can tell kernel to make a window,
+
+00:01:23.000 --> 00:01:27.812
+make a maximize button, minimize button,
+close button, make a button, do this, do
+
+00:01:27.812 --> 00:01:33.312
+that, pack like this, pack like this, so
+you can make all those things, but what
+
+00:01:33.312 --> 00:01:34.000
+happens here,
+
+00:01:34.000 --> 00:01:40.951
+What happens here is that we have a lot of
+options to make in GY, all the options are
+
+00:01:40.951 --> 00:01:47.171
+boiled down on the call of windows, so the
+call of windows will go there and the
+
+00:01:47.171 --> 00:01:49.000
+desired operation will be done,
+
+00:01:49.000 --> 00:01:53.364
+but we do not need to direct the API of
+windows, we will not go to that advanced
+
+00:01:53.364 --> 00:01:57.000
+level, what we have to do is, we have to
+catch a toolkit like Kintar,
+
+00:01:57.000 --> 00:02:02.500
+Kintar, TKinter, TKinter means TK's
+interface, that is TKGY toolkit, TK is a
+
+00:02:02.500 --> 00:02:08.000
+very famous GY toolkit, you can search on
+Google, just write TKGY toolkit,
+
+00:02:08.000 --> 00:02:12.146
+now as soon as you will write TKGY toolkit
+on the net, what will happen after writing
+
+00:02:12.146 --> 00:02:16.293
+TKGY toolkit, simply you will get it, or
+you will tell what is TCLT, now if you
+
+00:02:16.293 --> 00:02:18.000
+want to study, then you can study,
+
+00:02:18.000 --> 00:02:22.345
+and here it is not so difficult, if you do
+not see this whole series of Python 2.12
+
+00:02:22.345 --> 00:02:25.000
+for absolute beginners, then it will not
+be difficult for you,
+
+00:02:26.000 --> 00:02:31.667
+now what happens here, many people think
+that we will get a drag and drop, if you
+
+00:02:31.667 --> 00:02:36.000
+are making a drag and drop, then what you
+have to do is,
+
+00:02:36.000 --> 00:02:44.357
+you will have to write a code to make a
+drag and drop, this is the bottom line,
+
+00:02:44.357 --> 00:02:49.000
+now if you want to make a drag and drop,
+
+00:02:49.000 --> 00:02:56.308
+or if you want to make a drag and drop,
+then this is wrong, so if you have not
+
+00:02:56.308 --> 00:02:59.000
+seen the whole series of Python 2.12,
+
+00:02:59.000 --> 00:03:05.231
+I am looking for a playlist, where is my
+playlist, how can I lose it, this is the
+
+00:03:05.231 --> 00:03:08.000
+whole playlist, now this is a new
+playlist,
+
+00:03:08.000 --> 00:03:13.231
+I am not coming up on YouTube, but yes,
+grab it, grab it, take it from the
+
+00:03:13.231 --> 00:03:16.000
+beginning to the end, it will be very
+useful,
+
+00:03:16.000 --> 00:03:19.652
+I was telling about GUI, searching on
+YouTube, it got a little stuck, anyways,
+
+00:03:19.652 --> 00:03:22.000
+one of our options I told you about
+Kintar,
+
+00:03:22.000 --> 00:03:27.000
+that is TKGY toolkit, second is our WX
+Python, that is our interface for WX
+
+00:03:27.000 --> 00:03:29.000
+windows, and third is J Python,
+
+00:03:29.000 --> 00:03:33.560
+if you want to take the help of Java to
+make GUI, anyway, PyQT is also one of our,
+
+00:03:33.560 --> 00:03:35.000
+but we can come again tomorrow,
+
+00:03:35.000 --> 00:03:42.650
+as I told you, basically, all these tools,
+we will call OS kernel, and tell OS kernel
+
+00:03:42.650 --> 00:03:44.000
+what to do,
+
+00:03:44.000 --> 00:03:50.588
+now what happens, different OS APIs and
+such interfaces become very handy, to make
+
+00:03:50.588 --> 00:03:52.000
+such a GUI,
+
+00:03:52.000 --> 00:03:56.800
+which works in every OS, almost everything
+works in every OS, so you have to do
+
+00:03:56.800 --> 00:03:58.000
+testing for every OS,
+
+00:03:58.000 --> 00:04:02.800
+if you have made such a GUI, now let's
+talk about Kintar, I have posted Kintar
+
+00:04:02.800 --> 00:04:04.000
+tutorials on my channel,
+
+00:04:04.000 --> 00:04:09.053
+and I am adding videos in it, you can
+watch these videos, then you get the
+
+00:04:09.053 --> 00:04:10.000
+complete tutorial playlist,
+
+00:04:10.000 --> 00:04:16.000
+so I have opened the wrong playlist again,
+I should have opened the GUI one,
+
+00:04:16.000 --> 00:04:22.000
+so in the GUI playlist, I have put so many
+videos, you will get such an idea,
+
+00:04:22.000 --> 00:04:26.706
+what happens, how Kintar works, what to
+do, why to do, how to do, all those
+
+00:04:26.706 --> 00:04:27.106
+things,
+
+00:04:27.116 --> 00:04:31.118
+now here we solve exercises, we solve
+questions, we do everything, there is such
+
+00:04:31.118 --> 00:04:32.000
+a solid understanding,
+
+00:04:32.000 --> 00:04:41.000
+that it becomes fun, so I make this course
+as I want it to be done 3-4 years ago,
+
+00:04:41.000 --> 00:04:47.000
+so if I don't get what I want, I want to
+present it to you, so this is my purpose,
+
+00:04:47.000 --> 00:04:51.000
+so sometimes I feel that I should put this
+video or this section in this video,
+
+00:04:51.000 --> 00:04:55.000
+should I explain it or not, so I will see
+myself from today, 4-5 years ago,
+
+00:04:55.000 --> 00:04:59.000
+when I used to come to Python, and I
+didn't have much knowledge,
+
+00:04:59.000 --> 00:05:03.000
+and I used to wander around, looking at
+things, what to do, what to do,
+
+00:05:03.000 --> 00:05:07.800
+that was good, Python, Cc, C++, then
+things were not clear, then I used to see
+
+00:05:07.800 --> 00:05:09.000
+myself in that face,
+
+00:05:09.000 --> 00:05:14.000
+and I used to ask questions from that
+face, if I had given that face a playlist,
+
+00:05:14.000 --> 00:05:19.000
+then how much would it be of use, so I
+give you the most useful things,
+
+00:05:19.000 --> 00:05:24.000
+so if you are watching my playlist, then
+you see tension free,
+
+00:05:24.000 --> 00:05:28.000
+here the things that I know, if you don't
+have anything,
+
+00:05:28.000 --> 00:05:31.765
+like the playlist of GUI, if you don't
+have anything, then you will learn to make
+
+00:05:31.765 --> 00:05:32.165
+GUI,
+
+00:05:32.175 --> 00:05:36.000
+now how to build up the logic, later it
+will all depend on your practice,
+
+00:05:36.000 --> 00:05:39.619
+here I am not taking any guarantee that if
+you have seen this, or if you have seen my
+
+00:05:39.619 --> 00:05:40.019
+Python video,
+
+00:05:40.029 --> 00:05:44.706
+then you will become a champion of Python,
+that you will not be a bigger Python
+
+00:05:44.706 --> 00:05:45.106
+developer,
+
+00:05:45.116 --> 00:05:50.000
+nothing like that, it depends on your
+practice, this will start a good kick,
+
+00:05:50.000 --> 00:05:54.000
+it will start a kick that you will not be
+able to say what is written,
+
+00:05:54.000 --> 00:05:57.158
+what is written, how it happened, how it
+happened, but after that what is your
+
+00:05:57.158 --> 00:05:58.000
+speed to write programs,
+
+00:05:58.000 --> 00:06:02.000
+how quickly you can get the software, that
+will come to your practice,
+
+00:06:02.000 --> 00:06:06.000
+so you will have to practice for that, so
+I told you about web development,
+
+00:06:06.000 --> 00:06:10.000
+that what is there in web development,
+there is an HTML, there is CSS,
+
+00:06:10.000 --> 00:06:15.000
+what CSS does, HTML is a base, for the
+designing of HTML,
+
+00:06:15.000 --> 00:06:19.000
+CSS is used, then there is JavaScript,
+that is client side logic,
+
+00:06:19.000 --> 00:06:22.765
+now here I don't want to go too much,
+because I have covered this thing many
+
+00:06:22.765 --> 00:06:23.165
+times,
+
+00:06:23.175 --> 00:06:27.000
+I have told in my web development using
+Flask, that how the website works,
+
+00:06:27.000 --> 00:06:31.000
+so if you haven't seen this playlist, at
+least the first video,
+
+00:06:31.000 --> 00:06:33.625
+everyone should watch it, whoever doesn't
+want to make it, they should also watch
+
+00:06:33.625 --> 00:06:34.025
+the website,
+
+00:06:34.035 --> 00:06:38.000
+that is what I want, so basically what I
+have told in this,
+
+00:06:38.000 --> 00:06:42.000
+I have told that how the website works,
+what is the client side,
+
+00:06:42.000 --> 00:06:45.000
+what is the server side, a website is made
+like Facebook,
+
+00:06:46.000 --> 00:06:51.000
+now what is in your GUI, the code of GUI
+is written on your client side,
+
+00:06:51.000 --> 00:06:55.722
+now here you have to make the logic in
+Python, you have to do the designing in
+
+00:06:55.722 --> 00:06:56.122
+Python,
+
+00:06:56.132 --> 00:07:00.000
+that thing is that you are calling your OS
+base APIs,
+
+00:07:00.000 --> 00:07:03.000
+but there is no such thing that you are
+doing something new,
+
+00:07:03.000 --> 00:07:07.000
+you are simply calling the OS API, you
+have packed everything inside the printer,
+
+00:07:07.000 --> 00:07:12.000
+you have to call the functions, we make an
+instance of a TK,
+
+00:07:12.000 --> 00:07:16.500
+we make an object of a TK class, and after
+that we call the main loop function of
+
+00:07:16.500 --> 00:07:17.000
+that object,
+
+00:07:17.000 --> 00:07:20.789
+what happens is that we go into the event
+loop, so as soon as my Chrome browser is
+
+00:07:20.789 --> 00:07:21.189
+open,
+
+00:07:21.199 --> 00:07:25.000
+consider that it has been created by
+Kinter, for once, I opened it,
+
+00:07:25.000 --> 00:07:28.000
+as soon as I opened it, so what do I say I
+went into the event loop,
+
+00:07:28.000 --> 00:07:31.000
+this is a loop, cut, cut, cut, cut, what I
+am doing,
+
+00:07:31.000 --> 00:07:33.000
+what I am doing, what I am doing,
+according to it, I am taking action,
+
+00:07:33.000 --> 00:07:37.000
+so what can I do here, the actions that I
+have,
+
+00:07:37.000 --> 00:07:40.000
+they will give me a reaction from my
+computer,
+
+00:07:40.000 --> 00:07:42.000
+so my computer is computing and giving me
+some output,
+
+00:07:42.000 --> 00:07:44.000
+I am hovering on it, this color is
+changing,
+
+00:07:44.000 --> 00:07:47.000
+or I am clicking, I want to get this drop
+down,
+
+00:07:47.000 --> 00:07:50.000
+along with that, if I click on the sign
+in,
+
+00:07:50.000 --> 00:07:53.000
+then it goes on the sign in, so what is
+this basically,
+
+00:07:53.000 --> 00:07:57.000
+that you are given an interface in Python,
+
+00:07:57.000 --> 00:08:04.000
+if you call TK, TK says that I will call
+the OS base level APIs,
+
+00:08:04.000 --> 00:08:08.000
+so all these things you need to understand
+before you do all this,
+
+00:08:08.000 --> 00:08:11.000
+now if you want an appropriate
+application,
+
+00:08:11.000 --> 00:08:15.000
+as you know, there is no way to analyze
+the stock market,
+
+00:08:15.000 --> 00:08:20.000
+you have made its application, if you make
+its application
+
+00:08:20.000 --> 00:08:23.000
+with the help of Kinter and supply it to
+the clients,
+
+00:08:23.000 --> 00:08:27.000
+then there is a risk here, the risk is
+that if you
+
+00:08:27.000 --> 00:08:30.000
+supply your application with the help of
+Kinter,
+
+00:08:30.000 --> 00:08:33.000
+then there is a risk here, and the risk is
+that
+
+00:08:33.000 --> 00:08:37.000
+you can see your code and make your logic
+to steal your logic,
+
+00:08:37.000 --> 00:08:40.000
+so this is a very important thing here,
+
+00:08:40.000 --> 00:08:42.000
+so if you are not able to steal your
+logic,
+
+00:08:42.000 --> 00:08:44.000
+for this, what you will have to do,
+
+00:08:44.000 --> 00:08:48.000
+for this, you will simply have to give
+your code a modular form,
+
+00:08:48.000 --> 00:08:50.000
+you will have to take the help of APIs,
+
+00:08:50.000 --> 00:08:53.000
+or as you believe, your important code,
+
+00:08:53.000 --> 00:08:54.000
+which is making your logic,
+
+00:08:54.000 --> 00:08:56.000
+it is your Kinter application,
+
+00:08:56.000 --> 00:08:59.000
+connect your server, and who is connecting
+your server,
+
+00:08:59.000 --> 00:09:02.000
+you can record with the help of an access
+token,
+
+00:09:02.000 --> 00:09:05.000
+so all these things are very important
+here,
+
+00:09:05.000 --> 00:09:08.000
+so what is good news here,
+
+00:09:08.000 --> 00:09:11.000
+good news is that Python provides you with
+everything,
+
+00:09:11.000 --> 00:09:14.000
+you can make APIs, you can make API
+because of Flask,
+
+00:09:14.000 --> 00:09:16.000
+watch Flask's videos,
+
+00:09:16.000 --> 00:09:19.000
+you can expose API using the J75 function,
+
+00:09:19.000 --> 00:09:22.000
+and you can use APA Endpoints in your
+Python GUI,
+
+00:09:22.000 --> 00:09:24.000
+because of the request module,
+
+00:09:24.000 --> 00:09:26.000
+those who have seen the video pool,
+
+00:09:26.000 --> 00:09:28.000
+they will understand what I am talking
+about,
+
+00:09:28.000 --> 00:09:30.000
+and if you are watching the video
+directly,
+
+00:09:30.000 --> 00:09:32.000
+so from the start,
+
+00:09:32.000 --> 00:09:35.000
+it is very important to look at this
+playlist,
+
+00:09:35.000 --> 00:09:37.000
+because this is a whole course,
+
+00:09:37.000 --> 00:09:39.000
+and this kind of course,
+
+00:09:39.000 --> 00:09:41.000
+I have been thinking about it for a long
+time,
+
+00:09:41.000 --> 00:09:42.000
+and today, because it has happened,
+
+00:09:42.000 --> 00:09:44.000
+you have got this kind of course,
+
+00:09:44.000 --> 00:09:45.000
+this scale course,
+
+00:09:45.000 --> 00:09:47.000
+this complete course,
+
+00:09:47.000 --> 00:09:49.000
+you should definitely look at it,
+
+00:09:49.000 --> 00:09:50.000
+and a free course,
+
+00:09:50.000 --> 00:09:51.000
+the biggest thing is not taking money from
+you,
+
+00:09:51.000 --> 00:09:52.000
+what else do you want,
+
+00:09:52.000 --> 00:09:55.000
+so you should definitely consider it,
+
+00:09:55.000 --> 00:09:57.000
+now I would like to talk about one more
+thing,
+
+00:09:57.000 --> 00:09:59.000
+the company wants it,
+
+00:09:59.000 --> 00:10:01.000
+the GUI that is being made in Kintar,
+
+00:10:01.000 --> 00:10:02.000
+what is its demand,
+
+00:10:02.000 --> 00:10:03.000
+what is its market,
+
+00:10:03.000 --> 00:10:05.000
+its WX Python, Jpy and PyQT,
+
+00:10:05.000 --> 00:10:06.000
+if you have learnt Kintar,
+
+00:10:06.000 --> 00:10:07.000
+then the rest of the GUI interface
+
+00:10:07.000 --> 00:10:08.000
+becomes easy for you,
+
+00:10:08.000 --> 00:10:09.000
+because what is everyone doing,
+
+00:10:09.000 --> 00:10:11.000
+basically they are doing pretty much the
+same thing,
+
+00:10:11.000 --> 00:10:12.000
+you have learnt Flask,
+
+00:10:12.000 --> 00:10:13.000
+you will get Jango almost,
+
+00:10:13.000 --> 00:10:14.000
+you have learnt Jango,
+
+00:10:14.000 --> 00:10:15.000
+you will get Flask,
+
+00:10:15.000 --> 00:10:17.000
+I am not saying that you have learnt
+Flask,
+
+00:10:17.000 --> 00:10:18.000
+you have not seen Jango,
+
+00:10:18.000 --> 00:10:19.000
+and you have got it,
+
+00:10:19.000 --> 00:10:20.000
+for you,
+
+00:10:20.000 --> 00:10:21.000
+it will make a lot of mistakes,
+
+00:10:21.000 --> 00:10:22.000
+learn Jango,
+
+00:10:22.000 --> 00:10:23.000
+if you have learnt Flask,
+
+00:10:23.000 --> 00:10:25.000
+this is what I mean,
+
+00:10:25.000 --> 00:10:27.000
+so I hope you understand,
+
+00:10:27.000 --> 00:10:28.000
+what I am saying,
+
+00:10:28.000 --> 00:10:29.000
+so companies,
+
+00:10:29.000 --> 00:10:30.000
+they obviously,
+
+00:10:30.000 --> 00:10:31.000
+look for people,
+
+00:10:31.000 --> 00:10:33.000
+who can convert their code
+
+00:10:33.000 --> 00:10:35.000
+into a GUI application,
+
+00:10:35.000 --> 00:10:37.000
+there are a lot of teams in the company,
+
+00:10:37.000 --> 00:10:38.000
+talk about any big company,
+
+00:10:38.000 --> 00:10:39.000
+there are a lot of teams,
+
+00:10:39.000 --> 00:10:40.000
+there are different teams,
+
+00:10:40.000 --> 00:10:41.000
+different work,
+
+00:10:41.000 --> 00:10:42.000
+if you are a software team,
+
+00:10:42.000 --> 00:10:43.000
+it is not necessary that
+
+00:10:43.000 --> 00:10:44.000
+the next person is also a software team,
+
+00:10:44.000 --> 00:10:45.000
+he does not even know
+
+00:10:45.000 --> 00:10:46.000
+how software works,
+
+00:10:46.000 --> 00:10:48.000
+he gets scared by looking at the code,
+
+00:10:48.000 --> 00:10:49.000
+there are people like that,
+
+00:10:49.000 --> 00:10:50.000
+so what is your work,
+
+00:10:50.000 --> 00:10:51.000
+in such cases,
+
+00:10:51.000 --> 00:10:52.000
+your work is that
+
+00:10:52.000 --> 00:10:53.000
+you pack everything in GUI,
+
+00:10:53.000 --> 00:10:54.000
+pack something,
+
+00:10:54.000 --> 00:10:55.000
+make a button,
+
+00:10:55.000 --> 00:10:56.000
+ask them to click on it,
+
+00:10:56.000 --> 00:10:57.000
+click on it,
+
+00:10:57.000 --> 00:10:58.000
+input the file,
+
+00:10:58.000 --> 00:10:59.000
+it looks like an output here,
+
+00:10:59.000 --> 00:11:00.000
+they will be happy,
+
+00:11:00.000 --> 00:11:01.000
+they will say,
+
+00:11:01.000 --> 00:11:02.000
+wow, you made magic,
+
+00:11:02.000 --> 00:11:03.000
+when you obviously did not make magic,
+
+00:11:03.000 --> 00:11:04.000
+you did it simply,
+
+00:11:04.000 --> 00:11:06.000
+your program,
+
+00:11:06.000 --> 00:11:07.000
+you presented it,
+
+00:11:07.000 --> 00:11:09.000
+now what is Google Chrome,
+
+00:11:09.000 --> 00:11:11.000
+Google Chrome is a computer program,
+
+00:11:11.000 --> 00:11:13.000
+what is this MSXL,
+
+00:11:13.000 --> 00:11:15.000
+MSXL is obviously a computer program,
+
+00:11:15.000 --> 00:11:17.000
+its presentation is coming
+
+00:11:17.000 --> 00:11:18.000
+at a different level,
+
+00:11:18.000 --> 00:11:21.000
+presentation is being given at a different
+level,
+
+00:11:21.000 --> 00:11:23.000
+this is a good presentation,
+
+00:11:23.000 --> 00:11:24.000
+that is why software is running,
+
+00:11:24.000 --> 00:11:26.000
+how much is a software presented,
+
+00:11:26.000 --> 00:11:28.000
+this is very important,
+
+00:11:28.000 --> 00:11:30.000
+so you have to pay attention to
+presentation,
+
+00:11:30.000 --> 00:11:32.000
+if you want to be a GUI developer,
+
+00:11:32.000 --> 00:11:33.000
+but besides that,
+
+00:11:33.000 --> 00:11:34.000
+it does not mean that
+
+00:11:34.000 --> 00:11:35.000
+you leave data science,
+
+00:11:35.000 --> 00:11:37.000
+or you leave other things in Python,
+
+00:11:37.000 --> 00:11:38.000
+because these things
+
+00:11:38.000 --> 00:11:39.000
+will be in your GUI,
+
+00:11:39.000 --> 00:11:41.000
+all these things will be used in your GUI,
+
+00:11:41.000 --> 00:11:42.000
+so I want you to
+
+00:11:42.000 --> 00:11:44.000
+understand this thing,
+
+00:11:44.000 --> 00:11:45.000
+take your decision,
+
+00:11:45.000 --> 00:11:46.000
+now what happens here,
+
+00:11:46.000 --> 00:11:48.000
+people talk about object oriented
+programming,
+
+00:11:48.000 --> 00:11:50.000
+they say that object oriented programming
+
+00:11:50.000 --> 00:11:51.000
+can be useless,
+
+00:11:51.000 --> 00:11:52.000
+why are we doing this,
+
+00:11:52.000 --> 00:11:53.000
+why are we doing this,
+
+00:11:53.000 --> 00:11:54.000
+these are the people
+
+00:11:54.000 --> 00:11:56.000
+who do not want to learn object oriented
+programming,
+
+00:11:56.000 --> 00:11:57.000
+but in this course,
+
+00:11:57.000 --> 00:11:58.000
+I have covered object oriented programming
+
+00:11:58.000 --> 00:11:59.000
+in depth,
+
+00:11:59.000 --> 00:12:00.000
+in depth,
+
+00:12:00.000 --> 00:12:01.000
+I have told you everything,
+
+00:12:01.000 --> 00:12:02.000
+tell you one thing,
+
+00:12:02.000 --> 00:12:04.000
+so I want you to understand
+
+00:12:04.000 --> 00:12:05.000
+object oriented programming,
+
+00:12:05.000 --> 00:12:06.000
+if you do not understand it,
+
+00:12:06.000 --> 00:12:07.000
+then you will have to leave
+
+00:12:07.000 --> 00:12:08.000
+your comfort zone,
+
+00:12:08.000 --> 00:12:10.000
+if you are sitting in your comfort zone,
+
+00:12:10.000 --> 00:12:11.000
+and thinking that
+
+00:12:11.000 --> 00:12:12.000
+no, object oriented programming
+
+00:12:12.000 --> 00:12:13.000
+will be useless,
+
+00:12:13.000 --> 00:12:15.000
+I will do object oriented programming,
+
+00:12:15.000 --> 00:12:17.000
+I will not be able to do it,
+
+00:12:17.000 --> 00:12:18.000
+I am telling you that
+
+00:12:18.000 --> 00:12:20.000
+object oriented programming
+
+00:12:20.000 --> 00:12:21.000
+makes big applications
+
+00:12:21.000 --> 00:12:22.000
+so easy,
+
+00:12:22.000 --> 00:12:24.000
+that if you write a code like this,
+
+00:12:24.000 --> 00:12:25.000
+then it will be very problematic,
+
+00:12:25.000 --> 00:12:26.000
+now you are writing a game,
+
+00:12:26.000 --> 00:12:28.000
+assume that people have played Grand Theft
+Auto Y3T,
+
+00:12:28.000 --> 00:12:29.000
+people have played GTA 5,
+
+00:12:29.000 --> 00:12:30.000
+if they have not played it,
+
+00:12:30.000 --> 00:12:31.000
+then I will tell you,
+
+00:12:31.000 --> 00:12:33.000
+there are many streets,
+
+00:12:33.000 --> 00:12:35.000
+there are many people around,
+
+00:12:35.000 --> 00:12:36.000
+I can make an object of every person,
+
+00:12:36.000 --> 00:12:37.000
+I can say that
+
+00:12:37.000 --> 00:12:38.000
+an object of a player,
+
+00:12:38.000 --> 00:12:39.000
+an object of a player,
+
+00:12:39.000 --> 00:12:40.000
+along with that,
+
+00:12:40.000 --> 00:12:42.000
+my pedestrians will be objected,
+
+00:12:42.000 --> 00:12:43.000
+all these things,
+
+00:12:43.000 --> 00:12:45.000
+I have explained in this course,
+
+00:12:45.000 --> 00:12:46.000
+but I am telling you again,
+
+00:12:46.000 --> 00:12:47.000
+now if you will say that
+
+00:12:47.000 --> 00:12:48.000
+I have to connect two numbers,
+
+00:12:48.000 --> 00:12:49.000
+I am making only one function,
+
+00:12:49.000 --> 00:12:50.000
+I have to connect two numbers,
+
+00:12:50.000 --> 00:12:51.000
+so obviously,
+
+00:12:51.000 --> 00:12:52.000
+you will not wrap it in the class,
+
+00:12:52.000 --> 00:12:53.000
+you can simply make it a function,
+
+00:12:53.000 --> 00:12:56.000
+it depends on the size of your
+application,
+
+00:12:56.000 --> 00:12:57.000
+on its scale,
+
+00:12:57.000 --> 00:12:59.000
+and on how much scale
+
+00:12:59.000 --> 00:13:01.000
+it will be in the future,
+
+00:13:01.000 --> 00:13:03.000
+whether you have your application,
+
+00:13:03.000 --> 00:13:05.000
+whether it is web app,
+
+00:13:05.000 --> 00:13:06.000
+whether it is GUI,
+
+00:13:06.000 --> 00:13:08.000
+whether you have your python application,
+
+00:13:08.000 --> 00:13:10.000
+after a year or two,
+
+00:13:10.000 --> 00:13:12.000
+are you looking at 1 million users,
+
+00:13:12.000 --> 00:13:14.000
+or do you feel that
+
+00:13:14.000 --> 00:13:16.000
+there are many changes in this,
+
+00:13:16.000 --> 00:13:17.000
+you will have to keep doing it,
+
+00:13:17.000 --> 00:13:18.000
+which is obviously,
+
+00:13:18.000 --> 00:13:19.000
+in the production level application,
+
+00:13:19.000 --> 00:13:20.000
+you will have to keep doing it,
+
+00:13:20.000 --> 00:13:21.000
+whether you want it,
+
+00:13:21.000 --> 00:13:23.000
+whether you are looking at this level,
+
+00:13:23.000 --> 00:13:24.000
+then you will have to
+
+00:13:24.000 --> 00:13:26.000
+take care of these things,
+
+00:13:26.000 --> 00:13:27.000
+I have already explained
+
+00:13:27.000 --> 00:13:30.000
+the advantages of object programming,
+
+00:13:30.000 --> 00:13:31.000
+and in depth,
+
+00:13:31.000 --> 00:13:33.000
+you must have seen it,
+
+00:13:33.000 --> 00:13:34.000
+so now,
+
+00:13:34.000 --> 00:13:36.000
+in the video of this GUI learning path,
+
+00:13:36.000 --> 00:13:37.000
+I hope,
+
+00:13:37.000 --> 00:13:38.000
+whatever I have told you,
+
+00:13:38.000 --> 00:13:40.000
+you will take my inputs well,
+
+00:13:40.000 --> 00:13:42.000
+and tell me in the comment section,
+
+00:13:42.000 --> 00:13:43.000
+which video is this,
+
+00:13:43.000 --> 00:13:44.000
+and which course is this,
+
+00:13:44.000 --> 00:13:45.000
+who has seen this,
+
+00:13:45.000 --> 00:13:46.000
+who has seen this,
+
+00:13:46.000 --> 00:13:47.000
+this is two different questions,
+
+00:13:47.000 --> 00:13:48.000
+who has seen this video,
+
+00:13:48.000 --> 00:13:50.000
+and who has seen this course,
+
+00:13:50.000 --> 00:13:51.000
+so now,
+
+00:13:51.000 --> 00:13:52.000
+many people say that
+
+00:13:52.000 --> 00:13:53.000
+they are getting late for the channel,
+
+00:13:53.000 --> 00:13:54.000
+now,
+
+00:13:54.000 --> 00:13:55.000
+I get a lot of comments that
+
+00:13:55.000 --> 00:13:57.000
+you got so late for your channel,
+
+00:13:57.000 --> 00:13:58.000
+you got so late for your channel,
+
+00:13:58.000 --> 00:13:59.000
+you got so late for your channel,
+
+00:13:59.000 --> 00:14:00.000
+you got so late for your channel,
+
+00:14:00.000 --> 00:14:01.000
+so now,
+
+00:14:01.000 --> 00:14:02.000
+we have got it,
+
+00:14:02.000 --> 00:14:03.000
+now we have got it,
+
+00:14:03.000 --> 00:14:04.000
+so now get it,
+
+00:14:04.000 --> 00:14:05.000
+study, work hard,
+
+00:14:05.000 --> 00:14:06.000
+and along with that,
+
+00:14:06.000 --> 00:14:08.000
+you like this video,
+
+00:14:08.000 --> 00:14:09.000
+so that I have a good motivation,
+
+00:14:09.000 --> 00:14:10.000
+and I will bring you
+
+00:14:10.000 --> 00:14:11.000
+more videos like this,
+
+00:14:11.000 --> 00:14:13.000
+there are many series pending,
+
+00:14:13.000 --> 00:14:14.000
+and I want to be able to cover
+
+00:14:14.000 --> 00:14:15.000
+more,
+
+00:14:15.000 --> 00:14:16.000
+I can cover
+
+00:14:16.000 --> 00:14:17.000
+more things
+
+00:14:17.000 --> 00:14:18.000
+by myself,
+
+00:14:18.000 --> 00:14:19.000
+that is why,
+
+00:14:19.000 --> 00:14:20.000
+I need your support,
+
+00:14:20.000 --> 00:14:21.000
+you can go,
+
+00:14:21.000 --> 00:14:22.000
+subscribe below,
+
+00:14:22.000 --> 00:14:23.000
+press the bell icon,
+
+00:14:23.000 --> 00:14:24.000
+that will help you,
+
+00:14:24.000 --> 00:14:25.000
+whenever I release a new video,
+
+00:14:25.000 --> 00:14:26.000
+you will know,
+
+00:14:26.000 --> 00:14:27.000
+so guys,
+
+00:14:27.000 --> 00:14:28.000
+that's all for now,
+
+00:14:28.000 --> 00:14:29.000
+thank you so much
+
+00:14:29.000 --> 00:14:30.000
+for watching this video,
+
+00:14:30.000 --> 00:14:31.000
+and I will see you next time.

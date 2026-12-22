@@ -1,0 +1,1315 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.840
+In the last video, we did a very good test
+of object-oriented programming
+
+00:00:03.840 --> 00:00:07.000
+We completed the entire object-oriented
+programming from the beginning to the end
+
+00:00:07.000 --> 00:00:09.320
+Now let's see what the Comprehensions are
+
+00:00:09.320 --> 00:00:13.820
+And to explain the Comprehensions, I will
+make a new Python file
+
+00:00:13.820 --> 00:00:14.980
+A new Python file
+
+00:00:14.980 --> 00:00:17.480
+Python is a boy, it's a girl, please let
+me know
+
+00:00:17.480 --> 00:00:20.080
+Comprehension
+
+00:00:20.080 --> 00:00:22.240
+I should write it a little easier
+
+00:00:22.240 --> 00:00:24.160
+So I have made Comprehensions.py
+
+00:00:24.160 --> 00:00:26.880
+Comprehensions, I have written the right
+spelling
+
+00:00:26.880 --> 00:00:30.240
+Now what I will do here, I will tell you
+what the list Comprehension is
+
+00:00:30.240 --> 00:00:36.776
+I will tell you a scenario, if you want to
+make a list with which you should have a
+
+00:00:36.776 --> 00:00:38.840
+number which is 3 to divisible
+
+00:00:38.840 --> 00:00:44.251
+So you will say, if I want a number which
+is 3 to divisible, then I will make a
+
+00:00:44.251 --> 00:00:45.960
+blank list with the name LS
+
+00:00:45.960 --> 00:00:52.476
+Then I will write, for i in range, I will
+write the number which is 3 to divisible
+
+00:00:52.476 --> 00:00:53.200
+in 100
+
+00:00:53.200 --> 00:00:57.760
+So you will say, if I percent 3 equals to
+equal to 0
+
+00:00:57.760 --> 00:00:59.040
+Then what will you do?
+
+00:00:59.040 --> 00:01:02.720
+You will say, LS dot append, and you will
+append I to it
+
+00:01:02.720 --> 00:01:07.240
+And after that, whenever I will print this
+list, I will write here, print LS
+
+00:01:07.240 --> 00:01:08.520
+Then what will happen here?
+
+00:01:08.520 --> 00:01:10.480
+I will run it and show it to you
+
+00:01:10.480 --> 00:01:14.305
+LS will be printed, that means that the
+list will be printed, and the table of 3
+
+00:01:14.305 --> 00:01:15.880
+will be printed, basically up to 99
+
+00:01:15.880 --> 00:01:19.515
+So this method was absolutely right, and
+you guys did it absolutely right, you used
+
+00:01:19.515 --> 00:01:20.000
+it right
+
+00:01:20.000 --> 00:01:24.280
+But what happens is that sometimes this
+thing happens in a very low line of code
+
+00:01:24.280 --> 00:01:28.440
+And I will tell you how you can make this
+list in one line
+
+00:01:28.440 --> 00:01:32.440
+Where you guys heard it absolutely right,
+I will show you this list in one line
+
+00:01:32.440 --> 00:01:35.120
+And you guys can do this with the help of
+list comprehension
+
+00:01:35.120 --> 00:01:38.649
+So the syntax of list comprehension is
+something like this, if I write LS is
+
+00:01:38.649 --> 00:01:39.120
+equal to
+
+00:01:39.120 --> 00:01:44.880
+And the for loop that I wrote, I will
+write I for i in range 100
+
+00:01:44.880 --> 00:01:49.547
+If I write only this much, then I will get
+a list in which I will write all the items
+
+00:01:49.547 --> 00:01:50.480
+from 0 to 99
+
+00:01:50.480 --> 00:01:51.920
+I will run it and show it to you
+
+00:01:51.920 --> 00:01:56.322
+If I will print this list right now, then
+I will get it from 0 and all the way to 99
+
+00:01:56.322 --> 00:01:57.160
+I will have items
+
+00:01:57.160 --> 00:02:00.520
+But after this, I can write an if
+statement
+
+00:02:00.520 --> 00:02:02.320
+So this is called list comprehension
+
+00:02:02.320 --> 00:02:05.200
+I started with the square packet
+
+00:02:05.200 --> 00:02:08.880
+After starting with the square packet, I
+wrote I, I gave a space
+
+00:02:08.880 --> 00:02:10.760
+Then I wrote where I want I
+
+00:02:10.760 --> 00:02:13.160
+So I put for loop after that
+
+00:02:13.160 --> 00:02:16.200
+And after that I can put the condition
+which is optional
+
+00:02:16.200 --> 00:02:21.096
+I will show you by putting the condition,
+I will put the condition if I%3 equals to
+
+00:02:21.096 --> 00:02:21.960
+equals to 0
+
+00:02:21.960 --> 00:02:27.520
+Now if I%3 equals to equals to 0, then it
+will run, then it will bring the number
+
+00:02:27.520 --> 00:02:30.040
+So it is bringing the number from 0 to 99
+
+00:02:30.040 --> 00:02:31.920
+So this was my list comprehension
+
+00:02:31.920 --> 00:02:36.080
+But the comprehensions are not necessary
+only with the list
+
+00:02:36.080 --> 00:02:39.560
+List comprehension is also there, we have
+dictionary comprehensions
+
+00:02:39.560 --> 00:02:43.280
+And we also have set comprehensions and
+generator comprehensions
+
+00:02:43.280 --> 00:02:47.280
+So let's see what all these comprehensions
+are
+
+00:02:47.280 --> 00:02:51.080
+I have commented out the code, because I
+have to give the code later
+
+00:02:51.080 --> 00:02:54.160
+Now I will tell you what is dictionary
+comprehension
+
+00:02:54.160 --> 00:02:59.080
+If I want a dictionary like this, which
+makes a dictionary like this from 1 to 100
+
+00:02:59.080 --> 00:03:04.120
+Something like 1 or 0 and then item 0
+
+00:03:04.680 --> 00:03:10.480
+Then after that it will be 2, 1 and then
+it will be item 1
+
+00:03:10.480 --> 00:03:13.280
+And 3 item 3 and I want to do it up to 100
+
+00:03:13.280 --> 00:03:18.280
+So I have the best option, not the best
+option, the worst option is
+
+00:03:18.280 --> 00:03:21.640
+That I will do dict 1 equals to 1 and I
+will write it
+
+00:03:21.640 --> 00:03:24.280
+And till morning my dictionary will be
+completed
+
+00:03:24.280 --> 00:03:27.840
+And I have a smarter way, dictionary
+comprehension
+
+00:03:27.840 --> 00:03:30.280
+I can do this with the help of
+comprehension
+
+00:03:30.280 --> 00:03:31.760
+Let me show you how
+
+00:03:32.280 --> 00:03:33.600
+I have put the abbreviation
+
+00:03:33.600 --> 00:03:39.400
+After putting the abbreviation, I will
+write I, colon, an abstract
+
+00:03:39.400 --> 00:03:42.160
+I will write item and here I will write I
+
+00:03:42.160 --> 00:03:45.960
+By the way, I have told you about Python
+212 for absolute beginners
+
+00:03:45.960 --> 00:03:48.000
+So I am not going to repeat it
+
+00:03:48.000 --> 00:03:50.800
+Now what I will write here, I can also do
+one liner
+
+00:03:50.800 --> 00:03:54.680
+I don't need to write it with a whole
+space
+
+00:03:54.680 --> 00:03:57.680
+Then I will write it with a space for I in
+range
+
+00:03:57.800 --> 00:04:02.200
+And after that 100 or 1000 or whatever
+numbers I want to make my dictionary
+
+00:04:02.200 --> 00:04:04.200
+And after that I can put the condition
+
+00:04:04.200 --> 00:04:07.000
+As I had made here my list comprehension
+
+00:04:07.000 --> 00:04:10.200
+I will make it with the curly braces of my
+dictionary comprehension
+
+00:04:10.200 --> 00:04:12.200
+I will print and show you the dictionary
+
+00:04:12.200 --> 00:04:15.680
+So if I print dict 1 and run this program
+
+00:04:15.680 --> 00:04:18.680
+So you see here I have item 0, item 1,
+item 2
+
+00:04:18.680 --> 00:04:20.200
+And the whole item went to 100
+
+00:04:20.200 --> 00:04:22.680
+Now what is the advantage of this item, it
+came up to 99
+
+00:04:22.680 --> 00:04:26.400
+By the way, the range function comes from
+0 to n minus 1
+
+00:04:26.520 --> 00:04:27.720
+So it will come up to 99
+
+00:04:27.720 --> 00:04:30.120
+Now suppose I want to do it up to 1000
+
+00:04:30.120 --> 00:04:31.320
+So I am putting 1000 here
+
+00:04:31.320 --> 00:04:33.720
+If I want to do it up to 10, then I can do
+it up to 10,000
+
+00:04:33.720 --> 00:04:35.520
+So this scalability is very good here
+
+00:04:35.520 --> 00:04:37.720
+Look, this is my whole print
+
+00:04:37.720 --> 00:04:39.920
+It went all the way to the end, no, no, no
+
+00:04:39.920 --> 00:04:42.120
+If I want it to go up to 10,000
+
+00:04:42.120 --> 00:04:43.800
+So I take an extra number
+
+00:04:43.800 --> 00:04:48.360
+Take it from 0 and take it to 10,000
+
+00:04:48.360 --> 00:04:49.920
+Now I want it to start from 1
+
+00:04:49.920 --> 00:04:51.920
+So I have told you all these things
+
+00:04:51.920 --> 00:04:53.920
+I can write something in the range
+
+00:04:54.920 --> 00:04:56.920
+So it will start from 1 to 10,000
+
+00:04:56.920 --> 00:04:57.920
+It will end at 10,000
+
+00:04:57.920 --> 00:04:59.920
+As you can see here
+
+00:04:59.920 --> 00:05:01.920
+If I want to do it up to 10,000 after the
+space comes
+
+00:05:01.920 --> 00:05:03.920
+So what happens here
+
+00:05:03.920 --> 00:05:07.920
+That if I mix f-strings with dictionary
+comprehension
+
+00:05:07.920 --> 00:05:11.920
+Then we can write the code in the way of
+Python
+
+00:05:11.920 --> 00:05:15.920
+So I hope you have understood the
+dictionary comprehension
+
+00:05:15.920 --> 00:05:17.920
+Now what I will do here is
+
+00:05:17.920 --> 00:05:19.920
+I will write it, I will put a condition
+here
+
+00:05:19.920 --> 00:05:23.920
+If I percent 100 equals to equal to 0
+
+00:05:23.920 --> 00:05:25.920
+That is, if the source is divisible
+
+00:05:25.920 --> 00:05:27.920
+Then take it
+
+00:05:27.920 --> 00:05:29.920
+So the source started from 100, 100, 200,
+300, 400
+
+00:05:29.920 --> 00:05:32.920
+So all the source divisible numbers have
+come to me
+
+00:05:32.920 --> 00:05:34.920
+So this was my dictionary comprehension
+
+00:05:34.920 --> 00:05:37.920
+And this is a very good way to make a
+dictionary
+
+00:05:37.920 --> 00:05:39.920
+Now the dictionary comprehension
+
+00:05:39.920 --> 00:05:42.920
+Is not just a good way to make a
+dictionary
+
+00:05:42.920 --> 00:05:45.920
+It is also a very good way to reverse the
+key value of the dictionary
+
+00:05:45.920 --> 00:05:47.920
+Now I have made you a dict one
+
+00:05:47.920 --> 00:05:49.920
+I will make it a little smaller
+
+00:05:49.920 --> 00:05:51.920
+I will keep it up to 5
+
+00:05:51.920 --> 00:05:53.920
+And this is the condition
+
+00:05:53.920 --> 00:05:55.920
+I will remove it too
+
+00:05:55.920 --> 00:05:57.920
+Because I have to give you a code
+
+00:05:57.920 --> 00:05:59.920
+So I will comment it here
+
+00:05:59.920 --> 00:06:01.920
+And I will do control D
+
+00:06:01.920 --> 00:06:03.920
+It is replicated
+
+00:06:03.920 --> 00:06:05.920
+Now what I will do here is
+
+00:06:05.920 --> 00:06:07.920
+I will do it 5 and remove the condition
+
+00:06:07.920 --> 00:06:09.920
+What will happen if I remove the condition
+
+00:06:09.920 --> 00:06:11.920
+That it will be small
+
+00:06:11.920 --> 00:06:13.920
+This is my dictionary
+
+00:06:13.920 --> 00:06:15.920
+I will do the i cap
+
+00:06:15.920 --> 00:06:17.920
+It is very good to do the i cap
+
+00:06:17.920 --> 00:06:19.920
+I know that it is a time waste
+
+00:06:19.920 --> 00:06:21.920
+But I don't know why I do it
+
+00:06:21.920 --> 00:06:23.920
+So now I am going to tell you
+
+00:06:23.920 --> 00:06:25.920
+How to reverse the key value
+
+00:06:25.920 --> 00:06:27.920
+Now believe me
+
+00:06:27.920 --> 00:06:29.920
+I made a mistake
+
+00:06:29.920 --> 00:06:31.920
+The dictionary I made
+
+00:06:31.920 --> 00:06:33.920
+It was zero
+
+00:06:33.920 --> 00:06:35.920
+Its value
+
+00:06:35.920 --> 00:06:37.920
+But I wanted the reverse
+
+00:06:37.920 --> 00:06:39.920
+So to reverse any dictionary
+
+00:06:39.920 --> 00:06:41.920
+We can use dictionary comprehension
+
+00:06:41.920 --> 00:06:43.920
+So I will write dict one
+
+00:06:43.920 --> 00:06:45.920
+In dict one
+
+00:06:45.920 --> 00:06:47.920
+I will do it with a dictionary
+comprehension
+
+00:06:47.920 --> 00:06:49.920
+I will write value
+
+00:06:49.920 --> 00:06:51.920
+And then I will write key
+
+00:06:51.920 --> 00:06:53.920
+Then what will I do here
+
+00:06:53.920 --> 00:06:55.920
+I will write for key comma value
+
+00:06:55.920 --> 00:06:59.170
+In dict one
+
+00:06:59.170 --> 00:07:01.170
+Items
+
+00:07:01.170 --> 00:07:03.170
+As soon as I will run it
+
+00:07:03.170 --> 00:07:05.170
+This dictionary is wrong
+
+00:07:05.170 --> 00:07:07.170
+So how is the dictionary wrong
+
+00:07:07.170 --> 00:07:09.170
+I understand it
+
+00:07:09.170 --> 00:07:11.170
+But I will tell you
+
+00:07:11.170 --> 00:07:13.170
+So I said value and key
+
+00:07:13.170 --> 00:07:15.170
+By default
+
+00:07:15.170 --> 00:07:17.170
+This is my key and this is value
+
+00:07:17.170 --> 00:07:19.170
+So I said I will take value
+
+00:07:19.170 --> 00:07:21.170
+And my key value
+
+00:07:21.170 --> 00:07:23.170
+Is present in my dictionary
+
+00:07:23.170 --> 00:07:25.170
+So this is a way to reverse the dictionary
+
+00:07:25.170 --> 00:07:27.170
+I hope you understand
+
+00:07:27.170 --> 00:07:29.170
+Now it is not necessary that I store it in
+dict one
+
+00:07:29.170 --> 00:07:31.170
+I can store it in dict two
+
+00:07:31.170 --> 00:07:33.170
+And I can print dict one and dict two
+
+00:07:33.170 --> 00:07:35.170
+So I can make a new dictionary
+
+00:07:35.170 --> 00:07:37.170
+Which was the old dictionary
+
+00:07:37.170 --> 00:07:39.170
+So it is not necessary that
+
+00:07:39.170 --> 00:07:41.170
+I overwrite one dictionary
+
+00:07:41.170 --> 00:07:43.170
+So I made two dictionary
+
+00:07:43.170 --> 00:07:45.170
+This is wrong and this is wrong
+
+00:07:45.170 --> 00:07:47.170
+I will put a new line character
+
+00:07:47.170 --> 00:07:49.170
+What will happen if I put a new line
+character
+
+00:07:49.170 --> 00:07:51.170
+Both are below
+
+00:07:51.170 --> 00:07:53.170
+So it starts from zero
+
+00:07:53.170 --> 00:07:55.170
+And where does it start
+
+00:07:55.170 --> 00:07:57.170
+It starts from item zero
+
+00:07:57.170 --> 00:07:59.170
+And its value is zero
+
+00:07:59.170 --> 00:08:01.170
+And what was zero in it
+
+00:08:01.170 --> 00:08:03.170
+So to reverse the dictionary
+
+00:08:03.170 --> 00:08:05.170
+Dictionary comprehension is a very handy
+tool
+
+00:08:05.170 --> 00:08:07.170
+Now some people say we will write long
+
+00:08:07.170 --> 00:08:09.170
+We will write long
+
+00:08:09.170 --> 00:08:11.170
+If you are learning something new
+
+00:08:11.170 --> 00:08:13.170
+Suppose you are writing a long code
+
+00:08:13.170 --> 00:08:15.170
+But if someone else
+
+00:08:15.170 --> 00:08:17.170
+Killed you and told you to understand
+
+00:08:17.170 --> 00:08:19.170
+And someone said I have written my code
+
+00:08:19.170 --> 00:08:21.170
+So when you see this kind of
+
+00:08:21.170 --> 00:08:23.170
+Statement then you will get scared
+
+00:08:23.170 --> 00:08:25.170
+It is possible that a person
+
+00:08:25.170 --> 00:08:27.170
+Will look at such lines
+
+00:08:27.170 --> 00:08:29.170
+Some people argue on f strings
+
+00:08:29.170 --> 00:08:31.170
+They say why use f string
+
+00:08:31.170 --> 00:08:33.170
+When you can do plus plus
+
+00:08:33.170 --> 00:08:35.170
+But f string is a very good way
+
+00:08:35.170 --> 00:08:37.170
+To use it in any string
+
+00:08:37.170 --> 00:08:39.170
+So f string is not a good thing
+
+00:08:39.170 --> 00:08:41.170
+So it is not a good thing
+
+00:08:41.170 --> 00:08:43.170
+That is why I say you should never be
+scared
+
+00:08:43.170 --> 00:08:45.170
+I have made this series for absolute
+beginners
+
+00:08:45.170 --> 00:08:47.170
+That is why I say
+
+00:08:47.170 --> 00:08:49.170
+You should not be scared
+
+00:08:49.170 --> 00:08:51.170
+Let's go ahead without wasting time
+
+00:08:51.170 --> 00:08:53.170
+And let's see set comprehension
+
+00:08:53.170 --> 00:08:55.170
+Now set comprehension is also
+
+00:08:55.170 --> 00:08:57.170
+Like a list dictionary comprehension
+
+00:08:57.170 --> 00:08:59.170
+What is the difference
+
+00:08:59.170 --> 00:09:01.170
+That value is taken only once
+
+00:09:01.170 --> 00:09:03.170
+Suppose I have a set
+
+00:09:03.170 --> 00:09:05.170
+I have a set called dresses
+
+00:09:05.170 --> 00:09:07.170
+I have a set called dresses
+
+00:09:07.170 --> 00:09:09.170
+And
+
+00:09:09.170 --> 00:09:11.170
+I am not a set named dresses
+
+00:09:11.170 --> 00:09:13.170
+I am a set comprehension
+
+00:09:13.170 --> 00:09:15.170
+I will tell you how to make
+
+00:09:15.170 --> 00:09:17.170
+Set comprehension
+
+00:09:17.170 --> 00:09:19.170
+I will write dress for dress in
+
+00:09:19.170 --> 00:09:21.170
+I will give the list here
+
+00:09:21.170 --> 00:09:23.170
+My Lord dress 1
+
+00:09:23.170 --> 00:09:25.170
+Now I will repeat dress 1
+
+00:09:25.170 --> 00:09:27.170
+I will repeat dress 2
+
+00:09:27.170 --> 00:09:29.170
+Now I will repeat dress 1 and dress 2
+
+00:09:29.170 --> 00:09:31.170
+How many times I repeat it
+
+00:09:31.170 --> 00:09:33.170
+This will come only once
+
+00:09:33.170 --> 00:09:35.170
+I want to show you
+
+00:09:35.170 --> 00:09:37.170
+I will give a break
+
+00:09:37.170 --> 00:09:39.170
+I will run it in a right way
+
+00:09:39.170 --> 00:09:41.170
+I did not print dresses
+
+00:09:41.170 --> 00:09:43.170
+I will print dresses
+
+00:09:43.170 --> 00:09:45.170
+dresses
+
+00:09:45.170 --> 00:09:47.170
+I will run it in a right way
+
+00:09:47.170 --> 00:09:49.170
+See here dress 2 dress 1
+
+00:09:49.170 --> 00:09:51.170
+It came only once
+
+00:09:51.170 --> 00:09:53.170
+I will write it 10 times
+
+00:09:53.170 --> 00:09:55.170
+This will come only once
+
+00:09:55.170 --> 00:09:57.170
+Because this is set comprehension
+
+00:09:57.170 --> 00:09:59.170
+I have applied curly brace here
+
+00:09:59.170 --> 00:10:01.170
+If I do this
+
+00:10:01.170 --> 00:10:03.170
+I will write the list comprehension
+
+00:10:03.170 --> 00:10:05.170
+Obviously it will take all
+
+00:10:05.170 --> 00:10:07.170
+But I am talking about set comprehension
+
+00:10:07.170 --> 00:10:09.170
+And there is a difference between
+
+00:10:09.170 --> 00:10:11.170
+Set comprehension and list comprehension
+
+00:10:11.170 --> 00:10:13.170
+That this returns a set
+
+00:10:13.170 --> 00:10:15.170
+And the list comprehension returns a list
+
+00:10:15.170 --> 00:10:17.170
+I will print the type
+
+00:10:17.170 --> 00:10:19.170
+And I will write the type
+
+00:10:19.170 --> 00:10:21.170
+I will do the object introspection
+
+00:10:21.170 --> 00:10:23.170
+I hope you have seen the video of my
+object introspection
+
+00:10:23.170 --> 00:10:25.170
+You have come here
+
+00:10:25.170 --> 00:10:27.170
+If you are not watching the video
+
+00:10:27.170 --> 00:10:29.170
+See this class set
+
+00:10:29.170 --> 00:10:31.170
+I will put a square record
+
+00:10:31.170 --> 00:10:33.170
+See here it will say
+
+00:10:33.170 --> 00:10:35.170
+Class list
+
+00:10:35.170 --> 00:10:37.170
+Some people say that I do not see
+
+00:10:37.170 --> 00:10:39.170
+I have zoomed
+
+00:10:39.170 --> 00:10:41.170
+I can zoom as much as I can
+
+00:10:41.170 --> 00:10:43.170
+So I am taking care of this
+
+00:10:43.170 --> 00:10:45.170
+Earlier I was making videos
+
+00:10:45.170 --> 00:10:47.170
+So people could not see
+
+00:10:47.170 --> 00:10:49.170
+So I am zooming
+
+00:10:49.170 --> 00:10:51.170
+Anyway I have zoomed in
+
+00:10:51.170 --> 00:10:53.170
+Constraintable amount in all the videos
+
+00:10:53.170 --> 00:10:55.170
+So there is no problem
+
+00:10:55.170 --> 00:10:57.170
+Tell me in the comment section
+
+00:10:57.170 --> 00:10:59.170
+Does it work or not
+
+00:10:59.170 --> 00:11:01.170
+So let's move ahead
+
+00:11:01.170 --> 00:11:03.170
+Let's talk about the type
+
+00:11:03.170 --> 00:11:05.170
+I will put the link in the description
+
+00:11:05.170 --> 00:11:07.170
+So you have
+
+00:11:07.170 --> 00:11:09.170
+The code
+
+00:11:09.170 --> 00:11:11.170
+There will be no problem
+
+00:11:11.170 --> 00:11:13.170
+Let's move ahead
+
+00:11:13.170 --> 00:11:15.170
+Let's talk about generator comprehension
+
+00:11:15.170 --> 00:11:17.170
+If you have missed the generator video
+
+00:11:17.170 --> 00:11:19.170
+Even by mistake
+
+00:11:19.170 --> 00:11:21.170
+So I want to tell you
+
+00:11:21.170 --> 00:11:23.170
+You will have to see the generator video
+
+00:11:23.170 --> 00:11:25.170
+You will understand the generator
+comprehension
+
+00:11:25.170 --> 00:11:27.170
+Now let's say
+
+00:11:27.170 --> 00:11:29.170
+I want to make a generator
+
+00:11:29.170 --> 00:11:31.170
+What is generator?
+
+00:11:31.170 --> 00:11:33.170
+Quick recap
+
+00:11:33.170 --> 00:11:35.170
+Generator has a function
+
+00:11:35.170 --> 00:11:37.170
+In which we yield
+
+00:11:37.170 --> 00:11:39.170
+We are not worthy of generating
+
+00:11:39.170 --> 00:11:41.170
+But we do not generate
+
+00:11:41.170 --> 00:11:43.170
+Whenever we want
+
+00:11:43.170 --> 00:11:45.170
+We can generate on-the-fly values
+
+00:11:45.170 --> 00:11:47.170
+Let me give you an example
+
+00:11:47.170 --> 00:11:49.170
+I have made a generator video
+
+00:11:49.170 --> 00:11:51.170
+In a generator video
+
+00:11:51.170 --> 00:11:53.170
+Let's say I make a generator
+
+00:11:53.170 --> 00:11:55.170
+What it does
+
+00:11:55.170 --> 00:11:57.170
+It generates even numbers
+
+00:11:57.170 --> 00:11:59.170
+From 0 to 100
+
+00:11:59.170 --> 00:12:01.170
+So I make a comprehension of that
+
+00:12:01.170 --> 00:12:03.170
+And to make a generator comprehension
+
+00:12:03.170 --> 00:12:05.170
+We use parenthesis
+
+00:12:05.170 --> 00:12:07.170
+Now to make a set comprehension
+
+00:12:07.170 --> 00:12:09.170
+We used curly braces
+
+00:12:09.170 --> 00:12:11.170
+To make a dictionary comprehension
+
+00:12:11.170 --> 00:12:13.170
+We used key value pairs
+
+00:12:13.170 --> 00:12:15.170
+To make a list comprehension
+
+00:12:15.170 --> 00:12:17.170
+We used square brackets
+
+00:12:17.170 --> 00:12:19.170
+And to make a generator we use parenthesis
+
+00:12:19.170 --> 00:12:21.170
+I will write I
+
+00:12:21.170 --> 00:12:23.170
+I will 100 the range
+
+00:12:23.170 --> 00:12:25.170
+And what I will do here
+
+00:12:25.170 --> 00:12:27.170
+I will write if I percent to
+
+00:12:27.170 --> 00:12:29.170
+Equals to equals to 0
+
+00:12:29.170 --> 00:12:31.170
+So the way I wrote the variable
+
+00:12:31.170 --> 00:12:33.170
+What I want to take
+
+00:12:33.170 --> 00:12:35.170
+I put a for loop
+
+00:12:35.170 --> 00:12:37.170
+I put a condition
+
+00:12:37.170 --> 00:12:39.170
+I have made a function
+
+00:12:39.170 --> 00:12:41.170
+Generator comprehension
+
+00:12:41.170 --> 00:12:43.170
+I will print type
+
+00:12:43.170 --> 00:12:45.170
+I am doing object introspection
+
+00:12:45.170 --> 00:12:47.170
+I am doing object introspection
+
+00:12:47.170 --> 00:12:49.170
+You must have seen my video
+
+00:12:49.170 --> 00:12:51.170
+So class generator is here
+
+00:12:51.170 --> 00:12:53.170
+As I told you
+
+00:12:53.170 --> 00:12:55.170
+This is generator return
+
+00:12:55.170 --> 00:12:57.170
+If I print events
+
+00:12:57.170 --> 00:12:59.170
+Generator object
+
+00:12:59.170 --> 00:13:01.170
+What is generator?
+
+00:13:01.170 --> 00:13:03.170
+It is special type of iterators
+
+00:13:03.170 --> 00:13:05.170
+Which you can iterate only once
+
+00:13:05.170 --> 00:13:07.170
+So if I want to take values
+
+00:13:07.170 --> 00:13:09.170
+Then I will have to write something
+
+00:13:09.170 --> 00:13:11.170
+I will have to iterate
+
+00:13:11.170 --> 00:13:13.170
+Or I will have to run the next method
+
+00:13:13.170 --> 00:13:15.170
+If I run the next method
+
+00:13:15.170 --> 00:13:17.170
+Then it will give me 0
+
+00:13:17.170 --> 00:13:19.170
+Then it will give me 2
+
+00:13:19.170 --> 00:13:21.170
+Then it will give me 4
+
+00:13:21.170 --> 00:13:23.170
+I will keep running it
+
+00:13:23.170 --> 00:13:25.170
+Or I can iterate it with for loop
+
+00:13:25.170 --> 00:13:27.170
+For I in events
+
+00:13:27.170 --> 00:13:29.170
+Print item
+
+00:13:29.170 --> 00:13:31.170
+So I can do something like this
+
+00:13:31.170 --> 00:13:33.170
+For item in events
+
+00:13:33.170 --> 00:13:35.170
+And then I will write
+
+00:13:35.170 --> 00:13:37.170
+Print items
+
+00:13:37.170 --> 00:13:39.170
+I will comment it here
+
+00:13:39.170 --> 00:13:41.170
+Sorry items
+
+00:13:41.170 --> 00:13:43.170
+If I write item then I will write item
+
+00:13:43.170 --> 00:13:45.170
+I will run it and iterate all items
+
+00:13:45.170 --> 00:13:47.170
+I can write generator
+
+00:13:47.170 --> 00:13:49.170
+So what do generator combinations do
+
+00:13:49.170 --> 00:13:51.170
+Generator in one line
+
+00:13:51.170 --> 00:13:53.170
+They are ways to produce
+
+00:13:53.170 --> 00:13:55.170
+For example I made a list
+
+00:13:55.170 --> 00:13:57.170
+So what was my list combination
+
+00:13:57.170 --> 00:13:59.170
+In one line
+
+00:13:59.170 --> 00:14:01.170
+The way to make a list
+
+00:14:01.170 --> 00:14:03.170
+The same way generator combinations are
+
+00:14:03.170 --> 00:14:05.170
+The way to make generator in one line
+
+00:14:05.170 --> 00:14:07.170
+Now if you want to see again
+
+00:14:07.170 --> 00:14:09.170
+About generator
+
+00:14:09.170 --> 00:14:11.170
+I have told you in my previous video
+
+00:14:11.170 --> 00:14:13.170
+Maybe you have seen
+
+00:14:13.170 --> 00:14:15.170
+Relative for Absolute Beginners
+
+00:14:15.170 --> 00:14:17.170
+Please access this playlist
+
+00:14:17.170 --> 00:14:19.170
+Link is in the description
+
+00:14:19.170 --> 00:14:21.170
+I hope you liked the video
+
+00:14:21.170 --> 00:14:23.170
+Now I want to give you a question
+
+00:14:23.170 --> 00:14:25.170
+And the people who will do this
+
+00:14:25.170 --> 00:14:27.170
+You can understand
+
+00:14:27.170 --> 00:14:29.170
+That you have understood
+
+00:14:29.170 --> 00:14:31.170
+Generator Comprehension
+
+00:14:31.170 --> 00:14:33.170
+I want you to
+
+00:14:33.170 --> 00:14:35.170
+Take a list
+
+00:14:35.170 --> 00:14:37.170
+Take an input from a list user
+
+00:14:37.170 --> 00:14:39.170
+And take it from an input user
+
+00:14:39.170 --> 00:14:41.170
+And say what item you want to put
+
+00:14:41.170 --> 00:14:43.170
+First you ask
+
+00:14:43.170 --> 00:14:45.170
+How many items you want to put
+
+00:14:45.170 --> 00:14:47.170
+After that you run a for loop
+
+00:14:47.170 --> 00:14:49.170
+Take all the items
+
+00:14:49.170 --> 00:14:51.170
+And after taking the input
+
+00:14:51.170 --> 00:14:53.170
+You ask them how you want to make
+
+00:14:53.170 --> 00:14:55.170
+Comprehension
+
+00:14:55.170 --> 00:14:57.170
+List Comprehension
+
+00:14:57.170 --> 00:14:59.170
+Generator Comprehension
+
+00:14:59.170 --> 00:15:01.170
+Which of these three do you want to make
+
+00:15:01.170 --> 00:15:03.170
+And after that
+
+00:15:03.170 --> 00:15:05.170
+You will make that Comprehension
+
+00:15:05.170 --> 00:15:07.170
+And print it
+
+00:15:07.170 --> 00:15:09.170
+So this exercise is for you
+
+00:15:09.170 --> 00:15:11.170
+Don't try to make this sense
+
+00:15:11.170 --> 00:15:13.170
+I want all of you to comment
+
+00:15:13.170 --> 00:15:15.170
+I will see how many people get the answer
+
+00:15:15.170 --> 00:15:17.170
+How many people have heard it
+
+00:15:17.170 --> 00:15:19.170
+If you want to hear the question again
+
+00:15:19.170 --> 00:15:21.170
+Then listen again
+
+00:15:21.170 --> 00:15:23.170
+And make a program according to your
+understanding
+
+00:15:23.170 --> 00:15:25.170
+And I will give everyone a heart
+
+00:15:25.170 --> 00:15:27.170
+Everyone will be given a heart
+
+00:15:27.170 --> 00:15:29.170
+You guys comment
+
+00:15:29.170 --> 00:15:31.170
+And I will give everyone a heart
+
+00:15:31.170 --> 00:15:33.170
+So do like this video
+
+00:15:33.170 --> 00:15:35.170
+And subscribe to this channel
+
+00:15:35.170 --> 00:15:37.170
+If you want to see more videos like this
+
+00:15:37.170 --> 00:15:39.170
+I will see you next time

@@ -1,0 +1,1894 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.264
+Guys, the most important part of any
+program is its variables and how it works
+
+00:00:05.264 --> 00:00:07.720
+and how we are doing the computation
+
+00:00:07.720 --> 00:00:12.686
+This is our computer program because we
+don't do any computer program, we just do
+
+00:00:12.686 --> 00:00:17.320
+mathematical computation in a way and give
+you an output in the desired format
+
+00:00:17.320 --> 00:00:20.854
+So in this video, I will talk about the
+variables, what are the variables, how are
+
+00:00:20.854 --> 00:00:22.400
+the cases, I will talk about it
+
+00:00:23.400 --> 00:00:29.716
+As you all know, whenever there is a
+horlicks in your house or a dabbur honey
+
+00:00:29.716 --> 00:00:36.032
+or a dabbur, what happens is that when the
+food is finished, the mummies add garam
+
+00:00:36.032 --> 00:00:38.400
+masala, lentil, sugar, salt and salt
+
+00:00:38.400 --> 00:00:43.400
+That dabbur is a container, similarly our
+variables are also a container
+
+00:00:43.400 --> 00:00:49.400
+To explain this, I take you to my computer
+and there your understanding will be good
+
+00:00:49.400 --> 00:00:53.814
+How did you find this container, please
+let me know in the comment section, I know
+
+00:00:53.814 --> 00:00:57.400
+that you all empty your dabbur honey or a
+dabbur in your dabbur
+
+00:00:57.400 --> 00:00:59.400
+That's why I gave you an example
+
+00:00:59.400 --> 00:01:03.400
+Inspired from this example, you can add
+salt and pepper to the dabbur in a shampoo
+
+00:01:03.400 --> 00:01:08.400
+Let's go to our computer and see what are
+the variables, let's understand this
+
+00:01:08.400 --> 00:01:13.400
+So guys, I am here in my computer and now
+I will show you all by opening the piecham
+
+00:01:13.400 --> 00:01:17.764
+And we will do all the coding in piecham,
+if you haven't seen all the videos of this
+
+00:01:17.764 --> 00:01:21.400
+series, then I will request you to go to
+the description and take the playlist
+
+00:01:21.400 --> 00:01:25.400
+And see the step by step videos where I
+have configured piecham
+
+00:01:25.400 --> 00:01:30.400
+And I have told you how you can use
+piecham for optimal programming
+
+00:01:30.400 --> 00:01:33.400
+So guys, because I have to give you all
+the code here
+
+00:01:33.400 --> 00:01:37.400
+And in the piecham, I have already made a
+file named tute6.py
+
+00:01:37.400 --> 00:01:41.400
+I will make a file named tute7.py in which
+I will put the code of this tutorial
+
+00:01:41.400 --> 00:01:45.400
+I will write tute6 in the new and python
+file
+
+00:01:45.400 --> 00:01:49.400
+So I will write tute7 and it will
+automatically become a python file
+
+00:01:49.400 --> 00:01:51.400
+I have written tute7, the code of tute6 is
+here
+
+00:01:51.400 --> 00:01:54.400
+I have already given you the code in the
+description of the video of tute6
+
+00:01:54.400 --> 00:01:57.400
+Now this code will go in the description
+of the video of tute7
+
+00:01:57.400 --> 00:02:00.400
+So guys, first of all let's talk about the
+variable
+
+00:02:00.400 --> 00:02:03.400
+I told you by printing, I said that as
+soon as you print
+
+00:02:03.400 --> 00:02:06.400
+And whatever is written here, like I write
+hello
+
+00:02:06.400 --> 00:02:10.400
+And if you write it and run it, then your
+hello will be printed here
+
+00:02:10.400 --> 00:02:12.400
+Now assume that I have to print the entire
+Wikipedia article
+
+00:02:12.400 --> 00:02:14.400
+And I have to use it for 10 places
+
+00:02:14.400 --> 00:02:16.400
+So will I print it for 10 places?
+
+00:02:16.400 --> 00:02:18.400
+No, I will not print it for 10 places
+
+00:02:18.400 --> 00:02:20.400
+I will store it in a box
+
+00:02:20.400 --> 00:02:22.400
+And I will give that box a name
+
+00:02:22.400 --> 00:02:24.400
+That box is called variable
+
+00:02:24.400 --> 00:02:28.400
+Suppose I write where and write where1 is
+equal to hello word
+
+00:02:28.400 --> 00:02:31.400
+And after that I will print where1
+
+00:02:31.400 --> 00:02:33.400
+And after that as soon as I run this
+program
+
+00:02:33.400 --> 00:02:36.400
+So you guys see here hello word is here
+
+00:02:36.400 --> 00:02:39.400
+So my hello word is stored in where1
+
+00:02:39.400 --> 00:02:41.400
+Now here I will tell you something else
+about the variable
+
+00:02:41.400 --> 00:02:43.400
+Now whenever I will say variable
+
+00:02:43.400 --> 00:02:45.400
+Till then you will understand that it is
+the same box that we talked about
+
+00:02:45.400 --> 00:02:48.400
+It is the same container, it is the same
+placeholder
+
+00:02:48.400 --> 00:02:50.400
+It is the same thing in which things are
+stored
+
+00:02:50.400 --> 00:02:52.400
+It can be very small, it can be very big
+
+00:02:52.400 --> 00:02:54.400
+But we store things in it
+
+00:02:54.400 --> 00:02:56.400
+So here what I have done in where1
+
+00:02:56.400 --> 00:02:57.400
+Hello word
+
+00:02:57.400 --> 00:03:00.400
+And assume that I have to store a number
+in where2
+
+00:03:00.400 --> 00:03:01.400
+I have done that in 4
+
+00:03:01.400 --> 00:03:03.400
+And in where3
+
+00:03:03.400 --> 00:03:07.400
+Suppose I have to do someone's waste
+
+00:03:07.400 --> 00:03:09.400
+So I will write here 36.7
+
+00:03:09.400 --> 00:03:11.400
+I know it is a very bad example
+
+00:03:11.400 --> 00:03:13.400
+But then also bear it a little
+
+00:03:13.400 --> 00:03:15.400
+So 36.7 is someone's waste
+
+00:03:15.400 --> 00:03:17.400
+And I have stored it in variable3
+
+00:03:17.400 --> 00:03:20.400
+Now these three are different types of
+variables
+
+00:03:20.400 --> 00:03:22.400
+If you guys look at them carefully
+
+00:03:22.400 --> 00:03:24.400
+This is a string variable
+
+00:03:24.400 --> 00:03:26.400
+String means I have written anything in it
+
+00:03:26.400 --> 00:03:28.400
+And I want to store it as it is
+
+00:03:28.400 --> 00:03:30.400
+They call it string
+
+00:03:30.400 --> 00:03:32.400
+This is a special type of variable
+
+00:03:32.400 --> 00:03:33.400
+Which is a number
+
+00:03:33.400 --> 00:03:35.400
+And which number is this integer
+
+00:03:35.400 --> 00:03:37.400
+This is an integer variable
+
+00:03:37.400 --> 00:03:39.400
+And this is a floating point variable
+
+00:03:39.400 --> 00:03:41.400
+This means it can take decimal values
+
+00:03:41.400 --> 00:03:43.400
+We need some precision in this
+
+00:03:43.400 --> 00:03:45.400
+So I have taken 36.7
+
+00:03:45.400 --> 00:03:46.400
+I can write 37
+
+00:03:46.400 --> 00:03:47.400
+But I need precision
+
+00:03:47.400 --> 00:03:49.400
+So I have written 36.7
+
+00:03:49.400 --> 00:03:51.400
+So these are our three types of variables
+
+00:03:51.400 --> 00:03:53.400
+Now what happens is that Python is so
+intelligent
+
+00:03:53.400 --> 00:03:55.400
+That it automatically gives this type
+
+00:03:55.400 --> 00:03:57.400
+So I will introduce you to the type
+function
+
+00:03:57.400 --> 00:04:00.400
+Suppose I write here print
+
+00:04:00.400 --> 00:04:02.400
+And after that I write type
+
+00:04:02.400 --> 00:04:04.400
+And then I put in type function where1
+
+00:04:04.400 --> 00:04:06.400
+And I print it
+
+00:04:06.400 --> 00:04:08.400
+I mean I run the program
+
+00:04:08.400 --> 00:04:10.400
+So it says class str
+
+00:04:10.400 --> 00:04:12.400
+It says this is a string
+
+00:04:12.400 --> 00:04:14.400
+And if I write it as var2
+
+00:04:14.400 --> 00:04:15.400
+Then what will it say?
+
+00:04:15.400 --> 00:04:17.400
+It will say class int
+
+00:04:17.400 --> 00:04:18.400
+This is an integer
+
+00:04:18.400 --> 00:04:20.400
+And if I write it as var3
+
+00:04:20.400 --> 00:04:21.400
+Then what will it say?
+
+00:04:21.400 --> 00:04:23.400
+It will say class float
+
+00:04:23.400 --> 00:04:25.400
+This is a floating point number
+
+00:04:25.400 --> 00:04:27.400
+So these are three different types
+
+00:04:27.400 --> 00:04:29.400
+And as you guys have seen
+
+00:04:29.400 --> 00:04:31.400
+Python automatically took it
+
+00:04:31.400 --> 00:04:32.400
+Now what happens is
+
+00:04:32.400 --> 00:04:34.400
+There are different operations with
+different variables
+
+00:04:34.400 --> 00:04:36.400
+Suppose I write var2
+
+00:04:36.400 --> 00:04:38.400
+Suppose I write var3
+
+00:04:38.400 --> 00:04:41.400
+Now if I print var2 plus var3
+
+00:04:41.400 --> 00:04:42.400
+And I run it
+
+00:04:42.400 --> 00:04:44.400
+So you guys see here
+
+00:04:44.400 --> 00:04:45.400
+I got 40.7
+
+00:04:45.400 --> 00:04:48.400
+But if I write var1 plus var3
+
+00:04:48.400 --> 00:04:49.400
+Then I will get an error
+
+00:04:49.400 --> 00:04:50.400
+Obviously I will get an error
+
+00:04:50.400 --> 00:04:51.400
+Because it will get confused
+
+00:04:51.400 --> 00:04:53.400
+How do I connect it?
+
+00:04:53.400 --> 00:04:54.400
+What should I do?
+
+00:04:54.400 --> 00:04:55.400
+This is a number
+
+00:04:55.400 --> 00:04:56.400
+And this is a string
+
+00:04:56.400 --> 00:04:58.400
+So it doesn't mean to connect them
+
+00:04:58.400 --> 00:05:00.400
+But if there was another string
+
+00:05:00.400 --> 00:05:03.400
+I write var4 here
+
+00:05:03.400 --> 00:05:06.400
+And I write var Harry here
+
+00:05:06.400 --> 00:05:09.400
+And I also write a space after hello word
+
+00:05:09.400 --> 00:05:12.400
+Now if I write var1 plus var4
+
+00:05:12.400 --> 00:05:14.400
+Then you guys will see what I will get
+
+00:05:14.400 --> 00:05:16.400
+Then I will not get an error
+
+00:05:16.400 --> 00:05:17.400
+I will get hello word Harry
+
+00:05:17.400 --> 00:05:19.400
+Because when two types of strings are
+added
+
+00:05:19.400 --> 00:05:21.400
+Then they become concatenate
+
+00:05:21.400 --> 00:05:23.400
+How do I tell all this work behind the
+hood?
+
+00:05:23.400 --> 00:05:25.400
+I will go ahead and talk to you
+
+00:05:25.400 --> 00:05:27.400
+But now you guys understand
+
+00:05:27.400 --> 00:05:28.400
+How it works
+
+00:05:28.400 --> 00:05:30.400
+As I told you guys
+
+00:05:30.400 --> 00:05:32.400
+If you guys want to add two numbers
+
+00:05:32.400 --> 00:05:33.400
+Then simply add it
+
+00:05:33.400 --> 00:05:36.400
+And if you want to know the type of any
+variable
+
+00:05:36.400 --> 00:05:37.400
+Then use type function
+
+00:05:37.400 --> 00:05:39.400
+And use print
+
+00:05:39.400 --> 00:05:41.400
+So that you guys can see the type of print
+
+00:05:41.400 --> 00:05:44.400
+For example if I just write type of var1
+
+00:05:44.400 --> 00:05:47.400
+Then I didn't print the type of var1
+
+00:05:47.400 --> 00:05:48.400
+Then nothing will happen
+
+00:05:48.400 --> 00:05:49.400
+I didn't get anything from var1
+
+00:05:49.400 --> 00:05:51.400
+But if I put print here
+
+00:05:51.400 --> 00:05:54.400
+Then the type of var1 will be printed
+
+00:05:54.400 --> 00:05:57.400
+So I hope you guys understood the variable
+
+00:05:57.400 --> 00:06:00.400
+And if you guys have ever programmed in
+any language
+
+00:06:00.400 --> 00:06:01.400
+Then you guys must be thinking
+
+00:06:01.400 --> 00:06:03.400
+This was very easy
+
+00:06:03.400 --> 00:06:06.400
+And I didn't need to learn anything
+
+00:06:06.400 --> 00:06:07.400
+So I know
+
+00:06:07.400 --> 00:06:09.400
+But stay tuned with this video
+
+00:06:09.400 --> 00:06:10.400
+Stay tuned with this series
+
+00:06:10.400 --> 00:06:13.400
+I am going to take this series to a very
+advanced level
+
+00:06:13.400 --> 00:06:15.400
+Now what happens sometimes
+
+00:06:15.400 --> 00:06:20.400
+Suppose I have written 32 in var4
+
+00:06:20.400 --> 00:06:21.400
+Suppose I have written 32
+
+00:06:21.400 --> 00:06:23.400
+Now if I write var1 plus var4
+
+00:06:23.400 --> 00:06:24.400
+Then what will happen?
+
+00:06:24.400 --> 00:06:26.400
+Then hello word will become 32
+
+00:06:26.400 --> 00:06:27.400
+Now you guys can see
+
+00:06:27.400 --> 00:06:29.400
+Hello word 32 has come here
+
+00:06:29.400 --> 00:06:30.400
+I will comment it out
+
+00:06:30.400 --> 00:06:32.400
+The type of print I have printed
+
+00:06:32.400 --> 00:06:34.400
+So my only hello word 32 will be seen here
+
+00:06:34.400 --> 00:06:36.400
+Now suppose instead of hello word
+
+00:06:36.400 --> 00:06:38.400
+What do I do here?
+
+00:06:38.400 --> 00:06:39.400
+I will do 54
+
+00:06:39.400 --> 00:06:40.400
+And I will run it
+
+00:06:40.400 --> 00:06:41.400
+Then you guys see
+
+00:06:41.400 --> 00:06:43.400
+54 32 has come here
+
+00:06:43.400 --> 00:06:46.400
+But it is possible that you guys are
+expecting
+
+00:06:46.400 --> 00:06:47.400
+That there are 86
+
+00:06:47.400 --> 00:06:49.400
+Because they are connected to number 86
+
+00:06:49.400 --> 00:06:50.400
+So you guys will think
+
+00:06:50.400 --> 00:06:51.400
+Why didn't 86 come
+
+00:06:51.400 --> 00:06:52.400
+Why did he mix them
+
+00:06:52.400 --> 00:06:54.400
+So he mixed them
+
+00:06:54.400 --> 00:06:55.400
+Because this is a string
+
+00:06:55.400 --> 00:06:56.400
+This is also a string
+
+00:06:56.400 --> 00:06:58.400
+And when two strings are added
+
+00:06:58.400 --> 00:06:59.400
+Then what happens?
+
+00:06:59.400 --> 00:07:01.400
+Then it becomes concatenate
+
+00:07:01.400 --> 00:07:02.400
+Now what is the way
+
+00:07:02.400 --> 00:07:04.400
+That we change it from string to integer
+
+00:07:04.400 --> 00:07:05.400
+Yes yes
+
+00:07:05.400 --> 00:07:06.400
+Exactly the same way
+
+00:07:06.400 --> 00:07:08.400
+And the way is typecasting
+
+00:07:08.400 --> 00:07:10.400
+And I am going to introduce you to
+typecasting
+
+00:07:10.400 --> 00:07:12.400
+So if you want to convert variable 1
+
+00:07:12.400 --> 00:07:14.400
+Into string to integer
+
+00:07:14.400 --> 00:07:16.400
+Then you can use int function
+
+00:07:16.400 --> 00:07:17.400
+So I will put int function here
+
+00:07:17.400 --> 00:07:19.400
+And similarly I will put int function here
+
+00:07:19.400 --> 00:07:20.400
+Because this is also a string
+
+00:07:20.400 --> 00:07:22.400
+And I have to put it in int
+
+00:07:22.400 --> 00:07:23.400
+Now I will color it
+
+00:07:23.400 --> 00:07:24.400
+And if I will color it
+
+00:07:24.400 --> 00:07:25.400
+Then you will see that there will be 86
+
+00:07:25.400 --> 00:07:27.400
+Output as you have just seen
+
+00:07:27.400 --> 00:07:28.400
+So what I did
+
+00:07:28.400 --> 00:07:29.400
+Using int function
+
+00:07:29.400 --> 00:07:31.400
+I have typecast it in integer
+
+00:07:31.400 --> 00:07:33.400
+Similarly we have a function
+
+00:07:33.400 --> 00:07:34.400
+str
+
+00:07:34.400 --> 00:07:35.400
+I will put a multi-line comment here
+
+00:07:35.400 --> 00:07:36.400
+And I will write
+
+00:07:36.400 --> 00:07:38.400
+We have an str function
+
+00:07:38.400 --> 00:07:40.400
+The way we have this int function
+
+00:07:40.400 --> 00:07:41.400
+And also a float function
+
+00:07:41.400 --> 00:07:43.400
+So that we can switch in variables
+
+00:07:43.400 --> 00:07:45.400
+Similarly you guys can typecast
+
+00:07:45.400 --> 00:07:46.400
+In any variable type
+
+00:07:46.400 --> 00:07:48.400
+And I hope you all understand this
+
+00:07:48.400 --> 00:07:50.400
+Now if you want
+
+00:07:50.400 --> 00:07:52.400
+That any string is printed more than 1
+
+00:07:52.400 --> 00:07:54.400
+Suppose I am printing here
+
+00:07:54.400 --> 00:07:55.400
+Hello word
+
+00:07:55.400 --> 00:07:56.400
+10 times
+
+00:07:56.400 --> 00:07:58.400
+So you have to write hello word
+
+00:07:58.400 --> 00:08:00.400
+10 times
+
+00:08:00.400 --> 00:08:01.400
+Another way is
+
+00:08:01.400 --> 00:08:03.400
+You guys write 10 multiplies here
+
+00:08:03.400 --> 00:08:04.400
+I will run it first
+
+00:08:04.400 --> 00:08:06.400
+Which will print hello word once
+
+00:08:06.400 --> 00:08:09.400
+But if I write 10 multiplies here
+
+00:08:09.400 --> 00:08:10.400
+Then what will happen here
+
+00:08:10.400 --> 00:08:11.400
+You guys see
+
+00:08:11.400 --> 00:08:12.400
+I will not tell
+
+00:08:12.400 --> 00:08:14.400
+10 times hello word is printed
+
+00:08:14.400 --> 00:08:16.400
+And if I want a new line after hello word
+
+00:08:16.400 --> 00:08:17.400
+Then I will write backslash
+
+00:08:17.400 --> 00:08:18.400
+Like I told you in the last video
+
+00:08:18.400 --> 00:08:20.400
+About the new line character
+
+00:08:20.400 --> 00:08:22.400
+Then my hello word will be printed
+
+00:08:22.400 --> 00:08:23.400
+So in this way
+
+00:08:23.400 --> 00:08:25.400
+We can print 100 times
+
+00:08:25.400 --> 00:08:26.400
+Hello word
+
+00:08:26.400 --> 00:08:27.400
+And this is the power
+
+00:08:27.400 --> 00:08:28.400
+Because of programming
+
+00:08:28.400 --> 00:08:29.400
+We are learning programming
+
+00:08:29.400 --> 00:08:31.400
+So that we don't have to do that
+
+00:08:31.400 --> 00:08:32.400
+Which is boring for humans
+
+00:08:32.400 --> 00:08:34.400
+And is a game for computers
+
+00:08:34.400 --> 00:08:36.400
+But I want to warn you
+
+00:08:36.400 --> 00:08:37.400
+If you guys
+
+00:08:37.400 --> 00:08:38.400
+In this print statement
+
+00:08:38.400 --> 00:08:39.400
+We will do 100 multiplies
+
+00:08:39.400 --> 00:08:40.400
+So what will happen
+
+00:08:40.400 --> 00:08:42.400
+That it will be multiplied by number 100
+
+00:08:42.400 --> 00:08:43.400
+So that you guys can see here
+
+00:08:43.400 --> 00:08:44.400
+So what will happen
+
+00:08:44.400 --> 00:08:45.400
+100 multiplies
+
+00:08:45.400 --> 00:08:47.400
+I will show you its output
+
+00:08:47.400 --> 00:08:49.400
+Its output is 5,4,3,2
+
+00:08:49.400 --> 00:08:50.400
+I will tell you why
+
+00:08:50.400 --> 00:08:51.400
+First it is 5,4,0
+
+00:08:51.400 --> 00:08:52.400
+It is 100 multiplied
+
+00:08:52.400 --> 00:08:54.400
+After that it is 32
+
+00:08:54.400 --> 00:08:56.400
+So if you are doing it with integers
+
+00:08:56.400 --> 00:08:58.400
+Then you guys can't do this
+
+00:08:58.400 --> 00:09:00.400
+If I want to print it 100 times
+
+00:09:00.400 --> 00:09:01.400
+Then what will I do
+
+00:09:01.400 --> 00:09:02.400
+I will cast this type in STR
+
+00:09:02.400 --> 00:09:04.400
+So I am going a little bit at the advanced
+level
+
+00:09:04.400 --> 00:09:05.400
+But still you guys see
+
+00:09:05.400 --> 00:09:06.400
+How I am doing
+
+00:09:06.400 --> 00:09:08.400
+And try to understand it
+
+00:09:08.400 --> 00:09:09.400
+Once again see
+
+00:09:09.400 --> 00:09:10.400
+If it is not understood
+
+00:09:10.400 --> 00:09:11.400
+So what did I do
+
+00:09:11.400 --> 00:09:12.400
+Basically this integer
+
+00:09:12.400 --> 00:09:14.400
+I put another STR outside it
+
+00:09:14.400 --> 00:09:15.400
+That is
+
+00:09:15.400 --> 00:09:17.400
+The integer in which it will change
+
+00:09:17.400 --> 00:09:18.400
+Which will change
+
+00:09:18.400 --> 00:09:20.400
+It will change in 86
+
+00:09:20.400 --> 00:09:21.400
+It will change in a string
+
+00:09:21.400 --> 00:09:23.400
+And then it will be multiplied by 100
+
+00:09:23.400 --> 00:09:25.400
+And my 86,86,86,86,86
+
+00:09:25.400 --> 00:09:26.400
+Will come 100 times
+
+00:09:26.400 --> 00:09:27.400
+I will show you how
+
+00:09:27.400 --> 00:09:28.400
+So see here
+
+00:09:28.400 --> 00:09:29.400
+86,86,86,86,86
+
+00:09:29.400 --> 00:09:30.400
+Has come
+
+00:09:30.400 --> 00:09:31.400
+So in this way
+
+00:09:31.400 --> 00:09:33.400
+We can do type casting
+
+00:09:33.400 --> 00:09:34.400
+In this way
+
+00:09:34.400 --> 00:09:35.400
+We can print 10 times, 100 times, 50 times
+
+00:09:35.400 --> 00:09:36.400
+1 lakh times
+
+00:09:36.400 --> 00:09:37.400
+And in this way
+
+00:09:37.400 --> 00:09:39.400
+We can use the variable
+
+00:09:39.400 --> 00:09:40.400
+I hope you have understood
+
+00:09:40.400 --> 00:09:41.400
+Now here
+
+00:09:41.400 --> 00:09:43.400
+I want to tell you one thing
+
+00:09:43.400 --> 00:09:45.400
+During this whole tutorial series
+
+00:09:45.400 --> 00:09:47.400
+I will give you three types of exercises
+
+00:09:47.400 --> 00:09:49.400
+I will give you three types of practices
+
+00:09:49.400 --> 00:09:51.400
+One will be the quiz
+
+00:09:51.400 --> 00:09:52.400
+One will be the exercise
+
+00:09:52.400 --> 00:09:53.400
+And one will be the project
+
+00:09:53.400 --> 00:09:54.400
+The quiz
+
+00:09:54.400 --> 00:09:55.400
+The solution of quiz
+
+00:09:55.400 --> 00:09:56.400
+I will get you right away
+
+00:09:56.400 --> 00:09:58.400
+I have given you a question
+
+00:09:58.400 --> 00:09:59.400
+I will stop you a little
+
+00:09:59.400 --> 00:10:00.400
+Then you will pause
+
+00:10:00.400 --> 00:10:01.400
+You will solve it yourself
+
+00:10:01.400 --> 00:10:03.400
+After that I will give you the answer
+
+00:10:03.400 --> 00:10:04.400
+So I will write you
+
+00:10:04.400 --> 00:10:06.400
+So I will write you a little
+
+00:10:06.400 --> 00:10:07.400
+I will give you a little comment
+
+00:10:07.400 --> 00:10:08.400
+So the one type of question
+
+00:10:08.400 --> 00:10:09.400
+That will be the quiz
+
+00:10:09.400 --> 00:10:10.400
+The meaning of quiz
+
+00:10:10.400 --> 00:10:12.400
+Solved in the video
+
+00:10:12.400 --> 00:10:13.400
+What I will do
+
+00:10:13.400 --> 00:10:14.400
+I will solve in the same video
+
+00:10:14.400 --> 00:10:15.400
+In front of you
+
+00:10:15.400 --> 00:10:16.400
+After that
+
+00:10:16.400 --> 00:10:17.400
+Exercise
+
+00:10:17.400 --> 00:10:19.400
+What will happen in exercise
+
+00:10:19.400 --> 00:10:21.400
+The solution will be given in the next
+video
+
+00:10:21.400 --> 00:10:23.400
+And the person who gives the right
+solution
+
+00:10:23.400 --> 00:10:25.400
+The person will be given a shout out
+
+00:10:25.400 --> 00:10:27.400
+First of all you have to solve it
+
+00:10:27.400 --> 00:10:28.400
+If it is right
+
+00:10:28.400 --> 00:10:29.400
+Then you will be told
+
+00:10:29.400 --> 00:10:31.400
+I will call your name in the next video
+
+00:10:31.400 --> 00:10:33.400
+So take a little motivation
+
+00:10:33.400 --> 00:10:34.400
+And the biggest benefit is
+
+00:10:34.400 --> 00:10:35.400
+Your practice is taking place
+
+00:10:35.400 --> 00:10:37.400
+So it is a big thing from shout out
+
+00:10:37.400 --> 00:10:39.400
+But shout out will also be given
+
+00:10:39.400 --> 00:10:40.400
+So get ready for shout out
+
+00:10:40.400 --> 00:10:42.400
+And I want you to be that person
+
+00:10:42.400 --> 00:10:44.400
+Who has to get a shout out in every video
+
+00:10:44.400 --> 00:10:45.400
+That means be that person
+
+00:10:45.400 --> 00:10:47.400
+Who solves the questions of every video
+
+00:10:47.400 --> 00:10:48.400
+First of all
+
+00:10:48.400 --> 00:10:50.400
+And if you are watching this video later
+
+00:10:50.400 --> 00:10:52.400
+Then also you tell me in the comment
+section
+
+00:10:52.400 --> 00:10:54.400
+When this tutorial series will go ahead
+
+00:10:54.400 --> 00:10:56.400
+Then I will make another video
+
+00:10:56.400 --> 00:10:57.400
+I will give additional shout out in it
+
+00:10:57.400 --> 00:10:59.400
+So I will pick up all those people
+
+00:10:59.400 --> 00:11:01.400
+Who have answered the question
+
+00:11:01.400 --> 00:11:02.400
+The answer is correct
+
+00:11:02.400 --> 00:11:05.400
+So there is no hope for you
+
+00:11:05.400 --> 00:11:07.400
+You just solve it
+
+00:11:07.400 --> 00:11:08.400
+Put it in the comment section
+
+00:11:08.400 --> 00:11:09.400
+And your practice will be
+
+00:11:09.400 --> 00:11:11.400
+Along with that you will get a shout out
+
+00:11:11.400 --> 00:11:13.400
+How did the other person solve it
+
+00:11:13.400 --> 00:11:14.400
+Why did he do it
+
+00:11:14.400 --> 00:11:15.400
+Don't look at that
+
+00:11:15.400 --> 00:11:16.400
+First solve it
+
+00:11:16.400 --> 00:11:17.400
+And then comment
+
+00:11:17.400 --> 00:11:18.400
+So this is the exercise
+
+00:11:18.400 --> 00:11:20.400
+After this there will be a project
+
+00:11:20.400 --> 00:11:21.400
+What will be the project
+
+00:11:21.400 --> 00:11:22.400
+It will be a little big thing
+
+00:11:22.400 --> 00:11:23.400
+It will be a useful utility
+
+00:11:23.400 --> 00:11:24.400
+For example
+
+00:11:24.400 --> 00:11:25.400
+If there is a game
+
+00:11:25.400 --> 00:11:26.400
+If there is a GUI
+
+00:11:26.400 --> 00:11:27.400
+If there is a website
+
+00:11:27.400 --> 00:11:28.400
+There will be something like that
+
+00:11:28.400 --> 00:11:29.400
+Which you can see
+
+00:11:29.400 --> 00:11:30.400
+You can come in your portfolio
+
+00:11:30.400 --> 00:11:31.400
+You can come in your resume
+
+00:11:31.400 --> 00:11:34.400
+You can give it as a proof of concept
+
+00:11:34.400 --> 00:11:36.400
+If you are applying for a job
+
+00:11:36.400 --> 00:11:37.400
+So this is going to be a little big thing
+
+00:11:37.400 --> 00:11:38.400
+And after some time
+
+00:11:38.400 --> 00:11:40.400
+We will start the project
+
+00:11:40.400 --> 00:11:41.400
+So the project is
+
+00:11:41.400 --> 00:11:42.400
+We will make it a utility
+
+00:11:42.400 --> 00:11:43.400
+With the help of Python
+
+00:11:43.400 --> 00:11:45.400
+That you get help
+
+00:11:45.400 --> 00:11:46.400
+You use it
+
+00:11:46.400 --> 00:11:48.400
+They are solving your problem
+
+00:11:48.400 --> 00:11:49.400
+And you give it to your friends
+
+00:11:49.400 --> 00:11:50.400
+They say
+
+00:11:50.400 --> 00:11:51.400
+It was fun
+
+00:11:51.400 --> 00:11:52.400
+You made it a very good thing
+
+00:11:52.400 --> 00:11:55.400
+So we will do all these things
+
+00:11:55.400 --> 00:11:56.400
+So what you have to do
+
+00:11:56.400 --> 00:11:57.400
+This video series
+
+00:11:57.400 --> 00:11:58.400
+You have to share
+
+00:11:58.400 --> 00:11:59.400
+So that I can quickly
+
+00:11:59.400 --> 00:12:00.400
+Take out the videos
+
+00:12:00.400 --> 00:12:01.400
+And you are liking this video
+
+00:12:01.400 --> 00:12:02.400
+I am watching
+
+00:12:02.400 --> 00:12:03.400
+And thank you so much for that
+
+00:12:03.400 --> 00:12:05.400
+If a person keeps liking it
+
+00:12:05.400 --> 00:12:07.400
+I will keep putting videos with it
+
+00:12:07.400 --> 00:12:08.400
+You will find this video
+
+00:12:08.400 --> 00:12:09.400
+In the description
+
+00:12:09.400 --> 00:12:10.400
+You will find it
+
+00:12:10.400 --> 00:12:12.400
+Now I will tell you
+
+00:12:12.400 --> 00:12:14.400
+How you can take input from the user
+
+00:12:14.400 --> 00:12:16.400
+So if you want to take input from the user
+
+00:12:16.400 --> 00:12:18.400
+What is my program
+
+00:12:18.400 --> 00:12:20.400
+I will comment on these two lines
+
+00:12:20.400 --> 00:12:22.400
+Now my program
+
+00:12:22.400 --> 00:12:23.400
+Doesn't do anything
+
+00:12:23.400 --> 00:12:24.400
+It is just an output
+
+00:12:24.400 --> 00:12:25.400
+Now I want
+
+00:12:25.400 --> 00:12:28.400
+For the user to input a number
+
+00:12:28.400 --> 00:12:29.400
+So what I will do
+
+00:12:29.400 --> 00:12:30.400
+First of all
+
+00:12:30.400 --> 00:12:31.400
+I will put a print statement
+
+00:12:31.400 --> 00:12:33.400
+That enter your number
+
+00:12:33.400 --> 00:12:34.400
+What will you do
+
+00:12:34.400 --> 00:12:35.400
+Simply print your number
+
+00:12:35.400 --> 00:12:36.400
+After that
+
+00:12:36.400 --> 00:12:37.400
+I will use the input function
+
+00:12:37.400 --> 00:12:38.400
+I will do it
+
+00:12:38.400 --> 00:12:39.400
+INP num
+
+00:12:39.400 --> 00:12:41.400
+I have given the name of the variable
+
+00:12:41.400 --> 00:12:42.400
+And after that
+
+00:12:42.400 --> 00:12:44.400
+I will use the input function
+
+00:12:44.400 --> 00:12:45.400
+What will happen to that
+
+00:12:45.400 --> 00:12:46.400
+That whatever you put a number
+
+00:12:46.400 --> 00:12:48.400
+That will go in this variable
+
+00:12:48.400 --> 00:12:50.400
+Listen to me carefully
+
+00:12:50.400 --> 00:12:51.400
+As a string
+
+00:12:51.400 --> 00:12:52.400
+As an integer
+
+00:12:52.400 --> 00:12:53.400
+So now I will show you
+
+00:12:53.400 --> 00:12:54.400
+What can be dangerous
+
+00:12:54.400 --> 00:12:56.400
+If you have not heard this
+
+00:12:56.400 --> 00:12:57.400
+So I will write it here
+
+00:12:57.400 --> 00:12:58.400
+I will run it
+
+00:12:58.400 --> 00:12:59.400
+And it says enter your number
+
+00:12:59.400 --> 00:13:01.400
+Suppose I have done 34
+
+00:13:01.400 --> 00:13:02.400
+Now suppose after this
+
+00:13:02.400 --> 00:13:03.400
+I will print it
+
+00:13:03.400 --> 00:13:05.400
+What number did you print
+
+00:13:05.400 --> 00:13:07.400
+I will say you entered
+
+00:13:07.400 --> 00:13:08.400
+And here
+
+00:13:08.400 --> 00:13:09.400
+What will I do
+
+00:13:09.400 --> 00:13:10.400
+INP num
+
+00:13:10.400 --> 00:13:11.400
+INP num
+
+00:13:11.400 --> 00:13:12.400
+I will write INP num
+
+00:13:12.400 --> 00:13:13.400
+I will run it
+
+00:13:13.400 --> 00:13:15.400
+See I have written here
+
+00:13:15.400 --> 00:13:16.400
+77
+
+00:13:16.400 --> 00:13:18.400
+It says you entered 77
+
+00:13:18.400 --> 00:13:21.400
+Suppose I want to connect to 77
+
+00:13:21.400 --> 00:13:22.400
+So what will I expect
+
+00:13:22.400 --> 00:13:23.400
+87
+
+00:13:23.400 --> 00:13:24.400
+If I connect to 10
+
+00:13:24.400 --> 00:13:25.400
+Then 87 will come
+
+00:13:25.400 --> 00:13:26.400
+But you will see
+
+00:13:26.400 --> 00:13:27.400
+If I put it in 77
+
+00:13:27.400 --> 00:13:28.400
+Then what will happen
+
+00:13:28.400 --> 00:13:29.400
+Now what people do
+
+00:13:29.400 --> 00:13:30.400
+You will go mad
+
+00:13:30.400 --> 00:13:31.400
+Why did I get this error
+
+00:13:31.400 --> 00:13:32.400
+So I will tell you
+
+00:13:32.400 --> 00:13:33.400
+Why did I get this error
+
+00:13:33.400 --> 00:13:34.400
+What is your INP num
+
+00:13:34.400 --> 00:13:35.400
+What is it
+
+00:13:35.400 --> 00:13:36.400
+It is a string
+
+00:13:36.400 --> 00:13:37.400
+Because whenever you use input
+
+00:13:37.400 --> 00:13:38.400
+So INP num
+
+00:13:38.400 --> 00:13:40.400
+Your number goes as a string
+
+00:13:40.400 --> 00:13:41.400
+So INP num
+
+00:13:41.400 --> 00:13:43.400
+Means if you connect to 10
+
+00:13:43.400 --> 00:13:45.400
+Then you will not be able to concatenate
+
+00:13:45.400 --> 00:13:46.400
+Because 10 is your
+
+00:13:46.400 --> 00:13:47.400
+An integer
+
+00:13:47.400 --> 00:13:48.400
+Integer and string
+
+00:13:48.400 --> 00:13:49.400
+Different type of data
+
+00:13:49.400 --> 00:13:50.400
+See it is telling
+
+00:13:50.400 --> 00:13:51.400
+Can I
+
+00:13:51.400 --> 00:13:52.400
+Can only concatenate
+
+00:13:52.400 --> 00:13:53.400
+S,T,R
+
+00:13:53.400 --> 00:13:54.400
+Not int
+
+00:13:54.400 --> 00:13:55.400
+So what will you have to do
+
+00:13:55.400 --> 00:13:56.400
+This has to be
+
+00:13:56.400 --> 00:13:58.400
+An integer from a string
+
+00:13:58.400 --> 00:13:59.400
+So what will I do here
+
+00:13:59.400 --> 00:14:01.400
+Simply I will write S,T,R
+
+00:14:01.400 --> 00:14:02.400
+And write S,T,R
+
+00:14:02.400 --> 00:14:03.400
+Sorry not S,T,R
+
+00:14:03.400 --> 00:14:04.400
+I will int
+
+00:14:04.400 --> 00:14:05.400
+Because S,T,R is already there
+
+00:14:05.400 --> 00:14:06.400
+So I will int here
+
+00:14:06.400 --> 00:14:08.400
+And one minute
+
+00:14:08.400 --> 00:14:09.400
+I will end it
+
+00:14:09.400 --> 00:14:10.400
+Now you will see
+
+00:14:10.400 --> 00:14:11.400
+Now it will be 87
+
+00:14:11.400 --> 00:14:12.400
+No one can stop it
+
+00:14:12.400 --> 00:14:13.400
+From coming to 87
+
+00:14:13.400 --> 00:14:14.400
+See it is saying
+
+00:14:14.400 --> 00:14:15.400
+You entered 87
+
+00:14:15.400 --> 00:14:16.400
+Now here the space
+
+00:14:16.400 --> 00:14:17.400
+Because by default
+
+00:14:17.400 --> 00:14:18.400
+I remove it in this space
+
+00:14:18.400 --> 00:14:19.400
+So that it looks better
+
+00:14:19.400 --> 00:14:20.400
+So 77
+
+00:14:21.400 --> 00:14:22.400
+And here it came
+
+00:14:22.400 --> 00:14:23.400
+87
+
+00:14:23.400 --> 00:14:24.400
+So what do you do
+
+00:14:24.400 --> 00:14:26.400
+Take input from the user
+
+00:14:26.400 --> 00:14:27.400
+Now let's go
+
+00:14:27.400 --> 00:14:28.400
+And move forward
+
+00:14:28.400 --> 00:14:29.400
+Towards your quiz
+
+00:14:29.400 --> 00:14:30.400
+So the question of quiz 1
+
+00:14:30.400 --> 00:14:31.400
+Is for you
+
+00:14:31.400 --> 00:14:33.400
+To make a calculator
+
+00:14:33.400 --> 00:14:36.400
+Which will add only 2 numbers
+
+00:14:36.400 --> 00:14:37.400
+It is a simple calculator
+
+00:14:37.400 --> 00:14:39.400
+Ask what will be the first number
+
+00:14:39.400 --> 00:14:40.400
+What will be the second number
+
+00:14:40.400 --> 00:14:41.400
+And then after that
+
+00:14:41.400 --> 00:14:43.400
+Add both the numbers
+
+00:14:43.400 --> 00:14:44.400
+So I will stop here
+
+00:14:44.400 --> 00:14:45.400
+You stop this video
+
+00:14:45.400 --> 00:14:46.400
+And make your own program
+
+00:14:46.400 --> 00:14:47.400
+And after that
+
+00:14:47.400 --> 00:14:48.400
+Watch this video
+
+00:14:48.400 --> 00:14:49.400
+So guys I hope
+
+00:14:49.400 --> 00:14:50.400
+That everyone must have made it
+
+00:14:50.400 --> 00:14:52.400
+And I will make it
+
+00:14:52.400 --> 00:14:54.400
+I will comment these 3 lines
+
+00:14:54.400 --> 00:14:55.400
+Out
+
+00:14:55.400 --> 00:14:56.400
+I am not taking the sweets
+
+00:14:56.400 --> 00:14:57.400
+Because I have to give this code to you
+
+00:14:57.400 --> 00:14:58.400
+So I am commenting
+
+00:14:58.400 --> 00:14:59.400
+And I will check
+
+00:14:59.400 --> 00:15:01.400
+If my program is empty
+
+00:15:01.400 --> 00:15:02.400
+My program is empty
+
+00:15:02.400 --> 00:15:03.400
+From here
+
+00:15:03.400 --> 00:15:04.400
+I will start
+
+00:15:04.400 --> 00:15:05.400
+I will write here
+
+00:15:05.400 --> 00:15:07.400
+Enter first number
+
+00:15:07.400 --> 00:15:08.400
+And after that
+
+00:15:08.400 --> 00:15:10.400
+I will do N1
+
+00:15:10.400 --> 00:15:11.400
+N1 is equal to
+
+00:15:11.400 --> 00:15:12.400
+Input like this
+
+00:15:12.400 --> 00:15:13.400
+After that
+
+00:15:13.400 --> 00:15:14.400
+I will write enter second number
+
+00:15:14.400 --> 00:15:15.400
+And what I will do
+
+00:15:15.400 --> 00:15:16.400
+I will copy it
+
+00:15:16.400 --> 00:15:17.400
+And paste it
+
+00:15:17.400 --> 00:15:18.400
+I am very lazy
+
+00:15:18.400 --> 00:15:19.400
+You type
+
+00:15:19.400 --> 00:15:21.400
+Make good kids
+
+00:15:21.400 --> 00:15:22.400
+I am a little lazy
+
+00:15:22.400 --> 00:15:23.400
+Forgive me
+
+00:15:23.400 --> 00:15:25.400
+Now what I will do here
+
+00:15:25.400 --> 00:15:26.400
+I will write
+
+00:15:26.400 --> 00:15:27.400
+Print
+
+00:15:27.400 --> 00:15:30.400
+Sum of these
+
+00:15:30.400 --> 00:15:33.650
+Numbers
+
+00:15:33.650 --> 00:15:34.650
+Is
+
+00:15:34.650 --> 00:15:35.650
+I will write
+
+00:15:35.650 --> 00:15:36.650
+N of N1
+
+00:15:36.650 --> 00:15:38.650
+This was the trick
+
+00:15:38.650 --> 00:15:40.650
+N of N1 plus N of N2
+
+00:15:40.650 --> 00:15:42.650
+And if you have not put N
+
+00:15:42.650 --> 00:15:43.650
+Then you will not get
+
+00:15:43.650 --> 00:15:44.650
+The expected output
+
+00:15:44.650 --> 00:15:45.650
+You will get the wrong output
+
+00:15:45.650 --> 00:15:46.650
+And you can also get the error
+
+00:15:46.650 --> 00:15:47.650
+If you have
+
+00:15:47.650 --> 00:15:49.650
+Added some other string
+
+00:15:49.650 --> 00:15:50.650
+From the integer
+
+00:15:50.650 --> 00:15:51.650
+So let's see
+
+00:15:51.650 --> 00:15:52.650
+What to do
+
+00:15:52.650 --> 00:15:53.650
+I put 7
+
+00:15:53.650 --> 00:15:54.650
+I put 2nd 8
+
+00:15:54.650 --> 00:15:56.650
+Sum of these numbers
+
+00:15:56.650 --> 00:15:57.650
+Numbers
+
+00:15:57.650 --> 00:15:58.650
+New numbers
+
+00:15:58.650 --> 00:15:59.650
+I know English
+
+00:15:59.650 --> 00:16:00.650
+Sum of these 2 numbers
+
+00:16:00.650 --> 00:16:01.650
+I write
+
+00:16:01.650 --> 00:16:02.650
+I know English
+
+00:16:02.650 --> 00:16:03.650
+I don't understand
+
+00:16:03.650 --> 00:16:04.650
+I don't know
+
+00:16:04.650 --> 00:16:05.650
+Now you see
+
+00:16:05.650 --> 00:16:06.650
+I will write 78
+
+00:16:06.650 --> 00:16:07.650
+After that
+
+00:16:07.650 --> 00:16:08.650
+I will write 10
+
+00:16:08.650 --> 00:16:09.650
+And you see
+
+00:16:09.650 --> 00:16:10.650
+This is T8
+
+00:16:10.650 --> 00:16:11.650
+And we have made
+
+00:16:11.650 --> 00:16:12.650
+The first calculator of our
+
+00:16:12.650 --> 00:16:13.650
+Tutorial series
+
+00:16:13.650 --> 00:16:14.650
+Congratulations
+
+00:16:14.650 --> 00:16:16.650
+Congratulations
+
+00:16:16.650 --> 00:16:17.650
+Congratulations
+
+00:16:17.650 --> 00:16:18.650
+So guys
+
+00:16:18.650 --> 00:16:19.650
+I hope that
+
+00:16:19.650 --> 00:16:20.650
+You like to know
+
+00:16:20.650 --> 00:16:21.650
+What are the variables
+
+00:16:21.650 --> 00:16:22.650
+I will be able to
+
+00:16:22.650 --> 00:16:23.650
+Find out
+
+00:16:23.650 --> 00:16:24.650
+What are the variables
+
+00:16:24.650 --> 00:16:25.650
+What are the variables
+
+00:16:25.650 --> 00:16:26.650
+If you have such comments
+
+00:16:26.650 --> 00:16:27.650
+Do let me know
+
+00:16:27.650 --> 00:16:29.650
+And if you have not subscribed yet
+
+00:16:29.650 --> 00:16:30.650
+Do subscribe
+
+00:16:30.650 --> 00:16:31.650
+And hit the bell icon
+
+00:16:31.650 --> 00:16:32.650
+Thank you so much
+
+00:16:32.650 --> 00:16:33.650
+For watching this video
+
+00:16:33.650 --> 00:16:35.650
+And I will see you next time

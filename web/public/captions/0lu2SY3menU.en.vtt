@@ -1,0 +1,843 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.952
+Guys, in Python, I, Shahrukh, Salman,
+Ashwarya, Ritik, all of them do coding,
+
+00:00:04.952 --> 00:00:08.000
+but among us, many people don't know that
+
+00:00:08.000 --> 00:00:12.091
+which is expected from an advanced Python
+programmer and there are a lot of such
+
+00:00:12.091 --> 00:00:14.000
+things that we get scared seeing them
+
+00:00:14.000 --> 00:00:18.444
+For example, I had told you some functions
+of this file, if you haven't accessed my
+
+00:00:18.444 --> 00:00:19.000
+playlist yet,
+
+00:00:19.000 --> 00:00:25.176
+then here you will add Python programming
+in the coming videos, but you can access
+
+00:00:25.176 --> 00:00:26.000
+this playlist,
+
+00:00:27.000 --> 00:00:32.538
+now I am taking you slowly to the advanced
+level, in this video, I will tell you what
+
+00:00:32.538 --> 00:00:35.000
+is the benefit of doing Aks and Quarks
+
+00:00:35.000 --> 00:00:39.722
+and what is the benefit of doing Aks and
+Quarks, we do some work in any programming
+
+00:00:39.722 --> 00:00:40.122
+language,
+
+00:00:40.132 --> 00:00:43.778
+so there should be some benefit, so I will
+make a file in front of my Python
+
+00:00:43.778 --> 00:00:44.178
+programming,
+
+00:00:44.188 --> 00:00:48.364
+but I will call it Akskw, it doesn't
+matter from the name, the name of the
+
+00:00:48.364 --> 00:00:50.000
+Python program is just a module,
+
+00:00:50.000 --> 00:00:53.529
+don't match it with the name of the
+module, keep this in mind, keep watching
+
+00:00:53.529 --> 00:00:54.000
+this video,
+
+00:00:54.000 --> 00:01:03.289
+and we will decode Aks and Quarks in this
+video, so guys, whenever we make any
+
+00:01:03.289 --> 00:01:04.450
+Python programming,
+
+00:01:04.450 --> 00:01:09.187
+the first thing we need to understand is
+why we are doing this, what is the need to
+
+00:01:09.187 --> 00:01:09.587
+do,
+
+00:01:09.597 --> 00:01:14.450
+what was the problem in normal arguments,
+now I will show you a function here,
+
+00:01:14.450 --> 00:01:19.450
+and what does this function do, it prints
+the marks of the students,
+
+00:01:19.450 --> 00:01:24.450
+and what does this function do, it prints
+the names of the students,
+
+00:01:24.450 --> 00:01:29.450
+and what does this function do, it takes
+some arguments and it prints them,
+
+00:01:29.450 --> 00:01:34.450
+it does a very good job, so I will write a
+print function here,
+
+00:01:34.450 --> 00:01:39.450
+and here it takes 4 names, A, B, C, D, A,
+B, C, D,
+
+00:01:39.450 --> 00:01:45.450
+and what I will do here, I will print A,
+B, C, D, which is a very good thing,
+
+00:01:45.450 --> 00:01:49.450
+and what will I do here, I will write
+here, I will call this function,
+
+00:01:49.450 --> 00:01:53.215
+and here I will give the arguments, Harry,
+and after that I will give the next
+
+00:01:53.215 --> 00:01:53.615
+argument,
+
+00:01:53.625 --> 00:01:58.450
+Rohan, and another argument, Skill F, and
+another argument, Hamad,
+
+00:01:58.450 --> 00:02:02.450
+now I will run this program here, see what
+will happen,
+
+00:02:02.450 --> 00:02:05.450
+as soon as I run this program, it prints
+the names of the students,
+
+00:02:05.450 --> 00:02:10.156
+and there is nothing new in it, but
+believe me, if a 5th person runs this
+
+00:02:10.156 --> 00:02:10.556
+program,
+
+00:02:10.566 --> 00:02:14.450
+he says that he has not taken our names,
+like believe me,
+
+00:02:14.450 --> 00:02:18.450
+Shivam is saying that I will like and
+comment on your video,
+
+00:02:18.450 --> 00:02:22.450
+you have forgotten me, what is this,
+Harry, so I will add your name,
+
+00:02:22.450 --> 00:02:26.450
+as soon as I will run his name, obviously
+I will get the error,
+
+00:02:26.450 --> 00:02:30.450
+because 5 arguments have already come
+here, and here it takes only 4 arguments,
+
+00:02:30.450 --> 00:02:35.450
+so I have cleared this 9 with the
+function, which is very good,
+
+00:02:35.450 --> 00:02:39.450
+so I cannot give it 5 arguments instead of
+4,
+
+00:02:39.450 --> 00:02:43.450
+so what will I do here, I will do one more
+here after D,
+
+00:02:43.450 --> 00:02:47.450
+and you are done, this is very good, you
+have done after D,
+
+00:02:47.450 --> 00:02:51.450
+it is very great, and now your function is
+also working,
+
+00:02:51.450 --> 00:02:56.450
+but what is the right way to do this, if I
+talk about making scalable applications,
+
+00:02:56.450 --> 00:03:00.450
+where we add millions and billions of
+users,
+
+00:03:00.450 --> 00:03:04.450
+what is the right way to do this, if it is
+not right,
+
+00:03:04.450 --> 00:03:08.450
+then what will be better, we can do
+better,
+
+00:03:08.450 --> 00:03:12.450
+so that is what I will tell you in this
+video, what do you do in Aux,
+
+00:03:12.450 --> 00:03:16.450
+I know I will make a function called
+FunArcs,
+
+00:03:16.450 --> 00:03:20.450
+and what do I do here, I will write here,
+StarArcs,
+
+00:03:20.450 --> 00:03:24.450
+now what do I do here, I will print,
+
+00:03:24.450 --> 00:03:28.450
+Aux, StarArcs,
+
+00:03:28.450 --> 00:03:32.450
+now what did you write here,
+
+00:03:32.450 --> 00:03:36.450
+you understood everything, you are not
+understanding,
+
+00:03:36.450 --> 00:03:40.450
+so wait a minute, I will comment it out,
+and I will not use this function,
+
+00:03:40.450 --> 00:03:44.450
+I made it just to show you, what I will
+use here is FunArcs function,
+
+00:03:44.450 --> 00:03:48.450
+if you copy the names of all these
+darindos,
+
+00:03:48.450 --> 00:03:52.450
+I am joking, there is no Darinda here,
+
+00:03:52.450 --> 00:03:56.450
+the names of these darindos,
+
+00:03:56.450 --> 00:04:00.450
+by the way my name is also in it,
+
+00:04:00.450 --> 00:04:04.450
+I will add the names of these darindos in
+a list,
+
+00:04:04.450 --> 00:04:08.450
+and after that I will do something to pass
+the list,
+
+00:04:08.450 --> 00:04:12.450
+so how good it is, and along with that, if
+this list is changing,
+
+00:04:12.450 --> 00:04:16.450
+then whatever will be fun, I will say, it
+will be very good,
+
+00:04:16.450 --> 00:04:20.450
+so there is a way to pass an argument, if
+I write here,
+
+00:04:20.450 --> 00:04:24.450
+FunArcs and put here StarHR,
+
+00:04:24.450 --> 00:04:28.450
+StarHR means, all these arguments will
+pass
+
+00:04:28.450 --> 00:04:32.450
+in this function, and they will be stored
+in Arcs,
+
+00:04:32.450 --> 00:04:36.450
+so now what will happen, if I print Aux0,
+it will be HarryPrint,
+
+00:04:36.450 --> 00:04:40.450
+which I will show you, run it, and see, it
+is HarryPrint,
+
+00:04:40.450 --> 00:04:44.450
+and what will happen here, it goes as a
+tuple, I will tell you,
+
+00:04:44.450 --> 00:04:48.450
+how this process works, as soon as I put a
+star here,
+
+00:04:48.450 --> 00:04:52.450
+then what will happen, I can give a normal
+argument, I call it normal,
+
+00:04:52.450 --> 00:04:56.215
+and Arcs was also possible, now I will do
+one thing, I will remove the normal
+
+00:04:56.215 --> 00:04:56.615
+argument,
+
+00:04:56.625 --> 00:05:00.450
+and then I will show you, now I will just
+explain Arcs, see,
+
+00:05:00.450 --> 00:05:04.450
+when I made this list, what did I do, I
+put a star and said,
+
+00:05:04.450 --> 00:05:08.450
+to send all the elements of this list to
+this function,
+
+00:05:08.450 --> 00:05:12.450
+now what will happen, all these elements
+will go in this function,
+
+00:05:12.450 --> 00:05:16.450
+and what will happen, I will put a star in
+both the places, here also, and here also,
+
+00:05:16.450 --> 00:05:20.450
+and the Arcs will get a tuple, now if I
+print here, type of Aux,
+
+00:05:20.450 --> 00:05:24.450
+then that tuple will come, I will run it
+and show you,
+
+00:05:24.450 --> 00:05:28.450
+why didn't you get a list, this is a
+convention, it goes as a tuple,
+
+00:05:28.450 --> 00:05:32.450
+if I make it a tuple, then also it will be
+a tuple, and if I make a list,
+
+00:05:32.450 --> 00:05:36.228
+then also it will be a list, so don't be
+confused with this, try to understand the
+
+00:05:36.228 --> 00:05:36.628
+process,
+
+00:05:36.638 --> 00:05:40.450
+and if I let it be a list, then also it
+will be a tuple,
+
+00:05:40.450 --> 00:05:44.450
+now here you understood the process, you
+saw that all these arguments
+
+00:05:44.450 --> 00:05:48.450
+went in this function, and here first it
+was packed,
+
+00:05:48.450 --> 00:05:52.450
+it went in this function, then here it got
+a tuple in the Arcs,
+
+00:05:52.450 --> 00:05:56.450
+now I can run the follow up, I can write
+
+00:05:56.450 --> 00:06:00.450
+for item in Arcs print
+
+00:06:00.450 --> 00:06:04.450
+item, and what is the benefit of this, I
+will show you, I have done it like this,
+
+00:06:04.450 --> 00:06:08.450
+now see, Harry, Rohan, Skillf, Hamash,
+Shivam, now if you consider
+
+00:06:08.450 --> 00:06:12.450
+add the programmer here also, why am I not
+able to write,
+
+00:06:12.450 --> 00:06:16.450
+right click and now as soon as I will run
+it, then here the programmer
+
+00:06:16.450 --> 00:06:20.450
+is also here, now I will add as many names
+as I can,
+
+00:06:20.450 --> 00:06:24.450
+so this is the benefit of our Arcs, now
+
+00:06:24.450 --> 00:06:28.450
+if you want to give a normal argument in
+Harry, then it's okay,
+
+00:06:28.450 --> 00:06:32.450
+you give a normal argument, and here you
+know the value of normal,
+
+00:06:32.450 --> 00:06:36.450
+you know this is a normal,
+
+00:06:36.450 --> 00:06:40.450
+you know this is a normal, and after that
+I will write normal, now
+
+00:06:40.450 --> 00:06:43.650
+it is not necessary that its name is
+normal here, it is normal in function, now
+
+00:06:43.650 --> 00:06:44.450
+you can change it,
+
+00:06:44.450 --> 00:06:48.450
+as I told you, now if I print like this,
+
+00:06:48.450 --> 00:06:52.450
+then what will happen, first it will be
+normal print, and after that
+
+00:06:52.450 --> 00:06:56.450
+see this is a normal print, if I give a
+normal integer
+
+00:06:56.450 --> 00:07:00.450
+then it will be 34, and after that
+
+00:07:00.450 --> 00:07:04.450
+all the names will be printed, so I will
+write normal,
+
+00:07:04.450 --> 00:07:09.790
+I am a normal argument, and these
+
+00:07:09.790 --> 00:07:13.790
+students are, so this way something will
+be printed
+
+00:07:13.790 --> 00:07:17.790
+so this is what I am writing, I am a
+normal argument, and these students are,
+
+00:07:17.790 --> 00:07:21.790
+so I did one as a normal argument, after
+that I did
+
+00:07:21.790 --> 00:07:25.790
+with the name of Arcs, now I want to tell
+you a fun fact,
+
+00:07:25.790 --> 00:07:29.790
+that the Arcs I have written here, it can
+write anything,
+
+00:07:29.790 --> 00:07:33.790
+it can also write Arcs Rohan, now if I
+write Arcs Rohan here,
+
+00:07:33.790 --> 00:07:37.790
+then obviously I have to call it Arcs
+Rohan here, and
+
+00:07:37.790 --> 00:07:41.790
+now I will run it, then it will work
+perfectly, so
+
+00:07:41.790 --> 00:07:44.790
+this is just a convention, like we do
+import, pandas,
+
+00:07:44.790 --> 00:07:47.790
+speedy, whoever works in data science, I
+will tell you for them,
+
+00:07:47.790 --> 00:07:51.790
+you don't do it, leave it, import,
+TensorFlow, STF,
+
+00:07:51.790 --> 00:07:55.790
+and also this is made by our open source
+community,
+
+00:07:55.790 --> 00:07:59.790
+that if we import the same name, then
+
+00:07:59.790 --> 00:08:03.790
+it will be good, so let's write Star Arcs
+and Star Quarks,
+
+00:08:03.790 --> 00:08:07.790
+now I have told you about Star Arcs, now
+what is Quarks,
+
+00:08:07.790 --> 00:08:11.790
+now before telling you about Quarks, I
+want to clear one thing here,
+
+00:08:11.790 --> 00:08:15.790
+if I pass this normal argument here, I
+show you,
+
+00:08:15.790 --> 00:08:19.790
+and I run it, then it will be that there
+will be an error here,
+
+00:08:19.790 --> 00:08:23.790
+it will say that you have made a mistake
+here,
+
+00:08:23.790 --> 00:08:27.790
+see what we have to do here, as a rule of
+thumb, I will tell you,
+
+00:08:27.790 --> 00:08:31.790
+what you have to do, you have to keep the
+normal argument first, then keep the Arcs,
+
+00:08:31.790 --> 00:08:35.790
+now if I had done it like this, I do
+control x, control b,
+
+00:08:35.790 --> 00:08:39.790
+and I run it by removing its last column,
+then
+
+00:08:39.790 --> 00:08:43.790
+there will be an error here, see I have
+done Star Arcs here,
+
+00:08:43.790 --> 00:08:47.790
+after that I have given the normal, after
+that I have an error here,
+
+00:08:47.790 --> 00:08:51.790
+missing one, required keyword only
+argument normal, so what happens is,
+
+00:08:51.790 --> 00:08:55.790
+you keep the normal argument first, then
+keep the Arcs,
+
+00:08:55.790 --> 00:08:59.790
+then keep the Quarks, so this is a
+convention and we have to follow it,
+
+00:08:59.790 --> 00:09:03.790
+so keep this thing as a guard,
+
+00:09:03.790 --> 00:09:07.790
+that you have to keep the normal argument
+first, then keep the Arcs,
+
+00:09:07.790 --> 00:09:11.790
+then keep the Quarks, now if I write Star
+Quarks here,
+
+00:09:11.790 --> 00:09:15.790
+and run it, then it runs, there is no
+problem, see it runs,
+
+00:09:15.790 --> 00:09:19.790
+because I have given Quarks here, means to
+take this Quarks,
+
+00:09:19.790 --> 00:09:23.790
+this is eligible, now if I don't give Star
+Hair here,
+
+00:09:23.790 --> 00:09:27.790
+then see here it will run, it will not
+throw an error,
+
+00:09:27.790 --> 00:09:31.790
+that is why the Arcs and Quarks are made,
+if you want to give,
+
+00:09:31.790 --> 00:09:35.790
+if you don't want to give, then don't
+give, as simple as that, no one is
+
+00:09:35.790 --> 00:09:39.790
+forcing you, now what would be the Quarks,
+let me tell you this,
+
+00:09:39.790 --> 00:09:43.790
+if I write KW is equal to a dictionary
+here, and here I write
+
+00:09:43.790 --> 00:09:47.790
+Rohan, and suppose Rohan is our class
+monitor,
+
+00:09:47.790 --> 00:09:51.790
+and the Harry is
+
+00:09:51.790 --> 00:09:55.790
+Fitness Instructor,
+
+00:09:55.790 --> 00:09:59.790
+after that suppose our Deep Programmer is
+
+00:09:59.790 --> 00:10:03.790
+Programmer, who is our Programmer?
+
+00:10:03.790 --> 00:10:07.790
+Programmer is our Coordinator,
+
+00:10:07.790 --> 00:10:11.790
+okay, I know, I have written anything
+randomly, now what would I do here,
+
+00:10:11.790 --> 00:10:15.790
+I will pass Star Star KW here, now it will
+go here,
+
+00:10:15.790 --> 00:10:19.790
+Star Star KW is written here,
+
+00:10:19.790 --> 00:10:23.790
+I can handle it here, what can I do, after
+that
+
+00:10:23.790 --> 00:10:27.790
+I can write it here, for, here I can write
+
+00:10:27.790 --> 00:10:31.790
+item in, I will not call it by any other
+name,
+
+00:10:31.790 --> 00:10:35.790
+I will write I in Quarks
+
+00:10:35.790 --> 00:10:39.790
+dot items,
+
+00:10:39.790 --> 00:10:43.790
+wait a minute, I will give it a key value,
+
+00:10:43.790 --> 00:10:47.790
+I am forgetting the syntax, there is no
+need to forget the syntax,
+
+00:10:47.790 --> 00:10:51.790
+there is no need to forget the syntax,
+there is no need to forget the syntax,
+
+00:10:51.790 --> 00:10:55.790
+there is no need to forget the syntax,
+
+00:10:55.790 --> 00:10:59.790
+sometimes I make mistakes, there is no
+need to forget the syntax,
+
+00:10:59.790 --> 00:11:03.790
+we have to understand overall,
+
+00:11:03.790 --> 00:11:07.790
+we have to read the documentation, and we
+have to finish our work,
+
+00:11:07.790 --> 00:11:11.790
+and as you will continue doing it, things
+will be simple,
+
+00:11:11.790 --> 00:11:15.790
+let me run it and show you what will
+happen here,
+
+00:11:15.790 --> 00:11:19.790
+here I have written key value in Quarks
+dot items,
+
+00:11:19.790 --> 00:11:23.790
+I am not enjoying here, let me write some
+print statements,
+
+00:11:23.790 --> 00:11:27.790
+first I have written a normal argument,
+
+00:11:27.790 --> 00:11:31.790
+here I have given a normal argument,
+
+00:11:31.790 --> 00:11:35.790
+now I will print here,
+
+00:11:35.790 --> 00:11:39.790
+now I would like to introduce
+
+00:11:39.790 --> 00:11:43.790
+some of our heroes,
+
+00:11:43.790 --> 00:11:47.790
+heroes, heroes, heroes,
+
+00:11:47.790 --> 00:11:51.790
+I will write key, I will do one thing,
+
+00:11:51.790 --> 00:11:55.790
+why am I not using f strings, I have told
+you about f strings,
+
+00:11:55.790 --> 00:11:59.790
+so I can use f strings, I will write here
+
+00:11:59.790 --> 00:12:03.790
+key is a value,
+
+00:12:03.790 --> 00:12:09.140
+you all are thinking, what is this harry
+doing,
+
+00:12:09.140 --> 00:12:13.140
+it is getting deleted, no one is coming,
+
+00:12:13.140 --> 00:12:17.140
+now I will run it, here I have written
+
+00:12:17.140 --> 00:12:21.140
+a normal argument, now I would like to
+
+00:12:21.140 --> 00:12:25.140
+do one thing, let me write a backslash,
+
+00:12:25.140 --> 00:12:29.140
+if I write backslash, it will come down a
+little,
+
+00:12:29.140 --> 00:12:33.140
+now I will print here, now I would like to
+introduce some of our heroes,
+
+00:12:33.140 --> 00:12:36.854
+Rohan is a monitor, Harry is a fitness
+instructor, the programmer is a
+
+00:12:36.854 --> 00:12:37.254
+coordinator,
+
+00:12:37.264 --> 00:12:41.140
+suppose a new person comes,
+
+00:12:41.140 --> 00:12:45.140
+suppose a cook comes,
+
+00:12:45.140 --> 00:12:49.140
+suppose Shivam is our cook,
+
+00:12:49.140 --> 00:12:53.140
+I will make it, Shivam is our cook,
+
+00:12:53.140 --> 00:12:57.140
+so I will add items here, and my function
+will handle it automatically,
+
+00:12:57.140 --> 00:13:01.140
+that is why we use aks and quarks, now as
+I have told you the order,
+
+00:13:01.140 --> 00:13:05.140
+for this you should understand normal,
+aks, then quarks,
+
+00:13:05.140 --> 00:13:09.140
+now there is no need to write quarks, I
+can write it as quarks,
+
+00:13:09.140 --> 00:13:13.140
+I can write it as quarks,
+
+00:13:13.140 --> 00:13:17.140
+the programmer's name is Bala,
+
+00:13:17.140 --> 00:13:21.140
+quarks Bala, even then it will work,
+
+00:13:21.140 --> 00:13:25.140
+so this name is not important here, there
+is no need to understand it,
+
+00:13:25.140 --> 00:13:29.140
+now what are you using, and what are you
+using as a convention,
+
+00:13:29.140 --> 00:13:33.140
+and what are the keywords that are there,
+
+00:13:33.140 --> 00:13:37.140
+it is very important for you to
+understand, that's why I will
+
+00:13:37.140 --> 00:13:41.140
+keep telling you again and again that you
+should change it,
+
+00:13:41.140 --> 00:13:45.140
+you will not get any error,
+
+00:13:45.140 --> 00:13:49.140
+you will get to learn it, so try and
+error,
+
+00:13:49.140 --> 00:13:53.140
+if you have any questions, then don't ask
+anyone,
+
+00:13:53.140 --> 00:13:57.140
+why do you search, you have pycharm,
+
+00:13:57.140 --> 00:14:01.140
+you have python, there is no such thing,
+you have to give money to run the program,
+
+00:14:01.140 --> 00:14:05.140
+run, see if you are getting an error,
+
+00:14:05.140 --> 00:14:09.140
+if you are getting an output, if you are
+expected, then search,
+
+00:14:09.140 --> 00:14:13.140
+why it happened, deep dive,
+
+00:14:13.140 --> 00:14:17.140
+and if you have not accessed python
+programming,
+
+00:14:17.140 --> 00:14:20.890
+then this is the playlists of python
+programming, I will give the link in the
+
+00:14:20.890 --> 00:14:21.290
+description,
+
+00:14:21.300 --> 00:14:25.140
+if this video is a little bit helpful for
+you, then do like it,
+
+00:14:25.140 --> 00:14:29.140
+so that it reaches more people,
+
+00:14:29.140 --> 00:14:33.140
+and I will be able to get more videos for
+you,
+
+00:14:33.140 --> 00:14:37.140
+so thank you so much for watching this
+video, and I will see you next time.

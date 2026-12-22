@@ -1,0 +1,1355 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.667
+Today, I have opened everything, Visual
+Studio Code, Problem, so that there is no
+
+00:00:04.667 --> 00:00:05.067
+time-waste.
+
+00:00:05.077 --> 00:00:08.000
+Let's move forward and make a solution for
+problem number 6.
+
+00:00:08.000 --> 00:00:11.368
+And first of all, let's make a video by
+opening the channel in which there was
+
+00:00:11.368 --> 00:00:12.000
+problem number 6.
+
+00:00:12.000 --> 00:00:17.000
+So, I am still waiting, I am not doing
+anything, my net is getting a little slow.
+
+00:00:17.000 --> 00:00:19.000
+And look, there was problem number 6.
+
+00:00:19.000 --> 00:00:22.000
+And I opened this problem number 6.
+
+00:00:22.000 --> 00:00:28.000
+And when I open problem number 6, I will
+see comments here.
+
+00:00:28.000 --> 00:00:31.000
+So, I will do Salt By Newest first.
+
+00:00:31.000 --> 00:00:34.000
+And obviously, I have to shout out to all
+of you.
+
+00:00:34.000 --> 00:00:38.706
+So, I will do what I will do, everyone who
+has commented here should shout out,
+
+00:00:38.706 --> 00:00:39.106
+but...
+
+00:00:39.116 --> 00:00:43.000
+But before that, I would like to tell you
+the solution to the problem.
+
+00:00:43.000 --> 00:00:47.000
+So, let's first see the name of problem
+number 6.
+
+00:00:47.000 --> 00:00:49.000
+So, the name of problem number 6 is Guest
+Number.
+
+00:00:49.000 --> 00:00:51.000
+So, I have opened this and put it here.
+
+00:00:51.000 --> 00:00:54.000
+I read it for you guys.
+
+00:00:54.000 --> 00:00:56.000
+I am going to generate A from B
+
+00:00:56.000 --> 00:00:58.000
+I am going to read out the A from B
+
+00:00:58.000 --> 00:01:00.000
+because I have already given you the
+problem statement
+
+00:01:00.000 --> 00:01:02.000
+I am going to generate a number between A
+from B
+
+00:01:02.000 --> 00:01:04.000
+and sorry
+
+00:01:04.000 --> 00:01:06.000
+I am sorry, I said it wrong
+
+00:01:06.000 --> 00:01:08.000
+A and B are given
+
+00:01:08.000 --> 00:01:10.000
+first they have to input from the user
+
+00:01:10.000 --> 00:01:12.000
+then they have to generate a random
+integer
+
+00:01:12.000 --> 00:01:14.000
+between A from B
+
+00:01:14.000 --> 00:01:16.000
+it will be an actual number
+
+00:01:16.000 --> 00:01:18.000
+it will be a hidden number, it will be
+stored in the variable
+
+00:01:18.000 --> 00:01:20.000
+you don't even know what it is
+
+00:01:20.000 --> 00:01:22.000
+now you and your friends have to guess
+
+00:01:22.000 --> 00:01:24.000
+it will be rewarded
+
+00:01:24.000 --> 00:01:26.000
+that means it will be the winner of the
+game
+
+00:01:26.000 --> 00:01:28.000
+now A is 4
+
+00:01:28.000 --> 00:01:30.000
+B is 10 and it generates a number 6
+
+00:01:30.000 --> 00:01:32.000
+so you and your friends will guess
+
+00:01:32.000 --> 00:01:34.000
+which means I guessed 9
+
+00:01:34.000 --> 00:01:36.000
+so my program will only tell you
+
+00:01:36.000 --> 00:01:38.000
+that brother, do a little less
+
+00:01:38.000 --> 00:01:40.000
+then I will say 5
+
+00:01:40.000 --> 00:01:42.000
+then it will be more
+
+00:01:42.000 --> 00:01:44.000
+then I will say 6
+
+00:01:44.000 --> 00:01:46.000
+so how many chances I have given
+
+00:01:46.000 --> 00:01:48.000
+what will be my
+
+00:01:48.000 --> 00:01:50.000
+score will not remain
+
+00:01:50.000 --> 00:01:52.000
+the less chances I am able to tell
+
+00:01:52.000 --> 00:01:54.000
+it is so good
+
+00:01:54.000 --> 00:01:56.000
+so you have to see who is playing better
+
+00:01:56.000 --> 00:01:58.000
+then what will you do
+
+00:01:58.000 --> 00:02:00.000
+you will be able to play with your friends
+
+00:02:00.000 --> 00:02:02.000
+you will play the game yourself
+
+00:02:02.000 --> 00:02:04.000
+then you will be able to play with your
+friends
+
+00:02:04.000 --> 00:02:06.000
+who took more time to play
+
+00:02:06.000 --> 00:02:08.000
+took more chances
+
+00:02:08.000 --> 00:02:10.000
+to guess the right number
+
+00:02:10.000 --> 00:02:12.000
+so let's quickly come to the code
+
+00:02:12.000 --> 00:02:14.000
+talk is cheap
+
+00:02:14.000 --> 00:02:16.000
+let's write the code
+
+00:02:16.000 --> 00:02:18.000
+practiceproblem6.py
+
+00:02:18.000 --> 00:02:20.000
+and what will I do here
+
+00:02:20.000 --> 00:02:22.000
+first of all
+
+00:02:22.000 --> 00:02:24.000
+I need random
+
+00:02:24.000 --> 00:02:26.000
+I will import the first line
+
+00:02:26.000 --> 00:02:28.000
+as I have read
+
+00:02:28.000 --> 00:02:30.000
+the problem generator random okay
+
+00:02:30.000 --> 00:02:32.000
+so I will say import random
+
+00:02:32.000 --> 00:02:34.000
+now what I will do here
+
+00:02:34.000 --> 00:02:36.000
+I will make a function
+
+00:02:36.000 --> 00:02:38.000
+called guess game
+
+00:02:38.000 --> 00:02:40.000
+and I will decide the arguments later
+
+00:02:40.000 --> 00:02:42.000
+and after that I will have a program
+
+00:02:42.000 --> 00:02:44.000
+my main
+
+00:02:44.000 --> 00:02:46.000
+which is my control
+
+00:02:46.000 --> 00:02:48.000
+execution
+
+00:02:48.000 --> 00:02:50.000
+so here I will write the code
+
+00:02:50.000 --> 00:02:52.000
+now first of all
+
+00:02:52.000 --> 00:02:54.000
+what I have to do
+
+00:02:54.000 --> 00:02:56.000
+enter the value
+
+00:02:56.000 --> 00:02:58.000
+of
+
+00:02:58.000 --> 00:03:00.000
+here B and here A
+
+00:03:00.000 --> 00:03:02.000
+and here B
+
+00:03:02.000 --> 00:03:04.000
+so A and B have to enter
+
+00:03:04.000 --> 00:03:06.000
+backslash
+
+00:03:06.000 --> 00:03:08.000
+what will happen to backslash
+
+00:03:08.000 --> 00:03:10.000
+that a new line will be added
+
+00:03:10.000 --> 00:03:12.000
+and it looks good
+
+00:03:12.000 --> 00:03:14.000
+now I will add backslash
+
+00:03:14.000 --> 00:03:16.000
+I have taken one value from the user
+
+00:03:16.000 --> 00:03:18.000
+I said give the user one value
+
+00:03:18.000 --> 00:03:20.000
+and the user B value
+
+00:03:20.000 --> 00:03:22.000
+so the user gave me both A and B
+
+00:03:22.000 --> 00:03:24.000
+sorry I said input from the user
+
+00:03:24.000 --> 00:03:26.000
+so the user gave A and B value
+
+00:03:26.000 --> 00:03:28.000
+now what will happen
+
+00:03:28.000 --> 00:03:30.000
+the actual random number will be generated
+
+00:03:30.000 --> 00:03:32.000
+and the function is random.random
+
+00:03:32.000 --> 00:03:34.000
+if you have done the python course
+
+00:03:34.000 --> 00:03:36.000
+you know
+
+00:03:36.000 --> 00:03:38.000
+if you have not done it
+
+00:03:38.000 --> 00:03:40.000
+then I will tell you that random.random
+
+00:03:40.000 --> 00:03:42.000
+generates the number between B and B
+
+00:03:42.000 --> 00:03:44.000
+now I will print
+
+00:03:44.000 --> 00:03:46.000
+player1
+
+00:03:46.000 --> 00:03:48.000
+turn
+
+00:03:48.000 --> 00:03:50.000
+let's capitalize B
+
+00:03:50.000 --> 00:03:52.000
+and after that
+
+00:03:52.000 --> 00:03:54.000
+player2's turn
+
+00:03:54.000 --> 00:03:56.000
+so I am thinking
+
+00:03:56.000 --> 00:03:58.000
+that I will run a gas game
+
+00:03:58.000 --> 00:04:00.000
+I will run a gas game
+
+00:04:00.000 --> 00:04:02.000
+I don't know how
+
+00:04:02.000 --> 00:04:04.000
+and after that I will run a gas game
+
+00:04:04.000 --> 00:04:06.000
+and what will the gas game do
+
+00:04:06.000 --> 00:04:08.000
+will return the number of
+
+00:04:08.000 --> 00:04:10.000
+number of gases
+
+00:04:10.000 --> 00:04:12.000
+so I will write
+
+00:04:12.000 --> 00:04:14.000
+gases1 is equal to
+
+00:04:14.000 --> 00:04:16.000
+G1
+
+00:04:16.000 --> 00:04:18.000
+this is not R1 G1
+
+00:04:18.000 --> 00:04:20.000
+this is our gas
+
+00:04:20.000 --> 00:04:22.000
+and I will call it G2
+
+00:04:22.000 --> 00:04:24.000
+player2 has taken as many gases
+
+00:04:24.000 --> 00:04:26.000
+now we are assuming
+
+00:04:26.000 --> 00:04:28.000
+that the function will take one value
+
+00:04:28.000 --> 00:04:30.000
+B value will take
+
+00:04:30.000 --> 00:04:32.000
+and along with that
+
+00:04:32.000 --> 00:04:34.000
+an actual number will also take
+
+00:04:34.000 --> 00:04:36.000
+and what will return
+
+00:04:36.000 --> 00:04:38.000
+will return the number of gases
+
+00:04:38.000 --> 00:04:40.000
+so I will return
+
+00:04:40.000 --> 00:04:42.000
+and for now
+
+00:04:42.000 --> 00:04:44.000
+I will run a gas game
+
+00:04:44.000 --> 00:04:46.000
+so I will
+
+00:04:46.000 --> 00:04:48.000
+complete the function
+
+00:04:48.000 --> 00:04:50.000
+I will do it in this video
+
+00:04:50.000 --> 00:04:52.000
+I will do it in this video
+
+00:04:52.000 --> 00:04:54.000
+I will do it in this video
+
+00:04:54.000 --> 00:04:56.000
+I will write A and B
+
+00:04:56.000 --> 00:04:58.000
+and the third one will be
+
+00:04:58.000 --> 00:05:00.000
+the actual number
+
+00:05:00.000 --> 00:05:02.000
+the video studio code
+
+00:05:02.000 --> 00:05:04.000
+has given a good functionality
+
+00:05:04.000 --> 00:05:06.000
+you can do this
+
+00:05:06.000 --> 00:05:08.000
+but why not
+
+00:05:08.000 --> 00:05:10.000
+why not use this feature
+
+00:05:10.000 --> 00:05:12.000
+so what will we do now
+
+00:05:12.000 --> 00:05:14.000
+our G1 and G2
+
+00:05:14.000 --> 00:05:16.000
+have come
+
+00:05:16.000 --> 00:05:19.920
+if G1 is less than G2
+
+00:05:19.920 --> 00:05:21.920
+then something will happen
+
+00:05:21.920 --> 00:05:23.920
+so who will win
+
+00:05:23.920 --> 00:05:25.920
+so I will write
+
+00:05:25.920 --> 00:05:27.920
+player1 wins
+
+00:05:27.920 --> 00:05:32.060
+and along with that
+
+00:05:32.060 --> 00:05:34.060
+if it returns
+
+00:05:34.060 --> 00:05:36.060
+I am not putting else because it can be
+tie
+
+00:05:36.060 --> 00:05:38.060
+so this is very important
+
+00:05:38.060 --> 00:05:40.060
+and if G1 is
+
+00:05:40.060 --> 00:05:42.060
+greater than G2
+
+00:05:42.060 --> 00:05:44.060
+then player2 will win
+
+00:05:44.060 --> 00:05:46.060
+player2 has taken less gases
+
+00:05:46.060 --> 00:05:48.060
+otherwise I will write else
+
+00:05:48.060 --> 00:05:51.700
+it is a tie
+
+00:05:51.700 --> 00:05:53.700
+okay
+
+00:05:53.700 --> 00:05:55.700
+now I will write a backslash
+
+00:05:55.700 --> 00:05:57.700
+I forget backslash every time
+
+00:05:57.700 --> 00:05:59.700
+and we are human
+
+00:05:59.700 --> 00:06:01.700
+we can forget
+
+00:06:01.700 --> 00:06:03.700
+it is not a big mistake
+
+00:06:03.700 --> 00:06:05.700
+unless you write something wrong
+
+00:06:05.700 --> 00:06:07.700
+then you have to be careful
+
+00:06:07.700 --> 00:06:09.700
+you can fix it
+
+00:06:09.700 --> 00:06:11.700
+focus on the concept
+
+00:06:11.700 --> 00:06:13.700
+so I have taken this
+
+00:06:13.700 --> 00:06:15.700
+now I will write my main function
+
+00:06:15.700 --> 00:06:17.700
+this is the main function
+
+00:06:17.700 --> 00:06:19.700
+so what will be the number of gases
+
+00:06:19.700 --> 00:06:21.700
+first I will guess
+
+00:06:21.700 --> 00:06:23.700
+guess is equal to
+
+00:06:23.700 --> 00:06:25.700
+input
+
+00:06:25.700 --> 00:06:27.700
+guess a number
+
+00:06:27.700 --> 00:06:29.700
+guess a number
+
+00:06:29.700 --> 00:06:33.070
+between
+
+00:06:33.070 --> 00:06:37.380
+I will make it F string
+
+00:06:37.380 --> 00:06:39.380
+A and B
+
+00:06:39.380 --> 00:06:41.380
+I will make it F string
+
+00:06:41.380 --> 00:06:43.380
+so guess a number between A and B
+
+00:06:43.380 --> 00:06:45.380
+and it will come to guess
+
+00:06:45.380 --> 00:06:47.380
+so I have guessed one number
+
+00:06:47.380 --> 00:06:49.380
+I will close the number of gases
+
+00:06:49.380 --> 00:06:51.380
+then I will run a loop
+
+00:06:51.380 --> 00:06:53.380
+I will tell you do one thing
+
+00:06:53.380 --> 00:06:55.380
+keep guessing
+
+00:06:55.380 --> 00:06:57.380
+until the actual number
+
+00:06:57.380 --> 00:06:59.380
+is not equal to
+
+00:06:59.380 --> 00:07:01.380
+actual number
+
+00:07:01.380 --> 00:07:03.380
+until the actual number is not equal to
+
+00:07:03.380 --> 00:07:05.380
+actual number
+
+00:07:05.380 --> 00:07:08.910
+until the actual number is not equal to
+
+00:07:08.910 --> 00:07:10.910
+actual number
+
+00:07:10.910 --> 00:07:12.910
+if guess is less than actual
+
+00:07:12.910 --> 00:07:14.910
+so what will happen
+
+00:07:14.910 --> 00:07:16.910
+I will say enter
+
+00:07:16.910 --> 00:07:18.910
+if I write less than
+
+00:07:18.910 --> 00:07:20.910
+now the number
+
+00:07:20.910 --> 00:07:22.910
+because
+
+00:07:22.910 --> 00:07:24.910
+guess is smaller than actual
+
+00:07:24.910 --> 00:07:26.910
+so I will increase the number
+
+00:07:26.910 --> 00:07:28.910
+otherwise what will I do
+
+00:07:28.910 --> 00:07:30.910
+otherwise I will say
+
+00:07:30.910 --> 00:07:32.910
+I will put this in else
+
+00:07:32.910 --> 00:07:34.910
+I am not putting one more if
+
+00:07:34.910 --> 00:07:36.910
+because if guess is equal to actual
+
+00:07:36.910 --> 00:07:38.910
+then the number will go in this loop
+
+00:07:38.910 --> 00:07:40.910
+so you have to keep this in mind
+
+00:07:40.910 --> 00:07:42.910
+if guess is bigger than actual
+
+00:07:42.910 --> 00:07:44.910
+then I will say enter
+
+00:07:44.910 --> 00:07:46.910
+smaller number
+
+00:07:46.910 --> 00:07:48.910
+and after that I will put a print
+statement
+
+00:07:48.910 --> 00:07:50.910
+and I will write you completed
+
+00:07:50.910 --> 00:07:52.910
+this
+
+00:07:52.910 --> 00:07:54.910
+guess
+
+00:07:54.910 --> 00:08:01.230
+you guess the number in
+
+00:08:01.230 --> 00:08:04.480
+our N guess
+
+00:08:04.480 --> 00:08:06.480
+and along with that
+
+00:08:06.480 --> 00:08:08.480
+the important thing
+
+00:08:08.480 --> 00:08:10.480
+as the gas is increasing
+
+00:08:10.480 --> 00:08:12.480
+so you have to increase the number
+
+00:08:12.480 --> 00:08:14.480
+of guess
+
+00:08:14.480 --> 00:08:16.480
+so let's do that also
+
+00:08:16.480 --> 00:08:18.480
+now I have printed
+
+00:08:18.480 --> 00:08:20.480
+so I will tell you how many
+
+00:08:20.480 --> 00:08:22.480
+players have guessed
+
+00:08:22.480 --> 00:08:24.480
+now let's run this
+
+00:08:24.480 --> 00:08:26.480
+and I don't know why it is showing
+
+00:08:26.480 --> 00:08:28.480
+I will run it and see if it will come
+
+00:08:28.480 --> 00:08:30.480
+so it says invalid syntax
+
+00:08:30.480 --> 00:08:32.480
+so I will see
+
+00:08:32.480 --> 00:08:34.480
+where is invalid syntax
+
+00:08:34.480 --> 00:08:36.480
+so I have to remove the condition
+
+00:08:36.480 --> 00:08:38.480
+because there is no condition
+
+00:08:38.480 --> 00:08:40.480
+I sometimes make mistakes
+
+00:08:40.480 --> 00:08:42.480
+so I am saying
+
+00:08:42.480 --> 00:08:44.480
+don't worry
+
+00:08:44.480 --> 00:08:46.480
+I am typing two wrong places
+
+00:08:46.480 --> 00:08:48.480
+I should do it here
+
+00:08:48.480 --> 00:08:50.480
+I will go up a little
+
+00:08:50.480 --> 00:08:52.480
+I have two values
+
+00:08:52.480 --> 00:08:54.480
+and B
+
+00:08:54.480 --> 00:08:56.480
+I have to
+
+00:08:56.480 --> 00:08:58.480
+do number
+
+00:08:58.480 --> 00:09:00.480
+between two and nine
+
+00:09:00.480 --> 00:09:02.480
+so I have to put a backslash
+
+00:09:02.480 --> 00:09:04.480
+so I have done five
+
+00:09:04.480 --> 00:09:06.480
+so I have done
+
+00:09:06.480 --> 00:09:08.480
+two times
+
+00:09:08.480 --> 00:09:10.480
+I have guessed
+
+00:09:10.480 --> 00:09:12.480
+now I have a lot of chances to win
+
+00:09:12.480 --> 00:09:14.480
+now let's assume opponent will play
+
+00:09:14.480 --> 00:09:16.480
+he will say
+
+00:09:16.480 --> 00:09:18.480
+guess the number between two and nine
+
+00:09:18.480 --> 00:09:20.480
+so let's assume
+
+00:09:20.480 --> 00:09:22.480
+he guessed five
+
+00:09:22.480 --> 00:09:24.480
+he guessed eight
+
+00:09:24.480 --> 00:09:26.480
+so he said
+
+00:09:26.480 --> 00:09:28.480
+so what happened
+
+00:09:28.480 --> 00:09:30.480
+he guessed three
+
+00:09:30.480 --> 00:09:32.480
+so he said player 1 won the match
+
+00:09:32.480 --> 00:09:34.480
+and it's a tie
+
+00:09:34.480 --> 00:09:36.480
+so I have to do something
+
+00:09:36.480 --> 00:09:38.480
+I have done
+
+00:09:38.480 --> 00:09:40.480
+so I have to write LF
+
+00:09:40.480 --> 00:09:42.480
+because what is happening is that it is
+running in the else
+
+00:09:42.480 --> 00:09:44.480
+so I have to write LF here
+
+00:09:44.480 --> 00:09:46.480
+and along with that
+
+00:09:46.480 --> 00:09:48.480
+where we had to put backslash
+
+00:09:48.480 --> 00:09:50.480
+let's zoom out the code
+
+00:09:50.480 --> 00:09:52.480
+I will make all the courses here
+
+00:09:52.480 --> 00:09:54.480
+and I will put a backslash
+
+00:09:54.480 --> 00:09:56.480
+okay
+
+00:09:56.480 --> 00:09:58.480
+now I will play the game once again
+
+00:09:58.480 --> 00:10:00.480
+and after that I will talk about a topic
+
+00:10:00.480 --> 00:10:02.480
+from now
+
+00:10:02.480 --> 00:10:04.480
+it's not a serious topic
+
+00:10:04.480 --> 00:10:06.480
+it's related to this problem
+
+00:10:06.480 --> 00:10:08.480
+so don't be too serious
+
+00:10:08.480 --> 00:10:10.480
+two and nine
+
+00:10:10.480 --> 00:10:12.480
+guess the number
+
+00:10:12.480 --> 00:10:14.480
+in two guesses
+
+00:10:14.480 --> 00:10:16.480
+player two
+
+00:10:16.480 --> 00:10:18.480
+four
+
+00:10:18.480 --> 00:10:20.480
+eight
+
+00:10:20.480 --> 00:10:22.480
+so player one won the match
+
+00:10:22.480 --> 00:10:24.480
+because he guessed two
+
+00:10:24.480 --> 00:10:26.480
+now we will do the same
+
+00:10:26.480 --> 00:10:28.480
+we will tie
+
+00:10:28.480 --> 00:10:30.480
+so three and eight
+
+00:10:30.480 --> 00:10:32.480
+and he guessed only one
+
+00:10:32.480 --> 00:10:34.480
+he guessed only one
+
+00:10:34.480 --> 00:10:36.480
+so it's a tie
+
+00:10:36.480 --> 00:10:38.480
+so you can play this game
+
+00:10:38.480 --> 00:10:40.480
+you can use it
+
+00:10:40.480 --> 00:10:42.480
+to play in your class
+
+00:10:42.480 --> 00:10:44.480
+but don't play in your class
+
+00:10:44.480 --> 00:10:46.480
+but you can play at home
+
+00:10:46.480 --> 00:10:48.480
+if your mood is not fresh
+
+00:10:48.480 --> 00:10:50.480
+then play it
+
+00:10:50.480 --> 00:10:52.480
+this game is like
+
+00:10:52.480 --> 00:10:54.480
+it will be fun to play
+
+00:10:54.480 --> 00:10:56.480
+because you made it yourself
+
+00:10:56.480 --> 00:10:58.480
+so I was talking about a topic
+
+00:10:58.480 --> 00:11:00.480
+if
+
+00:11:00.480 --> 00:11:02.480
+two people play the game
+
+00:11:02.480 --> 00:11:04.480
+and one person is watching
+
+00:11:04.480 --> 00:11:06.480
+the random number
+
+00:11:06.480 --> 00:11:08.480
+he will know
+
+00:11:08.480 --> 00:11:10.480
+the number is this
+
+00:11:10.480 --> 00:11:12.480
+player one will know
+
+00:11:12.480 --> 00:11:14.480
+the answer is five
+
+00:11:14.480 --> 00:11:16.480
+so you can modify it
+
+00:11:16.480 --> 00:11:18.480
+by adding one line to the code
+
+00:11:18.480 --> 00:11:20.480
+what you will do is you will change the
+actual number
+
+00:11:20.480 --> 00:11:22.480
+okay
+
+00:11:22.480 --> 00:11:24.480
+and you will do the actual one and the
+actual two
+
+00:11:24.480 --> 00:11:26.480
+and along with that
+
+00:11:26.480 --> 00:11:28.480
+you will know the number of player one
+
+00:11:28.480 --> 00:11:30.480
+and the number of player two
+
+00:11:30.480 --> 00:11:32.480
+so I didn't tell you
+
+00:11:32.480 --> 00:11:34.480
+what was our number
+
+00:11:34.480 --> 00:11:36.480
+so I will write the number
+
+00:11:36.480 --> 00:11:38.480
+for
+
+00:11:38.480 --> 00:11:40.480
+player one was
+
+00:11:40.480 --> 00:11:42.480
+actual one
+
+00:11:42.480 --> 00:11:44.480
+and for player
+
+00:11:44.480 --> 00:11:46.480
+two was
+
+00:11:46.480 --> 00:11:48.480
+actual two
+
+00:11:48.480 --> 00:11:50.480
+okay now I didn't make the actual one
+
+00:11:50.480 --> 00:11:52.480
+so what you will do is
+
+00:11:52.480 --> 00:11:54.480
+write the actual one
+
+00:11:54.480 --> 00:11:56.480
+and copy it
+
+00:11:56.480 --> 00:11:58.480
+and the actual one will go
+
+00:11:58.480 --> 00:12:00.480
+and what you will do is
+
+00:12:00.480 --> 00:12:02.480
+write the actual two
+
+00:12:02.480 --> 00:12:04.480
+and the actual two will go
+
+00:12:04.480 --> 00:12:06.480
+and save it
+
+00:12:06.480 --> 00:12:08.480
+and see anyone can win
+
+00:12:08.480 --> 00:12:10.480
+I have done two and nine
+
+00:12:10.480 --> 00:12:12.480
+player one is done
+
+00:12:12.480 --> 00:12:14.480
+enter the bigger number
+
+00:12:14.480 --> 00:12:16.480
+six, seven, eight
+
+00:12:16.480 --> 00:12:18.480
+so I did four guesses
+
+00:12:18.480 --> 00:12:20.480
+number four is number six
+
+00:12:20.480 --> 00:12:22.480
+so see which was the number
+
+00:12:22.480 --> 00:12:24.480
+six and who won
+
+00:12:24.480 --> 00:12:26.480
+because he completed the guesses
+
+00:12:26.480 --> 00:12:28.480
+so I hope you are enjoying
+
+00:12:28.480 --> 00:12:30.480
+the problems
+
+00:12:30.480 --> 00:12:32.480
+and you are enjoying watching these videos
+
+00:12:32.480 --> 00:12:34.480
+and learning
+
+00:12:34.480 --> 00:12:36.480
+how we make logic
+
+00:12:36.480 --> 00:12:38.480
+so you will get this code
+
+00:12:38.480 --> 00:12:40.480
+and if you have not done python
+
+00:12:40.480 --> 00:12:42.480
+then I will tell you to go in the
+description
+
+00:12:42.480 --> 00:12:44.480
+grab the full tutorial
+
+00:12:44.480 --> 00:12:46.480
+and see it
+
+00:12:46.480 --> 00:12:48.480
+because I have completed the concept
+
+00:12:48.480 --> 00:12:50.480
+I am not saying
+
+00:12:50.480 --> 00:12:52.480
+I have worked on this course
+
+00:12:52.480 --> 00:12:54.480
+uploaded it after months
+
+00:12:54.480 --> 00:12:56.480
+then uploaded it
+
+00:12:56.480 --> 00:12:58.480
+so I will tell you
+
+00:12:58.480 --> 00:13:00.480
+I have worked so hard
+
+00:13:00.480 --> 00:13:02.480
+and a lot of people have benefited
+
+00:13:02.480 --> 00:13:04.480
+so you should also benefit
+
+00:13:04.480 --> 00:13:06.480
+it is a free course
+
+00:13:06.480 --> 00:13:08.480
+take your time to do it
+
+00:13:08.480 --> 00:13:10.480
+and as many people have done
+
+00:13:10.480 --> 00:13:12.480
+you can see in the comments
+
+00:13:12.480 --> 00:13:14.480
+there is a lot of idea
+
+00:13:14.480 --> 00:13:16.480
+how good the course is
+
+00:13:16.480 --> 00:13:18.480
+so I will tell you
+
+00:13:18.480 --> 00:13:20.480
+my way of teaching
+
+00:13:20.480 --> 00:13:22.480
+if you are coming out
+
+00:13:22.480 --> 00:13:24.480
+then do this course
+
+00:13:24.480 --> 00:13:26.480
+and if you have any doubt
+
+00:13:26.480 --> 00:13:28.480
+then tell me in the comment section
+
+00:13:28.480 --> 00:13:30.480
+and also share this playlist
+
+00:13:30.480 --> 00:13:32.480
+with your friends
+
+00:13:32.480 --> 00:13:34.480
+who are computer science
+
+00:13:34.480 --> 00:13:36.480
+or if you are in an industry
+
+00:13:36.480 --> 00:13:38.480
+then you can post it
+
+00:13:38.480 --> 00:13:40.480
+on WhatsApp, Facebook
+
+00:13:40.480 --> 00:13:42.480
+and I don't just want to say
+
+00:13:42.480 --> 00:13:44.480
+I want you to pick up your phone
+
+00:13:44.480 --> 00:13:46.480
+and share it
+
+00:13:46.480 --> 00:13:48.480
+with each person who has done this
+
+00:13:48.480 --> 00:13:50.480
+and
+
+00:13:50.480 --> 00:13:52.480
+just do this much
+
+00:13:52.480 --> 00:13:54.480
+and I will upload more
+
+00:13:54.480 --> 00:13:56.480
+free courses like this
+
+00:13:56.480 --> 00:13:58.480
+each share is important for me
+
+00:13:58.480 --> 00:14:00.480
+and now I will shout out
+
+00:14:00.480 --> 00:14:02.480
+to all of you
+
+00:14:02.480 --> 00:14:04.480
+so Anonymous commented
+
+00:14:04.480 --> 00:14:06.480
+SM Gaming can be nice
+
+00:14:06.480 --> 00:14:08.480
+thanks bro
+
+00:14:08.480 --> 00:14:10.480
+now Anonymous is back
+
+00:14:10.480 --> 00:14:12.480
+they have posted a solution
+
+00:14:12.480 --> 00:14:14.480
+and they have made a gas game
+
+00:14:14.480 --> 00:14:16.480
+oh my god
+
+00:14:16.480 --> 00:14:18.480
+we have made a function
+
+00:14:18.480 --> 00:14:20.480
+with the same name
+
+00:14:20.480 --> 00:14:22.480
+oh wow
+
+00:14:22.480 --> 00:14:24.480
+this is like a coincidence
+
+00:14:24.480 --> 00:14:26.480
+our arguments are different
+
+00:14:26.480 --> 00:14:28.480
+but we have made a function with the same
+name
+
+00:14:28.480 --> 00:14:30.480
+how much does our thinking resonate
+
+00:14:30.480 --> 00:14:32.480
+very good
+
+00:14:32.480 --> 00:14:34.480
+Anish Jain did it
+
+00:14:34.480 --> 00:14:36.480
+then DSD Gyan did it
+
+00:14:36.480 --> 00:14:38.480
+then Maula Madina did it
+
+00:14:38.480 --> 00:14:40.480
+then DSD Gyan did it
+
+00:14:40.480 --> 00:14:42.480
+then Vijay Khapung did it
+
+00:14:42.480 --> 00:14:44.480
+then K. Varma did it
+
+00:14:44.480 --> 00:14:46.480
+and study club did it
+
+00:14:46.480 --> 00:14:48.480
+and all the people who have liked this
+video
+
+00:14:48.480 --> 00:14:50.480
+thank you so much guys
+
+00:14:50.480 --> 00:14:52.480
+and because of your support
+
+00:14:52.480 --> 00:14:54.480
+I keep bringing such questions
+
+00:14:54.480 --> 00:14:56.480
+and answers for you
+
+00:14:56.480 --> 00:14:58.480
+and it takes some time
+
+00:14:58.480 --> 00:15:00.480
+I have to spend some time in my busy
+schedule
+
+00:15:00.480 --> 00:15:02.480
+but you guys like it
+
+00:15:02.480 --> 00:15:04.480
+and comment
+
+00:15:04.480 --> 00:15:06.480
+and participate
+
+00:15:06.480 --> 00:15:08.480
+and solve the problem
+
+00:15:08.480 --> 00:15:10.480
+I am bringing such videos for you
+
+00:15:10.480 --> 00:15:12.480
+please like it
+
+00:15:12.480 --> 00:15:14.480
+and have a nice day ahead
+
+00:15:14.480 --> 00:15:16.480
+thank you so much guys for watching this
+video
+
+00:15:16.480 --> 00:15:18.480
+and I will see you next time

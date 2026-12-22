@@ -1,0 +1,1232 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.672
+In the previous video, we have learnt a
+lot from this video, we will revisit the
+
+00:00:04.672 --> 00:00:05.840
+functions from this video.
+
+00:00:05.840 --> 00:00:10.471
+I have told you in the example of Global
+Variable, that we can make functions in
+
+00:00:10.471 --> 00:00:10.871
+functions.
+
+00:00:10.881 --> 00:00:14.440
+We have learnt a lot from this video, we
+will learn the recursions from this video.
+
+00:00:14.440 --> 00:00:19.291
+We will see what happens and we will go to
+the advanced level from the basics to this
+
+00:00:19.291 --> 00:00:19.691
+video.
+
+00:00:19.701 --> 00:00:28.050
+So guys, without wasting time, I will make
+a new file here.
+
+00:00:28.050 --> 00:00:34.461
+I am going to keep the name here, REC.py,
+REC means Recursions and I will show you a
+
+00:00:34.461 --> 00:00:35.530
+new function here.
+
+00:00:35.530 --> 00:00:40.130
+I will tell you that the recursion has
+been done, why do we use recursions?
+
+00:00:40.130 --> 00:00:43.970
+Look, the meaning of recursion is to use
+the function in the function.
+
+00:00:43.970 --> 00:00:50.770
+Now if you believe, I will write here,
+print and after that I will write here, I
+
+00:00:50.770 --> 00:00:52.770
+will make a function here.
+
+00:00:53.090 --> 00:01:01.131
+I will make a function called print2 and I
+will take str1 in it and after that I will
+
+00:01:01.131 --> 00:01:06.210
+write here, return this is and after that
+I will add str1.
+
+00:01:06.210 --> 00:01:11.055
+If I run this function here, that is, I
+will run print2 and put anything in it,
+
+00:01:11.055 --> 00:01:13.050
+then the same thing will come here.
+
+00:01:13.050 --> 00:01:16.770
+As you can see here, sorry, I will not
+write return, I will write print here.
+
+00:01:16.770 --> 00:01:20.136
+What will happen to that? I will write
+print, then it will be print, otherwise it
+
+00:01:20.136 --> 00:01:22.450
+will come in return value, as I have
+already told you.
+
+00:01:22.530 --> 00:01:29.082
+I will run it like a retlinger, look, here
+is our print, now if you believe, I will
+
+00:01:29.082 --> 00:01:33.450
+be happy and I will put print2 in print2
+and put str1.
+
+00:01:33.450 --> 00:01:37.561
+So what will happen? It will go in this,
+it will go in this, it will go in this, it
+
+00:01:37.561 --> 00:01:40.850
+will go in this, it will go in this and
+see what error it says here.
+
+00:01:40.850 --> 00:01:44.290
+It says, recursion error, maximum
+recursion depth exceeded.
+
+00:01:44.290 --> 00:01:49.749
+So what does this mean? That I called the
+function in function, but I never broke
+
+00:01:49.749 --> 00:01:50.149
+it.
+
+00:01:50.159 --> 00:01:55.425
+i.e. i did it, i did it, i did it, i did
+it, but at the same time it came that it
+
+00:01:55.425 --> 00:01:57.850
+can't enter in it, how long it will keep
+printing
+
+00:01:57.850 --> 00:02:02.650
+so that's why i will tell you guys how to
+use recursion, how to use it
+
+00:02:02.650 --> 00:02:04.650
+you guys must have heard about factorial
+
+00:02:04.650 --> 00:02:07.690
+it becomes very easy to tell things
+through an example
+
+00:02:07.690 --> 00:02:11.690
+i will tell you guys, i will delete it
+because it was BS
+
+00:02:11.690 --> 00:02:13.690
+i will tell you guys
+
+00:02:14.250 --> 00:02:16.250
+consider a factorial
+
+00:02:16.250 --> 00:02:18.250
+i will make a function in it
+
+00:02:18.250 --> 00:02:20.250
+i will take an input
+
+00:02:20.250 --> 00:02:22.250
+and now i will write a pass here
+
+00:02:22.250 --> 00:02:24.250
+and i will tell you guys
+
+00:02:24.250 --> 00:02:26.250
+what it takes
+
+00:02:26.250 --> 00:02:28.250
+and what it gives
+
+00:02:28.250 --> 00:02:30.250
+so it takes a parameter n
+
+00:02:30.250 --> 00:02:32.250
+that is an integer
+
+00:02:32.250 --> 00:02:34.250
+and what it returns
+
+00:02:34.250 --> 00:02:36.250
+n multiplied by n-1
+
+00:02:36.250 --> 00:02:38.250
+multiplied by n-2
+
+00:02:38.250 --> 00:02:40.250
+multiplied by n-3
+
+00:02:40.250 --> 00:02:42.250
+multiplied by
+
+00:02:42.250 --> 00:02:44.250
+how long it will keep going
+
+00:02:44.250 --> 00:02:46.250
+it keeps going
+
+00:02:46.250 --> 00:02:48.250
+for example i will give you guys
+
+00:02:48.250 --> 00:02:50.250
+5
+
+00:02:50.250 --> 00:02:52.250
+so if i have to remove factorial for 5
+
+00:02:52.250 --> 00:02:54.250
+then what i will do
+
+00:02:54.250 --> 00:02:56.250
+5 multiplied by 4 multiplied by 3
+
+00:02:56.250 --> 00:02:58.250
+i will keep doing this until i get 1
+
+00:02:58.250 --> 00:03:00.250
+so what will happen
+
+00:03:00.250 --> 00:03:02.250
+the answer is 120
+
+00:03:02.250 --> 00:03:04.250
+i remember it
+
+00:03:04.250 --> 00:03:06.250
+so if i have to remove any factorial
+
+00:03:06.250 --> 00:03:08.250
+then how i will remove it
+
+00:03:08.250 --> 00:03:10.250
+so see how i can use the recursion
+
+00:03:10.250 --> 00:03:12.250
+how i can use recursion
+
+00:03:12.250 --> 00:03:14.250
+i will tell you guys
+
+00:03:14.250 --> 00:03:16.250
+consider that i have to remove factorial
+of n
+
+00:03:16.250 --> 00:03:18.250
+which is going to be the value
+
+00:03:18.250 --> 00:03:20.250
+i will copy it and paste it
+
+00:03:20.250 --> 00:03:22.250
+listen carefully
+
+00:03:22.250 --> 00:03:24.250
+if you don't know much about factorial
+
+00:03:24.250 --> 00:03:26.250
+it will be a little difficult
+
+00:03:26.250 --> 00:03:28.250
+so listen carefully
+
+00:03:28.250 --> 00:03:30.250
+it will go from n to n-1
+
+00:03:30.250 --> 00:03:32.250
+now if i write it
+
+00:03:32.250 --> 00:03:34.250
+i will write it as n factorial
+
+00:03:34.250 --> 00:03:36.250
+this is its sign
+
+00:03:36.250 --> 00:03:38.250
+i will tell you its sign
+
+00:03:38.250 --> 00:03:40.250
+so that it goes to 1
+
+00:03:40.250 --> 00:03:42.250
+can i write
+
+00:03:42.250 --> 00:03:44.250
+this n factorial
+
+00:03:44.250 --> 00:03:46.250
+answer it in high or no
+
+00:03:46.250 --> 00:03:48.250
+and try it for some examples
+
+00:03:48.250 --> 00:03:50.250
+i have written n multiplied by n-1
+factorial
+
+00:03:50.250 --> 00:03:52.250
+i.e. multiply n to n-1
+
+00:03:52.250 --> 00:03:54.250
+n-1 factorial
+
+00:03:54.250 --> 00:03:56.250
+what will happen
+
+00:03:56.250 --> 00:03:58.250
+and i can write n-1 factorial
+
+00:03:58.250 --> 00:04:00.250
+n-1 multiplied by n-2
+
+00:04:00.250 --> 00:04:02.250
+so it will keep going
+
+00:04:02.250 --> 00:04:04.250
+so i am saying that factorial is n
+
+00:04:04.250 --> 00:04:06.250
+multiplied by n-1 factorial
+
+00:04:06.250 --> 00:04:08.250
+let's use this knowledge
+
+00:04:08.250 --> 00:04:10.250
+let's comment it out
+
+00:04:10.250 --> 00:04:12.250
+i will copy it and paste it on top
+
+00:04:12.250 --> 00:04:14.250
+so that when i give you the code
+
+00:04:14.250 --> 00:04:16.250
+you can refer it
+
+00:04:16.250 --> 00:04:18.250
+i have printed
+
+00:04:18.250 --> 00:04:20.250
+factorial of
+
+00:04:20.250 --> 00:04:22.250
+number
+
+00:04:22.250 --> 00:04:24.250
+number is equal to
+
+00:04:24.250 --> 00:04:26.250
+input
+
+00:04:26.250 --> 00:04:28.250
+enter the number
+
+00:04:28.250 --> 00:04:30.250
+and along with that
+
+00:04:30.250 --> 00:04:32.250
+type cast it in integer
+
+00:04:32.250 --> 00:04:34.250
+because it will take integer
+
+00:04:34.250 --> 00:04:36.250
+now what i will do
+
+00:04:36.250 --> 00:04:38.250
+let me make some space
+
+00:04:38.250 --> 00:04:40.250
+now i will write
+
+00:04:40.250 --> 00:04:42.250
+factorial function
+
+00:04:42.250 --> 00:04:44.250
+now i will write
+
+00:04:44.250 --> 00:04:46.250
+factorial of n
+
+00:04:46.250 --> 00:04:48.250
+i can write this function in two ways
+
+00:04:48.250 --> 00:04:50.250
+first i will write
+
+00:04:50.250 --> 00:04:52.250
+for i in range
+
+00:04:52.250 --> 00:04:54.250
+i will start with 0
+
+00:04:54.250 --> 00:04:56.250
+and i will go to n-1
+
+00:04:56.250 --> 00:04:58.250
+and i will write
+
+00:04:58.250 --> 00:05:00.250
+fac is equal to fac into i
+
+00:05:00.250 --> 00:05:02.250
+so i don't want to multiply
+
+00:05:02.250 --> 00:05:04.250
+i will write i plus 1
+
+00:05:04.250 --> 00:05:06.250
+so i will go from i to n
+
+00:05:06.250 --> 00:05:08.250
+so i will multiply
+
+00:05:08.250 --> 00:05:10.250
+from 1 to n
+
+00:05:10.250 --> 00:05:12.250
+and after that i will return
+
+00:05:12.250 --> 00:05:14.250
+i will remove the doc string
+
+00:05:14.250 --> 00:05:16.250
+i will keep the doc string
+
+00:05:16.250 --> 00:05:18.250
+i have already told you
+
+00:05:18.250 --> 00:05:20.250
+so what i can do
+
+00:05:20.250 --> 00:05:22.250
+i can initialize fac
+
+00:05:22.250 --> 00:05:24.250
+now i will
+
+00:05:24.250 --> 00:05:26.250
+return fac
+
+00:05:26.250 --> 00:05:28.250
+now i will run it
+
+00:05:28.250 --> 00:05:30.250
+so enter the number
+
+00:05:30.250 --> 00:05:32.250
+i did 5
+
+00:05:32.250 --> 00:05:34.250
+now 120
+
+00:05:34.250 --> 00:05:36.250
+now if i enter the number
+
+00:05:36.250 --> 00:05:38.250
+i will do 2
+
+00:05:38.250 --> 00:05:40.250
+and along with that
+
+00:05:40.250 --> 00:05:42.250
+i will do 4
+
+00:05:42.250 --> 00:05:44.250
+so my factorial function
+
+00:05:44.250 --> 00:05:46.250
+is ready
+
+00:05:46.250 --> 00:05:48.250
+but was it recursive
+
+00:05:48.250 --> 00:05:50.250
+or was it iterative
+
+00:05:50.250 --> 00:05:52.250
+so i will change its name
+
+00:05:52.250 --> 00:05:54.250
+and i will do it iterative
+
+00:05:54.250 --> 00:05:56.250
+so it is called iterative approach
+
+00:05:56.250 --> 00:05:58.250
+i have calculated
+
+00:05:58.250 --> 00:06:00.250
+as you can see
+
+00:06:00.250 --> 00:06:02.250
+now i will remove it
+
+00:06:02.250 --> 00:06:04.250
+i have put it in the file
+
+00:06:04.250 --> 00:06:06.250
+so i have named it
+
+00:06:06.250 --> 00:06:08.250
+factorial iterative
+
+00:06:08.250 --> 00:06:10.250
+but can i make it
+
+00:06:10.250 --> 00:06:12.250
+recursive method
+
+00:06:12.250 --> 00:06:14.250
+i will write
+
+00:06:14.250 --> 00:06:16.250
+factorial
+
+00:06:16.250 --> 00:06:18.250
+of
+
+00:06:18.250 --> 00:06:20.250
+factorial using iterative
+
+00:06:20.250 --> 00:06:22.250
+method
+
+00:06:22.250 --> 00:06:24.250
+now i will print it
+
+00:06:24.250 --> 00:06:26.250
+so i have written 4
+
+00:06:26.250 --> 00:06:28.250
+now if i want
+
+00:06:28.250 --> 00:06:30.250
+to calculate it with recursive method
+
+00:06:30.250 --> 00:06:32.250
+then what i will do
+
+00:06:32.250 --> 00:06:34.250
+i will make a function
+
+00:06:34.250 --> 00:06:36.250
+i will copy it
+
+00:06:36.250 --> 00:06:38.250
+but i will not copy the logic
+
+00:06:38.250 --> 00:06:40.250
+so don't worry
+
+00:06:40.250 --> 00:06:42.250
+i will do it with recursive method
+
+00:06:42.250 --> 00:06:44.250
+sorry about that
+
+00:06:44.250 --> 00:06:46.250
+if you are human
+
+00:06:46.250 --> 00:06:48.250
+don't worry
+
+00:06:48.250 --> 00:06:50.250
+we will write the function with recursive
+method
+
+00:06:50.250 --> 00:06:52.250
+write god bless you in the comment
+
+00:06:52.250 --> 00:06:54.250
+or if you want to write god bless you
+
+00:06:54.250 --> 00:06:56.250
+then what i will do
+
+00:06:56.250 --> 00:06:58.250
+i will write
+
+00:06:58.250 --> 00:07:00.250
+i will write one thing
+
+00:07:00.250 --> 00:07:02.250
+if n equals to 1
+
+00:07:02.250 --> 00:07:04.250
+then what should i do
+
+00:07:04.250 --> 00:07:06.250
+return 1
+
+00:07:06.250 --> 00:07:08.250
+else return
+
+00:07:08.250 --> 00:07:10.250
+else
+
+00:07:10.250 --> 00:07:12.250
+return
+
+00:07:12.250 --> 00:07:14.250
+factorial
+
+00:07:14.250 --> 00:07:16.250
+recursive
+
+00:07:16.250 --> 00:07:18.250
+n minus 1
+
+00:07:18.250 --> 00:07:20.250
+else return n multiplied by
+
+00:07:20.250 --> 00:07:22.250
+factorial recursive n minus 1
+
+00:07:22.250 --> 00:07:24.250
+i will show it
+
+00:07:24.250 --> 00:07:26.250
+i will copy it
+
+00:07:26.250 --> 00:07:28.250
+and write it with recursive method
+
+00:07:28.250 --> 00:07:30.250
+i will write it with recursive method
+
+00:07:30.250 --> 00:07:32.250
+factorial recursive method
+
+00:07:32.250 --> 00:07:34.250
+i will write 4
+
+00:07:34.250 --> 00:07:36.250
+so i will write 5
+
+00:07:36.250 --> 00:07:38.250
+then it will be 120
+
+00:07:38.250 --> 00:07:40.250
+now let's talk about the logic of
+recursive method
+
+00:07:40.250 --> 00:07:42.250
+what i did
+
+00:07:42.250 --> 00:07:44.250
+i said if n equals to 1
+
+00:07:44.250 --> 00:07:46.250
+then return 1
+
+00:07:46.250 --> 00:07:48.250
+but if n equals to 1
+
+00:07:48.250 --> 00:07:50.250
+then what should i do
+
+00:07:50.250 --> 00:07:52.250
+return 5
+
+00:07:52.250 --> 00:07:54.250
+then what should i do
+
+00:07:54.250 --> 00:07:56.250
+as you have caught 5
+
+00:07:56.250 --> 00:07:58.250
+then what should i do
+
+00:07:58.250 --> 00:08:00.250
+multiply by 4
+
+00:08:00.250 --> 00:08:02.250
+then it has
+
+00:08:02.250 --> 00:08:04.250
+recursion stack
+
+00:08:04.250 --> 00:08:06.250
+it will have 5
+
+00:08:06.250 --> 00:08:08.250
+multiplied by 4
+
+00:08:08.250 --> 00:08:10.250
+so it will have
+
+00:08:10.250 --> 00:08:12.250
+factorial recursive 4
+
+00:08:12.250 --> 00:08:14.250
+after that
+
+00:08:14.250 --> 00:08:16.250
+it will have 5 multiplied by 4
+
+00:08:16.250 --> 00:08:18.250
+multiplied by 3
+
+00:08:18.250 --> 00:08:20.250
+because
+
+00:08:20.250 --> 00:08:22.250
+n into factorial recursive n minus 1
+
+00:08:22.250 --> 00:08:24.250
+after that
+
+00:08:24.250 --> 00:08:26.250
+it will have 5 multiplied by 3
+
+00:08:26.250 --> 00:08:28.250
+and after that it will have 2
+
+00:08:28.250 --> 00:08:30.250
+and after that
+
+00:08:30.250 --> 00:08:32.250
+it will have 5 multiplied by 3
+
+00:08:32.250 --> 00:08:34.250
+2
+
+00:08:34.250 --> 00:08:36.250
+and after that it will have 1
+
+00:08:36.250 --> 00:08:38.250
+but now the story will change
+
+00:08:38.250 --> 00:08:40.250
+in factorial recursive
+
+00:08:40.250 --> 00:08:42.250
+when n equals to 1
+
+00:08:42.250 --> 00:08:44.250
+then it will return
+
+00:08:44.250 --> 00:08:46.250
+then it will replace
+
+00:08:46.250 --> 00:08:48.250
+with the value of 1
+
+00:08:48.250 --> 00:08:50.250
+replace it with the value of 1
+
+00:08:50.250 --> 00:08:52.250
+and this is calculated
+
+00:08:52.250 --> 00:08:54.250
+so this was
+
+00:08:54.250 --> 00:08:56.250
+the working of our recursions
+
+00:08:56.250 --> 00:08:58.250
+so if you want to write
+
+00:08:58.250 --> 00:09:00.250
+factorial recursive
+
+00:09:00.250 --> 00:09:02.250
+then this is the working
+
+00:09:02.250 --> 00:09:04.250
+and the working of iterative
+
+00:09:04.250 --> 00:09:06.250
+then you know what will happen
+
+00:09:06.250 --> 00:09:08.250
+that it will take the i into the for loop
+
+00:09:08.250 --> 00:09:10.250
+it will start from 1
+
+00:09:10.250 --> 00:09:12.250
+it will start from 0
+
+00:09:12.250 --> 00:09:14.250
+so it will multiply by 1
+
+00:09:14.250 --> 00:09:16.250
+and then it will return
+
+00:09:16.250 --> 00:09:18.250
+so I hope
+
+00:09:18.250 --> 00:09:20.250
+that you will understand
+
+00:09:20.250 --> 00:09:22.250
+the iterative and recursive approach
+
+00:09:22.250 --> 00:09:24.250
+you will understand
+
+00:09:24.250 --> 00:09:26.250
+how recursions work
+
+00:09:26.250 --> 00:09:28.250
+I am writing this code here
+
+00:09:28.250 --> 00:09:30.250
+I will put it on codewithherry.com
+
+00:09:30.250 --> 00:09:32.250
+I will give the link in the description
+
+00:09:32.250 --> 00:09:34.250
+you will get the code
+
+00:09:34.250 --> 00:09:36.250
+so don't worry
+
+00:09:36.250 --> 00:09:38.250
+you will get the code
+
+00:09:38.250 --> 00:09:40.250
+I have written this for you
+
+00:09:40.250 --> 00:09:42.250
+I will put the working of factorial
+
+00:09:42.250 --> 00:09:44.250
+and now what I am going to do
+
+00:09:44.250 --> 00:09:46.250
+I am going to give you a quiz
+
+00:09:46.250 --> 00:09:48.250
+and the quiz is
+
+00:09:48.250 --> 00:09:50.250
+you have to write the function
+
+00:09:50.250 --> 00:09:52.250
+of calculating the fibonacci sequence
+
+00:09:52.250 --> 00:09:54.250
+if you don't know what the fibonacci
+sequence is
+
+00:09:54.250 --> 00:09:56.250
+then I will tell you
+
+00:09:56.250 --> 00:09:58.250
+it is 0
+
+00:09:58.250 --> 00:10:00.250
+1,1,2,3
+
+00:10:00.250 --> 00:10:02.250
+then 5
+
+00:10:02.250 --> 00:10:04.250
+then 8
+
+00:10:04.250 --> 00:10:06.250
+then 13
+
+00:10:06.250 --> 00:10:08.250
+do you remember the whole series
+
+00:10:08.250 --> 00:10:10.250
+I don't remember
+
+00:10:10.250 --> 00:10:12.250
+now let me show you
+
+00:10:12.250 --> 00:10:14.250
+I have calculated the positions
+
+00:10:14.250 --> 00:10:16.250
+0 and 1
+
+00:10:16.250 --> 00:10:18.250
+then the next number
+
+00:10:18.250 --> 00:10:20.250
+then the next number
+
+00:10:20.250 --> 00:10:22.250
+and 1
+
+00:10:22.250 --> 00:10:24.250
+then the next number
+
+00:10:24.250 --> 00:10:26.250
+2,1,3
+
+00:10:26.250 --> 00:10:28.250
+then the next number
+
+00:10:28.250 --> 00:10:30.250
+then 5
+
+00:10:30.250 --> 00:10:32.250
+then 8
+
+00:10:32.250 --> 00:10:34.250
+then 13
+
+00:10:34.250 --> 00:10:36.250
+now if you agree
+
+00:10:36.250 --> 00:10:38.250
+you have to calculate the fibonacci number
+
+00:10:38.250 --> 00:10:40.250
+you have to write a function
+
+00:10:40.250 --> 00:10:42.250
+I will stop here
+
+00:10:42.250 --> 00:10:44.250
+I have written the number
+
+00:10:44.250 --> 00:10:46.250
+and I will stop here
+
+00:10:46.250 --> 00:10:48.250
+for a second and you have to pause this
+video
+
+00:10:48.250 --> 00:10:50.250
+and make your function
+
+00:10:52.250 --> 00:10:54.250
+alright so I hope
+
+00:10:54.250 --> 00:10:56.250
+everyone has made the function
+
+00:10:56.250 --> 00:10:58.250
+what I am going to do here
+
+00:10:58.250 --> 00:11:00.250
+I am going to write
+
+00:11:00.250 --> 00:11:02.250
+now what I am going to do
+
+00:11:02.250 --> 00:11:04.250
+what I am going to do here
+
+00:11:04.250 --> 00:11:06.250
+what I am going to do here
+
+00:11:06.250 --> 00:11:08.250
+if n equals to equal to 0
+
+00:11:08.250 --> 00:11:10.250
+then what will happen
+
+00:11:10.250 --> 00:11:12.250
+return 0
+
+00:11:12.250 --> 00:11:14.250
+if n equals to equal to 1
+
+00:11:14.250 --> 00:11:16.250
+return 1
+
+00:11:16.250 --> 00:11:18.250
+and I will lift here
+
+00:11:18.250 --> 00:11:20.250
+because here n is 0 and here 1 is 0
+
+00:11:20.250 --> 00:11:22.250
+both cannot be together
+
+00:11:22.250 --> 00:11:24.250
+so if n equals to 0 then return 0
+
+00:11:24.250 --> 00:11:26.250
+if 1 is there then return 1
+
+00:11:26.250 --> 00:11:28.250
+else what will we return
+
+00:11:28.250 --> 00:11:30.250
+else we will return
+
+00:11:30.250 --> 00:11:32.250
+I will take it down
+
+00:11:32.250 --> 00:11:34.250
+this will return
+
+00:11:34.250 --> 00:11:36.250
+n is the value of n minus 2
+
+00:11:36.250 --> 00:11:38.250
+now it will return me
+
+00:11:38.250 --> 00:11:40.250
+if n equals to 0 then 0
+
+00:11:40.250 --> 00:11:42.250
+if n equals to 1 then 1
+
+00:11:42.250 --> 00:11:44.250
+so I will start the index from 0
+
+00:11:44.250 --> 00:11:46.250
+some people start the index from 1
+
+00:11:46.250 --> 00:11:48.250
+so I will start from 1
+
+00:11:48.250 --> 00:11:50.250
+if n equals to 1
+
+00:11:50.250 --> 00:11:52.250
+and n equals to 2 then
+
+00:11:52.250 --> 00:11:54.250
+this will be 0 and 1
+
+00:11:54.250 --> 00:11:56.250
+so if I take out fibonacci
+
+00:11:56.250 --> 00:11:58.250
+and 1, 2, 3, 4, 5
+
+00:11:58.250 --> 00:12:00.250
+then 3 should come
+
+00:12:00.250 --> 00:12:02.250
+so if I do one thing
+
+00:12:02.250 --> 00:12:04.250
+I will write a new line
+
+00:12:04.250 --> 00:12:06.250
+and I will write
+
+00:12:06.250 --> 00:12:08.250
+print fibonacci of
+
+00:12:08.250 --> 00:12:10.250
+number
+
+00:12:10.250 --> 00:12:12.250
+now I will run this program
+
+00:12:12.250 --> 00:12:14.250
+and I did not comment
+
+00:12:14.250 --> 00:12:16.250
+I should have commented
+
+00:12:16.250 --> 00:12:18.250
+I will run this and if I put
+
+00:12:18.250 --> 00:12:20.250
+number 3 then I got 1
+
+00:12:20.250 --> 00:12:22.250
+because it is 1 from 1 to 30
+
+00:12:22.250 --> 00:12:24.250
+if I put 4 then 2 will come
+
+00:12:24.250 --> 00:12:26.250
+as you can see here
+
+00:12:26.250 --> 00:12:28.250
+and if I put 5
+
+00:12:28.250 --> 00:12:30.250
+then 3 will come and if I
+
+00:12:30.250 --> 00:12:32.250
+put 6 then
+
+00:12:32.250 --> 00:12:34.250
+then 8 should come
+
+00:12:34.250 --> 00:12:36.250
+if I put 6 then
+
+00:12:36.250 --> 00:12:38.250
+1, 2, 3, 4, 5, 6
+
+00:12:38.250 --> 00:12:40.250
+if I put 6 then 5 will come
+
+00:12:40.250 --> 00:12:42.250
+and if I put 6 then 8 will come
+
+00:12:42.250 --> 00:12:44.250
+so I will run this
+
+00:12:44.250 --> 00:12:46.250
+and if I put 6 then 8 will come
+
+00:12:46.250 --> 00:12:48.250
+so I hope you have understood
+
+00:12:48.250 --> 00:12:50.250
+fibonacci sequence
+
+00:12:50.250 --> 00:12:52.250
+you have understood how
+
+00:12:52.250 --> 00:12:54.250
+recursion works
+
+00:12:54.250 --> 00:12:56.250
+and now there is a debate
+
+00:12:56.250 --> 00:12:58.250
+how to use recursive method
+
+00:12:58.250 --> 00:13:00.250
+this video is a little long
+
+00:13:00.250 --> 00:13:02.250
+but it is very important
+
+00:13:02.250 --> 00:13:04.250
+so I will tell you in this video
+
+00:13:04.250 --> 00:13:06.250
+if you use recursive method
+
+00:13:06.250 --> 00:13:08.250
+then debugging will be a problem
+
+00:13:08.250 --> 00:13:10.250
+because factorial is a very basic program
+
+00:13:10.250 --> 00:13:12.250
+if you write any other program
+
+00:13:12.250 --> 00:13:14.250
+because of recursion
+
+00:13:14.250 --> 00:13:16.250
+then you will have to do backtrace
+
+00:13:16.250 --> 00:13:18.250
+and it will be difficult to do
+
+00:13:18.250 --> 00:13:20.250
+as we saw here
+
+00:13:20.250 --> 00:13:22.250
+but this was fairly basic
+
+00:13:22.250 --> 00:13:24.250
+but sometimes it happens
+
+00:13:24.250 --> 00:13:26.250
+that very complex recursion programs
+
+00:13:26.250 --> 00:13:28.250
+are a problem
+
+00:13:28.250 --> 00:13:30.250
+with that it is a little
+
+00:13:30.250 --> 00:13:32.250
+too much point
+
+00:13:32.250 --> 00:13:34.250
+but the code has to be written more
+
+00:13:34.250 --> 00:13:36.250
+and debugging is an easy method
+
+00:13:36.250 --> 00:13:38.250
+but sometimes it happens that if you use
+simple things
+
+00:13:38.250 --> 00:13:40.250
+then use recursions
+
+00:13:40.250 --> 00:13:42.250
+because recursions make things easier
+
+00:13:42.250 --> 00:13:44.250
+like here it is easier
+
+00:13:44.250 --> 00:13:46.250
+mathematical formula we used
+
+00:13:46.250 --> 00:13:48.250
+directly in python
+
+00:13:48.250 --> 00:13:50.250
+so I hope you have understood
+
+00:13:50.250 --> 00:13:52.250
+if you have understood
+
+00:13:52.250 --> 00:13:54.250
+and if you found this video informative
+
+00:13:54.250 --> 00:13:56.250
+please give it a like
+
+00:13:56.250 --> 00:13:58.250
+I am almost done
+
+00:13:58.250 --> 00:14:00.250
+please give it a like
+
+00:14:00.250 --> 00:14:02.250
+it motivates me to upload the video
+
+00:14:02.250 --> 00:14:04.250
+if you have not accessed my python
+programming playlist
+
+00:14:04.250 --> 00:14:06.250
+then I will request you
+
+00:14:06.250 --> 00:14:08.250
+see the video from python programming
+
+00:14:08.250 --> 00:14:10.250
+it will clear your doubts
+
+00:14:10.250 --> 00:14:12.250
+it will stay on your side
+
+00:14:12.250 --> 00:14:14.250
+you will know everything
+
+00:14:14.250 --> 00:14:16.250
+where you learnt
+
+00:14:16.250 --> 00:14:18.250
+and how much time you will be able to
+complete
+
+00:14:18.250 --> 00:14:20.250
+thank you so much for watching this video
+
+00:14:20.250 --> 00:14:22.250
+and I will see you next time

@@ -1,0 +1,1157 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:06.120
+In today's video, we will talk about why
+OS module is important and what it can do
+
+00:00:06.120 --> 00:00:09.000
+and some of its functionalities in this
+video.
+
+00:00:09.000 --> 00:00:14.818
+If you watch this video completely and you
+will get to know about OS, you will
+
+00:00:14.818 --> 00:00:17.000
+appreciate how good OS module is.
+
+00:00:17.000 --> 00:00:25.221
+So guys, what I am going to do here is, I
+will make a file for OS module in my
+
+00:00:25.221 --> 00:00:28.510
+Python Tuts and I will name it OSTUTE.
+
+00:00:28.510 --> 00:00:32.510
+And the spelling is wrong, so there is no
+problem. I will zoom in a little.
+
+00:00:32.510 --> 00:00:35.510
+First of all, let me tell you that OS is a
+built-in module.
+
+00:00:35.510 --> 00:00:40.216
+So if I write import OS here, then OS
+module is mine. This built-in module is
+
+00:00:40.216 --> 00:00:40.616
+imported.
+
+00:00:40.626 --> 00:00:43.510
+What OS modules do now? OS stands for
+Operating System.
+
+00:00:43.510 --> 00:00:49.510
+Operating system means Windows, Linux,
+macOS, which controls your hardware.
+
+00:00:49.510 --> 00:00:53.510
+That is, your computer is made up of
+hardware.
+
+00:00:54.510 --> 00:00:59.510
+And the operating system tells you the
+hardware, what is it going to do?
+
+00:00:59.510 --> 00:01:01.510
+What is the input of the mouse? What does
+it have to do with me?
+
+00:01:01.510 --> 00:01:04.510
+What is the monitor to show? These are the
+operating systems.
+
+00:01:04.510 --> 00:01:07.510
+This is what it handles, and the operating
+system is the head.
+
+00:01:07.510 --> 00:01:13.157
+It has to see which resources it has to
+manage, and all these things are operating
+
+00:01:13.157 --> 00:01:13.557
+systems.
+
+00:01:13.567 --> 00:01:15.510
+But what will we do with the OS module
+here?
+
+00:01:15.510 --> 00:01:18.510
+We have to rename any file here.
+
+00:01:18.510 --> 00:01:21.510
+Or we have to check the files inside any
+directory.
+
+00:01:21.510 --> 00:01:29.110
+We can also use the file to create a new
+folder or to open a new file or anything
+
+00:01:29.110 --> 00:01:29.510
+else.
+
+00:01:29.510 --> 00:01:33.510
+We can also use the file, but what can we
+do with the OS module?
+
+00:01:33.510 --> 00:01:35.510
+Let me tell you now.
+
+00:01:35.510 --> 00:01:37.510
+Now we have imported the OS module.
+
+00:01:37.510 --> 00:01:41.510
+Since I have not used the OS module yet,
+you can see that it has been grayed out.
+
+00:01:41.510 --> 00:01:46.510
+I had told you about object introspection
+in my object oriented programming videos.
+
+00:01:46.510 --> 00:01:48.510
+What is object introspection?
+
+00:01:48.510 --> 00:01:53.510
+Object introspection means that you can
+write any object or any module.
+
+00:01:53.510 --> 00:01:59.510
+I will write print and write dir and then
+write os.
+
+00:01:59.510 --> 00:02:04.125
+And I will write right click and as soon
+as I will run it, it will tell me what I
+
+00:02:04.125 --> 00:02:05.510
+can do with the OS module.
+
+00:02:05.510 --> 00:02:11.692
+So if I zoom in here, you can see all
+these methods and attributes that we can
+
+00:02:11.692 --> 00:02:13.510
+use in the OS module.
+
+00:02:13.510 --> 00:02:15.510
+But what will I do here?
+
+00:02:15.510 --> 00:02:21.510
+Now I will tell you about some functions
+of the OS module.
+
+00:02:21.510 --> 00:02:23.510
+Now what happens?
+
+00:02:23.510 --> 00:02:25.510
+The OS module is a built-in module.
+
+00:02:25.510 --> 00:02:30.510
+As much as Python has made, it has put the
+OS module in Python.
+
+00:02:30.510 --> 00:02:35.510
+It has given some functionality and some
+functions that can make our work easier.
+
+00:02:35.510 --> 00:02:40.510
+All those functionalities are documented
+on the Python website.
+
+00:02:40.510 --> 00:02:43.804
+I have taken something from the Python
+documentation that I will explain to you
+
+00:02:43.804 --> 00:02:44.510
+in this video.
+
+00:02:44.510 --> 00:02:46.510
+So the first thing is our working
+directory.
+
+00:02:46.510 --> 00:02:48.510
+What is the working directory?
+
+00:02:48.510 --> 00:02:51.510
+It is not necessary that your program is
+there.
+
+00:02:51.510 --> 00:02:53.510
+The working directory can be something
+else.
+
+00:02:53.510 --> 00:03:02.399
+If I show you print and write dir os, I
+will write print and then write
+
+00:03:02.399 --> 00:03:03.510
+os.getcurrentworking directory.
+
+00:03:03.510 --> 00:03:05.510
+Get cwd means getcurrentworking directory.
+
+00:03:05.510 --> 00:03:07.510
+What is my working directory now?
+
+00:03:07.510 --> 00:03:10.510
+You can see that my current working
+directory is in this folder.
+
+00:03:10.510 --> 00:03:16.510
+But it is not necessary that I can change
+my current working directory.
+
+00:03:16.510 --> 00:03:19.457
+Now I will tell you the difference between
+changing the current working directory and
+
+00:03:19.457 --> 00:03:20.510
+changing the current working directory.
+
+00:03:20.510 --> 00:03:25.510
+If you read any file, it will be in your
+current working directory.
+
+00:03:25.510 --> 00:03:29.510
+If you are not giving it a full path, it
+will be in your current working directory.
+
+00:03:29.510 --> 00:03:31.510
+If you don't get it, it will throw an
+error.
+
+00:03:31.510 --> 00:03:35.055
+Sometimes if your current working
+directory is not in the same place where
+
+00:03:35.055 --> 00:03:37.510
+your program is, then you may have a
+problem.
+
+00:03:37.510 --> 00:03:42.510
+That is why we should keep our current
+working directory in mind.
+
+00:03:42.510 --> 00:03:45.510
+Where is it? If we are playing with files
+etc.
+
+00:03:45.510 --> 00:03:49.510
+Now here I have imported os, print current
+working directory.
+
+00:03:49.510 --> 00:03:52.510
+Now let me change this current working
+directory.
+
+00:03:52.510 --> 00:03:57.510
+I will write os.chdi, that is change my
+directory.
+
+00:03:57.510 --> 00:04:01.510
+Now I will go to cwd.
+
+00:04:01.510 --> 00:04:03.510
+I will say that I want this.
+
+00:04:03.510 --> 00:04:05.510
+I will run it directly.
+
+00:04:05.510 --> 00:04:07.510
+I have debugged it.
+
+00:04:07.510 --> 00:04:09.510
+I have run it.
+
+00:04:09.510 --> 00:04:11.510
+So my directory has changed.
+
+00:04:11.510 --> 00:04:14.510
+Now to verify this, I will print the
+directory again.
+
+00:04:14.510 --> 00:04:17.510
+So you can see that my current working
+directory is here.
+
+00:04:17.510 --> 00:04:19.510
+Now my current working directory has
+changed.
+
+00:04:19.510 --> 00:04:23.510
+Now I will try to read the file.
+
+00:04:23.510 --> 00:04:27.510
+Because the program doesn't know that I am
+in this directory.
+
+00:04:27.510 --> 00:04:29.510
+The program feels that it is in the c
+directory.
+
+00:04:29.510 --> 00:04:33.510
+So current working directory means that
+where is the program?
+
+00:04:33.510 --> 00:04:37.510
+Physically the location of the program is
+here.
+
+00:04:37.510 --> 00:04:41.510
+But where will the program consider its
+current working directory?
+
+00:04:41.510 --> 00:04:45.243
+If you have changed the current working
+directory, then it will see the file
+
+00:04:45.243 --> 00:04:45.643
+there.
+
+00:04:45.653 --> 00:04:47.510
+I will show you once.
+
+00:04:47.510 --> 00:04:49.510
+Here I had a hadd.txt.
+
+00:04:49.510 --> 00:04:51.510
+I am looking for a txt file.
+
+00:04:51.510 --> 00:04:55.510
+Here I have hadd.txt.
+
+00:04:55.510 --> 00:04:57.510
+So I will try to read the hadd.txt.
+
+00:04:57.510 --> 00:05:01.510
+I will write open and then write hadd.txt.
+
+00:05:01.510 --> 00:05:03.510
+And I will run it as it is.
+
+00:05:03.510 --> 00:05:07.510
+Why? Because in c my hadd.txt is not here.
+
+00:05:07.510 --> 00:05:09.510
+No such file or directory.
+
+00:05:09.510 --> 00:05:13.510
+But if I remove the changed directory and
+try to read it.
+
+00:05:13.510 --> 00:05:15.510
+Then obviously it will read.
+
+00:05:15.510 --> 00:05:17.510
+So my current working directory is very
+important.
+
+00:05:17.510 --> 00:05:19.510
+I wanted to show you this.
+
+00:05:19.510 --> 00:05:23.510
+And our Python program will find the files
+in the current working directory.
+
+00:05:23.510 --> 00:05:27.510
+Now here I will tell you what is listdir?
+
+00:05:27.510 --> 00:05:29.510
+What can you do with the listdir function?
+
+00:05:29.510 --> 00:05:31.510
+Suppose I am in the folder.
+
+00:05:31.510 --> 00:05:34.510
+Suppose I am by default considering the
+current working directory.
+
+00:05:34.510 --> 00:05:39.510
+But if I print os.listdir and run it.
+
+00:05:39.510 --> 00:05:43.510
+Then it will give me all the files of this
+folder.
+
+00:05:43.510 --> 00:05:45.510
+It has given me all the files.
+
+00:05:45.510 --> 00:05:49.510
+Now here I have all the folders and files.
+
+00:05:49.510 --> 00:05:51.510
+It has given me all the files.
+
+00:05:51.510 --> 00:05:53.510
+Suppose I don't want to see here.
+
+00:05:53.510 --> 00:05:55.510
+I want to see what is in my c.
+
+00:05:55.510 --> 00:05:57.510
+So if I want to see what is in my c.
+
+00:05:57.510 --> 00:05:59.510
+Then I will run it.
+
+00:05:59.510 --> 00:06:01.510
+It is telling me that your cycle has been
+adopted.
+
+00:06:01.510 --> 00:06:03.510
+You have made all the folders.
+
+00:06:03.510 --> 00:06:05.510
+If you give the full path of any folder.
+
+00:06:05.510 --> 00:06:08.510
+Then it will tell you which files are in
+the folder.
+
+00:06:08.510 --> 00:06:10.510
+So this is a listdir.txt.
+
+00:06:10.510 --> 00:06:14.510
+I don't need to type it here.
+
+00:06:14.510 --> 00:06:16.510
+But I will do it now.
+
+00:06:16.510 --> 00:06:18.510
+This type is a list.
+
+00:06:18.510 --> 00:06:20.510
+So you can traverse the list.
+
+00:06:20.510 --> 00:06:22.510
+With all the items.
+
+00:06:22.510 --> 00:06:24.510
+You can do whatever you want.
+
+00:06:24.510 --> 00:06:26.510
+And you can store it in a variable.
+
+00:06:26.510 --> 00:06:28.510
+Suppose I need to make a folder.
+
+00:06:28.510 --> 00:06:30.510
+I want to make a folder here.
+
+00:06:30.510 --> 00:06:32.510
+I will comment it.
+
+00:06:32.510 --> 00:06:34.510
+We have a function to make a folder.
+
+00:06:34.510 --> 00:06:38.510
+If I write os.mkdir.
+
+00:06:38.510 --> 00:06:42.510
+And after that I will write this.
+
+00:06:42.510 --> 00:06:44.510
+I will make a folder with this name.
+
+00:06:44.510 --> 00:06:46.510
+So as soon as I will run it.
+
+00:06:46.510 --> 00:06:48.510
+Here it has made a folder with this name.
+
+00:06:48.510 --> 00:06:50.510
+So what does mkdir do?
+
+00:06:50.510 --> 00:06:52.510
+It makes a folder.
+
+00:06:52.510 --> 00:06:54.510
+Now I will delete this folder.
+
+00:06:54.510 --> 00:06:56.510
+I will show you other things.
+
+00:06:56.510 --> 00:06:58.510
+Why is the option of delete not coming?
+
+00:06:58.510 --> 00:07:00.510
+Ok, the option of delete is here.
+
+00:07:00.510 --> 00:07:02.510
+Now here I am doing os.mkdir.
+
+00:07:02.510 --> 00:07:04.510
+If I am doing this.
+
+00:07:04.510 --> 00:07:06.510
+So what is happening?
+
+00:07:06.510 --> 00:07:08.510
+I want to make a folder with this name.
+
+00:07:08.510 --> 00:07:10.510
+And I will run it.
+
+00:07:10.510 --> 00:07:12.510
+Then it will give me a error.
+
+00:07:12.510 --> 00:07:14.510
+This is not a folder.
+
+00:07:14.510 --> 00:07:16.510
+Why are you making that?
+
+00:07:16.510 --> 00:07:18.510
+Now I want this to be a folder.
+
+00:07:18.510 --> 00:07:20.510
+So to explain this.
+
+00:07:20.510 --> 00:07:22.510
+There is a function in os.
+
+00:07:22.510 --> 00:07:24.510
+And its name is mkdir.
+
+00:07:24.510 --> 00:07:26.510
+mkdir.
+
+00:07:26.510 --> 00:07:28.510
+So make directories.
+
+00:07:28.510 --> 00:07:30.510
+Not one directory.
+
+00:07:30.510 --> 00:07:32.510
+Make directories.
+
+00:07:32.510 --> 00:07:34.510
+There is nothing here.
+
+00:07:34.510 --> 00:07:36.510
+Now here it has made this.
+
+00:07:36.510 --> 00:07:38.510
+And it has made that.
+
+00:07:38.510 --> 00:07:40.510
+So you will use mkdir.
+
+00:07:40.510 --> 00:07:42.510
+When you want all the directories to be
+automatically made.
+
+00:07:42.510 --> 00:07:44.510
+Now a lot of people will ask
+
+00:07:44.510 --> 00:07:46.510
+What does mkdir do?
+
+00:07:46.510 --> 00:07:48.510
+What does mkdir do?
+
+00:07:48.510 --> 00:07:50.510
+What does mkdir do?
+
+00:07:50.510 --> 00:07:52.510
+Guys, you remember all your friends phone
+number.
+
+00:07:52.510 --> 00:07:54.510
+You don't, right?
+
+00:07:54.510 --> 00:07:56.510
+You remember so much that you don't have
+
+00:07:56.510 --> 00:07:58.510
+which phone number, which friend's number
+
+00:07:58.510 --> 00:08:00.510
+and which friend's number.
+
+00:08:00.510 --> 00:08:02.510
+So just listen to os.mkdir.
+
+00:08:02.510 --> 00:08:04.510
+And whenever you use it.
+
+00:08:04.510 --> 00:08:06.510
+Your friend Google is with you.
+
+00:08:06.510 --> 00:08:08.510
+You search.
+
+00:08:08.510 --> 00:08:10.510
+So you can search and find out
+
+00:08:10.510 --> 00:08:12.510
+which function does it do.
+
+00:08:12.510 --> 00:08:14.510
+So this is our mkdir.
+
+00:08:14.510 --> 00:08:16.510
+Now let me tell you about the rename.
+
+00:08:16.510 --> 00:08:18.510
+I want to rename this file.
+
+00:08:18.510 --> 00:08:20.510
+For example abstractbc.py
+
+00:08:20.510 --> 00:08:22.510
+I will rename it.
+
+00:08:22.510 --> 00:08:24.510
+Then let's rename Harry.txt.
+
+00:08:24.510 --> 00:08:26.510
+I will comment on it.
+
+00:08:26.510 --> 00:08:28.510
+I will rename os.txt.
+
+00:08:28.510 --> 00:08:30.510
+There are many functions here.
+
+00:08:30.510 --> 00:08:32.510
+Let's see what it does.
+
+00:08:32.510 --> 00:08:34.510
+I will rename Harry.txt.
+
+00:08:34.510 --> 00:08:36.510
+Code with Harry.txt.
+
+00:08:36.510 --> 00:08:38.510
+And I will run it right click.
+
+00:08:38.510 --> 00:08:40.510
+Now you can see that
+
+00:08:40.510 --> 00:08:42.510
+Harry.txt is changed to code with
+Harry.txt.
+
+00:08:42.510 --> 00:08:44.510
+And I will open it.
+
+00:08:44.510 --> 00:08:46.510
+It will have the same content that was in
+Harry.txt.
+
+00:08:46.510 --> 00:08:48.510
+Which I made earlier.
+
+00:08:48.510 --> 00:08:50.510
+If you remember, when we were here
+
+00:08:50.510 --> 00:08:52.510
+I don't remember in which tutorial.
+
+00:08:52.510 --> 00:08:54.510
+Now there are many videos.
+
+00:08:54.510 --> 00:08:56.510
+Anyway, we come back to os.txt.
+
+00:08:56.510 --> 00:08:58.510
+When I didn't rename os.txt.
+
+00:08:58.510 --> 00:09:00.510
+Then I renamed Harry.txt.
+
+00:09:00.510 --> 00:09:02.510
+Code with Harry.txt.
+
+00:09:02.510 --> 00:09:04.510
+Now there is one more thing here.
+
+00:09:04.510 --> 00:09:06.510
+Which I want to tell you.
+
+00:09:06.510 --> 00:09:08.510
+To read environment variable.
+
+00:09:08.510 --> 00:09:10.510
+Suppose I want to read environment
+variable.
+
+00:09:10.510 --> 00:09:12.510
+To read environment variable.
+
+00:09:12.510 --> 00:09:14.510
+I will write print.
+
+00:09:14.510 --> 00:09:16.510
+os.inviron.
+
+00:09:16.510 --> 00:09:18.510
+And I will write environ.
+
+00:09:18.510 --> 00:09:20.510
+With this I will get environment variable.
+
+00:09:20.510 --> 00:09:22.510
+And I can make the environment variable.
+
+00:09:22.510 --> 00:09:24.510
+So I can get it.
+
+00:09:24.510 --> 00:09:26.510
+Now my home environment variable
+
+00:09:26.510 --> 00:09:28.510
+Is not set.
+
+00:09:28.510 --> 00:09:30.510
+So my path is set.
+
+00:09:30.510 --> 00:09:32.510
+Now I will run it.
+
+00:09:32.510 --> 00:09:34.510
+So I have got path environment variable.
+
+00:09:34.510 --> 00:09:36.510
+So you will get any environment variable.
+
+00:09:36.510 --> 00:09:38.510
+Whether it is java home.
+
+00:09:38.510 --> 00:09:40.510
+Whatever it is, you will get it.
+
+00:09:40.510 --> 00:09:42.510
+Whether it is proxy.
+
+00:09:42.510 --> 00:09:44.510
+There are many kind of environment
+variables.
+
+00:09:44.510 --> 00:09:46.510
+And you can get them here.
+
+00:09:46.510 --> 00:09:48.510
+After this, I will tell you about another
+function.
+
+00:09:48.510 --> 00:09:50.510
+Which is join.
+
+00:09:50.510 --> 00:09:52.510
+What does join function do?
+
+00:09:52.510 --> 00:09:54.510
+What does os.path.join do?
+
+00:09:54.510 --> 00:09:56.510
+I will tell you.
+
+00:09:56.510 --> 00:09:58.510
+I am doing os.path.join.
+
+00:09:58.510 --> 00:10:00.510
+And after that I am giving c.
+
+00:10:00.510 --> 00:10:02.510
+And after that I am giving
+
+00:10:02.510 --> 00:10:04.510
+Next.
+
+00:10:04.510 --> 00:10:06.510
+Harry.txt
+
+00:10:06.510 --> 00:10:08.510
+So you will say.
+
+00:10:08.510 --> 00:10:10.510
+What was the need of this function?
+
+00:10:10.510 --> 00:10:12.510
+You will connect them.
+
+00:10:12.510 --> 00:10:14.510
+I will print it.
+
+00:10:14.510 --> 00:10:16.510
+Then I will tell you why this function is
+made.
+
+00:10:16.510 --> 00:10:18.510
+I will run it.
+
+00:10:18.510 --> 00:10:20.510
+See here.
+
+00:10:20.510 --> 00:10:22.510
+Now you will say.
+
+00:10:22.510 --> 00:10:24.510
+Let's do c.
+
+00:10:24.510 --> 00:10:26.510
+Or let's use fstring.
+
+00:10:26.510 --> 00:10:28.510
+What was the need of this function?
+
+00:10:28.510 --> 00:10:30.510
+I will tell you what was the need.
+
+00:10:30.510 --> 00:10:32.510
+Sometimes it is our directory.
+
+00:10:32.510 --> 00:10:34.510
+There is a slash in it.
+
+00:10:34.510 --> 00:10:36.510
+Sometimes it is a slash in the end.
+
+00:10:36.510 --> 00:10:38.510
+Sometimes it is a slash in the end.
+
+00:10:38.510 --> 00:10:40.510
+And I will run it.
+
+00:10:40.510 --> 00:10:42.510
+So I got the output.
+
+00:10:42.510 --> 00:10:44.510
+c.hari.txt
+
+00:10:44.510 --> 00:10:46.510
+What is it doing?
+
+00:10:46.510 --> 00:10:48.510
+It finishes the slashes of the trailing
+file.
+
+00:10:48.510 --> 00:10:50.510
+Suppose it is like this.
+
+00:10:50.510 --> 00:10:52.510
+I will run it now.
+
+00:10:52.510 --> 00:10:54.510
+It is giving me the right path.
+
+00:10:54.510 --> 00:10:56.510
+So guys here our os.part.join
+
+00:10:56.510 --> 00:10:58.510
+joins the two paths.
+
+00:10:58.510 --> 00:11:00.510
+In the optimal way.
+
+00:11:00.510 --> 00:11:02.510
+So we don't need to worry about the
+slashes.
+
+00:11:02.510 --> 00:11:04.510
+But if you know
+
+00:11:04.510 --> 00:11:06.510
+how many slashes are there in your path.
+
+00:11:06.510 --> 00:11:08.510
+Which file is there first.
+
+00:11:08.510 --> 00:11:10.510
+You can also void it.
+
+00:11:10.510 --> 00:11:12.510
+But I like to use it a lot.
+
+00:11:12.510 --> 00:11:14.510
+You have the option to use it.
+
+00:11:14.510 --> 00:11:16.510
+Now after this.
+
+00:11:16.510 --> 00:11:18.510
+I will finish this video with two very
+important functions.
+
+00:11:18.510 --> 00:11:20.510
+One of them is os.part.exist.
+
+00:11:20.510 --> 00:11:22.510
+os.part.exists
+
+00:11:22.510 --> 00:11:24.510
+If I write it.
+
+00:11:24.510 --> 00:11:26.510
+Oh man exists.
+
+00:11:26.510 --> 00:11:28.510
+So what does it do?
+
+00:11:28.510 --> 00:11:30.510
+It tells me that there is no path.
+
+00:11:30.510 --> 00:11:32.510
+Suppose I do it like this.
+
+00:11:32.510 --> 00:11:34.510
+I print it.
+
+00:11:34.510 --> 00:11:36.510
+And I will print it like this.
+
+00:11:36.510 --> 00:11:38.510
+And I will run it.
+
+00:11:38.510 --> 00:11:40.510
+So you see here.
+
+00:11:40.510 --> 00:11:42.510
+It is doing a true return.
+
+00:11:42.510 --> 00:11:44.510
+Why is it doing a true return?
+
+00:11:44.510 --> 00:11:46.510
+Because this directory exists.
+
+00:11:46.510 --> 00:11:48.510
+And it will do a false return.
+
+00:11:48.510 --> 00:11:50.510
+Because I don't have a directory like
+this.
+
+00:11:50.510 --> 00:11:52.510
+But if I write os.part.exist.
+
+00:11:52.510 --> 00:11:54.510
+And after that
+
+00:11:54.510 --> 00:11:56.510
+I will write c.
+
+00:11:56.510 --> 00:11:58.510
+And I will write program files.
+
+00:11:58.510 --> 00:12:00.510
+Now I will run it.
+
+00:12:00.510 --> 00:12:02.510
+Then it will return here.
+
+00:12:02.510 --> 00:12:04.510
+True because I have a folder called
+cmfiles.
+
+00:12:04.510 --> 00:12:06.510
+But if I do program files 2.
+
+00:12:06.510 --> 00:12:08.510
+Then it will do a false return.
+
+00:12:08.510 --> 00:12:10.510
+Now after this.
+
+00:12:10.510 --> 00:12:12.510
+os.part.exist.
+
+00:12:12.510 --> 00:12:14.510
+I will first replicate it.
+
+00:12:14.510 --> 00:12:16.510
+And after that.
+
+00:12:16.510 --> 00:12:18.510
+I will show you the function of this file.
+
+00:12:18.510 --> 00:12:20.510
+I will use it.
+
+00:12:20.510 --> 00:12:22.510
+If I do this file.
+
+00:12:22.510 --> 00:12:24.510
+This is not a file.
+
+00:12:24.510 --> 00:12:26.510
+This is a directory.
+
+00:12:26.510 --> 00:12:28.510
+Suppose I am writing this.
+
+00:12:28.510 --> 00:12:30.510
+I have this.
+
+00:12:30.510 --> 00:12:32.510
+You can see all the functions of
+os.part.exist.
+
+00:12:32.510 --> 00:12:34.510
+The official documentation of python.
+
+00:12:34.510 --> 00:12:36.510
+Everything is explained there.
+
+00:12:36.510 --> 00:12:38.510
+Suppose I do this file.
+
+00:12:38.510 --> 00:12:40.510
+Not this file.
+
+00:12:40.510 --> 00:12:42.510
+Sorry. I will do this dir.
+
+00:12:42.510 --> 00:12:44.510
+If I run dir.exist.
+
+00:12:44.510 --> 00:12:46.510
+Then you can see it is saying false.
+
+00:12:46.510 --> 00:12:48.510
+Because it is not a directory.
+
+00:12:48.510 --> 00:12:50.510
+But if I run program files.
+
+00:12:50.510 --> 00:12:52.510
+Then it is true.
+
+00:12:52.510 --> 00:12:54.510
+If I do this file.
+
+00:12:54.510 --> 00:12:56.510
+Then you can see here.
+
+00:12:56.510 --> 00:12:58.510
+This is a false return.
+
+00:12:58.510 --> 00:13:00.510
+This is not a directory.
+
+00:13:00.510 --> 00:13:02.510
+This is a true return.
+
+00:13:02.510 --> 00:13:04.510
+This is not a file.
+
+00:13:04.510 --> 00:13:06.510
+This is a false return.
+
+00:13:06.510 --> 00:13:08.510
+This is not a directory.
+
+00:13:08.510 --> 00:13:10.510
+This is not a directory.
+
+00:13:10.510 --> 00:13:15.510
+You can explain with os.module with
+steamed-
+
+00:13:15.510 --> 00:13:18.510
+To see if you want to do this or that?
+
+00:13:18.510 --> 00:13:20.510
+You can search on os.module for this
+function.
+
+00:13:20.510 --> 00:13:22.510
+For this function.
+
+00:13:22.510 --> 00:13:24.630
+You search in open-comwoog.
+
+00:13:26.630 --> 00:13:29.150
+Otherwise you can get information from
+custom reicht.
+
+00:13:29.150 --> 00:13:32.150
+But if you are already live動 start using
+os.module.
+
+00:13:32.150 --> 00:13:34.150
+Now we have more potential to take
+attention.
+
+00:13:34.150 --> 00:13:36.150
+Suppose you are making a machine learning
+model.
+
+00:13:36.150 --> 00:13:37.890
+Or train anything.
+
+00:13:37.890 --> 00:13:39.890
+Why do you want to reinvent the wheel?
+
+00:13:39.890 --> 00:13:41.890
+You don't want to reinvent the wheel
+
+00:13:41.890 --> 00:13:43.890
+You want to use whatever you have done
+
+00:13:43.890 --> 00:13:45.890
+And you keep doing the things that haven't
+done
+
+00:13:45.890 --> 00:13:47.890
+You keep doing it for yourself
+
+00:13:47.890 --> 00:13:49.890
+So I hope you liked this video
+
+00:13:49.890 --> 00:13:51.890
+And you would have got more information
+about Westmodel
+
+00:13:51.890 --> 00:13:53.890
+At this point I would like to ask you
+
+00:13:53.890 --> 00:13:55.890
+A very important question
+
+00:13:55.890 --> 00:13:57.890
+Do I use this dark theme or not
+
+00:13:57.890 --> 00:13:59.890
+That I will comment
+
+00:13:59.890 --> 00:14:01.890
+Use the white theme
+
+00:14:01.890 --> 00:14:03.890
+I don't like dark theme
+
+00:14:03.890 --> 00:14:05.890
+Some people like white theme
+
+00:14:05.890 --> 00:14:07.890
+Do comment in the comment section
+
+00:14:07.890 --> 00:14:09.890
+I will comment on the theme
+
+00:14:09.890 --> 00:14:11.890
+I will give a heart to all of them
+
+00:14:11.890 --> 00:14:13.890
+If you want your comment to be heart
+
+00:14:13.890 --> 00:14:15.890
+Do comment quickly
+
+00:14:15.890 --> 00:14:17.890
+And do like this video
+
+00:14:17.890 --> 00:14:19.890
+I don't need to say it
+
+00:14:19.890 --> 00:14:21.890
+So thank you so much guys for watching
+this video
+
+00:14:21.890 --> 00:14:23.890
+And I will see you next time

@@ -1,0 +1,1405 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:07.360
+What is up everyone? In today's video, we
+are going to solve the problem number 4.
+
+00:00:07.360 --> 00:00:13.360
+I will do my channel first, then I will do
+my video, where I gave you some problems.
+
+00:00:13.360 --> 00:00:16.640
+The problem was very exciting, I hope you
+all got it.
+
+00:00:16.640 --> 00:00:23.051
+In this simple playlist, I will go to my
+Pigeon Tutor for Absolute Beginner, where
+
+00:00:23.051 --> 00:00:24.760
+I posted this problem.
+
+00:00:24.760 --> 00:00:29.714
+There are a lot of people here who have
+solved this problem, and I want to tell
+
+00:00:29.714 --> 00:00:30.880
+you one more thing.
+
+00:00:30.880 --> 00:00:34.880
+I will show you all these problems.
+
+00:00:34.880 --> 00:00:39.880
+I have designed these problems according
+to which you can understand them.
+
+00:00:39.880 --> 00:00:44.120
+I will show you what I am saying, I will
+show you in this playlist.
+
+00:00:44.120 --> 00:00:47.520
+First, I will tell you how to reverse the
+list.
+
+00:00:47.520 --> 00:00:50.852
+I have practiced to reverse the list, so I
+am going according to that, I have given
+
+00:00:50.852 --> 00:00:51.440
+the first intro.
+
+00:00:51.440 --> 00:00:54.440
+After that, I am going to tell you all the
+same.
+
+00:00:54.440 --> 00:00:58.440
+First of all, I will sort the comments.
+
+00:00:58.440 --> 00:01:01.440
+I will click on the newest first and sort
+them.
+
+00:01:01.440 --> 00:01:04.440
+There are 51 seconds of comments of minute
+facts here.
+
+00:01:04.440 --> 00:01:07.440
+I have recently discovered a channel, nice
+content, help all.
+
+00:01:07.440 --> 00:01:10.440
+Help me to all, support my channel.
+
+00:01:10.440 --> 00:01:13.440
+You will also support the channel, minute
+facts.
+
+00:01:13.440 --> 00:01:17.440
+Thank you so much for this channel.
+
+00:01:17.440 --> 00:01:19.440
+I will come back from below.
+
+00:01:19.440 --> 00:01:22.440
+I will come back from below.
+
+00:01:22.440 --> 00:01:28.701
+I will read it now, but before that, I
+will make a new file in my Visual Studio
+
+00:01:28.701 --> 00:01:30.440
+Code called Python Problem 4.
+
+00:01:30.440 --> 00:01:36.440
+Sorry, practice problem is going on, so
+here is problem 4.py.
+
+00:01:36.440 --> 00:01:38.440
+And here I will solve this problem.
+
+00:01:38.440 --> 00:01:41.440
+First of all, I will read the statement,
+what is the statement of the problem.
+
+00:01:41.440 --> 00:01:43.440
+This is the next Palindrome.
+
+00:01:43.440 --> 00:01:46.440
+Palindrome is a string that is the same as
+the opposite.
+
+00:01:46.440 --> 00:01:49.440
+And we will take the input from the user.
+
+00:01:49.440 --> 00:01:52.440
+And here it says how many numbers he wants
+to check.
+
+00:01:52.440 --> 00:01:55.895
+So what we have to do is, first of all, we
+have to take the number that the user
+
+00:01:55.895 --> 00:01:56.440
+wants to take.
+
+00:01:56.440 --> 00:01:59.440
+And after that, we have to do that.
+
+00:01:59.440 --> 00:02:04.440
+It is a Palindrome that we have to print
+in the next Palindrome.
+
+00:02:04.440 --> 00:02:12.440
+So, if it is 451, then we will check 452,
+453, and then we will check 454.
+
+00:02:12.440 --> 00:02:16.440
+If we check 454, then it is 454
+Palindrome, not 454, then it is the same.
+
+00:02:16.440 --> 00:02:18.440
+So, we will print it in 454 Palindrome.
+
+00:02:18.440 --> 00:02:21.440
+So, in the same way, we have to print the
+next Palindrome.
+
+00:02:21.440 --> 00:02:24.440
+And how many numbers we are going to
+enter, we have to tell the user.
+
+00:02:24.440 --> 00:02:27.440
+So, we will do it here, that we will come
+to our code.
+
+00:02:27.440 --> 00:02:29.440
+And everyone will be given a shoutout.
+
+00:02:29.440 --> 00:02:31.440
+I will also give a shoutout to everyone.
+
+00:02:31.440 --> 00:02:32.440
+Stay tuned in this video.
+
+00:02:32.440 --> 00:02:39.440
+What I will do first, I will write here, n
+is equal to int of input.
+
+00:02:39.440 --> 00:02:43.440
+And what I am taking from the input, I
+will give a prompt in the input.
+
+00:02:43.440 --> 00:02:50.440
+I will tell the user, enter the number of
+test cases.
+
+00:02:50.440 --> 00:02:52.440
+So, I have written here, enter the number
+of test cases.
+
+00:02:52.440 --> 00:02:55.440
+How many test cases you want to give here.
+
+00:02:55.440 --> 00:03:00.440
+Now, I will make a list of all the test
+cases that the user wants to give.
+
+00:03:00.440 --> 00:03:01.440
+I will do that.
+
+00:03:01.440 --> 00:03:02.440
+Numbers is equal to blank.
+
+00:03:02.440 --> 00:03:04.440
+I have made the numbers equal to blank.
+
+00:03:04.440 --> 00:03:13.440
+And what I will do now is, for i in range
+n, I will say enter your number.
+
+00:03:13.440 --> 00:03:17.440
+I will write here, print or input.
+
+00:03:17.440 --> 00:03:23.440
+I will write here, num is equal to int of
+input.
+
+00:03:23.440 --> 00:03:28.440
+And I will tell the user, enter the
+number.
+
+00:03:28.440 --> 00:03:31.440
+And after writing the number, we will put
+backslash in.
+
+00:03:31.440 --> 00:03:34.440
+Because it looks good when it is written
+here.
+
+00:03:34.440 --> 00:03:36.440
+Now, I have taken the number here.
+
+00:03:36.440 --> 00:03:39.440
+What I will do now is, numbers.append.
+
+00:03:39.440 --> 00:03:43.440
+And I will write here, num is equal to int
+of input.
+
+00:03:43.440 --> 00:03:44.440
+These are the numbers.
+
+00:03:44.440 --> 00:03:46.440
+Keep your attention on these numbers.
+
+00:03:46.440 --> 00:03:48.440
+So, what we have done now, I have given
+the indent.
+
+00:03:48.440 --> 00:03:51.440
+So, I have added the number in the
+numbers.
+
+00:03:51.440 --> 00:03:53.440
+I will do this once.
+
+00:03:53.440 --> 00:03:57.440
+So, I will have all the numbers in the
+numbers list that the user has printed.
+
+00:03:57.440 --> 00:04:00.440
+Let's check this once, whether it is
+happening or not.
+
+00:04:00.440 --> 00:04:03.440
+I will write here, print numbers.
+
+00:04:03.440 --> 00:04:05.440
+I have saved it from the controller.
+
+00:04:05.440 --> 00:04:07.440
+I am running it.
+
+00:04:07.440 --> 00:04:09.440
+It takes some time to run it for the first
+time.
+
+00:04:09.440 --> 00:04:12.440
+Because some extensions are required to
+take it.
+
+00:04:12.440 --> 00:04:13.440
+So, I have done 3.
+
+00:04:13.440 --> 00:04:15.440
+Suppose, I have written 34.
+
+00:04:15.440 --> 00:04:16.440
+I have written 46.
+
+00:04:16.440 --> 00:04:17.440
+Then, I have written 577.
+
+00:04:17.440 --> 00:04:19.440
+See, three numbers have come in my list.
+
+00:04:19.440 --> 00:04:21.440
+So, I am able to bring the number in the
+list.
+
+00:04:21.440 --> 00:04:25.440
+Now, what I will do here is, I will run
+the same loop.
+
+00:04:25.440 --> 00:04:28.440
+And what I will do this time is,
+
+00:04:28.440 --> 00:04:30.440
+I will run the same loop.
+
+00:04:30.440 --> 00:04:33.440
+I will write in it, what format I have to
+print.
+
+00:04:33.440 --> 00:04:34.440
+Let's see this.
+
+00:04:34.440 --> 00:04:38.440
+Next, I will take this as F string.
+
+00:04:38.440 --> 00:04:41.440
+This is a very good thing for F string.
+
+00:04:41.440 --> 00:04:42.440
+I can see it.
+
+00:04:42.440 --> 00:04:44.440
+So, I will write I in range.
+
+00:04:44.440 --> 00:04:47.440
+So, I have to do this work for N numbers.
+
+00:04:47.440 --> 00:04:51.440
+And what I will do here is, I will write
+print.
+
+00:04:51.440 --> 00:04:53.440
+And here, I will write print.
+
+00:04:53.440 --> 00:04:55.440
+And here, I will simply write F string.
+
+00:04:56.440 --> 00:04:58.440
+Next, print room 4.
+
+00:04:58.440 --> 00:05:03.440
+And here, I will write numbers I.
+
+00:05:03.440 --> 00:05:07.440
+Is, I will write a function, next
+underscore,
+
+00:05:07.440 --> 00:05:08.440
+parent room.
+
+00:05:08.440 --> 00:05:13.440
+And I will give this number to that next
+parent room.
+
+00:05:13.440 --> 00:05:15.440
+And it will print me the next parent room.
+
+00:05:15.440 --> 00:05:16.440
+Okay.
+
+00:05:16.440 --> 00:05:18.440
+So, what I am doing here is,
+
+00:05:18.440 --> 00:05:19.440
+I am writing my program as,
+
+00:05:19.440 --> 00:05:21.440
+I have broken it in functions.
+
+00:05:21.440 --> 00:05:23.440
+So, these functions will do my job.
+
+00:05:23.440 --> 00:05:26.440
+So, I have written this for testing
+purposes.
+
+00:05:26.440 --> 00:05:27.440
+I have removed it.
+
+00:05:27.440 --> 00:05:29.440
+Now, I will write my function here,
+
+00:05:29.440 --> 00:05:30.440
+which I am talking about.
+
+00:05:30.440 --> 00:05:32.440
+And I will do one more thing here.
+
+00:05:32.440 --> 00:05:34.440
+I will write the main and enter.
+
+00:05:34.440 --> 00:05:36.440
+So, my entire program,
+
+00:05:36.440 --> 00:05:38.440
+is an if name equals to equals to,
+
+00:05:38.440 --> 00:05:40.440
+it will come into the main.
+
+00:05:40.440 --> 00:05:41.440
+And what is the benefit of it?
+
+00:05:41.440 --> 00:05:43.440
+I have told you in my video.
+
+00:05:43.440 --> 00:05:44.440
+In which video?
+
+00:05:44.440 --> 00:05:46.440
+You can search for many videos.
+
+00:05:46.440 --> 00:05:49.440
+So, I will write here name underscore.
+
+00:05:49.440 --> 00:05:51.440
+Look at underscore, I have told you in
+this video.
+
+00:05:51.440 --> 00:05:53.440
+I have covered one thing here.
+
+00:05:53.440 --> 00:05:55.440
+I have made this whole course as a
+complete course.
+
+00:05:55.440 --> 00:05:57.440
+And I have not randomly made anything
+
+00:05:57.440 --> 00:05:59.440
+that I am trying to make.
+
+00:05:59.440 --> 00:06:01.440
+I have planned it.
+
+00:06:01.440 --> 00:06:02.440
+I have designed it.
+
+00:06:02.440 --> 00:06:04.440
+And then I have uploaded the video after
+making it.
+
+00:06:04.440 --> 00:06:06.440
+So, I would like to be very transparent to
+you.
+
+00:06:06.440 --> 00:06:07.440
+But I will tell you.
+
+00:06:07.440 --> 00:06:09.440
+Sometimes, it happens that I make videos.
+
+00:06:09.440 --> 00:06:11.440
+I will watch those videos myself.
+
+00:06:11.440 --> 00:06:14.440
+I feel that this value is not adding much.
+
+00:06:14.440 --> 00:06:16.440
+People may not be able to understand.
+
+00:06:16.440 --> 00:06:19.440
+Because when I have said this,
+
+00:06:20.440 --> 00:06:22.440
+complete Python course,
+
+00:06:22.440 --> 00:06:24.440
+then it becomes my responsibility to
+explain to you.
+
+00:06:24.440 --> 00:06:26.440
+Then it comes up to me.
+
+00:06:26.440 --> 00:06:27.440
+So, it should not be like this.
+
+00:06:27.440 --> 00:06:28.440
+Someone should come here,
+
+00:06:28.440 --> 00:06:29.440
+complete the course,
+
+00:06:29.440 --> 00:06:31.440
+go out and face problems after that in
+Python.
+
+00:06:31.440 --> 00:06:32.440
+I will not tolerate this.
+
+00:06:32.440 --> 00:06:33.440
+Or I will not make a course.
+
+00:06:33.440 --> 00:06:34.440
+But if I will make it,
+
+00:06:34.440 --> 00:06:36.440
+then it will be a complete course.
+
+00:06:36.440 --> 00:06:38.440
+So, all these things are my habit.
+
+00:06:38.440 --> 00:06:39.440
+You can call it my habit.
+
+00:06:39.440 --> 00:06:42.440
+Or you can call it whatever you want to
+call it.
+
+00:06:42.440 --> 00:06:44.440
+Anyways, let's go back to the problem.
+
+00:06:44.440 --> 00:06:45.440
+I have discussed a lot here.
+
+00:06:45.440 --> 00:06:47.440
+But I said,
+
+00:06:47.440 --> 00:06:49.440
+I have told you in the previous video.
+
+00:06:49.440 --> 00:06:50.440
+I will not repeat these things.
+
+00:06:50.440 --> 00:06:52.440
+You can watch this video too.
+
+00:06:52.440 --> 00:06:54.440
+If you want to understand it quickly.
+
+00:06:54.440 --> 00:06:56.440
+Now, I will make my own function.
+
+00:06:56.440 --> 00:06:57.440
+So, I have to make one.
+
+00:06:57.440 --> 00:06:59.440
+Next Palantrum Namak function.
+
+00:07:00.440 --> 00:07:02.440
+And it will take a number in the input.
+
+00:07:02.440 --> 00:07:04.440
+It will take n.
+
+00:07:04.440 --> 00:07:07.440
+And after that, I will make another
+function.
+
+00:07:07.440 --> 00:07:12.000
+Isundasco Palantrum.
+
+00:07:12.000 --> 00:07:15.080
+What will it do?
+
+00:07:15.080 --> 00:07:17.080
+It will tell you whether
+
+00:07:18.080 --> 00:07:21.080
+any number is Palantrum or not.
+
+00:07:21.080 --> 00:07:23.080
+So, what will I do here?
+
+00:07:23.080 --> 00:07:26.080
+I will convert any number in the str.
+
+00:07:26.080 --> 00:07:28.080
+I said strn
+
+00:07:28.080 --> 00:07:31.080
+equal to equal to str.
+
+00:07:31.080 --> 00:07:33.080
+Now, you will ask me what I have written.
+
+00:07:33.080 --> 00:07:35.080
+I will tell you what I have written.
+
+00:07:35.080 --> 00:07:38.550
+I am saying that if
+
+00:07:38.550 --> 00:07:41.550
+I have reversed any number.
+
+00:07:41.550 --> 00:07:43.550
+First, cast it in the string.
+
+00:07:43.550 --> 00:07:45.550
+After that, if I have reversed it,
+
+00:07:45.550 --> 00:07:46.550
+then it came out the same.
+
+00:07:46.550 --> 00:07:48.550
+So, it is true.
+
+00:07:48.550 --> 00:07:49.550
+It is in the first intro.
+
+00:07:49.550 --> 00:07:50.550
+Otherwise, it is not in the first intro.
+
+00:07:50.550 --> 00:07:51.550
+It is a simple thing.
+
+00:07:51.550 --> 00:07:53.550
+Now, I will write the next Palantrum.
+
+00:07:53.550 --> 00:07:54.550
+What will I write here?
+
+00:07:54.550 --> 00:07:56.550
+What will be the next Palantrum of n?
+
+00:07:56.550 --> 00:07:58.550
+I will write while.
+
+00:07:58.550 --> 00:08:00.550
+And n should be an integer.
+
+00:08:00.550 --> 00:08:02.550
+So, I am not handling that error.
+
+00:08:02.550 --> 00:08:04.550
+I will encourage you to do error handling.
+
+00:08:04.550 --> 00:08:06.550
+If someone has given you a number
+
+00:08:06.550 --> 00:08:08.550
+which is not a number or a string,
+
+00:08:08.550 --> 00:08:09.550
+then you should handle it.
+
+00:08:09.550 --> 00:08:11.550
+It is very appreciable.
+
+00:08:11.550 --> 00:08:13.550
+So, I am thinking how to make it.
+
+00:08:13.550 --> 00:08:15.550
+I will do something like this.
+
+00:08:15.550 --> 00:08:17.550
+I will make it while true.
+
+00:08:17.550 --> 00:08:19.550
+I will write here that
+
+00:08:20.550 --> 00:08:24.550
+n plus equals to 1.
+
+00:08:24.550 --> 00:08:26.550
+I will write here.
+
+00:08:26.550 --> 00:08:27.550
+If...
+
+00:08:27.550 --> 00:08:28.550
+I will do one thing.
+
+00:08:28.550 --> 00:08:30.550
+I will write while
+
+00:08:30.550 --> 00:08:33.550
+not of this Palantrum n.
+
+00:08:33.550 --> 00:08:35.550
+If
+
+00:08:35.550 --> 00:08:37.550
+n is not our Palantrum,
+
+00:08:37.550 --> 00:08:38.550
+then what will you do?
+
+00:08:38.550 --> 00:08:39.550
+What will I do first?
+
+00:08:39.550 --> 00:08:41.550
+n is equal to n plus 1.
+
+00:08:41.550 --> 00:08:43.550
+Because if n is a Palantrum itself,
+
+00:08:43.550 --> 00:08:45.550
+then I want to print the next Palantrum.
+
+00:08:45.550 --> 00:08:47.550
+So, I will write here
+
+00:08:47.550 --> 00:08:50.550
+while not of this Palantrum n.
+
+00:08:50.550 --> 00:08:53.550
+So, if this will return false,
+
+00:08:53.550 --> 00:08:54.550
+then what will happen?
+
+00:08:54.550 --> 00:08:56.550
+If this will return false,
+
+00:08:56.550 --> 00:08:58.550
+then the whole statement will be true.
+
+00:08:58.550 --> 00:09:00.550
+So, if n plus 1 is not a Palantrum,
+
+00:09:00.550 --> 00:09:01.550
+then what will happen?
+
+00:09:01.550 --> 00:09:04.550
+Then n plus equals to 1 will be done.
+
+00:09:04.550 --> 00:09:06.550
+So, it will continue to be done.
+
+00:09:06.550 --> 00:09:08.550
+And as soon as it
+
+00:09:08.550 --> 00:09:11.550
+cannot go inside, it will return n.
+
+00:09:11.550 --> 00:09:12.550
+Now I will see
+
+00:09:12.550 --> 00:09:14.550
+whether my work is doing the right thing
+
+00:09:14.550 --> 00:09:16.550
+or not.
+
+00:09:16.550 --> 00:09:17.550
+And here it says
+
+00:09:17.550 --> 00:09:19.550
+n plus equals to 1.
+
+00:09:19.550 --> 00:09:21.550
+I should write it like this.
+
+00:09:21.550 --> 00:09:24.550
+Now I want to do one thing with the number
+of tests.
+
+00:09:24.550 --> 00:09:26.550
+I will write it in 233.
+
+00:09:26.550 --> 00:09:28.550
+The next Palantrum is 242.
+
+00:09:28.550 --> 00:09:31.550
+Now I will write the number of cases 6.
+
+00:09:31.550 --> 00:09:36.550
+And now 1, 2, 3, 4, 5, 6.
+
+00:09:36.550 --> 00:09:39.550
+And here it has given me all the
+Palantrums.
+
+00:09:39.550 --> 00:09:41.550
+And after that, I will do one more thing.
+
+00:09:41.550 --> 00:09:42.550
+I will put one case here.
+
+00:09:42.550 --> 00:09:45.550
+Which I have made in my dock.
+
+00:09:45.550 --> 00:09:46.550
+And that is 4.
+
+00:09:46.550 --> 00:09:48.550
+First of all, I have to write 3.
+
+00:09:48.550 --> 00:09:51.860
+Let me see the first number.
+
+00:09:51.860 --> 00:09:52.860
+451.
+
+00:09:52.860 --> 00:09:56.690
+What is the second number?
+
+00:09:56.690 --> 00:09:58.690
+It is 10, then 2, 1, 3, 3.
+
+00:09:58.690 --> 00:09:59.690
+Remember.
+
+00:09:59.690 --> 00:10:01.690
+10, 2, 1, 3, 3.
+
+00:10:01.690 --> 00:10:03.690
+And the next Palantrum,
+
+00:10:03.690 --> 00:10:04.690
+whether it is the same or not,
+
+00:10:04.690 --> 00:10:05.690
+whether it is higher,
+
+00:10:05.690 --> 00:10:06.690
+whatever you expected, it is the same.
+
+00:10:06.690 --> 00:10:08.690
+So, the program is ready.
+
+00:10:08.690 --> 00:10:10.690
+So, I hope that you will understand.
+
+00:10:10.690 --> 00:10:13.690
+And comment something like this here.
+
+00:10:13.690 --> 00:10:17.690
+And I will tell you a simple template.
+
+00:10:17.690 --> 00:10:19.690
+I will tell you a simple template of
+commenting.
+
+00:10:19.690 --> 00:10:21.690
+Now write a author.
+
+00:10:21.690 --> 00:10:23.690
+Write a date,
+
+00:10:23.690 --> 00:10:25.690
+and write a purpose.
+
+00:10:25.690 --> 00:10:27.690
+I will write in every program.
+
+00:10:27.690 --> 00:10:29.690
+I am writing in this program too.
+
+00:10:29.690 --> 00:10:31.690
+I have written Harry in the author.
+
+00:10:31.690 --> 00:10:32.690
+I will put the date today.
+
+00:10:32.690 --> 00:10:37.280
+Today is your 15th April.
+
+00:10:37.280 --> 00:10:43.030
+And I will write the purpose for...
+
+00:10:43.030 --> 00:10:45.030
+Because the purpose for me is
+
+00:10:45.030 --> 00:10:48.030
+that I am uploading on the Code with Harry
+channel.
+
+00:10:48.030 --> 00:10:51.030
+There will be a purpose for you to learn.
+
+00:10:51.030 --> 00:10:53.030
+Write practice problem.
+
+00:10:53.030 --> 00:10:54.030
+Very channel.
+
+00:10:54.030 --> 00:10:57.030
+Practice problem for Code with Harry
+channel.
+
+00:10:57.030 --> 00:11:01.430
+So, the practice problem for me is
+
+00:11:01.430 --> 00:11:02.430
+Code with Harry channel.
+
+00:11:02.430 --> 00:11:03.430
+You can be lucky that
+
+00:11:03.430 --> 00:11:04.430
+you are doing your practice.
+
+00:11:04.430 --> 00:11:06.430
+And you have written it here.
+
+00:11:06.430 --> 00:11:08.430
+You can write whatever purpose you want.
+
+00:11:08.430 --> 00:11:10.430
+And this program is our bunch.
+
+00:11:10.430 --> 00:11:12.430
+Along with that, there is a consistency
+thing.
+
+00:11:12.430 --> 00:11:14.430
+That I have started the function here.
+
+00:11:14.430 --> 00:11:16.430
+I have left one line.
+
+00:11:16.430 --> 00:11:18.430
+If you write it correctly,
+
+00:11:18.430 --> 00:11:20.430
+you will document the format here.
+
+00:11:20.430 --> 00:11:21.430
+Then automatically,
+
+00:11:21.430 --> 00:11:23.430
+the document will be very good for you.
+
+00:11:23.430 --> 00:11:25.430
+Because it automatically format the
+document for me.
+
+00:11:25.430 --> 00:11:27.430
+I will remove the print number.
+
+00:11:27.430 --> 00:11:28.430
+You can print it yourself.
+
+00:11:28.430 --> 00:11:30.430
+So, if you have done the format document
+
+00:11:30.430 --> 00:11:32.430
+by right-clicking.
+
+00:11:32.430 --> 00:11:34.430
+Now, I have made a control shift edge.
+
+00:11:34.430 --> 00:11:36.430
+I will tell you the reason for that.
+
+00:11:36.430 --> 00:11:38.430
+People have different shortcuts.
+
+00:11:38.430 --> 00:11:40.430
+I will tell you why I have done the
+control shift edge.
+
+00:11:40.430 --> 00:11:42.430
+I have done programming in sublime text.
+
+00:11:42.430 --> 00:11:44.430
+What was in sublime text?
+
+00:11:44.430 --> 00:11:47.430
+Control shift edge was our format code.
+
+00:11:47.430 --> 00:11:49.430
+So, there was an extension.
+
+00:11:49.430 --> 00:11:51.430
+I used to use it.
+
+00:11:51.430 --> 00:11:53.430
+And after that, I came to the UBS code.
+
+00:11:53.430 --> 00:11:55.430
+I am not saying which is good or which is
+bad.
+
+00:11:55.430 --> 00:11:57.430
+But you can go to the keyboard shortcuts
+
+00:11:57.430 --> 00:11:59.430
+and change any shortcut.
+
+00:11:59.430 --> 00:12:01.430
+So, I will write the format document.
+
+00:12:01.430 --> 00:12:03.430
+And here, you double click
+
+00:12:03.430 --> 00:12:05.430
+and put the combination.
+
+00:12:05.430 --> 00:12:07.430
+Then double click and put the combination.
+
+00:12:07.430 --> 00:12:09.430
+Now, if you do not understand the when
+system,
+
+00:12:09.430 --> 00:12:11.430
+then it will work.
+
+00:12:11.430 --> 00:12:13.430
+You can change both.
+
+00:12:13.430 --> 00:12:15.430
+First of all, you are learning anything.
+
+00:12:15.430 --> 00:12:17.430
+First of all, your work should be done.
+
+00:12:17.430 --> 00:12:19.430
+If you dive deeper,
+
+00:12:19.430 --> 00:12:21.430
+how does python interpreter work?
+
+00:12:21.430 --> 00:12:23.430
+What happens in actual?
+
+00:12:23.430 --> 00:12:25.430
+What happens on the operating system
+level?
+
+00:12:25.430 --> 00:12:27.430
+What happens on the CPU instruction level?
+
+00:12:27.430 --> 00:12:29.430
+First of all, you should have the problem
+
+00:12:29.430 --> 00:12:31.430
+of adding two numbers.
+
+00:12:31.430 --> 00:12:33.430
+This is my opinion.
+
+00:12:33.430 --> 00:12:35.430
+After that, you take your level a bit
+higher.
+
+00:12:35.430 --> 00:12:37.430
+Then understand how the operating system
+works.
+
+00:12:37.430 --> 00:12:39.430
+How the semiconductor works.
+
+00:12:39.430 --> 00:12:41.430
+How the chip works.
+
+00:12:41.430 --> 00:12:43.430
+Then you can do it according to yourself.
+
+00:12:43.430 --> 00:12:45.430
+So, this is my opinion.
+
+00:12:45.430 --> 00:12:47.430
+Now, I will give you a shout out.
+
+00:12:47.430 --> 00:12:49.430
+I want to give you a shout out.
+
+00:12:49.430 --> 00:12:51.430
+And I will not skip a shout out.
+
+00:12:51.430 --> 00:12:53.430
+I will skip someone.
+
+00:12:53.430 --> 00:12:55.430
+Sorry, not a sublime.
+
+00:12:55.430 --> 00:12:57.430
+I am going to upload the video of Visual
+Studio Code very soon.
+
+00:12:57.430 --> 00:12:59.430
+So, wait for that.
+
+00:12:59.430 --> 00:13:01.430
+Now, let's come here to give a shout out.
+
+00:13:01.430 --> 00:13:03.430
+So, I will give a shout out to everyone.
+
+00:13:03.430 --> 00:13:05.430
+Anonymous.
+
+00:13:05.430 --> 00:13:07.430
+First, write your name.
+
+00:13:07.430 --> 00:13:09.430
+Anonymous has written your name.
+
+00:13:09.430 --> 00:13:11.430
+Look, he has given a very good name.
+
+00:13:11.430 --> 00:13:13.430
+Anonymous has given a very good name.
+
+00:13:13.430 --> 00:13:15.430
+Now, he has written it in Python 2.
+
+00:13:15.430 --> 00:13:17.430
+Suraj, don't write in Python 2.
+
+00:13:17.430 --> 00:13:19.430
+You write in Python 3.
+
+00:13:19.430 --> 00:13:21.430
+Because Python 3 is the latest.
+
+00:13:21.430 --> 00:13:23.430
+I have discussed it in the video.
+
+00:13:23.430 --> 00:13:25.430
+Now, here, SM Gaming Care,
+
+00:13:25.430 --> 00:13:27.430
+Nice Airi Bai, Neeraj Dahal.
+
+00:13:27.430 --> 00:13:29.430
+Now, here, Suraj Singh has a big shout
+out.
+
+00:13:29.430 --> 00:13:31.430
+Because he has written the program.
+
+00:13:31.430 --> 00:13:33.430
+He has written the program to print the
+next palindrome.
+
+00:13:33.430 --> 00:13:35.430
+I have written a lot.
+
+00:13:35.430 --> 00:13:37.430
+But, I have written this thinking that
+
+00:13:37.430 --> 00:13:39.430
+if I have to use this function tomorrow,
+
+00:13:39.430 --> 00:13:41.430
+I will be able to use it.
+
+00:13:41.430 --> 00:13:43.430
+Now, I have given you a hint.
+
+00:13:43.430 --> 00:13:45.430
+You understand what you have to do.
+
+00:13:45.430 --> 00:13:47.430
+Now, Vishu Rawal,
+
+00:13:47.430 --> 00:13:49.430
+Youvraj Singh, Anjali Nayak, Anish Jain.
+
+00:13:49.430 --> 00:13:51.430
+Vishu Rawal has done it again.
+
+00:13:51.430 --> 00:13:53.430
+So, a big shout out for them.
+
+00:13:53.430 --> 00:13:55.430
+Anish Jain too, a big shout out.
+
+00:13:55.430 --> 00:13:57.430
+And, he has written user input phone
+numbers.
+
+00:13:57.430 --> 00:13:59.430
+No, the user will not input 4 numbers.
+
+00:13:59.430 --> 00:14:01.430
+The number of the user,
+
+00:14:01.430 --> 00:14:03.430
+I mean, whoever will keep the number
+first.
+
+00:14:03.430 --> 00:14:05.430
+I have kept 3 numbers.
+
+00:14:05.430 --> 00:14:07.430
+So, after that, 3 inputs will come.
+
+00:14:07.430 --> 00:14:09.430
+If I keep 10, then I will have to put 10.
+
+00:14:09.430 --> 00:14:11.430
+Okay, I have come back to the program.
+
+00:14:11.430 --> 00:14:13.430
+Anish Jain, Vishu Rawal, Siddhant Misal.
+
+00:14:13.430 --> 00:14:15.430
+And, Harsh Soni.
+
+00:14:15.430 --> 00:14:17.430
+After that, Rohan Das.
+
+00:14:17.430 --> 00:14:19.430
+And, Rahmat Ali Khan.
+
+00:14:19.430 --> 00:14:21.430
+And, Arpi Soni.
+
+00:14:21.430 --> 00:14:23.430
+And, Khadim Hussain.
+
+00:14:23.430 --> 00:14:25.430
+And, Kamal Singh.
+
+00:14:25.430 --> 00:14:27.430
+And, Sonali Agni Hotri.
+
+00:14:27.430 --> 00:14:29.430
+And, Mayana Mudassar.
+
+00:14:29.430 --> 00:14:31.430
+Hindustani supporter is Nikhil Raj Pandey.
+
+00:14:31.430 --> 00:14:33.430
+And, Independence Day WhatsApp status
+video.
+
+00:14:33.430 --> 00:14:35.430
+I have written the name.
+
+00:14:35.430 --> 00:14:37.430
+I mean, it feels weird.
+
+00:14:37.430 --> 00:14:39.430
+But, your channel name is not weird.
+
+00:14:39.430 --> 00:14:41.430
+Don't believe me.
+
+00:14:41.430 --> 00:14:43.430
+When I want to take your name and I take
+your channel name,
+
+00:14:43.430 --> 00:14:45.430
+I feel weird.
+
+00:14:45.430 --> 00:14:47.430
+So, Alok Bommik has a big shoutout.
+
+00:14:47.430 --> 00:14:49.430
+And, he is giving the link of his Github.
+
+00:14:49.430 --> 00:14:51.430
+Because, he is doing a good job.
+
+00:14:51.430 --> 00:14:53.430
+But, you can post here also.
+
+00:14:53.430 --> 00:14:55.430
+If your comment is here,
+
+00:14:55.430 --> 00:14:57.430
+you will be able to see the people.
+
+00:14:57.430 --> 00:14:59.430
+Now, here,
+
+00:14:59.430 --> 00:15:01.430
+how to generate image of Black Hole in
+Python.
+
+00:15:01.430 --> 00:15:03.430
+Mohammad Saddam Kureshi.
+
+00:15:03.430 --> 00:15:05.430
+Shoutout is very big.
+
+00:15:05.430 --> 00:15:07.430
+You also have Neerav Lathiyag.
+
+00:15:07.430 --> 00:15:09.430
+Lathiyag. Shoutout.
+
+00:15:09.430 --> 00:15:11.430
+Technique Ideas.
+
+00:15:11.430 --> 00:15:13.430
+Shoutout.
+
+00:15:13.430 --> 00:15:15.430
+And, Vijay Khaapo.
+
+00:15:15.430 --> 00:15:17.430
+And, Bennett Fats.
+
+00:15:17.430 --> 00:15:19.430
+Now, here,
+
+00:15:19.430 --> 00:15:21.430
+he has written the number.
+
+00:15:21.430 --> 00:15:23.430
+So, this is problem number 4.
+
+00:15:23.430 --> 00:15:25.430
+You have written 3.
+
+00:15:25.430 --> 00:15:27.430
+But, anyways.
+
+00:15:27.430 --> 00:15:29.430
+Next time, I will tell you.
+
+00:15:29.430 --> 00:15:31.430
+If you write 2, it will be good.
+
+00:15:31.430 --> 00:15:33.430
+He has also done revision.
+
+00:15:33.430 --> 00:15:35.430
+But, he has not changed.
+
+00:15:35.430 --> 00:15:37.430
+So, it is very good.
+
+00:15:37.430 --> 00:15:39.430
+So, I hope you all understand
+
+00:15:39.430 --> 00:15:41.430
+what I have told you in this video.
+
+00:15:41.430 --> 00:15:43.430
+And, who will solve the next problem.
+
+00:15:43.430 --> 00:15:45.430
+Do tell me in the comment.
+
+00:15:45.430 --> 00:15:47.430
+And, for now,
+
+00:15:47.430 --> 00:15:49.430
+whatever I have told you.
+
+00:15:49.430 --> 00:15:51.430
+I will give you everything.
+
+00:15:51.430 --> 00:15:53.430
+You will find the link in the description.
+
+00:15:53.430 --> 00:15:55.430
+In the description of this video,
+
+00:15:55.430 --> 00:15:57.430
+you will find the link.
+
+00:15:57.430 --> 00:15:59.430
+Problem statement,
+
+00:15:59.430 --> 00:16:01.430
+solution, whatever you find.
+
+00:16:01.430 --> 00:16:03.430
+So, that's all for now.
+
+00:16:03.430 --> 00:16:05.430
+Thank you so much, guys, for watching this
+video.
+
+00:16:05.430 --> 00:16:07.430
+For liking this video.
+
+00:16:07.430 --> 00:16:09.430
+I would like to ask you to share this
+video.
+
+00:16:09.430 --> 00:16:11.430
+Share this tutorial series.
+
+00:16:11.430 --> 00:16:13.430
+In your WhatsApp group.
+
+00:16:13.430 --> 00:16:15.430
+Just listen to it.
+
+00:16:15.430 --> 00:16:17.430
+Try to understand it.
+
+00:16:17.430 --> 00:16:19.430
+And, share your Facebook and WhatsApp.
+
+00:16:19.430 --> 00:16:21.430
+And, I know that
+
+00:16:21.430 --> 00:16:23.430
+more people will listen to it.
+
+00:16:23.430 --> 00:16:25.430
+And, leave it.
+
+00:16:25.430 --> 00:16:27.430
+But, I want you to support with your
+heart.
+
+00:16:27.430 --> 00:16:29.430
+And, share your WhatsApp and WhatsApp on
+Facebook.
+
+00:16:29.430 --> 00:16:31.430
+That's all I want from you.
+
+00:16:31.430 --> 00:16:33.430
+And, I will keep giving you such good
+videos.
+
+00:16:33.430 --> 00:16:35.430
+So, that's all for now.
+
+00:16:35.430 --> 00:16:37.430
+Thank you so much, guys, for watching this
+video.
+
+00:16:37.430 --> 00:16:39.430
+And, I will see you next time.
