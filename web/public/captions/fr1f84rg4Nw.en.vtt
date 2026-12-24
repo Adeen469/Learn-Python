@@ -1,0 +1,1733 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.580
+In this video, I will tell you everything
+about Python from the very beginning
+
+00:00:03.580 --> 00:00:07.480
+As much as you can use games, GUI, data
+science, and machine learning
+
+00:00:07.480 --> 00:00:09.520
+To watch this video, there is only one
+thing you need
+
+00:00:09.520 --> 00:00:10.680
+And that is your attention
+
+00:00:10.680 --> 00:00:11.840
+Because this video is very small
+
+00:00:11.840 --> 00:00:15.738
+If you will watch this video completely, I
+can guarantee you that you will never have
+
+00:00:15.738 --> 00:00:17.200
+any problem in writing Python code
+
+00:00:17.200 --> 00:00:19.726
+But if you watch it completely, then I
+will give the link of the code in the
+
+00:00:19.726 --> 00:00:20.320
+timestamp in the description
+
+00:00:20.320 --> 00:00:23.372
+And after that, if there is any
+information left, then I will give the
+
+00:00:23.372 --> 00:00:24.680
+pinned comment or the description again
+
+00:00:24.680 --> 00:00:25.560
+Let's start
+
+00:00:25.560 --> 00:00:29.000
+To run Python on your computer, you will
+have to install it first
+
+00:00:29.000 --> 00:00:32.320
+For that, you go to Chrome browser and
+click on Python Install
+
+00:00:32.320 --> 00:00:34.920
+And select the link of Python.org by
+entering
+
+00:00:34.920 --> 00:00:37.800
+Download the latest version of Python
+
+00:00:37.800 --> 00:00:41.040
+In this video, the latest version is 3.7,
+so I am downloading it
+
+00:00:41.040 --> 00:00:44.120
+As soon as the Python is downloaded, you
+can open it and install it
+
+00:00:44.120 --> 00:00:47.057
+While installing it, you have to pay
+attention that this is the add Python 3.7
+
+00:00:47.057 --> 00:00:47.840
+to the path option
+
+00:00:47.840 --> 00:00:50.360
+You can check it and then click on install
+now
+
+00:00:50.360 --> 00:00:55.720
+After that, you can click on the start
+button and search for IDLE
+
+00:00:55.720 --> 00:00:59.360
+And you can click on the Python 3.7 32-bit
+
+00:00:59.360 --> 00:01:01.720
+After that, you can click on the file and
+click on the new file
+
+00:01:01.720 --> 00:01:03.920
+And here you can write your Python code
+
+00:01:03.920 --> 00:01:07.670
+Any basic thing that can be done in
+programming language is to print on the
+
+00:01:07.670 --> 00:01:08.070
+console
+
+00:01:08.080 --> 00:01:10.720
+In Python programming, you can write
+anything
+
+00:01:10.720 --> 00:01:12.320
+A simple print statement
+
+00:01:12.320 --> 00:01:15.200
+After that, you open the bracket and then
+write Hello World
+
+00:01:15.200 --> 00:01:18.080
+After that, you close the bracket and
+press F5 in your keyboard
+
+00:01:18.160 --> 00:01:21.000
+As soon as you press F5, you can save this
+program
+
+00:01:21.000 --> 00:01:24.080
+You can click on the file and run it by
+giving it a name
+
+00:01:24.080 --> 00:01:26.240
+You can see that there is a Hello World
+written on my screen
+
+00:01:26.240 --> 00:01:28.480
+Which means that my program has been run
+
+00:01:28.480 --> 00:01:30.880
+Whatever I write here, it will show me
+here
+
+00:01:30.880 --> 00:01:33.680
+As you see, if I press F5, then my Hello
+World is showing here
+
+00:01:33.680 --> 00:01:35.240
+Now we will talk about the modules
+
+00:01:35.240 --> 00:01:38.280
+Which means the code that someone else has
+written for you
+
+00:01:38.280 --> 00:01:40.400
+You can import it and use it
+
+00:01:40.400 --> 00:01:43.200
+To use the modules, you have to write it
+on your start button
+
+00:01:43.200 --> 00:01:46.160
+And then you have to select the PowerShell
+or Command Prompt option
+
+00:01:46.160 --> 00:01:49.080
+After selecting it, you can install the
+PIP and write the name of the module
+
+00:01:49.080 --> 00:01:51.760
+Now I will install a simple module which
+is called Flask
+
+00:01:51.760 --> 00:01:54.840
+I will write PIP, install Flask and enter
+
+00:01:54.840 --> 00:01:57.480
+If you write PIP install, our module is
+installed
+
+00:01:57.480 --> 00:01:59.320
+And all its dependencies are also
+installed
+
+00:01:59.320 --> 00:02:01.120
+As you can see on your screen
+
+00:02:01.120 --> 00:02:04.280
+I will close the PowerShell and I will
+show you a module
+
+00:02:04.280 --> 00:02:05.160
+Its name is Math
+
+00:02:05.160 --> 00:02:07.040
+In Python, some modules are already
+built-in
+
+00:02:07.040 --> 00:02:09.600
+And some modules have to be installed with
+PIP install
+
+00:02:09.600 --> 00:02:10.920
+Like I just showed you
+
+00:02:10.920 --> 00:02:12.680
+Now I will use a built-in module
+
+00:02:12.680 --> 00:02:13.880
+Its name is Math
+
+00:02:13.880 --> 00:02:15.240
+I will write to import it
+
+00:02:16.000 --> 00:02:18.600
+After that I can use any code in Math
+
+00:02:18.600 --> 00:02:19.600
+I will show you how
+
+00:02:19.600 --> 00:02:22.840
+If I will write Math.floor which gives the
+floor value
+
+00:02:22.840 --> 00:02:25.240
+And I will write 3.65 in it
+
+00:02:25.240 --> 00:02:26.840
+And then I will close the brackets
+
+00:02:26.840 --> 00:02:28.800
+For a math and a print statement
+
+00:02:28.800 --> 00:02:30.280
+In my Python program, you will notice that
+
+00:02:30.280 --> 00:02:33.120
+The brackets you are opening and the
+brackets you are closing
+
+00:02:33.120 --> 00:02:35.440
+After that I will press F5 to run this
+program
+
+00:02:35.440 --> 00:02:38.680
+And you can see here that my 3 has been
+written after the Hello word
+
+00:02:38.680 --> 00:02:41.520
+Which means that it removed whatever was
+after the point
+
+00:02:41.520 --> 00:02:44.320
+Like it does in Math.floor function in our
+Mathematics
+
+00:02:44.320 --> 00:02:47.040
+Along with that you can use Math.cost
+function
+
+00:02:47.040 --> 00:02:48.960
+Which gives us our cost theta
+
+00:02:48.960 --> 00:02:50.360
+So that you can see here
+
+00:02:50.360 --> 00:02:52.120
+Now we will talk about the variables
+
+00:02:52.120 --> 00:02:53.440
+What are the variables in Python
+
+00:02:53.440 --> 00:02:55.360
+So for that I will comment out this code
+
+00:02:55.360 --> 00:02:57.640
+Comment out means that the code will not
+run
+
+00:02:57.640 --> 00:02:59.000
+Until you do not comment it
+
+00:02:59.000 --> 00:03:00.360
+I will show you to comment
+
+00:03:00.360 --> 00:03:01.720
+You go to format
+
+00:03:01.720 --> 00:03:03.120
+Click on comment out region
+
+00:03:03.120 --> 00:03:05.880
+What will happen is that the hash will
+follow your lines
+
+00:03:05.880 --> 00:03:08.520
+Which means that you will not run these 3
+lines now
+
+00:03:08.520 --> 00:03:10.080
+And it will ignore these 3 lines
+
+00:03:10.080 --> 00:03:11.640
+After that whatever you write will run
+
+00:03:11.640 --> 00:03:13.520
+But the hash line will not run
+
+00:03:13.680 --> 00:03:16.240
+We call it comments in Xebi programming
+language
+
+00:03:16.240 --> 00:03:17.680
+I will press F5 to show you
+
+00:03:17.680 --> 00:03:19.520
+And you can see that nothing has run here
+
+00:03:19.520 --> 00:03:21.440
+But if I will write print this will run
+
+00:03:21.440 --> 00:03:22.280
+Then it will run
+
+00:03:22.280 --> 00:03:24.160
+After that in Python we have variables
+
+00:03:24.160 --> 00:03:26.120
+Which are containers of values
+
+00:03:26.120 --> 00:03:27.760
+I will tell you what does this mean
+
+00:03:27.760 --> 00:03:29.920
+For example if I write A is equal to 1
+
+00:03:29.920 --> 00:03:31.200
+And B is equal to 3
+
+00:03:31.200 --> 00:03:33.040
+Then A will come in 1 and B will come in 3
+
+00:03:33.040 --> 00:03:34.720
+After that if I write print A plus B
+
+00:03:34.720 --> 00:03:36.520
+Then you can see that it will run here
+
+00:03:36.520 --> 00:03:38.640
+These two variables are integer variables
+
+00:03:38.640 --> 00:03:39.840
+As you all know
+
+00:03:39.840 --> 00:03:42.200
+But if I write C is equal to
+
+00:03:42.200 --> 00:03:43.440
+This is me
+
+00:03:43.440 --> 00:03:44.840
+Then it will be a string variable
+
+00:03:44.840 --> 00:03:46.200
+And if I write print C here
+
+00:03:46.200 --> 00:03:48.560
+Then you can see that it will be printed
+in my screen
+
+00:03:48.560 --> 00:03:50.440
+Along with this we have float variables
+
+00:03:50.440 --> 00:03:51.440
+As I show you
+
+00:03:51.440 --> 00:03:53.280
+If I write D is equal to 3.4
+
+00:03:53.280 --> 00:03:54.720
+Then I write print D
+
+00:03:54.720 --> 00:03:55.920
+And after that I press F5
+
+00:03:55.920 --> 00:03:57.600
+If I try to run my program
+
+00:03:57.600 --> 00:03:59.280
+Then you can see that it has come to 3.4
+
+00:03:59.280 --> 00:04:01.280
+To extract any type of variable
+
+00:04:01.280 --> 00:04:03.160
+You have to use type function
+
+00:04:03.160 --> 00:04:05.200
+Suppose if I write type D here
+
+00:04:05.200 --> 00:04:07.360
+Then it will tell me what type is
+
+00:04:07.360 --> 00:04:08.160
+So you can see that it has come here
+
+00:04:08.160 --> 00:04:09.360
+It has written class float
+
+00:04:09.360 --> 00:04:10.960
+If I write type of C
+
+00:04:10.960 --> 00:04:12.560
+Then it will write class string
+
+00:04:12.560 --> 00:04:15.080
+Similarly if I write type A or B
+
+00:04:15.080 --> 00:04:16.560
+Then you can see that
+
+00:04:16.560 --> 00:04:18.720
+It has written class n here
+
+00:04:18.720 --> 00:04:20.000
+If you are a beginner
+
+00:04:20.000 --> 00:04:22.480
+Then you don't have to worry about type
+
+00:04:22.480 --> 00:04:24.960
+Just keep in mind that if you are adding
+any number
+
+00:04:24.960 --> 00:04:27.280
+Then their type should float here
+
+00:04:27.280 --> 00:04:29.120
+If you are adding two strings
+
+00:04:29.120 --> 00:04:30.160
+Which is number A
+
+00:04:30.160 --> 00:04:31.760
+If there are 1 and 3 strings
+
+00:04:31.760 --> 00:04:33.280
+If I write them like this
+
+00:04:33.280 --> 00:04:34.640
+Then they will become 1 and 3 strings
+
+00:04:34.640 --> 00:04:36.400
+After that if you add them
+
+00:04:36.400 --> 00:04:38.000
+Then you can have some problems
+
+00:04:38.000 --> 00:04:39.680
+We will talk about this later
+
+00:04:39.680 --> 00:04:41.920
+I will comment these 6 lines again
+
+00:04:41.920 --> 00:04:44.320
+And now we will talk about the functions
+of strings and run
+
+00:04:44.320 --> 00:04:45.280
+In any program in this language
+
+00:04:45.280 --> 00:04:47.280
+String is a very important tool
+
+00:04:47.280 --> 00:04:50.880
+And you can do it with any string
+functions
+
+00:04:50.880 --> 00:04:52.080
+You should know this
+
+00:04:52.080 --> 00:04:53.200
+So I make a string
+
+00:04:53.200 --> 00:04:55.200
+I think its name is str1
+
+00:04:55.200 --> 00:04:56.080
+And I write here
+
+00:04:56.080 --> 00:04:58.320
+This is my first Python string
+
+00:04:58.320 --> 00:05:00.160
+Now if I write print str1
+
+00:05:00.160 --> 00:05:02.480
+Then obviously the thing that my string
+will be printed
+
+00:05:02.480 --> 00:05:04.320
+With any string there is a main operation
+
+00:05:04.320 --> 00:05:06.160
+That is to capitalize the first letter
+
+00:05:06.160 --> 00:05:07.280
+For this there is a function in Python
+
+00:05:07.280 --> 00:05:08.400
+That is to capitalize
+
+00:05:08.400 --> 00:05:10.880
+Run F5 and see what is printed
+
+00:05:10.880 --> 00:05:11.920
+As you can see here
+
+00:05:11.920 --> 00:05:13.120
+T has capitalized here
+
+00:05:13.120 --> 00:05:14.720
+And this is the capitalized function
+
+00:05:14.720 --> 00:05:17.040
+Along with this we have a lot of string
+functions
+
+00:05:17.040 --> 00:05:18.240
+Some of them are find
+
+00:05:18.240 --> 00:05:20.800
+Which finds any substring in the string
+
+00:05:20.800 --> 00:05:22.320
+For example if I write this here
+
+00:05:22.320 --> 00:05:23.520
+And print it here
+
+00:05:23.520 --> 00:05:24.800
+Then you can see here
+
+00:05:24.800 --> 00:05:25.760
+It will become zero
+
+00:05:25.760 --> 00:05:28.000
+That is to say my this is in the 0th index
+
+00:05:28.000 --> 00:05:29.520
+The Python index starts with 0
+
+00:05:29.520 --> 00:05:31.040
+It starts counting from 0
+
+00:05:31.040 --> 00:05:31.920
+0 1 2 3 4
+
+00:05:31.920 --> 00:05:33.760
+And this is on my 0th index
+
+00:05:33.760 --> 00:05:35.040
+So you can see here
+
+00:05:35.040 --> 00:05:36.720
+Another function in the string we have
+
+00:05:36.720 --> 00:05:37.520
+Upper and lower
+
+00:05:37.520 --> 00:05:39.520
+If I write it like this
+
+00:05:39.520 --> 00:05:40.480
+After that run the program
+
+00:05:40.480 --> 00:05:41.360
+So you can see here
+
+00:05:41.360 --> 00:05:43.360
+It will capitalize all the strings
+
+00:05:43.360 --> 00:05:45.360
+Along with that if I write it lower
+
+00:05:45.360 --> 00:05:46.240
+Then you can see here
+
+00:05:46.240 --> 00:05:47.920
+It will print this string in a small case
+
+00:05:47.920 --> 00:05:49.440
+There are many more functions in the
+string
+
+00:05:49.440 --> 00:05:50.880
+Which you can search and see
+
+00:05:50.880 --> 00:05:53.040
+And run them yourself
+
+00:05:53.040 --> 00:05:55.840
+After that you will get a better
+understanding of those functions
+
+00:05:55.840 --> 00:05:57.280
+Now we will move towards the list
+
+00:05:57.280 --> 00:05:59.120
+And I will comment this code again
+
+00:05:59.120 --> 00:06:01.040
+If you do not know what the comment out is
+
+00:06:01.040 --> 00:06:02.160
+The comment out is only that
+
+00:06:02.160 --> 00:06:04.080
+Whatever your code comment out
+
+00:06:04.080 --> 00:06:05.040
+It will not run
+
+00:06:05.040 --> 00:06:07.360
+The Python interpreter will ignore it
+
+00:06:07.360 --> 00:06:08.800
+Now let's talk about the list
+
+00:06:08.800 --> 00:06:10.000
+Because a very important topic
+
+00:06:10.000 --> 00:06:10.960
+There is nothing in the list
+
+00:06:10.960 --> 00:06:12.640
+It is just a container of variables
+
+00:06:12.640 --> 00:06:14.640
+I can put some other list in that list
+
+00:06:14.640 --> 00:06:16.160
+I can put the integer in that list
+
+00:06:16.160 --> 00:06:17.760
+I can put the string in that list
+
+00:06:17.760 --> 00:06:19.840
+Suppose I make a list of items
+
+00:06:19.840 --> 00:06:22.240
+Then I will have to open a square bracket
+for it
+
+00:06:22.240 --> 00:06:24.800
+After that I will have to put some items
+in the square bracket
+
+00:06:24.800 --> 00:06:26.640
+Suppose I put 1, 2, 3
+
+00:06:26.640 --> 00:06:28.400
+After that I will close the square bracket
+
+00:06:28.400 --> 00:06:30.320
+After that if I write our print items
+
+00:06:30.320 --> 00:06:31.120
+And if I run it
+
+00:06:31.120 --> 00:06:33.120
+Then you see here 1, 2, 3 is printed
+
+00:06:33.120 --> 00:06:34.640
+This 1, 2, 3 is not any other 1, 2, 3
+
+00:06:34.640 --> 00:06:35.840
+This is coming from this list
+
+00:06:35.840 --> 00:06:38.160
+The way I have shown you type of A
+
+00:06:38.160 --> 00:06:40.720
+Similarly if I print a type of item
+
+00:06:40.720 --> 00:06:41.600
+If I run the program
+
+00:06:41.600 --> 00:06:42.400
+Then you see here
+
+00:06:42.400 --> 00:06:43.760
+I am telling you a class list
+
+00:06:43.760 --> 00:06:45.200
+Which means that this is a list
+
+00:06:45.200 --> 00:06:46.160
+There is no need in the list
+
+00:06:46.160 --> 00:06:47.200
+That all the elements are the same
+
+00:06:47.200 --> 00:06:50.240
+There is 1 integer, 2 strings, 2 integers,
+1 string
+
+00:06:50.240 --> 00:06:52.080
+Then 2 integers can be a list
+
+00:06:52.080 --> 00:06:53.120
+I will show you
+
+00:06:53.120 --> 00:06:54.160
+If I write a Harry here
+
+00:06:54.160 --> 00:06:55.360
+After that print it
+
+00:06:55.360 --> 00:06:56.240
+Then you see here
+
+00:06:56.240 --> 00:06:57.600
+This is its class list
+
+00:06:57.600 --> 00:06:58.880
+And if I open the type from here
+
+00:06:58.880 --> 00:07:00.080
+And print these items
+
+00:07:00.080 --> 00:07:01.280
+Then you see here
+
+00:07:01.280 --> 00:07:02.080
+The print list
+
+00:07:02.080 --> 00:07:03.200
+Whose first element is Harry
+
+00:07:03.200 --> 00:07:04.480
+2, 2, 3, 3
+
+00:07:04.480 --> 00:07:06.160
+If you are coming from any other
+programming language
+
+00:07:06.160 --> 00:07:08.160
+The list here works almost like an array
+
+00:07:08.160 --> 00:07:10.160
+Although it is much more powerful than the
+array
+
+00:07:10.160 --> 00:07:11.600
+That is why Pythor programming language
+
+00:07:11.600 --> 00:07:13.600
+Which is considered a very good
+programming language
+
+00:07:13.600 --> 00:07:14.480
+For beginners
+
+00:07:14.480 --> 00:07:17.360
+Here if I want to change the value of the
+items
+
+00:07:17.360 --> 00:07:18.160
+Then I can write here
+
+00:07:18.160 --> 00:07:20.320
+Item 0 is equal to Manish
+
+00:07:20.320 --> 00:07:21.840
+And after that if I print here
+
+00:07:21.840 --> 00:07:22.480
+Items
+
+00:07:22.480 --> 00:07:24.240
+And if I run F5 then you see here
+
+00:07:24.240 --> 00:07:26.240
+My first element is Manish
+
+00:07:26.240 --> 00:07:28.240
+Similarly if I want to change its second
+element
+
+00:07:28.240 --> 00:07:29.600
+Then I will have to write 1
+
+00:07:29.600 --> 00:07:31.040
+The count starts from 0
+
+00:07:31.040 --> 00:07:31.920
+Remember this
+
+00:07:31.920 --> 00:07:33.680
+So to change the second element
+
+00:07:33.680 --> 00:07:35.040
+I am using 1 index
+
+00:07:35.040 --> 00:07:36.720
+If I run F5 then you see here
+
+00:07:36.720 --> 00:07:37.760
+The first one is Harry
+
+00:07:37.760 --> 00:07:38.560
+The second one is Manish
+
+00:07:38.560 --> 00:07:40.560
+Because I have managed to manage items 1
+
+00:07:40.560 --> 00:07:42.560
+Similarly you can change items
+
+00:07:42.560 --> 00:07:44.560
+And if you have another list in your list
+
+00:07:44.560 --> 00:07:46.560
+Then you can reference the list in the
+list
+
+00:07:46.560 --> 00:07:48.560
+By doing item 1, 1
+
+00:07:48.560 --> 00:07:50.560
+If I want to change the elements of my
+list
+
+00:07:50.560 --> 00:07:52.080
+Then I will make it Tupel
+
+00:07:52.080 --> 00:07:53.520
+Tupel and list is almost the same
+
+00:07:53.520 --> 00:07:54.400
+The difference is that
+
+00:07:54.400 --> 00:07:56.400
+You can't change the elements of Tupel
+
+00:07:56.400 --> 00:07:57.440
+To make Tupel
+
+00:07:57.440 --> 00:07:59.440
+Like I used here for square bracket list
+
+00:07:59.440 --> 00:08:01.440
+I will comment it out
+
+00:08:01.440 --> 00:08:03.440
+And I will tell you what Tupel is
+
+00:08:03.840 --> 00:08:05.440
+If I write Tupel 1 is equal to
+
+00:08:05.440 --> 00:08:07.440
+And here I will write parenthesis 1,2,3
+
+00:08:07.440 --> 00:08:09.440
+And after that I will print Tupel 1
+
+00:08:09.440 --> 00:08:11.440
+And if I run F5 then you see here
+
+00:08:11.440 --> 00:08:13.440
+1,2,3 is here
+
+00:08:13.440 --> 00:08:15.440
+If I write type of Tupel instead of Tupel
+
+00:08:15.440 --> 00:08:17.440
+Then you see here
+
+00:08:17.440 --> 00:08:19.440
+This means this is a Tupel
+
+00:08:19.440 --> 00:08:21.440
+If I want to change the value of my Tupel
+
+00:08:21.440 --> 00:08:23.440
+And if I write Tupel 0 is equal to 2
+
+00:08:23.440 --> 00:08:25.440
+And if I run F5 then you see
+
+00:08:25.440 --> 00:08:27.440
+The error will say that
+
+00:08:27.440 --> 00:08:29.440
+Tupel object does not support assignment
+
+00:08:29.440 --> 00:08:31.440
+That means you can't change the value of
+Tupel
+
+00:08:31.440 --> 00:08:33.440
+If you don't want to change the value of
+the container
+
+00:08:33.440 --> 00:08:35.440
+Then you use Tupel
+
+00:08:35.440 --> 00:08:37.440
+If you want to change it again and again
+
+00:08:37.440 --> 00:08:39.440
+We have another important data type
+
+00:08:39.440 --> 00:08:41.440
+Dictionary, I will comment out old code
+
+00:08:41.440 --> 00:08:43.440
+And I will write Dict1
+
+00:08:43.440 --> 00:08:45.440
+We denote dictionary with curly braces
+
+00:08:45.440 --> 00:08:47.440
+I will write curly braces here
+
+00:08:47.440 --> 00:08:49.440
+And if I write print type of Dict1
+
+00:08:49.440 --> 00:08:51.440
+You can see here
+
+00:08:51.440 --> 00:08:53.440
+Class Dict is telling that this is a
+dictionary
+
+00:08:53.440 --> 00:08:55.440
+If I remove this type then it will print
+
+00:08:55.440 --> 00:08:57.440
+Dictionary for me
+
+00:08:57.440 --> 00:08:59.440
+Basically dictionary is key value pair
+
+00:08:59.440 --> 00:09:01.440
+Let me show you
+
+00:09:01.440 --> 00:09:03.440
+Suppose I want to store in my dictionary
+
+00:09:03.440 --> 00:09:05.440
+Players and their run
+
+00:09:05.440 --> 00:09:07.440
+I write Dict1 in dictionary
+
+00:09:07.440 --> 00:09:09.440
+And here I write Virat
+
+00:09:09.440 --> 00:09:11.440
+And its value is 100
+
+00:09:11.440 --> 00:09:13.440
+If I want to print my dictionary
+
+00:09:13.440 --> 00:09:15.440
+Then I will write print Dict1
+
+00:09:15.440 --> 00:09:17.440
+And if I run the program
+
+00:09:17.440 --> 00:09:19.440
+Then you see here Virat is 100
+
+00:09:19.440 --> 00:09:21.440
+In this way I can add many more values
+
+00:09:21.440 --> 00:09:23.440
+And I can increase my dictionary
+
+00:09:23.440 --> 00:09:25.440
+If I want to access it
+
+00:09:25.440 --> 00:09:27.440
+Then I will write print Dict1 Virat
+
+00:09:27.440 --> 00:09:29.440
+Then you see here it will print 100
+
+00:09:29.440 --> 00:09:31.440
+To get the value of Virat
+
+00:09:31.440 --> 00:09:33.440
+I have used .get method
+
+00:09:33.440 --> 00:09:35.440
+To use .get I will write
+
+00:09:35.440 --> 00:09:37.440
+.get and I will add it in it
+
+00:09:37.440 --> 00:09:39.440
+In this way I will hit F5
+
+00:09:39.440 --> 00:09:41.440
+Then it will print 100
+
+00:09:41.440 --> 00:09:43.440
+I will tell you about functions
+
+00:09:43.440 --> 00:09:45.440
+But if you understand that .get is a
+function
+
+00:09:45.440 --> 00:09:47.440
+Which takes a value and returns something
+
+00:09:47.440 --> 00:09:49.440
+In this case it returns 100
+
+00:09:49.440 --> 00:09:51.440
+You can print any dictionary's bird eye
+view
+
+00:09:51.440 --> 00:09:53.440
+Its items
+
+00:09:53.440 --> 00:09:55.440
+So you take print Dict1.items
+
+00:09:55.440 --> 00:09:57.440
+You see here it has shown me
+
+00:09:57.440 --> 00:09:59.440
+All the items of the dictionary
+
+00:09:59.440 --> 00:10:01.440
+In this dictionary only one item
+
+00:10:01.440 --> 00:10:03.440
+If there were many items
+
+00:10:03.440 --> 00:10:05.440
+Then it would have shown all the items
+
+00:10:05.440 --> 00:10:07.440
+If you want to print only the keys of the
+dictionary
+
+00:10:07.440 --> 00:10:09.440
+Then you write print Dict1.keys
+
+00:10:09.440 --> 00:10:11.440
+And if you run the program
+
+00:10:11.440 --> 00:10:13.440
+Then you see here I have got all the keys
+
+00:10:13.440 --> 00:10:15.440
+There is only Virat in this case
+
+00:10:15.440 --> 00:10:17.440
+But if I add Dict1 and Sachin
+
+00:10:17.440 --> 00:10:19.440
+Sachin will make 5 runs
+
+00:10:19.440 --> 00:10:21.440
+And if I run F5
+
+00:10:21.440 --> 00:10:23.440
+Then you see here Virat and Sachin
+
+00:10:23.440 --> 00:10:25.440
+You can read their documentation
+
+00:10:25.440 --> 00:10:27.440
+I will comment all this code
+
+00:10:27.440 --> 00:10:29.440
+And now I will tell you about the set
+
+00:10:29.440 --> 00:10:31.440
+Suppose I make a list
+
+00:10:31.440 --> 00:10:33.440
+I will give the items in list 1
+
+00:10:33.440 --> 00:10:35.440
+1,2,3,4 and 4 and 1 again
+
+00:10:35.440 --> 00:10:37.440
+And if I print it
+
+00:10:37.440 --> 00:10:39.440
+Then you see here this list will be
+printed
+
+00:10:39.440 --> 00:10:41.440
+If I want the items in it to be repeated
+
+00:10:41.440 --> 00:10:43.440
+Then I will cast it in the set
+
+00:10:43.440 --> 00:10:45.440
+The type casting is that we can
+
+00:10:45.440 --> 00:10:47.440
+Change the list to tuple, tuple, list
+
+00:10:47.440 --> 00:10:49.440
+Or you can change the list to set
+
+00:10:49.440 --> 00:10:51.440
+If I write
+
+00:10:51.440 --> 00:10:53.440
+Set of list 1
+
+00:10:53.440 --> 00:10:55.440
+So my S1 is a set
+
+00:10:55.440 --> 00:10:57.440
+And if I print this set
+
+00:10:57.440 --> 00:10:59.440
+Then you see here all the repeated items
+
+00:10:59.440 --> 00:11:01.440
+Will be removed
+
+00:11:01.440 --> 00:11:03.440
+To know more about the set
+
+00:11:03.440 --> 00:11:05.440
+You can search on google
+
+00:11:05.440 --> 00:11:07.440
+I will comment this code
+
+00:11:07.440 --> 00:11:09.440
+And we will talk about operators
+
+00:11:09.440 --> 00:11:11.440
+If I write a is equal to 5 and b is equal
+to 10
+
+00:11:11.440 --> 00:11:13.440
+And I print a plus b
+
+00:11:13.440 --> 00:11:15.440
+When I run this program I get 15
+
+00:11:15.440 --> 00:11:17.440
+But if I write c is equal to
+
+00:11:17.440 --> 00:11:19.440
+Harry which is a string
+
+00:11:19.440 --> 00:11:21.440
+And I write a plus b plus c
+
+00:11:21.440 --> 00:11:23.440
+So you see here the error is
+
+00:11:23.440 --> 00:11:25.440
+That you can't connect the integer to the
+string
+
+00:11:25.440 --> 00:11:27.440
+But if you think that I mean
+
+00:11:27.440 --> 00:11:29.440
+5,10 and Harry
+
+00:11:29.440 --> 00:11:31.440
+That means I want these 3 things to be
+concatenated
+
+00:11:31.440 --> 00:11:33.440
+So I will cast a and b in the string
+
+00:11:33.440 --> 00:11:35.440
+That means I will change the string from
+integer
+
+00:11:35.440 --> 00:11:37.440
+For that I will write str in some way
+
+00:11:37.440 --> 00:11:39.440
+And after that I will run f5
+
+00:11:39.440 --> 00:11:41.440
+So you see here 5,10 and Harry is here
+
+00:11:41.440 --> 00:11:43.440
+If I write in the print statement
+
+00:11:43.440 --> 00:11:45.440
+10 minus 5 is 10 minus 5
+
+00:11:45.440 --> 00:11:47.440
+And if I enter f5
+
+00:11:47.440 --> 00:11:49.440
+That means I can print 2 things in the
+print statement
+
+00:11:49.440 --> 00:11:51.440
+By putting comma
+
+00:11:51.440 --> 00:11:53.440
+If I want to use more operators
+
+00:11:53.440 --> 00:11:55.440
+I can do something like this
+
+00:11:55.440 --> 00:11:57.440
+If I run f5
+
+00:11:57.440 --> 00:11:59.440
+You see here everything is printed
+
+00:11:59.440 --> 00:12:01.440
+You can understand what it is
+
+00:12:01.440 --> 00:12:03.440
+If you see here 10 divided by 5
+
+00:12:03.440 --> 00:12:05.440
+It is floating point number
+
+00:12:05.440 --> 00:12:07.440
+And if you want to convert it to integer
+
+00:12:07.440 --> 00:12:09.440
+You can type cast it from int
+
+00:12:09.440 --> 00:12:11.440
+As I have done in the string
+
+00:12:11.440 --> 00:12:13.440
+I will comment this code again
+
+00:12:13.440 --> 00:12:15.440
+If you want to take input from the user
+
+00:12:15.440 --> 00:12:17.440
+I will write var in the name
+
+00:12:17.440 --> 00:12:19.440
+After that you will have to write input
+
+00:12:19.440 --> 00:12:21.440
+The input in the variable will be a string
+
+00:12:21.440 --> 00:12:23.440
+So if you are working with the number
+
+00:12:23.440 --> 00:12:25.440
+Then you can type this variable in integer
+
+00:12:25.440 --> 00:12:27.440
+For that I will write where is equal to
+int
+
+00:12:27.440 --> 00:12:29.440
+So we will have input from the input
+function
+
+00:12:29.440 --> 00:12:31.440
+And int will be our integer
+
+00:12:31.440 --> 00:12:33.440
+Here I will print it and run the program
+
+00:12:33.440 --> 00:12:35.440
+If I write 4 here
+
+00:12:35.440 --> 00:12:37.440
+It means where our 4 store is
+
+00:12:37.440 --> 00:12:39.440
+Now I will talk to you about the
+conditional
+
+00:12:39.440 --> 00:12:41.440
+I want to check that the user who input
+
+00:12:41.440 --> 00:12:43.440
+That variable is bigger than 4
+
+00:12:43.440 --> 00:12:45.440
+So I will use if statement
+
+00:12:45.440 --> 00:12:47.440
+I will write if where is greater than 4
+
+00:12:47.440 --> 00:12:49.440
+Print variable is greater
+
+00:12:49.440 --> 00:12:51.440
+So if I enter 6 here
+
+00:12:51.440 --> 00:12:53.440
+Then you will see variable is greater
+
+00:12:53.440 --> 00:12:55.440
+Now if I want to say that the variable is
+not greater
+
+00:12:55.440 --> 00:12:57.440
+Then I will use else statement
+
+00:12:57.440 --> 00:12:59.440
+After entering the column
+
+00:12:59.440 --> 00:13:01.440
+The spaces here are called indentation
+
+00:13:01.440 --> 00:13:03.440
+We use indentation because
+
+00:13:03.440 --> 00:13:05.440
+We don't use curly braces like javascript
+or c++
+
+00:13:05.440 --> 00:13:07.440
+We know indentation because
+
+00:13:07.440 --> 00:13:09.440
+We have entered in if statement
+
+00:13:09.440 --> 00:13:11.440
+I will run it in else
+
+00:13:11.440 --> 00:13:13.440
+If I enter 7 here
+
+00:13:13.440 --> 00:13:15.440
+Then variable is greater
+
+00:13:15.440 --> 00:13:17.440
+And if I enter 2 here
+
+00:13:17.440 --> 00:13:19.440
+Then variable is not greater
+
+00:13:19.440 --> 00:13:21.440
+With if else there is an LFP
+
+00:13:21.440 --> 00:13:23.440
+Which helps us in checking additional
+conditions
+
+00:13:23.440 --> 00:13:25.440
+If I want to check if my variable is 2
+
+00:13:25.440 --> 00:13:27.440
+Or else I can print it
+
+00:13:27.440 --> 00:13:29.440
+So you can see
+
+00:13:29.440 --> 00:13:31.440
+My 2 is printed
+
+00:13:31.440 --> 00:13:33.440
+After commenting this code
+
+00:13:33.440 --> 00:13:35.440
+We will see what are the loops
+
+00:13:35.440 --> 00:13:37.440
+I will explain the loop with an example
+
+00:13:37.440 --> 00:13:39.440
+Suppose you want to print 100 numbers
+
+00:13:39.440 --> 00:13:41.440
+I will write 4i in range
+
+00:13:41.440 --> 00:13:43.440
+Which is a function of 0 to 100
+
+00:13:43.440 --> 00:13:45.440
+In this I will write print i
+
+00:13:45.440 --> 00:13:47.440
+This will print 100 from i to 0
+
+00:13:47.440 --> 00:13:49.440
+So you can see here
+
+00:13:49.440 --> 00:13:51.440
+In fact it will print from 0 to 99
+
+00:13:51.440 --> 00:13:53.440
+Because it starts from 0 and ends at n-1
+
+00:13:53.440 --> 00:13:55.440
+So if you want to print from 0 to 100
+
+00:13:55.440 --> 00:13:57.440
+Then you write 101 here
+
+00:13:57.440 --> 00:13:59.440
+And run it and print from 0 to 100
+
+00:13:59.440 --> 00:14:01.440
+If I do something with a while loop
+
+00:14:01.440 --> 00:14:03.440
+Then I will do something like this
+
+00:14:03.440 --> 00:14:05.440
+I will write while i is less than 101
+
+00:14:05.440 --> 00:14:07.440
+And I will initially do 0 and print i
+
+00:14:07.440 --> 00:14:09.440
+So if I run it
+
+00:14:09.440 --> 00:14:11.440
+You can see here it is printing from 0 to
+0
+
+00:14:11.440 --> 00:14:13.440
+I will also have to write i is equal to i
+plus 1
+
+00:14:13.440 --> 00:14:15.440
+I will automatically update it in the
+while loop
+
+00:14:15.440 --> 00:14:17.440
+We have to update it manually
+
+00:14:17.440 --> 00:14:19.440
+If I press f5
+
+00:14:19.440 --> 00:14:21.440
+You can see it will print from 0 to 100
+
+00:14:21.440 --> 00:14:23.440
+I will comment it again and I will tell
+you
+
+00:14:23.440 --> 00:14:25.440
+What are the functions
+
+00:14:25.440 --> 00:14:27.440
+If you have made a desire to work in your
+program
+
+00:14:27.440 --> 00:14:29.440
+Suppose you want to take an average in
+your program
+
+00:14:29.440 --> 00:14:31.440
+So you can write a function for it
+
+00:14:31.440 --> 00:14:33.440
+You will have to use the def keyword
+
+00:14:33.440 --> 00:14:35.440
+And you will have to write the name of the
+function
+
+00:14:35.440 --> 00:14:37.440
+After that you will have to give the
+variables
+
+00:14:37.440 --> 00:14:39.440
+Which it takes
+
+00:14:39.440 --> 00:14:41.440
+Suppose I take num1, num2
+
+00:14:41.440 --> 00:14:43.440
+And I will write avr is equal to
+
+00:14:43.440 --> 00:14:45.440
+num1 plus num2 upon 2
+
+00:14:45.440 --> 00:14:47.440
+And after that I will return avr
+
+00:14:47.440 --> 00:14:49.440
+Return means that whenever this function
+will run
+
+00:14:49.440 --> 00:14:51.440
+We will keep the function equal to the
+variable
+
+00:14:51.440 --> 00:14:53.440
+Where this avr value will come
+
+00:14:53.440 --> 00:14:55.440
+This value which we have written after the
+return keyword
+
+00:14:55.440 --> 00:14:57.440
+Let's test it once
+
+00:14:57.440 --> 00:14:59.440
+If I write print average
+
+00:14:59.440 --> 00:15:01.440
+3.6 and after that I will run it
+
+00:15:01.440 --> 00:15:03.440
+So you can see here it is 4.5
+
+00:15:03.440 --> 00:15:05.440
+The amount of things which I have
+highlighted
+
+00:15:05.440 --> 00:15:07.440
+It has 4.5 value
+
+00:15:07.440 --> 00:15:09.440
+Whether I write 4.5 or it is equal to
+average 3.6
+
+00:15:09.440 --> 00:15:11.440
+I will comment it and I will tell you
+
+00:15:11.440 --> 00:15:13.440
+What is try accept
+
+00:15:13.440 --> 00:15:15.440
+How can you handle the exceptions
+
+00:15:15.440 --> 00:15:17.440
+Suppose there is a code which can throw
+the error
+
+00:15:17.440 --> 00:15:19.440
+And you are afraid that if it throws the
+error
+
+00:15:19.440 --> 00:15:21.440
+Then the rest of the program will not run
+
+00:15:21.440 --> 00:15:23.440
+And if you think that if it throws the
+error
+
+00:15:23.440 --> 00:15:25.440
+Then skip it and the program will go ahead
+
+00:15:25.440 --> 00:15:27.440
+So you use try accept
+
+00:15:27.440 --> 00:15:29.440
+For that you write try and colon
+
+00:15:29.440 --> 00:15:31.440
+And enter and you will go ahead
+
+00:15:31.440 --> 00:15:33.440
+Suppose I write print index
+
+00:15:33.440 --> 00:15:35.440
+Now I have not defined the index in my
+entire program
+
+00:15:35.440 --> 00:15:37.440
+So it will obviously throw the error
+
+00:15:37.440 --> 00:15:39.440
+I want it not to throw the error
+
+00:15:39.440 --> 00:15:41.440
+When it handles the exception
+
+00:15:41.440 --> 00:15:43.440
+That means it should not exit the program
+
+00:15:43.440 --> 00:15:45.440
+So I will take accept exception as
+
+00:15:45.440 --> 00:15:47.440
+E and after that I will print that
+exception
+
+00:15:47.440 --> 00:15:49.440
+By writing print
+
+00:15:49.440 --> 00:15:51.440
+So I will run it and show you
+
+00:15:51.440 --> 00:15:53.440
+What it will do here
+
+00:15:53.440 --> 00:15:55.440
+I will tell you again that this is not an
+error
+
+00:15:55.440 --> 00:15:57.440
+The program generated name index is not
+defined
+
+00:15:57.440 --> 00:15:59.440
+The error comes from our red color
+
+00:15:59.440 --> 00:16:01.440
+Suppose I define the index
+
+00:16:01.440 --> 00:16:03.440
+And I write index is equal to 3
+
+00:16:03.440 --> 00:16:05.440
+Then my program will have no problem
+
+00:16:05.440 --> 00:16:07.440
+And it will print 3
+
+00:16:07.440 --> 00:16:09.440
+Now I will tell you how to read the file
+
+00:16:09.440 --> 00:16:11.440
+Suppose you want to make a file
+
+00:16:11.440 --> 00:16:13.440
+Which is called 1.txt
+
+00:16:13.440 --> 00:16:15.440
+And you want to write Harry in it
+
+00:16:15.440 --> 00:16:17.440
+Then we make a file pointer
+
+00:16:17.440 --> 00:16:19.440
+I will write f is equal to open
+
+00:16:19.440 --> 00:16:21.440
+Then I will write 1.txt which does not
+exist
+
+00:16:21.440 --> 00:16:23.440
+And I am going to make it
+
+00:16:23.440 --> 00:16:25.440
+I will write w in right mode
+
+00:16:25.440 --> 00:16:27.440
+Now I will write f.right
+
+00:16:27.440 --> 00:16:29.440
+First I will write f.close
+
+00:16:29.440 --> 00:16:31.440
+Because it is necessary to close the file
+
+00:16:31.440 --> 00:16:33.440
+Now as soon as I will run it
+
+00:16:33.440 --> 00:16:35.440
+If I pull it from my desktop
+
+00:16:35.440 --> 00:16:37.440
+Then you will see that I have written
+Harry
+
+00:16:37.440 --> 00:16:39.440
+If I write Harry, then subscribe to this
+channel
+
+00:16:39.440 --> 00:16:41.440
+For more and run it
+
+00:16:41.440 --> 00:16:43.440
+Then you will see that the text will come
+here
+
+00:16:43.440 --> 00:16:45.440
+Now if I want to read this file
+
+00:16:45.440 --> 00:16:47.440
+Then I will open this file in read mode
+
+00:16:47.440 --> 00:16:49.440
+For that I will write simply r instead of
+w
+
+00:16:49.440 --> 00:16:51.440
+And I will make a variable called content
+
+00:16:51.440 --> 00:16:53.440
+After which I will write f.read
+
+00:16:53.440 --> 00:16:55.440
+f.read is a function
+
+00:16:55.440 --> 00:16:57.440
+Now if I write print content
+
+00:16:57.440 --> 00:16:59.440
+Then the content of this file
+
+00:16:59.440 --> 00:17:01.440
+Which I have stored in this variable will
+be printed
+
+00:17:01.440 --> 00:17:03.440
+I will run it and show you
+
+00:17:03.440 --> 00:17:05.440
+As you can see subscribe to this channel
+
+00:17:05.440 --> 00:17:07.440
+For more print press the subscribe button
+
+00:17:07.440 --> 00:17:09.440
+So I hope that you will like the effort
+
+00:17:09.440 --> 00:17:11.440
+Of teaching Python in my 15 minutes
+
+00:17:11.440 --> 00:17:13.440
+If you want me to teach you more
+programming languages
+
+00:17:13.440 --> 00:17:15.440
+Then give me a like and tell me in the
+comment section
+
+00:17:15.440 --> 00:17:17.440
+Which programming language to make the
+next video
+
+00:17:17.440 --> 00:17:19.440
+Thank you so much for watching this video
+
+00:17:19.440 --> 00:17:21.440
+And I will see you next time

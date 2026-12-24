@@ -1,0 +1,2170 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.323
+Guys, we have talked a lot about
+object-oriented programming in our last
+
+00:00:03.323 --> 00:00:03.723
+videos
+
+00:00:03.733 --> 00:00:07.413
+We have taken the taste of everything,
+whether it is abstract-based class or
+
+00:00:07.413 --> 00:00:08.000
+abstract-based class
+
+00:00:08.000 --> 00:00:09.200
+I have told you a lot of things
+
+00:00:09.200 --> 00:00:12.200
+One small thing that was left about
+abstract-based class
+
+00:00:12.200 --> 00:00:16.800
+I will tell you here that you cannot make
+objects of abstract-based class
+
+00:00:16.800 --> 00:00:22.824
+That is, if I try to make an object which
+I will make directly from abstract-based
+
+00:00:22.824 --> 00:00:23.224
+class
+
+00:00:23.234 --> 00:00:25.200
+Then I will get an error here
+
+00:00:25.200 --> 00:00:28.913
+Although, I know that you have
+automatically understood that you cannot
+
+00:00:28.913 --> 00:00:30.600
+make objects of abstract-based class
+
+00:00:30.600 --> 00:00:31.600
+See, there is an error here
+
+00:00:35.600 --> 00:00:38.600
+So, I have to tell you these small things
+that were left about abstract-based class
+
+00:00:38.600 --> 00:00:42.600
+Now, let's go ahead and talk about the
+setters and property decorators
+
+00:00:42.600 --> 00:00:44.600
+I will make a new file here
+
+00:00:44.600 --> 00:00:45.600
+I will keep its name here
+
+00:00:50.600 --> 00:00:51.600
+I will keep 69
+
+00:00:51.600 --> 00:00:52.600
+Why will I keep 69?
+
+00:00:52.600 --> 00:00:54.000
+Because this is a 69 video
+
+00:00:54.000 --> 00:00:56.000
+What else can be the reason for keeping
+69?
+
+00:00:56.000 --> 00:00:58.000
+Now, I will show you a class here
+
+00:00:58.000 --> 00:01:00.000
+First, we will make a class
+
+00:01:00.000 --> 00:01:04.000
+We will make a constructor in employee and
+employee
+
+00:01:04.000 --> 00:01:06.000
+Brother, become a constructor
+
+00:01:06.000 --> 00:01:08.000
+In it, in it, in it, in it
+
+00:01:08.000 --> 00:01:11.000
+I have become very ill-mannered
+
+00:01:11.000 --> 00:01:13.000
+There is no suggestion at all
+
+00:01:13.000 --> 00:01:14.000
+I am writing in it
+
+00:01:14.000 --> 00:01:19.000
+I will write self.name is equal to fname
+
+00:01:19.000 --> 00:01:21.000
+I will write self.fname
+
+00:01:21.000 --> 00:01:24.000
+And self.lname is equal to lname
+
+00:01:24.000 --> 00:01:25.000
+So, what am I doing?
+
+00:01:25.000 --> 00:01:26.000
+I have made a class named employee
+
+00:01:26.000 --> 00:01:28.000
+I have taken an fname in it
+
+00:01:28.000 --> 00:01:30.000
+And I have taken lname
+
+00:01:30.000 --> 00:01:33.000
+So, I have made a class named employee
+
+00:01:33.000 --> 00:01:34.000
+I have not done anything
+
+00:01:34.000 --> 00:01:35.000
+Now, what will I do here?
+
+00:01:35.000 --> 00:01:37.000
+I will write a function here
+
+00:01:37.000 --> 00:01:39.000
+Which will explain the employee
+
+00:01:39.000 --> 00:01:41.000
+So, I will write here
+
+00:01:41.000 --> 00:01:42.000
+Print
+
+00:01:42.000 --> 00:01:44.000
+Not print, return
+
+00:01:44.000 --> 00:01:45.000
+It will return
+
+00:01:45.000 --> 00:01:47.000
+It will return an f string
+
+00:01:47.000 --> 00:01:49.000
+Because this employee
+
+00:01:49.000 --> 00:01:51.000
+Is
+
+00:01:51.000 --> 00:01:53.000
+I will write self.lname here
+
+00:01:53.000 --> 00:01:55.000
+Obviously, I will write fname
+
+00:01:55.000 --> 00:01:56.000
+First name will come
+
+00:01:56.000 --> 00:01:58.000
+Self.fname
+
+00:01:58.000 --> 00:01:59.000
+And
+
+00:01:59.000 --> 00:02:01.000
+This employee will write self.fname
+
+00:02:01.000 --> 00:02:03.000
+After this, self.lname will come
+
+00:02:03.000 --> 00:02:05.000
+So, I will write here
+
+00:02:05.000 --> 00:02:06.000
+See the space
+
+00:02:06.000 --> 00:02:07.000
+Self.lname
+
+00:02:07.000 --> 00:02:09.000
+So, I will write self.lname
+
+00:02:09.000 --> 00:02:10.000
+That's all I am doing here
+
+00:02:10.000 --> 00:02:11.000
+So, I have made a simple class
+
+00:02:11.000 --> 00:02:13.000
+Now, I will make two objects of it
+
+00:02:13.000 --> 00:02:16.000
+First, I will make a Hindustani supporter
+
+00:02:17.000 --> 00:02:20.000
+So, I am making an object of Hindustani
+supporter
+
+00:02:20.000 --> 00:02:22.000
+And I am making an object named
+
+00:02:22.000 --> 00:02:24.000
+Nikhil Raj Pandey
+
+00:02:24.000 --> 00:02:26.000
+Nikhil Raj Pandey
+
+00:02:26.000 --> 00:02:28.000
+I know that this is a little strange name
+
+00:02:28.000 --> 00:02:29.000
+But I had a request
+
+00:02:29.000 --> 00:02:31.000
+That I should make an object of my name
+
+00:02:31.000 --> 00:02:33.000
+So, I don't refuse anyone
+
+00:02:33.000 --> 00:02:34.000
+You know
+
+00:02:34.000 --> 00:02:36.000
+So, these are the objects of an employee
+
+00:02:36.000 --> 00:02:38.000
+So, I will write an employee here
+
+00:02:38.000 --> 00:02:40.000
+And I will write an employee here
+
+00:02:40.000 --> 00:02:42.000
+So, what I am going to tell you here
+
+00:02:42.000 --> 00:02:45.000
+Is about the setters and property
+decorators
+
+00:02:45.000 --> 00:02:46.000
+Now, believe me
+
+00:02:46.000 --> 00:02:48.000
+You want the explain function
+
+00:02:48.000 --> 00:02:50.000
+To print the email of a person
+
+00:02:50.000 --> 00:02:52.000
+So, what will I do here?
+
+00:02:52.000 --> 00:02:54.000
+Or, let me make a new function
+
+00:02:54.000 --> 00:02:55.000
+In the name of print email
+
+00:02:55.000 --> 00:02:56.000
+I will write here
+
+00:02:56.000 --> 00:02:57.000
+Print email
+
+00:02:57.000 --> 00:02:59.000
+And I want to do something like this
+
+00:02:59.000 --> 00:03:01.000
+And I want to return the email of print
+email
+
+00:03:01.000 --> 00:03:03.000
+So, I will write here
+
+00:03:03.000 --> 00:03:05.000
+If I write here
+
+00:03:05.000 --> 00:03:06.000
+Print
+
+00:03:06.000 --> 00:03:07.000
+And I will write here
+
+00:03:07.000 --> 00:03:09.000
+Hindustani supporter.explain
+
+00:03:09.000 --> 00:03:10.000
+And I will run it here
+
+00:03:10.000 --> 00:03:12.000
+I have not given the argument of the
+constructor
+
+00:03:12.000 --> 00:03:14.000
+I should give first name and last name
+
+00:03:14.000 --> 00:03:16.000
+This will be Hindustani
+
+00:03:16.000 --> 00:03:18.000
+And this will be here
+
+00:03:18.000 --> 00:03:20.000
+Supporter
+
+00:03:20.000 --> 00:03:22.000
+So, this is in the name of our subscribers
+
+00:03:22.000 --> 00:03:24.000
+By the way, if you understand
+
+00:03:24.000 --> 00:03:26.000
+What is this Hindustani supporter, Nikhil
+Raj Pandey
+
+00:03:26.000 --> 00:03:27.000
+I am writing Nikhil Raj
+
+00:03:27.000 --> 00:03:28.000
+I am taking a lot
+
+00:03:28.000 --> 00:03:29.000
+Please forgive me
+
+00:03:29.000 --> 00:03:31.000
+I am not writing the full name of Nikhil
+Raj Pandey
+
+00:03:31.000 --> 00:03:32.000
+I will run it correctly
+
+00:03:32.000 --> 00:03:34.000
+As soon as I write Hindustani
+supporter.explain
+
+00:03:34.000 --> 00:03:36.000
+This is called the Employees Hindustani
+supporter
+
+00:03:36.000 --> 00:03:38.000
+This is one thing here
+
+00:03:38.000 --> 00:03:40.000
+Now, what I am going to tell you here
+
+00:03:40.000 --> 00:03:41.000
+Is that if you know
+
+00:03:41.000 --> 00:03:43.000
+I want to take an email
+
+00:03:43.000 --> 00:03:45.000
+I want to take an email
+
+00:03:45.000 --> 00:03:46.000
+FirstName.lastName
+
+00:03:46.000 --> 00:03:48.000
+And I will make an F string
+
+00:03:48.000 --> 00:03:50.000
+And I will write here
+
+00:03:50.000 --> 00:03:51.000
+F name
+
+00:03:51.000 --> 00:03:52.000
+And then I will write here
+
+00:03:52.000 --> 00:03:53.000
+Dot
+
+00:03:53.000 --> 00:03:54.000
+And after that I will write here
+
+00:03:54.000 --> 00:03:55.000
+L name
+
+00:03:55.000 --> 00:03:56.000
+And I will write here
+
+00:03:56.000 --> 00:03:57.000
+At the rate of
+
+00:03:57.000 --> 00:03:59.000
+codewithherry.com
+
+00:03:59.000 --> 00:04:01.000
+FirstName.lastName
+
+00:04:01.000 --> 00:04:03.000
+At codewithherry.com
+
+00:04:03.000 --> 00:04:04.000
+Which is your email
+
+00:04:04.000 --> 00:04:05.000
+Now, if I write here
+
+00:04:05.000 --> 00:04:07.000
+Print Hindustani supporter.email
+
+00:04:07.000 --> 00:04:09.000
+So, you have solved the problem
+
+00:04:09.000 --> 00:04:11.000
+Now you have got the email
+
+00:04:11.000 --> 00:04:13.000
+And here we have got
+
+00:04:13.000 --> 00:04:14.000
+Name.lastName
+
+00:04:14.000 --> 00:04:16.000
+At the rate of
+
+00:04:16.000 --> 00:04:17.000
+codewithherry.com
+
+00:04:17.000 --> 00:04:18.000
+We have got the email
+
+00:04:18.000 --> 00:04:20.000
+Now, if I tell you one thing
+
+00:04:20.000 --> 00:04:22.000
+Suppose that the Hindustani supporter
+
+00:04:22.000 --> 00:04:23.000
+Is in a bad mood
+
+00:04:23.000 --> 00:04:24.000
+And he changed his name
+
+00:04:24.000 --> 00:04:26.000
+Suppose that he is a US supporter
+
+00:04:26.000 --> 00:04:28.000
+Suppose that he got a job in the US
+
+00:04:28.000 --> 00:04:29.000
+Now, he is saying
+
+00:04:29.000 --> 00:04:30.000
+My name is not a Hindustani supporter
+
+00:04:30.000 --> 00:04:32.000
+Because I have become a citizen of the US
+
+00:04:32.000 --> 00:04:33.000
+I will support the US
+
+00:04:33.000 --> 00:04:35.000
+Which is a very wrong thing
+
+00:04:35.000 --> 00:04:37.000
+But what can we do in it
+
+00:04:37.000 --> 00:04:38.000
+Now, he is saying
+
+00:04:38.000 --> 00:04:39.000
+Change my name
+
+00:04:39.000 --> 00:04:40.000
+Change my first name
+
+00:04:40.000 --> 00:04:42.000
+And name it
+
+00:04:42.000 --> 00:04:43.000
+What do you call it?
+
+00:04:43.000 --> 00:04:44.000
+US
+
+00:04:44.000 --> 00:04:46.000
+My first name will be US
+
+00:04:46.000 --> 00:04:48.000
+Now, if Python can't do anything
+
+00:04:48.000 --> 00:04:50.000
+Python follows instructions
+
+00:04:50.000 --> 00:04:51.000
+So, he will say
+
+00:04:51.000 --> 00:04:53.000
+Now, if I print the
+
+00:04:53.000 --> 00:04:55.000
+Hindustani supporter's email
+
+00:04:55.000 --> 00:04:56.000
+Will it change?
+
+00:04:56.000 --> 00:04:57.000
+This is a quiz for you
+
+00:04:57.000 --> 00:04:58.000
+You can pause it
+
+00:04:58.000 --> 00:04:59.000
+And tell me
+
+00:04:59.000 --> 00:05:01.000
+Whether you are solving or not
+
+00:05:01.000 --> 00:05:03.000
+Comment and tell me the answer
+
+00:05:03.000 --> 00:05:05.000
+Will it change or not
+
+00:05:05.000 --> 00:05:07.000
+Pause this video
+
+00:05:07.000 --> 00:05:08.000
+Let's move forward
+
+00:05:08.000 --> 00:05:09.000
+Let me tell you
+
+00:05:09.000 --> 00:05:10.000
+It will not change
+
+00:05:10.000 --> 00:05:11.000
+It will remain the same
+
+00:05:11.000 --> 00:05:12.000
+I will run it
+
+00:05:12.000 --> 00:05:14.000
+This is HindustaniSupporter at
+codevide.com
+
+00:05:14.000 --> 00:05:16.000
+HindustaniSupporter at codevide.com
+
+00:05:16.000 --> 00:05:17.000
+What is the reason for this?
+
+00:05:17.000 --> 00:05:18.000
+The reason is that
+
+00:05:18.000 --> 00:05:20.000
+Because I had created an object
+
+00:05:20.000 --> 00:05:22.000
+When I had created an object
+
+00:05:22.000 --> 00:05:23.000
+At the time of creation
+
+00:05:23.000 --> 00:05:25.000
+I had written Hindustani supporter
+
+00:05:25.000 --> 00:05:26.000
+And it was constructed
+
+00:05:26.000 --> 00:05:27.000
+Then it was run
+
+00:05:27.000 --> 00:05:28.000
+And it initialized the email
+
+00:05:28.000 --> 00:05:30.000
+It solves this problem
+
+00:05:30.000 --> 00:05:31.000
+Our setter
+
+00:05:31.000 --> 00:05:33.000
+Now, what will I do here?
+
+00:05:33.000 --> 00:05:35.000
+I will create an email name function
+
+00:05:35.000 --> 00:05:36.000
+I will say
+
+00:05:36.000 --> 00:05:37.000
+I don't want an email name attribute
+
+00:05:37.000 --> 00:05:39.000
+This is creating this problem
+
+00:05:39.000 --> 00:05:41.000
+I will take an email name function
+
+00:05:41.000 --> 00:05:42.000
+And what will I do there?
+
+00:05:42.000 --> 00:05:43.000
+I will return this
+
+00:05:43.000 --> 00:05:44.000
+I will do this
+
+00:05:44.000 --> 00:05:45.000
+Instead of pass
+
+00:05:45.000 --> 00:05:46.000
+Return
+
+00:05:46.000 --> 00:05:47.000
+And after return
+
+00:05:47.000 --> 00:05:48.000
+What will I do?
+
+00:05:48.000 --> 00:05:50.000
+fname.lname at codevide.com
+
+00:05:50.000 --> 00:05:52.000
+So let's put self.
+
+00:05:52.000 --> 00:05:53.000
+Self.fname
+
+00:05:53.000 --> 00:05:54.000
+Self.lname
+
+00:05:54.000 --> 00:05:56.000
+Self.lname at codevide.com
+
+00:05:56.000 --> 00:05:57.000
+Now if I
+
+00:05:57.000 --> 00:05:59.000
+email HindustaniSupporter
+
+00:05:59.000 --> 00:06:00.000
+Because it is a function
+
+00:06:00.000 --> 00:06:01.000
+I will have to write it like this
+
+00:06:01.000 --> 00:06:02.000
+Because it is a function
+
+00:06:02.000 --> 00:06:03.000
+Obviously it is
+
+00:06:03.000 --> 00:06:04.000
+I will have to write like this
+
+00:06:04.000 --> 00:06:05.000
+Now I will print
+
+00:06:05.000 --> 00:06:06.000
+I will print
+
+00:06:06.000 --> 00:06:07.000
+So this is your answer again
+
+00:06:07.000 --> 00:06:08.000
+You tell me
+
+00:06:08.000 --> 00:06:09.000
+The comment
+
+00:06:09.000 --> 00:06:10.000
+Reply it
+
+00:06:10.000 --> 00:06:11.000
+If you have commented below
+
+00:06:11.000 --> 00:06:13.000
+And you tell me
+
+00:06:13.000 --> 00:06:14.000
+What will change now
+
+00:06:14.000 --> 00:06:16.000
+And the comment I will tell you
+
+00:06:16.000 --> 00:06:17.000
+I will give everyone a heart
+
+00:06:17.000 --> 00:06:18.000
+Everyone
+
+00:06:18.000 --> 00:06:19.000
+Everyone means
+
+00:06:19.000 --> 00:06:20.000
+Everyone will be given a heart
+
+00:06:20.000 --> 00:06:21.000
+As many people will comment
+
+00:06:21.000 --> 00:06:23.000
+And if you are doing it within 1-2 days
+
+00:06:23.000 --> 00:06:25.000
+Then you will get 110% heart
+
+00:06:25.000 --> 00:06:26.000
+So keep this in mind
+
+00:06:26.000 --> 00:06:27.000
+You tell me
+
+00:06:27.000 --> 00:06:29.000
+What will change now
+
+00:06:29.000 --> 00:06:30.000
+Will not be an email
+
+00:06:31.000 --> 00:06:32.000
+Obviously things will change now
+
+00:06:32.000 --> 00:06:33.000
+I will run it
+
+00:06:33.000 --> 00:06:34.000
+You see it
+
+00:06:34.000 --> 00:06:35.000
+First Hindustani.Supporter
+
+00:06:35.000 --> 00:06:36.000
+At codevide.com
+
+00:06:36.000 --> 00:06:37.000
+Now US.Supporter
+
+00:06:37.000 --> 00:06:39.000
+At codevide.com
+
+00:06:39.000 --> 00:06:40.000
+But here
+
+00:06:40.000 --> 00:06:42.000
+A very weird thing has happened here
+
+00:06:42.000 --> 00:06:43.000
+It is happening that
+
+00:06:43.000 --> 00:06:44.000
+I want to run a function
+
+00:06:44.000 --> 00:06:46.000
+I am feeling very weird
+
+00:06:46.000 --> 00:06:48.000
+What was the meaning of encapsulation
+
+00:06:48.000 --> 00:06:49.000
+I told you
+
+00:06:49.000 --> 00:06:50.000
+If you have
+
+00:06:50.000 --> 00:06:51.000
+Keep this playlist
+
+00:06:51.000 --> 00:06:52.000
+If you are watching the right video
+
+00:06:52.000 --> 00:06:53.000
+You will know
+
+00:06:53.000 --> 00:06:54.000
+That encapsulation
+
+00:06:54.000 --> 00:06:55.000
+Means
+
+00:06:55.000 --> 00:06:57.000
+Any object's implementation
+
+00:06:57.000 --> 00:06:59.000
+Or any class's
+
+00:06:59.000 --> 00:07:00.000
+Implementation
+
+00:07:00.000 --> 00:07:01.000
+Hide it
+
+00:07:01.000 --> 00:07:02.000
+So any object
+
+00:07:02.000 --> 00:07:04.000
+What is going on in that class
+
+00:07:04.000 --> 00:07:05.000
+This is
+
+00:07:05.000 --> 00:07:07.000
+No need to worry about the programmer
+
+00:07:07.000 --> 00:07:08.000
+Do your work
+
+00:07:08.000 --> 00:07:09.000
+So if I want to
+
+00:07:09.000 --> 00:07:10.000
+Give it an email as an attribute
+
+00:07:10.000 --> 00:07:11.000
+Then how will I give it
+
+00:07:11.000 --> 00:07:13.000
+If I write it without it
+
+00:07:13.000 --> 00:07:14.000
+Then what will happen
+
+00:07:14.000 --> 00:07:15.000
+Obviously
+
+00:07:15.000 --> 00:07:16.000
+It will print something
+
+00:07:16.000 --> 00:07:17.000
+Object at this
+
+00:07:17.000 --> 00:07:18.000
+At 0x
+
+00:07:18.000 --> 00:07:19.000
+Something something
+
+00:07:19.000 --> 00:07:20.000
+I do not want this
+
+00:07:20.000 --> 00:07:21.000
+Okay
+
+00:07:21.000 --> 00:07:22.000
+What I want
+
+00:07:22.000 --> 00:07:23.000
+I want
+
+00:07:23.000 --> 00:07:24.000
+That
+
+00:07:24.000 --> 00:07:25.000
+The email here
+
+00:07:25.000 --> 00:07:27.000
+I can access it directly
+
+00:07:27.000 --> 00:07:28.000
+So to do this
+
+00:07:28.000 --> 00:07:30.000
+I will use a decorator
+
+00:07:30.000 --> 00:07:32.000
+And I will write
+
+00:07:32.000 --> 00:07:33.000
+Property
+
+00:07:33.000 --> 00:07:34.000
+As soon as I
+
+00:07:34.000 --> 00:07:37.000
+I will use it as a property decorator
+
+00:07:37.000 --> 00:07:38.000
+Then what will happen
+
+00:07:38.000 --> 00:07:39.000
+I will write it as a property
+
+00:07:39.000 --> 00:07:40.000
+And then I will write it
+
+00:07:40.000 --> 00:07:41.000
+Now I will run it
+
+00:07:41.000 --> 00:07:42.000
+So look here
+
+00:07:42.000 --> 00:07:44.000
+It took me as a property
+
+00:07:44.000 --> 00:07:45.000
+I repeat again
+
+00:07:45.000 --> 00:07:46.000
+What I told you here
+
+00:07:46.000 --> 00:07:48.000
+I first made a function
+
+00:07:48.000 --> 00:07:50.000
+Which returns an f string
+
+00:07:50.000 --> 00:07:51.000
+I ran it first
+
+00:07:51.000 --> 00:07:52.000
+Then my f string was printed
+
+00:07:52.000 --> 00:07:53.000
+But after that
+
+00:07:53.000 --> 00:07:54.000
+When I put a property decorator
+
+00:07:54.000 --> 00:07:55.000
+In that function
+
+00:07:55.000 --> 00:07:57.000
+Then I do not need to run it as a function
+
+00:07:57.000 --> 00:07:58.000
+Now if I believe it
+
+00:07:58.000 --> 00:07:59.000
+I will run it as a function
+
+00:07:59.000 --> 00:08:00.000
+And after that
+
+00:08:00.000 --> 00:08:01.000
+When I do this
+
+00:08:01.000 --> 00:08:02.000
+It will give me an error
+
+00:08:02.000 --> 00:08:04.000
+It says string object is not callable
+
+00:08:04.000 --> 00:08:05.000
+Why?
+
+00:08:05.000 --> 00:08:06.000
+Because I have put a decorator
+
+00:08:06.000 --> 00:08:08.000
+I have told you about the decorator
+
+00:08:08.000 --> 00:08:09.000
+How it works
+
+00:08:09.000 --> 00:08:10.000
+If you want to see that
+
+00:08:10.000 --> 00:08:11.000
+Then access this playlist
+
+00:08:11.000 --> 00:08:12.000
+Let's move ahead
+
+00:08:12.000 --> 00:08:14.000
+Now I will tell you ahead
+
+00:08:14.000 --> 00:08:15.000
+Now here
+
+00:08:15.000 --> 00:08:16.000
+We have solved this problem
+
+00:08:16.000 --> 00:08:17.000
+Now we
+
+00:08:17.000 --> 00:08:18.000
+If we do the first name of the
+
+00:08:18.000 --> 00:08:19.000
+Indian supporter
+
+00:08:19.000 --> 00:08:20.000
+Then what will happen
+
+00:08:20.000 --> 00:08:22.000
+My email will change
+
+00:08:22.000 --> 00:08:24.000
+So I will change the name
+
+00:08:24.000 --> 00:08:26.000
+I am now able to change the email
+
+00:08:26.000 --> 00:08:27.000
+Now I run this program
+
+00:08:27.000 --> 00:08:28.000
+And I will show you
+
+00:08:28.000 --> 00:08:30.000
+How we have changed the email
+
+00:08:30.000 --> 00:08:32.000
+Now I will tell you a scenario
+
+00:08:32.000 --> 00:08:34.000
+Suppose I want to set the email
+
+00:08:34.000 --> 00:08:36.000
+And I want to set the email
+
+00:08:36.000 --> 00:08:38.000
+Which is made from the attribute
+
+00:08:38.000 --> 00:08:39.000
+Listen to me again
+
+00:08:39.000 --> 00:08:40.000
+If you have not heard
+
+00:08:40.000 --> 00:08:42.000
+I will repeat it
+
+00:08:42.000 --> 00:08:45.000
+I want to input the email
+
+00:08:45.000 --> 00:08:47.000
+And by taking the input of my email
+
+00:08:47.000 --> 00:08:49.000
+Change the first name and last name
+
+00:08:49.000 --> 00:08:50.000
+Now how will this happen
+
+00:08:50.000 --> 00:08:51.000
+I will show you
+
+00:08:51.000 --> 00:08:52.000
+Suppose
+
+00:08:52.000 --> 00:08:54.000
+I want to write a function
+
+00:08:54.000 --> 00:08:56.000
+Which is my first name
+
+00:08:56.000 --> 00:08:58.000
+And change the last name
+
+00:08:58.000 --> 00:08:59.000
+If the email changes
+
+00:08:59.000 --> 00:09:00.000
+So to do this
+
+00:09:00.000 --> 00:09:01.000
+We make a setter
+
+00:09:01.000 --> 00:09:02.000
+So for that
+
+00:09:02.000 --> 00:09:03.000
+We use a decorator
+
+00:09:03.000 --> 00:09:04.000
+First of all
+
+00:09:04.000 --> 00:09:05.000
+We write the attribute
+
+00:09:05.000 --> 00:09:06.000
+Which we want to set
+
+00:09:06.000 --> 00:09:08.000
+Which we want to take input
+
+00:09:08.000 --> 00:09:09.000
+After that I will write
+
+00:09:09.000 --> 00:09:10.000
+Dot setter
+
+00:09:10.000 --> 00:09:11.000
+Now after writing
+
+00:09:11.000 --> 00:09:12.000
+Dot setter
+
+00:09:12.000 --> 00:09:13.000
+With the same name
+
+00:09:13.000 --> 00:09:14.000
+I will make
+
+00:09:14.000 --> 00:09:16.000
+My function here
+
+00:09:16.000 --> 00:09:17.000
+Like I am writing
+
+00:09:17.000 --> 00:09:18.000
+The email attribute of the
+
+00:09:18.000 --> 00:09:19.000
+Ad Direct Property
+
+00:09:19.000 --> 00:09:20.000
+As an attribute
+
+00:09:20.000 --> 00:09:21.000
+While actually
+
+00:09:21.000 --> 00:09:22.000
+It was a function
+
+00:09:22.000 --> 00:09:23.000
+Now what I will do
+
+00:09:23.000 --> 00:09:24.000
+I will write the name
+
+00:09:24.000 --> 00:09:25.000
+And write the dot setter
+
+00:09:25.000 --> 00:09:26.000
+After that
+
+00:09:26.000 --> 00:09:27.000
+I will make the function
+
+00:09:27.000 --> 00:09:28.000
+And here
+
+00:09:28.000 --> 00:09:29.000
+Whenever I set the email
+
+00:09:29.000 --> 00:09:30.000
+Meaning when I want
+
+00:09:30.000 --> 00:09:31.000
+To set the email
+
+00:09:31.000 --> 00:09:32.000
+I will write it here
+
+00:09:32.000 --> 00:09:33.000
+Now suppose
+
+00:09:33.000 --> 00:09:34.000
+If this doesn't happen
+
+00:09:34.000 --> 00:09:35.000
+Then let's see
+
+00:09:35.000 --> 00:09:36.000
+Why am I talking nonsense
+
+00:09:36.000 --> 00:09:37.000
+Suppose I write
+
+00:09:37.000 --> 00:09:39.000
+HindustaniSupporter.email
+
+00:09:39.000 --> 00:09:40.000
+Here
+
+00:09:40.000 --> 00:09:42.000
+HindustaniSupporter
+
+00:09:42.000 --> 00:09:44.000
+HindustaniSupporter.email
+
+00:09:44.000 --> 00:09:45.000
+Is equal to
+
+00:09:45.000 --> 00:09:46.000
+This dot
+
+00:09:46.000 --> 00:09:47.000
+That at the rate
+
+00:09:47.000 --> 00:09:48.000
+Of code with
+
+00:09:48.000 --> 00:09:49.000
+Harry.com
+
+00:09:49.000 --> 00:09:50.000
+Suppose I write it like this
+
+00:09:50.000 --> 00:09:51.000
+I will run it
+
+00:09:51.000 --> 00:09:52.000
+So it will throw an error
+
+00:09:52.000 --> 00:09:53.000
+What it is saying
+
+00:09:53.000 --> 00:09:54.000
+Can't set attribute
+
+00:09:54.000 --> 00:09:55.000
+Now
+
+00:09:55.000 --> 00:09:56.000
+To set this attribute
+
+00:09:56.000 --> 00:09:57.000
+We make the setter
+
+00:09:57.000 --> 00:09:58.000
+So I will
+
+00:09:58.000 --> 00:09:59.000
+Comment it out
+
+00:09:59.000 --> 00:10:00.000
+Now here
+
+00:10:00.000 --> 00:10:01.000
+I come back
+
+00:10:01.000 --> 00:10:02.000
+What I was telling you
+
+00:10:02.000 --> 00:10:03.000
+I am making a setter
+
+00:10:03.000 --> 00:10:04.000
+Which will set this attribute
+
+00:10:04.000 --> 00:10:06.000
+As soon as I
+
+00:10:06.000 --> 00:10:08.000
+I will give an argument
+
+00:10:08.000 --> 00:10:09.000
+To this setter
+
+00:10:09.000 --> 00:10:10.000
+I will give an argument
+
+00:10:10.000 --> 00:10:11.000
+And I will give it
+
+00:10:11.000 --> 00:10:12.000
+A string
+
+00:10:12.000 --> 00:10:13.000
+What I will do
+
+00:10:13.000 --> 00:10:14.000
+First I will
+
+00:10:14.000 --> 00:10:15.000
+Split the string
+
+00:10:15.000 --> 00:10:16.000
+I will write
+
+00:10:16.000 --> 00:10:17.000
+String dot
+
+00:10:17.000 --> 00:10:18.000
+Sorry
+
+00:10:18.000 --> 00:10:19.000
+String dot
+
+00:10:19.000 --> 00:10:20.000
+Split
+
+00:10:20.000 --> 00:10:21.000
+First I will
+
+00:10:21.000 --> 00:10:22.000
+Split it
+
+00:10:22.000 --> 00:10:23.000
+And what I will do
+
+00:10:23.000 --> 00:10:24.000
+I will split it
+
+00:10:24.000 --> 00:10:25.000
+I will split it
+
+00:10:25.000 --> 00:10:26.000
+I will split it
+
+00:10:26.000 --> 00:10:27.000
+At the rate
+
+00:10:27.000 --> 00:10:28.000
+First
+
+00:10:28.000 --> 00:10:29.000
+I will return a list
+
+00:10:29.000 --> 00:10:30.000
+So I will write
+
+00:10:30.000 --> 00:10:31.000
+String dot
+
+00:10:31.000 --> 00:10:32.000
+Split
+
+00:10:32.000 --> 00:10:33.000
+First
+
+00:10:33.000 --> 00:10:34.000
+I will take the first argument
+
+00:10:34.000 --> 00:10:35.000
+So I will write name
+
+00:10:35.000 --> 00:10:36.000
+Is equal to
+
+00:10:36.000 --> 00:10:37.000
+And I will take the first argument
+
+00:10:37.000 --> 00:10:38.000
+I will take the first argument
+
+00:10:38.000 --> 00:10:39.000
+Many of you
+
+00:10:39.000 --> 00:10:40.000
+Will not understand
+
+00:10:40.000 --> 00:10:41.000
+I am explaining
+
+00:10:41.000 --> 00:10:42.000
+What the split function does
+
+00:10:42.000 --> 00:10:43.000
+It cuts
+
+00:10:43.000 --> 00:10:44.000
+Suppose I gave
+
+00:10:44.000 --> 00:10:45.000
+This whole string
+
+00:10:45.000 --> 00:10:46.000
+I gave
+
+00:10:46.000 --> 00:10:47.000
+And I run
+
+00:10:47.000 --> 00:10:48.000
+Dot split
+
+00:10:48.000 --> 00:10:49.000
+It will make a list
+
+00:10:49.000 --> 00:10:50.000
+This will be the argument
+
+00:10:50.000 --> 00:10:51.000
+Of the first list
+
+00:10:51.000 --> 00:10:52.000
+Sorry
+
+00:10:52.000 --> 00:10:53.000
+It will be on 0
+
+00:10:53.000 --> 00:10:54.000
+3 index
+
+00:10:54.000 --> 00:10:55.000
+And it will be on the first index
+
+00:10:55.000 --> 00:10:56.000
+Codewithhari.com
+
+00:10:56.000 --> 00:10:57.000
+I don't mean
+
+00:10:57.000 --> 00:10:58.000
+Codewithhari.com
+
+00:10:58.000 --> 00:10:59.000
+I mean
+
+00:10:59.000 --> 00:11:00.000
+From the first argument
+
+00:11:00.000 --> 00:11:01.000
+That is
+
+00:11:01.000 --> 00:11:02.000
+From the Hindustani dot supporter
+
+00:11:02.000 --> 00:11:03.000
+What I have in the names
+
+00:11:03.000 --> 00:11:04.000
+Hindustani dot supporter
+
+00:11:04.000 --> 00:11:05.000
+Now I will write
+
+00:11:05.000 --> 00:11:06.000
+F name is equal to
+
+00:11:06.000 --> 00:11:08.000
+Names.split
+
+00:11:08.000 --> 00:11:10.000
+Names.split
+
+00:11:10.000 --> 00:11:11.000
+Dot
+
+00:11:11.000 --> 00:11:12.000
+I will split it
+
+00:11:12.000 --> 00:11:13.000
+Zero
+
+00:11:13.000 --> 00:11:14.000
+And
+
+00:11:14.000 --> 00:11:15.000
+In Names.split 1
+
+00:11:15.000 --> 00:11:16.000
+I will get L name
+
+00:11:16.000 --> 00:11:17.000
+I will do it once
+
+00:11:17.000 --> 00:11:18.000
+I will show you
+
+00:11:18.000 --> 00:11:19.000
+Now I will write
+
+00:11:19.000 --> 00:11:20.000
+In L name
+
+00:11:20.000 --> 00:11:21.000
+I will write
+
+00:11:21.000 --> 00:11:22.000
+Self dot F name
+
+00:11:22.000 --> 00:11:23.000
+Because I want to set
+
+00:11:23.000 --> 00:11:24.000
+First name and last name
+
+00:11:24.000 --> 00:11:25.000
+Self dot L name
+
+00:11:25.000 --> 00:11:26.000
+Is equal to
+
+00:11:26.000 --> 00:11:27.000
+First
+
+00:11:27.000 --> 00:11:28.000
+Now this is not a good practice
+
+00:11:28.000 --> 00:11:29.000
+I ran the split function
+
+00:11:29.000 --> 00:11:30.000
+Twice
+
+00:11:30.000 --> 00:11:31.000
+You can combine it
+
+00:11:31.000 --> 00:11:32.000
+And write a statement
+
+00:11:32.000 --> 00:11:33.000
+I will tell you
+
+00:11:33.000 --> 00:11:34.000
+But I will not worry about it
+
+00:11:34.000 --> 00:11:36.000
+What I will do now
+
+00:11:36.000 --> 00:11:37.000
+I will uncomment this line
+
+00:11:37.000 --> 00:11:38.000
+And I will run it
+
+00:11:38.000 --> 00:11:39.000
+And you see
+
+00:11:39.000 --> 00:11:40.000
+This line
+
+00:11:40.000 --> 00:11:41.000
+Which has run
+
+00:11:41.000 --> 00:11:42.000
+It did not give an error
+
+00:11:42.000 --> 00:11:43.000
+Why did not give an error
+
+00:11:43.000 --> 00:11:44.000
+Because now
+
+00:11:44.000 --> 00:11:45.000
+It had a function
+
+00:11:45.000 --> 00:11:46.000
+Which was called
+
+00:11:46.000 --> 00:11:47.000
+Setter
+
+00:11:47.000 --> 00:11:48.000
+Now it will set it
+
+00:11:48.000 --> 00:11:49.000
+And if I
+
+00:11:49.000 --> 00:11:50.000
+Print a message
+
+00:11:50.000 --> 00:11:51.000
+Print
+
+00:11:51.000 --> 00:11:53.000
+Setting now
+
+00:11:53.000 --> 00:11:54.000
+Do something like this
+
+00:11:54.000 --> 00:11:55.000
+See
+
+00:11:55.000 --> 00:11:56.000
+As soon as I set it
+
+00:11:56.000 --> 00:11:57.000
+It is printing
+
+00:11:57.000 --> 00:11:58.000
+Now if I print it by mistake
+
+00:11:58.000 --> 00:11:59.000
+Hindustani
+
+00:11:59.000 --> 00:12:00.000
+Not by mistake
+
+00:12:00.000 --> 00:12:01.000
+Print it
+
+00:12:01.000 --> 00:12:02.000
+Hindustani
+
+00:12:02.000 --> 00:12:03.000
+Self dot F name
+
+00:12:03.000 --> 00:12:04.000
+Then what will it tell me
+
+00:12:04.000 --> 00:12:05.000
+It will tell me
+
+00:12:05.000 --> 00:12:06.000
+As soon as I will show you
+
+00:12:06.000 --> 00:12:07.000
+This is telling
+
+00:12:07.000 --> 00:12:08.000
+And I will do L name
+
+00:12:08.000 --> 00:12:09.000
+So what will it tell
+
+00:12:09.000 --> 00:12:10.000
+Then it will tell
+
+00:12:10.000 --> 00:12:11.000
+That
+
+00:12:11.000 --> 00:12:12.000
+And if I will write
+
+00:12:12.000 --> 00:12:13.000
+E-mail here
+
+00:12:13.000 --> 00:12:14.000
+Then what will it tell
+
+00:12:14.000 --> 00:12:15.000
+It will tell
+
+00:12:15.000 --> 00:12:16.000
+That
+
+00:12:16.000 --> 00:12:17.000
+And if I will write
+
+00:12:17.000 --> 00:12:18.000
+E-mail here
+
+00:12:18.000 --> 00:12:19.000
+Then
+
+00:12:19.000 --> 00:12:20.000
+What will it tell me
+
+00:12:20.000 --> 00:12:21.000
+Then it will tell me
+
+00:12:21.000 --> 00:12:22.000
+This dot
+
+00:12:22.000 --> 00:12:23.000
+That
+
+00:12:23.000 --> 00:12:24.000
+So it has changed
+
+00:12:24.000 --> 00:12:25.000
+Self dot first name
+
+00:12:25.000 --> 00:12:26.000
+Self dot L name
+
+00:12:26.000 --> 00:12:27.000
+So this is our
+
+00:12:27.000 --> 00:12:28.000
+Setter
+
+00:12:28.000 --> 00:12:29.000
+Now believe me
+
+00:12:29.000 --> 00:12:30.000
+I want
+
+00:12:30.000 --> 00:12:31.000
+I have made an email
+
+00:12:31.000 --> 00:12:32.000
+I don't want it now
+
+00:12:32.000 --> 00:12:34.000
+I want to delete it
+
+00:12:34.000 --> 00:12:35.000
+So how will I delete it
+
+00:12:35.000 --> 00:12:36.000
+To delete
+
+00:12:36.000 --> 00:12:37.000
+I will have to make a
+
+00:12:37.000 --> 00:12:38.000
+Deleter
+
+00:12:38.000 --> 00:12:39.000
+Now how will I make a
+
+00:12:39.000 --> 00:12:40.000
+Deleter
+
+00:12:40.000 --> 00:12:41.000
+Now believe me
+
+00:12:41.000 --> 00:12:42.000
+I will delete it
+
+00:12:42.000 --> 00:12:43.000
+I will write
+
+00:12:43.000 --> 00:12:44.000
+Del
+
+00:12:44.000 --> 00:12:45.000
+And I will write
+
+00:12:45.000 --> 00:12:46.000
+Self dot
+
+00:12:46.000 --> 00:12:47.000
+E-mail
+
+00:12:47.000 --> 00:12:48.000
+Self dot
+
+00:12:48.000 --> 00:12:49.000
+E-mail
+
+00:12:49.000 --> 00:12:50.000
+Self dot
+
+00:12:50.000 --> 00:12:51.000
+E-mail
+
+00:12:51.000 --> 00:12:52.000
+Self dot
+
+00:12:52.000 --> 00:12:53.000
+E-mail
+
+00:12:53.000 --> 00:12:54.000
+How will I run
+
+00:12:54.000 --> 00:12:55.000
+I will throw this on error
+
+00:12:55.000 --> 00:12:56.000
+It will say
+
+00:12:56.000 --> 00:12:57.000
+Can't delete attribute
+
+00:12:57.000 --> 00:12:58.000
+Wait a minute
+
+00:12:58.000 --> 00:12:59.000
+I will make it as a Deleter
+
+00:12:59.000 --> 00:13:00.000
+Whenever I am writing
+
+00:13:00.000 --> 00:13:01.000
+This statement
+
+00:13:01.000 --> 00:13:02.000
+Delete
+
+00:13:02.000 --> 00:13:04.000
+So what it is doing
+
+00:13:04.000 --> 00:13:05.000
+To delete it
+
+00:13:05.000 --> 00:13:06.000
+It is looking for a
+
+00:13:06.000 --> 00:13:07.000
+Deleter
+
+00:13:07.000 --> 00:13:08.000
+That is not there
+
+00:13:08.000 --> 00:13:09.000
+So let's make that
+
+00:13:09.000 --> 00:13:10.000
+So I'm going to
+
+00:13:10.000 --> 00:13:11.000
+Make a Deleter
+
+00:13:11.000 --> 00:13:12.000
+First I will put
+
+00:13:12.000 --> 00:13:13.000
+Decorator
+
+00:13:13.000 --> 00:13:14.000
+Here I will write
+
+00:13:14.000 --> 00:13:15.000
+E-mail dot
+
+00:13:15.000 --> 00:13:16.000
+De-le-ter
+
+00:13:16.000 --> 00:13:21.000
+For example, I will do def email and then
+what I will do here, what I will delete
+
+00:13:21.000 --> 00:13:26.000
+We do not delete in object oriented
+programming, we set none
+
+00:13:26.000 --> 00:13:34.438
+So I will do self.fname, self.fname is
+equal to none and self.lname is equal to
+
+00:13:34.438 --> 00:13:35.000
+none
+
+00:13:35.000 --> 00:13:40.714
+So I will do this much and as soon as I
+will run it, it will run and it will
+
+00:13:40.714 --> 00:13:41.114
+delete
+
+00:13:41.124 --> 00:13:43.909
+Now if I will do
+print-industani-supporter.email, then what
+
+00:13:43.909 --> 00:13:45.000
+will happen here
+
+00:13:45.000 --> 00:13:49.000
+Now if I will try to run it, it will say
+none.nunnetcodevidary.com
+
+00:13:49.000 --> 00:13:52.000
+Which I don't want, I don't want it to
+look like none.nun
+
+00:13:52.000 --> 00:14:00.526
+So I will do my work, I will go to my
+property, I will write if self.fname or
+
+00:14:00.526 --> 00:14:01.000
+self.lname
+
+00:14:01.000 --> 00:14:07.000
+Equals to equals to none and I will write
+self.fname equals to equals to none
+
+00:14:07.000 --> 00:14:13.000
+Then what will it do here, return, it will
+do email is not set
+
+00:14:13.000 --> 00:14:15.000
+So it will not show
+none.nunnetcodevidary.com
+
+00:14:15.000 --> 00:14:18.000
+Now if I will run it, it will say email is
+not set
+
+00:14:18.000 --> 00:14:20.000
+Please set it using setter
+
+00:14:20.000 --> 00:14:26.400
+So I can do it like this, if I will run
+it, it will say email is not set
+
+00:14:26.400 --> 00:14:27.400
+Please set it using setter
+
+00:14:27.400 --> 00:14:30.400
+So I will summarize you here because I
+have told you
+
+00:14:30.400 --> 00:14:33.400
+First we made an object named
+industani-supporter
+
+00:14:33.400 --> 00:14:35.400
+Then we made an object called Nikhil Raj
+Pandey
+
+00:14:35.400 --> 00:14:38.400
+I have not used Nikhil Raj Pandey's object
+
+00:14:38.400 --> 00:14:40.400
+You can comment about it, I have made two
+objects
+
+00:14:40.400 --> 00:14:42.400
+In case if I need it, I can use it
+
+00:14:42.400 --> 00:14:45.400
+After that I printed the email of
+industani-supporter
+
+00:14:45.400 --> 00:14:48.400
+Which is industani.supporter from
+codevidary.com
+
+00:14:48.400 --> 00:14:51.400
+How it was printed, it happened by putting
+my property decorator
+
+00:14:51.400 --> 00:14:53.400
+To make the email function
+
+00:14:53.400 --> 00:14:55.400
+So first we will check if it is none.nun
+
+00:14:55.400 --> 00:14:57.400
+If it is none, then what will happen
+
+00:14:57.400 --> 00:14:59.400
+Then it will return that it is not email
+set
+
+00:14:59.400 --> 00:15:00.400
+You can set it
+
+00:15:00.400 --> 00:15:04.400
+If I return self.fname.self.lname at
+codevidary.com
+
+00:15:04.400 --> 00:15:06.400
+So this is my statement
+
+00:15:06.400 --> 00:15:08.400
+Print industani-supporter.email
+
+00:15:08.400 --> 00:15:10.400
+It will print it, which it has done
+
+00:15:10.400 --> 00:15:13.400
+After that I made
+industani-supporter.fname in US
+
+00:15:13.400 --> 00:15:15.400
+And as soon as I changed my fname
+
+00:15:15.400 --> 00:15:17.400
+So my email has also changed
+
+00:15:17.400 --> 00:15:20.400
+I have printed it, now it is us.supporter
+at codevidary.com
+
+00:15:20.400 --> 00:15:23.400
+First it was industani.supporter at
+codevidary.com
+
+00:15:23.400 --> 00:15:26.400
+Now I have changed the
+industani.supporter.email
+
+00:15:26.400 --> 00:15:28.400
+So I wanted my self.fname and self.lname
+
+00:15:28.400 --> 00:15:31.400
+To be changed for the industani-supporter
+object
+
+00:15:31.400 --> 00:15:34.400
+So for this object my first name and last
+name
+
+00:15:34.400 --> 00:15:35.400
+Both have changed
+
+00:15:35.400 --> 00:15:36.400
+Which I have shown you here
+
+00:15:36.400 --> 00:15:38.400
+Printing the industani-supporter.email
+
+00:15:38.400 --> 00:15:40.400
+If I print you fname
+
+00:15:40.400 --> 00:15:42.400
+Then it will show this
+
+00:15:42.400 --> 00:15:44.400
+As you can see here
+
+00:15:44.400 --> 00:15:46.400
+I had told you this earlier
+
+00:15:46.400 --> 00:15:47.400
+Then I made a deleter
+
+00:15:47.400 --> 00:15:48.400
+And I told you that
+
+00:15:48.400 --> 00:15:50.400
+When I will delete the industani-supporter
+
+00:15:50.400 --> 00:15:52.400
+The email which I made
+
+00:15:52.400 --> 00:15:54.400
+With the help of property decorator
+
+00:15:54.400 --> 00:15:55.400
+Then what will happen
+
+00:15:55.400 --> 00:15:57.400
+So I handle that with the help of the
+deleter
+
+00:15:57.400 --> 00:16:00.400
+So I made a decorator called email.deleter
+
+00:16:00.400 --> 00:16:02.400
+And what did I do?
+
+00:16:02.400 --> 00:16:04.400
+I set the self.fname and self.lname
+
+00:16:04.400 --> 00:16:06.400
+After that as soon as I print
+
+00:16:06.400 --> 00:16:08.400
+The industani-supporter.email
+
+00:16:08.400 --> 00:16:10.400
+Because self.fname and self.lname
+
+00:16:10.400 --> 00:16:11.400
+Both are none
+
+00:16:11.400 --> 00:16:12.400
+So it will say that
+
+00:16:12.400 --> 00:16:13.400
+Return email is not set
+
+00:16:13.400 --> 00:16:14.400
+Please set it using setter
+
+00:16:14.400 --> 00:16:16.400
+So if you also set it after this
+
+00:16:16.400 --> 00:16:18.400
+Suppose you do something like this
+
+00:16:18.400 --> 00:16:20.400
+industani.supporter is equal to this
+
+00:16:20.400 --> 00:16:22.400
+And this time I will write
+
+00:16:22.400 --> 00:16:23.400
+Harry
+
+00:16:23.400 --> 00:16:25.400
+And here I will write
+
+00:16:25.400 --> 00:16:26.400
+Perry
+
+00:16:26.400 --> 00:16:27.400
+So Katy Perry's brother
+
+00:16:27.400 --> 00:16:28.400
+Harry Perry
+
+00:16:28.400 --> 00:16:30.400
+And now as soon as I will run it
+
+00:16:30.400 --> 00:16:32.400
+Then you will see
+
+00:16:32.400 --> 00:16:34.400
+Harry.perry at codevisary.com
+
+00:16:34.400 --> 00:16:36.400
+So this was our
+
+00:16:36.400 --> 00:16:38.400
+Getters, setter and property decorator
+
+00:16:38.400 --> 00:16:39.400
+I hope you will understand
+
+00:16:39.400 --> 00:16:41.400
+And you will understand
+
+00:16:41.400 --> 00:16:43.400
+The object-oriented programming
+
+00:16:43.400 --> 00:16:45.400
+I will request you
+
+00:16:45.400 --> 00:16:46.400
+In this video
+
+00:16:46.400 --> 00:16:47.400
+I have given you
+
+00:16:47.400 --> 00:16:49.400
+Two small tasks
+
+00:16:49.400 --> 00:16:51.400
+And I have told you
+
+00:16:51.400 --> 00:16:52.400
+Do them
+
+00:16:52.400 --> 00:16:53.400
+And I have told you the answers
+
+00:16:53.400 --> 00:16:54.400
+In the video
+
+00:16:54.400 --> 00:16:55.400
+And this will show
+
+00:16:55.400 --> 00:16:56.400
+How seriously you are doing it
+
+00:16:56.400 --> 00:16:58.400
+Although the way I see the comment
+
+00:16:58.400 --> 00:16:59.400
+Is full
+
+00:16:59.400 --> 00:17:00.400
+So you are
+
+00:17:00.400 --> 00:17:01.400
+Seriously learning it
+
+00:17:01.400 --> 00:17:03.400
+So this course
+
+00:17:03.400 --> 00:17:05.400
+I will complete it soon
+
+00:17:05.400 --> 00:17:07.400
+And as soon as I upload the video
+
+00:17:07.400 --> 00:17:09.400
+This course should end very soon
+
+00:17:09.400 --> 00:17:11.400
+So do not worry about the end of this
+course
+
+00:17:11.400 --> 00:17:13.400
+You have seen 62 videos
+
+00:17:13.400 --> 00:17:14.400
+So far
+
+00:17:14.400 --> 00:17:16.400
+In fact I have uploaded more
+
+00:17:16.400 --> 00:17:17.400
+If you like this video
+
+00:17:17.400 --> 00:17:18.400
+Then do like it
+
+00:17:18.400 --> 00:17:19.400
+And subscribe to the channel
+
+00:17:19.400 --> 00:17:20.400
+Do it
+
+00:17:20.400 --> 00:17:21.400
+And if you
+
+00:17:21.400 --> 00:17:22.400
+Don't want to miss any video
+
+00:17:22.400 --> 00:17:24.400
+Hit the bell icon from this channel
+
+00:17:24.400 --> 00:17:25.400
+So thank you so much guys
+
+00:17:25.400 --> 00:17:26.400
+For watching this video
+
+00:17:26.400 --> 00:17:28.400
+And I will see you next time

@@ -1,0 +1,2040 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.360
+As you all know, I gave you an exercise a
+few days back
+
+00:00:03.360 --> 00:00:06.860
+And I told you guys that I want to print
+Starbatter
+
+00:00:06.860 --> 00:00:11.200
+Guys, I am very sick of it, so if I have
+an issue in my voice, please forgive me
+
+00:00:11.200 --> 00:00:13.960
+And I will start making a solution for it
+
+00:00:13.960 --> 00:00:16.200
+For example, I have written 1st, 2nd, 3rd
+
+00:00:16.200 --> 00:00:19.800
+Thank you all for listening to me, gaming
+expert 2nd and 3rd
+
+00:00:19.800 --> 00:00:23.100
+After that, I have written using for loop,
+we can print Starbatter
+
+00:00:23.100 --> 00:00:24.900
+You are right Aman Pawar
+
+00:00:24.900 --> 00:00:28.100
+But you all have to tell me how to print
+it
+
+00:00:28.200 --> 00:00:30.700
+The first answer is from Yasir Mahmood
+
+00:00:30.700 --> 00:00:34.200
+And from Yasir Mahmood, I had told him
+that you can write his name
+
+00:00:34.200 --> 00:00:36.100
+And he has written his name, very good
+
+00:00:36.100 --> 00:00:40.000
+Because it is an exercise 4 solution, I
+will write the exercise 4 one here
+
+00:00:40.000 --> 00:00:43.800
+Now, I have told you guys that it is not
+possible
+
+00:00:43.800 --> 00:00:47.500
+So here, how many rows you want to print
+or type 1 or 0
+
+00:00:47.500 --> 00:00:52.100
+So, after that type 1 or 0, so here an
+error is coming, here the print
+
+00:00:52.100 --> 00:00:54.000
+Come on, I will ignore it, okay
+
+00:00:54.000 --> 00:00:56.100
+Now I will run it
+
+00:00:56.100 --> 00:00:58.200
+So here it is written, how many rows you
+want to print
+
+00:00:58.200 --> 00:01:00.000
+So I want to print 3 rows
+
+00:01:00.000 --> 00:01:03.300
+If I print 1 here, then 3 rows are printed
+like this
+
+00:01:03.300 --> 00:01:05.100
+This time I will try from 0
+
+00:01:05.100 --> 00:01:06.900
+How many rows you want to print
+
+00:01:06.900 --> 00:01:11.000
+4 and this time I will write 0, so this is
+the wrong print
+
+00:01:11.000 --> 00:01:14.400
+So, it's okay, he used the third argument
+of the range
+
+00:01:14.400 --> 00:01:16.700
+I have not told you the third argument of
+the range
+
+00:01:16.700 --> 00:01:20.100
+So because Yasir Mahmood's program did not
+give the right answer
+
+00:01:20.100 --> 00:01:23.676
+He had also printed an empty print here,
+which I removed, which was giving an error
+
+00:01:23.676 --> 00:01:24.076
+here
+
+00:01:24.086 --> 00:01:25.700
+I will consider it again
+
+00:01:25.800 --> 00:01:28.800
+What will he do with this print? He has
+done n is equal to null here
+
+00:01:28.800 --> 00:01:31.200
+So I will print it once again for his 0
+
+00:01:31.200 --> 00:01:34.900
+Sorry, I have printed 0 rows, I am sorry
+
+00:01:34.900 --> 00:01:36.600
+How many rows you want to print? 5
+
+00:01:36.600 --> 00:01:39.700
+And this time I run it for 0, so his
+vector pattern has been printed
+
+00:01:39.700 --> 00:01:43.500
+So, whenever I copy the comment from
+YouTube, there is an extra character
+
+00:01:43.500 --> 00:01:44.700
+I have to remove it
+
+00:01:44.700 --> 00:01:46.500
+So sorry, you are a winner
+
+00:01:46.500 --> 00:01:49.500
+And here I love you
+
+00:01:49.500 --> 00:01:51.300
+I will write the winner here
+
+00:01:51.300 --> 00:01:54.300
+So Yasir Mahmood has become the winner of
+our contest this time
+
+00:01:54.300 --> 00:01:59.100
+But first of all, Yasir Mahmood brother,
+you should try to win
+
+00:01:59.100 --> 00:02:01.800
+You should print your comment, I will talk
+to you after that
+
+00:02:01.800 --> 00:02:04.800
+So I will tell you what Yasir Mahmood
+brother has done here
+
+00:02:04.800 --> 00:02:08.300
+He has simply done that, first of all, he
+has done that
+
+00:02:08.300 --> 00:02:12.000
+How many rows do you want to print? He has
+asked for 1 or 0
+
+00:02:12.000 --> 00:02:17.727
+If he has typed it in the bool, as I had
+told you, then if the new equals to equals
+
+00:02:17.727 --> 00:02:18.300
+to true
+
+00:02:18.300 --> 00:02:20.500
+Then he has run a for loop
+
+00:02:20.500 --> 00:02:22.600
+And he has run a for loop from 1
+
+00:02:22.600 --> 00:02:24.500
+All the rows are plus 1
+
+00:02:24.500 --> 00:02:25.400
+What will happen with that?
+
+00:02:25.400 --> 00:02:28.300
+When he runs the plus 1, then this row
+will run
+
+00:02:28.300 --> 00:02:29.500
+He will print the same rows
+
+00:02:29.500 --> 00:02:31.900
+Now, he has to print so many stars in
+every row
+
+00:02:31.900 --> 00:02:34.000
+He has run a J variable for that
+
+00:02:34.000 --> 00:02:38.100
+Then he has run a for loop from 1 to 1
+
+00:02:38.100 --> 00:02:42.200
+And after doing this, he has simply
+printed the star
+
+00:02:42.200 --> 00:02:44.600
+And is equal to he has given a space
+
+00:02:44.600 --> 00:02:47.800
+That is, when the next star will be
+printed, then there will be only one space
+
+00:02:47.800 --> 00:02:50.600
+So you see, he has printed a star and then
+he has printed a space
+
+00:02:50.600 --> 00:02:52.800
+Then he has printed a star space
+
+00:02:52.800 --> 00:02:55.000
+So in this way, he has handled this for
+loop
+
+00:02:55.000 --> 00:02:57.000
+After that, as soon as he is coming out of
+this for loop
+
+00:02:57.000 --> 00:02:58.800
+Then he has put a blank print statement
+
+00:02:58.800 --> 00:03:00.900
+Now what will this blank print statement
+do?
+
+00:03:00.900 --> 00:03:03.300
+Now this blank print statement simply
+won't do anything
+
+00:03:03.300 --> 00:03:05.000
+It won't print anything, but
+
+00:03:05.000 --> 00:03:07.800
+But after that, whatever print will come
+after that, the new line will come
+
+00:03:07.800 --> 00:03:09.600
+So he has made a very cleverly program
+
+00:03:09.600 --> 00:03:13.200
+And I will say that there is no harm in
+it, their program is absolutely good
+
+00:03:13.200 --> 00:03:18.200
+Similarly, he has taken the new equals to
+equals to false in the elef
+
+00:03:18.200 --> 00:03:21.200
+He has run the loop from 1 to 0
+
+00:03:21.200 --> 00:03:22.400
+And he has taken a reverse step
+
+00:03:22.400 --> 00:03:26.400
+So I will tell you, I will show you by
+printing this for loop
+
+00:03:26.400 --> 00:03:28.000
+I and run it
+
+00:03:28.000 --> 00:03:30.400
+And here if I write 4 and 0
+
+00:03:30.400 --> 00:03:33.800
+Sorry, if I write 4 and 0 here
+
+00:03:33.800 --> 00:03:35.500
+So see, 4, 3, 2, 1 is running
+
+00:03:35.500 --> 00:03:37.400
+So if I give a minus for argument in this
+
+00:03:37.400 --> 00:03:39.200
+And in the range, I write the reverse
+
+00:03:39.200 --> 00:03:40.400
+I write 1 to 0
+
+00:03:40.400 --> 00:03:41.000
+Then what is this?
+
+00:03:41.000 --> 00:03:43.000
+He starts counting the reverse
+
+00:03:43.000 --> 00:03:44.200
+So I have used the same
+
+00:03:44.200 --> 00:03:46.000
+I will remove the print from here
+
+00:03:46.000 --> 00:03:49.000
+Similarly, he has run the loop from 1 to 1
+
+00:03:49.000 --> 00:03:50.600
+And he has printed the star
+
+00:03:50.600 --> 00:03:53.000
+Because we have turned this loop upside
+down
+
+00:03:53.000 --> 00:03:55.000
+This time the pattern will be printed
+upside down
+
+00:03:55.000 --> 00:03:56.600
+So it is very good, Mr. Yasir
+
+00:03:56.600 --> 00:03:58.600
+You have enjoyed it
+
+00:03:58.600 --> 00:04:01.600
+Now the next comment is from Karan
+Chaudhary
+
+00:04:01.600 --> 00:04:02.600
+So what will I do?
+
+00:04:02.600 --> 00:04:04.600
+First of all, I will copy it
+
+00:04:04.600 --> 00:04:06.400
+And he has taken a different approach
+
+00:04:06.400 --> 00:04:07.800
+So here we will see that
+
+00:04:07.800 --> 00:04:09.200
+What has he approached
+
+00:04:09.200 --> 00:04:10.400
+I will run it here
+
+00:04:10.400 --> 00:04:15.200
+But before running it, I will remove the
+character from the jeep
+
+00:04:15.400 --> 00:04:17.400
+Now see here, he is asking how much he
+wants to print
+
+00:04:17.400 --> 00:04:18.900
+I want to print 4
+
+00:04:18.900 --> 00:04:20.400
+Now if I do 1
+
+00:04:20.400 --> 00:04:21.400
+So he has come like this
+
+00:04:21.400 --> 00:04:22.900
+He has come here for 4 days
+
+00:04:22.900 --> 00:04:24.900
+And if I write 4
+
+00:04:24.900 --> 00:04:26.400
+If I write 5, I will write 0
+
+00:04:26.400 --> 00:04:28.400
+And you see, his reverse star pattern has
+come here
+
+00:04:28.400 --> 00:04:30.400
+So he has made a very good star pattern
+
+00:04:30.400 --> 00:04:32.400
+If we talk about what he has used
+
+00:04:32.400 --> 00:04:33.400
+So the simple thing is that
+
+00:04:33.400 --> 00:04:34.900
+First of all, what he has done
+
+00:04:34.900 --> 00:04:36.900
+The same work which Mr. Yasir had done
+
+00:04:36.900 --> 00:04:38.900
+After that, what he has taken the bool
+value
+
+00:04:38.900 --> 00:04:41.900
+1 for true and 0 for false
+
+00:04:41.900 --> 00:04:43.900
+Now as soon as we do true
+
+00:04:43.900 --> 00:04:46.400
+Simply, his follow-up goes on
+
+00:04:46.400 --> 00:04:49.400
+Here I would like to give a suggestion
+
+00:04:49.400 --> 00:04:52.400
+See, if I say 4 and 1
+
+00:04:52.400 --> 00:04:54.900
+Then he is giving 4 here
+
+00:04:54.900 --> 00:04:56.400
+If I remove it
+
+00:04:56.400 --> 00:04:58.400
+That is, these two statements are
+redundant
+
+00:04:58.400 --> 00:05:00.400
+He has written pattern is equal to true
+
+00:05:00.400 --> 00:05:02.400
+And then he said that if the pattern is
+like this
+
+00:05:02.400 --> 00:05:04.400
+So if I remove it simply
+
+00:05:04.400 --> 00:05:07.400
+And keep only this for loop in this if
+
+00:05:07.400 --> 00:05:09.400
+Then you will see what will happen
+
+00:05:09.400 --> 00:05:11.400
+Even then this will be printed
+
+00:05:11.400 --> 00:05:13.400
+Similarly, I can remove these two from
+here
+
+00:05:13.400 --> 00:05:16.900
+And it is very clear that why I removed it
+
+00:05:16.900 --> 00:05:18.900
+And if you do not understand, I will tell
+you again
+
+00:05:18.900 --> 00:05:20.900
+What he did simply
+
+00:05:20.900 --> 00:05:22.900
+First of all, I will show you and prove
+
+00:05:22.900 --> 00:05:24.900
+That he will print the same way
+
+00:05:24.900 --> 00:05:26.900
+If I write here
+
+00:05:26.900 --> 00:05:29.900
+5 and 0, then he has printed the opposite
+
+00:05:29.900 --> 00:05:31.900
+So this will be the only program in this
+line
+
+00:05:31.900 --> 00:05:32.900
+And this is a better program
+
+00:05:32.900 --> 00:05:34.900
+The previous program which Mr. Yasir had
+made
+
+00:05:34.900 --> 00:05:36.900
+So Karan Chaudhary, you had made a good
+program
+
+00:05:36.900 --> 00:05:38.900
+But the pattern is equal to true
+
+00:05:38.900 --> 00:05:40.900
+After that you said if pattern
+
+00:05:40.900 --> 00:05:42.900
+So you need to do pattern is equal to true
+
+00:05:42.900 --> 00:05:44.900
+Then you can directly print for loop
+
+00:05:44.900 --> 00:05:46.900
+I hope you are understanding
+
+00:05:46.900 --> 00:05:50.900
+And you will improve your upcoming
+programs with the input
+
+00:05:50.900 --> 00:05:52.900
+So you can do like this
+
+00:05:52.900 --> 00:05:54.900
+And the logic of the rest is very similar
+
+00:05:54.900 --> 00:05:57.900
+He has printed star multiplied by int of i
+
+00:05:57.900 --> 00:05:59.900
+And tell me one more thing
+
+00:05:59.900 --> 00:06:01.900
+There is no need to do int of i
+
+00:06:01.900 --> 00:06:02.900
+Just i
+
+00:06:02.900 --> 00:06:03.900
+It is an integer
+
+00:06:03.900 --> 00:06:05.900
+There is no need to do int of i
+
+00:06:05.900 --> 00:06:06.900
+Simply you do i
+
+00:06:06.900 --> 00:06:08.900
+I will show you the program
+
+00:06:08.900 --> 00:06:09.900
+I will run it
+
+00:06:09.900 --> 00:06:10.900
+Stop and rerun
+
+00:06:10.900 --> 00:06:12.900
+If I do 4 and 1
+
+00:06:12.900 --> 00:06:14.900
+So it has been printed
+
+00:06:14.900 --> 00:06:16.900
+And I have clicked on the debug
+
+00:06:16.900 --> 00:06:17.900
+What do I do?
+
+00:06:17.900 --> 00:06:19.900
+If I have done here
+
+00:06:19.900 --> 00:06:20.900
+5 and 0
+
+00:06:20.900 --> 00:06:22.900
+Then you see he has printed the opposite
+
+00:06:22.900 --> 00:06:24.900
+So he has not written two things
+
+00:06:24.900 --> 00:06:26.900
+One is he has done typecast in int
+
+00:06:26.900 --> 00:06:28.900
+Then you do typecast
+
+00:06:28.900 --> 00:06:30.900
+When you have to do any integer
+
+00:06:30.900 --> 00:06:31.900
+With typecast string
+
+00:06:31.900 --> 00:06:33.900
+Or you have to do typecast
+
+00:06:33.900 --> 00:06:35.900
+In some integer
+
+00:06:35.900 --> 00:06:36.900
+In string
+
+00:06:36.900 --> 00:06:37.900
+You have to convert
+
+00:06:37.900 --> 00:06:38.900
+Already because for loop
+
+00:06:38.900 --> 00:06:39.900
+What is its type
+
+00:06:39.900 --> 00:06:40.900
+Its type is integer
+
+00:06:40.900 --> 00:06:42.900
+When we do i in range
+
+00:06:42.900 --> 00:06:44.900
+Then the output of i
+
+00:06:44.900 --> 00:06:45.900
+That is already integer
+
+00:06:45.900 --> 00:06:47.900
+So what is the need of typecasting
+
+00:06:47.900 --> 00:06:50.900
+I hope you have taken my input
+
+00:06:50.900 --> 00:06:51.900
+Positively
+
+00:06:51.900 --> 00:06:52.900
+And here is your love
+
+00:06:52.900 --> 00:06:54.900
+And from the next part
+
+00:06:54.900 --> 00:06:56.900
+I need your comment
+
+00:06:56.900 --> 00:06:58.900
+Now let's come to the
+
+00:06:58.900 --> 00:07:00.900
+Uvraj Singh Balibas case
+
+00:07:00.900 --> 00:07:02.900
+What do you say
+
+00:07:02.900 --> 00:07:03.900
+In solution
+
+00:07:03.900 --> 00:07:04.900
+So this is the solution
+
+00:07:04.900 --> 00:07:05.900
+Karan Chaudhary
+
+00:07:05.900 --> 00:07:07.900
+Which I am going to give
+
+00:07:07.900 --> 00:07:09.900
+So I will comment it like this
+
+00:07:09.900 --> 00:07:11.900
+And I will come a little down
+
+00:07:11.900 --> 00:07:13.900
+And I will give this to you in the
+description
+
+00:07:13.900 --> 00:07:15.900
+Now I will check here
+
+00:07:15.900 --> 00:07:17.900
+Uvraj Singh comes only
+
+00:07:17.900 --> 00:07:19.900
+Cricut or program also comes
+
+00:07:19.900 --> 00:07:21.900
+I will press 4
+
+00:07:21.900 --> 00:07:23.900
+But my friend
+
+00:07:23.900 --> 00:07:25.900
+If I write 5
+
+00:07:25.900 --> 00:07:26.900
+Then you are doing the opposite
+
+00:07:26.900 --> 00:07:27.900
+So you have done it
+
+00:07:27.900 --> 00:07:29.900
+If it is divisible
+
+00:07:29.900 --> 00:07:30.900
+Then you have done it
+
+00:07:30.900 --> 00:07:31.900
+And if it is not divisible
+
+00:07:31.900 --> 00:07:33.900
+When you have to do like this
+
+00:07:33.900 --> 00:07:34.900
+Like I told you
+
+00:07:34.900 --> 00:07:35.900
+Uvraj brother
+
+00:07:35.900 --> 00:07:36.900
+You need to read the question
+
+00:07:36.900 --> 00:07:37.900
+Don't mind it
+
+00:07:37.900 --> 00:07:39.900
+But you just read the question
+
+00:07:39.900 --> 00:07:40.900
+And after reading
+
+00:07:40.900 --> 00:07:42.900
+Even is equal to true or is equal to false
+
+00:07:42.900 --> 00:07:43.900
+You didn't have to do false
+
+00:07:43.900 --> 00:07:45.900
+You had to take input from the user
+
+00:07:45.900 --> 00:07:47.900
+And you had to print it
+
+00:07:47.900 --> 00:07:48.900
+Mr. Beast game
+
+00:07:48.900 --> 00:07:49.900
+I have written thanks
+
+00:07:49.900 --> 00:07:51.900
+Keep it up
+
+00:07:51.900 --> 00:07:52.900
+After that
+
+00:07:52.900 --> 00:07:53.900
+Where is the program
+
+00:07:53.900 --> 00:07:54.900
+Where is the program
+
+00:07:54.900 --> 00:07:55.900
+Then Ram Krishan
+
+00:07:55.900 --> 00:07:57.900
+You don't reply to the comment
+
+00:07:57.900 --> 00:07:59.900
+And there are many people
+
+00:07:59.900 --> 00:08:00.900
+Who do this comment
+
+00:08:00.900 --> 00:08:01.900
+And I don't reply
+
+00:08:01.900 --> 00:08:02.900
+So let me tell you
+
+00:08:02.900 --> 00:08:04.900
+The reason for my reply
+
+00:08:04.900 --> 00:08:06.900
+Is that the queue is always running
+
+00:08:06.900 --> 00:08:08.900
+As many people have commented
+
+00:08:08.900 --> 00:08:10.900
+I come up from their reply
+
+00:08:10.900 --> 00:08:12.900
+So give me some time
+
+00:08:12.900 --> 00:08:13.900
+I have reached you
+
+00:08:13.900 --> 00:08:14.900
+Ram Krishan
+
+00:08:14.900 --> 00:08:15.900
+And in the next video
+
+00:08:15.900 --> 00:08:16.900
+You will comment
+
+00:08:16.900 --> 00:08:17.900
+Thank you very much
+
+00:08:17.900 --> 00:08:18.900
+You have contacted
+
+00:08:18.900 --> 00:08:19.900
+I will contact you soon
+
+00:08:19.900 --> 00:08:21.900
+But I will run the program
+
+00:08:21.900 --> 00:08:23.900
+And I will just run it
+
+00:08:23.900 --> 00:08:25.900
+And I will run it
+
+00:08:25.900 --> 00:08:27.900
+And see what happens in the program
+
+00:08:27.900 --> 00:08:29.900
+As soon as I will run the program
+
+00:08:29.900 --> 00:08:31.900
+Number of rows
+
+00:08:31.900 --> 00:08:32.900
+The program is asking
+
+00:08:32.900 --> 00:08:33.900
+You have written 4
+
+00:08:33.900 --> 00:08:34.900
+If I will write 1
+
+00:08:34.900 --> 00:08:35.900
+Then I made it like this
+
+00:08:35.900 --> 00:08:37.900
+And if I write 5 here
+
+00:08:37.900 --> 00:08:38.900
+And write 0
+
+00:08:38.900 --> 00:08:39.900
+Then I have come down
+
+00:08:39.900 --> 00:08:41.900
+You have made a good program
+
+00:08:41.900 --> 00:08:43.900
+By fixing the spelling of invalid
+
+00:08:43.900 --> 00:08:45.900
+Let's see what they have done
+
+00:08:45.900 --> 00:08:47.900
+It is written a little big
+
+00:08:47.900 --> 00:08:48.900
+And why did you try
+
+00:08:48.900 --> 00:08:49.900
+Friends, why did you try
+
+00:08:49.900 --> 00:08:51.900
+You didn't need to try
+
+00:08:51.900 --> 00:08:53.900
+You tried
+
+00:08:53.900 --> 00:08:54.900
+If n is equal to this
+
+00:08:54.900 --> 00:08:55.900
+Then accept
+
+00:08:55.900 --> 00:08:56.900
+Exceptional
+
+00:08:56.900 --> 00:08:57.900
+Come on
+
+00:08:57.900 --> 00:08:58.900
+They did a good job
+
+00:08:58.900 --> 00:08:59.900
+They did a very good job
+
+00:08:59.900 --> 00:09:00.900
+They needed to try
+
+00:09:00.900 --> 00:09:01.900
+That if I have written
+
+00:09:01.900 --> 00:09:02.900
+R
+
+00:09:02.900 --> 00:09:03.900
+They are printing invalid input
+
+00:09:03.900 --> 00:09:05.900
+I will take it back
+
+00:09:05.900 --> 00:09:06.900
+You needed to try
+
+00:09:06.900 --> 00:09:08.900
+You did a very good job
+
+00:09:08.900 --> 00:09:10.900
+And you are a good example
+
+00:09:10.900 --> 00:09:12.900
+Of what I am making videos
+
+00:09:12.900 --> 00:09:13.900
+You are learning it
+
+00:09:13.900 --> 00:09:14.900
+I have tried it
+
+00:09:14.900 --> 00:09:15.900
+And I know you used it
+
+00:09:15.900 --> 00:09:16.900
+So this is an appreciation
+
+00:09:16.900 --> 00:09:17.900
+That I want to give you
+
+00:09:17.900 --> 00:09:18.900
+For this
+
+00:09:18.900 --> 00:09:19.900
+I am going to give you a like
+
+00:09:19.900 --> 00:09:20.900
+With a hurt
+
+00:09:20.900 --> 00:09:22.900
+Because in your comment
+
+00:09:22.900 --> 00:09:23.900
+That is the thing
+
+00:09:23.900 --> 00:09:25.900
+You should get a like
+
+00:09:25.900 --> 00:09:26.900
+Now I will see
+
+00:09:26.900 --> 00:09:27.900
+What have you done
+
+00:09:27.900 --> 00:09:28.900
+You took n input
+
+00:09:28.900 --> 00:09:29.900
+Then you took b input
+
+00:09:29.900 --> 00:09:30.900
+So you said
+
+00:09:30.900 --> 00:09:31.900
+If b becomes 0
+
+00:09:31.900 --> 00:09:32.900
+Then you did something
+
+00:09:32.900 --> 00:09:33.900
+And if b becomes 1
+
+00:09:33.900 --> 00:09:34.900
+Then you did something
+
+00:09:34.900 --> 00:09:35.900
+So it is very good
+
+00:09:35.900 --> 00:09:36.900
+You did the same
+
+00:09:36.900 --> 00:09:37.900
+You used the while loop
+
+00:09:37.900 --> 00:09:38.900
+And you said
+
+00:09:38.900 --> 00:09:39.900
+Print
+
+00:09:39.900 --> 00:09:40.900
+Go
+
+00:09:40.900 --> 00:09:41.900
+Star multiplied by count
+
+00:09:41.900 --> 00:09:42.900
+Until the count
+
+00:09:42.900 --> 00:09:43.900
+N
+
+00:09:43.900 --> 00:09:44.900
+So once you
+
+00:09:44.900 --> 00:09:45.900
+You ran the loop straight
+
+00:09:45.900 --> 00:09:46.900
+Once you ran the loop upside down
+
+00:09:46.900 --> 00:09:47.900
+Once you started
+
+00:09:47.900 --> 00:09:48.900
+From 0
+
+00:09:48.900 --> 00:09:49.900
+Count is equal to 0
+
+00:09:49.900 --> 00:09:50.900
+You increased it
+
+00:09:50.900 --> 00:09:51.900
+After that
+
+00:09:51.900 --> 00:09:52.900
+You started the count
+
+00:09:52.900 --> 00:09:53.900
+From N
+
+00:09:53.900 --> 00:09:54.900
+Decrease it
+
+00:09:54.900 --> 00:09:55.900
+So this is also a good approach
+
+00:09:55.900 --> 00:09:56.900
+And it is very good
+
+00:09:56.900 --> 00:09:57.900
+You did it
+
+00:09:57.900 --> 00:09:58.900
+I want to give you an input
+
+00:09:58.900 --> 00:09:59.900
+That you didn't need to continue
+
+00:09:59.900 --> 00:10:00.900
+Because continue
+
+00:10:00.900 --> 00:10:01.900
+What do you do?
+
+00:10:01.900 --> 00:10:02.900
+Continue
+
+00:10:02.900 --> 00:10:03.900
+You put it in the end of the while
+
+00:10:03.900 --> 00:10:04.900
+In the end of the while
+
+00:10:04.900 --> 00:10:05.900
+It will continue
+
+00:10:05.900 --> 00:10:07.900
+So this is a redundant statement
+
+00:10:07.900 --> 00:10:08.900
+What you have written
+
+00:10:08.900 --> 00:10:09.900
+So I will show you
+
+00:10:09.900 --> 00:10:10.900
+That your program
+
+00:10:10.900 --> 00:10:11.900
+Will go on without continuing
+
+00:10:11.900 --> 00:10:13.900
+So if I do 4-0
+
+00:10:13.900 --> 00:10:14.900
+Then see
+
+00:10:14.900 --> 00:10:15.900
+It is printing
+
+00:10:15.900 --> 00:10:16.900
+And along with that
+
+00:10:16.900 --> 00:10:17.900
+If I do 6-1
+
+00:10:17.900 --> 00:10:18.900
+Then see
+
+00:10:18.900 --> 00:10:19.900
+It is printing upside down
+
+00:10:19.900 --> 00:10:20.900
+So here
+
+00:10:20.900 --> 00:10:21.900
+Continue
+
+00:10:21.900 --> 00:10:22.900
+And the break video
+
+00:10:22.900 --> 00:10:23.900
+You should see it again
+
+00:10:23.900 --> 00:10:24.900
+You should not understand the chain
+
+00:10:24.900 --> 00:10:25.900
+And if you had written it wrong
+
+00:10:25.900 --> 00:10:27.900
+Then I have corrected it
+
+00:10:27.900 --> 00:10:28.900
+So thank you so much
+
+00:10:28.900 --> 00:10:29.900
+For submitting the program
+
+00:10:29.900 --> 00:10:30.900
+And let's move on to
+
+00:10:30.900 --> 00:10:32.900
+Deepak Tiwari's program
+
+00:10:32.900 --> 00:10:33.900
+Deepak Tiwari brother
+
+00:10:33.900 --> 00:10:34.900
+He had commented on me
+
+00:10:34.900 --> 00:10:36.900
+That I had put this solution
+
+00:10:36.900 --> 00:10:38.900
+In the last video
+
+00:10:38.900 --> 00:10:40.900
+And you did not take my name
+
+00:10:40.900 --> 00:10:42.900
+But I did not get
+
+00:10:42.900 --> 00:10:43.900
+The comment
+
+00:10:43.900 --> 00:10:44.900
+Deepak
+
+00:10:44.900 --> 00:10:45.900
+But
+
+00:10:45.900 --> 00:10:47.900
+Forgive me
+
+00:10:47.900 --> 00:10:48.900
+I skipped your comment
+
+00:10:48.900 --> 00:10:49.900
+But I show
+
+00:10:49.900 --> 00:10:50.900
+All the comments
+
+00:10:50.900 --> 00:10:51.900
+I do
+
+00:10:51.900 --> 00:10:52.900
+What I will do next time
+
+00:10:52.900 --> 00:10:54.900
+I will see the spam filter
+
+00:10:54.900 --> 00:10:55.900
+I will see
+
+00:10:55.900 --> 00:10:56.900
+Who is commenting on this spam
+
+00:10:56.900 --> 00:10:57.900
+And I will correct them
+
+00:10:57.900 --> 00:10:58.900
+But for now
+
+00:10:58.900 --> 00:10:59.900
+I run your program
+
+00:10:59.900 --> 00:11:00.900
+And put
+
+00:11:00.900 --> 00:11:01.900
+Here
+
+00:11:01.900 --> 00:11:02.900
+After 5 years
+
+00:11:02.900 --> 00:11:03.900
+I put 1
+
+00:11:03.900 --> 00:11:04.900
+See
+
+00:11:04.900 --> 00:11:05.900
+You did it straight
+
+00:11:05.900 --> 00:11:06.900
+If I put 5 and 0
+
+00:11:06.900 --> 00:11:07.900
+Then I will expect
+
+00:11:07.900 --> 00:11:08.900
+That it is the opposite pattern
+
+00:11:08.900 --> 00:11:09.900
+Which is coming
+
+00:11:09.900 --> 00:11:10.900
+Your logic
+
+00:11:10.900 --> 00:11:11.900
+Is exactly the same
+
+00:11:11.900 --> 00:11:12.900
+Which is of our winner
+
+00:11:12.900 --> 00:11:13.900
+Brother Yasir
+
+00:11:13.900 --> 00:11:15.900
+So it is the exact same logic
+
+00:11:15.900 --> 00:11:16.900
+You did the same
+
+00:11:16.900 --> 00:11:17.900
+Which Yasir did
+
+00:11:17.900 --> 00:11:18.900
+So here
+
+00:11:18.900 --> 00:11:19.900
+I will move on
+
+00:11:19.900 --> 00:11:20.900
+In the next comment
+
+00:11:20.900 --> 00:11:21.900
+And I will give you a heart
+
+00:11:21.900 --> 00:11:22.900
+And along with that
+
+00:11:22.900 --> 00:11:23.900
+Nikhil Raj Pandey
+
+00:11:23.900 --> 00:11:24.900
+That is an Indian supporter
+
+00:11:24.900 --> 00:11:25.900
+Will say
+
+00:11:25.900 --> 00:11:26.900
+If something is not right
+
+00:11:26.900 --> 00:11:27.900
+Make a little mistake
+
+00:11:27.900 --> 00:11:28.900
+I am sorry
+
+00:11:28.900 --> 00:11:29.900
+Because I am now
+
+00:11:29.900 --> 00:11:30.900
+12 years old
+
+00:11:30.900 --> 00:11:32.900
+Which I
+
+00:11:32.900 --> 00:11:33.900
+Am a little less
+
+00:11:33.900 --> 00:11:35.900
+Brother this is not an excuse
+
+00:11:35.900 --> 00:11:36.900
+If you are 12 years old
+
+00:11:36.900 --> 00:11:37.900
+Then don't take an excuse
+
+00:11:37.900 --> 00:11:38.900
+In your life
+
+00:11:38.900 --> 00:11:39.900
+I don't want to make this video
+
+00:11:39.900 --> 00:11:40.900
+Motivational video
+
+00:11:40.900 --> 00:11:41.900
+I am not saying
+
+00:11:41.900 --> 00:11:42.900
+If you are 12 years old
+
+00:11:42.900 --> 00:11:43.900
+Then you forgive
+
+00:11:43.900 --> 00:11:44.900
+I mean
+
+00:11:44.900 --> 00:11:45.900
+You don't make
+
+00:11:45.900 --> 00:11:46.900
+And your mistakes
+
+00:11:46.900 --> 00:11:47.900
+I will forgive
+
+00:11:47.900 --> 00:11:48.900
+You see
+
+00:11:48.900 --> 00:11:49.900
+You have to go ahead
+
+00:11:49.900 --> 00:11:50.900
+If you have to go ahead
+
+00:11:50.900 --> 00:11:51.900
+Then you have to do everything
+
+00:11:51.900 --> 00:11:52.900
+At the age of 12
+
+00:11:52.900 --> 00:11:53.900
+Which is 24, 25, 28, 30
+
+00:11:53.900 --> 00:11:54.900
+35 years old
+
+00:11:54.900 --> 00:11:55.900
+That is the difference
+
+00:11:55.900 --> 00:11:56.900
+You will be able to create
+
+00:11:56.900 --> 00:11:57.900
+So if you take an excuse
+
+00:11:57.900 --> 00:11:58.900
+From now on
+
+00:11:58.900 --> 00:11:59.900
+That I am 12 years old
+
+00:11:59.900 --> 00:12:00.900
+And my mistakes
+
+00:12:00.900 --> 00:12:01.900
+Will not work
+
+00:12:01.900 --> 00:12:03.900
+So what do I do
+
+00:12:03.900 --> 00:12:04.900
+Here
+
+00:12:04.900 --> 00:12:05.900
+Don't market your age
+
+00:12:05.900 --> 00:12:07.900
+No matter
+
+00:12:07.900 --> 00:12:08.900
+Whether it is 20 years old
+
+00:12:08.900 --> 00:12:09.900
+Whether it is 23 years old
+
+00:12:09.900 --> 00:12:10.900
+Whether it is 24 years old
+
+00:12:10.900 --> 00:12:11.900
+Whether it is 50 years old
+
+00:12:11.900 --> 00:12:12.900
+Why not
+
+00:12:12.900 --> 00:12:13.900
+Don't show your age
+
+00:12:13.900 --> 00:12:14.900
+I am so small
+
+00:12:14.900 --> 00:12:15.900
+I am saying more
+
+00:12:15.900 --> 00:12:16.900
+Maybe
+
+00:12:16.900 --> 00:12:17.900
+I am your
+
+00:12:17.900 --> 00:12:18.900
+Code of star
+
+00:12:18.900 --> 00:12:20.900
+How many times do you want
+
+00:12:20.900 --> 00:12:21.900
+To print star pattern
+
+00:12:21.900 --> 00:12:22.900
+4
+
+00:12:22.900 --> 00:12:23.900
+And 1 for decreasing
+
+00:12:23.900 --> 00:12:24.900
+1
+
+00:12:24.900 --> 00:12:25.900
+So
+
+00:12:25.900 --> 00:12:26.900
+Star pattern
+
+00:12:26.900 --> 00:12:27.900
+In decreasing
+
+00:12:27.900 --> 00:12:28.900
+You made it
+
+00:12:28.900 --> 00:12:29.900
+1, 2, 3, 4
+
+00:12:29.900 --> 00:12:30.900
+Now if I
+
+00:12:30.900 --> 00:12:31.900
+Assume
+
+00:12:31.900 --> 00:12:32.900
+Stop and Deer
+
+00:12:32.900 --> 00:12:33.900
+If I
+
+00:12:33.900 --> 00:12:34.900
+Assume
+
+00:12:34.900 --> 00:12:35.900
+I do 6
+
+00:12:35.900 --> 00:12:36.900
+If I do 0
+
+00:12:36.900 --> 00:12:37.900
+Then
+
+00:12:37.900 --> 00:12:38.900
+Your
+
+00:12:38.900 --> 00:12:39.900
+Straight
+
+00:12:39.900 --> 00:12:40.900
+1, 2, 3, 4, 5, 6
+
+00:12:40.900 --> 00:12:41.900
+So your program
+
+00:12:41.900 --> 00:12:42.900
+I see
+
+00:12:42.900 --> 00:12:43.900
+What you have done
+
+00:12:43.900 --> 00:12:44.900
+You have
+
+00:12:44.900 --> 00:12:45.900
+In this video
+
+00:12:45.900 --> 00:12:46.900
+In this program
+
+00:12:46.900 --> 00:12:47.900
+Sorry
+
+00:12:47.900 --> 00:12:48.900
+First print
+
+00:12:48.900 --> 00:12:49.900
+A lot of tabs
+
+00:12:49.900 --> 00:12:50.900
+Code of star
+
+00:12:50.900 --> 00:12:51.900
+Q for quit
+
+00:12:51.900 --> 00:12:52.900
+You wrote
+
+00:12:52.900 --> 00:12:53.900
+I haven't pressed
+
+00:12:53.900 --> 00:12:54.900
+Now
+
+00:12:54.900 --> 00:12:55.900
+I see
+
+00:12:55.900 --> 00:12:56.900
+No one is getting
+
+00:12:56.900 --> 00:12:57.900
+Quit
+
+00:12:57.900 --> 00:12:58.900
+So
+
+00:12:58.900 --> 00:12:59.900
+You have made
+
+00:12:59.900 --> 00:13:00.900
+Interactive program
+
+00:13:00.900 --> 00:13:01.900
+Very good
+
+00:13:01.900 --> 00:13:02.900
+Program
+
+00:13:02.900 --> 00:13:03.900
+Over is equal to
+
+00:13:03.900 --> 00:13:04.900
+False
+
+00:13:04.900 --> 00:13:05.900
+You have done
+
+00:13:05.900 --> 00:13:06.900
+As long as
+
+00:13:06.900 --> 00:13:07.900
+Program
+
+00:13:07.900 --> 00:13:08.900
+Over falls
+
+00:13:08.900 --> 00:13:09.900
+Now
+
+00:13:09.900 --> 00:13:10.900
+This will
+
+00:13:10.900 --> 00:13:11.900
+Keep going
+
+00:13:11.900 --> 00:13:12.900
+If
+
+00:13:12.900 --> 00:13:13.900
+Q
+
+00:13:13.900 --> 00:13:14.900
+If
+
+00:13:14.900 --> 00:13:15.900
+Q
+
+00:13:15.900 --> 00:13:16.900
+Input
+
+00:13:16.900 --> 00:13:17.900
+Then
+
+00:13:17.900 --> 00:13:18.900
+This
+
+00:13:18.900 --> 00:13:19.900
+False
+
+00:13:19.900 --> 00:13:20.900
+But
+
+00:13:20.900 --> 00:13:21.900
+You have
+
+00:13:21.900 --> 00:13:23.900
+I will tell you very soon
+
+00:13:23.900 --> 00:13:24.900
+You will understand
+
+00:13:24.900 --> 00:13:25.900
+In fact
+
+00:13:25.900 --> 00:13:26.900
+You have
+
+00:13:27.900 --> 00:13:28.900
+Increased it
+
+00:13:28.900 --> 00:13:29.900
+Then you have
+
+00:13:29.900 --> 00:13:30.900
+A function
+
+00:13:30.900 --> 00:13:31.900
+Convert to
+
+00:13:31.900 --> 00:13:32.900
+Very good
+
+00:13:32.900 --> 00:13:33.900
+After that
+
+00:13:33.900 --> 00:13:34.900
+You have
+
+00:13:34.900 --> 00:13:35.900
+Input
+
+00:13:35.900 --> 00:13:36.900
+So you have
+
+00:13:36.900 --> 00:13:37.900
+Handled
+
+00:13:37.900 --> 00:13:38.900
+Invalid input
+
+00:13:38.900 --> 00:13:39.900
+Case
+
+00:13:39.900 --> 00:13:40.900
+Else
+
+00:13:40.900 --> 00:13:41.900
+You have
+
+00:13:41.900 --> 00:13:42.900
+You can
+
+00:13:42.900 --> 00:13:43.900
+Be done
+
+00:13:43.900 --> 00:13:44.900
+But it
+
+00:13:44.900 --> 00:13:45.900
+Become
+
+00:13:45.900 --> 00:13:46.900
+Complex
+
+00:13:46.900 --> 00:13:47.900
+If
+
+00:13:47.900 --> 00:13:48.900
+You do
+
+00:13:48.900 --> 00:13:49.900
+This
+
+00:13:49.900 --> 00:13:50.900
+So
+
+00:13:50.900 --> 00:13:51.900
+You have
+
+00:13:51.900 --> 00:13:52.900
+Very good
+
+00:13:52.900 --> 00:13:53.900
+And
+
+00:13:53.900 --> 00:13:54.900
+Exactly
+
+00:13:54.900 --> 00:13:55.900
+You have
+
+00:13:55.900 --> 00:13:56.900
+Very good
+
+00:13:56.900 --> 00:13:57.900
+Program
+
+00:13:57.900 --> 00:13:58.900
+And
+
+00:13:58.900 --> 00:13:59.900
+Exactly
+
+00:13:59.900 --> 00:14:00.900
+If
+
+00:14:00.900 --> 00:14:01.900
+If
+
+00:14:01.900 --> 00:14:02.900
+If
+
+00:14:02.900 --> 00:14:03.900
+If
+
+00:14:03.900 --> 00:14:04.900
+If
+
+00:14:04.900 --> 00:14:05.900
+If
+
+00:14:05.900 --> 00:14:06.900
+If
+
+00:14:06.900 --> 00:14:07.900
+If
+
+00:14:07.900 --> 00:14:08.900
+If
+
+00:14:08.900 --> 00:14:09.900
+If
+
+00:14:09.900 --> 00:14:10.900
+If
+
+00:14:10.900 --> 00:14:11.900
+If
+
+00:14:11.900 --> 00:14:12.900
+If
+
+00:14:12.900 --> 00:14:13.900
+If
+
+00:14:13.900 --> 00:14:14.900
+If
+
+00:14:14.900 --> 00:14:15.900
+If
+
+00:14:15.900 --> 00:14:16.900
+If
+
+00:14:16.900 --> 00:14:17.900
+If
+
+00:14:17.900 --> 00:14:18.900
+If
+
+00:14:18.900 --> 00:14:19.900
+If
+
+00:14:19.900 --> 00:14:20.900
+If
+
+00:14:20.900 --> 00:14:21.900
+If
+
+00:14:21.900 --> 00:14:22.900
+If
+
+00:14:22.900 --> 00:14:23.900
+If
+
+00:14:23.900 --> 00:14:24.900
+If
+
+00:14:24.900 --> 00:14:25.900
+If
+
+00:14:25.900 --> 00:14:26.900
+If
+
+00:14:26.900 --> 00:14:27.900
+If
+
+00:14:27.900 --> 00:14:28.900
+If
+
+00:14:28.900 --> 00:14:29.900
+If
+
+00:14:29.900 --> 00:14:30.900
+If
+
+00:14:30.900 --> 00:14:31.900
+If
+
+00:14:31.900 --> 00:14:32.900
+If
+
+00:14:32.900 --> 00:14:33.900
+If
+
+00:14:33.900 --> 00:14:34.900
+If
+
+00:14:34.900 --> 00:14:35.900
+If
+
+00:14:35.900 --> 00:14:36.900
+If
+
+00:14:36.900 --> 00:14:37.900
+If
+
+00:14:37.900 --> 00:14:38.900
+If
+
+00:14:38.900 --> 00:14:39.900
+If
+
+00:14:39.900 --> 00:14:40.900
+If
+
+00:14:40.900 --> 00:14:41.900
+If
+
+00:14:41.900 --> 00:14:42.900
+If
+
+00:14:42.900 --> 00:14:43.900
+If
+
+00:14:43.900 --> 00:14:44.900
+If
+
+00:14:44.900 --> 00:14:45.900
+If
+
+00:14:45.900 --> 00:14:46.900
+If
+
+00:14:46.900 --> 00:14:47.900
+If
+
+00:14:47.900 --> 00:14:53.178
+If I do 1, then this is 1, 2, you have
+given a new line and character extra, but
+
+00:14:53.178 --> 00:14:58.733
+again, I will forgive you, I will try my
+best to do your program, and if I do 5 was
+
+00:14:58.733 --> 00:15:02.900
+0, 5 was 0, then it is the opposite, so
+your program is very good.
+
+00:15:02.900 --> 00:15:06.633
+The point is that print backslash and if
+you don't write here, then also it should
+
+00:15:06.633 --> 00:15:09.900
+work according to me, but exactly the same
+logic, so it is very good.
+
+00:15:09.900 --> 00:15:17.627
+With this, we have done all the comments,
+now here I have left one comment, and I
+
+00:15:17.627 --> 00:15:24.900
+don't want Khadim Hussain Bhai to mislead
+me, so I will read his comment as well.
+
+00:15:25.900 --> 00:15:28.900
+After this, I will see that I have not
+mislead any other comment.
+
+00:15:28.900 --> 00:15:33.100
+A is equal to end input, he has inputted,
+then he has inputted boolean variable,
+
+00:15:33.100 --> 00:15:35.900
+then he has written a function, which is
+very good.
+
+00:15:35.900 --> 00:15:39.900
+So writing a function is a very good
+practice, and I believe it very well.
+
+00:15:39.900 --> 00:15:42.900
+He has written a crisp program, very good,
+he gets a like as well.
+
+00:15:42.900 --> 00:15:46.757
+Along with that, he gets a heart, but here
+I had to give a like to the Indian
+
+00:15:46.757 --> 00:15:48.900
+supporter as well, he was checking that I
+didn't forget.
+
+00:15:49.900 --> 00:15:55.500
+And after that, he has written a very
+crisp program, and he has said that star
+
+00:15:55.500 --> 00:15:56.900
+pattern A and B.
+
+00:15:56.900 --> 00:16:03.020
+Now what is A and B? A is the first
+argument of star function, which is the
+
+00:16:03.020 --> 00:16:05.900
+number of lines, how many lines are
+printed.
+
+00:16:05.900 --> 00:16:07.900
+After that, there is another argument,
+boolean variable.
+
+00:16:07.900 --> 00:16:11.764
+So these two arguments have been taken,
+and after that he has said that if B is
+
+00:16:11.764 --> 00:16:12.900
+true, then what will happen?
+
+00:16:12.900 --> 00:16:19.233
+Then C is equal to 1, from 1 it will
+start, C, and while loop it will print the
+
+00:16:19.233 --> 00:16:19.900
+star pattern.
+
+00:16:19.900 --> 00:16:23.900
+But if this doesn't happen, then C1 won't
+happen, then what will happen?
+
+00:16:23.900 --> 00:16:27.971
+Then the while loop will go on till 1 is
+greater than 0, and 1 will go down, that
+
+00:16:27.971 --> 00:16:29.900
+is, it will print the star pattern upside
+down.
+
+00:16:29.900 --> 00:16:31.900
+So you have made a very good program.
+
+00:16:31.900 --> 00:16:35.650
+I have given you a like and heart, that is
+why I give this like and heart, because
+
+00:16:35.650 --> 00:16:36.900
+their programs are a little unique.
+
+00:16:36.900 --> 00:16:40.900
+So that's why I have finished all the
+comments section of this video.
+
+00:16:40.900 --> 00:16:44.900
+There are 121 people who have viewed it,
+it's very good.
+
+00:16:44.900 --> 00:16:47.900
+And I am very happy if you watch my
+videos.
+
+00:16:47.900 --> 00:16:50.900
+And there are a lot of shares in this
+video.
+
+00:16:50.900 --> 00:16:54.900
+But as long as you are watching it, there
+shouldn't be any problem.
+
+00:16:54.900 --> 00:17:00.900
+But I would like to say that you should
+reach these videos to more people.
+
+00:17:00.900 --> 00:17:04.900
+Because if you reach these videos to more
+people, then I will reach you.
+
+00:17:04.900 --> 00:17:08.900
+I will bring more courses like this for
+you.
+
+00:17:08.900 --> 00:17:10.900
+So for now, that's all in this video.
+
+00:17:10.900 --> 00:17:12.900
+In the upcoming videos, we will see more
+concepts.
+
+00:17:12.900 --> 00:17:14.900
+We will see more quizzes.
+
+00:17:14.900 --> 00:17:15.900
+We will do projects.
+
+00:17:15.900 --> 00:17:18.900
+So if you have not pressed the bell icon
+in this video.
+
+00:17:18.900 --> 00:17:20.900
+So don't just press the bell icon.
+
+00:17:20.900 --> 00:17:22.900
+Just press the bell icon.
+
+00:17:22.900 --> 00:17:27.900
+If you want to continue this course, then
+press the bell icon.
+
+00:17:27.900 --> 00:17:28.900
+A lot of people have not pressed it.
+
+00:17:28.900 --> 00:17:33.637
+And I am seeing that more than 50%, that
+is 60% of the people who are watching this
+
+00:17:33.637 --> 00:17:34.037
+video.
+
+00:17:34.047 --> 00:17:36.900
+My YouTube analytics says that you have
+not subscribed the channel.
+
+00:17:36.900 --> 00:17:40.900
+So if you have not subscribed the channel,
+then please subscribe.
+
+00:17:40.900 --> 00:17:43.900
+If you are watching this series, then
+please subscribe the channel.
+
+00:17:43.900 --> 00:17:45.900
+So that's all for now.
+
+00:17:45.900 --> 00:17:47.900
+Thank you so much for watching this video.
+
+00:17:47.900 --> 00:17:49.900
+And I will see you next time.

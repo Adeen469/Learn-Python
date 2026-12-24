@@ -1,0 +1,1533 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.659
+So guys, now it's time to make a solution
+for our previous questions, i.e. our
+
+00:00:04.659 --> 00:00:05.280
+practice problem
+
+00:00:05.280 --> 00:00:08.480
+Many of you have given it a solution and I
+will give a shoutout to all of you in this
+
+00:00:08.480 --> 00:00:08.880
+video
+
+00:00:08.890 --> 00:00:17.006
+I will open this video first and then we
+will see what was the problem and how we
+
+00:00:17.006 --> 00:00:18.400
+can solve it
+
+00:00:18.400 --> 00:00:22.160
+So I will sort it out according to the
+newest first case
+
+00:00:22.160 --> 00:00:25.360
+I have given the problem statement in the
+description
+
+00:00:25.360 --> 00:00:27.840
+You can click on it and reach there
+
+00:00:27.920 --> 00:00:31.520
+And look here, our problem statement has
+been opened
+
+00:00:31.520 --> 00:00:34.000
+I had said your age in 20-90
+
+00:00:34.000 --> 00:00:36.160
+Now I will do it here, I will right click
+here
+
+00:00:36.160 --> 00:00:41.040
+I will make a new folder here and after
+making a new folder, I will name it
+
+00:00:41.040 --> 00:00:43.600
+What is the name of it here?
+
+00:00:43.600 --> 00:00:47.040
+Python Course Practice
+
+00:00:47.040 --> 00:00:50.480
+And what I will do in this is I will open
+Visual Studio Code
+
+00:00:50.480 --> 00:00:52.080
+So what will I do to do that?
+
+00:00:52.080 --> 00:00:54.080
+I have clicked on Shift and right clicked
+
+00:00:54.240 --> 00:00:59.120
+And I am writing Code Dot
+
+00:00:59.120 --> 00:01:02.320
+So the Visual Studio Code will be opened
+in this folder
+
+00:01:02.320 --> 00:01:06.080
+So Code Dot and my Visual Studio Code will
+be opened here
+
+00:01:06.080 --> 00:01:10.000
+So all these things, I will tell you in
+some other video
+
+00:01:10.000 --> 00:01:13.120
+Wait for the video of Visual Studio Code
+
+00:01:13.120 --> 00:01:16.000
+Wait a little longer and I will tell you
+soon
+
+00:01:16.000 --> 00:01:20.000
+I will close it, my old project is open
+
+00:01:20.000 --> 00:01:21.600
+Now I will enlarge it a little
+
+00:01:21.600 --> 00:01:25.840
+And after enlarging it, I will make a new
+file here
+
+00:01:25.840 --> 00:01:28.000
+I will name it Main.py
+
+00:01:28.000 --> 00:01:31.440
+After making Main.py, I will open the
+problem statement
+
+00:01:31.440 --> 00:01:33.840
+And after opening the problem statement, I
+will write here
+
+00:01:33.840 --> 00:01:36.640
+So first of all, you have to take input
+from a user
+
+00:01:36.640 --> 00:01:40.240
+So you will write here, or you will write
+here
+
+00:01:40.240 --> 00:01:44.160
+Year, age, that is, year or age is equal
+to input
+
+00:01:44.160 --> 00:01:48.160
+And after that you will write here that
+what is your age
+
+00:01:48.160 --> 00:01:51.120
+What is your age?
+
+00:01:51.680 --> 00:01:54.960
+Year of birth
+
+00:01:54.960 --> 00:01:56.960
+So is this age or year of birth?
+
+00:01:56.960 --> 00:01:58.960
+This is what you have to detect here
+
+00:01:58.960 --> 00:02:00.960
+I will tell you how to detect it
+
+00:02:00.960 --> 00:02:02.960
+You will write here that if
+
+00:02:02.960 --> 00:02:06.400
+You write here, I will use a simple check
+
+00:02:06.400 --> 00:02:09.840
+If it is age, then if it is less than 125
+
+00:02:09.840 --> 00:02:11.840
+Then I will write here
+
+00:02:11.840 --> 00:02:13.840
+Year age is greater
+
+00:02:13.840 --> 00:02:15.840
+Is less than 125
+
+00:02:17.840 --> 00:02:19.840
+Then what will happen?
+
+00:02:19.840 --> 00:02:21.840
+Is age is equal to true
+
+00:02:21.840 --> 00:02:25.380
+And
+
+00:02:25.380 --> 00:02:27.380
+What will I do here?
+
+00:02:29.380 --> 00:02:31.380
+Else, I will lift it
+
+00:02:31.380 --> 00:02:35.380
+I will write here that input
+
+00:02:35.380 --> 00:02:37.380
+If someone is alive today, when will it be
+born?
+
+00:02:37.380 --> 00:02:39.380
+It will be born here, around 1900
+
+00:02:39.380 --> 00:02:41.380
+So I will say that at least
+
+00:02:41.380 --> 00:02:43.380
+This is my year age
+
+00:02:43.380 --> 00:02:47.380
+If it is greater than 1920
+
+00:02:47.380 --> 00:02:49.380
+Let's say 1900
+
+00:02:49.380 --> 00:02:51.380
+What will happen then?
+
+00:02:51.380 --> 00:02:53.380
+So is age is equal to
+
+00:02:53.380 --> 00:02:55.380
+Is age is equal to false
+
+00:02:55.380 --> 00:02:57.380
+Is age is equal to
+
+00:02:57.380 --> 00:02:59.380
+True
+
+00:02:59.380 --> 00:03:01.380
+So I am making a very trivial program here
+
+00:03:01.380 --> 00:03:03.380
+And I am making this program here
+
+00:03:03.380 --> 00:03:05.380
+As per the easy case
+
+00:03:05.380 --> 00:03:07.380
+I have made extra variables here
+
+00:03:07.380 --> 00:03:09.380
+But I am making this program
+
+00:03:09.380 --> 00:03:11.380
+As per the easy category
+
+00:03:11.380 --> 00:03:13.380
+And how can you modify it?
+
+00:03:13.380 --> 00:03:15.380
+You can tell me in the comment
+
+00:03:15.380 --> 00:03:17.380
+Now if you know
+
+00:03:17.380 --> 00:03:19.380
+Else, what will I do here?
+
+00:03:19.380 --> 00:03:21.380
+Else, I will write here
+
+00:03:21.380 --> 00:03:23.380
+Print
+
+00:03:23.380 --> 00:03:25.380
+There was some problem
+
+00:03:25.380 --> 00:03:27.380
+With your
+
+00:03:27.380 --> 00:03:29.380
+Age
+
+00:03:29.380 --> 00:03:31.380
+Year of birth
+
+00:03:31.380 --> 00:03:33.380
+So I will say that in your age and year of
+birth
+
+00:03:33.380 --> 00:03:35.380
+There is some problem, so fix it
+
+00:03:35.380 --> 00:03:37.380
+I will write something like this
+
+00:03:37.380 --> 00:03:39.380
+And here I will exit the program
+
+00:03:39.380 --> 00:03:41.380
+So the program gets exited
+
+00:03:41.380 --> 00:03:43.380
+This is what I have told you in my Python
+course
+
+00:03:43.380 --> 00:03:45.380
+Once we have
+
+00:03:45.380 --> 00:03:47.380
+This year of birth
+
+00:03:47.380 --> 00:03:49.380
+So what will I do here?
+
+00:03:49.380 --> 00:03:51.380
+I will write here that
+
+00:03:51.380 --> 00:03:53.380
+If he told you
+
+00:03:53.380 --> 00:03:55.380
+Age
+
+00:03:55.380 --> 00:03:57.380
+If he told you
+
+00:03:57.380 --> 00:03:59.380
+Age
+
+00:03:59.380 --> 00:04:01.380
+Then what should you do?
+
+00:04:01.380 --> 00:04:03.380
+Convert that age to year
+
+00:04:03.380 --> 00:04:05.380
+For example, if someone told you
+
+00:04:05.380 --> 00:04:07.380
+One year of age
+
+00:04:07.380 --> 00:04:09.380
+So what should you do?
+
+00:04:09.380 --> 00:04:11.380
+The current year
+
+00:04:11.380 --> 00:04:13.380
+From 2019
+
+00:04:13.380 --> 00:04:15.380
+So what will be year
+
+00:04:15.380 --> 00:04:17.380
+Year is equal to
+
+00:04:17.380 --> 00:04:19.380
+Year is equal to
+
+00:04:19.380 --> 00:04:21.380
+Year age is equal to
+
+00:04:21.380 --> 00:04:23.380
+2019 minus year age
+
+00:04:23.380 --> 00:04:25.380
+So our year age
+
+00:04:25.380 --> 00:04:27.380
+Has been converted to year
+
+00:04:27.380 --> 00:04:29.380
+Now we can easily tell our user
+
+00:04:29.380 --> 00:04:31.380
+When he will be 100 years old
+
+00:04:31.380 --> 00:04:33.380
+So we have told
+
+00:04:33.380 --> 00:04:35.380
+Which year he was born
+
+00:04:35.380 --> 00:04:37.380
+What we will do
+
+00:04:37.380 --> 00:04:39.380
+We will add 100 in it
+
+00:04:39.380 --> 00:04:41.380
+So I will write here
+
+00:04:41.380 --> 00:04:43.380
+Again
+
+00:04:43.380 --> 00:04:45.380
+I will use an abstract
+
+00:04:45.380 --> 00:04:47.380
+You will be
+
+00:04:47.380 --> 00:04:49.380
+I will write here
+
+00:04:49.380 --> 00:04:51.380
+You will be 100 years old
+
+00:04:51.380 --> 00:04:53.380
+In
+
+00:04:53.380 --> 00:04:55.380
+And I will write here
+
+00:04:55.380 --> 00:04:57.380
+Which year
+
+00:04:57.380 --> 00:04:59.380
+Year age plus 100
+
+00:04:59.380 --> 00:05:01.380
+You will be here
+
+00:05:01.380 --> 00:05:03.380
+You are 100 years old
+
+00:05:03.380 --> 00:05:05.380
+So I have done it simply
+
+00:05:05.380 --> 00:05:07.380
+Let's run it and see
+
+00:05:07.380 --> 00:05:09.380
+I will press the run button
+
+00:05:09.380 --> 00:05:11.380
+I have taken the configuration
+
+00:05:11.380 --> 00:05:13.380
+I have installed an extension
+
+00:05:13.380 --> 00:05:15.380
+First I have installed the visual studio
+code
+
+00:05:15.380 --> 00:05:17.380
+Anyway I will tell you
+
+00:05:17.380 --> 00:05:19.380
+How I did it
+
+00:05:19.380 --> 00:05:21.380
+But I have done it in a syntax
+
+00:05:21.380 --> 00:05:23.380
+And I have not put the condition in elif
+
+00:05:23.380 --> 00:05:25.380
+So I will write in elif
+
+00:05:25.380 --> 00:05:27.380
+That year age
+
+00:05:27.380 --> 00:05:29.380
+What should I write
+
+00:05:29.380 --> 00:05:31.380
+I should write the condition in elif
+
+00:05:31.380 --> 00:05:33.380
+Because I have done it
+
+00:05:33.380 --> 00:05:35.380
+So I will write like this
+
+00:05:35.380 --> 00:05:37.380
+I will run it
+
+00:05:37.380 --> 00:05:39.380
+So it says what is your age
+
+00:05:39.380 --> 00:05:41.380
+Year of birth
+
+00:05:41.380 --> 00:05:43.380
+I have written 1
+
+00:05:43.380 --> 00:05:45.380
+Not supported
+
+00:05:45.380 --> 00:05:47.380
+I will have to typecast it in int
+
+00:05:47.380 --> 00:05:49.380
+Because I am taking integer
+
+00:05:49.380 --> 00:05:51.380
+So I will run it
+
+00:05:51.380 --> 00:05:53.380
+As soon as I will run
+
+00:05:53.380 --> 00:05:55.380
+As soon as I will do it
+
+00:05:55.380 --> 00:05:57.380
+My age is 1
+
+00:05:57.380 --> 00:05:59.380
+You will be 100 years old
+
+00:05:59.380 --> 00:06:01.380
+2118
+
+00:06:01.380 --> 00:06:03.380
+So it has been 100 years
+
+00:06:03.380 --> 00:06:05.380
+So it was born in 2018
+
+00:06:05.380 --> 00:06:07.380
+You will be 100 years old
+
+00:06:07.380 --> 00:06:09.380
+Now I have talked about some error
+handling
+
+00:06:09.380 --> 00:06:11.380
+So I will handle it
+
+00:06:11.380 --> 00:06:13.380
+I will save this program
+
+00:06:13.380 --> 00:06:15.380
+And I have talked about error handling
+
+00:06:15.380 --> 00:06:17.380
+You are not yet born
+
+00:06:17.380 --> 00:06:19.380
+You seem to be oldest person alive
+
+00:06:19.380 --> 00:06:21.380
+You have to handle it
+
+00:06:21.380 --> 00:06:23.380
+So I will handle it
+
+00:06:23.380 --> 00:06:25.380
+I will put one more elif
+
+00:06:25.380 --> 00:06:27.380
+I will put elif
+
+00:06:27.380 --> 00:06:29.380
+I will write
+
+00:06:29.380 --> 00:06:31.380
+Elif
+
+00:06:31.380 --> 00:06:36.000
+Year age
+
+00:06:36.000 --> 00:06:38.000
+Year age
+
+00:06:38.000 --> 00:06:40.000
+If you consider
+
+00:06:40.000 --> 00:06:42.000
+Less than 1900
+
+00:06:42.000 --> 00:06:44.000
+So I will
+
+00:06:44.000 --> 00:06:46.000
+Handle it
+
+00:06:46.000 --> 00:06:48.000
+You seem to be the
+
+00:06:48.000 --> 00:06:50.000
+What I have written there
+
+00:06:50.000 --> 00:06:52.000
+That you are very living
+
+00:06:52.000 --> 00:06:54.000
+You are the most living person in the
+world
+
+00:06:54.000 --> 00:06:56.000
+So I will write
+
+00:06:56.000 --> 00:06:58.000
+You seem to be the oldest person alive
+
+00:06:58.000 --> 00:07:00.000
+And I will
+
+00:07:00.000 --> 00:07:02.000
+Write you seem to be the oldest person
+alive
+
+00:07:02.000 --> 00:07:04.000
+Along with that
+
+00:07:04.000 --> 00:07:06.000
+I will do one more thing
+
+00:07:06.000 --> 00:07:08.000
+If someone's
+
+00:07:08.000 --> 00:07:10.000
+Year age is greater than 2019
+
+00:07:10.000 --> 00:07:12.000
+So what I will do
+
+00:07:12.000 --> 00:07:14.000
+You are not even born
+
+00:07:14.000 --> 00:07:16.000
+So if it is greater than 2019
+
+00:07:16.000 --> 00:07:18.000
+So I will write
+
+00:07:18.000 --> 00:07:20.000
+Greater than 2019
+
+00:07:20.000 --> 00:07:22.000
+And I will write
+
+00:07:22.000 --> 00:07:24.000
+You are not yet born
+
+00:07:24.000 --> 00:07:26.000
+I will write
+
+00:07:26.000 --> 00:07:28.000
+You are not yet born
+
+00:07:28.000 --> 00:07:30.000
+I have done this
+
+00:07:30.000 --> 00:07:32.000
+And after that I will run
+
+00:07:32.000 --> 00:07:34.000
+I have written
+
+00:07:34.000 --> 00:07:36.000
+My age of birth in 2020
+
+00:07:36.000 --> 00:07:38.000
+So this age is not defined
+
+00:07:38.000 --> 00:07:40.000
+So I will have to false this age
+
+00:07:40.000 --> 00:07:42.000
+So I will have to
+
+00:07:42.000 --> 00:07:44.000
+False this age
+
+00:07:44.000 --> 00:07:46.000
+I mean initialize
+
+00:07:46.000 --> 00:07:48.000
+I will have to false this year
+
+00:07:48.000 --> 00:07:50.000
+Because it was not defined
+
+00:07:50.000 --> 00:07:52.000
+Now I will run it
+
+00:07:52.000 --> 00:07:54.000
+And you see here
+
+00:07:54.000 --> 00:07:56.000
+If I do it in 2020
+
+00:07:56.000 --> 00:07:58.000
+So he said
+
+00:07:58.000 --> 00:08:00.000
+You will be 100 years
+
+00:08:00.000 --> 00:08:02.000
+So I have
+
+00:08:02.000 --> 00:08:04.000
+You are not yet born
+
+00:08:04.000 --> 00:08:06.000
+If year age is greater than 2019
+
+00:08:06.000 --> 00:08:08.000
+So 2020 is greater than 2019
+
+00:08:08.000 --> 00:08:10.000
+And why is he not working
+
+00:08:10.000 --> 00:08:12.000
+So I will do
+
+00:08:12.000 --> 00:08:14.000
+Remove these LF statements
+
+00:08:14.000 --> 00:08:16.000
+And I will convert them to F statements
+
+00:08:16.000 --> 00:08:18.000
+And because I don't want them to go with
+LF
+
+00:08:18.000 --> 00:08:20.000
+These are independent F statements
+
+00:08:20.000 --> 00:08:22.000
+And what I will do
+
+00:08:22.000 --> 00:08:24.000
+I will give the L's here
+
+00:08:24.000 --> 00:08:26.000
+Something like this
+
+00:08:26.000 --> 00:08:28.000
+And I will save it from the control
+
+00:08:28.000 --> 00:08:30.000
+If year age is less than 125
+
+00:08:30.000 --> 00:08:32.000
+Or greater than 1900
+
+00:08:32.000 --> 00:08:34.000
+So he will throw the error here
+
+00:08:34.000 --> 00:08:36.000
+And now I will see here
+
+00:08:36.000 --> 00:08:38.000
+I will write 2020
+
+00:08:38.000 --> 00:08:40.000
+So you are not yet born
+
+00:08:40.000 --> 00:08:42.000
+And if I have written here 2019
+
+00:08:42.000 --> 00:08:44.000
+So he said you will be 100 years old
+
+00:08:44.000 --> 00:08:46.000
+In 2-1-1-9
+
+00:08:46.000 --> 00:08:48.000
+And if I have put my age here
+
+00:08:48.000 --> 00:08:50.000
+I have put 19
+
+00:08:50.000 --> 00:08:52.000
+And he said you seem to be oldest person
+
+00:08:52.000 --> 00:08:54.000
+Which is not true
+
+00:08:54.000 --> 00:08:56.000
+So let's see what is happening here
+
+00:08:56.000 --> 00:08:58.000
+I will start here
+
+00:08:58.000 --> 00:09:00.000
+Year age is less than 125
+
+00:09:00.000 --> 00:09:02.000
+And this age is equal to true
+
+00:09:02.000 --> 00:09:04.000
+Now what will happen
+
+00:09:04.000 --> 00:09:06.000
+He will see that if year age is less
+
+00:09:06.000 --> 00:09:08.000
+Than 1900
+
+00:09:08.000 --> 00:09:10.000
+So he is saying
+
+00:09:10.000 --> 00:09:12.000
+You seem to be the oldest person alive
+
+00:09:12.000 --> 00:09:14.000
+So I will have to write here
+
+00:09:14.000 --> 00:09:16.000
+And is here
+
+00:09:16.000 --> 00:09:18.000
+If this is a year
+
+00:09:18.000 --> 00:09:20.000
+And it is less than 1900
+
+00:09:20.000 --> 00:09:22.000
+Then I will want this to be printed
+
+00:09:22.000 --> 00:09:24.000
+Or I can do one more
+
+00:09:24.000 --> 00:09:26.000
+Here I can say that
+
+00:09:26.000 --> 00:09:28.000
+Length of str of his age
+
+00:09:28.000 --> 00:09:30.000
+Is equal to equal to 4
+
+00:09:30.000 --> 00:09:32.000
+If this happens
+
+00:09:32.000 --> 00:09:34.000
+Then what should I do
+
+00:09:34.000 --> 00:09:36.000
+Then I will say you seem to be the oldest
+person alive
+
+00:09:36.000 --> 00:09:38.000
+So here I will do something
+
+00:09:38.000 --> 00:09:40.000
+I have written 20
+
+00:09:40.000 --> 00:09:42.000
+So he said you seem to be
+
+00:09:42.000 --> 00:09:44.000
+I will cut it from here
+
+00:09:44.000 --> 00:09:46.000
+I will make it as an ear age
+
+00:09:46.000 --> 00:09:48.000
+So I will say that if the length of the
+ear age
+
+00:09:48.000 --> 00:09:50.000
+So here I had done the ear age
+
+00:09:50.000 --> 00:09:52.000
+So my input
+
+00:09:52.000 --> 00:09:54.000
+The length of the ear age
+
+00:09:54.000 --> 00:09:56.000
+The length of the ear age
+
+00:09:56.000 --> 00:09:58.000
+Is equal to equal to 4
+
+00:09:58.000 --> 00:10:00.000
+So it is equal to true
+
+00:10:00.000 --> 00:10:02.000
+Or I did
+
+00:10:02.000 --> 00:10:04.000
+Or I will do easy age is equal to true
+
+00:10:04.000 --> 00:10:06.000
+So I will convert it to an F for L
+statement
+
+00:10:06.000 --> 00:10:08.000
+I will say that if
+
+00:10:08.000 --> 00:10:10.000
+The length of the string
+
+00:10:10.000 --> 00:10:12.000
+If it is 4
+
+00:10:12.000 --> 00:10:14.000
+Then what should I do
+
+00:10:14.000 --> 00:10:16.000
+Hear it or age it
+
+00:10:16.000 --> 00:10:18.000
+So I will say that this age is equal to
+true
+
+00:10:18.000 --> 00:10:20.000
+And after that what I did
+
+00:10:20.000 --> 00:10:22.000
+I will run the program here
+
+00:10:22.000 --> 00:10:24.000
+So I will say that if
+
+00:10:24.000 --> 00:10:26.000
+Ear age is less than 1900
+
+00:10:26.000 --> 00:10:28.000
+And is age
+
+00:10:28.000 --> 00:10:30.000
+I have pressed something upside down
+
+00:10:30.000 --> 00:10:32.000
+So is greater than and is age
+
+00:10:32.000 --> 00:10:34.000
+So I will say
+
+00:10:34.000 --> 00:10:36.000
+Is age
+
+00:10:36.000 --> 00:10:38.000
+So if I write if I come here
+
+00:10:38.000 --> 00:10:40.000
+So ear age less than 1900
+
+00:10:40.000 --> 00:10:42.000
+Is ear sorry
+
+00:10:42.000 --> 00:10:44.000
+I will not do easy age
+
+00:10:44.000 --> 00:10:46.000
+And now I will run it
+
+00:10:46.000 --> 00:10:48.000
+So as soon as I
+
+00:10:48.000 --> 00:10:50.000
+What I do
+
+00:10:50.000 --> 00:10:52.000
+I remove it
+
+00:10:52.000 --> 00:10:54.000
+There was a problem with your
+
+00:10:54.000 --> 00:10:56.000
+I will handle it
+
+00:10:56.000 --> 00:10:58.000
+So as soon as I run it
+
+00:10:58.000 --> 00:11:00.000
+You will be 100 years old
+
+00:11:00.000 --> 00:11:02.000
+In 2099
+
+00:11:02.000 --> 00:11:04.000
+So here he is telling me that
+
+00:11:04.000 --> 00:11:06.000
+You will be 20 years old in 2099
+
+00:11:06.000 --> 00:11:08.000
+If I run this program
+
+00:11:08.000 --> 00:11:10.000
+According to 25
+
+00:11:10.000 --> 00:11:12.000
+So you will be 100 years old in 2094
+
+00:11:12.000 --> 00:11:14.000
+If I run this program
+
+00:11:14.000 --> 00:11:16.000
+According to 28
+
+00:11:16.000 --> 00:11:18.000
+And if I write
+
+00:11:18.000 --> 00:11:20.000
+1996
+
+00:11:20.000 --> 00:11:22.000
+So he is telling me that you will be 100
+years old in
+
+00:11:22.000 --> 00:11:24.000
+2096
+
+00:11:24.000 --> 00:11:26.000
+So here he is telling me that
+
+00:11:26.000 --> 00:11:28.000
+I have calculated everything
+
+00:11:28.000 --> 00:11:30.000
+If you see any problem with this program
+
+00:11:30.000 --> 00:11:32.000
+So do tell me that I have made
+
+00:11:32.000 --> 00:11:34.000
+Live on the go and there can be a problem
+
+00:11:34.000 --> 00:11:36.000
+And I would like you to raise
+
+00:11:36.000 --> 00:11:38.000
+If there is any problem with this program
+
+00:11:38.000 --> 00:11:40.000
+So from the beginning I understood the
+solution
+
+00:11:40.000 --> 00:11:42.000
+I took ear age as an input
+
+00:11:42.000 --> 00:11:44.000
+From the user
+
+00:11:44.000 --> 00:11:46.000
+I made two variables
+
+00:11:46.000 --> 00:11:48.000
+For both ear age and ear age
+
+00:11:48.000 --> 00:11:50.000
+According to that I said that
+
+00:11:50.000 --> 00:11:52.000
+If there are 4 letters
+
+00:11:52.000 --> 00:11:54.000
+If there are 4 numbers
+
+00:11:54.000 --> 00:11:56.000
+So what did I do? I trolled it
+
+00:11:56.000 --> 00:11:58.000
+Otherwise I said that the ear age will be
+trolled
+
+00:11:58.000 --> 00:12:00.000
+Then I checked that it is less than 1900
+
+00:12:00.000 --> 00:12:02.000
+And if there is ear age
+
+00:12:02.000 --> 00:12:04.000
+Then I said that you seem to be the oldest
+
+00:12:04.000 --> 00:12:06.000
+Personal life
+
+00:12:06.000 --> 00:12:08.000
+And if I write
+
+00:12:08.000 --> 00:12:10.000
+That
+
+00:12:10.000 --> 00:12:12.000
+I should write that if ear age
+
+00:12:12.000 --> 00:12:14.000
+Is greater than 19
+
+00:12:14.000 --> 00:12:16.000
+Then I said that you are not yet born
+
+00:12:16.000 --> 00:12:18.000
+Now I can handle another kind of error
+
+00:12:18.000 --> 00:12:20.000
+That if the age is negative
+
+00:12:20.000 --> 00:12:22.000
+If it is less than 0
+
+00:12:22.000 --> 00:12:24.000
+Then say you are not yet born
+
+00:12:24.000 --> 00:12:26.000
+So you can add that too
+
+00:12:26.000 --> 00:12:28.000
+I am not doing it yet
+
+00:12:28.000 --> 00:12:30.000
+I am assuming that the user will
+
+00:12:30.000 --> 00:12:32.000
+At least enter such an input
+
+00:12:32.000 --> 00:12:34.000
+Then I said that if is age
+
+00:12:34.000 --> 00:12:36.000
+Ear age is equal to 20
+
+00:12:36.000 --> 00:12:38.000
+So I said that if it was age
+
+00:12:38.000 --> 00:12:40.000
+Then I converted the ear age
+
+00:12:40.000 --> 00:12:42.000
+So that it will be 100 years old
+
+00:12:42.000 --> 00:12:44.000
+Now there is one more part of the question
+
+00:12:44.000 --> 00:12:46.000
+That after that it is optionally provided
+
+00:12:46.000 --> 00:12:48.000
+Ear in your program must
+
+00:12:48.000 --> 00:12:50.000
+Tell their age in that particular ear
+
+00:12:50.000 --> 00:12:52.000
+So how will I do this?
+
+00:12:52.000 --> 00:12:54.000
+So I will write here
+
+00:12:54.000 --> 00:12:56.000
+Print or input
+
+00:12:56.000 --> 00:12:58.000
+So I will write here
+
+00:12:58.000 --> 00:13:00.000
+Interested ear
+
+00:13:00.000 --> 00:13:02.000
+Is equal to
+
+00:13:02.000 --> 00:13:04.000
+I will take input from the user
+
+00:13:04.000 --> 00:13:06.000
+And I will say
+
+00:13:06.000 --> 00:13:08.000
+Enter the ear
+
+00:13:08.000 --> 00:13:10.000
+You want to know
+
+00:13:10.000 --> 00:13:12.000
+Your age in
+
+00:13:12.000 --> 00:13:14.000
+And after that I will give you a backslash
+
+00:13:14.000 --> 00:13:16.000
+And after that I will copy this printf
+
+00:13:16.000 --> 00:13:18.000
+And after copying this printf
+
+00:13:18.000 --> 00:13:20.000
+I will write here
+
+00:13:20.000 --> 00:13:22.000
+You will be
+
+00:13:22.000 --> 00:13:24.000
+How many years will you be in that ear
+
+00:13:24.000 --> 00:13:26.000
+So many years old
+
+00:13:26.000 --> 00:13:28.000
+In
+
+00:13:28.000 --> 00:13:30.000
+Whatever you have
+
+00:13:30.000 --> 00:13:32.000
+You have input
+
+00:13:32.000 --> 00:13:34.000
+Interested ear
+
+00:13:34.000 --> 00:13:36.000
+So how many years will you be
+
+00:13:36.000 --> 00:13:38.000
+So I was born in 2019
+
+00:13:38.000 --> 00:13:40.000
+And my interested ear is 2020
+
+00:13:40.000 --> 00:13:42.000
+So how many years will I be in 2020
+
+00:13:42.000 --> 00:13:44.000
+One year
+
+00:13:44.000 --> 00:13:46.000
+So here interested ear
+
+00:13:46.000 --> 00:13:48.000
+Minus ear age
+
+00:13:48.000 --> 00:13:50.000
+So when you are born
+
+00:13:50.000 --> 00:13:52.000
+So if I was born in 2000
+
+00:13:52.000 --> 00:13:54.000
+So you will be 100 years old
+
+00:13:54.000 --> 00:13:56.000
+2100
+
+00:13:56.000 --> 00:13:58.000
+And after that this question
+
+00:13:58.000 --> 00:14:00.000
+You want to know your age in
+
+00:14:00.000 --> 00:14:02.000
+So you will be 19 years old
+
+00:14:02.000 --> 00:14:04.000
+In 2019
+
+00:14:04.000 --> 00:14:06.000
+So this is our program
+
+00:14:06.000 --> 00:14:08.000
+It has been completed
+
+00:14:08.000 --> 00:14:10.000
+And I hope
+
+00:14:10.000 --> 00:14:12.000
+You will understand the program
+
+00:14:12.000 --> 00:14:14.000
+And along with that
+
+00:14:14.000 --> 00:14:16.000
+We will go to shout out corner
+
+00:14:16.000 --> 00:14:18.000
+How can we give shout out to those
+
+00:14:18.000 --> 00:14:20.000
+Who solved the problem
+
+00:14:20.000 --> 00:14:22.000
+So I will come from below
+
+00:14:22.000 --> 00:14:24.000
+Who commented first
+
+00:14:24.000 --> 00:14:26.000
+And I will go up
+
+00:14:26.000 --> 00:14:28.000
+So SM Gaming said first
+
+00:14:28.000 --> 00:14:30.000
+Big shout out to SM Gaming
+
+00:14:30.000 --> 00:14:32.000
+Like always Rohan Das first
+
+00:14:32.000 --> 00:14:34.000
+So big shout out to Rohan Das
+
+00:14:34.000 --> 00:14:36.000
+Shout out to Kano web media
+
+00:14:36.000 --> 00:14:38.000
+His name is Bhimraj
+
+00:14:38.000 --> 00:14:40.000
+Shout out to you
+
+00:14:40.000 --> 00:14:42.000
+I will cover all the topics
+
+00:14:42.000 --> 00:14:44.000
+And I will do it soon
+
+00:14:44.000 --> 00:14:46.000
+After that Kano web media
+
+00:14:46.000 --> 00:14:48.000
+I saw a website
+
+00:14:48.000 --> 00:14:50.000
+They told me that
+
+00:14:50.000 --> 00:14:52.000
+They have made my first website
+
+00:14:52.000 --> 00:14:54.000
+And they have seen our tutorials
+
+00:14:54.000 --> 00:14:56.000
+They have comments
+
+00:14:56.000 --> 00:14:58.000
+And I like it
+
+00:14:58.000 --> 00:15:00.000
+And you made the website
+
+00:15:00.000 --> 00:15:02.000
+Kano web media
+
+00:15:02.000 --> 00:15:04.000
+Now Vikash Kumar Gupta
+
+00:15:04.000 --> 00:15:06.000
+He said that the tutorials are very nice
+
+00:15:06.000 --> 00:15:08.000
+You have not added anything to the
+advanced Python course
+
+00:15:08.000 --> 00:15:10.000
+Please share it with us
+
+00:15:10.000 --> 00:15:12.000
+So I have made this course
+
+00:15:12.000 --> 00:15:14.000
+To a very advanced level
+
+00:15:14.000 --> 00:15:16.000
+So I will tell you
+
+00:15:16.000 --> 00:15:18.000
+Open this playlist
+
+00:15:18.000 --> 00:15:20.000
+And you will know
+
+00:15:20.000 --> 00:15:22.000
+I missed
+
+00:15:22.000 --> 00:15:24.000
+I will have to reload the page
+
+00:15:24.000 --> 00:15:26.000
+No problem
+
+00:15:26.000 --> 00:15:28.000
+So now I will
+
+00:15:28.000 --> 00:15:30.000
+I have
+
+00:15:30.000 --> 00:15:32.000
+I have lost
+
+00:15:32.000 --> 00:15:34.000
+I have reloaded the page
+
+00:15:34.000 --> 00:15:36.000
+No problem
+
+00:15:36.000 --> 00:15:38.000
+So I should have opened it in a new tab
+
+00:15:38.000 --> 00:15:40.000
+No problem
+
+00:15:40.000 --> 00:15:42.000
+I will sort the comments
+
+00:15:42.000 --> 00:15:44.000
+Shout out to me
+
+00:15:44.000 --> 00:15:46.000
+I will do the newest first
+
+00:15:46.000 --> 00:15:48.000
+And I will come down
+
+00:15:48.000 --> 00:15:50.000
+The comment I was reading
+
+00:15:50.000 --> 00:15:52.000
+Vikash will read it
+
+00:15:52.000 --> 00:15:54.000
+So see the playlist
+
+00:15:54.000 --> 00:15:56.000
+I have made it to a very advanced level
+
+00:15:56.000 --> 00:15:58.000
+Thank you
+
+00:15:58.000 --> 00:16:00.000
+Big shout out
+
+00:16:00.000 --> 00:16:02.000
+Vishal Sagar
+
+00:16:02.000 --> 00:16:04.000
+Big shout out
+
+00:16:04.000 --> 00:16:06.000
+Abhiraaj Mayukh
+
+00:16:06.000 --> 00:16:08.000
+Vishu Rawal
+
+00:16:08.000 --> 00:16:10.000
+Neha Sudha
+
+00:16:10.000 --> 00:16:12.000
+Hamza Syed
+
+00:16:12.000 --> 00:16:14.000
+Suraj Assam Computer Word
+
+00:16:14.000 --> 00:16:16.000
+Alok Bhomek
+
+00:16:16.000 --> 00:16:18.000
+Anuj Agarwal
+
+00:16:18.000 --> 00:16:20.000
+Shakeb Hassan
+
+00:16:20.000 --> 00:16:22.000
+Ramesh Kumar
+
+00:16:22.000 --> 00:16:24.000
+Danish Mohammad Hassan
+
+00:16:24.000 --> 00:16:26.000
+Duran Shirzad
+
+00:16:26.000 --> 00:16:28.000
+Big shout out to all of you
+
+00:16:28.000 --> 00:16:30.000
+And keep practicing
+
+00:16:30.000 --> 00:16:32.000
+I like reading your comments
+
+00:16:32.000 --> 00:16:34.000
+Now I will do
+
+00:16:34.000 --> 00:16:36.000
+The one who submitted the solution
+
+00:16:36.000 --> 00:16:38.000
+Who did not submit
+
+00:16:38.000 --> 00:16:40.000
+I will read and reply
+
+00:16:40.000 --> 00:16:42.000
+And for now
+
+00:16:42.000 --> 00:16:44.000
+In this video
+
+00:16:44.000 --> 00:16:46.000
+I will see the solution of Alok Bhomek
+
+00:16:46.000 --> 00:16:48.000
+And he also made a very good solution
+
+00:16:48.000 --> 00:16:50.000
+And he said age is equal to input
+
+00:16:50.000 --> 00:16:52.000
+Entry of current age
+
+00:16:52.000 --> 00:16:54.000
+Year or not
+
+00:16:54.000 --> 00:16:56.000
+So he made it like this
+
+00:16:56.000 --> 00:16:58.000
+So there are many variants
+
+00:16:58.000 --> 00:17:00.000
+I will see the program
+
+00:17:00.000 --> 00:17:02.000
+And you will get this program
+
+00:17:02.000 --> 00:17:04.000
+Codewithheri.com
+
+00:17:04.000 --> 00:17:06.000
+I will give the link in the description
+
+00:17:06.000 --> 00:17:08.000
+And this is the solution
+
+00:17:08.000 --> 00:17:10.000
+And let's see the next problem
+
+00:17:10.000 --> 00:17:12.000
+Who solves it first
+
+00:17:12.000 --> 00:17:14.000
+And who comments
+
+00:17:14.000 --> 00:17:16.000
+I will give shout out to all of you
+
+00:17:16.000 --> 00:17:18.000
+And all the people who will comment
+
+00:17:18.000 --> 00:17:20.000
+Will be hurt
+
+00:17:20.000 --> 00:17:22.000
+So with that
+
+00:17:22.000 --> 00:17:24.000
+Like this video
+
+00:17:24.000 --> 00:17:26.000
+If you like
+
+00:17:26.000 --> 00:17:28.000
+My attempt
+
+00:17:28.000 --> 00:17:30.000
+So for now
+
+00:17:30.000 --> 00:17:32.000
+Thank you so much for watching this video
+
+00:17:32.000 --> 00:17:34.000
+And I will see you next time

@@ -1,0 +1,1739 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.231
+In the previous video, we have seen a lot
+of things like how to make command line
+
+00:00:04.231 --> 00:00:04.631
+utility
+
+00:00:04.641 --> 00:00:07.720
+and all the playlists of python will be
+taken by you guys
+
+00:00:07.720 --> 00:00:12.707
+If you guys haven't taken the playlists of
+python tutorials, then what are you guys
+
+00:00:12.707 --> 00:00:13.107
+doing?
+
+00:00:13.117 --> 00:00:18.480
+You guys need to see the playlists in this
+video's description
+
+00:00:18.480 --> 00:00:22.800
+Because in today's video, we will talk
+about packaging
+
+00:00:22.800 --> 00:00:25.320
+How does a python package is made
+
+00:00:25.320 --> 00:00:27.120
+and how do these things work
+
+00:00:27.120 --> 00:00:30.760
+Many of us don't understand how these
+packages are made
+
+00:00:30.760 --> 00:00:33.120
+So in today's video, we will see the same
+
+00:00:33.120 --> 00:00:36.400
+So I have made a folder for this tutorial
+
+00:00:36.400 --> 00:00:38.560
+So what have I done in this folder?
+
+00:00:38.560 --> 00:00:40.400
+Nothing, it's empty
+
+00:00:40.400 --> 00:00:43.280
+So we will do one thing, we will make a
+folder called package
+
+00:00:43.280 --> 00:00:47.520
+And as I was making it, I am making a
+folder called package Harry
+
+00:00:47.520 --> 00:00:50.400
+And you know, we are making a package
+called package Harry
+
+00:00:50.400 --> 00:00:52.560
+What I will do in it? I will make another
+folder
+
+00:00:52.560 --> 00:00:53.880
+And what I will write in it?
+
+00:00:53.880 --> 00:00:56.200
+Package Harry
+
+00:00:56.200 --> 00:00:57.880
+I will check the spelling once
+
+00:00:57.880 --> 00:00:59.640
+Package Harry is the correct spelling
+
+00:00:59.640 --> 00:01:01.320
+And what I will do in it?
+
+00:01:01.320 --> 00:01:05.720
+I will make a file called setup.py,
+readme.txt and license
+
+00:01:05.720 --> 00:01:09.400
+What I will make? Setup.py, readme.txt and
+license
+
+00:01:09.400 --> 00:01:11.480
+What I will do here is readme.txt
+
+00:01:11.480 --> 00:01:14.280
+Sometimes people make readme.md
+
+00:01:14.280 --> 00:01:17.080
+Now what is the difference between
+readme.txt and readme.md?
+
+00:01:17.080 --> 00:01:20.600
+The difference is that the md file looks
+good on the GitHub
+
+00:01:20.600 --> 00:01:23.240
+You can use HTML type of markup
+
+00:01:23.320 --> 00:01:24.920
+But I will not go into detail
+
+00:01:24.920 --> 00:01:27.560
+I will make a license here
+
+00:01:27.560 --> 00:01:28.600
+So what do you do?
+
+00:01:28.600 --> 00:01:30.360
+The license file
+
+00:01:30.360 --> 00:01:34.440
+I want you to tell me about license and
+readme
+
+00:01:34.440 --> 00:01:35.960
+This will be your quiz
+
+00:01:35.960 --> 00:01:37.720
+How is the license written?
+
+00:01:37.720 --> 00:01:39.080
+What kind of licenses are there?
+
+00:01:39.080 --> 00:01:41.000
+Any package or software
+
+00:01:41.000 --> 00:01:43.960
+And you will also tell me about readme in
+the comment section
+
+00:01:43.960 --> 00:01:46.200
+All the people who will answer will be
+given a heart
+
+00:01:46.200 --> 00:01:49.240
+But now let's talk about the most
+important file here
+
+00:01:49.240 --> 00:01:50.200
+What do we do here?
+
+00:01:50.520 --> 00:01:52.920
+I will make a new file
+
+00:01:52.920 --> 00:01:56.200
+Or I will open it in the visual studio
+code
+
+00:01:56.200 --> 00:01:59.240
+If you don't have the visual studio code
+
+00:01:59.240 --> 00:02:01.960
+Then you can open it anywhere
+
+00:02:01.960 --> 00:02:03.720
+You can open it in idle
+
+00:02:03.720 --> 00:02:06.040
+I am opening the visual studio code here
+
+00:02:06.040 --> 00:02:08.520
+So that I can make a file here
+
+00:02:08.520 --> 00:02:10.200
+And I can work comfortably
+
+00:02:10.200 --> 00:02:13.400
+So my visual studio code is open here in
+my package Harry
+
+00:02:13.400 --> 00:02:16.760
+The code is set in the environment
+variable
+
+00:02:16.760 --> 00:02:18.120
+If you write code dot
+
+00:02:18.120 --> 00:02:21.000
+Then your visual studio code is opened in
+the same directory
+
+00:02:21.000 --> 00:02:23.480
+Now if you want a video of visual studio
+code
+
+00:02:23.480 --> 00:02:25.160
+I will give you a full walkthrough
+
+00:02:25.160 --> 00:02:27.480
+What are the things in visual studio code
+
+00:02:27.480 --> 00:02:30.360
+And how it makes visual studio code
+different from pyjams
+
+00:02:30.360 --> 00:02:32.040
+So let me know in the comment section
+
+00:02:32.040 --> 00:02:33.640
+Now I am not doing all that
+
+00:02:33.640 --> 00:02:35.400
+I will make setup dot py here
+
+00:02:35.400 --> 00:02:37.800
+Setup dot py
+
+00:02:37.800 --> 00:02:39.080
+Now I have done all this
+
+00:02:39.080 --> 00:02:42.600
+Now you are thinking what are we doing
+here
+
+00:02:42.600 --> 00:02:43.640
+So what are we doing here
+
+00:02:43.640 --> 00:02:44.920
+We have written a code
+
+00:02:44.920 --> 00:02:46.760
+And that code will come in the package
+Harry
+
+00:02:46.760 --> 00:02:47.880
+Now I will make a new file
+
+00:02:47.880 --> 00:02:49.800
+underscore underscore
+
+00:02:49.800 --> 00:02:52.440
+init underscore underscore dot py
+
+00:02:52.440 --> 00:02:55.080
+Now init constructor is right
+
+00:02:55.080 --> 00:02:58.120
+And init tells our setup tools
+
+00:02:58.120 --> 00:02:59.800
+That is setup dot py
+
+00:02:59.800 --> 00:03:02.280
+That my package is in the init
+
+00:03:02.280 --> 00:03:04.360
+Now watch this video completely
+
+00:03:04.360 --> 00:03:05.640
+I will explain it properly
+
+00:03:05.640 --> 00:03:07.560
+I haven't explained anything yet
+
+00:03:07.560 --> 00:03:11.400
+I have made a hierarchy here
+
+00:03:11.400 --> 00:03:13.560
+I have made a folder called package Harry
+
+00:03:13.560 --> 00:03:15.560
+I have made a folder called package Harry
+
+00:03:15.560 --> 00:03:16.920
+And it says init dot py
+
+00:03:16.920 --> 00:03:21.640
+In init dot py I have written a very good
+function
+
+00:03:21.640 --> 00:03:24.280
+I mean a very good function
+
+00:03:24.280 --> 00:03:27.080
+And it takes any number in input
+
+00:03:27.080 --> 00:03:29.320
+If you can't see it, I will zoom in
+
+00:03:29.320 --> 00:03:30.840
+And now you can see it
+
+00:03:30.840 --> 00:03:31.960
+If you can't see it now
+
+00:03:31.960 --> 00:03:34.920
+You can go to the mirror near you
+
+00:03:34.920 --> 00:03:36.360
+And you can see the mirror
+
+00:03:36.360 --> 00:03:38.920
+Now it will return the number
+
+00:03:38.920 --> 00:03:41.800
+And I have written a very dangerous
+function
+
+00:03:41.800 --> 00:03:44.760
+And what will happen after writing a
+dangerous function
+
+00:03:44.840 --> 00:03:46.360
+Now what does this dangerous function
+mean?
+
+00:03:46.360 --> 00:03:49.000
+It means that I have written a very big
+function
+
+00:03:49.000 --> 00:03:52.120
+In which I have made things easy for
+people
+
+00:03:52.120 --> 00:03:54.680
+I have said that people will run a good
+function
+
+00:03:54.680 --> 00:03:55.720
+And they will get something
+
+00:03:55.720 --> 00:03:59.320
+Suppose I make a downloader or something
+like that
+
+00:03:59.320 --> 00:04:02.120
+Because if people don't have this package
+
+00:04:02.120 --> 00:04:03.320
+Then you have to write a very big code
+
+00:04:03.320 --> 00:04:05.480
+Like this is the code to read CSV
+
+00:04:05.480 --> 00:04:08.360
+And your video is the code to dump
+
+00:04:08.360 --> 00:04:09.480
+There are many things
+
+00:04:09.480 --> 00:04:10.520
+You can do different modules
+
+00:04:10.520 --> 00:04:12.920
+So basically we are making this module
+
+00:04:12.920 --> 00:04:14.520
+Suppose I have made a good function here
+
+00:04:14.520 --> 00:04:15.960
+I won't do anything more
+
+00:04:15.960 --> 00:04:16.920
+I will save it
+
+00:04:16.920 --> 00:04:18.440
+I will just make a function
+
+00:04:18.440 --> 00:04:20.520
+And here I will put a print
+
+00:04:20.520 --> 00:04:21.800
+I will say print
+
+00:04:21.800 --> 00:04:22.840
+And I will write here
+
+00:04:22.840 --> 00:04:25.320
+This is a function
+
+00:04:25.320 --> 00:04:26.840
+And I will save it with a controller
+
+00:04:26.840 --> 00:04:27.640
+Okay
+
+00:04:27.640 --> 00:04:29.720
+Now I will tell setup.py
+
+00:04:29.720 --> 00:04:31.880
+That I have made a package
+
+00:04:31.880 --> 00:04:34.200
+And for me this package
+
+00:04:34.200 --> 00:04:37.000
+I mean I can make its wheel later
+
+00:04:37.000 --> 00:04:38.360
+I mean I can supply it
+
+00:04:38.360 --> 00:04:39.240
+So I am telling you
+
+00:04:39.240 --> 00:04:41.320
+Setup.py is a package
+
+00:04:41.320 --> 00:04:43.400
+People can install it
+
+00:04:43.480 --> 00:04:45.160
+So there is a module for it
+
+00:04:45.160 --> 00:04:46.440
+Setup tools
+
+00:04:46.440 --> 00:04:47.880
+What are the setup tools?
+
+00:04:47.880 --> 00:04:48.680
+There are two functions
+
+00:04:48.680 --> 00:04:49.800
+One is setup
+
+00:04:49.800 --> 00:04:51.400
+And one is find package
+
+00:04:51.400 --> 00:04:55.080
+Now here I have made one package only
+
+00:04:55.080 --> 00:04:57.880
+Now you will see the find package later
+
+00:04:57.880 --> 00:04:59.800
+We have find underscore packages
+
+00:04:59.800 --> 00:05:02.440
+But I want to tell you about find
+underscore packages
+
+00:05:02.440 --> 00:05:04.760
+I won't use find underscore package
+
+00:05:04.760 --> 00:05:06.680
+From setup tools import setup
+
+00:05:06.680 --> 00:05:08.600
+Sorry I just wrote setup
+
+00:05:08.600 --> 00:05:10.600
+Import setup
+
+00:05:10.600 --> 00:05:12.920
+And find underscore package
+
+00:05:12.920 --> 00:05:14.440
+You can explore it later
+
+00:05:14.440 --> 00:05:15.480
+I am not using it
+
+00:05:15.480 --> 00:05:16.760
+Basically what it does
+
+00:05:16.760 --> 00:05:18.280
+If your package is like this
+
+00:05:18.280 --> 00:05:19.640
+There are many folders
+
+00:05:19.640 --> 00:05:20.840
+There are different folders
+
+00:05:20.840 --> 00:05:22.280
+If there are different packages
+
+00:05:22.280 --> 00:05:25.640
+Then you can make one wheel from it
+
+00:05:25.640 --> 00:05:27.960
+So now I am showing you one package
+
+00:05:27.960 --> 00:05:29.320
+Only in init.py
+
+00:05:29.320 --> 00:05:31.240
+I have written one function
+
+00:05:31.240 --> 00:05:32.840
+I will make a package
+
+00:05:32.840 --> 00:05:34.040
+So what we do?
+
+00:05:34.040 --> 00:05:35.480
+Let's write setup
+
+00:05:35.480 --> 00:05:36.440
+Setup is a function
+
+00:05:36.440 --> 00:05:39.080
+Which we have imported from setup tools
+module
+
+00:05:39.080 --> 00:05:41.000
+And here I am writing the name
+
+00:05:41.000 --> 00:05:42.200
+Package Harry
+
+00:05:42.280 --> 00:05:44.200
+I have made the name package
+
+00:05:44.200 --> 00:05:46.200
+Then I will tell you the version
+
+00:05:46.200 --> 00:05:48.200
+I will say version is equal to
+
+00:05:48.200 --> 00:05:50.200
+Our version is 0.1
+
+00:05:50.200 --> 00:05:52.200
+A major dot minor dot patch
+
+00:05:52.200 --> 00:05:54.200
+A function
+
+00:05:54.200 --> 00:05:56.200
+A version of any software
+
+00:05:56.200 --> 00:05:58.200
+There are different ways of verging
+
+00:05:58.200 --> 00:06:00.200
+We won't talk about those in this video
+
+00:06:00.200 --> 00:06:02.200
+After this I will write description
+
+00:06:02.200 --> 00:06:04.200
+Description is
+
+00:06:04.200 --> 00:06:08.200
+This is code with Harry package
+
+00:06:08.200 --> 00:06:10.200
+You don't need to write
+
+00:06:10.200 --> 00:06:12.200
+If you are making a good package
+
+00:06:12.200 --> 00:06:14.200
+Then you will write it correctly
+
+00:06:14.200 --> 00:06:16.200
+You can also write long description
+
+00:06:16.200 --> 00:06:18.200
+Long underscore
+
+00:06:18.200 --> 00:06:20.200
+Description
+
+00:06:20.200 --> 00:06:22.200
+Spelling is necessary
+
+00:06:22.200 --> 00:06:24.200
+Now I will write
+
+00:06:24.200 --> 00:06:26.200
+This is a very very long
+
+00:06:26.200 --> 00:06:28.200
+Long description
+
+00:06:28.200 --> 00:06:30.200
+Description
+
+00:06:30.200 --> 00:06:32.200
+Now what will happen
+
+00:06:32.200 --> 00:06:34.200
+I have given a short description
+
+00:06:34.200 --> 00:06:36.200
+A long description
+
+00:06:36.200 --> 00:06:38.200
+Now you will know what will happen
+
+00:06:38.200 --> 00:06:40.200
+Now I can give keywords
+
+00:06:40.200 --> 00:06:42.200
+URL
+
+00:06:42.200 --> 00:06:44.200
+Author
+
+00:06:44.200 --> 00:06:46.200
+You can go to setup tools documentation
+
+00:06:46.200 --> 00:06:48.200
+Everything is written about this function
+
+00:06:48.200 --> 00:06:50.200
+But what will I do
+
+00:06:50.200 --> 00:06:52.200
+I will write author Harry
+
+00:06:52.200 --> 00:06:54.200
+You can add email
+
+00:06:54.200 --> 00:06:56.200
+License
+
+00:06:56.200 --> 00:06:58.200
+But here
+
+00:06:58.200 --> 00:07:00.200
+Packages are not necessary
+
+00:07:00.200 --> 00:07:02.200
+There is only one package
+
+00:07:02.200 --> 00:07:04.200
+Package Harry
+
+00:07:04.200 --> 00:07:06.200
+If I install package Harry
+
+00:07:06.200 --> 00:07:08.200
+Then only package Harry will be installed
+
+00:07:08.200 --> 00:07:10.200
+Now after this
+
+00:07:10.200 --> 00:07:12.200
+Install requires is also important
+
+00:07:12.200 --> 00:07:14.200
+If I am importing some module
+
+00:07:14.200 --> 00:07:16.200
+If I am importing pandas
+
+00:07:16.200 --> 00:07:18.200
+Then I should also install pandas
+
+00:07:18.200 --> 00:07:20.200
+But now because it doesn't depend on
+anyone
+
+00:07:20.200 --> 00:07:22.200
+Then I will
+
+00:07:22.200 --> 00:07:24.200
+Install
+
+00:07:24.200 --> 00:07:26.200
+Requires
+
+00:07:26.200 --> 00:07:28.200
+Install requires
+
+00:07:28.200 --> 00:07:30.200
+I will leave it empty
+
+00:07:30.200 --> 00:07:32.200
+But later if I have to add some module
+
+00:07:32.200 --> 00:07:34.200
+If I have to do
+
+00:07:34.200 --> 00:07:36.200
+If I have to add some module
+
+00:07:36.200 --> 00:07:38.200
+Then I can do
+
+00:07:38.200 --> 00:07:40.200
+Now here
+
+00:07:40.200 --> 00:07:42.200
+This is my setup tools file
+
+00:07:42.200 --> 00:07:44.200
+Now I will build
+
+00:07:44.200 --> 00:07:46.200
+Will
+
+00:07:46.200 --> 00:07:48.200
+With the help of setup tools
+
+00:07:48.200 --> 00:07:50.200
+I will show you that
+
+00:07:50.200 --> 00:07:52.200
+Now I have two options
+
+00:07:52.200 --> 00:07:54.200
+If I open a power shell
+
+00:07:54.200 --> 00:07:56.200
+Instance
+
+00:07:56.200 --> 00:07:58.200
+Power shell will open
+
+00:07:58.200 --> 00:08:00.200
+If I write
+
+00:08:00.200 --> 00:08:02.200
+Python
+
+00:08:02.200 --> 00:08:04.200
+Import
+
+00:08:04.200 --> 00:08:06.200
+Package Harry
+
+00:08:06.200 --> 00:08:08.200
+So obviously
+
+00:08:08.200 --> 00:08:10.200
+I will get no module error
+
+00:08:10.200 --> 00:08:12.200
+After getting module error
+
+00:08:12.200 --> 00:08:14.200
+What will happen here
+
+00:08:14.200 --> 00:08:16.200
+I will open terminal
+
+00:08:16.200 --> 00:08:18.200
+And if I run
+
+00:08:18.200 --> 00:08:20.200
+Python file and terminal
+
+00:08:20.200 --> 00:08:22.200
+Then I will run
+
+00:08:22.200 --> 00:08:24.200
+This file will run
+
+00:08:24.200 --> 00:08:26.200
+But I have got terminal
+
+00:08:26.200 --> 00:08:28.200
+What will I do here
+
+00:08:28.200 --> 00:08:30.200
+I will write python setup.py
+
+00:08:30.200 --> 00:08:32.200
+And what is terminal
+
+00:08:32.200 --> 00:08:34.200
+Basically I have opened power shell
+
+00:08:34.200 --> 00:08:36.200
+You can change it here
+
+00:08:36.200 --> 00:08:38.200
+Python setup.py
+
+00:08:38.200 --> 00:08:40.200
+And what I will do
+
+00:08:40.200 --> 00:08:42.200
+This command is very important
+
+00:08:42.200 --> 00:08:44.200
+sdist
+
+00:08:44.200 --> 00:08:46.200
+And bdist underscore
+
+00:08:46.200 --> 00:08:48.200
+Will
+
+00:08:48.200 --> 00:08:50.200
+I have done something wrong here
+
+00:08:50.200 --> 00:08:52.200
+If you have got
+
+00:08:52.200 --> 00:08:54.200
+Error
+
+00:08:54.200 --> 00:08:56.200
+What I will have to do here
+
+00:08:56.200 --> 00:08:58.200
+I will have to install pip
+
+00:08:58.200 --> 00:09:00.200
+After installing
+
+00:09:00.200 --> 00:09:02.200
+I will have to install
+
+00:09:02.200 --> 00:09:04.200
+When I run this command
+
+00:09:04.200 --> 00:09:06.200
+My package will be built
+
+00:09:06.200 --> 00:09:08.200
+So what you have to write
+
+00:09:08.200 --> 00:09:10.200
+Python setup.py sdist
+
+00:09:10.200 --> 00:09:12.200
+And bdist underscore
+
+00:09:12.200 --> 00:09:14.200
+As you can see here
+
+00:09:14.200 --> 00:09:16.200
+I have got some directory
+
+00:09:16.200 --> 00:09:18.200
+I have got a win32 build
+
+00:09:18.200 --> 00:09:20.200
+And I have got a wheel file
+
+00:09:20.200 --> 00:09:22.200
+What I will do with this wheel file
+
+00:09:22.200 --> 00:09:24.200
+I will show you
+
+00:09:24.200 --> 00:09:26.200
+If I write cd
+
+00:09:26.200 --> 00:09:28.200
+In my disk
+
+00:09:28.200 --> 00:09:30.200
+And after changing the directory
+
+00:09:30.200 --> 00:09:32.200
+What is written here
+
+00:09:32.200 --> 00:09:34.200
+I will write
+
+00:09:34.200 --> 00:09:36.200
+pip install
+
+00:09:36.200 --> 00:09:38.200
+And package harry
+
+00:09:38.200 --> 00:09:40.200
+I will install this wheel file
+
+00:09:40.200 --> 00:09:42.200
+What will you do
+
+00:09:42.200 --> 00:09:44.200
+I will install this package harry
+
+00:09:44.200 --> 00:09:46.200
+In the same power shell
+
+00:09:46.200 --> 00:09:48.200
+I will restart
+
+00:09:48.200 --> 00:09:50.200
+I will have to restart
+
+00:09:50.200 --> 00:09:52.200
+I have packed
+
+00:09:52.200 --> 00:09:54.200
+I will restart
+
+00:09:54.200 --> 00:09:56.200
+I will restart
+
+00:09:56.200 --> 00:09:58.200
+As I will write
+
+00:09:58.200 --> 00:10:00.200
+Python
+
+00:10:00.200 --> 00:10:02.200
+And after that
+
+00:10:02.200 --> 00:10:04.200
+I will write
+
+00:10:04.200 --> 00:10:06.200
+Import
+
+00:10:06.200 --> 00:10:08.200
+Package harry
+
+00:10:08.200 --> 00:10:10.200
+Now if I write
+
+00:10:10.200 --> 00:10:12.200
+package harry dot
+
+00:10:12.200 --> 00:10:14.200
+I have forgotten
+
+00:10:14.200 --> 00:10:16.200
+I have made a good function
+
+00:10:16.200 --> 00:10:18.200
+If I write
+
+00:10:18.200 --> 00:10:20.200
+A, C, H, H, A, F, U, N, C
+
+00:10:20.200 --> 00:10:22.200
+And if I enter
+
+00:10:22.200 --> 00:10:24.200
+After that
+
+00:10:24.200 --> 00:10:26.200
+This will be executed
+
+00:10:26.200 --> 00:10:28.200
+I can install this here
+
+00:10:28.200 --> 00:10:30.200
+If I have to give a code to my brother
+
+00:10:30.200 --> 00:10:32.200
+I will say
+
+00:10:32.200 --> 00:10:34.200
+This is my wheel file
+
+00:10:34.200 --> 00:10:36.200
+This is not necessary
+
+00:10:36.200 --> 00:10:38.200
+You can also write a class
+
+00:10:38.200 --> 00:10:40.200
+You can write
+
+00:10:40.200 --> 00:10:42.200
+I have made a class
+
+00:10:42.200 --> 00:10:44.200
+With a good name
+
+00:10:44.200 --> 00:10:46.200
+With a good name
+
+00:10:46.200 --> 00:10:48.200
+This is my function
+
+00:10:48.200 --> 00:10:50.200
+And I have made a whole class
+
+00:10:50.200 --> 00:10:52.200
+I have made
+
+00:10:52.200 --> 00:10:54.200
+And I can add decorators
+
+00:10:54.200 --> 00:10:56.200
+Static methods
+
+00:10:56.200 --> 00:10:58.200
+Abstract base class
+
+00:10:58.200 --> 00:11:00.200
+I can do everything
+
+00:11:00.200 --> 00:11:02.200
+And I can make a constructor
+
+00:11:02.200 --> 00:11:04.200
+I have made
+
+00:11:04.200 --> 00:11:06.200
+Constructor
+
+00:11:06.200 --> 00:11:08.200
+I will write
+
+00:11:08.200 --> 00:11:10.200
+Print
+
+00:11:10.200 --> 00:11:13.960
+Constructor
+
+00:11:13.960 --> 00:11:15.960
+I will write
+
+00:11:15.960 --> 00:11:17.960
+I will have to give a self
+
+00:11:17.960 --> 00:11:19.960
+I will have to give a self
+
+00:11:19.960 --> 00:11:21.960
+Now if I write
+
+00:11:21.960 --> 00:11:23.960
+I will have to build
+
+00:11:23.960 --> 00:11:25.960
+I will say
+
+00:11:25.960 --> 00:11:27.960
+This is my 0.2 version
+
+00:11:27.960 --> 00:11:29.960
+I have changed my code
+
+00:11:29.960 --> 00:11:31.960
+This is my 0.2 version
+
+00:11:31.960 --> 00:11:33.960
+If I do this
+
+00:11:33.960 --> 00:11:35.960
+If I run my command
+
+00:11:35.960 --> 00:11:37.960
+Python setup.py
+
+00:11:37.960 --> 00:11:39.960
+sgist bdisk underscore wheel
+
+00:11:39.960 --> 00:11:41.960
+Can't open
+
+00:11:41.960 --> 00:11:43.960
+File setup.py no such
+
+00:11:43.960 --> 00:11:45.960
+I am in the disk
+
+00:11:45.960 --> 00:11:47.960
+I will have to come out
+
+00:11:47.960 --> 00:11:49.960
+Here is my package
+
+00:11:49.960 --> 00:11:51.960
+I have pressed the wrong button
+
+00:11:51.960 --> 00:11:53.960
+Basically come to this directory
+
+00:11:53.960 --> 00:11:55.960
+In package hairy
+
+00:11:55.960 --> 00:11:57.960
+After that run this command
+
+00:11:57.960 --> 00:11:59.960
+Your wheel will be ready
+
+00:11:59.960 --> 00:12:01.960
+And your wheel
+
+00:12:01.960 --> 00:12:03.960
+Will be the 0.2 version
+
+00:12:03.960 --> 00:12:05.960
+Here is a wheel of 0.2
+
+00:12:05.960 --> 00:12:07.960
+Now I will go back
+
+00:12:07.960 --> 00:12:09.960
+In my disk folder
+
+00:12:09.960 --> 00:12:11.960
+I will install
+
+00:12:11.960 --> 00:12:13.960
+Package hairy 0.2
+
+00:12:13.960 --> 00:12:15.960
+I have to do
+
+00:12:15.960 --> 00:12:17.960
+I will do
+
+00:12:17.960 --> 00:12:19.960
+I have to update
+
+00:12:19.960 --> 00:12:21.960
+This is the old version
+
+00:12:21.960 --> 00:12:23.960
+This is my update
+
+00:12:23.960 --> 00:12:25.960
+Now you have to see
+
+00:12:25.960 --> 00:12:27.960
+I will restart
+
+00:12:27.960 --> 00:12:29.960
+I will write
+
+00:12:29.960 --> 00:12:31.960
+Python
+
+00:12:31.960 --> 00:12:33.960
+I have to restart
+
+00:12:33.960 --> 00:12:35.960
+I will restart
+
+00:12:35.960 --> 00:12:37.960
+I will write
+
+00:12:37.960 --> 00:12:39.960
+Python
+
+00:12:39.960 --> 00:12:41.960
+I don't know why it takes so much time to
+start
+
+00:12:41.960 --> 00:12:43.960
+I will write
+
+00:12:43.960 --> 00:12:45.960
+Import
+
+00:12:45.960 --> 00:12:47.960
+Package hairy
+
+00:12:47.960 --> 00:12:49.960
+Here I have made some mistakes
+
+00:12:49.960 --> 00:12:51.960
+What have I done
+
+00:12:51.960 --> 00:12:53.960
+I have installed this after the number
+
+00:12:53.960 --> 00:12:55.960
+So I will have to do the whole procedure
+again
+
+00:12:55.960 --> 00:12:57.960
+But don't worry guys
+
+00:12:57.960 --> 00:12:59.960
+I will have to build the wheel again
+
+00:12:59.960 --> 00:13:01.960
+I am wasting time
+
+00:13:01.960 --> 00:13:03.960
+But
+
+00:13:03.960 --> 00:13:05.960
+I will have to come back
+
+00:13:05.960 --> 00:13:07.960
+I will have to do ls
+
+00:13:07.960 --> 00:13:09.960
+I will have to run the build command again
+
+00:13:09.960 --> 00:13:11.960
+sgist bdisk dot wheel
+
+00:13:11.960 --> 00:13:13.960
+I will have to do
+
+00:13:13.960 --> 00:13:15.960
+I will have to go to the disk
+
+00:13:15.960 --> 00:13:17.960
+After that
+
+00:13:17.960 --> 00:13:19.960
+I will have to install
+
+00:13:19.960 --> 00:13:21.960
+Package hairy 0.2 version
+
+00:13:21.960 --> 00:13:23.960
+I will have to open the PowerShell
+
+00:13:23.960 --> 00:13:25.960
+I can make a small mistake
+
+00:13:25.960 --> 00:13:27.960
+You can see
+
+00:13:27.960 --> 00:13:29.960
+It is very good
+
+00:13:29.960 --> 00:13:31.960
+I have written
+
+00:13:31.960 --> 00:13:33.960
+Python
+
+00:13:33.960 --> 00:13:35.960
+Import
+
+00:13:35.960 --> 00:13:37.960
+Package hairy
+
+00:13:37.960 --> 00:13:39.960
+What have I done
+
+00:13:39.960 --> 00:13:41.960
+I have made some mistakes
+
+00:13:41.960 --> 00:13:43.960
+This is a little too much
+
+00:13:43.960 --> 00:13:45.960
+What have I done
+
+00:13:45.960 --> 00:13:47.960
+Method is no arguments
+
+00:13:47.960 --> 00:13:49.960
+I will have to give myself
+
+00:13:49.960 --> 00:13:51.960
+Along with that
+
+00:13:51.960 --> 00:13:53.960
+I have made some mistakes
+
+00:13:53.960 --> 00:13:55.960
+What have I done
+
+00:13:55.960 --> 00:13:57.960
+Invalid syntax
+
+00:13:57.960 --> 00:13:59.960
+I have not updated
+
+00:13:59.960 --> 00:14:01.960
+I will release it as 0.3
+
+00:14:01.960 --> 00:14:03.960
+I will save it
+
+00:14:03.960 --> 00:14:05.960
+I will go out
+
+00:14:05.960 --> 00:14:07.960
+I will do ls
+
+00:14:07.960 --> 00:14:09.960
+I will run
+
+00:14:09.960 --> 00:14:11.960
+Setup.py bdisk
+
+00:14:11.960 --> 00:14:13.960
+I will run it
+
+00:14:13.960 --> 00:14:15.960
+I will do ls
+
+00:14:15.960 --> 00:14:17.960
+I will do
+
+00:14:17.960 --> 00:14:19.960
+Package hairy 0.3
+
+00:14:19.960 --> 00:14:21.960
+I will install it
+
+00:14:21.960 --> 00:14:23.960
+0.3
+
+00:14:23.960 --> 00:14:25.960
+Enter
+
+00:14:25.960 --> 00:14:27.960
+I will do 0.3
+
+00:14:27.960 --> 00:14:29.960
+I will restart PowerShells
+
+00:14:29.960 --> 00:14:31.960
+After restart
+
+00:14:31.960 --> 00:14:33.960
+I will open PowerShells
+
+00:14:33.960 --> 00:14:35.960
+After opening
+
+00:14:35.960 --> 00:14:37.960
+I will write
+
+00:14:37.960 --> 00:14:39.960
+Import Package hairy
+
+00:14:39.960 --> 00:14:41.960
+Import Package hairy
+
+00:14:41.960 --> 00:14:43.960
+Invalid syntax
+
+00:14:43.960 --> 00:14:45.960
+Import
+
+00:14:45.960 --> 00:14:47.960
+I have made a mistake
+
+00:14:47.960 --> 00:14:49.960
+I will try to be more speedy
+
+00:14:51.960 --> 00:14:53.960
+Package hairy
+
+00:14:53.960 --> 00:14:55.960
+What was the name of the class
+
+00:14:55.960 --> 00:14:57.960
+I am so confused
+
+00:14:57.960 --> 00:14:59.960
+I will write
+
+00:14:59.960 --> 00:15:01.960
+I will write
+
+00:15:01.960 --> 00:15:03.960
+A is equal to
+
+00:15:03.960 --> 00:15:05.960
+A is equal to
+
+00:15:05.960 --> 00:15:07.960
+As soon as I will make an object
+
+00:15:07.960 --> 00:15:09.960
+Constructor will be done
+
+00:15:09.960 --> 00:15:11.960
+I will run it
+
+00:15:11.960 --> 00:15:13.960
+A.
+
+00:15:13.960 --> 00:15:15.960
+I will tap
+
+00:15:15.960 --> 00:15:17.960
+A C
+
+00:15:17.960 --> 00:15:19.960
+H H A
+
+00:15:19.960 --> 00:15:21.960
+F U N C
+
+00:15:21.960 --> 00:15:23.960
+Enter
+
+00:15:23.960 --> 00:15:25.960
+I can also pack the class
+
+00:15:25.960 --> 00:15:27.960
+We do packaging in object oriented style
+
+00:15:27.960 --> 00:15:29.960
+I hope you understand
+
+00:15:29.960 --> 00:15:31.960
+How to do packaging
+
+00:15:31.960 --> 00:15:33.960
+I made some mistakes
+
+00:15:33.960 --> 00:15:35.960
+But if I don't show you the mistakes
+
+00:15:35.960 --> 00:15:37.960
+You will know
+
+00:15:37.960 --> 00:15:39.960
+You can reach any level
+
+00:15:39.960 --> 00:15:41.960
+Mistakes will happen
+
+00:15:41.960 --> 00:15:43.960
+Here I have used
+
+00:15:43.960 --> 00:15:45.960
+Visual Studio Code
+
+00:15:45.960 --> 00:15:47.960
+I have done a lot of work
+
+00:15:47.960 --> 00:15:49.960
+I have changed it
+
+00:15:49.960 --> 00:15:51.960
+You can use PyCharm
+
+00:15:51.960 --> 00:15:53.960
+Use Visual Studio Code
+
+00:15:53.960 --> 00:15:55.960
+You have to focus on logic
+
+00:15:55.960 --> 00:15:57.960
+You have to focus on this
+
+00:15:57.960 --> 00:15:59.960
+What are you learning
+
+00:15:59.960 --> 00:16:01.960
+You don't have to focus on that
+
+00:16:01.960 --> 00:16:03.960
+You are using PyCharm
+
+00:16:03.960 --> 00:16:05.960
+You have to use VS Code
+
+00:16:05.960 --> 00:16:07.960
+I have used PyCharm
+
+00:16:07.960 --> 00:16:09.960
+I will use Visual Studio Code
+
+00:16:09.960 --> 00:16:11.960
+But if you like visual studio code
+
+00:16:11.960 --> 00:16:13.960
+White theme, black theme
+
+00:16:13.960 --> 00:16:15.960
+I am writing in black
+
+00:16:15.960 --> 00:16:17.960
+If you don't like dark theme
+
+00:16:17.960 --> 00:16:19.960
+White theme
+
+00:16:19.960 --> 00:16:21.960
+You don't have to worry
+
+00:16:21.960 --> 00:16:23.960
+If you are able to watch the video
+
+00:16:23.960 --> 00:16:25.960
+You can watch it in video black
+
+00:16:25.960 --> 00:16:27.960
+Use it in white theme
+
+00:16:27.960 --> 00:16:29.960
+I will ask more people
+
+00:16:29.960 --> 00:16:31.960
+The majority
+
+00:16:31.960 --> 00:16:33.960
+I will do that
+
+00:16:33.960 --> 00:16:35.960
+People get angry
+
+00:16:35.960 --> 00:16:37.960
+They will say
+
+00:16:37.960 --> 00:16:39.960
+I wrote white theme
+
+00:16:39.960 --> 00:16:41.960
+How did you use black
+
+00:16:41.960 --> 00:16:43.960
+I will try
+
+00:16:43.960 --> 00:16:45.960
+I can't do half
+
+00:16:45.960 --> 00:16:47.960
+Half white or half black
+
+00:16:47.960 --> 00:16:49.960
+If there is any option
+
+00:16:49.960 --> 00:16:51.960
+I will do that
+
+00:16:51.960 --> 00:16:53.960
+I have used black theme
+
+00:16:53.960 --> 00:16:55.960
+I will try white theme again
+
+00:16:55.960 --> 00:16:57.960
+I am going in another direction
+
+00:16:57.960 --> 00:16:59.960
+I want a reply to the quiz
+
+00:16:59.960 --> 00:17:01.960
+In the comment section
+
+00:17:01.960 --> 00:17:03.960
+I am making videos with my time
+
+00:17:03.960 --> 00:17:05.960
+I am posting videos like this
+
+00:17:05.960 --> 00:17:07.960
+And almost python course is over
+
+00:17:07.960 --> 00:17:09.960
+There will be one more exercise
+
+00:17:09.960 --> 00:17:11.960
+And the rest is done
+
+00:17:11.960 --> 00:17:13.960
+I hope you
+
+00:17:13.960 --> 00:17:15.960
+Like the video
+
+00:17:15.960 --> 00:17:17.960
+And share it with your friends
+
+00:17:17.960 --> 00:17:19.960
+I will make such courses
+
+00:17:19.960 --> 00:17:21.960
+If you don't share
+
+00:17:21.960 --> 00:17:23.960
+I want you to share these videos
+
+00:17:23.960 --> 00:17:25.960
+And if you share
+
+00:17:25.960 --> 00:17:27.960
+I will show some support
+
+00:17:27.960 --> 00:17:29.960
+I will bring more courses
+
+00:17:29.960 --> 00:17:31.960
+And topics
+
+00:17:31.960 --> 00:17:33.960
+Like I have started kinter
+
+00:17:33.960 --> 00:17:35.960
+Maybe I will start jango series
+
+00:17:35.960 --> 00:17:37.960
+And you will get jango series on the
+channel
+
+00:17:37.960 --> 00:17:39.960
+Keep watching the channel
+
+00:17:39.960 --> 00:17:41.960
+There may be so many playlists
+
+00:17:41.960 --> 00:17:43.960
+They may double
+
+00:17:43.960 --> 00:17:45.960
+Maybe if you don't share
+
+00:17:45.960 --> 00:17:47.960
+I won't make videos
+
+00:17:47.960 --> 00:17:49.960
+I will try
+
+00:17:49.960 --> 00:17:51.960
+I will bring more videos for you
+
+00:17:51.960 --> 00:17:53.960
+I will make any topic in depth
+
+00:17:53.960 --> 00:17:55.960
+I will start with topic
+
+00:17:55.960 --> 00:17:57.960
+I will start with zero
+
+00:17:57.960 --> 00:17:59.960
+I will complete it
+
+00:17:59.960 --> 00:18:01.960
+I won't leave it in the middle
+
+00:18:01.960 --> 00:18:03.960
+If you want me to bring more courses
+
+00:18:03.960 --> 00:18:05.960
+I will complete it
+
+00:18:05.960 --> 00:18:07.960
+Show some support
+
+00:18:07.960 --> 00:18:09.960
+At least attempt the quizzes
+
+00:18:09.960 --> 00:18:11.960
+If you don't like the video
+
+00:18:11.960 --> 00:18:13.960
+If you don't want to share
+
+00:18:13.960 --> 00:18:15.960
+Please solve the questions
+
+00:18:15.960 --> 00:18:17.960
+I have given you a question
+
+00:18:17.960 --> 00:18:19.960
+The question was
+
+00:18:19.960 --> 00:18:21.960
+What is the difference between license.txt
+
+00:18:21.960 --> 00:18:23.960
+What is the difference between license.txt
+
+00:18:23.960 --> 00:18:25.960
+What is the difference
+
+00:18:25.960 --> 00:18:27.960
+What are the differences
+
+00:18:27.960 --> 00:18:29.960
+What are the differences
+
+00:18:29.960 --> 00:18:31.960
+What is the difference
+
+00:18:31.960 --> 00:18:33.960
+I want to see in the comment section
+
+00:18:33.960 --> 00:18:35.960
+To be very honest
+
+00:18:35.960 --> 00:18:37.960
+I don't know any details about every
+license
+
+00:18:37.960 --> 00:18:39.960
+Any comment will come
+
+00:18:39.960 --> 00:18:41.960
+I will read it and learn
+
+00:18:41.960 --> 00:18:43.960
+I want you to learn
+
+00:18:43.960 --> 00:18:45.960
+2-way learning
+
+00:18:45.960 --> 00:18:47.960
+I am teaching you
+
+00:18:47.960 --> 00:18:49.960
+All the things
+
+00:18:49.960 --> 00:18:51.960
+I know
+
+00:18:51.960 --> 00:18:53.960
+I will make their details
+
+00:18:53.960 --> 00:18:55.960
+I will try
+
+00:18:55.960 --> 00:18:57.960
+to understand you
+
+00:18:57.960 --> 00:18:59.960
+That's all for now
+
+00:18:59.960 --> 00:19:01.960
+Please accept this channel
+
+00:19:01.960 --> 00:19:03.960
+I accept the challenge
+
+00:19:03.960 --> 00:19:05.960
+I know how many people are doing it
+
+00:19:05.960 --> 00:19:07.960
+And you will also know
+
+00:19:07.960 --> 00:19:09.960
+That you won't watch the whole video
+
+00:19:09.960 --> 00:19:11.960
+If you don't watch the whole video
+
+00:19:11.960 --> 00:19:13.960
+Then write in the comment
+
+00:19:13.960 --> 00:19:15.960
+I have watched this video till the end
+
+00:19:15.960 --> 00:19:17.960
+You will know
+
+00:19:17.960 --> 00:19:19.960
+That's all for now
+
+00:19:19.960 --> 00:19:21.960
+Thank you so much for watching this video
+
+00:19:21.960 --> 00:19:23.960
+I will see you next time

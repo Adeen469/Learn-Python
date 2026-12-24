@@ -1,0 +1,1644 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.760
+Guys, in our Python programming case
+playlist, we have covered a lot of things.
+
+00:00:03.760 --> 00:00:07.400
+Whether it is downloading or not, we
+started with zero.
+
+00:00:07.400 --> 00:00:09.400
+And now we are going towards the hero.
+
+00:00:09.400 --> 00:00:13.758
+We have read about the app strings, all
+the things that we have told in the
+
+00:00:13.758 --> 00:00:15.120
+playlist, we have already discussed.
+
+00:00:15.120 --> 00:00:19.491
+So guys, in this video, I will tell you
+about the map filter and how important it
+
+00:00:19.491 --> 00:00:22.320
+is, why it is important and why it should
+be used.
+
+00:00:22.320 --> 00:00:24.320
+Let's roll the intro.
+
+00:00:24.320 --> 00:00:31.020
+So guys, I am making a Python file in the
+name of the map filter and by making a
+
+00:00:31.020 --> 00:00:37.367
+Python file in the name of the map filter,
+I am going to tell you about the map
+
+00:00:37.367 --> 00:00:37.767
+filter.
+
+00:00:37.777 --> 00:00:41.720
+So guys, what do we do here? We first
+learn about the map function. What does
+
+00:00:41.720 --> 00:00:42.720
+this map function do?
+
+00:00:42.720 --> 00:00:47.720
+Now what does the map function do? It
+applies any function to a whole list.
+
+00:00:47.720 --> 00:00:53.306
+Suppose I have a list of numbers and there
+are a lot of numbers in it, but the
+
+00:00:53.306 --> 00:00:56.720
+problem is that all those numbers are
+written in string format.
+
+00:00:56.720 --> 00:01:04.370
+Now if I know that I access any number of
+this list, for instance, I do number,
+
+00:01:04.370 --> 00:01:05.720
+sorry, number 4.
+
+00:01:05.720 --> 00:01:07.720
+I access number 3.
+
+00:01:07.720 --> 00:01:11.720
+Number 3 is not number 2, it is 012.
+Number 2 is 64.
+
+00:01:11.720 --> 00:01:15.720
+Now I write numbers 2 is equal to numbers
+2 plus 1.
+
+00:01:15.720 --> 00:01:21.040
+If I run it, it is obvious that it will be
+an error. It will say how you are
+
+00:01:21.040 --> 00:01:22.720
+concatenating the string in the teacher.
+
+00:01:22.720 --> 00:01:28.720
+So I want to convert all the elements of
+these numbers into strings in the teacher.
+
+00:01:28.720 --> 00:01:31.720
+So I am going to run a follow-up. I will
+write 4 items in numbers.
+
+00:01:31.720 --> 00:01:40.220
+So after that I will write numbers i,
+sorry, item is equal to, item is equal to
+
+00:01:40.220 --> 00:01:41.720
+int of item.
+
+00:01:41.720 --> 00:01:45.444
+So to iterate it correctly, what do I have
+to do? I have to use the range function
+
+00:01:45.444 --> 00:01:47.720
+because I will not be able to change the
+item's numbers.
+
+00:01:47.720 --> 00:01:54.053
+I will write 4 i in range and then I will
+write numbers and after that I will write
+
+00:01:54.053 --> 00:01:55.720
+numbers i is equal to,
+
+00:01:55.720 --> 00:01:57.720
+int of numbers i.
+
+00:01:57.720 --> 00:02:05.720
+So what will happen to that? My numbers i
+will be converted into integers and after
+
+00:02:05.720 --> 00:02:09.720
+that the list cannot be interpreted as
+integers.
+
+00:02:09.720 --> 00:02:13.720
+So I will do the work. I will run it. I
+have made a mistake here because whatever
+
+00:02:13.720 --> 00:02:15.720
+is in the range, it should be a number.
+
+00:02:15.720 --> 00:02:18.720
+Now I will run it, it will definitely run.
+
+00:02:18.720 --> 00:02:22.720
+And here if I print numbers 2, you will
+see that it will be 65.
+
+00:02:22.720 --> 00:02:29.352
+So here you will say, what was the problem
+here? We did what we did correctly, 64 to
+
+00:02:29.352 --> 00:02:29.752
+65.
+
+00:02:29.762 --> 00:02:35.720
+But guys it is not good to run a follow-up
+every time when you can work in one line.
+
+00:02:35.720 --> 00:02:40.720
+Now how can we do this in one line? We can
+do the map function.
+
+00:02:40.720 --> 00:02:46.765
+I will show you how it works. To use the
+map function, what you have to do is to
+
+00:02:46.765 --> 00:02:47.720
+write a map.
+
+00:02:47.720 --> 00:02:52.285
+After writing a map, you have to give the
+first argument, that function which you
+
+00:02:52.285 --> 00:02:54.720
+want to be applied to all the elements.
+
+00:02:54.720 --> 00:02:59.132
+I will repeat myself again, that function
+which is applied to all the elements of
+
+00:02:59.132 --> 00:02:59.720
+this list.
+
+00:02:59.720 --> 00:03:04.720
+That is, I want to apply int function so
+that I can typecast it in integer.
+
+00:03:04.720 --> 00:03:09.407
+Int function will be applied to all the
+elements and after that I will give
+
+00:03:09.407 --> 00:03:09.808
+numbers.
+
+00:03:09.817 --> 00:03:12.720
+That is, where you want to apply the list.
+
+00:03:12.720 --> 00:03:18.720
+After that, what will I do? The map
+function will work. I will run it now.
+
+00:03:18.720 --> 00:03:24.053
+So what will happen? It is also throwing
+an error because I will have to write
+
+00:03:24.053 --> 00:03:25.720
+numbers is equal to list.
+
+00:03:25.720 --> 00:03:30.720
+Now the map returns an object. So I will
+write it as numbers is equal to.
+
+00:03:30.720 --> 00:03:34.720
+What will happen with this? The numbers
+will change the list.
+
+00:03:34.720 --> 00:03:38.720
+And what will happen? Now if I do it like
+this, I will print the map object.
+
+00:03:38.720 --> 00:03:42.720
+So I will print the map object here. So
+what will happen?
+
+00:03:42.720 --> 00:03:46.720
+It will give me an error here. It will
+give me an error here.
+
+00:03:46.720 --> 00:03:48.720
+But look here, the map object is printed.
+
+00:03:48.720 --> 00:03:50.720
+Map object at this memory location.
+
+00:03:50.720 --> 00:03:57.720
+So to convert it in the list, I did
+typecast in the list.
+
+00:03:57.720 --> 00:04:04.720
+And what did the map function do? The map
+function ran all the elements of the list.
+
+00:04:04.720 --> 00:04:06.720
+So I gave it to the map object.
+
+00:04:06.720 --> 00:04:11.566
+It entered this number. It said to make it
+3, to make it 3, to make it 34, to make it
+
+00:04:11.566 --> 00:04:12.720
+34, to make it 64.
+
+00:04:12.720 --> 00:04:15.720
+Now it is not necessary that you use it
+like this.
+
+00:04:15.720 --> 00:04:17.720
+You can use it in another way.
+
+00:04:17.720 --> 00:04:20.720
+I will comment this print statement and
+show it.
+
+00:04:20.720 --> 00:04:22.720
+I am not doing anything in the program.
+
+00:04:22.720 --> 00:04:25.720
+What will I write down here? I will make
+another list.
+
+00:04:25.720 --> 00:04:29.720
+With the name num. And I will add some
+elements in the list.
+
+00:04:29.720 --> 00:04:36.720
+Now I want the square of the list to be
+added.
+
+00:04:36.720 --> 00:04:40.498
+So I will write the list, then I will
+write the map, then I will write the
+
+00:04:40.498 --> 00:04:40.898
+function.
+
+00:04:40.908 --> 00:04:43.720
+What will be the function? I will have to
+give the name of the function.
+
+00:04:43.720 --> 00:04:47.720
+Instead of giving the name of the
+function, I can use lambda.
+
+00:04:47.720 --> 00:04:52.426
+I have told you in my lambda video that
+what is lambda? It is a one-liner
+
+00:04:52.426 --> 00:04:52.826
+function.
+
+00:04:52.836 --> 00:04:55.720
+If I write lambda, it returns the name of
+a function.
+
+00:04:55.720 --> 00:04:57.720
+I will show you the function first.
+
+00:04:57.720 --> 00:04:59.720
+I am making a function with the name def
+sq.
+
+00:04:59.720 --> 00:05:02.720
+If I am giving it a, then I am doing a
+return here.
+
+00:05:02.720 --> 00:05:04.720
+a star a.
+
+00:05:04.720 --> 00:05:06.720
+This is the square function.
+
+00:05:06.720 --> 00:05:08.720
+Now if I give the first argument of this
+map.
+
+00:05:08.720 --> 00:05:11.720
+I give sq and second argument num.
+
+00:05:11.720 --> 00:05:14.720
+And then I will print this square and show
+it to you.
+
+00:05:14.720 --> 00:05:16.720
+So all the elements will be in it.
+
+00:05:16.720 --> 00:05:18.720
+Which will be the squares of the numbers.
+
+00:05:18.720 --> 00:05:20.720
+That is 4, 9, 20.
+
+00:05:20.720 --> 00:05:22.720
+See the rest of the numbers themselves.
+
+00:05:22.720 --> 00:05:24.720
+So we can do this.
+
+00:05:24.720 --> 00:05:27.720
+Now I have made a function with the name
+sq.
+
+00:05:27.720 --> 00:05:30.720
+Here I can use a lambda without making it.
+
+00:05:30.720 --> 00:05:32.720
+So I will do this.
+
+00:05:32.720 --> 00:05:35.720
+I will comment out all this because I will
+have to give you the code.
+
+00:05:35.720 --> 00:05:37.720
+The code is in the description.
+
+00:05:37.720 --> 00:05:39.720
+If you don't know, then I will tell you.
+
+00:05:39.720 --> 00:05:41.720
+I will also do this.
+
+00:05:41.720 --> 00:05:43.720
+I will do control z again.
+
+00:05:43.720 --> 00:05:45.720
+And I will copy it from here.
+
+00:05:45.720 --> 00:05:47.720
+But I copy it from here.
+
+00:05:47.720 --> 00:05:49.720
+I copy it and paste it.
+
+00:05:49.720 --> 00:05:51.720
+And when it is old, I will comment it out.
+
+00:05:51.720 --> 00:05:53.720
+Now if I show you the whole program.
+
+00:05:53.720 --> 00:05:55.720
+See this.
+
+00:05:55.720 --> 00:05:57.720
+There is nothing in it.
+
+00:05:57.720 --> 00:05:59.720
+Now the function of sq is not defined.
+
+00:05:59.720 --> 00:06:01.720
+So instead of that I will write lambda.
+
+00:06:01.720 --> 00:06:03.720
+And after that what I will write after
+lambda.
+
+00:06:03.720 --> 00:06:05.720
+I will write x.
+
+00:06:05.720 --> 00:06:07.720
+And I will write x.
+
+00:06:07.720 --> 00:06:09.720
+Multiply by x.
+
+00:06:09.720 --> 00:06:11.720
+That is such a function.
+
+00:06:11.720 --> 00:06:13.720
+If it is caught by x.
+
+00:06:13.720 --> 00:06:15.720
+Then it returns x into x.
+
+00:06:15.720 --> 00:06:17.720
+So here you can see.
+
+00:06:17.720 --> 00:06:19.720
+This function will go exactly like my old
+function.
+
+00:06:20.720 --> 00:06:22.720
+So you have seen this.
+
+00:06:25.720 --> 00:06:27.720
+So this is our map function.
+
+00:06:27.720 --> 00:06:29.720
+How to use the map with lambda.
+
+00:06:29.720 --> 00:06:31.720
+I have told you.
+
+00:06:31.720 --> 00:06:33.720
+And I hope you have understood the map
+function.
+
+00:06:35.720 --> 00:06:37.720
+So whatever is written here.
+
+00:06:37.720 --> 00:06:39.720
+I am commenting everything.
+
+00:06:39.720 --> 00:06:41.720
+I am commenting everything here.
+
+00:06:41.720 --> 00:06:43.720
+Now I will come down.
+
+00:06:43.720 --> 00:06:45.720
+My program has become empty.
+
+00:06:45.720 --> 00:06:47.720
+I have made the program empty.
+
+00:06:47.720 --> 00:06:49.720
+Now what I will do here.
+
+00:06:49.720 --> 00:06:51.720
+I will show you.
+
+00:06:51.720 --> 00:06:53.720
+I will make two functions.
+
+00:06:53.720 --> 00:06:55.720
+I will make it in the name of a square.
+
+00:06:55.720 --> 00:06:57.720
+If a gets a.
+
+00:06:57.720 --> 00:06:59.720
+Then it returns a star a.
+
+00:06:59.720 --> 00:07:01.720
+And similarly the cube.
+
+00:07:01.720 --> 00:07:03.720
+If I write def cube.
+
+00:07:03.720 --> 00:07:05.720
+If it gets a.
+
+00:07:05.720 --> 00:07:07.720
+Then it returns a.
+
+00:07:07.720 --> 00:07:09.720
+Multiply by a.
+
+00:07:09.720 --> 00:07:11.720
+This is my square and cube function.
+
+00:07:11.720 --> 00:07:13.720
+Now what is going to happen here.
+
+00:07:13.720 --> 00:07:15.720
+I will make a list in the name of a
+function.
+
+00:07:15.720 --> 00:07:17.720
+Now you will know.
+
+00:07:17.720 --> 00:07:19.720
+I have written the name of a function.
+
+00:07:19.720 --> 00:07:21.720
+I am deleting the call.
+
+00:07:21.720 --> 00:07:23.720
+I am writing the name of a function.
+
+00:07:23.720 --> 00:07:25.720
+This is my list.
+
+00:07:25.720 --> 00:07:27.720
+Now you see what I am doing here.
+
+00:07:27.720 --> 00:07:29.720
+I will write here.
+
+00:07:29.720 --> 00:07:31.720
+I will take a list of numbers.
+
+00:07:31.720 --> 00:07:33.720
+I will copy the list of numbers from here.
+
+00:07:33.720 --> 00:07:35.720
+I will copy the list of numbers from here.
+
+00:07:35.720 --> 00:07:37.720
+And I will write the list of numbers here.
+
+00:07:37.720 --> 00:07:39.720
+Now you will know what I am doing.
+
+00:07:39.720 --> 00:07:41.720
+Just watch carefully.
+
+00:07:41.720 --> 00:07:43.720
+I will put a for loop.
+
+00:07:43.720 --> 00:07:45.720
+Suppose 5.
+
+00:07:45.720 --> 00:07:47.720
+I am not taking the list of numbers.
+
+00:07:47.720 --> 00:07:49.720
+I am taking 4 i in range 5.
+
+00:07:49.720 --> 00:07:51.720
+I am taking numbers from 0 to 5.
+
+00:07:51.720 --> 00:07:53.720
+Now I am writing here.
+
+00:07:53.720 --> 00:07:55.720
+Val is equal to.
+
+00:07:55.720 --> 00:07:57.720
+List of map of.
+
+00:07:57.720 --> 00:07:59.720
+If we use map now.
+
+00:07:59.720 --> 00:08:01.720
+If you want to return the list.
+
+00:08:01.720 --> 00:08:03.720
+Then what I will do here.
+
+00:08:03.720 --> 00:08:05.720
+I will say make a lambda function.
+
+00:08:05.720 --> 00:08:07.720
+Make such a function.
+
+00:08:07.720 --> 00:08:09.720
+If you give x.
+
+00:08:09.720 --> 00:08:11.720
+Then what does it return.
+
+00:08:11.720 --> 00:08:13.720
+Now what is the function of x here.
+
+00:08:13.720 --> 00:08:15.720
+Now you see what I am doing here.
+
+00:08:15.720 --> 00:08:17.720
+Just watch carefully.
+
+00:08:17.720 --> 00:08:19.720
+And the next argument is.
+
+00:08:19.720 --> 00:08:21.720
+Funk.
+
+00:08:21.720 --> 00:08:23.720
+That is a list.
+
+00:08:23.720 --> 00:08:25.720
+Now if I come out.
+
+00:08:25.720 --> 00:08:27.720
+I will print here.
+
+00:08:27.720 --> 00:08:29.720
+Val of for loop.
+
+00:08:29.720 --> 00:08:31.720
+You see what I will get here.
+
+00:08:31.720 --> 00:08:33.720
+I will get it.
+
+00:08:33.720 --> 00:08:35.720
+Now what happened.
+
+00:08:35.720 --> 00:08:37.720
+What happened here.
+
+00:08:37.720 --> 00:08:39.720
+I took 4 elements from 0 to 0.
+
+00:08:39.720 --> 00:08:41.720
+After that I said in Val.
+
+00:08:41.720 --> 00:08:43.720
+lambda xxi.
+
+00:08:43.720 --> 00:08:45.720
+That is x is a function.
+
+00:08:45.720 --> 00:08:47.720
+A function which I have highlighted.
+
+00:08:47.720 --> 00:08:49.720
+It is a function.
+
+00:08:49.720 --> 00:08:51.720
+Which if you hold an x.
+
+00:08:51.720 --> 00:08:53.720
+Which if you hold a function.
+
+00:08:53.720 --> 00:08:55.720
+The name of the function.
+
+00:08:55.720 --> 00:08:57.720
+Then it returns the name of the function.
+
+00:08:57.720 --> 00:08:59.720
+And i.
+
+00:08:59.720 --> 00:09:01.720
+Suppose you hold it square.
+
+00:09:01.720 --> 00:09:03.720
+And i is equal to 1.
+
+00:09:03.720 --> 00:09:05.720
+It will return square 1.
+
+00:09:05.720 --> 00:09:07.720
+Square 1 will be 1.
+
+00:09:07.720 --> 00:09:09.720
+And then it will print square 0.
+
+00:09:09.720 --> 00:09:11.720
+Because it is on the full list.
+
+00:09:11.720 --> 00:09:13.720
+The full list of the function.
+
+00:09:13.720 --> 00:09:15.720
+So it will be on the square and then on
+the cube.
+
+00:09:15.720 --> 00:09:17.720
+So what will be the first reason.
+
+00:09:17.720 --> 00:09:19.720
+Square 0.Cube 0.
+
+00:09:19.720 --> 00:09:21.720
+Then what will be the next iteration.
+
+00:09:21.720 --> 00:09:23.720
+Square 1.Cube 1.
+
+00:09:23.720 --> 00:09:25.720
+Then square 2.Cube 2.
+
+00:09:25.720 --> 00:09:27.720
+Square 3.Cube 3.
+
+00:09:27.720 --> 00:09:29.720
+Square 4.Cube 4.
+
+00:09:29.720 --> 00:09:31.720
+And then it will print here.
+
+00:09:31.720 --> 00:09:33.720
+Because I have casted in the list.
+
+00:09:33.720 --> 00:09:35.720
+Now it is possible that you people.
+
+00:09:35.720 --> 00:09:37.720
+You have to fulfill my promise.
+
+00:09:37.720 --> 00:09:39.720
+My promise was that.
+
+00:09:39.720 --> 00:09:41.720
+I will make you people.
+
+00:09:41.720 --> 00:09:43.720
+I will make you heroes from zero.
+
+00:09:43.720 --> 00:09:45.720
+I will take you to the top.
+
+00:09:45.720 --> 00:09:47.720
+And in this python playlist.
+
+00:09:47.720 --> 00:09:49.720
+I am taking you slowly.
+
+00:09:49.720 --> 00:09:51.720
+And I hope my efforts are going to be
+successful.
+
+00:09:51.720 --> 00:09:53.720
+Slowly.
+
+00:09:53.720 --> 00:09:55.720
+So this was our map function.
+
+00:09:55.720 --> 00:09:57.720
+Now I will come to the filter function.
+
+00:09:57.720 --> 00:09:59.720
+Now to make the filter function.
+
+00:09:59.720 --> 00:10:01.720
+What will I do here.
+
+00:10:01.720 --> 00:10:03.720
+I have made a lot of programs.
+
+00:10:03.720 --> 00:10:05.720
+But no problem.
+
+00:10:05.720 --> 00:10:07.720
+I will comment on it.
+
+00:10:07.720 --> 00:10:09.720
+And what does the filter function do.
+
+00:10:09.720 --> 00:10:11.720
+When I comment on it.
+
+00:10:11.720 --> 00:10:13.720
+I will tell you with my mouth.
+
+00:10:13.720 --> 00:10:15.720
+What does the filter function do.
+
+00:10:15.720 --> 00:10:17.720
+How will you say it is fun.
+
+00:10:17.720 --> 00:10:19.720
+It makes a list of elements.
+
+00:10:19.720 --> 00:10:21.720
+On which I return a given function.
+
+00:10:21.720 --> 00:10:23.720
+Suppose I have a list.
+
+00:10:23.720 --> 00:10:25.720
+There is a list.
+
+00:10:25.720 --> 00:10:27.720
+There are some elements.
+
+00:10:29.720 --> 00:10:31.720
+Now what is here.
+
+00:10:31.720 --> 00:10:33.720
+There are many elements.
+
+00:10:33.720 --> 00:10:35.720
+I will make a function.
+
+00:10:35.720 --> 00:10:37.720
+I will keep it as greater.
+
+00:10:37.720 --> 00:10:39.720
+I have made a function with this greater
+name.
+
+00:10:39.720 --> 00:10:41.720
+And after that.
+
+00:10:41.720 --> 00:10:43.720
+I will make it with the name of 7.
+
+00:10:43.720 --> 00:10:45.720
+I will make it with the name of 5.
+
+00:10:45.720 --> 00:10:47.720
+Now what will happen.
+
+00:10:47.720 --> 00:10:49.720
+If I give it a number.
+
+00:10:49.720 --> 00:10:51.720
+I will return.
+
+00:10:51.720 --> 00:10:53.720
+Number greater than 5.
+
+00:10:53.720 --> 00:10:55.720
+I have told you in my videos.
+
+00:10:55.720 --> 00:10:57.720
+Number greater than 5.
+
+00:10:57.720 --> 00:10:59.720
+Will return 2.
+
+00:10:59.720 --> 00:11:01.720
+Will return 5.
+
+00:11:01.720 --> 00:11:03.720
+Will return 2.
+
+00:11:03.720 --> 00:11:05.720
+Number greater than 5.
+
+00:11:05.720 --> 00:11:07.720
+Will return 5.
+
+00:11:07.720 --> 00:11:09.720
+Now how to use the filter.
+
+00:11:09.720 --> 00:11:11.720
+I will tell you.
+
+00:11:11.720 --> 00:11:15.720
+I am making a list with the name of 5.
+
+00:11:15.720 --> 00:11:17.720
+I am making a list with the name of 5.
+
+00:11:17.720 --> 00:11:19.720
+And I will use the filter function.
+
+00:11:19.720 --> 00:11:21.720
+If I am writing a filter here.
+
+00:11:21.720 --> 00:11:23.720
+If I am writing a filter here.
+
+00:11:23.720 --> 00:11:25.720
+The first function is itrable.
+
+00:11:25.720 --> 00:11:27.720
+What is itrable.
+
+00:11:27.720 --> 00:11:29.720
+Now understand the list.
+
+00:11:29.720 --> 00:11:31.720
+First I will give it an argument.
+
+00:11:31.720 --> 00:11:33.720
+My function is great.
+
+00:11:33.720 --> 00:11:35.720
+I will give it the name of the function.
+
+00:11:35.720 --> 00:11:37.720
+And after that I will give it another
+argument.
+
+00:11:37.720 --> 00:11:39.720
+List.
+
+00:11:39.720 --> 00:11:41.720
+And that is my list 1.
+
+00:11:41.720 --> 00:11:43.720
+Now I will have to typecast in this list.
+
+00:11:43.720 --> 00:11:45.720
+Because if I print it like this.
+
+00:11:45.720 --> 00:11:47.720
+I will write it greater than 5.
+
+00:11:47.720 --> 00:11:49.720
+And I will run it.
+
+00:11:49.720 --> 00:11:51.720
+Now it says filter object.
+
+00:11:51.720 --> 00:11:53.720
+So I don't want to print filter object.
+
+00:11:53.720 --> 00:11:55.720
+I want to print a list.
+
+00:11:55.720 --> 00:11:57.720
+I will typecast it in the list.
+
+00:11:57.720 --> 00:11:59.720
+And it will give me that element from list
+1.
+
+00:11:59.720 --> 00:12:01.720
+Which is greater than 5.
+
+00:12:01.720 --> 00:12:03.720
+6, 7, 8, 9.
+
+00:12:03.720 --> 00:12:05.720
+In this list.
+
+00:12:05.720 --> 00:12:07.720
+So it gave me 6, 7, 8, 9.
+
+00:12:07.720 --> 00:12:09.720
+So this is our filter function.
+
+00:12:09.720 --> 00:12:11.720
+You can implement the filter function.
+
+00:12:11.720 --> 00:12:13.720
+You can see it yourself.
+
+00:12:13.720 --> 00:12:15.720
+How can you leverage it.
+
+00:12:15.720 --> 00:12:17.720
+Because the basic is going to be here.
+
+00:12:17.720 --> 00:12:19.720
+The basic will not change.
+
+00:12:19.720 --> 00:12:21.720
+I will make it clear.
+
+00:12:21.720 --> 00:12:23.720
+And you will understand.
+
+00:12:23.720 --> 00:12:25.720
+I have told you the map.
+
+00:12:25.720 --> 00:12:27.720
+I have told you the filter.
+
+00:12:27.720 --> 00:12:29.720
+I will put a hash here.
+
+00:12:29.720 --> 00:12:31.720
+And write filter here.
+
+00:12:31.720 --> 00:12:33.720
+Because after that you will know the code.
+
+00:12:33.720 --> 00:12:35.720
+Where the filter starts.
+
+00:12:35.720 --> 00:12:37.720
+Where the map starts.
+
+00:12:37.720 --> 00:12:39.720
+I have told you 3 things in this video.
+
+00:12:39.720 --> 00:12:41.720
+Now I will write the map.
+
+00:12:41.720 --> 00:12:43.720
+You will know the map.
+
+00:12:43.720 --> 00:12:45.720
+So I will write MAP.
+
+00:12:45.720 --> 00:12:47.720
+You will find the code in the description.
+
+00:12:47.720 --> 00:12:49.720
+If I forget to put any chance.
+
+00:12:49.720 --> 00:12:51.720
+Then remember me in the comment section.
+
+00:12:51.720 --> 00:12:53.720
+All the videos are in the description.
+
+00:12:53.720 --> 00:12:55.720
+Now I will tell you about reduce.
+
+00:12:55.720 --> 00:12:57.720
+And reduce.
+
+00:12:57.720 --> 00:12:59.720
+If you write like this.
+
+00:12:59.720 --> 00:13:01.720
+Sorry. I will come in small.
+
+00:13:01.720 --> 00:13:03.720
+Reduce.
+
+00:13:03.720 --> 00:13:05.720
+Now what is reduce.
+
+00:13:05.720 --> 00:13:07.720
+Part of func tools module.
+
+00:13:07.720 --> 00:13:09.720
+I will write from func tools import
+reduce.
+
+00:13:09.720 --> 00:13:11.720
+From func tools import reduce.
+
+00:13:11.720 --> 00:13:13.720
+If I write like this.
+
+00:13:13.720 --> 00:13:15.720
+And after that I will write.
+
+00:13:15.720 --> 00:13:17.720
+Now what is reduce.
+
+00:13:17.720 --> 00:13:19.720
+First of all.
+
+00:13:19.720 --> 00:13:21.720
+I have imported it.
+
+00:13:21.720 --> 00:13:23.720
+I have not told you what is reduce.
+
+00:13:23.720 --> 00:13:25.720
+First of all.
+
+00:13:25.720 --> 00:13:27.720
+I will tell you the filter function.
+
+00:13:27.720 --> 00:13:29.720
+Now I will tell you.
+
+00:13:29.720 --> 00:13:31.720
+I will tell you what is reduce function.
+
+00:13:31.720 --> 00:13:33.720
+Now if you want me to do.
+
+00:13:33.720 --> 00:13:35.720
+I need a magic.
+
+00:13:35.720 --> 00:13:37.720
+I need a magic.
+
+00:13:37.720 --> 00:13:39.720
+I need a magic.
+
+00:13:39.720 --> 00:13:41.720
+I will make a list.
+
+00:13:41.720 --> 00:13:43.720
+I will keep it small.
+
+00:13:43.720 --> 00:13:45.720
+I will keep it small.
+
+00:13:45.720 --> 00:13:47.720
+I want a number.
+
+00:13:47.720 --> 00:13:49.720
+You can find the list.
+
+00:13:49.720 --> 00:13:51.720
+Gather it.
+
+00:13:51.720 --> 00:13:53.720
+Then you'll tell me.
+
+00:13:53.720 --> 00:13:55.720
+Okay, for iinlist1.
+
+00:13:55.720 --> 00:13:57.720
+For iinlist1.
+
+00:13:57.720 --> 00:13:59.720
+And after that.
+
+00:13:59.720 --> 00:14:01.720
+Num is equal to num plus item.
+
+00:14:01.720 --> 00:14:03.720
+And do num wher 0.
+
+00:14:03.720 --> 00:14:05.720
+So how much...
+
+00:14:05.720 --> 00:14:07.720
+How much headache have you had.
+
+00:14:07.720 --> 00:14:09.720
+Look where 0 is.
+
+00:14:09.720 --> 00:14:11.720
+Then num is equal to num plus i.
+
+00:14:11.720 --> 00:14:13.720
+And then here below.
+
+00:14:13.720 --> 00:14:15.720
+Print num.
+
+00:14:15.720 --> 00:14:20.720
+But can we make our Python program like
+Python?
+
+00:14:20.720 --> 00:14:23.720
+Can we behave like Python?
+
+00:14:23.720 --> 00:14:25.720
+What is more Pythonic way of doing this?
+
+00:14:25.720 --> 00:14:27.720
+Let me tell you.
+
+00:14:27.720 --> 00:14:29.720
+This is more Pythonic way of doing this.
+
+00:14:29.720 --> 00:14:30.720
+Printing this 10.
+
+00:14:30.720 --> 00:14:31.720
+You will get 10 of these.
+
+00:14:31.720 --> 00:14:33.720
+But this cumulative is adding.
+
+00:14:33.720 --> 00:14:34.720
+1, 2.
+
+00:14:34.720 --> 00:14:35.720
+After that 2, 3.
+
+00:14:35.720 --> 00:14:36.720
+Adding like this.
+
+00:14:36.720 --> 00:14:38.720
+If I want to do something like this.
+
+00:14:38.720 --> 00:14:39.720
+Or if I want to do a product.
+
+00:14:39.720 --> 00:14:40.720
+How will I do it?
+
+00:14:40.720 --> 00:14:41.720
+First of all, how did I do this?
+
+00:14:41.720 --> 00:14:43.720
+I joined 1 in 2, 2 in 3,
+
+00:14:43.720 --> 00:14:45.720
+3 in 4 and returned.
+
+00:14:45.720 --> 00:14:47.720
+If I want to do something like this.
+
+00:14:47.720 --> 00:14:48.720
+What will I do?
+
+00:14:48.720 --> 00:14:49.720
+I will write.
+
+00:14:49.720 --> 00:14:50.720
+I will write in one line.
+
+00:14:50.720 --> 00:14:51.720
+I will write.
+
+00:14:51.720 --> 00:14:53.720
+Prod is equal to reduce.
+
+00:14:53.720 --> 00:14:55.720
+And when I will show you in one line.
+
+00:14:55.720 --> 00:14:56.720
+You will have to do this work.
+
+00:14:56.720 --> 00:14:57.720
+This video will like.
+
+00:14:57.720 --> 00:15:00.720
+Because this is a very good work.
+
+00:15:00.720 --> 00:15:02.720
+If there are 3-4 lines in one line.
+
+00:15:02.720 --> 00:15:04.720
+I wrote reduce.
+
+00:15:04.720 --> 00:15:05.720
+After writing reduce.
+
+00:15:05.720 --> 00:15:06.720
+I will write num here.
+
+00:15:06.720 --> 00:15:07.720
+Prod is not num.
+
+00:15:07.720 --> 00:15:08.720
+It is equal to reduce.
+
+00:15:08.720 --> 00:15:09.720
+After reducing.
+
+00:15:09.720 --> 00:15:10.720
+What will I do?
+
+00:15:10.720 --> 00:15:12.720
+I will give the first argument.
+
+00:15:12.720 --> 00:15:13.720
+What I want to do?
+
+00:15:13.720 --> 00:15:14.720
+Okay.
+
+00:15:14.720 --> 00:15:15.720
+I will give the first argument.
+
+00:15:15.720 --> 00:15:17.720
+I will give it a function.
+
+00:15:17.720 --> 00:15:18.720
+What I want to put.
+
+00:15:18.720 --> 00:15:19.720
+So I will give it.
+
+00:15:19.720 --> 00:15:21.720
+Suppose lambda.
+
+00:15:21.720 --> 00:15:23.720
+And x.
+
+00:15:23.720 --> 00:15:24.720
+y.
+
+00:15:24.720 --> 00:15:25.720
+And after that I will give it.
+
+00:15:25.720 --> 00:15:26.720
+x plus y.
+
+00:15:26.720 --> 00:15:28.720
+So what will you do with xy?
+
+00:15:28.720 --> 00:15:29.720
+Return x plus y.
+
+00:15:29.720 --> 00:15:31.720
+So I will give it a function first.
+
+00:15:31.720 --> 00:15:32.720
+I am holding the name.
+
+00:15:32.720 --> 00:15:33.720
+I will give it in the next.
+
+00:15:33.720 --> 00:15:34.720
+Which list.
+
+00:15:34.720 --> 00:15:35.720
+Apply.
+
+00:15:35.720 --> 00:15:37.720
+Now I will do the print num.
+
+00:15:37.720 --> 00:15:38.720
+I will do it again.
+
+00:15:38.720 --> 00:15:39.720
+And after this.
+
+00:15:39.720 --> 00:15:40.720
+You see here.
+
+00:15:40.720 --> 00:15:41.720
+There are 10 prints.
+
+00:15:41.720 --> 00:15:43.720
+If I apply a 7 after 4.
+
+00:15:43.720 --> 00:15:45.720
+Then it will print 17.
+
+00:15:45.720 --> 00:15:47.720
+As you can see here.
+
+00:15:47.720 --> 00:15:49.720
+So the reduce function works like this.
+
+00:15:49.720 --> 00:15:51.720
+Like this video as promised.
+
+00:15:51.720 --> 00:15:55.720
+And I hope that you have understood the
+filter reduce.
+
+00:15:55.720 --> 00:15:58.720
+And if I do lambda xy.
+
+00:15:58.720 --> 00:15:59.720
+x star y.
+
+00:15:59.720 --> 00:16:00.720
+Then what is printed?
+
+00:16:00.720 --> 00:16:01.720
+2, 1, 2.
+
+00:16:01.720 --> 00:16:03.720
+Then 2, 3, 6.
+
+00:16:03.720 --> 00:16:04.720
+6, 4, 24.
+
+00:16:04.720 --> 00:16:05.720
+Then 24, 7.
+
+00:16:05.720 --> 00:16:06.720
+Whatever is printed.
+
+00:16:06.720 --> 00:16:07.720
+It will be printed.
+
+00:16:07.720 --> 00:16:08.720
+24, 7.
+
+00:16:08.720 --> 00:16:09.720
+168.
+
+00:16:09.720 --> 00:16:10.720
+If it is not 7.
+
+00:16:10.720 --> 00:16:11.720
+If it was 2.
+
+00:16:11.720 --> 00:16:12.720
+So 24 to the 48 print.
+
+00:16:12.720 --> 00:16:14.720
+I will run it and show you.
+
+00:16:14.720 --> 00:16:15.720
+It is 48 prints.
+
+00:16:15.720 --> 00:16:16.720
+So what does it do?
+
+00:16:16.720 --> 00:16:17.720
+First it will do this.
+
+00:16:17.720 --> 00:16:18.720
+Then it will do this.
+
+00:16:18.720 --> 00:16:19.720
+Then it will do this.
+
+00:16:19.720 --> 00:16:20.720
+Then it will do this.
+
+00:16:20.720 --> 00:16:21.720
+Then it will do this.
+
+00:16:21.720 --> 00:16:22.720
+Then it will do this.
+
+00:16:22.720 --> 00:16:23.720
+Then it will do this.
+
+00:16:23.720 --> 00:16:24.720
+What will it do?
+
+00:16:24.720 --> 00:16:25.720
+It will do this function.
+
+00:16:25.720 --> 00:16:27.720
+That is it will apply this function.
+
+00:16:27.720 --> 00:16:29.720
+And we call it reduce the process.
+
+00:16:29.720 --> 00:16:31.720
+So sometimes reduce.
+
+00:16:31.720 --> 00:16:33.720
+It saves our effort.
+
+00:16:33.720 --> 00:16:35.720
+And to know such functions.
+
+00:16:35.720 --> 00:16:36.720
+One more important thing.
+
+00:16:36.720 --> 00:16:37.720
+What happened?
+
+00:16:37.720 --> 00:16:40.720
+I don't want my good in my old method.
+
+00:16:40.720 --> 00:16:42.720
+Sometimes we get performance improvement.
+
+00:16:42.720 --> 00:16:45.720
+You will get performance improvement from
+map filter reduced.
+
+00:16:45.720 --> 00:16:47.720
+But in some cases,
+
+00:16:47.720 --> 00:16:48.720
+the way to write is less.
+
+00:16:48.720 --> 00:16:49.720
+The syntax is reduced.
+
+00:16:49.720 --> 00:16:52.720
+The same translates to machine code.
+
+00:16:52.720 --> 00:16:53.720
+But in either of the cases,
+
+00:16:53.720 --> 00:16:55.720
+you have to keep one thing in mind.
+
+00:16:55.720 --> 00:16:56.720
+And the thing is that
+
+00:16:56.720 --> 00:16:58.720
+if the second fellow programmer is using
+
+00:16:58.720 --> 00:17:00.720
+your own open source contribution.
+
+00:17:00.720 --> 00:17:02.720
+And after that your fellow programmer
+
+00:17:02.720 --> 00:17:03.720
+is using such things.
+
+00:17:03.720 --> 00:17:05.720
+You will not understand.
+
+00:17:05.720 --> 00:17:07.720
+So to understand other people's code.
+
+00:17:07.720 --> 00:17:09.720
+We have to learn some things.
+
+00:17:09.720 --> 00:17:11.720
+And these small things.
+
+00:17:11.720 --> 00:17:13.720
+Nothing goes to learn them.
+
+00:17:13.720 --> 00:17:15.720
+Nothing to lose a lot to gain.
+
+00:17:15.720 --> 00:17:17.720
+So I hope you have understood this video.
+
+00:17:17.720 --> 00:17:19.720
+If you are following this code.
+
+00:17:19.720 --> 00:17:20.720
+Then tell me in the comment.
+
+00:17:20.720 --> 00:17:21.720
+You are following this code.
+
+00:17:21.720 --> 00:17:23.720
+So that I get that number.
+
+00:17:23.720 --> 00:17:25.720
+How many people have seen this code.
+
+00:17:25.720 --> 00:17:26.720
+Who have seen it.
+
+00:17:26.720 --> 00:17:27.720
+Because from the beginning,
+
+00:17:27.720 --> 00:17:28.720
+many people have seen it.
+
+00:17:28.720 --> 00:17:29.720
+4, 5, 6, 7 videos.
+
+00:17:29.720 --> 00:17:31.720
+But there will be very few people.
+
+00:17:31.720 --> 00:17:33.720
+Who have seen all the videos.
+
+00:17:33.720 --> 00:17:35.720
+And I want to know the names of those
+people.
+
+00:17:35.720 --> 00:17:36.720
+And if they are even one person.
+
+00:17:36.720 --> 00:17:37.720
+Then I have no problem.
+
+00:17:37.720 --> 00:17:39.720
+I just want to know the names.
+
+00:17:39.720 --> 00:17:40.720
+And don't put the fake.
+
+00:17:40.720 --> 00:17:41.720
+Comment that I have seen all the videos.
+
+00:17:41.720 --> 00:17:43.720
+No one will benefit from it.
+
+00:17:43.720 --> 00:17:44.720
+I want you to tell the truth.
+
+00:17:44.720 --> 00:17:45.720
+Tell me in the comment.
+
+00:17:45.720 --> 00:17:47.720
+That I have seen from the beginning.
+
+00:17:47.720 --> 00:17:48.720
+All the videos.
+
+00:17:48.720 --> 00:17:49.720
+And all the coming videos.
+
+00:17:49.720 --> 00:17:50.720
+You will not see it.
+
+00:17:50.720 --> 00:17:51.720
+Respective of that.
+
+00:17:51.720 --> 00:17:52.720
+Now tell me.
+
+00:17:52.720 --> 00:17:54.720
+So many people are commenting.
+
+00:17:54.720 --> 00:17:55.720
+That tell me.
+
+00:17:55.720 --> 00:17:56.720
+Tell me.
+
+00:17:56.720 --> 00:17:58.720
+Those who have commented in the first
+videos.
+
+00:17:58.720 --> 00:18:00.720
+They are covering all the topics.
+
+00:18:00.720 --> 00:18:02.720
+And I have already made the whole
+syllabus.
+
+00:18:02.720 --> 00:18:03.720
+What do some people do?
+
+00:18:03.720 --> 00:18:04.720
+Search.
+
+00:18:04.720 --> 00:18:05.720
+They search.
+
+00:18:05.720 --> 00:18:06.720
+They searched.
+
+00:18:06.720 --> 00:18:07.720
+They found the file.
+
+00:18:07.720 --> 00:18:08.720
+And they found this video.
+
+00:18:08.720 --> 00:18:09.720
+They say.
+
+00:18:09.720 --> 00:18:10.720
+Why are you studying from the file.
+
+00:18:10.720 --> 00:18:11.720
+You study from the beginning.
+
+00:18:11.720 --> 00:18:12.720
+Access the playlist.
+
+00:18:12.720 --> 00:18:14.720
+You will understand from the beginning.
+
+00:18:14.720 --> 00:18:16.720
+So for now in this video.
+
+00:18:16.720 --> 00:18:18.720
+If you have not subscribed to the channel.
+
+00:18:18.720 --> 00:18:19.720
+Click on the bell icon.
+
+00:18:19.720 --> 00:18:20.720
+So kindly do it.
+
+00:18:20.720 --> 00:18:21.720
+Thank you so much.
+
+00:18:21.720 --> 00:18:22.720
+For watching this video.
+
+00:18:22.720 --> 00:18:23.720
+And I will see you next time.

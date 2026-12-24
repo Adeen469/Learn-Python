@@ -1,0 +1,1832 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.900
+Guess Python tutorial for the absolute
+beginners series we have learned a lot and
+
+00:00:04.900 --> 00:00:07.000
+we have almost finished this course
+
+00:00:07.000 --> 00:00:12.400
+Now I work here I open YouTube and along
+with that in today's video I will tell you
+
+00:00:12.400 --> 00:00:16.000
+what learning path will be if you want to
+learn data science
+
+00:00:16.000 --> 00:00:20.000
+So if you want to learn data science then
+what will you have to do
+
+00:00:20.000 --> 00:00:24.000
+First of all let's talk about Python, why
+did Python go for data science
+
+00:00:24.000 --> 00:00:29.000
+Is Python an ideal thing for data science?
+Is it a good utility or not
+
+00:00:29.000 --> 00:00:33.000
+So the answer is that the syntax of Python
+is easy and the installation is very fast
+
+00:00:33.000 --> 00:00:38.000
+And above that comes my videos which after
+watching this becomes much easier
+
+00:00:38.000 --> 00:00:43.647
+So here if you think that if you have a
+problem in the beginning of the
+
+00:00:43.647 --> 00:00:44.047
+installation
+
+00:00:44.057 --> 00:00:48.000
+There are two or three videos in the
+installation and by installing Python
+
+00:00:48.000 --> 00:00:52.000
+Data science, machine learning and all
+these things can be done very easily
+
+00:00:52.000 --> 00:00:54.000
+Once you get to know the learning path
+
+00:00:54.000 --> 00:00:57.000
+So I will tell you the learning path in
+this video
+
+00:00:57.000 --> 00:01:00.000
+See these are two things if we talk about
+data science and machine learning
+
+00:01:00.000 --> 00:01:03.000
+Then what happens is that it is very
+important to understand some basics
+
+00:01:03.000 --> 00:01:05.000
+And I will talk about those basics in this
+video
+
+00:01:05.000 --> 00:01:10.000
+So if we talk about logic, then logic is
+very easily implementable in Python
+
+00:01:10.000 --> 00:01:13.000
+You can implement any logic very easily
+
+00:01:13.000 --> 00:01:17.048
+And along with that one more thing is that
+logic is such a big world, the developer
+
+00:01:17.048 --> 00:01:18.000
+community is very big
+
+00:01:18.000 --> 00:01:20.000
+Why is the developer community very big?
+
+00:01:20.000 --> 00:01:23.000
+Because the development is very much used
+these days
+
+00:01:23.000 --> 00:01:27.000
+If you want to write a code in Python
+today, then it is possible that someone
+
+00:01:27.000 --> 00:01:28.000
+has already written it
+
+00:01:28.000 --> 00:01:31.000
+So if you want to run the code
+
+00:01:31.000 --> 00:01:34.000
+If you understand how things work, if your
+basics are good
+
+00:01:34.000 --> 00:01:38.000
+Then you can run the code of someone in
+your interpreter
+
+00:01:38.000 --> 00:01:43.000
+If you know the error in Python, then you
+can run the code of machine learning
+
+00:01:43.000 --> 00:01:45.000
+And you can do your work easily
+
+00:01:45.000 --> 00:01:51.000
+But let's talk about how to start your
+journey with data science
+
+00:01:51.000 --> 00:01:55.722
+So along with data science, if you want to
+start, first of all you should look at
+
+00:01:55.722 --> 00:01:56.122
+NumPy
+
+00:01:56.132 --> 00:01:57.000
+What is NumPy?
+
+00:01:57.000 --> 00:02:01.000
+Now NumPy uses pre-compiled C binaries
+
+00:02:01.000 --> 00:02:08.000
+And NumPy makes Python's list faster for
+us
+
+00:02:08.000 --> 00:02:10.000
+Our array is better than Python's list
+
+00:02:10.000 --> 00:02:14.000
+And the reason for that is because it
+calculates pre-compiled C binaries
+
+00:02:14.000 --> 00:02:18.000
+So if you haven't seen my data science
+series, then you can watch it later
+
+00:02:18.000 --> 00:02:21.000
+But here I am just giving a basic idea of
+what NumPy is
+
+00:02:21.000 --> 00:02:23.000
+What is the benefit of using NumPy?
+
+00:02:23.000 --> 00:02:25.000
+Let's talk about Python and C C plus plus
+
+00:02:25.000 --> 00:02:30.000
+So the C C plus plus code is transferred
+to a low level machine code
+
+00:02:30.000 --> 00:02:34.000
+And Python sends the interpreter to its
+code
+
+00:02:34.000 --> 00:02:38.000
+And after that the interpreter decides
+what to do and what not
+
+00:02:38.000 --> 00:02:42.000
+So this procedure is taken by the
+interpreter
+
+00:02:42.000 --> 00:02:47.000
+And our pre-compiled C binaries are
+directly executable
+
+00:02:47.000 --> 00:02:50.000
+They are transferred to the machine code
+
+00:02:50.000 --> 00:02:54.000
+And when the machine code runs in the CPU,
+then it is faster
+
+00:02:54.000 --> 00:02:55.000
+So what does NumPy do?
+
+00:02:55.000 --> 00:03:01.000
+NumPy gives the advantage of C, the syntax
+of Python and the speed of C
+
+00:03:01.000 --> 00:03:03.000
+So we use NumPy
+
+00:03:03.000 --> 00:03:06.000
+NumPy gives us faster calculations
+
+00:03:06.000 --> 00:03:10.000
+And because of this, we can make our
+programs faster
+
+00:03:10.000 --> 00:03:13.000
+And in data science we need a lot of speed
+
+00:03:13.000 --> 00:03:15.000
+Because we work with big data
+
+00:03:15.000 --> 00:03:18.000
+If you have a record and a second is saved
+
+00:03:18.000 --> 00:03:21.000
+Then how much is saved in 2 billion
+records?
+
+00:03:21.000 --> 00:03:23.000
+Tell me in the comment section
+
+00:03:23.000 --> 00:03:25.000
+You can take your own opinion
+
+00:03:25.000 --> 00:03:27.000
+It is not necessary to post a comment
+section
+
+00:03:27.000 --> 00:03:30.000
+But if you post a comment, then I will
+definitely give you a heart
+
+00:03:30.000 --> 00:03:32.000
+Anyway, we will talk about the heart later
+
+00:03:32.000 --> 00:03:36.000
+But now let's talk about what you should
+learn with NumPy
+
+00:03:36.000 --> 00:03:38.000
+After NumPy, you should learn Panda
+
+00:03:38.000 --> 00:03:39.000
+What happens in Pandas?
+
+00:03:39.000 --> 00:03:43.000
+When we work with data, we need CSP
+
+00:03:43.000 --> 00:03:44.000
+What happens in Pandas?
+
+00:03:44.000 --> 00:03:46.000
+Read CSP, Write CSP
+
+00:03:46.000 --> 00:03:47.000
+These are all things
+
+00:03:47.000 --> 00:03:50.000
+And if I search for Pandas on Google
+
+00:03:50.000 --> 00:03:52.000
+I will search for Pandas and show you
+
+00:03:52.000 --> 00:03:55.000
+So I like the documentation of Pandas
+
+00:03:55.000 --> 00:03:57.000
+The documentation of Pandas is very good
+
+00:03:57.000 --> 00:04:00.000
+You can do anything, you can install
+Anaconda
+
+00:04:00.000 --> 00:04:03.000
+But once you have seen the basics
+
+00:04:03.000 --> 00:04:04.000
+Then you will start to understand
+
+00:04:04.000 --> 00:04:06.000
+How does Anaconda work?
+
+00:04:06.000 --> 00:04:08.000
+How can a spider work?
+
+00:04:08.000 --> 00:04:11.000
+Yesterday someone made a mosquito along
+with Anaconda spider
+
+00:04:11.000 --> 00:04:13.000
+So how does a mosquito work?
+
+00:04:13.000 --> 00:04:14.000
+You will also get to know
+
+00:04:14.000 --> 00:04:15.000
+These are all things
+
+00:04:15.000 --> 00:04:17.000
+It depends on the person who makes it
+
+00:04:17.000 --> 00:04:20.000
+It is possible that an Indian has made an
+Anaconda spider
+
+00:04:20.000 --> 00:04:22.000
+He has made a mosquito
+
+00:04:22.000 --> 00:04:24.000
+When it is opened, it is made by the
+people of the mosquito
+
+00:04:24.000 --> 00:04:26.000
+All these things will continue
+
+00:04:26.000 --> 00:04:28.000
+Keep your basics strong
+
+00:04:28.000 --> 00:04:31.000
+So here, when you go to the documentation
+of Pandas
+
+00:04:31.000 --> 00:04:33.000
+You will see what Pandas does
+
+00:04:33.000 --> 00:04:35.000
+I have not yet told what Pandas does
+
+00:04:35.000 --> 00:04:37.000
+I just told that we have a function to
+read CSP
+
+00:04:37.000 --> 00:04:39.000
+We have a function to read the clipboard
+
+00:04:39.000 --> 00:04:41.000
+What Pandas does with us is
+
+00:04:41.000 --> 00:04:44.000
+He presents data in a data frame
+
+00:04:44.000 --> 00:04:45.000
+What is the benefit of that?
+
+00:04:45.000 --> 00:04:46.000
+What is the benefit of that?
+
+00:04:46.000 --> 00:04:48.000
+That his inbuilt function is to merge
+
+00:04:48.000 --> 00:04:49.000
+To join the data frame
+
+00:04:49.000 --> 00:04:51.000
+Not that an axle is our
+
+00:04:51.000 --> 00:04:53.000
+It makes an axle-type thing in our RAM
+
+00:04:53.000 --> 00:04:55.000
+Like the operations we do with the
+spreadsheet
+
+00:04:55.000 --> 00:04:59.000
+We can load that thing in our RAM
+
+00:04:59.000 --> 00:05:00.000
+But what happens is
+
+00:05:00.000 --> 00:05:04.000
+If you have loaded more RAM
+
+00:05:04.000 --> 00:05:06.000
+Then you will get a memory error
+
+00:05:06.000 --> 00:05:08.000
+If you have a GB memory
+
+00:05:08.000 --> 00:05:10.000
+If you have a GB memory
+
+00:05:10.000 --> 00:05:12.000
+Then you will get an error
+
+00:05:12.000 --> 00:05:14.000
+But sometimes it is a swap memory
+
+00:05:14.000 --> 00:05:16.000
+You can do it
+
+00:05:16.000 --> 00:05:18.000
+I am not getting into all these topics
+
+00:05:18.000 --> 00:05:20.000
+We are talking about data science
+
+00:05:20.000 --> 00:05:22.000
+Once you have learnt Python size
+
+00:05:22.000 --> 00:05:23.000
+You have learnt NumPy size
+
+00:05:23.000 --> 00:05:24.000
+You have learnt Pandas size
+
+00:05:24.000 --> 00:05:26.000
+After that comes the connectivity
+
+00:05:26.000 --> 00:05:28.000
+Because when the data becomes very big
+
+00:05:28.000 --> 00:05:30.000
+Then we need a database
+
+00:05:30.000 --> 00:05:32.000
+We need a data center
+
+00:05:32.000 --> 00:05:33.000
+To keep the data
+
+00:05:33.000 --> 00:05:36.000
+You need to see in Python MySQL
+
+00:05:36.000 --> 00:05:38.000
+If I search Python MySQL
+
+00:05:38.000 --> 00:05:41.000
+You can see the connector of Python MySQL
+
+00:05:41.000 --> 00:05:43.000
+MySQL Python connector
+
+00:05:43.000 --> 00:05:45.000
+You get it for different OS
+
+00:05:45.000 --> 00:05:47.000
+Simply what we have to do is
+
+00:05:47.000 --> 00:05:50.000
+If you know about basic SQL
+
+00:05:50.000 --> 00:05:52.000
+What you basically do is
+
+00:05:52.000 --> 00:05:55.000
+Run SQL queries on the server
+
+00:05:55.000 --> 00:05:58.000
+Wherever you have this MySQL database
+
+00:05:58.000 --> 00:06:01.000
+Basically we want to execute query in this
+database
+
+00:06:01.000 --> 00:06:03.000
+And we want to do this within Python
+
+00:06:03.000 --> 00:06:04.000
+What happens is
+
+00:06:04.000 --> 00:06:06.000
+This is a special kind of technique
+
+00:06:06.000 --> 00:06:07.000
+That uses MySQL
+
+00:06:07.000 --> 00:06:09.000
+To fast fetch the data
+
+00:06:09.000 --> 00:06:11.000
+In this SQL syntax
+
+00:06:11.000 --> 00:06:13.000
+There are joints
+
+00:06:13.000 --> 00:06:15.000
+Because of which you can take out the data
+
+00:06:15.000 --> 00:06:17.000
+So you get the benefit
+
+00:06:17.000 --> 00:06:19.000
+Once you have come to the database
+
+00:06:19.000 --> 00:06:21.000
+You can go to the next step
+
+00:06:21.000 --> 00:06:23.000
+For example, Haroop
+
+00:06:23.000 --> 00:06:25.000
+There are many other things
+
+00:06:25.000 --> 00:06:27.000
+You can do it in MySQL Workbench
+
+00:06:27.000 --> 00:06:29.000
+What is it
+
+00:06:29.000 --> 00:06:30.000
+What is the difference
+
+00:06:30.000 --> 00:06:32.000
+You can dockerize the application
+
+00:06:32.000 --> 00:06:34.000
+There are many things waiting for you
+
+00:06:34.000 --> 00:06:36.000
+But these are the basics
+
+00:06:36.000 --> 00:06:38.000
+The basics of Python
+
+00:06:38.000 --> 00:06:40.000
+NumPyPandas and MySQL Database
+
+00:06:40.000 --> 00:06:42.000
+Postgres SQL
+
+00:06:42.000 --> 00:06:44.000
+You can learn that in MySQL
+
+00:06:44.000 --> 00:06:46.000
+There is no such thing
+
+00:06:46.000 --> 00:06:48.000
+As you will develop
+
+00:06:48.000 --> 00:06:50.000
+As you will do it
+
+00:06:50.000 --> 00:06:52.000
+You have written the number of lines
+
+00:06:52.000 --> 00:06:54.000
+The number of lines of code
+
+00:06:54.000 --> 00:06:56.000
+Which you have written in your life
+
+00:06:56.000 --> 00:06:58.000
+That determines
+
+00:06:58.000 --> 00:07:00.000
+Which you will behave in
+
+00:07:00.000 --> 00:07:01.000
+In a project
+
+00:07:01.000 --> 00:07:03.000
+Or any problem
+
+00:07:03.000 --> 00:07:05.000
+How fast you will solve it
+
+00:07:05.000 --> 00:07:06.000
+What it determines
+
+00:07:06.000 --> 00:07:08.000
+The number of lines of code
+
+00:07:08.000 --> 00:07:10.000
+Which you have written in your life
+
+00:07:10.000 --> 00:07:11.000
+If two people are sitting
+
+00:07:11.000 --> 00:07:13.000
+One of them has written the number of
+lines
+
+00:07:13.000 --> 00:07:15.000
+More than the code
+
+00:07:15.000 --> 00:07:17.000
+Meaning remaining other factors
+
+00:07:17.000 --> 00:07:18.000
+If we agree the same
+
+00:07:18.000 --> 00:07:19.000
+So now it is not like
+
+00:07:19.000 --> 00:07:20.000
+Someone has put the line in the text file
+
+00:07:20.000 --> 00:07:21.000
+So it is not like that
+
+00:07:21.000 --> 00:07:22.000
+I am saying that it will be good
+
+00:07:22.000 --> 00:07:23.000
+But generally I am saying
+
+00:07:23.000 --> 00:07:24.000
+That it happens
+
+00:07:24.000 --> 00:07:25.000
+Who has written more code
+
+00:07:25.000 --> 00:07:26.000
+Who has more experience
+
+00:07:26.000 --> 00:07:28.000
+He performs better here
+
+00:07:28.000 --> 00:07:30.000
+He does not do God gift
+
+00:07:30.000 --> 00:07:31.000
+Why not
+
+00:07:31.000 --> 00:07:32.000
+You can get God gift
+
+00:07:32.000 --> 00:07:34.000
+If you have more capability to learn
+
+00:07:34.000 --> 00:07:36.000
+You can get God gift in this
+
+00:07:36.000 --> 00:07:38.000
+But if I talk about
+
+00:07:38.000 --> 00:07:39.000
+Experience
+
+00:07:39.000 --> 00:07:40.000
+Everyone has experience
+
+00:07:40.000 --> 00:07:42.000
+Experience is a very big thing
+
+00:07:42.000 --> 00:07:44.000
+So I say that you take more experience
+
+00:07:44.000 --> 00:07:46.000
+Now let's talk about machine learning
+
+00:07:46.000 --> 00:07:48.000
+Once you entered in your data science
+
+00:07:48.000 --> 00:07:49.000
+What is machine learning
+
+00:07:49.000 --> 00:07:51.000
+I have made a very good playlist
+
+00:07:51.000 --> 00:07:53.000
+Of machine learning on my channel
+
+00:07:53.000 --> 00:07:55.000
+I have a lot to say
+
+00:07:55.000 --> 00:07:56.000
+On machine learning
+
+00:07:56.000 --> 00:07:58.000
+Which I may not be able to say much in
+this video
+
+00:07:58.000 --> 00:08:00.000
+But machine learning is basically
+
+00:08:00.000 --> 00:08:02.000
+You give the data to the machine
+
+00:08:02.000 --> 00:08:04.000
+And recognize that data
+
+00:08:04.000 --> 00:08:05.000
+What does the machine do
+
+00:08:05.000 --> 00:08:07.000
+It tells you
+
+00:08:07.000 --> 00:08:08.000
+Which means
+
+00:08:08.000 --> 00:08:09.000
+Clustering
+
+00:08:09.000 --> 00:08:10.000
+Or you say
+
+00:08:10.000 --> 00:08:11.000
+Classification
+
+00:08:11.000 --> 00:08:13.000
+There are many things in machine learning
+
+00:08:13.000 --> 00:08:14.000
+It is a very big field
+
+00:08:14.000 --> 00:08:17.000
+And using this technique
+
+00:08:17.000 --> 00:08:19.000
+Through the computer
+
+00:08:19.000 --> 00:08:21.000
+We can get some such tasks
+
+00:08:21.000 --> 00:08:24.000
+Which falls in the category of intelligent
+tasks
+
+00:08:24.000 --> 00:08:26.000
+That is what we call artificial
+intelligence
+
+00:08:26.000 --> 00:08:28.000
+So here artificial intelligence
+
+00:08:28.000 --> 00:08:30.000
+Do not get too much into machine learning
+
+00:08:30.000 --> 00:08:32.000
+Why don't I see the machine learning
+playlist
+
+00:08:32.000 --> 00:08:34.000
+I will open it
+
+00:08:34.000 --> 00:08:36.000
+I have put a lot of videos here
+
+00:08:36.000 --> 00:08:38.000
+I have explained it from basics
+
+00:08:38.000 --> 00:08:40.000
+Now I want to answer some questions here
+
+00:08:40.000 --> 00:08:41.000
+The first question
+
+00:08:41.000 --> 00:08:43.000
+Do you need a maths
+
+00:08:43.000 --> 00:08:44.000
+To learn machine learning
+
+00:08:44.000 --> 00:08:45.000
+The second question is
+
+00:08:45.000 --> 00:08:46.000
+Do you need a degree
+
+00:08:46.000 --> 00:08:48.000
+To learn machine learning
+
+00:08:48.000 --> 00:08:50.000
+As far as the degree comes
+
+00:08:50.000 --> 00:08:51.000
+The degree is that
+
+00:08:51.000 --> 00:08:53.000
+If you have only one degree
+
+00:08:53.000 --> 00:08:54.000
+Then what is possible
+
+00:08:54.000 --> 00:08:56.000
+That you can be good
+
+00:08:56.000 --> 00:08:58.000
+This is an indication
+
+00:08:58.000 --> 00:09:00.000
+That your
+
+00:09:00.000 --> 00:09:01.000
+Becoming a good developer
+
+00:09:01.000 --> 00:09:02.000
+Is not possible
+
+00:09:02.000 --> 00:09:03.000
+But you are a good developer
+
+00:09:03.000 --> 00:09:04.000
+It does not guarantee the degree
+
+00:09:04.000 --> 00:09:05.000
+But if you
+
+00:09:05.000 --> 00:09:06.000
+Do a project
+
+00:09:06.000 --> 00:09:07.000
+Implement
+
+00:09:07.000 --> 00:09:09.000
+You have put a code in your creative
+profile
+
+00:09:09.000 --> 00:09:10.000
+You run a code
+
+00:09:10.000 --> 00:09:11.000
+And show me
+
+00:09:11.000 --> 00:09:12.000
+In front of you
+
+00:09:12.000 --> 00:09:14.000
+That is a guarantee
+
+00:09:14.000 --> 00:09:15.000
+That is a necessary
+
+00:09:15.000 --> 00:09:16.000
+And sufficient condition
+
+00:09:16.000 --> 00:09:18.000
+That you are a good developer
+
+00:09:18.000 --> 00:09:19.000
+So it is not that
+
+00:09:19.000 --> 00:09:21.000
+You have a degree
+
+00:09:21.000 --> 00:09:23.000
+So only if you learn machine learning
+
+00:09:23.000 --> 00:09:24.000
+Only then you will get a job
+
+00:09:24.000 --> 00:09:25.000
+Only then you will be successful
+
+00:09:25.000 --> 00:09:27.000
+There are many examples here
+
+00:09:27.000 --> 00:09:29.000
+Because I am not good in this video
+
+00:09:29.000 --> 00:09:31.000
+You know a lot
+
+00:09:31.000 --> 00:09:32.000
+And you can search
+
+00:09:32.000 --> 00:09:33.000
+Which examples
+
+00:09:33.000 --> 00:09:34.000
+People have dropped out
+
+00:09:34.000 --> 00:09:35.000
+After that
+
+00:09:35.000 --> 00:09:36.000
+But this is not
+
+00:09:36.000 --> 00:09:37.000
+I am saying you drop out
+
+00:09:37.000 --> 00:09:38.000
+From college
+
+00:09:38.000 --> 00:09:39.000
+See one thing
+
+00:09:39.000 --> 00:09:40.000
+There is a big misconception
+
+00:09:40.000 --> 00:09:41.000
+In people's minds
+
+00:09:41.000 --> 00:09:42.000
+It happens
+
+00:09:42.000 --> 00:09:43.000
+That Mark Zuckerberg
+
+00:09:43.000 --> 00:09:44.000
+Left college
+
+00:09:44.000 --> 00:09:45.000
+I will also leave college
+
+00:09:45.000 --> 00:09:46.000
+I will also make Facebook
+
+00:09:46.000 --> 00:09:48.000
+He did not make Facebook
+
+00:09:48.000 --> 00:09:49.000
+Because of leaving college
+
+00:09:49.000 --> 00:09:50.000
+You have only
+
+00:09:50.000 --> 00:09:52.000
+You have mimicked his one activity
+
+00:09:52.000 --> 00:09:53.000
+The rest he did
+
+00:09:53.000 --> 00:09:54.000
+You have mimicked
+
+00:09:54.000 --> 00:09:56.000
+And the condition with him
+
+00:09:56.000 --> 00:09:57.000
+He took action according to that
+
+00:09:57.000 --> 00:09:59.000
+The condition you have with him
+
+00:09:59.000 --> 00:10:00.000
+Take action according to that
+
+00:10:00.000 --> 00:10:01.000
+Why do you have to do the same
+
+00:10:01.000 --> 00:10:02.000
+What others have done
+
+00:10:02.000 --> 00:10:04.000
+If someone becomes successful
+
+00:10:04.000 --> 00:10:05.000
+Then it will be a successful
+
+00:10:05.000 --> 00:10:06.000
+Template cookbook
+
+00:10:06.000 --> 00:10:08.000
+And we will follow it
+
+00:10:08.000 --> 00:10:10.000
+And all the millionaires
+
+00:10:10.000 --> 00:10:12.000
+And big companies like Facebook
+
+00:10:12.000 --> 00:10:13.000
+Then
+
+00:10:13.000 --> 00:10:14.000
+These are the basics
+
+00:10:14.000 --> 00:10:16.000
+It is very important to understand them
+
+00:10:16.000 --> 00:10:17.000
+So that's why I say
+
+00:10:17.000 --> 00:10:18.000
+I go back to machine learning
+
+00:10:18.000 --> 00:10:19.000
+I don't want a degree
+
+00:10:19.000 --> 00:10:20.000
+For machine learning
+
+00:10:20.000 --> 00:10:22.000
+Now for machine learning
+
+00:10:22.000 --> 00:10:23.000
+My answer here
+
+00:10:23.000 --> 00:10:24.000
+Will go towards yes
+
+00:10:24.000 --> 00:10:25.000
+But it will also go towards no
+
+00:10:25.000 --> 00:10:27.000
+See there are two things
+
+00:10:27.000 --> 00:10:29.000
+Now what do you want to do
+
+00:10:29.000 --> 00:10:31.000
+Do you want to use machine learning
+
+00:10:31.000 --> 00:10:33.000
+With the help of your Python skills
+
+00:10:33.000 --> 00:10:34.000
+So now you can do
+
+00:10:34.000 --> 00:10:35.000
+Now go into TensorFlow
+
+00:10:35.000 --> 00:10:36.000
+The name of TensorFlow Hub
+
+00:10:36.000 --> 00:10:37.000
+You must have heard
+
+00:10:37.000 --> 00:10:39.000
+I will show you
+
+00:10:39.000 --> 00:10:40.000
+What is TensorFlow Hub
+
+00:10:40.000 --> 00:10:41.000
+I have written
+
+00:10:41.000 --> 00:10:43.000
+What is TensorFlow Hub
+
+00:10:43.000 --> 00:10:44.000
+What is in Hub
+
+00:10:44.000 --> 00:10:46.000
+That already pre-trained models
+
+00:10:46.000 --> 00:10:48.000
+You simply have to pick up
+
+00:10:48.000 --> 00:10:49.000
+The pre-trained models
+
+00:10:49.000 --> 00:10:50.000
+The code that they have given
+
+00:10:50.000 --> 00:10:51.000
+Install TensorFlow
+
+00:10:51.000 --> 00:10:52.000
+Install TensorFlow Hub
+
+00:10:52.000 --> 00:10:54.000
+You don't need to understand
+
+00:10:54.000 --> 00:10:55.000
+Graph, graph, session versions
+
+00:10:55.000 --> 00:10:56.000
+Copy it
+
+00:10:56.000 --> 00:10:59.000
+Execute it in your Python interpreter
+
+00:10:59.000 --> 00:11:00.000
+And what it will do
+
+00:11:00.000 --> 00:11:01.000
+It is making embeddings
+
+00:11:01.000 --> 00:11:02.000
+The code that is written
+
+00:11:02.000 --> 00:11:03.000
+It is the code to make embeddings
+
+00:11:03.000 --> 00:11:05.000
+Which is made
+
+00:11:05.000 --> 00:11:06.000
+Because of NNLM
+
+00:11:06.000 --> 00:11:08.000
+It is making embeddings
+
+00:11:08.000 --> 00:11:09.000
+Now what are embeddings
+
+00:11:09.000 --> 00:11:11.000
+Suppose we have to see similarity
+
+00:11:11.000 --> 00:11:12.000
+In between two texts
+
+00:11:12.000 --> 00:11:13.000
+There is one paper
+
+00:11:13.000 --> 00:11:14.000
+There is another paper
+
+00:11:14.000 --> 00:11:15.000
+In between those two
+
+00:11:15.000 --> 00:11:16.000
+I want to see similarity
+
+00:11:16.000 --> 00:11:18.000
+So I will make a vector of one paper
+
+00:11:18.000 --> 00:11:20.000
+That is, I will make its embeddings
+
+00:11:20.000 --> 00:11:21.000
+And the other paper
+
+00:11:21.000 --> 00:11:22.000
+I will make its embeddings
+
+00:11:22.000 --> 00:11:24.000
+And I will take out the cost theta
+
+00:11:24.000 --> 00:11:26.000
+That is, I will take out the cosine
+similarity
+
+00:11:26.000 --> 00:11:27.000
+Which I will get from where
+
+00:11:27.000 --> 00:11:28.000
+I will get from escalon
+
+00:11:28.000 --> 00:11:30.000
+So all these things here
+
+00:11:30.000 --> 00:11:33.000
+I will discuss more in machine learning
+
+00:11:33.000 --> 00:11:34.000
+Escalon matrix
+
+00:11:34.000 --> 00:11:35.000
+Cosine similarity
+
+00:11:35.000 --> 00:11:37.000
+I can see by looking at the vectors
+
+00:11:37.000 --> 00:11:39.000
+That these two papers are not similar
+
+00:11:39.000 --> 00:11:40.000
+So if someone has cheated
+
+00:11:40.000 --> 00:11:41.000
+It will be caught
+
+00:11:41.000 --> 00:11:43.000
+Basically these are the things
+
+00:11:43.000 --> 00:11:45.000
+But what I am not showing here
+
+00:11:45.000 --> 00:11:47.000
+This is a Python basic course
+
+00:11:47.000 --> 00:11:49.000
+So I am just showing you
+
+00:11:49.000 --> 00:11:50.000
+You can see in TensorFlow Hub
+
+00:11:50.000 --> 00:11:52.000
+You can see by executing this code
+
+00:11:52.000 --> 00:11:53.000
+You will get embeddings here
+
+00:11:53.000 --> 00:11:54.000
+By storing it in a variable
+
+00:11:54.000 --> 00:11:56.000
+Or you can dump it in a database
+
+00:11:56.000 --> 00:11:58.000
+You have learned about pickle
+
+00:11:58.000 --> 00:12:00.000
+How to write the file
+
+00:12:00.000 --> 00:12:01.000
+You have also learned
+
+00:12:01.000 --> 00:12:02.000
+So all those things
+
+00:12:02.000 --> 00:12:04.000
+It will be very easy for you
+
+00:12:04.000 --> 00:12:06.000
+If you have followed this playlist
+
+00:12:06.000 --> 00:12:08.000
+So this is the second thing
+
+00:12:08.000 --> 00:12:10.000
+So here you should have
+
+00:12:11.000 --> 00:12:13.000
+I was answering this question
+
+00:12:13.000 --> 00:12:14.000
+You don't want a Math
+
+00:12:14.000 --> 00:12:15.000
+If you are doing all this
+
+00:12:15.000 --> 00:12:18.000
+If you want to download image classifier
+from Hub
+
+00:12:18.000 --> 00:12:19.000
+Now there are many things in Hub
+
+00:12:19.000 --> 00:12:20.000
+If you go to modules
+
+00:12:20.000 --> 00:12:21.000
+You will get a lot of things
+
+00:12:21.000 --> 00:12:23.000
+You will get a lot of things
+
+00:12:23.000 --> 00:12:24.000
+You will get universal incentives
+
+00:12:24.000 --> 00:12:25.000
+You will get encoder
+
+00:12:25.000 --> 00:12:27.000
+Image feature vectors
+
+00:12:27.000 --> 00:12:28.000
+A lot of things
+
+00:12:28.000 --> 00:12:29.000
+Video classification
+
+00:12:29.000 --> 00:12:30.000
+You directly download it
+
+00:12:30.000 --> 00:12:31.000
+Use it
+
+00:12:31.000 --> 00:12:32.000
+What is your tension
+
+00:12:32.000 --> 00:12:33.000
+No tension
+
+00:12:33.000 --> 00:12:34.000
+But if you want
+
+00:12:34.000 --> 00:12:35.000
+Make your new algorithm
+
+00:12:35.000 --> 00:12:37.000
+Improve your existing algorithm
+
+00:12:37.000 --> 00:12:39.000
+Then you will have to see this series
+
+00:12:39.000 --> 00:12:40.000
+What are the matches
+
+00:12:40.000 --> 00:12:42.000
+How all these things work
+
+00:12:42.000 --> 00:12:43.000
+And all these videos
+
+00:12:43.000 --> 00:12:44.000
+You will have to see
+
+00:12:44.000 --> 00:12:45.000
+Then there
+
+00:12:45.000 --> 00:12:47.000
+It will help you a little
+
+00:12:47.000 --> 00:12:49.000
+If you see this playlist
+
+00:12:49.000 --> 00:12:51.000
+And if you understand mathematics
+
+00:12:51.000 --> 00:12:53.000
+If you don't want to get involved
+
+00:12:53.000 --> 00:12:55.000
+In machine learning
+
+00:12:55.000 --> 00:12:56.000
+Your job is
+
+00:12:56.000 --> 00:12:59.000
+You just want to use it
+
+00:12:59.000 --> 00:13:00.000
+Then what do you do
+
+00:13:00.000 --> 00:13:02.000
+You simply pick up from Hub
+
+00:13:02.000 --> 00:13:03.000
+Or go to GitHub
+
+00:13:03.000 --> 00:13:04.000
+Search for public code
+
+00:13:04.000 --> 00:13:05.000
+A lot of people have posted
+
+00:13:05.000 --> 00:13:07.000
+Different things to do
+
+00:13:07.000 --> 00:13:09.000
+Search for simple image classifier
+
+00:13:09.000 --> 00:13:10.000
+You can run code
+
+00:13:10.000 --> 00:13:11.000
+In your interpreter
+
+00:13:11.000 --> 00:13:13.000
+You can do all those things
+
+00:13:13.000 --> 00:13:14.000
+What was the reason for that
+
+00:13:14.000 --> 00:13:15.000
+You will get excitement
+
+00:13:15.000 --> 00:13:16.000
+You will come to know
+
+00:13:16.000 --> 00:13:17.000
+This
+
+00:13:17.000 --> 00:13:18.000
+This can be done
+
+00:13:18.000 --> 00:13:19.000
+With machine learning
+
+00:13:19.000 --> 00:13:20.000
+Now once this can be done
+
+00:13:20.000 --> 00:13:21.000
+With machine learning
+
+00:13:21.000 --> 00:13:22.000
+You will know
+
+00:13:22.000 --> 00:13:24.000
+Now you can go to its maths
+
+00:13:24.000 --> 00:13:25.000
+You can say
+
+00:13:25.000 --> 00:13:26.000
+Yes, this happened
+
+00:13:26.000 --> 00:13:27.000
+How it happened
+
+00:13:27.000 --> 00:13:28.000
+I want to know
+
+00:13:28.000 --> 00:13:29.000
+What did you do
+
+00:13:29.000 --> 00:13:31.000
+What was the step by step
+
+00:13:31.000 --> 00:13:32.000
+I want to know
+
+00:13:32.000 --> 00:13:33.000
+So for that
+
+00:13:33.000 --> 00:13:34.000
+You will have to read boring maths
+
+00:13:34.000 --> 00:13:36.000
+And after reading boring maths
+
+00:13:36.000 --> 00:13:38.000
+You can add your input
+
+00:13:38.000 --> 00:13:40.000
+And you will understand things very deeply
+
+00:13:40.000 --> 00:13:41.000
+If you
+
+00:13:41.000 --> 00:13:42.000
+Now what happens
+
+00:13:42.000 --> 00:13:44.000
+Sometimes people copy the code
+
+00:13:44.000 --> 00:13:46.000
+The code that a person has written
+
+00:13:46.000 --> 00:13:48.000
+The code that a person has written on the
+internet
+
+00:13:48.000 --> 00:13:50.000
+He has written according to his
+requirement
+
+00:13:50.000 --> 00:13:51.000
+He has written 10 lines extra
+
+00:13:51.000 --> 00:13:53.000
+He had done the work of it
+
+00:13:53.000 --> 00:13:54.000
+If he had done your work
+
+00:13:54.000 --> 00:13:56.000
+Then you can't remove those lines
+
+00:13:56.000 --> 00:13:57.000
+Because you don't know
+
+00:13:57.000 --> 00:13:58.000
+Which line he is doing
+
+00:13:58.000 --> 00:14:00.000
+So your code can be slow
+
+00:14:00.000 --> 00:14:01.000
+It can be inefficient
+
+00:14:01.000 --> 00:14:03.000
+It can be non-scalable
+
+00:14:03.000 --> 00:14:05.000
+If you want to make an application
+
+00:14:05.000 --> 00:14:08.000
+Which is used by millions and millions of
+users
+
+00:14:08.000 --> 00:14:10.000
+You will have to think about scalable
+applications
+
+00:14:10.000 --> 00:14:13.000
+And if you are thinking about scalable
+applications
+
+00:14:13.000 --> 00:14:16.000
+Simply you will have to work very hard
+
+00:14:16.000 --> 00:14:18.000
+On scalability
+
+00:14:18.000 --> 00:14:19.000
+What are you writing
+
+00:14:19.000 --> 00:14:20.000
+What are you doing in the code
+
+00:14:20.000 --> 00:14:22.000
+All these things are very important
+
+00:14:22.000 --> 00:14:23.000
+In that situation
+
+00:14:23.000 --> 00:14:25.000
+So this was about machine learning
+
+00:14:25.000 --> 00:14:26.000
+How can you learn this
+
+00:14:26.000 --> 00:14:28.000
+Now if you don't learn TensorFlow
+
+00:14:28.000 --> 00:14:29.000
+What is TensorFlow
+
+00:14:29.000 --> 00:14:31.000
+It is a deep learning library
+
+00:14:31.000 --> 00:14:32.000
+What do we do in this
+
+00:14:32.000 --> 00:14:33.000
+We make a graph
+
+00:14:33.000 --> 00:14:34.000
+And it is written in C++
+
+00:14:34.000 --> 00:14:36.000
+I don't want to get into too much detail
+
+00:14:36.000 --> 00:14:37.000
+Now start from SQL learn
+
+00:14:37.000 --> 00:14:38.000
+Both are on Google
+
+00:14:38.000 --> 00:14:40.000
+SQL learn also came from Google
+
+00:14:40.000 --> 00:14:42.000
+What do you have to do in SQL learn
+
+00:14:42.000 --> 00:14:44.000
+Classification, regression, clustering
+
+00:14:44.000 --> 00:14:46.000
+Dimensionality reduction, model selection,
+preprocessing
+
+00:14:46.000 --> 00:14:48.000
+You can do anything out of these
+
+00:14:48.000 --> 00:14:49.000
+Once you have done
+
+00:14:49.000 --> 00:14:50.000
+After doing it
+
+00:14:50.000 --> 00:14:51.000
+What will you do
+
+00:14:51.000 --> 00:14:53.000
+Now there is a syntax
+
+00:14:53.000 --> 00:14:54.000
+It is very easy
+
+00:14:54.000 --> 00:14:55.000
+Like this lasso
+
+00:14:55.000 --> 00:14:56.000
+You have to use it
+
+00:14:56.000 --> 00:14:57.000
+Then you have to use logistic
+
+00:14:57.000 --> 00:14:58.000
+If you want to use logistic
+
+00:14:58.000 --> 00:14:59.000
+Then open the logistic
+
+00:14:59.000 --> 00:15:00.000
+The function of logistic
+
+00:15:00.000 --> 00:15:01.000
+It is there
+
+00:15:01.000 --> 00:15:02.000
+They have given a very good example
+
+00:15:02.000 --> 00:15:03.000
+You can see that too
+
+00:15:03.000 --> 00:15:04.000
+You can see that too
+
+00:15:04.000 --> 00:15:05.000
+There are a lot of things
+
+00:15:05.000 --> 00:15:06.000
+What happens here
+
+00:15:06.000 --> 00:15:07.000
+Some people feel bad
+
+00:15:07.000 --> 00:15:08.000
+It seems bad to read
+
+00:15:08.000 --> 00:15:09.000
+That's why I make these videos
+
+00:15:09.000 --> 00:15:11.000
+But I am going to tell you a big fact here
+
+00:15:11.000 --> 00:15:14.000
+If you read the official documentation
+
+00:15:14.000 --> 00:15:17.000
+Then you will get the information directly
+
+00:15:17.000 --> 00:15:19.000
+From the source
+
+00:15:19.000 --> 00:15:21.000
+If you look through me
+
+00:15:21.000 --> 00:15:22.000
+Or through someone else
+
+00:15:22.000 --> 00:15:24.000
+Or from a third party source
+
+00:15:24.000 --> 00:15:26.000
+You will get filtered information
+
+00:15:26.000 --> 00:15:28.000
+I am saying this
+
+00:15:28.000 --> 00:15:29.000
+By being an instructor
+
+00:15:29.000 --> 00:15:31.000
+I am teaching you in the videos
+
+00:15:31.000 --> 00:15:32.000
+And I am saying this
+
+00:15:32.000 --> 00:15:35.000
+Because I don't want to hide the truth
+from you
+
+00:15:35.000 --> 00:15:36.000
+I don't want to hide it from you
+
+00:15:36.000 --> 00:15:38.000
+That I also read the documentation
+
+00:15:38.000 --> 00:15:39.000
+Then I learn
+
+00:15:39.000 --> 00:15:40.000
+Then I teach you
+
+00:15:40.000 --> 00:15:42.000
+You get the benefit
+
+00:15:42.000 --> 00:15:44.000
+That I filter it
+
+00:15:44.000 --> 00:15:45.000
+And quickly
+
+00:15:45.000 --> 00:15:47.000
+I take up the work
+
+00:15:47.000 --> 00:15:49.000
+Now their work
+
+00:15:49.000 --> 00:15:50.000
+As a documentation writer
+
+00:15:50.000 --> 00:15:51.000
+Their work is
+
+00:15:51.000 --> 00:15:53.000
+That they have to write detailed
+documentation
+
+00:15:53.000 --> 00:15:54.000
+So there
+
+00:15:54.000 --> 00:15:56.000
+They have to be very patient
+
+00:15:56.000 --> 00:15:57.000
+That they don't raise their fingers
+
+00:15:57.000 --> 00:15:58.000
+And you didn't tell them
+
+00:15:58.000 --> 00:15:59.000
+How it happened
+
+00:15:59.000 --> 00:16:00.000
+How it happened
+
+00:16:00.000 --> 00:16:02.000
+Because all those things are obvious
+
+00:16:02.000 --> 00:16:04.000
+So I will tell you by removing the obvious
+things
+
+00:16:04.000 --> 00:16:06.000
+So I want to say this
+
+00:16:06.000 --> 00:16:08.000
+That you have to take the balance of both
+
+00:16:08.000 --> 00:16:10.000
+Not that only the video is done
+
+00:16:10.000 --> 00:16:12.000
+Some people don't even write the code
+
+00:16:12.000 --> 00:16:14.000
+You are watching the video from the
+beginning
+
+00:16:14.000 --> 00:16:16.000
+You can do this in one pass
+
+00:16:16.000 --> 00:16:18.000
+I will only watch from the beginning
+
+00:16:18.000 --> 00:16:19.000
+You see in the first pass
+
+00:16:19.000 --> 00:16:20.000
+Once you have seen
+
+00:16:20.000 --> 00:16:21.000
+After watching
+
+00:16:21.000 --> 00:16:22.000
+Then put the second pass
+
+00:16:22.000 --> 00:16:24.000
+Again run the playlist
+
+00:16:24.000 --> 00:16:26.000
+When you run the playlist
+
+00:16:26.000 --> 00:16:27.000
+You will get an idea
+
+00:16:27.000 --> 00:16:29.000
+What was told in which video
+
+00:16:29.000 --> 00:16:31.000
+You can write the code side by side
+
+00:16:31.000 --> 00:16:33.000
+So all these things are very important
+
+00:16:33.000 --> 00:16:35.000
+And you have to understand everything
+
+00:16:35.000 --> 00:16:36.000
+It is very important
+
+00:16:36.000 --> 00:16:37.000
+So for now in this video
+
+00:16:37.000 --> 00:16:39.000
+I hope that you will understand
+
+00:16:39.000 --> 00:16:41.000
+What path you have to take for machine
+learning
+
+00:16:41.000 --> 00:16:43.000
+And practice is the most important thing
+
+00:16:43.000 --> 00:16:45.000
+Whether it is machine learning
+
+00:16:45.000 --> 00:16:47.000
+You have to learn something
+
+00:16:47.000 --> 00:16:49.000
+You have to practice
+
+00:16:49.000 --> 00:16:51.000
+There is no shortcut
+
+00:16:51.000 --> 00:16:53.000
+If someone becomes
+
+00:16:53.000 --> 00:16:55.000
+I don't know but there is no shortcut
+
+00:16:55.000 --> 00:16:57.000
+So for now in this video
+
+00:16:57.000 --> 00:16:58.000
+Like this video
+
+00:16:58.000 --> 00:16:59.000
+And tell me in the comment section
+
+00:16:59.000 --> 00:17:00.000
+How was this series
+
+00:17:00.000 --> 00:17:02.000
+And which series you want to watch
+
+00:17:02.000 --> 00:17:04.000
+I will make the next series very soon
+
+00:17:04.000 --> 00:17:05.000
+So in the comment section
+
+00:17:05.000 --> 00:17:06.000
+You want your reply
+
+00:17:06.000 --> 00:17:07.000
+Which one you want
+
+00:17:07.000 --> 00:17:09.000
+Jango or something else
+
+00:17:09.000 --> 00:17:11.000
+If you are watching this video later
+
+00:17:11.000 --> 00:17:13.000
+You can watch this channel
+
+00:17:13.000 --> 00:17:15.000
+I have already made a video
+
+00:17:15.000 --> 00:17:17.000
+So check the playlist section
+
+00:17:17.000 --> 00:17:19.000
+It is possible that I have made Jango
+
+00:17:19.000 --> 00:17:21.000
+So keep watching
+
+00:17:21.000 --> 00:17:23.000
+Here I keep adding in the playlist
+
+00:17:23.000 --> 00:17:24.000
+And I upload very fast
+
+00:17:24.000 --> 00:17:25.000
+As you know
+
+00:17:25.000 --> 00:17:27.000
+So subscribe and press the bell icon
+
+00:17:27.000 --> 00:17:29.000
+If you have not pressed yet
+
+00:17:29.000 --> 00:17:31.000
+So thank you so much guys for watching
+this video
+
+00:17:31.000 --> 00:17:33.000
+And I will see you next time
