@@ -1,0 +1,2301 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.257
+If you remember, I gave you a mini project
+and I told you that you have to make a
+
+00:00:05.257 --> 00:00:06.640
+class in the mini project.
+
+00:00:06.640 --> 00:00:10.240
+Now, why did I say mini project? Because
+there was a lot of object oriented
+
+00:00:10.240 --> 00:00:12.160
+programming and there was a lot of lag.
+
+00:00:12.160 --> 00:00:17.110
+Along with that, I told you one more
+thing, until you don't use anything by
+
+00:00:17.110 --> 00:00:18.760
+lagging, it won't look good.
+
+00:00:18.760 --> 00:00:22.660
+Or I will repeat the question of my mini
+project again and after repeating it
+
+00:00:22.660 --> 00:00:25.520
+again, I will tell you that how it will be
+solved.
+
+00:00:25.520 --> 00:00:29.452
+So if I zoom in, here is the question. The
+question was that you have to make a
+
+00:00:29.452 --> 00:00:31.200
+library class and put 4 functions in it.
+
+00:00:31.200 --> 00:00:34.209
+The first function was display book
+function, the second was land book
+
+00:00:34.209 --> 00:00:37.720
+function, then there was ad book function
+and there was a return book function.
+
+00:00:37.720 --> 00:00:41.586
+I told you that you have to make any
+library, no matter how many libraries you
+
+00:00:41.586 --> 00:00:43.760
+can make, but you have to make only one.
+
+00:00:43.760 --> 00:00:47.192
+We are writing the class so that no matter
+how many libraries you can make, you can
+
+00:00:47.192 --> 00:00:48.000
+keep doing your work.
+
+00:00:48.080 --> 00:00:51.981
+Here, suppose I have made a library called
+Harry library, then my constructor will
+
+00:00:51.981 --> 00:00:56.440
+take the list of books and will take the
+name of the library as an argument.
+
+00:00:56.440 --> 00:01:00.520
+Along with that, I will have to maintain a
+dictionary in which I will map the books
+
+00:01:00.520 --> 00:01:02.920
+from its user, that is, those who have
+that book.
+
+00:01:02.920 --> 00:01:08.007
+Now, what is here is that I told you one
+more thing, that you have to take the
+
+00:01:08.007 --> 00:01:13.094
+input of the user into the wild loop and
+you will take the input of the user and
+
+00:01:13.094 --> 00:01:15.920
+the user will be able to use your software
+well.
+
+00:01:16.840 --> 00:01:25.840
+I will write here the class library and
+then what I will do here is that I will
+
+00:01:25.840 --> 00:01:27.840
+write the constructor first.
+
+00:01:27.840 --> 00:01:33.840
+Now the constructor will take the list and
+the name of the library.
+
+00:01:33.840 --> 00:01:38.340
+I will write the name of the list and the
+library, then I will write the book's list
+
+00:01:38.340 --> 00:01:41.840
+is equal to the list and then I will give
+another variable in it.
+
+00:01:42.760 --> 00:01:48.427
+I will write the name of the library as
+self.name is equal to name and along with
+
+00:01:48.427 --> 00:01:52.760
+that, I will make a blank dictionary and
+this will be my dictionary.
+
+00:01:52.760 --> 00:01:56.808
+I will keep the name of the dictionary in
+the name of Landict, that is, which book
+
+00:01:56.808 --> 00:01:57.760
+does this dictionary store.
+
+00:01:57.760 --> 00:01:59.760
+And this will be obviously a blank
+dictionary.
+
+00:01:59.760 --> 00:02:04.466
+So this is my constructor, if anyone will
+make a library, then he will get this
+
+00:02:04.466 --> 00:02:04.866
+thing.
+
+00:02:05.680 --> 00:02:11.680
+I have told you that to make a display
+book function, I will write a pass here.
+
+00:02:11.680 --> 00:02:15.559
+If you have not seen my videos, if you
+have not seen this course from the
+
+00:02:15.559 --> 00:02:19.195
+beginning, then there is a lot of
+possibility that you do not know what the
+
+00:02:19.195 --> 00:02:19.680
+pass is.
+
+00:02:19.680 --> 00:02:24.537
+So the pass is simply that when I make a
+pipeline, then I will simply write the
+
+00:02:24.537 --> 00:02:27.680
+pass and I will come back to write all
+these functions.
+
+00:02:28.600 --> 00:02:33.322
+And an ad book, an ad book function, what
+will be the argument of the ad book
+
+00:02:33.322 --> 00:02:33.722
+function?
+
+00:02:33.732 --> 00:02:35.600
+I will also give the argument of the land
+book function.
+
+00:02:35.600 --> 00:02:39.350
+The first argument that my land book
+function will take is the user and the
+
+00:02:39.350 --> 00:02:40.600
+second one is the book.
+
+00:02:40.600 --> 00:02:45.100
+That is, who is taking it and which book
+is taking it and what will happen in such
+
+00:02:45.100 --> 00:02:49.350
+an ad book, you will simply add the book
+in the library and after that write the
+
+00:02:49.350 --> 00:02:49.750
+pass.
+
+00:02:49.760 --> 00:02:51.600
+Because I am making a pipeline right now.
+
+00:02:51.600 --> 00:02:53.600
+After that you will write the def return
+book.
+
+00:02:53.600 --> 00:02:55.600
+I am also making a pipeline.
+
+00:02:56.520 --> 00:03:01.520
+I want to quickly teach you because a lot
+of people are aware of everything.
+
+00:03:01.520 --> 00:03:05.600
+I don't need to tell you again and again
+what is the constructor, why do you write
+
+00:03:05.600 --> 00:03:07.520
+in it, why do you write the pass.
+
+00:03:07.520 --> 00:03:11.253
+You have already learnt this here in the
+series of Pigeon Tutor for Absolute
+
+00:03:11.253 --> 00:03:11.653
+Beginners.
+
+00:03:11.663 --> 00:03:15.520
+So here I will repeat it repeatedly and I
+will not waste your time.
+
+00:03:15.520 --> 00:03:19.156
+After this, if you know the main in
+Paicha, then if name equals to equals to
+
+00:03:19.156 --> 00:03:20.520
+the main, then I will come.
+
+00:03:21.440 --> 00:03:26.107
+And here I will make an object, Harry is
+equal to and I will make a library class
+
+00:03:26.107 --> 00:03:28.440
+object and I will give my arguments in it.
+
+00:03:28.440 --> 00:03:31.440
+But before that, I will make my functions.
+
+00:03:31.440 --> 00:03:34.440
+So I made a constructor, I didn't write
+everything in the constructor.
+
+00:03:34.440 --> 00:03:37.440
+What will I have to do to make the books
+display?
+
+00:03:37.440 --> 00:03:40.440
+First of all, I will display a good
+message.
+
+00:03:40.440 --> 00:03:46.440
+We have following books in a library.
+
+00:03:49.470 --> 00:03:53.470
+And after that, I will print the name of
+the library using a cap string.
+
+00:03:53.470 --> 00:03:56.470
+Self.name
+
+00:03:56.470 --> 00:03:59.470
+It will tell you that these are the books
+in our library.
+
+00:03:59.470 --> 00:04:01.470
+Now what will you do here?
+
+00:04:01.470 --> 00:04:04.470
+For book in self.booklist
+
+00:04:04.470 --> 00:04:06.470
+And what will you print?
+
+00:04:06.470 --> 00:04:08.470
+Book, that's it.
+
+00:04:08.470 --> 00:04:11.470
+It is not necessary to complicate things.
+
+00:04:11.470 --> 00:04:13.470
+Now let's move ahead.
+
+00:04:13.470 --> 00:04:16.470
+If we have to lend someone a book, then
+what will I do?
+
+00:04:17.390 --> 00:04:23.390
+First of all, I will check that book which
+is my dictionary, which is my Landict.
+
+00:04:23.390 --> 00:04:26.390
+Is it not possible that it is in the keys?
+
+00:04:26.390 --> 00:04:30.155
+That is, it is not possible that someone
+has already taken a book in my Landict
+
+00:04:30.155 --> 00:04:30.555
+dictionary.
+
+00:04:30.565 --> 00:04:33.390
+Now only one book can take one person.
+
+00:04:33.390 --> 00:04:35.390
+I can't take 10 people at once.
+
+00:04:35.390 --> 00:04:37.390
+So what will I do here?
+
+00:04:37.390 --> 00:04:39.390
+If the book is not there, then what will I
+do?
+
+00:04:39.390 --> 00:04:42.390
+I will write self.landict.update
+
+00:04:42.390 --> 00:04:45.390
+I have just told you about the dot update
+function.
+
+00:04:45.390 --> 00:04:47.390
+What does it do?
+
+00:04:47.390 --> 00:04:49.390
+It updates your dictionary.
+
+00:04:49.390 --> 00:04:51.390
+I will write book and user.
+
+00:04:51.390 --> 00:04:53.390
+That's it.
+
+00:04:53.390 --> 00:04:55.390
+We don't have much time.
+
+00:04:55.390 --> 00:04:57.390
+I will give you a message.
+
+00:04:57.390 --> 00:04:59.390
+What will I write in the message?
+
+00:04:59.390 --> 00:05:01.390
+Book has been updated.
+
+00:05:01.390 --> 00:05:03.390
+Book dictionary has been updated.
+
+00:05:03.390 --> 00:05:05.390
+Book.
+
+00:05:05.390 --> 00:05:10.910
+Lander
+
+00:05:10.910 --> 00:05:12.910
+Book.
+
+00:05:12.910 --> 00:05:14.910
+Database has been updated.
+
+00:05:14.910 --> 00:05:16.910
+You can take your book now.
+
+00:05:16.910 --> 00:05:18.910
+I will give you a message.
+
+00:05:18.910 --> 00:05:20.910
+You can take the book now.
+
+00:05:20.910 --> 00:05:22.910
+You can take the book now.
+
+00:05:22.910 --> 00:05:24.910
+That's it.
+
+00:05:24.910 --> 00:05:26.910
+Simple, simple, simple.
+
+00:05:26.910 --> 00:05:28.910
+It is a simple thing that we are doing.
+
+00:05:28.910 --> 00:05:30.910
+Now if
+
+00:05:30.910 --> 00:05:32.910
+someone has taken the book,
+
+00:05:32.910 --> 00:05:34.910
+then what will you print?
+
+00:05:34.910 --> 00:05:36.910
+You will tell them.
+
+00:05:36.910 --> 00:05:38.910
+If someone has taken this book,
+
+00:05:38.910 --> 00:05:40.910
+then who has taken it?
+
+00:05:40.910 --> 00:05:42.910
+I will write book is already
+
+00:05:42.910 --> 00:05:44.910
+being used by
+
+00:05:44.910 --> 00:05:46.910
+and what will I do here?
+
+00:05:46.910 --> 00:05:48.910
+I will write self.landit
+
+00:05:48.910 --> 00:05:50.910
+and then book.
+
+00:05:50.910 --> 00:05:52.910
+My dictionary
+
+00:05:52.910 --> 00:05:54.910
+makes the book a user.
+
+00:05:54.910 --> 00:05:56.910
+I don't want to make things more
+complicated.
+
+00:05:56.910 --> 00:05:58.910
+I will give you a message.
+
+00:05:58.910 --> 00:06:00.910
+If Ram has a book,
+
+00:06:00.910 --> 00:06:02.910
+then he can't take the book.
+
+00:06:02.910 --> 00:06:04.910
+If he is an Indian supporter,
+
+00:06:04.910 --> 00:06:06.910
+then he can't take the book.
+
+00:06:06.910 --> 00:06:08.910
+It is a simple thing.
+
+00:06:08.910 --> 00:06:10.910
+It is logical.
+
+00:06:10.910 --> 00:06:12.910
+What will I do here?
+
+00:06:12.910 --> 00:06:14.910
+I have made it.
+
+00:06:14.910 --> 00:06:16.910
+I have finished the land book function.
+
+00:06:16.910 --> 00:06:18.910
+Now I will do the ad book function.
+
+00:06:18.910 --> 00:06:20.910
+I will simply write
+
+00:06:20.910 --> 00:06:22.910
+self.booklist.append
+
+00:06:22.910 --> 00:06:24.910
+What will I append in this?
+
+00:06:24.910 --> 00:06:26.910
+I will append the book.
+
+00:06:26.910 --> 00:06:28.910
+That's it.
+
+00:06:28.910 --> 00:06:30.910
+It is done.
+
+00:06:30.910 --> 00:06:32.910
+What will I write here?
+
+00:06:32.910 --> 00:06:34.910
+Book has been added
+
+00:06:34.910 --> 00:06:36.910
+to the book list.
+
+00:06:36.910 --> 00:06:38.910
+That's it.
+
+00:06:38.910 --> 00:06:40.910
+I am going very fast.
+
+00:06:40.910 --> 00:06:42.910
+There is nothing complicated.
+
+00:06:42.910 --> 00:06:44.910
+I will slow it down and explain.
+
+00:06:44.910 --> 00:06:46.910
+If you think that
+
+00:06:46.910 --> 00:06:48.910
+Harry is going very fast,
+
+00:06:48.910 --> 00:06:50.910
+then please don't go fast.
+
+00:06:50.910 --> 00:06:52.910
+Then what will you do?
+
+00:06:52.910 --> 00:06:54.910
+You can watch 100 videos.
+
+00:06:54.910 --> 00:06:56.910
+I know that there are more than 100.
+
+00:06:56.910 --> 00:06:58.910
+One or two more will be added.
+
+00:06:58.910 --> 00:07:00.910
+So there are more than 100.
+
+00:07:00.910 --> 00:07:02.910
+But according to the knowledge you get,
+
+00:07:02.910 --> 00:07:04.910
+there are less than 100.
+
+00:07:04.910 --> 00:07:06.910
+So watch it quickly.
+
+00:07:06.910 --> 00:07:08.910
+If you understand it well.
+
+00:07:08.910 --> 00:07:10.910
+So this is it.
+
+00:07:10.910 --> 00:07:12.910
+I have updated the book.
+
+00:07:12.910 --> 00:07:14.910
+Now if a book is returned,
+
+00:07:14.910 --> 00:07:16.910
+then what will you do?
+
+00:07:16.910 --> 00:07:18.910
+You will simply write
+
+00:07:18.910 --> 00:07:20.910
+self.booklist.append
+
+00:07:20.910 --> 00:07:22.910
+What will you do?
+
+00:07:22.910 --> 00:07:24.910
+Remove the book.
+
+00:07:24.910 --> 00:07:26.910
+That's it.
+
+00:07:26.910 --> 00:07:28.910
+There is no need to complicate things.
+
+00:07:28.910 --> 00:07:30.910
+Now what is here?
+
+00:07:30.910 --> 00:07:32.910
+I will write Harry is equal to library.
+
+00:07:32.910 --> 00:07:34.910
+Suppose there are four books in my
+library.
+
+00:07:34.910 --> 00:07:36.910
+What is the name of those four books?
+
+00:07:36.910 --> 00:07:38.910
+One is python.
+
+00:07:38.910 --> 00:07:40.910
+And one is
+
+00:07:40.910 --> 00:07:42.910
+my rich daddy.
+
+00:07:42.910 --> 00:07:44.910
+Poor daddy.
+
+00:07:44.910 --> 00:07:46.910
+And one is my
+
+00:07:46.910 --> 00:07:48.910
+Harry Potter.
+
+00:07:48.910 --> 00:07:52.190
+Another book is
+
+00:07:52.190 --> 00:07:54.190
+on C++.
+
+00:07:54.190 --> 00:07:56.190
+C++
+
+00:07:56.190 --> 00:07:58.190
+basics.
+
+00:07:58.190 --> 00:08:00.190
+And another book is
+
+00:08:00.190 --> 00:08:02.190
+CLRS.
+
+00:08:02.190 --> 00:08:04.190
+I will write the whole algorithm.
+
+00:08:04.190 --> 00:08:07.440
+By CLRS.
+
+00:08:07.440 --> 00:08:09.440
+I have given this book in the input.
+
+00:08:09.440 --> 00:08:11.440
+What is the second argument of my
+constructor?
+
+00:08:11.440 --> 00:08:13.440
+My second argument is
+
+00:08:13.440 --> 00:08:15.440
+the name of the library.
+
+00:08:15.440 --> 00:08:17.440
+What will I write here?
+
+00:08:17.440 --> 00:08:19.440
+Code with Harry is an organization
+
+00:08:19.440 --> 00:08:21.440
+that wants to make this library.
+
+00:08:21.440 --> 00:08:23.440
+So I have written the code with Harry.
+
+00:08:23.440 --> 00:08:25.440
+Let me run this much.
+
+00:08:25.440 --> 00:08:27.440
+There is no error.
+
+00:08:27.440 --> 00:08:29.440
+There is no syntax.
+
+00:08:29.440 --> 00:08:31.440
+So everything is going well.
+
+00:08:31.440 --> 00:08:33.440
+Now I will make a while true.
+
+00:08:33.440 --> 00:08:35.440
+What will I do in the while true?
+
+00:08:35.440 --> 00:08:37.440
+What will I do in the while true?
+
+00:08:37.440 --> 00:08:39.440
+I told you to make an infinite while loop.
+
+00:08:39.440 --> 00:08:41.440
+And you have to make an interactive
+
+00:08:41.440 --> 00:08:43.440
+screen.
+
+00:08:43.440 --> 00:08:45.440
+Welcome to
+
+00:08:45.440 --> 00:08:47.440
+the library.
+
+00:08:47.440 --> 00:08:49.440
+I will write here.
+
+00:08:49.440 --> 00:08:51.440
+I will write here.
+
+00:08:51.440 --> 00:08:53.440
+I am thinking what to do.
+
+00:08:53.440 --> 00:08:55.440
+What is the name of the library?
+
+00:08:55.440 --> 00:08:57.440
+Because we are displaying a fake library.
+
+00:08:57.440 --> 00:08:59.440
+So I will do this.
+
+00:08:59.440 --> 00:09:01.440
+I will take it from the object.
+
+00:09:01.440 --> 00:09:03.440
+I will name Harry.
+
+00:09:03.440 --> 00:09:05.440
+I will write here library.
+
+00:09:05.440 --> 00:09:07.440
+And obviously it is an f string.
+
+00:09:07.440 --> 00:09:09.440
+I made f here.
+
+00:09:09.440 --> 00:09:11.440
+Welcome to the
+
+00:09:11.440 --> 00:09:13.440
+Harry.name library.
+
+00:09:13.440 --> 00:09:15.440
+I will write here.
+
+00:09:15.440 --> 00:09:17.440
+I will write here.
+
+00:09:17.440 --> 00:09:19.440
+Enter your
+
+00:09:19.440 --> 00:09:21.440
+choice to
+
+00:09:21.440 --> 00:09:23.440
+continue.
+
+00:09:23.440 --> 00:09:25.440
+I will write here.
+
+00:09:25.440 --> 00:09:27.440
+Enter your choice to continue.
+
+00:09:27.440 --> 00:09:29.440
+And then I will write here.
+
+00:09:29.440 --> 00:09:31.440
+Choices.
+
+00:09:31.440 --> 00:09:33.440
+The first choice is
+
+00:09:33.440 --> 00:09:36.750
+Display Book.
+
+00:09:36.750 --> 00:09:38.750
+I will press CTRL D.
+
+00:09:38.750 --> 00:09:40.750
+If you ask me a lot of shortcuts.
+
+00:09:40.750 --> 00:09:42.750
+I will tell you first.
+
+00:09:42.750 --> 00:09:44.750
+Then I will write Land Book.
+
+00:09:44.750 --> 00:09:46.750
+I will press backspace again and again.
+
+00:09:46.750 --> 00:09:48.750
+Then I will write
+
+00:09:48.750 --> 00:09:50.750
+Add Book.
+
+00:09:50.750 --> 00:09:52.750
+If you want to add.
+
+00:09:52.750 --> 00:09:54.750
+I am using the function.
+
+00:09:54.750 --> 00:09:56.750
+Display Book.
+
+00:09:56.750 --> 00:09:58.750
+Land Book.
+
+00:09:58.750 --> 00:10:00.750
+Return Book.
+
+00:10:00.750 --> 00:10:02.750
+Very nice.
+
+00:10:02.750 --> 00:10:04.750
+For you.
+
+00:10:04.750 --> 00:10:06.750
+I will write here.
+
+00:10:06.750 --> 00:10:08.750
+User choice is equal to
+
+00:10:08.750 --> 00:10:10.750
+User underscore
+
+00:10:10.750 --> 00:10:12.750
+Choice is equal to
+
+00:10:12.750 --> 00:10:14.750
+Why is this character coming here.
+
+00:10:14.750 --> 00:10:16.750
+Why is it saying like this.
+
+00:10:16.750 --> 00:10:18.750
+I have put underscore here.
+
+00:10:18.750 --> 00:10:20.750
+It gets crazy.
+
+00:10:20.750 --> 00:10:22.750
+I don't know why.
+
+00:10:22.750 --> 00:10:24.750
+User underscore
+
+00:10:24.750 --> 00:10:26.750
+choice is equal to
+
+00:10:26.750 --> 00:10:28.750
+Enter of input.
+
+00:10:28.750 --> 00:10:30.750
+So that I don't have to put quotes.
+
+00:10:30.750 --> 00:10:32.750
+You can do this if you want.
+
+00:10:32.750 --> 00:10:34.750
+I have put quotes.
+
+00:10:34.750 --> 00:10:36.750
+Now I will write
+
+00:10:36.750 --> 00:10:38.750
+User underscore choice is equal to
+
+00:10:38.750 --> 00:10:40.750
+1. I don't have to write like this.
+
+00:10:40.750 --> 00:10:42.750
+So I am putting it as Intimate.
+
+00:10:42.750 --> 00:10:44.750
+I want to tell you one thing.
+
+00:10:44.750 --> 00:10:46.750
+It shouldn't be like this.
+
+00:10:46.750 --> 00:10:48.750
+I will write here.
+
+00:10:48.750 --> 00:10:50.750
+I will run the function.
+
+00:10:50.750 --> 00:10:52.750
+Along with that.
+
+00:10:52.750 --> 00:10:54.750
+Alif.
+
+00:10:54.750 --> 00:10:56.750
+User underscore choice is equal to
+
+00:10:56.750 --> 00:10:58.750
+2.
+
+00:10:58.750 --> 00:11:00.750
+I will do something.
+
+00:11:00.750 --> 00:11:02.750
+I will copy it.
+
+00:11:02.750 --> 00:11:04.750
+I don't have enough time.
+
+00:11:04.750 --> 00:11:06.750
+I don't have enough patience.
+
+00:11:06.750 --> 00:11:08.750
+If you don't want to be lazy.
+
+00:11:08.750 --> 00:11:10.750
+I am lazy. I am using copy.
+
+00:11:10.750 --> 00:11:12.750
+So 3
+
+00:11:12.750 --> 00:11:14.750
+4.
+
+00:11:14.750 --> 00:11:16.750
+I have given options to the user.
+
+00:11:16.750 --> 00:11:18.750
+And if it doesn't enter.
+
+00:11:18.750 --> 00:11:20.750
+Then
+
+00:11:20.750 --> 00:11:22.750
+I will say not a valid option.
+
+00:11:22.750 --> 00:11:24.750
+I will say it.
+
+00:11:24.750 --> 00:11:26.750
+I will write here.
+
+00:11:26.750 --> 00:11:28.750
+Else.
+
+00:11:28.750 --> 00:11:30.750
+I will print here.
+
+00:11:30.750 --> 00:11:32.750
+Not a valid option.
+
+00:11:32.750 --> 00:11:34.750
+Not a valid option.
+
+00:11:34.750 --> 00:11:36.750
+When it comes out of the letter.
+
+00:11:36.750 --> 00:11:38.750
+Then I will give it option.
+
+00:11:38.750 --> 00:11:40.750
+I will write here.
+
+00:11:40.750 --> 00:11:42.750
+Press
+
+00:11:42.750 --> 00:11:44.750
+Q to quit.
+
+00:11:44.750 --> 00:11:46.750
+And C to
+
+00:11:46.750 --> 00:11:48.750
+Continue.
+
+00:11:48.750 --> 00:11:50.750
+Now I will check here.
+
+00:11:50.750 --> 00:11:52.750
+I will take the user choice.
+
+00:11:52.750 --> 00:11:54.750
+User underscore choice
+
+00:11:54.750 --> 00:11:56.750
+2.
+
+00:11:56.750 --> 00:11:58.750
+Because I took the choice first.
+
+00:11:58.750 --> 00:12:00.750
+I can overwrite the variable.
+
+00:12:00.750 --> 00:12:02.750
+But I don't want to overwrite it.
+
+00:12:02.750 --> 00:12:04.750
+So input here.
+
+00:12:04.750 --> 00:12:06.750
+After taking input.
+
+00:12:06.750 --> 00:12:08.750
+I will write here.
+
+00:12:08.750 --> 00:12:10.750
+If A is equal to Q.
+
+00:12:10.750 --> 00:12:12.750
+Then what?
+
+00:12:12.750 --> 00:12:14.750
+Then something will happen.
+
+00:12:14.750 --> 00:12:16.750
+And if A is not A.
+
+00:12:16.750 --> 00:12:18.750
+User underscore choice.
+
+00:12:18.750 --> 00:12:20.750
+User underscore choice is equal to
+
+00:12:20.750 --> 00:12:22.750
+If A is equal to Q.
+
+00:12:22.750 --> 00:12:24.750
+Then we will do something.
+
+00:12:24.750 --> 00:12:26.750
+If my user underscore choice underscore
+
+00:12:26.750 --> 00:12:28.750
+2 is Q.
+
+00:12:28.750 --> 00:12:30.750
+Then we will do something.
+
+00:12:30.750 --> 00:12:32.750
+And if C is then we will do something.
+
+00:12:32.750 --> 00:12:34.750
+If Q is then we will exit.
+
+00:12:34.750 --> 00:12:36.750
+So what to write next.
+
+00:12:36.750 --> 00:12:38.750
+Exits directly.
+
+00:12:38.750 --> 00:12:40.750
+And if C is then we will continue.
+
+00:12:40.750 --> 00:12:42.750
+And if there is something else.
+
+00:12:42.750 --> 00:12:44.750
+It gives something else.
+
+00:12:44.750 --> 00:12:46.750
+So what will we do?
+
+00:12:46.750 --> 00:12:48.750
+I will write here.
+
+00:12:48.750 --> 00:12:50.750
+I will write while.
+
+00:12:50.750 --> 00:12:52.750
+While.
+
+00:12:52.750 --> 00:12:54.750
+User underscore choice 2.
+
+00:12:54.750 --> 00:12:56.750
+Not equals to
+
+00:12:56.750 --> 00:12:58.750
+End user underscore choice 2.
+
+00:12:58.750 --> 00:13:00.750
+Not equals to Q.
+
+00:13:00.750 --> 00:13:02.750
+Now there is neither C nor Q.
+
+00:13:02.750 --> 00:13:04.750
+Then what? Then it is low chai.
+
+00:13:04.750 --> 00:13:06.750
+Then I will say that it is low chai.
+
+00:13:06.750 --> 00:13:08.750
+Then I will give it a chance again.
+
+00:13:08.750 --> 00:13:10.750
+To enter its value.
+
+00:13:10.750 --> 00:13:12.750
+And whatever it does.
+
+00:13:12.750 --> 00:13:14.750
+Then I will give it the same chance.
+
+00:13:14.750 --> 00:13:16.750
+To move ahead.
+
+00:13:16.750 --> 00:13:18.750
+Theoretical things.
+
+00:13:18.750 --> 00:13:20.750
+Let's see. It is practically not working.
+
+00:13:20.750 --> 00:13:22.750
+But before that I have to
+
+00:13:22.750 --> 00:13:24.750
+Complete some L if.
+
+00:13:24.750 --> 00:13:26.750
+The first to complete L if.
+
+00:13:26.750 --> 00:13:28.750
+If user choice 2 is there.
+
+00:13:28.750 --> 00:13:30.750
+Then I will give an input.
+
+00:13:30.750 --> 00:13:32.750
+I will say that.
+
+00:13:32.750 --> 00:13:34.750
+User choice 2 by the way.
+
+00:13:34.750 --> 00:13:36.750
+User choice 2 was land book.
+
+00:13:36.750 --> 00:13:38.750
+Which book do you want to land?
+
+00:13:38.750 --> 00:13:40.750
+I will say enter the name of the book.
+
+00:13:40.750 --> 00:13:42.750
+You want to land.
+
+00:13:42.750 --> 00:13:44.750
+Okay.
+
+00:13:44.750 --> 00:13:46.750
+Then what will I do here?
+
+00:13:46.750 --> 00:13:48.750
+I will take its input.
+
+00:13:48.750 --> 00:13:50.750
+I will say name is equal to
+
+00:13:50.750 --> 00:13:52.750
+Entire name.
+
+00:13:52.750 --> 00:13:54.750
+Entire name.
+
+00:13:54.750 --> 00:13:56.750
+So I have done.
+
+00:13:56.750 --> 00:13:58.750
+I have asked the name of the book.
+
+00:13:58.750 --> 00:14:00.750
+And after that I will write
+
+00:14:00.750 --> 00:14:02.750
+Harry door
+
+00:14:02.750 --> 00:14:04.750
+Land book and what will I do?
+
+00:14:04.750 --> 00:14:06.750
+The first argument is my function.
+
+00:14:06.750 --> 00:14:08.750
+The first takes the name and then the
+book.
+
+00:14:08.750 --> 00:14:10.750
+If you see here.
+
+00:14:10.750 --> 00:14:12.750
+The first takes the user and then the
+book.
+
+00:14:12.750 --> 00:14:14.750
+The second takes the user.
+
+00:14:14.750 --> 00:14:16.750
+So that there is no confusion.
+
+00:14:16.750 --> 00:14:18.750
+The user does not say the name.
+
+00:14:18.750 --> 00:14:20.750
+So my land function is completed.
+
+00:14:20.750 --> 00:14:22.750
+What is my option 3?
+
+00:14:22.750 --> 00:14:24.750
+My option 3 is if you want to add a book.
+
+00:14:24.750 --> 00:14:26.750
+Then what do you do?
+
+00:14:26.750 --> 00:14:28.750
+Add it.
+
+00:14:28.750 --> 00:14:30.750
+So if you want to add a book.
+
+00:14:30.750 --> 00:14:32.750
+Then what will you do?
+
+00:14:32.750 --> 00:14:34.750
+The book is equal to input.
+
+00:14:34.750 --> 00:14:36.750
+I will write in the prompt.
+
+00:14:36.750 --> 00:14:38.750
+I will copy.
+
+00:14:38.750 --> 00:14:40.750
+Seriously.
+
+00:14:40.750 --> 00:14:42.750
+My speed has increased.
+
+00:14:42.750 --> 00:14:44.750
+So I am copying.
+
+00:14:44.750 --> 00:14:46.750
+Anyway whatever you want to do.
+
+00:14:46.750 --> 00:14:48.750
+Enter the name of the book.
+
+00:14:48.750 --> 00:14:50.750
+You want to add.
+
+00:14:50.750 --> 00:14:52.750
+Now you want to add.
+
+00:14:52.750 --> 00:14:54.750
+Here I am
+
+00:14:54.750 --> 00:14:56.750
+Harry dot
+
+00:14:56.750 --> 00:14:58.750
+Return book.
+
+00:14:58.750 --> 00:15:00.750
+I will run the add function.
+
+00:15:00.750 --> 00:15:02.750
+Add the book.
+
+00:15:02.750 --> 00:15:04.750
+I will copy these two lines.
+
+00:15:04.750 --> 00:15:06.750
+And my user choice is return.
+
+00:15:06.750 --> 00:15:08.750
+You want to return.
+
+00:15:08.750 --> 00:15:10.750
+You want to return the book.
+
+00:15:10.750 --> 00:15:12.750
+Then what will I do?
+
+00:15:12.750 --> 00:15:14.750
+I will use return book.
+
+00:15:14.750 --> 00:15:16.750
+And my book only takes the argument.
+
+00:15:16.750 --> 00:15:18.750
+So my book only takes the argument.
+
+00:15:18.750 --> 00:15:20.750
+These are the last two functions.
+
+00:15:20.750 --> 00:15:22.750
+So I have made this code.
+
+00:15:22.750 --> 00:15:24.750
+Now I don't know how much work it will do.
+
+00:15:24.750 --> 00:15:26.750
+So I will run it.
+
+00:15:26.750 --> 00:15:28.750
+Now it says welcome to code with Harry
+library.
+
+00:15:28.750 --> 00:15:30.750
+Enter the choice to enter.
+
+00:15:30.750 --> 00:15:32.750
+The first obvious thing is that you want
+to display the book.
+
+00:15:32.750 --> 00:15:34.750
+Look here.
+
+00:15:34.750 --> 00:15:36.750
+Here is the error.
+
+00:15:36.750 --> 00:15:38.750
+I am not defined.
+
+00:15:38.750 --> 00:15:40.750
+So I will do this.
+
+00:15:40.750 --> 00:15:42.750
+The user choice is not defined.
+
+00:15:42.750 --> 00:15:44.750
+So I will write user choice to
+
+00:15:44.750 --> 00:15:46.750
+is equal to blank.
+
+00:15:46.750 --> 00:15:48.750
+I will write blank.
+
+00:15:48.750 --> 00:15:50.750
+Now I will run it.
+
+00:15:50.750 --> 00:15:52.750
+Now I will display the book.
+
+00:15:52.750 --> 00:15:54.750
+It says we have the following book in our
+library.
+
+00:15:54.750 --> 00:15:56.750
+Code with Harry
+
+00:15:56.750 --> 00:15:58.750
+Python, Rich Daddy, Poor Daddy
+
+00:15:58.750 --> 00:16:00.750
+Harry Potter.
+
+00:16:00.750 --> 00:16:02.750
+I will see which books I have given.
+
+00:16:02.750 --> 00:16:04.750
+I have given it to Python.
+
+00:16:04.750 --> 00:16:06.750
+Code with Harry.
+
+00:16:06.750 --> 00:16:08.750
+In the library we have this.
+
+00:16:08.750 --> 00:16:10.750
+Python, Rich Daddy, Poor Daddy
+
+00:16:10.750 --> 00:16:12.750
+Harry Potter, Seebleson.
+
+00:16:12.750 --> 00:16:14.750
+Why to quit?
+
+00:16:14.750 --> 00:16:16.750
+Why?
+
+00:16:16.750 --> 00:16:18.750
+I will run the library.
+
+00:16:18.750 --> 00:16:20.750
+I will try to display it.
+
+00:16:20.750 --> 00:16:22.750
+And when I try to do it.
+
+00:16:22.750 --> 00:16:24.750
+I will try to land the book.
+
+00:16:24.750 --> 00:16:26.750
+Now what I am going to do?
+
+00:16:26.750 --> 00:16:28.750
+Now I am going to do Python.
+
+00:16:28.750 --> 00:16:30.750
+Enter your name.
+
+00:16:30.750 --> 00:16:32.750
+Now this is my goal.
+
+00:16:32.750 --> 00:16:35.750
+the book has been updated, you can take
+the book now.
+
+00:16:35.750 --> 00:16:41.750
+Now I will continue and I will try to land
+the book for Rohan.
+
+00:16:41.750 --> 00:16:44.750
+And look at this, the book is already
+being used by Harry.
+
+00:16:44.750 --> 00:16:49.750
+So I will quit from C, I will continue and
+I will add a book here.
+
+00:16:49.750 --> 00:16:52.750
+I will add a book, what will I write by
+adding a book?
+
+00:16:52.750 --> 00:16:57.750
+I will add a book called Rohan Das Freedom
+Fighter.
+
+00:16:57.750 --> 00:17:02.030
+In the name of Rohan Das Freedom Fighter,
+I will add a book.
+
+00:17:02.030 --> 00:17:04.030
+And look at this, it has been added.
+
+00:17:04.030 --> 00:17:06.030
+Now I will continue and now I will book
+the display.
+
+00:17:06.030 --> 00:17:09.030
+So look at this, Rohan Das Freedom
+Fighter, I have got it here.
+
+00:17:09.030 --> 00:17:12.030
+So this is an object oriented programming
+method.
+
+00:17:12.030 --> 00:17:14.030
+I will try to return it.
+
+00:17:14.030 --> 00:17:17.030
+So I will continue and now I will return
+it.
+
+00:17:17.030 --> 00:17:19.030
+Enter the new book you want to return.
+
+00:17:19.030 --> 00:17:22.030
+So I will return Python and Python has
+been returned.
+
+00:17:22.030 --> 00:17:27.030
+Now I will continue and if I do 2, I will
+try to land the book.
+
+00:17:27.030 --> 00:17:30.030
+Then I will enter the name of the book you
+want to land.
+
+00:17:30.030 --> 00:17:34.030
+And if I will do Python for Rohan this
+time, then I should get it.
+
+00:17:34.030 --> 00:17:36.030
+So the book is already being used by
+Harry.
+
+00:17:36.030 --> 00:17:38.030
+There is some loss here.
+
+00:17:38.030 --> 00:17:40.030
+So we will see this loss.
+
+00:17:40.030 --> 00:17:44.030
+When I returned the book, then what is the
+problem in return function?
+
+00:17:44.030 --> 00:17:49.030
+So when I returned the book, I removed the
+book from the book list.
+
+00:17:49.030 --> 00:17:51.030
+Which I did a very wrong thing.
+
+00:17:51.030 --> 00:17:54.030
+When I return the book, then I will not
+remove the book from the book list.
+
+00:17:54.030 --> 00:17:58.030
+When I return the book, then the book will
+be removed from the dictionary.
+
+00:17:58.030 --> 00:18:00.030
+So what will I do here?
+
+00:18:00.030 --> 00:18:05.030
+The book dictionary should be updated to
+land dict.
+
+00:18:05.030 --> 00:18:07.030
+So here I have made a mistake in a hurry.
+
+00:18:07.030 --> 00:18:09.030
+So I will remove the book from it.
+
+00:18:09.030 --> 00:18:10.030
+So what will I do here?
+
+00:18:10.030 --> 00:18:12.030
+I will write a pop book.
+
+00:18:12.030 --> 00:18:13.030
+Now what does pop do?
+
+00:18:13.030 --> 00:18:15.030
+It will simply remove the pop.
+
+00:18:15.030 --> 00:18:17.030
+It will update the dictionary.
+
+00:18:17.030 --> 00:18:19.030
+Now I will test my configuration here.
+
+00:18:19.030 --> 00:18:21.030
+So I will first display the book.
+
+00:18:21.030 --> 00:18:23.030
+Oops, where did I display the book?
+
+00:18:23.030 --> 00:18:24.030
+I should have written here.
+
+00:18:24.030 --> 00:18:25.030
+I displayed the book.
+
+00:18:25.030 --> 00:18:26.030
+Now what will I do here?
+
+00:18:26.030 --> 00:18:28.030
+I will try to land the book.
+
+00:18:28.030 --> 00:18:29.030
+So what will I do?
+
+00:18:29.030 --> 00:18:30.030
+I will write C first.
+
+00:18:30.030 --> 00:18:31.030
+And then I will write 2.
+
+00:18:31.030 --> 00:18:32.030
+I will land the book.
+
+00:18:32.030 --> 00:18:34.030
+And I will land the python.
+
+00:18:34.030 --> 00:18:35.030
+For whom?
+
+00:18:35.030 --> 00:18:36.030
+For Harry.
+
+00:18:36.030 --> 00:18:38.030
+Then I will continue to return the book.
+
+00:18:38.030 --> 00:18:39.030
+Which book?
+
+00:18:39.030 --> 00:18:40.030
+I will return the python.
+
+00:18:40.030 --> 00:18:43.030
+And I will continue to land the book.
+
+00:18:43.030 --> 00:18:45.030
+For python Rohan.
+
+00:18:45.030 --> 00:18:46.030
+And look at this.
+
+00:18:46.030 --> 00:18:47.030
+The lander book has been updated.
+
+00:18:47.030 --> 00:18:48.030
+You can use take the book now.
+
+00:18:48.030 --> 00:18:50.030
+Now Rohan's book has been found.
+
+00:18:50.030 --> 00:18:52.030
+So I made a mistake here.
+
+00:18:52.030 --> 00:18:55.030
+Now let me give you a wrong input.
+
+00:18:55.030 --> 00:18:56.030
+I gave you a wrong input.
+
+00:18:56.030 --> 00:18:57.030
+So look at this.
+
+00:18:57.030 --> 00:18:58.030
+It is waiting for me.
+
+00:18:58.030 --> 00:18:59.030
+It is waiting for me.
+
+00:18:59.030 --> 00:19:01.030
+Till the time I don't give C or Q.
+
+00:19:01.030 --> 00:19:02.030
+So look at this.
+
+00:19:02.030 --> 00:19:03.030
+If I give Q here.
+
+00:19:03.030 --> 00:19:04.030
+Then something is wrong.
+
+00:19:04.030 --> 00:19:06.030
+So in the input.
+
+00:19:06.030 --> 00:19:07.030
+Okay.
+
+00:19:07.030 --> 00:19:08.030
+I have given Q here.
+
+00:19:08.030 --> 00:19:09.030
+I have not handled the error.
+
+00:19:09.030 --> 00:19:10.030
+And I will not do it.
+
+00:19:10.030 --> 00:19:13.030
+Because if this is not an integer.
+
+00:19:13.030 --> 00:19:14.030
+User choice.
+
+00:19:14.030 --> 00:19:16.030
+So it does not need to handle the error.
+
+00:19:16.030 --> 00:19:17.030
+If it is not there.
+
+00:19:17.030 --> 00:19:18.030
+Then it will exit itself.
+
+00:19:18.030 --> 00:19:21.030
+So you can also make your program.
+
+00:19:21.030 --> 00:19:23.030
+So if someone starts here.
+
+00:19:23.030 --> 00:19:24.030
+Someone gives wrong input.
+
+00:19:24.030 --> 00:19:26.030
+One, two, three, four does not give input.
+
+00:19:26.030 --> 00:19:28.030
+So when they start loop again.
+
+00:19:28.030 --> 00:19:30.030
+What if this is not one, two, three, four.
+
+00:19:30.030 --> 00:19:32.030
+So continue.
+
+00:19:32.030 --> 00:19:34.030
+So you can do this too.
+
+00:19:34.030 --> 00:19:35.030
+I can write here.
+
+00:19:35.030 --> 00:19:38.030
+If user underscore choice.
+
+00:19:38.030 --> 00:19:40.030
+I write not in.
+
+00:19:40.030 --> 00:19:42.030
+Not in what?
+
+00:19:42.030 --> 00:19:43.030
+Not in this dictionary.
+
+00:19:43.030 --> 00:19:44.030
+Sorry.
+
+00:19:44.030 --> 00:19:45.030
+This list.
+
+00:19:45.030 --> 00:19:46.030
+Then what to do?
+
+00:19:46.030 --> 00:19:47.030
+Then continue.
+
+00:19:47.030 --> 00:19:48.030
+It is simple.
+
+00:19:48.030 --> 00:19:49.030
+Okay.
+
+00:19:49.030 --> 00:19:50.030
+Now if I rerun it.
+
+00:19:50.030 --> 00:19:51.030
+And listen to it.
+
+00:19:51.030 --> 00:19:52.030
+I write something here.
+
+00:19:52.030 --> 00:19:53.030
+So it says int with base.
+
+00:19:53.030 --> 00:19:54.030
+Okay.
+
+00:19:54.030 --> 00:19:56.030
+So it says that it is not able to convert
+in integer.
+
+00:19:56.030 --> 00:19:57.030
+Actually.
+
+00:19:57.030 --> 00:19:58.030
+So I will do one thing.
+
+00:19:58.030 --> 00:20:00.030
+I will convert it in integer later.
+
+00:20:00.030 --> 00:20:02.030
+So I can do it to correct it.
+
+00:20:02.030 --> 00:20:04.030
+See this possibility is endless.
+
+00:20:04.030 --> 00:20:05.030
+What am I doing?
+
+00:20:05.030 --> 00:20:06.030
+What approach am I doing?
+
+00:20:06.030 --> 00:20:08.030
+It is not necessary to approach it.
+
+00:20:08.030 --> 00:20:09.030
+What will I do here?
+
+00:20:09.030 --> 00:20:10.030
+I will do it like this.
+
+00:20:10.030 --> 00:20:12.030
+And I will do one thing here.
+
+00:20:12.030 --> 00:20:13.030
+I write.
+
+00:20:13.030 --> 00:20:14.030
+I make it like this.
+
+00:20:14.030 --> 00:20:16.030
+I make a string dictionary.
+
+00:20:16.030 --> 00:20:17.030
+Sorry.
+
+00:20:17.030 --> 00:20:18.030
+I make a string list.
+
+00:20:18.030 --> 00:20:19.030
+And I will do it.
+
+00:20:19.030 --> 00:20:23.030
+Else user underscore choice is equal to
+
+00:20:23.030 --> 00:20:26.030
+int of user underscore choice.
+
+00:20:26.030 --> 00:20:29.030
+Now it will do my job very well.
+
+00:20:29.030 --> 00:20:31.030
+Now if I put something in it.
+
+00:20:31.030 --> 00:20:32.030
+What will it do?
+
+00:20:32.030 --> 00:20:34.030
+It will continue it again.
+
+00:20:34.030 --> 00:20:35.030
+I am doing this.
+
+00:20:35.030 --> 00:20:36.030
+It will continue again.
+
+00:20:36.030 --> 00:20:37.030
+Continue.
+
+00:20:37.030 --> 00:20:38.030
+Continue.
+
+00:20:38.030 --> 00:20:40.030
+And I will write this before continuing.
+
+00:20:40.030 --> 00:20:41.030
+I will print it.
+
+00:20:41.030 --> 00:20:44.030
+Please enter a valid option.
+
+00:20:44.030 --> 00:20:46.030
+I rerun it again.
+
+00:20:47.030 --> 00:20:48.030
+And if I do something wrong.
+
+00:20:48.030 --> 00:20:50.030
+Please enter a valid option.
+
+00:20:50.030 --> 00:20:52.030
+Please enter a valid option.
+
+00:20:52.030 --> 00:20:53.030
+Valid option.
+
+00:20:53.030 --> 00:20:55.030
+And if I choose a valid option.
+
+00:20:55.030 --> 00:20:57.030
+See this is going on here.
+
+00:20:57.030 --> 00:20:58.030
+So this was my little effort.
+
+00:20:58.030 --> 00:21:00.030
+To give you a mini project.
+
+00:21:00.030 --> 00:21:01.030
+And to explain to you.
+
+00:21:01.030 --> 00:21:03.030
+Now let's see who has solved it.
+
+00:21:03.030 --> 00:21:05.030
+So I will go down here.
+
+00:21:05.030 --> 00:21:06.030
+And I will give a quick shout out.
+
+00:21:06.030 --> 00:21:08.030
+Because this is a mini project.
+
+00:21:08.030 --> 00:21:10.030
+I have told you the solution.
+
+00:21:10.030 --> 00:21:12.030
+I will give you a quick shout out.
+
+00:21:12.030 --> 00:21:13.030
+The one who has solved it.
+
+00:21:13.030 --> 00:21:15.030
+First of all the Indian supporter.
+
+00:21:15.030 --> 00:21:16.030
+A big shout out.
+
+00:21:16.030 --> 00:21:17.030
+Let me see their code.
+
+00:21:17.030 --> 00:21:18.030
+What they have done.
+
+00:21:18.030 --> 00:21:19.030
+Now there is no exercise.
+
+00:21:19.030 --> 00:21:21.030
+So I am not running a single code.
+
+00:21:21.030 --> 00:21:22.030
+Because of the time constraint.
+
+00:21:22.030 --> 00:21:23.030
+And look here.
+
+00:21:23.030 --> 00:21:24.030
+They have made the main.py.
+
+00:21:24.030 --> 00:21:26.030
+They are maintaining their GitHub very
+well.
+
+00:21:26.030 --> 00:21:28.030
+I appreciate this a lot.
+
+00:21:28.030 --> 00:21:30.030
+So they have simply created a library.
+
+00:21:30.030 --> 00:21:31.030
+They have made a class.
+
+00:21:31.030 --> 00:21:32.030
+They have made this constructor.
+
+00:21:32.030 --> 00:21:34.030
+Exactly what I have done.
+
+00:21:34.030 --> 00:21:36.030
+And it is very good.
+
+00:21:36.030 --> 00:21:37.030
+Very good.
+
+00:21:37.030 --> 00:21:38.030
+They have changed the book.
+
+00:21:38.030 --> 00:21:39.030
+They have changed the book.
+
+00:21:39.030 --> 00:21:40.030
+They have changed the book.
+
+00:21:40.030 --> 00:21:41.030
+They are using this book.
+
+00:21:41.030 --> 00:21:44.030
+And they have made very good variables.
+
+00:21:44.030 --> 00:21:47.030
+And I am feeling very good.
+
+00:21:47.030 --> 00:21:50.030
+That you have written such a good code.
+
+00:21:50.030 --> 00:21:51.030
+So it is very good.
+
+00:21:51.030 --> 00:21:52.030
+Very good.
+
+00:21:52.030 --> 00:21:55.030
+And I will go to the next solution.
+
+00:21:55.030 --> 00:21:56.030
+This is Karan Chaudhary.
+
+00:21:56.030 --> 00:21:58.030
+Karan Chaudhary has done something
+similar.
+
+00:21:58.030 --> 00:22:00.030
+And a very big shout out for Karan
+Chaudhary.
+
+00:22:00.030 --> 00:22:03.030
+I have given my heart to the Indian
+supporter.
+
+00:22:03.030 --> 00:22:04.030
+I did not forget to give my heart.
+
+00:22:04.030 --> 00:22:06.030
+And I will announce the winner here.
+
+00:22:06.030 --> 00:22:09.030
+Because this is the winner.
+
+00:22:09.030 --> 00:22:11.030
+I will have to announce the winner.
+
+00:22:11.030 --> 00:22:13.030
+I will pin his comment here.
+
+00:22:13.030 --> 00:22:14.030
+I will see below.
+
+00:22:14.030 --> 00:22:16.030
+No one else is hiding the winner.
+
+00:22:16.030 --> 00:22:17.030
+If there is any other winner,
+
+00:22:17.030 --> 00:22:18.030
+then they will say that
+
+00:22:18.030 --> 00:22:19.030
+Hari Bhai has become blind.
+
+00:22:19.030 --> 00:22:21.030
+So that is not the case.
+
+00:22:21.030 --> 00:22:23.030
+No one is excited.
+
+00:22:23.030 --> 00:22:24.030
+I accept this challenge.
+
+00:22:24.030 --> 00:22:25.030
+It is very good.
+
+00:22:25.030 --> 00:22:27.030
+But you can eat the solution.
+
+00:22:27.030 --> 00:22:29.030
+Look, they have done a great job here.
+
+00:22:29.030 --> 00:22:30.030
+Very good.
+
+00:22:30.030 --> 00:22:32.030
+And No such book is available.
+
+00:22:32.030 --> 00:22:34.030
+And they have approached it very
+similarly.
+
+00:22:34.030 --> 00:22:36.030
+I will like it.
+
+00:22:36.030 --> 00:22:38.030
+I will write something for them.
+
+00:22:38.030 --> 00:22:40.030
+I will write it very nicely.
+
+00:22:40.030 --> 00:22:42.030
+Why am I writing it?
+
+00:22:42.030 --> 00:22:44.030
+Because this is a mini project.
+
+00:22:44.030 --> 00:22:45.030
+Very few people are solving it.
+
+00:22:45.030 --> 00:22:46.030
+I don't know why.
+
+00:22:46.030 --> 00:22:48.030
+Many people have solved the mini project.
+
+00:22:48.030 --> 00:22:50.030
+But they are not solving the exercises.
+
+00:22:50.030 --> 00:22:51.030
+Now look here.
+
+00:22:51.030 --> 00:22:53.030
+Akash Gupta is moving towards the
+solution.
+
+00:22:53.030 --> 00:22:55.030
+He has first made a constructor.
+
+00:22:55.030 --> 00:22:56.030
+He has given a list of books.
+
+00:22:56.030 --> 00:22:59.030
+After that he has given land underscore
+book.
+
+00:22:59.030 --> 00:23:02.030
+So he has also used a similar approach.
+
+00:23:02.030 --> 00:23:05.030
+And here in the constructor,
+
+00:23:05.030 --> 00:23:08.030
+he had to give the name of the library.
+
+00:23:08.030 --> 00:23:10.030
+The name of the variable is wrong.
+
+00:23:10.030 --> 00:23:12.030
+But it will work.
+
+00:23:12.030 --> 00:23:14.030
+As long as you are doing the code work, it
+will work.
+
+00:23:14.030 --> 00:23:16.030
+So a big shout out for Akash Gupta.
+
+00:23:16.030 --> 00:23:17.030
+I really appreciate Akash Gupta.
+
+00:23:17.030 --> 00:23:20.030
+You have solved many other exercises.
+
+00:23:20.030 --> 00:23:22.030
+And you will definitely go ahead.
+
+00:23:22.030 --> 00:23:23.030
+You will definitely benefit.
+
+00:23:23.030 --> 00:23:25.030
+Deepak Tiwari is a very old player.
+
+00:23:25.030 --> 00:23:28.030
+Deepak Tiwari is the name of our Python
+programming.
+
+00:23:28.030 --> 00:23:30.030
+And especially when it comes to code with
+Airi.
+
+00:23:30.030 --> 00:23:32.030
+Deepak Tiwari submits all the solutions.
+
+00:23:32.030 --> 00:23:34.030
+I appreciate Deepak very much.
+
+00:23:34.030 --> 00:23:37.030
+And you have also used a similar approach.
+
+00:23:37.030 --> 00:23:40.030
+And I appreciate that you wrote a very
+good code this time.
+
+00:23:40.030 --> 00:23:44.030
+You commented that double underscore is
+not working.
+
+00:23:44.030 --> 00:23:45.030
+And some issues are coming.
+
+00:23:45.030 --> 00:23:47.030
+So I will correct all those things.
+
+00:23:47.030 --> 00:23:48.030
+I will rectify them.
+
+00:23:48.030 --> 00:23:50.030
+You don't need to worry about that.
+
+00:23:50.030 --> 00:23:52.030
+Very good.
+
+00:23:52.030 --> 00:23:54.030
+A big shout out for Deepak.
+
+00:23:54.030 --> 00:23:57.030
+And after that the last solution is given
+by Ram Bhai.
+
+00:23:57.030 --> 00:24:00.030
+Ram Krishna is famous for writing a good
+code.
+
+00:24:00.030 --> 00:24:02.030
+And I like Ram Krishna.
+
+00:24:02.030 --> 00:24:04.030
+Let's try something new.
+
+00:24:04.030 --> 00:24:06.030
+It's a very clean code.
+
+00:24:06.030 --> 00:24:09.030
+It's not like if you run anything,
+
+00:24:09.030 --> 00:24:11.030
+you will feel that a big company has
+created software.
+
+00:24:11.030 --> 00:24:13.030
+And this is the approach.
+
+00:24:13.030 --> 00:24:15.030
+We will never do anything wrong.
+
+00:24:15.030 --> 00:24:17.030
+We will try and use it well.
+
+00:24:17.030 --> 00:24:18.030
+Very good Air.
+
+00:24:18.030 --> 00:24:20.030
+Seriously, I really appreciate it.
+
+00:24:20.030 --> 00:24:22.030
+I appreciate this very much.
+
+00:24:22.030 --> 00:24:25.030
+So they have taken a list of books.
+
+00:24:25.030 --> 00:24:27.030
+And maybe they have split it.
+
+00:24:27.030 --> 00:24:29.030
+Class LMS.
+
+00:24:29.030 --> 00:24:31.030
+And they have used doc string.
+
+00:24:31.030 --> 00:24:33.030
+It's very good.
+
+00:24:33.030 --> 00:24:35.030
+In each function, you will use doc string
+like this.
+
+00:24:35.030 --> 00:24:37.030
+It will be good.
+
+00:24:37.030 --> 00:24:39.030
+And a big shout out to Ram Krishna Bhai.
+
+00:24:39.030 --> 00:24:41.030
+And in the same way,
+
+00:24:41.030 --> 00:24:42.030
+keep practicing.
+
+00:24:42.030 --> 00:24:43.030
+Be happy.
+
+00:24:43.030 --> 00:24:44.030
+Be successful.
+
+00:24:44.030 --> 00:24:46.030
+And whatever I want,
+
+00:24:46.030 --> 00:24:48.030
+I will try to give as much as possible.
+
+00:24:48.030 --> 00:24:50.030
+So this is almost over.
+
+00:24:50.030 --> 00:24:52.030
+There will be another video in this
+playlist.
+
+00:24:52.030 --> 00:24:54.030
+And this is done.
+
+00:24:54.030 --> 00:24:55.030
+Playlist.
+
+00:24:55.030 --> 00:24:57.030
+And I don't think I need to cover anything
+else.
+
+00:24:57.030 --> 00:24:59.030
+I will add more if I feel like.
+
+00:24:59.030 --> 00:25:01.030
+But I am almost done.
+
+00:25:01.030 --> 00:25:03.030
+I have read everything.
+
+00:25:03.030 --> 00:25:05.030
+Are you done or not?
+
+00:25:05.030 --> 00:25:07.030
+Tell me in the comment section.
+
+00:25:07.030 --> 00:25:09.030
+How many videos did you watch?
+
+00:25:09.030 --> 00:25:11.030
+And did you watch this video completely?
+
+00:25:11.030 --> 00:25:13.030
+I will definitely ask them in the end of
+the video.
+
+00:25:13.030 --> 00:25:15.030
+Did you watch the video completely or not?
+
+00:25:15.030 --> 00:25:17.030
+I know that how many of you are watching
+the video completely.
+
+00:25:17.030 --> 00:25:19.030
+So for now,
+
+00:25:19.030 --> 00:25:21.030
+thank you so much for watching this video.
+
+00:25:21.030 --> 00:25:23.030
+So many people submitted the solutions.
+
+00:25:23.030 --> 00:25:25.030
+Nikhil Raj Pandey Ram Krishna Deepak
+Tiwari.
+
+00:25:25.030 --> 00:25:27.030
+And after that,
+
+00:25:27.030 --> 00:25:29.030
+I took the name of Ram Krishna.
+
+00:25:29.030 --> 00:25:31.030
+I did not do Akash Gupta.
+
+00:25:31.030 --> 00:25:33.030
+I did Nish Jain.
+
+00:25:33.030 --> 00:25:35.030
+And after that Karan Chaudhary.
+
+00:25:35.030 --> 00:25:37.030
+I submitted the solutions.
+
+00:25:37.030 --> 00:25:39.030
+And I am very proud of you all.
+
+00:25:39.030 --> 00:25:41.030
+Thank you so much guys for watching this
+video.
+
+00:25:41.030 --> 00:25:43.030
+And I will see you next time.

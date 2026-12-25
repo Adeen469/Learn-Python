@@ -1,0 +1,1962 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.114
+So all the people who have solved this
+problem, I am going to give a shout out to
+
+00:00:04.114 --> 00:00:04.800
+all of them.
+
+00:00:04.800 --> 00:00:08.400
+And for that I will open the video of
+Python problem 7, in which I will give a
+
+00:00:08.400 --> 00:00:09.600
+shout out to all of you.
+
+00:00:09.600 --> 00:00:14.518
+And you will get a shout out, along with
+that I will also give you a reply to your
+
+00:00:14.518 --> 00:00:18.141
+solution, whatever solution you have
+given, I will sort it out from the newest
+
+00:00:18.141 --> 00:00:18.541
+first.
+
+00:00:18.551 --> 00:00:23.900
+Everyone will be given a shout out. So I
+have already told you what I will do
+
+00:00:23.900 --> 00:00:29.400
+first, I will go to my Visual Studio Code
+and I will make a new file here,
+
+00:00:29.400 --> 00:00:36.150
+in which I will name it, Practice Problem
+7. So practiceproblem7.py, in which I will
+
+00:00:36.150 --> 00:00:38.400
+make a solution for practiceproblem7.
+
+00:00:38.400 --> 00:00:43.864
+Practiceproblem7 was our, so I will do one
+thing here, I will copy it, okay, I have
+
+00:00:43.864 --> 00:00:47.400
+copied the problem, and I will do it in
+every program.
+
+00:00:47.400 --> 00:00:51.200
+I think it will be right to do that. And
+what I will do, I will comment it out,
+
+00:00:51.200 --> 00:00:51.600
+okay.
+
+00:00:51.610 --> 00:00:56.200
+So what is this, I will comment it out
+like this, multi-line comment, it will be
+
+00:00:56.200 --> 00:00:57.400
+better to use it.
+
+00:00:58.400 --> 00:01:05.764
+So what you have to do in those sentences,
+you have to match it with a query. So
+
+00:01:05.764 --> 00:01:07.400
+basically search problem, okay.
+
+00:01:07.400 --> 00:01:11.686
+So if you have read the problem, I will
+not read it again and again, I will not
+
+00:01:11.686 --> 00:01:12.400
+waste time here.
+
+00:01:12.400 --> 00:01:18.938
+First of all, I will make it mean, along
+with that I will make a function here,
+
+00:01:18.938 --> 00:01:22.400
+which will return the number of matching
+words, okay.
+
+00:01:23.400 --> 00:01:27.491
+Okay, I have made this pipeline. The
+benefit of making such a pipeline is that,
+
+00:01:27.491 --> 00:01:31.855
+as soon as you run the program, it will
+not throw the error, because you have
+
+00:01:31.855 --> 00:01:32.400
+already passed.
+
+00:01:32.400 --> 00:01:36.313
+In Python, the meaning of pass is that do
+not do anything. So I have told all these
+
+00:01:36.313 --> 00:01:37.400
+things in my Python course.
+
+00:01:37.400 --> 00:01:41.165
+And if you want to access that course,
+then you can access it in the description
+
+00:01:41.165 --> 00:01:41.565
+below.
+
+00:01:41.575 --> 00:01:43.971
+If you have a plan to see it later, then
+you can subscribe to the channel and press
+
+00:01:43.971 --> 00:01:44.400
+the bell icon.
+
+00:01:44.400 --> 00:01:47.400
+All this will be on you, I will not waste
+time on all these things.
+
+00:01:47.400 --> 00:01:50.829
+With that, all these problems are being
+added in this playlist. I have told you
+
+00:01:50.829 --> 00:01:54.486
+many times, but again, all the people who
+ask in the comment section, I am telling
+
+00:01:54.486 --> 00:01:55.400
+you this for them.
+
+00:01:55.400 --> 00:01:58.213
+Now I will come to the solution of the
+problem here, because that is important,
+
+00:01:58.213 --> 00:01:58.613
+okay.
+
+00:01:58.623 --> 00:02:04.160
+So what will be the matching words? It
+will take two sentences input. So one is
+
+00:02:04.160 --> 00:02:07.400
+sentence one input and one is sentence
+two, okay.
+
+00:02:07.400 --> 00:02:12.150
+And you should never give the name of the
+variable A, B, C, D. The reason is that if
+
+00:02:12.150 --> 00:02:16.150
+you give sentence one, sentence two, then
+you will get to know that this is sentence
+
+00:02:16.150 --> 00:02:16.550
+one.
+
+00:02:16.560 --> 00:02:19.463
+So whenever you are making logic, if
+sentence one is greater than sentence two,
+
+00:02:19.463 --> 00:02:22.744
+you will do something like this, if length
+of sentence one is greater than whatever
+
+00:02:22.744 --> 00:02:23.400
+you are doing.
+
+00:02:23.400 --> 00:02:27.400
+If you make logic, then you will at least
+be clear about what you are doing.
+
+00:02:27.400 --> 00:02:32.543
+If you write any A, B, C, D like this in
+the variable, I also understood that you
+
+00:02:32.543 --> 00:02:33.400
+are very smart.
+
+00:02:33.400 --> 00:02:36.400
+I thought that I will remember what is
+stored in this, what is stored in this.
+
+00:02:36.400 --> 00:02:40.814
+But along with time, I also learned and
+today I make the names like this, sentence
+
+00:02:40.814 --> 00:02:44.400
+one, sentence two, whatever variable you
+are doing, it should be its name.
+
+00:02:44.400 --> 00:02:49.045
+There is no need to say anything else,
+okay. So there is a function from matching
+
+00:02:49.045 --> 00:02:52.819
+words which will return the number of
+matching words in sentence one and
+
+00:02:52.819 --> 00:02:53.400
+sentence two.
+
+00:02:53.400 --> 00:03:00.309
+That is, if I give this is good and python
+is good as an argument, then what will it
+
+00:03:00.309 --> 00:03:01.400
+return to me?
+
+00:03:01.400 --> 00:03:05.400
+Which words are matching in this? So this
+is matching, a good match, okay.
+
+00:03:05.400 --> 00:03:10.768
+So you should understand this. So this is
+matching, a good match, two will come as a
+
+00:03:10.768 --> 00:03:11.400
+result, okay.
+
+00:03:12.400 --> 00:03:19.400
+What will I do to do this? I will say
+words one is equal to sentence dot split.
+
+00:03:19.400 --> 00:03:24.768
+I will split it from space. What is split?
+I have already told you that what this
+
+00:03:24.768 --> 00:03:25.400
+split does?
+
+00:03:25.400 --> 00:03:32.956
+It will return a list in which this is and
+good because it is separated from space,
+
+00:03:32.956 --> 00:03:33.400
+okay.
+
+00:03:33.400 --> 00:03:37.480
+So this is all clear in the course of
+python but as I am giving this problem
+
+00:03:37.480 --> 00:03:39.400
+because this is the solution of the
+problem.
+
+00:03:39.400 --> 00:03:43.775
+That is why I will explain all these
+things. So the people who come, they
+
+00:03:43.775 --> 00:03:46.400
+kindly think that I am telling this for
+them.
+
+00:03:46.400 --> 00:03:50.400
+They do not know because you will not get
+anything tomorrow and you will expect that
+
+00:03:50.400 --> 00:03:51.400
+I will tell you.
+
+00:03:51.400 --> 00:03:54.900
+So what will I do now? I have used the
+multi-cursor functionality of Visual
+
+00:03:54.900 --> 00:03:55.400
+Studio Code.
+
+00:03:55.400 --> 00:03:59.313
+I have pressed the alt button, the one on
+the left and if you press the Mac button,
+
+00:03:59.313 --> 00:04:00.400
+then press the options button.
+
+00:04:00.400 --> 00:04:05.520
+Someone commented that what is the button
+in the Mac? It is the options button in
+
+00:04:05.520 --> 00:04:08.400
+the Mac and the Alt button in the
+keyboard.
+
+00:04:08.400 --> 00:04:12.400
+And wherever you click, the cursor will
+continue to be there.
+
+00:04:12.400 --> 00:04:18.067
+I will press the backspace and write two,
+that is words two is equal to sentence two
+
+00:04:18.067 --> 00:04:18.467
+split.
+
+00:04:18.477 --> 00:04:21.400
+And the spaces that will be there, they
+will split.
+
+00:04:21.400 --> 00:04:27.084
+That means if this space is good, then the
+content of the list will be this is or
+
+00:04:27.084 --> 00:04:27.484
+good.
+
+00:04:27.494 --> 00:04:31.178
+There will be three values in the list. So
+what will happen in words one? This is
+
+00:04:31.178 --> 00:04:31.578
+good.
+
+00:04:31.588 --> 00:04:34.400
+What will happen in words two? Whatever
+the words of sentence two will be.
+
+00:04:34.400 --> 00:04:40.400
+Now I have to somehow find out how many
+matching words are in these two words.
+
+00:04:40.400 --> 00:04:44.150
+So I will give the name of the score
+variable which I will initialize from
+
+00:04:44.150 --> 00:04:44.550
+zero.
+
+00:04:44.560 --> 00:04:48.400
+So I will say that my score is still zero,
+that is, I have not got any match yet.
+
+00:04:48.400 --> 00:04:53.400
+Then I will write two loops. I will write
+for word one in words one.
+
+00:04:53.400 --> 00:04:58.400
+And along with that, for words two in
+words two.
+
+00:04:58.400 --> 00:05:02.400
+What will I do to explain this? I will
+print one thing here.
+
+00:05:02.400 --> 00:05:09.400
+And I will write an F string in it and I
+will write matching word one.
+
+00:05:09.400 --> 00:05:12.400
+I will write word one as a variable.
+
+00:05:13.400 --> 00:05:18.400
+With word two. That means match word one
+with word two.
+
+00:05:18.400 --> 00:05:21.400
+So will this match word one with word two?
+
+00:05:21.400 --> 00:05:24.400
+Will it be equal if word one and word two?
+
+00:05:24.400 --> 00:05:28.400
+So what will this do? Simply increment the
+score from one.
+
+00:05:28.400 --> 00:05:31.400
+But I will not do anything now. Here I
+will simply call this function.
+
+00:05:31.400 --> 00:05:36.400
+I will write matching words here.
+
+00:05:36.400 --> 00:05:38.400
+Matching words. Because I have given the
+camel case.
+
+00:05:38.400 --> 00:05:41.400
+M is made small. W is made capital.
+
+00:05:41.400 --> 00:05:44.400
+So I will write MW. So my visual studio
+code will understand.
+
+00:05:44.400 --> 00:05:47.400
+It will say yes, I will be searching for
+these matching words.
+
+00:05:47.400 --> 00:05:49.400
+I will be able to enter. So what will
+happen with this?
+
+00:05:49.400 --> 00:05:51.400
+I can give the name of big variables and
+functions.
+
+00:05:51.400 --> 00:05:53.400
+I will get this advantage.
+
+00:05:53.400 --> 00:05:56.400
+I want to give the first string in
+matching words.
+
+00:05:56.400 --> 00:05:58.400
+That is, I want to give the first
+sentence.
+
+00:05:58.400 --> 00:06:00.400
+This is good. I will give the second
+sentence.
+
+00:06:00.400 --> 00:06:03.400
+Python is good. So here I have...
+
+00:06:03.400 --> 00:06:05.400
+These characters are a little messy.
+
+00:06:05.400 --> 00:06:07.400
+So you have to do this carefully.
+
+00:06:07.400 --> 00:06:09.400
+I have pasted this with Microsoft Word.
+
+00:06:09.400 --> 00:06:11.400
+Here these are other characters.
+
+00:06:11.400 --> 00:06:13.400
+So you have to keep this in mind.
+
+00:06:13.400 --> 00:06:15.400
+I have run it somewhere.
+
+00:06:15.400 --> 00:06:19.400
+There is an error. It says end of line
+while scanning.
+
+00:06:19.400 --> 00:06:21.400
+String literal. So you won't understand.
+
+00:06:21.400 --> 00:06:23.400
+What happened? But you should understand
+that
+
+00:06:23.400 --> 00:06:25.400
+this double quote was not a valid double
+quote.
+
+00:06:25.400 --> 00:06:27.400
+I copied it from Microsoft Word.
+
+00:06:27.400 --> 00:06:29.400
+Now see word two is not defined.
+
+00:06:29.400 --> 00:06:31.400
+So word two. Sorry.
+
+00:06:31.400 --> 00:06:33.400
+That is word study.
+
+00:06:33.400 --> 00:06:35.400
+I will print it. So what is this?
+
+00:06:35.400 --> 00:06:37.400
+Match with this.
+
+00:06:37.400 --> 00:06:40.400
+So if I run for these two.
+
+00:06:40.400 --> 00:06:42.400
+For whom this is good and python is good?
+
+00:06:42.400 --> 00:06:44.400
+First, he will match this with python.
+
+00:06:44.400 --> 00:06:46.400
+Then it will match with this.
+
+00:06:46.400 --> 00:06:48.400
+Then it will match with python.
+
+00:06:48.400 --> 00:06:50.400
+Then it will match with this.
+
+00:06:50.400 --> 00:06:52.400
+Then it will match with good.
+
+00:06:52.400 --> 00:06:54.400
+Then good number will come.
+
+00:06:54.400 --> 00:06:56.400
+Good with python. Good with this and good
+with good.
+
+00:06:56.400 --> 00:06:58.400
+No matter how many matches come.
+
+00:06:58.400 --> 00:07:00.400
+that will increase the score
+
+00:07:00.400 --> 00:07:02.400
+let me comment on this line
+
+00:07:02.400 --> 00:07:04.400
+because I don't want to print this
+
+00:07:04.400 --> 00:07:06.400
+what I will do here is
+
+00:07:06.400 --> 00:07:08.400
+if word1.lower
+
+00:07:08.400 --> 00:07:10.400
+why am I doing dot lower
+
+00:07:10.400 --> 00:07:12.400
+because it will be written in the lower
+case
+
+00:07:12.400 --> 00:07:14.400
+python written in the upper case
+
+00:07:14.400 --> 00:07:16.400
+python written in the lower case
+
+00:07:16.400 --> 00:07:18.400
+I want to take the same
+
+00:07:18.400 --> 00:07:20.400
+I will tell him to trade the same
+
+00:07:20.400 --> 00:07:22.400
+here I will write word2.lower
+
+00:07:22.400 --> 00:07:24.400
+what will happen with this
+
+00:07:24.400 --> 00:07:26.400
+I converted word1 to lower case
+
+00:07:26.400 --> 00:07:28.400
+if I convert word1
+
+00:07:28.400 --> 00:07:30.400
+to lower case
+
+00:07:30.400 --> 00:07:32.400
+then I will say
+
+00:07:32.400 --> 00:07:34.400
+increase my score
+
+00:07:34.400 --> 00:07:36.400
+increase my score
+
+00:07:36.400 --> 00:07:38.400
+increase my score
+
+00:07:38.400 --> 00:07:40.400
+increase my score
+
+00:07:40.400 --> 00:07:42.400
+and this will work for everyone
+
+00:07:42.400 --> 00:07:44.400
+I will print all the words
+
+00:07:44.400 --> 00:07:46.400
+and the score will not be the same
+
+00:07:46.400 --> 00:07:48.400
+as matching words
+
+00:07:48.400 --> 00:07:50.400
+so I will write return
+
+00:07:50.400 --> 00:07:52.400
+and here I will write score
+
+00:07:52.400 --> 00:07:54.400
+so what will the matching words do
+
+00:07:54.400 --> 00:07:56.400
+I will print this
+
+00:07:56.400 --> 00:07:58.400
+this number of common words
+
+00:07:58.400 --> 00:08:00.400
+it will return
+
+00:08:00.400 --> 00:08:02.400
+so I will run it
+
+00:08:02.400 --> 00:08:04.400
+see it is returning 2
+
+00:08:04.400 --> 00:08:06.400
+why did it return 2
+
+00:08:06.400 --> 00:08:08.400
+because it was matching 2 words
+
+00:08:08.400 --> 00:08:10.400
+so it was matching this and
+
+00:08:10.400 --> 00:08:12.400
+along with that it was matching a good
+
+00:08:12.400 --> 00:08:14.400
+here I want to tell you one thing
+
+00:08:14.400 --> 00:08:16.400
+that this program is very simple
+
+00:08:16.400 --> 00:08:18.400
+so if there are 2 is here
+
+00:08:18.400 --> 00:08:20.400
+and now I will run it
+
+00:08:20.400 --> 00:08:22.400
+so it is printing here
+
+00:08:22.400 --> 00:08:24.400
+and once again it is mixed with this
+
+00:08:24.400 --> 00:08:26.400
+so once it has increased
+
+00:08:26.400 --> 00:08:28.400
+I could remove duplicates here
+
+00:08:28.400 --> 00:08:30.400
+but I don't want to complicate this
+problem
+
+00:08:30.400 --> 00:08:32.400
+so I will assume that
+
+00:08:32.400 --> 00:08:34.400
+there is no such thing in our inputs
+
+00:08:34.400 --> 00:08:36.400
+we don't want to handle such things
+
+00:08:36.400 --> 00:08:38.400
+so if we have to do it
+
+00:08:38.400 --> 00:08:40.400
+then we will do it in some other problem
+
+00:08:40.400 --> 00:08:42.400
+but for now I want to give
+
+00:08:42.400 --> 00:08:44.400
+a basic test in this problem
+
+00:08:44.400 --> 00:08:46.400
+I will explain the function once in words1
+
+00:08:46.400 --> 00:08:48.400
+words1 will come
+
+00:08:48.400 --> 00:08:50.400
+words2 will come
+
+00:08:50.400 --> 00:08:52.400
+then there will be a loop
+
+00:08:52.400 --> 00:08:54.400
+in which I will say
+
+00:08:54.400 --> 00:08:56.400
+words1 in words1
+
+00:08:56.400 --> 00:08:58.400
+remember these are 2 different things
+
+00:08:58.400 --> 00:09:00.400
+these are words
+
+00:09:00.400 --> 00:09:02.400
+and I have made this word1
+
+00:09:02.400 --> 00:09:04.400
+I am trading my for loop
+
+00:09:04.400 --> 00:09:06.400
+and then I will say
+
+00:09:06.400 --> 00:09:08.400
+for every word1
+
+00:09:08.400 --> 00:09:10.400
+you are in word2
+
+00:09:10.400 --> 00:09:12.400
+and then mix word1 and word2
+
+00:09:12.400 --> 00:09:14.400
+for every word1
+
+00:09:14.400 --> 00:09:16.400
+so first it has taken this
+
+00:09:16.400 --> 00:09:18.400
+it has matched these 3
+
+00:09:18.400 --> 00:09:20.400
+it has taken this
+
+00:09:20.400 --> 00:09:22.400
+python is good
+
+00:09:22.400 --> 00:09:24.400
+then it has taken this
+
+00:09:24.400 --> 00:09:26.400
+python is good
+
+00:09:26.400 --> 00:09:28.400
+so if word1.lower
+
+00:09:28.400 --> 00:09:30.400
+equals to word2.lower
+
+00:09:30.400 --> 00:09:32.400
+means even after converting
+
+00:09:32.400 --> 00:09:34.400
+both of them are equal
+
+00:09:34.400 --> 00:09:36.400
+then increase the score
+
+00:09:36.400 --> 00:09:38.400
+increase the score
+
+00:09:38.400 --> 00:09:40.400
+and increase the score
+
+00:09:40.400 --> 00:09:42.400
+until both the loops are running
+
+00:09:42.400 --> 00:09:44.400
+so I have returned
+
+00:09:44.400 --> 00:09:46.400
+the score
+
+00:09:46.400 --> 00:09:48.400
+and it came here
+
+00:09:48.400 --> 00:09:50.400
+but
+
+00:09:50.400 --> 00:09:52.400
+but problem statement
+
+00:09:52.400 --> 00:09:54.400
+doesn't say do all this
+
+00:09:54.400 --> 00:09:56.400
+problem statement says that
+
+00:09:56.400 --> 00:09:58.400
+the user will input a query string
+
+00:09:58.400 --> 00:10:00.400
+and after that we have to do sorting
+
+00:10:00.400 --> 00:10:02.400
+so problem is a little complicated
+
+00:10:02.400 --> 00:10:04.400
+so we will solve it
+
+00:10:04.400 --> 00:10:06.400
+listen carefully
+
+00:10:06.400 --> 00:10:08.400
+I have understood everything
+
+00:10:08.400 --> 00:10:10.400
+and if you have heard
+
+00:10:10.400 --> 00:10:12.400
+then I am sure you have understood
+
+00:10:12.400 --> 00:10:14.400
+let me comment on this
+
+00:10:14.400 --> 00:10:16.400
+the list of sentences
+
+00:10:16.400 --> 00:10:18.400
+first let's take the list of sentences
+
+00:10:18.400 --> 00:10:20.400
+so here it will come
+
+00:10:20.400 --> 00:10:22.400
+python is good
+
+00:10:22.400 --> 00:10:24.400
+I will make it myself
+
+00:10:24.400 --> 00:10:28.350
+second will be this snake
+
+00:10:28.350 --> 00:10:30.350
+then I will write
+
+00:10:30.350 --> 00:10:32.350
+Harry is a good boy
+
+00:10:32.350 --> 00:10:34.350
+then I will write
+
+00:10:34.350 --> 00:10:36.350
+subscribe to code with
+
+00:10:36.350 --> 00:10:38.350
+Harry
+
+00:10:38.350 --> 00:10:40.350
+I have written 4 words
+
+00:10:40.350 --> 00:10:42.350
+in our sentence
+
+00:10:42.350 --> 00:10:44.350
+I will press ctrl-shift-h
+
+00:10:44.350 --> 00:10:46.350
+I will format it in my keyboard
+
+00:10:46.350 --> 00:10:48.350
+I have installed auto-peppet
+
+00:10:48.350 --> 00:10:50.350
+all these things
+
+00:10:50.350 --> 00:10:52.350
+you can write in visual studio code
+
+00:10:52.350 --> 00:10:54.350
+here
+
+00:10:54.350 --> 00:10:56.350
+there is a format document option
+
+00:10:56.350 --> 00:10:58.350
+you can click on it
+
+00:10:58.350 --> 00:11:00.350
+your document will look good
+
+00:11:00.350 --> 00:11:02.350
+and this is recommended
+
+00:11:02.350 --> 00:11:06.300
+let's move forward
+
+00:11:06.300 --> 00:11:08.300
+I will bring cursor here
+
+00:11:08.300 --> 00:11:10.300
+now I will take query string
+
+00:11:10.300 --> 00:11:12.300
+I will not enter
+
+00:11:12.300 --> 00:11:14.300
+I will say please
+
+00:11:14.300 --> 00:11:16.300
+enter the query string
+
+00:11:16.300 --> 00:11:18.300
+backslash n
+
+00:11:18.300 --> 00:11:20.300
+please enter the query string
+
+00:11:20.300 --> 00:11:22.300
+backslash n
+
+00:11:22.300 --> 00:11:24.300
+means we need a new line character
+
+00:11:24.300 --> 00:11:26.300
+now what I will do here
+
+00:11:26.300 --> 00:11:28.300
+query is equal to input
+
+00:11:28.300 --> 00:11:30.300
+please enter query string
+
+00:11:30.300 --> 00:11:32.300
+I will get input string
+
+00:11:32.300 --> 00:11:34.300
+now our work will come
+
+00:11:34.300 --> 00:11:36.300
+now here
+
+00:11:36.300 --> 00:11:38.300
+I will make it in a list comprehension
+
+00:11:38.300 --> 00:11:40.300
+and I will make the list comprehension
+
+00:11:40.300 --> 00:11:42.300
+watch carefully
+
+00:11:42.300 --> 00:11:44.300
+I will make a shortcut
+
+00:11:44.300 --> 00:11:46.300
+and I want you to make a shortcut
+
+00:11:46.300 --> 00:11:48.300
+so I will tell you
+
+00:11:48.300 --> 00:11:50.300
+I will not give you another option
+
+00:11:50.300 --> 00:11:52.300
+I will make a shortcut
+
+00:11:52.300 --> 00:11:54.300
+I will write mw
+
+00:11:54.300 --> 00:11:56.300
+I will say matching words
+
+00:11:56.300 --> 00:11:58.300
+in this list
+
+00:11:58.300 --> 00:12:00.300
+in this list
+
+00:12:00.300 --> 00:12:02.300
+matching words output
+
+00:12:02.300 --> 00:12:04.300
+which output will come
+
+00:12:04.300 --> 00:12:06.300
+when query is matched
+
+00:12:06.300 --> 00:12:08.300
+with sentences
+
+00:12:08.300 --> 00:12:10.300
+you know what is query
+
+00:12:10.300 --> 00:12:12.300
+but what is sentence
+
+00:12:12.300 --> 00:12:14.300
+sentences
+
+00:12:14.300 --> 00:12:16.300
+what is sentence
+
+00:12:16.300 --> 00:12:18.300
+for sentence in sentences
+
+00:12:18.300 --> 00:12:20.300
+for sentence
+
+00:12:20.300 --> 00:12:22.300
+in sentences
+
+00:12:22.300 --> 00:12:24.300
+in this list
+
+00:12:24.300 --> 00:12:26.300
+what will be the first element
+
+00:12:26.300 --> 00:12:28.300
+of the first list
+
+00:12:28.300 --> 00:12:30.300
+matching words
+
+00:12:30.300 --> 00:12:32.300
+with python is a good
+
+00:12:32.300 --> 00:12:34.300
+matching words
+
+00:12:34.300 --> 00:12:36.300
+with this snake
+
+00:12:36.300 --> 00:12:38.300
+with harry is a good boy
+
+00:12:38.300 --> 00:12:40.300
+so when you do all this
+
+00:12:40.300 --> 00:12:42.300
+a list will be made
+
+00:12:42.300 --> 00:12:44.300
+let's see the scores list
+
+00:12:44.300 --> 00:12:46.300
+let's just print
+
+00:12:46.300 --> 00:12:48.300
+I have written scores
+
+00:12:48.300 --> 00:12:50.300
+saved from controller
+
+00:12:50.300 --> 00:12:52.300
+press run
+
+00:12:52.300 --> 00:12:54.300
+now if I write here
+
+00:12:54.300 --> 00:12:56.300
+subscribe, not just subscribe
+
+00:12:56.300 --> 00:12:58.300
+in small case
+
+00:12:58.300 --> 00:13:00.300
+what should come
+
+00:13:00.300 --> 00:13:02.300
+1 should come
+
+00:13:02.300 --> 00:13:04.300
+0 should come
+
+00:13:04.300 --> 00:13:06.300
+but if I write this
+
+00:13:06.300 --> 00:13:08.300
+in this list
+
+00:13:08.300 --> 00:13:10.300
+in this list
+
+00:13:10.300 --> 00:13:12.300
+in this list
+
+00:13:12.300 --> 00:13:14.300
+I have written
+
+00:13:14.300 --> 00:13:16.300
+scores
+
+00:13:16.300 --> 00:13:18.300
+now listen to me carefully
+
+00:13:18.300 --> 00:13:20.300
+now we have to print results
+
+00:13:20.300 --> 00:13:22.300
+in which order
+
+00:13:22.300 --> 00:13:24.300
+in which most matching will come
+
+00:13:24.300 --> 00:13:26.300
+we have to print
+
+00:13:26.300 --> 00:13:28.300
+after that we have to print
+
+00:13:28.300 --> 00:13:30.300
+how this will be done
+
+00:13:30.300 --> 00:13:32.300
+now I will make a list
+
+00:13:32.300 --> 00:13:34.300
+in the name of sorted scores
+
+00:13:34.300 --> 00:13:36.300
+then I will write
+
+00:13:36.300 --> 00:13:38.300
+sorted sentences
+
+00:13:38.300 --> 00:13:40.300
+sorted
+
+00:13:40.300 --> 00:13:42.300
+sorted
+
+00:13:42.300 --> 00:13:44.300
+sentence
+
+00:13:44.300 --> 00:13:46.300
+score
+
+00:13:46.300 --> 00:13:48.300
+then I will have
+
+00:13:48.300 --> 00:13:50.300
+sorted sentence and score
+
+00:13:50.300 --> 00:13:52.300
+in this list
+
+00:13:52.300 --> 00:13:54.300
+which I am going to make
+
+00:13:54.300 --> 00:13:56.300
+now see how I will do this
+
+00:13:56.300 --> 00:13:58.300
+I will tell you
+
+00:13:58.300 --> 00:14:00.300
+that our
+
+00:14:00.300 --> 00:14:02.300
+sent score
+
+00:14:02.300 --> 00:14:04.300
+for sent score
+
+00:14:04.300 --> 00:14:06.300
+in
+
+00:14:06.300 --> 00:14:08.300
+sorted of
+
+00:14:08.300 --> 00:14:10.300
+zip off
+
+00:14:10.300 --> 00:14:12.300
+if you have seen the course
+
+00:14:12.300 --> 00:14:14.300
+then you will not have to read it
+
+00:14:14.300 --> 00:14:16.300
+but I am assuming that they are also
+coming
+
+00:14:16.300 --> 00:14:18.300
+who have not seen the course
+
+00:14:18.300 --> 00:14:20.300
+who are watching the course
+
+00:14:20.300 --> 00:14:22.300
+so I will explain to them
+
+00:14:22.300 --> 00:14:24.300
+so I have written
+
+00:14:24.300 --> 00:14:26.300
+I will tell you
+
+00:14:26.300 --> 00:14:28.300
+I am saying
+
+00:14:28.300 --> 00:14:30.300
+to make a list
+
+00:14:30.300 --> 00:14:32.300
+put sent score in it
+
+00:14:32.300 --> 00:14:34.300
+but there is nothing
+
+00:14:34.300 --> 00:14:36.300
+what is sent score
+
+00:14:36.300 --> 00:14:38.300
+every element
+
+00:14:38.300 --> 00:14:40.300
+of it
+
+00:14:40.300 --> 00:14:42.300
+sorted of zip off
+
+00:14:42.300 --> 00:14:44.300
+sentences
+
+00:14:44.300 --> 00:14:46.300
+what is this zip
+
+00:14:46.300 --> 00:14:48.300
+I have told you in the video
+
+00:14:48.300 --> 00:14:50.300
+I will make you recall
+
+00:14:50.300 --> 00:14:52.300
+zip will not return
+
+00:14:52.300 --> 00:14:54.300
+we have a list
+
+00:14:54.300 --> 00:14:56.300
+1, 2, 3
+
+00:14:56.300 --> 00:14:58.300
+and after that
+
+00:14:58.300 --> 00:15:00.300
+5, 6
+
+00:15:00.300 --> 00:15:02.300
+so zip off A and B will return
+
+00:15:02.300 --> 00:15:04.300
+something like this
+
+00:15:04.300 --> 00:15:06.300
+1, 4, 2, 5
+
+00:15:06.300 --> 00:15:08.300
+3, 6
+
+00:15:08.300 --> 00:15:10.300
+so I hope you understand
+
+00:15:10.300 --> 00:15:12.300
+what zip will do
+
+00:15:12.300 --> 00:15:14.300
+so here
+
+00:15:14.300 --> 00:15:16.300
+will zip the scores and sentences
+
+00:15:16.300 --> 00:15:18.300
+meaning the first value
+
+00:15:18.300 --> 00:15:20.300
+of scores
+
+00:15:20.300 --> 00:15:22.300
+and the first value of sentences
+
+00:15:22.300 --> 00:15:24.300
+the second value of scores
+
+00:15:24.300 --> 00:15:26.300
+and the second value of sentences
+
+00:15:26.300 --> 00:15:28.300
+will not return
+
+00:15:28.300 --> 00:15:30.300
+so I will print this sorted
+
+00:15:30.300 --> 00:15:32.300
+and after that
+
+00:15:32.300 --> 00:15:34.300
+will sort it
+
+00:15:34.300 --> 00:15:36.300
+because by default
+
+00:15:36.300 --> 00:15:38.300
+it sort from the first element
+
+00:15:38.300 --> 00:15:40.300
+so I hope you understand
+
+00:15:40.300 --> 00:15:42.300
+I will print it
+
+00:15:42.300 --> 00:15:44.300
+here print
+
+00:15:44.300 --> 00:15:46.300
+sorted
+
+00:15:46.300 --> 00:15:48.300
+sent score
+
+00:15:48.300 --> 00:15:50.300
+please enter the query string
+
+00:15:50.300 --> 00:15:52.300
+python good
+
+00:15:52.300 --> 00:15:54.300
+so here it has sorted
+
+00:15:54.300 --> 00:15:56.300
+after that 0
+
+00:15:56.300 --> 00:15:58.300
+then 1, then 2
+
+00:15:58.300 --> 00:16:00.300
+but the sorted function
+
+00:16:00.300 --> 00:16:02.300
+it sort in an increasing order
+
+00:16:02.300 --> 00:16:04.300
+but I want the reverse argument
+
+00:16:04.300 --> 00:16:06.300
+which if you will true
+
+00:16:06.300 --> 00:16:08.300
+reverse is equal to true
+
+00:16:08.300 --> 00:16:10.300
+in the sorted function
+
+00:16:10.300 --> 00:16:12.300
+so what will it do
+
+00:16:12.300 --> 00:16:14.300
+it will flip your return value
+
+00:16:14.300 --> 00:16:16.300
+means it will flip the sorted score
+
+00:16:16.300 --> 00:16:18.300
+so I will put the query string
+
+00:16:18.300 --> 00:16:20.300
+python good
+
+00:16:20.300 --> 00:16:22.300
+python good
+
+00:16:22.300 --> 00:16:24.300
+so this time
+
+00:16:24.300 --> 00:16:26.300
+the one who matched the most
+
+00:16:26.300 --> 00:16:28.300
+then after that
+
+00:16:28.300 --> 00:16:30.300
+then this is the good boy
+
+00:16:30.300 --> 00:16:32.300
+then this is the snake
+
+00:16:32.300 --> 00:16:34.300
+then subscribe to code with area
+
+00:16:34.300 --> 00:16:36.300
+you all listen to this carefully
+
+00:16:36.300 --> 00:16:38.300
+and follow the video
+
+00:16:38.300 --> 00:16:40.300
+where you don't understand
+
+00:16:40.300 --> 00:16:42.300
+the biggest benefit of watching the video
+
+00:16:42.300 --> 00:16:44.300
+is that you can follow the video
+
+00:16:44.300 --> 00:16:46.300
+whenever
+
+00:16:46.300 --> 00:16:48.300
+so if you are understanding then you can
+see the benefit
+
+00:16:48.300 --> 00:16:50.300
+so I am saying if you are not
+understanding
+
+00:16:50.300 --> 00:16:52.300
+then watch the video
+
+00:16:52.300 --> 00:16:54.300
+then watch the video
+
+00:16:54.300 --> 00:16:56.300
+carefully
+
+00:16:56.300 --> 00:16:58.300
+then you will understand the guarantee
+
+00:16:58.300 --> 00:17:00.300
+and the concept is
+
+00:17:00.300 --> 00:17:02.300
+this course is made for you
+
+00:17:02.300 --> 00:17:04.300
+I have done it for free
+
+00:17:04.300 --> 00:17:06.300
+you all watch it
+
+00:17:06.300 --> 00:17:08.300
+now let's move forward
+
+00:17:08.300 --> 00:17:10.300
+in the sorted score
+
+00:17:10.300 --> 00:17:12.300
+I have a score and a sentence
+
+00:17:12.300 --> 00:17:14.300
+but what I want
+
+00:17:14.300 --> 00:17:16.300
+I just want a sentence
+
+00:17:16.300 --> 00:17:18.300
+so I will write
+
+00:17:18.300 --> 00:17:20.300
+item in
+
+00:17:20.300 --> 00:17:22.300
+sorted send score
+
+00:17:22.300 --> 00:17:24.300
+I have written SSS
+
+00:17:24.300 --> 00:17:26.300
+for sorted send score
+
+00:17:26.300 --> 00:17:28.300
+I will put an F string here
+
+00:17:28.300 --> 00:17:30.300
+and the story will end
+
+00:17:30.300 --> 00:17:32.300
+I will put an F string here
+
+00:17:32.300 --> 00:17:34.300
+and here I will write an F string
+
+00:17:34.300 --> 00:17:36.300
+and after that I will write
+
+00:17:36.300 --> 00:17:38.300
+item
+
+00:17:38.300 --> 00:17:40.300
+and after that I will write
+
+00:17:40.300 --> 00:17:42.300
+colon
+
+00:17:42.300 --> 00:17:44.300
+with a score of
+
+00:17:44.300 --> 00:17:46.300
+score
+
+00:17:46.300 --> 00:17:48.300
+score
+
+00:17:48.300 --> 00:17:50.300
+okay
+
+00:17:50.300 --> 00:17:52.300
+and I will remove this printed
+
+00:17:52.300 --> 00:17:54.300
+so I will write python good
+
+00:17:54.300 --> 00:17:57.970
+so look here
+
+00:17:57.970 --> 00:17:59.970
+python is a good with a score of 2
+
+00:17:59.970 --> 00:18:01.970
+now what I will do here
+
+00:18:01.970 --> 00:18:03.970
+I want to put double quotes
+
+00:18:03.970 --> 00:18:05.970
+but if you ask me how to put double quotes
+
+00:18:05.970 --> 00:18:07.970
+anyway if you throw double quotes
+
+00:18:07.970 --> 00:18:09.970
+then if I put acid double quotes
+
+00:18:09.970 --> 00:18:11.970
+then obviously it will be an error throw
+
+00:18:11.970 --> 00:18:13.970
+why will it be an error throw
+
+00:18:13.970 --> 00:18:15.970
+because it is invalid item
+
+00:18:15.970 --> 00:18:17.970
+so I have to escape
+
+00:18:17.970 --> 00:18:19.970
+I have to put backslash double quotes
+
+00:18:19.970 --> 00:18:21.970
+I have to put backslash double quotes
+
+00:18:21.970 --> 00:18:23.970
+to put double quotes
+
+00:18:23.970 --> 00:18:25.970
+come on let's run this
+
+00:18:25.970 --> 00:18:27.970
+and write python good
+
+00:18:27.970 --> 00:18:29.970
+and look here python is a good with a
+score of 2
+
+00:18:29.970 --> 00:18:31.970
+Harry is a good with a score of 1
+
+00:18:31.970 --> 00:18:33.970
+this is a snake with a score of 0
+
+00:18:33.970 --> 00:18:35.970
+subscribe to good with a score of 0
+
+00:18:35.970 --> 00:18:37.970
+so all these elements are here
+
+00:18:37.970 --> 00:18:39.970
+I want to put another F string here
+
+00:18:39.970 --> 00:18:41.970
+and in that I will write
+
+00:18:41.970 --> 00:18:43.970
+what I will write here
+
+00:18:43.970 --> 00:18:45.970
+length of
+
+00:18:45.970 --> 00:18:53.760
+I will make an F string
+
+00:18:53.760 --> 00:18:55.760
+first I will write here
+
+00:18:55.760 --> 00:18:57.760
+length of
+
+00:18:57.760 --> 00:18:59.760
+what is length of
+
+00:18:59.760 --> 00:19:01.760
+sorted
+
+00:19:01.760 --> 00:19:03.760
+send score
+
+00:19:03.760 --> 00:19:05.760
+length of sorted send score
+
+00:19:05.760 --> 00:19:07.760
+I have found
+
+00:19:07.760 --> 00:19:09.760
+okay I saved it
+
+00:19:09.760 --> 00:19:11.760
+and put backslash
+
+00:19:11.760 --> 00:19:13.760
+wherever you want to put
+
+00:19:13.760 --> 00:19:15.760
+wherever you want to put
+
+00:19:15.760 --> 00:19:17.760
+I want to put only two places
+
+00:19:17.760 --> 00:19:19.760
+I like to put backslash
+
+00:19:19.760 --> 00:19:21.760
+I will take python good
+
+00:19:21.760 --> 00:19:23.760
+so look here
+
+00:19:23.760 --> 00:19:25.760
+python is a good
+
+00:19:25.760 --> 00:19:27.760
+with a score of 2
+
+00:19:27.760 --> 00:19:29.760
+Harry is a good boy
+
+00:19:29.760 --> 00:19:31.760
+with a score of 1
+
+00:19:31.760 --> 00:19:33.760
+this is a snake with a score of 0
+
+00:19:33.760 --> 00:19:35.760
+so I am removing backslash from here
+
+00:19:35.760 --> 00:19:37.760
+because if you already have a new print
+statement
+
+00:19:37.760 --> 00:19:39.760
+then backslash comes
+
+00:19:39.760 --> 00:19:41.760
+so let me save it from here
+
+00:19:41.760 --> 00:19:43.760
+I will put backslash there
+
+00:19:43.760 --> 00:19:45.760
+only Harry will write
+
+00:19:45.760 --> 00:19:47.760
+Harry is a good boy
+
+00:19:47.760 --> 00:19:49.760
+with a score of 1
+
+00:19:49.760 --> 00:19:51.760
+python is a good
+
+00:19:51.760 --> 00:19:53.760
+so here we have made a search engine
+
+00:19:53.760 --> 00:19:55.760
+and I hope you have understood the
+solution
+
+00:19:55.760 --> 00:19:57.760
+I want you to try
+
+00:19:57.760 --> 00:19:59.760
+one more time
+
+00:19:59.760 --> 00:20:01.760
+if you have not solved it
+
+00:20:01.760 --> 00:20:03.760
+you will find the solution in the
+description
+
+00:20:03.760 --> 00:20:05.760
+but if you have not solved it
+
+00:20:05.760 --> 00:20:07.760
+then I will tell you
+
+00:20:07.760 --> 00:20:09.760
+that you have to try it
+
+00:20:09.760 --> 00:20:11.760
+that you will get confidence
+
+00:20:11.760 --> 00:20:13.760
+along with confidence
+
+00:20:13.760 --> 00:20:15.760
+you will get this code
+
+00:20:15.760 --> 00:20:17.760
+I will give the link in the description
+
+00:20:17.760 --> 00:20:19.760
+you will get this code
+
+00:20:19.760 --> 00:20:21.760
+I am not removing the comments
+
+00:20:21.760 --> 00:20:23.760
+because I want you to
+
+00:20:23.760 --> 00:20:25.760
+uncomment it
+
+00:20:25.760 --> 00:20:27.760
+and see the value
+
+00:20:27.760 --> 00:20:29.760
+now I will come here
+
+00:20:29.760 --> 00:20:31.760
+to give a shout out
+
+00:20:31.760 --> 00:20:33.760
+so many people have solved it
+
+00:20:33.760 --> 00:20:35.760
+and I will give a shout out
+
+00:20:35.760 --> 00:20:37.760
+to all the people who commented below
+
+00:20:43.760 --> 00:20:45.760
+it is anonymous
+
+00:20:45.760 --> 00:20:47.760
+because I have solved it
+
+00:20:47.760 --> 00:20:49.760
+I will see how good it is
+
+00:20:49.760 --> 00:20:51.760
+and I will give a shout out
+
+00:20:51.760 --> 00:20:53.760
+because they have solved the problem
+
+00:20:53.760 --> 00:20:55.760
+and I will see the answer
+
+00:20:55.760 --> 00:20:57.760
+very soon
+
+00:20:57.760 --> 00:20:59.760
+Success Mandra
+
+00:20:59.760 --> 00:21:01.760
+Latia Neera
+
+00:21:01.760 --> 00:21:03.760
+Nitesh Bhargava
+
+00:21:03.760 --> 00:21:05.760
+Kundan Zalta
+
+00:21:05.760 --> 00:21:07.760
+Vijay Khapung
+
+00:21:07.760 --> 00:21:09.760
+Aditya Kumar
+
+00:21:09.760 --> 00:21:11.760
+and Vijay Khapung
+
+00:21:11.760 --> 00:21:13.760
+I will see if they have solved it
+
+00:21:13.760 --> 00:21:15.760
+or not
+
+00:21:15.760 --> 00:21:17.760
+I will add one change in the program
+
+00:21:17.760 --> 00:21:19.760
+in my mind
+
+00:21:19.760 --> 00:21:21.760
+if I put something in my query string
+
+00:21:21.760 --> 00:21:23.760
+space, space, space
+
+00:21:23.760 --> 00:21:25.760
+enter
+
+00:21:25.760 --> 00:21:27.760
+everyone's score was 0
+
+00:21:27.760 --> 00:21:29.760
+and here
+
+00:21:29.760 --> 00:21:31.760
+the score was 0
+
+00:21:31.760 --> 00:21:33.760
+so I will write one thing
+
+00:21:33.760 --> 00:21:35.760
+here I will write my list comprehension
+
+00:21:35.760 --> 00:21:37.760
+if
+
+00:21:37.760 --> 00:21:39.760
+sent score
+
+00:21:39.760 --> 00:21:41.760
+send score
+
+00:21:41.760 --> 00:21:43.760
+score
+
+00:21:43.760 --> 00:21:48.770
+send score
+
+00:21:48.770 --> 00:21:50.770
+send score is 0
+
+00:21:50.770 --> 00:21:52.770
+not equal to 0
+
+00:21:52.770 --> 00:21:54.770
+if I do this
+
+00:21:54.770 --> 00:21:56.770
+if I enter space
+
+00:21:56.770 --> 00:21:58.770
+then 0 results will come
+
+00:21:58.770 --> 00:22:00.770
+I have put a condition
+
+00:22:00.770 --> 00:22:02.770
+in list comprehension
+
+00:22:02.770 --> 00:22:04.770
+if
+
+00:22:04.770 --> 00:22:06.770
+if this send score is 0
+
+00:22:06.770 --> 00:22:08.770
+then don't consider it as 0
+
+00:22:08.770 --> 00:22:10.770
+don't put it in sorted send score
+
+00:22:10.770 --> 00:22:12.770
+so I have put an if statement
+
+00:22:12.770 --> 00:22:14.770
+one change
+
+00:22:14.770 --> 00:22:16.770
+I want to do another change
+
+00:22:16.770 --> 00:22:18.770
+when I am making words
+
+00:22:18.770 --> 00:22:20.770
+while making words
+
+00:22:20.770 --> 00:22:22.770
+I will strip
+
+00:22:22.770 --> 00:22:24.770
+the spaces
+
+00:22:24.770 --> 00:22:26.770
+I will remove
+
+00:22:26.770 --> 00:22:28.770
+the extra spaces from both the sides
+
+00:22:28.770 --> 00:22:30.770
+so I will strip
+
+00:22:30.770 --> 00:22:32.770
+sentence 1
+
+00:22:32.770 --> 00:22:34.770
+I will remove the extra spaces
+
+00:22:34.770 --> 00:22:38.660
+from side to side
+
+00:22:38.660 --> 00:22:40.660
+so I will strip
+
+00:22:40.660 --> 00:22:42.660
+you can read more about this
+
+00:22:42.660 --> 00:22:44.660
+if you have seen the course
+
+00:22:44.660 --> 00:22:46.660
+then you must know
+
+00:22:46.660 --> 00:22:48.660
+I hope it will be helpful
+
+00:22:48.660 --> 00:22:50.660
+you will find this new version
+
+00:22:50.660 --> 00:22:52.660
+don't worry about it
+
+00:22:52.660 --> 00:22:54.660
+in the description
+
+00:22:54.660 --> 00:22:56.660
+and tell me in the comment
+
+00:22:56.660 --> 00:22:58.660
+which videos you want
+
+00:22:58.660 --> 00:23:00.660
+I hope you will like this video
+
+00:23:00.660 --> 00:23:02.660
+and you will find this solution
+
+00:23:02.660 --> 00:23:04.660
+and you will learn a lot
+
+00:23:04.660 --> 00:23:06.660
+so I would like to request you
+
+00:23:06.660 --> 00:23:08.660
+to share this video
+
+00:23:08.660 --> 00:23:10.660
+wherever you have friends
+
+00:23:10.660 --> 00:23:12.660
+who want to do programming
+
+00:23:12.660 --> 00:23:14.660
+I will tell you to share
+
+00:23:14.660 --> 00:23:16.660
+and I want to thank you in advance
+
+00:23:16.660 --> 00:23:18.660
+for all the people who shared
+
+00:23:18.660 --> 00:23:20.660
+I want to thank you in advance
+
+00:23:20.660 --> 00:23:22.660
+for now
+
+00:23:22.660 --> 00:23:24.660
+don't forget to like this video
+
+00:23:24.660 --> 00:23:26.660
+so thank you so much for watching this
+video
+
+00:23:26.660 --> 00:23:28.660
+I will meet you in the next problem
+
+00:23:28.660 --> 00:23:30.660
+and I will see you next time

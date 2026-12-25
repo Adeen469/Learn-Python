@@ -1,0 +1,1969 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.000
+What is up everybody, today we are going
+to talk about virtual environment
+
+00:00:04.000 --> 00:00:08.000
+Now let's discuss this important topic
+first
+
+00:00:08.000 --> 00:00:12.000
+Whenever we talk about a big project like
+we are making a game
+
+00:00:12.000 --> 00:00:14.000
+Or we are making a website with the help
+of Python
+
+00:00:14.000 --> 00:00:18.000
+Or we are making a tool to do data
+analysis
+
+00:00:18.000 --> 00:00:22.000
+What we need here is that our program is
+always running
+
+00:00:22.000 --> 00:00:24.000
+Why our program is always running?
+
+00:00:24.000 --> 00:00:26.000
+It can be 10 o'clock
+
+00:00:26.000 --> 00:00:30.000
+The packages that we have in Python are
+updated
+
+00:00:30.000 --> 00:00:34.000
+If they are updated, then their old
+functions end
+
+00:00:34.000 --> 00:00:36.000
+Which we call deprecate
+
+00:00:36.000 --> 00:00:40.000
+And then we have new and better functions
+
+00:00:40.000 --> 00:00:42.000
+Sometimes we want to freeze our code
+
+00:00:42.000 --> 00:00:45.000
+We want to say that whatever our program
+is
+
+00:00:45.000 --> 00:00:47.000
+It is always running
+
+00:00:47.000 --> 00:00:50.000
+So to do this virtual environments are
+much less
+
+00:00:50.000 --> 00:00:52.000
+What are these virtual environments?
+
+00:00:52.000 --> 00:00:53.000
+Why are they there?
+
+00:00:53.000 --> 00:00:54.000
+How are they there?
+
+00:00:54.000 --> 00:00:56.000
+What are these virtual environments?
+
+00:00:56.000 --> 00:00:58.000
+What are these virtual environments?
+
+00:00:58.000 --> 00:01:00.000
+I will tell you all in this video
+
+00:01:00.000 --> 00:01:02.000
+Keep watching this video till the end
+
+00:01:02.000 --> 00:01:04.000
+And we will talk about it
+
+00:01:06.000 --> 00:01:09.410
+As you all know
+
+00:01:09.410 --> 00:01:13.410
+I am already uploading this playlist in
+this series
+
+00:01:13.410 --> 00:01:16.410
+And I have made all the videos in this
+playlist
+
+00:01:16.410 --> 00:01:18.410
+In this course of Python
+
+00:01:18.410 --> 00:01:20.410
+I have coded you in PyCharm
+
+00:01:20.410 --> 00:01:22.410
+I want to show you one thing
+
+00:01:22.410 --> 00:01:24.410
+I will not do coding in PyCharm
+
+00:01:24.410 --> 00:01:26.410
+I will make a new folder for you
+
+00:01:26.410 --> 00:01:28.410
+What is this?
+
+00:01:28.410 --> 00:01:30.410
+Why are you making a new folder?
+
+00:01:30.410 --> 00:01:33.410
+I am making a new folder because I want to
+take you out of your comfort zone
+
+00:01:33.410 --> 00:01:35.410
+Now I will click on VENVTO
+
+00:01:35.410 --> 00:01:37.410
+This means Virtual Environment Tutorial
+
+00:01:37.410 --> 00:01:39.410
+I will come in this folder
+
+00:01:39.410 --> 00:01:42.410
+And you will be able to see a lot of
+things in this folder
+
+00:01:42.410 --> 00:01:45.410
+Now what are the things that I want to
+tell you
+
+00:01:45.410 --> 00:01:47.410
+Let's talk about this
+
+00:01:47.410 --> 00:01:49.410
+I will first right click
+
+00:01:49.410 --> 00:01:50.410
+Sorry, not right click
+
+00:01:50.410 --> 00:01:52.410
+Right click on Shift
+
+00:01:52.410 --> 00:01:54.410
+I will open the PowerShell window
+
+00:01:54.410 --> 00:01:56.410
+If you are in Linux
+
+00:01:56.410 --> 00:01:58.410
+You are in Mac
+
+00:01:58.410 --> 00:02:00.410
+You can adjust automatically by opening
+the terminal of the Mac
+
+00:02:00.410 --> 00:02:02.410
+Or you can open the terminal in Linux
+
+00:02:02.410 --> 00:02:04.410
+And you can change the directory
+
+00:02:04.410 --> 00:02:06.410
+Right click on Shift
+
+00:02:06.410 --> 00:02:08.410
+And this is enough to open the PowerShell
+window
+
+00:02:08.410 --> 00:02:10.410
+Your directory changes here
+
+00:02:10.410 --> 00:02:12.410
+Where you are in the same location
+
+00:02:12.410 --> 00:02:14.410
+If I do LS here
+
+00:02:14.410 --> 00:02:16.410
+Then nothing will come
+
+00:02:16.410 --> 00:02:18.410
+Now let me tell you all these things
+
+00:02:18.410 --> 00:02:20.410
+I will come to the main topic
+
+00:02:20.410 --> 00:02:22.410
+Obviously my Python will work
+
+00:02:22.410 --> 00:02:24.410
+There is nothing new in this
+
+00:02:24.410 --> 00:02:25.410
+I will exit it
+
+00:02:25.410 --> 00:02:27.410
+And if I write PIP here
+
+00:02:27.410 --> 00:02:28.410
+Then my PIP will work
+
+00:02:28.410 --> 00:02:29.410
+There is nothing new
+
+00:02:29.410 --> 00:02:30.410
+But
+
+00:02:30.410 --> 00:02:32.410
+I will have to do PIP Install Virtual
+Environment
+
+00:02:32.410 --> 00:02:34.410
+to use Virtual Environment
+
+00:02:34.410 --> 00:02:36.410
+Now let me tell you what is Virtual
+Environment
+
+00:02:36.410 --> 00:02:38.410
+Let me tell you what it is
+
+00:02:38.410 --> 00:02:40.410
+Suppose I have made a project
+
+00:02:40.410 --> 00:02:42.410
+Suppose I have made a website for code
+
+00:02:42.410 --> 00:02:44.410
+Which I have made with the help of Python
+Flask
+
+00:02:44.410 --> 00:02:45.410
+If you don't know
+
+00:02:45.410 --> 00:02:47.410
+Suppose I have used Cycadlan
+
+00:02:47.410 --> 00:02:48.410
+To give recommendations
+
+00:02:48.410 --> 00:02:50.410
+I have used a Flask version
+
+00:02:50.410 --> 00:02:52.410
+And suppose that version is called
+
+00:02:52.410 --> 00:02:53.410
+0.1
+
+00:02:53.410 --> 00:02:54.410
+Suppose I have used Cycadlan
+
+00:02:54.410 --> 00:02:55.410
+0.18
+
+00:02:55.410 --> 00:02:56.410
+And after that
+
+00:02:56.410 --> 00:02:58.410
+Cycadlan announced it as 0.19
+
+00:02:58.410 --> 00:03:00.410
+Now I sent you the code
+
+00:03:00.410 --> 00:03:02.410
+I said this is code with Harry website
+
+00:03:02.410 --> 00:03:04.410
+Now when you have done PIP Install
+
+00:03:04.410 --> 00:03:06.410
+Then you will install the 0.19 version
+
+00:03:06.410 --> 00:03:08.410
+So there can be a lot of problems here
+
+00:03:08.410 --> 00:03:10.410
+Because you have the 0.19 version
+
+00:03:10.410 --> 00:03:12.410
+And I had the 0.18 version
+
+00:03:12.410 --> 00:03:14.410
+Now there can be some functions here
+
+00:03:14.410 --> 00:03:16.410
+Which can be finished
+
+00:03:16.410 --> 00:03:18.410
+By using Cycadlan folks
+
+00:03:18.410 --> 00:03:20.410
+Now we don't want
+
+00:03:20.410 --> 00:03:22.410
+You to face such problems
+
+00:03:22.410 --> 00:03:24.410
+So what we will do
+
+00:03:24.410 --> 00:03:26.410
+I will tell you that
+
+00:03:26.410 --> 00:03:28.410
+This is Virtual Environment
+
+00:03:28.410 --> 00:03:30.410
+Now how I will send the virtual
+environment
+
+00:03:30.410 --> 00:03:32.410
+I will tell you later
+
+00:03:32.410 --> 00:03:34.410
+I will make a virtual environment
+
+00:03:34.410 --> 00:03:36.410
+This is my environment
+
+00:03:36.410 --> 00:03:38.410
+How much Python is being updated
+
+00:03:38.410 --> 00:03:40.410
+Packages are being updated in each version
+
+00:03:40.410 --> 00:03:42.410
+I will use all the versions
+
+00:03:42.410 --> 00:03:44.410
+Of my package
+
+00:03:44.410 --> 00:03:46.410
+Today Cycadlan has 0.20
+
+00:03:46.410 --> 00:03:48.410
+So tomorrow if 0.40
+
+00:03:48.410 --> 00:03:50.410
+I don't care about it
+
+00:03:50.410 --> 00:03:52.410
+I will use 0.20 only
+
+00:03:52.410 --> 00:03:54.410
+And my code is written for that
+
+00:03:54.410 --> 00:03:56.410
+So to do this we will make a virtual
+environment
+
+00:03:56.410 --> 00:03:58.410
+It is better to do it
+
+00:03:58.410 --> 00:04:00.410
+And to see it
+
+00:04:00.410 --> 00:04:02.410
+It is better to do it on YouTube
+
+00:04:02.410 --> 00:04:04.410
+So I will tell you to do it with me
+
+00:04:04.410 --> 00:04:06.410
+But you watch this video first
+
+00:04:06.410 --> 00:04:08.410
+After that I will do
+
+00:04:08.410 --> 00:04:10.410
+First of all to do this
+
+00:04:10.410 --> 00:04:12.410
+We have a virtual environment package
+
+00:04:12.410 --> 00:04:14.410
+Now I will show you
+
+00:04:14.410 --> 00:04:16.410
+Pip install virtual ENV
+
+00:04:16.410 --> 00:04:18.410
+Now what is virtual ENV
+
+00:04:18.410 --> 00:04:20.410
+Virtual ENV is a package
+
+00:04:20.410 --> 00:04:22.410
+As you can see it is downloading
+
+00:04:22.410 --> 00:04:24.410
+Virtual ENV
+
+00:04:24.410 --> 00:04:26.410
+And as it will download
+
+00:04:26.410 --> 00:04:28.410
+It has installed
+
+00:04:28.410 --> 00:04:30.410
+16.1.1.0
+
+00:04:30.410 --> 00:04:32.410
+It is very good
+
+00:04:32.410 --> 00:04:34.410
+Now I will do a virtual environment
+
+00:04:34.410 --> 00:04:36.410
+You are watching this folder is empty
+
+00:04:36.410 --> 00:04:38.410
+Now if I write
+
+00:04:38.410 --> 00:04:40.410
+Virtual ENV
+
+00:04:40.410 --> 00:04:42.410
+Enter
+
+00:04:42.410 --> 00:04:44.410
+So as I have written virtual ENV
+
+00:04:44.410 --> 00:04:46.410
+It has given me a lot of options
+
+00:04:46.410 --> 00:04:48.410
+You can know this from the version
+
+00:04:48.410 --> 00:04:50.410
+You can help or clear
+
+00:04:50.410 --> 00:04:52.410
+With no side packages
+
+00:04:52.410 --> 00:04:54.410
+It has been deprecated
+
+00:04:54.410 --> 00:04:56.410
+So don't use it
+
+00:04:56.410 --> 00:04:58.410
+With minus side packages
+
+00:04:58.410 --> 00:05:00.410
+Give the virtual environment access to the
+global side packages
+
+00:05:00.410 --> 00:05:02.410
+I will tell you everything
+
+00:05:02.410 --> 00:05:04.410
+If you are in Linux
+
+00:05:04.410 --> 00:05:06.410
+Then you have to use the source command
+
+00:05:06.410 --> 00:05:08.410
+But if you are in Windows
+
+00:05:08.410 --> 00:05:10.410
+You have to write
+
+00:05:10.410 --> 00:05:12.410
+Sorry I have made a virtual environment
+
+00:05:12.410 --> 00:05:14.410
+I haven't made a virtual environment yet
+
+00:05:14.410 --> 00:05:16.410
+Virtual environment creation will be the
+same for Windows and Linux
+
+00:05:16.410 --> 00:05:18.410
+I am making a virtual environment
+
+00:05:18.410 --> 00:05:20.410
+With the name HAR
+
+00:05:20.410 --> 00:05:22.410
+I will make a virtual environment
+
+00:05:22.410 --> 00:05:24.410
+As you can see it has become a folder
+
+00:05:24.410 --> 00:05:26.410
+The name HAR
+
+00:05:26.410 --> 00:05:28.410
+Now I am making a virtual environment
+
+00:05:28.410 --> 00:05:30.410
+It means that
+
+00:05:30.410 --> 00:05:32.410
+Using my base Python interpreter
+
+00:05:32.410 --> 00:05:34.410
+It is becoming a new Python interpreter
+
+00:05:34.410 --> 00:05:36.410
+It means that a new Python
+
+00:05:36.410 --> 00:05:38.410
+It is being born
+
+00:05:38.410 --> 00:05:40.410
+A new Python is being given
+
+00:05:40.410 --> 00:05:42.410
+It means that it is being stored in this
+folder
+
+00:05:42.410 --> 00:05:44.410
+It is being set up
+
+00:05:44.410 --> 00:05:46.410
+It means that it has nothing to do with
+your Python
+
+00:05:46.410 --> 00:05:48.410
+It is doing cloning
+
+00:05:48.410 --> 00:05:50.410
+It is doing cloning
+
+00:05:50.410 --> 00:05:52.410
+It is putting a new Python in HAR
+
+00:05:52.410 --> 00:05:54.410
+It is still putting it
+
+00:05:54.410 --> 00:05:56.410
+I will not close my mouth
+
+00:05:56.410 --> 00:05:58.410
+Until it keeps putting it
+
+00:05:58.410 --> 00:06:00.410
+I will keep saying something
+
+00:06:00.410 --> 00:06:02.410
+I will keep telling you things
+
+00:06:02.410 --> 00:06:04.410
+As soon as it is created
+
+00:06:04.410 --> 00:06:06.410
+It is done
+
+00:06:06.410 --> 00:06:08.410
+It has made a virtual environment
+
+00:06:08.410 --> 00:06:10.410
+I am telling you quickly
+
+00:06:10.410 --> 00:06:12.410
+Because it has done a lot of work
+
+00:06:12.410 --> 00:06:14.410
+I will open this folder and see
+
+00:06:14.410 --> 00:06:16.410
+Although it does not change any files
+
+00:06:16.410 --> 00:06:18.410
+It has made a new Python
+
+00:06:18.410 --> 00:06:20.410
+Go into the scripts
+
+00:06:20.410 --> 00:06:22.410
+There are PIPs
+
+00:06:22.410 --> 00:06:24.410
+There is Python XCB
+
+00:06:24.410 --> 00:06:26.410
+There is PIPBS
+
+00:06:26.410 --> 00:06:28.410
+There is no tension
+
+00:06:28.410 --> 00:06:30.410
+Either you can activate it on this
+activity
+
+00:06:30.410 --> 00:06:32.410
+Because we are doing all the command
+problems
+
+00:06:32.410 --> 00:06:34.410
+What I will do first
+
+00:06:34.410 --> 00:06:36.410
+I will go into the HAR
+
+00:06:36.410 --> 00:06:38.410
+After going into the HAR
+
+00:06:38.410 --> 00:06:40.410
+What I will do
+
+00:06:40.410 --> 00:06:42.410
+Sorry
+
+00:06:42.410 --> 00:06:44.410
+HAR
+
+00:06:44.410 --> 00:06:46.410
+After that I will put this
+
+00:06:46.410 --> 00:06:48.410
+Backward slash
+
+00:06:48.410 --> 00:06:50.410
+Then I will write
+
+00:06:50.410 --> 00:06:52.410
+If I type in the script
+
+00:06:52.410 --> 00:06:54.410
+It will take the folder
+
+00:06:54.410 --> 00:06:56.410
+I have told you in my old videos
+
+00:06:56.410 --> 00:06:58.410
+Whenever you type in the script
+
+00:06:58.410 --> 00:07:00.410
+It will try to complete the auto
+
+00:07:00.410 --> 00:07:02.410
+There are two folders in the name of
+Activate
+
+00:07:02.410 --> 00:07:04.410
+You can type the full path
+
+00:07:04.410 --> 00:07:06.410
+The name of your virtual environment
+
+00:07:06.410 --> 00:07:08.410
+The name of the virtual environment
+
+00:07:08.410 --> 00:07:10.410
+Enter
+
+00:07:10.410 --> 00:07:12.410
+Your virtual environment will be activated
+
+00:07:12.410 --> 00:07:14.410
+My virtual environment will be activated
+
+00:07:14.410 --> 00:07:16.410
+But some people will get an error
+
+00:07:16.410 --> 00:07:18.410
+I will tell you the error
+
+00:07:18.410 --> 00:07:20.410
+Sometimes it does not allow
+
+00:07:20.410 --> 00:07:22.410
+Execute this script
+
+00:07:22.410 --> 00:07:24.410
+What you have to do
+
+00:07:24.410 --> 00:07:26.410
+Right click on Windows Power
+
+00:07:26.410 --> 00:07:28.410
+Open from admin
+
+00:07:28.410 --> 00:07:30.410
+After that you have to write
+
+00:07:30.410 --> 00:07:32.410
+Set execution policy
+
+00:07:32.410 --> 00:07:34.410
+You have to write
+
+00:07:34.410 --> 00:07:36.410
+Execution
+
+00:07:36.410 --> 00:07:38.410
+You have to write
+
+00:07:38.410 --> 00:07:40.410
+Policy policy
+
+00:07:40.410 --> 00:07:42.410
+And it says
+
+00:07:42.410 --> 00:07:44.410
+Remote signed
+
+00:07:44.410 --> 00:07:46.410
+So it says
+
+00:07:46.410 --> 00:07:48.410
+What you want to change the execution
+policy
+
+00:07:48.410 --> 00:07:50.410
+It is asking
+
+00:07:50.410 --> 00:07:52.410
+I will say yes
+
+00:07:52.410 --> 00:07:54.410
+So you can change the execution policy
+
+00:07:54.410 --> 00:07:56.410
+And you will not get an error
+
+00:07:56.410 --> 00:07:58.410
+So here it says
+
+00:07:58.410 --> 00:08:00.410
+There is something wrong
+
+00:08:00.410 --> 00:08:02.410
+But you can see this
+
+00:08:02.410 --> 00:08:04.410
+I leave this on you
+
+00:08:04.410 --> 00:08:06.410
+I am coming here because I am not an admin
+
+00:08:06.410 --> 00:08:08.410
+So open from admin
+
+00:08:08.410 --> 00:08:10.410
+Someone is saying to choose administrator
+option
+
+00:08:10.410 --> 00:08:12.410
+I just wanted to tell you
+
+00:08:12.410 --> 00:08:14.410
+But I have also come
+
+00:08:14.410 --> 00:08:16.410
+In my virtual environment
+
+00:08:16.410 --> 00:08:18.410
+I will show you a fun fact
+
+00:08:18.410 --> 00:08:20.410
+I will write Python
+
+00:08:20.410 --> 00:08:22.410
+And I will write import pandas
+
+00:08:22.410 --> 00:08:24.410
+So it says no module name pandas
+
+00:08:24.410 --> 00:08:26.410
+Yes I have installed pandas
+
+00:08:26.410 --> 00:08:28.410
+But I have done it in my external Python
+interpreter
+
+00:08:28.410 --> 00:08:30.410
+I am also in virtual environment
+
+00:08:30.410 --> 00:08:32.410
+So it will use python in hair
+
+00:08:32.410 --> 00:08:34.410
+Which is a new child
+
+00:08:34.410 --> 00:08:36.410
+A newborn baby
+
+00:08:36.410 --> 00:08:38.410
+And I have to install python in it
+
+00:08:38.410 --> 00:08:40.410
+So if I want to deactivate it
+
+00:08:40.410 --> 00:08:42.410
+And go out
+
+00:08:42.410 --> 00:08:44.410
+So I simply write deactivate here
+
+00:08:44.410 --> 00:08:46.410
+I write deactivate
+
+00:08:46.410 --> 00:08:48.410
+Now see this bracket
+
+00:08:48.410 --> 00:08:50.410
+I am not writing it
+
+00:08:50.410 --> 00:08:52.410
+Now if I write python here
+
+00:08:52.410 --> 00:08:54.410
+Pandas
+
+00:08:54.410 --> 00:08:56.410
+Nobody name
+
+00:08:56.410 --> 00:08:58.410
+Maybe I have not installed pandas in my
+external python
+
+00:08:58.410 --> 00:09:00.410
+But if I install pandas here
+
+00:09:00.410 --> 00:09:02.410
+I have done escalon
+
+00:09:02.410 --> 00:09:04.410
+I write import escalon
+
+00:09:04.410 --> 00:09:06.410
+And escalon is getting imported
+
+00:09:06.410 --> 00:09:08.410
+But if I will import it
+
+00:09:08.410 --> 00:09:10.410
+It will not be escalon
+
+00:09:10.410 --> 00:09:12.410
+So I will use my arrow key
+
+00:09:12.410 --> 00:09:14.410
+I will activate this environment
+
+00:09:14.410 --> 00:09:16.410
+I will write python
+
+00:09:16.410 --> 00:09:18.410
+I will write import escalon
+
+00:09:18.410 --> 00:09:20.410
+And it says no module name
+
+00:09:20.410 --> 00:09:22.410
+I have not installed escalon in virtual
+environment
+
+00:09:22.410 --> 00:09:24.410
+Our virtual environment is Navjad Shishu
+
+00:09:24.410 --> 00:09:26.410
+It is a small child
+
+00:09:26.410 --> 00:09:28.410
+He has to cook it
+
+00:09:28.410 --> 00:09:30.410
+He has to install modules in it
+
+00:09:30.410 --> 00:09:32.410
+So now what I will do
+
+00:09:32.410 --> 00:09:34.410
+I will install some modules in it
+
+00:09:34.410 --> 00:09:36.410
+I will not install escalon
+
+00:09:36.410 --> 00:09:38.410
+What have I done
+
+00:09:38.410 --> 00:09:40.410
+I have put python in it
+
+00:09:40.410 --> 00:09:42.410
+I will have to go out of python
+interpreter
+
+00:09:42.410 --> 00:09:44.410
+After that I will have to see
+
+00:09:44.410 --> 00:09:46.410
+Pryp install escalon
+
+00:09:46.410 --> 00:09:48.410
+So what will he do
+
+00:09:48.410 --> 00:09:50.410
+He will install escalon
+
+00:09:50.410 --> 00:09:52.410
+Now he is installing escalon
+
+00:09:52.410 --> 00:09:54.410
+And he is collecting
+
+00:09:54.410 --> 00:09:56.410
+Whatever dependencies are there
+
+00:09:56.410 --> 00:09:58.410
+Pryp, Pryp, Pryp, Pryp
+
+00:09:58.410 --> 00:10:00.410
+He will install everything
+
+00:10:00.410 --> 00:10:02.410
+And after installing
+
+00:10:02.410 --> 00:10:04.410
+If I will import python
+
+00:10:04.410 --> 00:10:06.410
+It will get imported very well
+
+00:10:06.410 --> 00:10:08.410
+I will show you
+
+00:10:08.410 --> 00:10:10.410
+Once it is installed
+
+00:10:10.410 --> 00:10:12.410
+Wait until it is installed
+
+00:10:12.410 --> 00:10:14.410
+And I will tell you
+
+00:10:14.410 --> 00:10:16.410
+Practice it
+
+00:10:16.410 --> 00:10:18.410
+It is not Salman Khan's movie
+
+00:10:18.410 --> 00:10:20.410
+It is not Shahrukh Khan's movie
+
+00:10:20.410 --> 00:10:22.410
+That you keep watching it
+
+00:10:22.410 --> 00:10:24.410
+And enjoy it
+
+00:10:24.410 --> 00:10:26.410
+I have no problem in it
+
+00:10:26.410 --> 00:10:28.410
+It is your benefit
+
+00:10:28.410 --> 00:10:30.410
+And you have no problem in it
+
+00:10:30.410 --> 00:10:32.410
+If you type code
+
+00:10:32.410 --> 00:10:34.410
+You can come out of your comfort zone
+
+00:10:34.410 --> 00:10:36.410
+Set up things in computer
+
+00:10:36.410 --> 00:10:38.410
+And you will do
+
+00:10:38.410 --> 00:10:40.410
+What will you do
+
+00:10:40.410 --> 00:10:42.410
+What is happening that he is installing
+escalon
+
+00:10:42.410 --> 00:10:44.410
+I will let him install
+
+00:10:44.410 --> 00:10:46.410
+I will go ahead
+
+00:10:46.410 --> 00:10:48.410
+If you don't know
+
+00:10:48.410 --> 00:10:50.410
+PIP uninstall
+
+00:10:50.410 --> 00:10:52.410
+It is a command
+
+00:10:52.410 --> 00:10:54.410
+So if you don't know how to remove package
+
+00:10:54.410 --> 00:10:56.410
+Let's test it
+
+00:10:56.410 --> 00:10:58.410
+I have written import
+
+00:10:58.410 --> 00:11:00.410
+And I will do import escalon
+
+00:11:00.410 --> 00:11:02.410
+By the way I am in virtual environment
+
+00:11:02.410 --> 00:11:04.410
+And he is running it successfully
+
+00:11:04.410 --> 00:11:06.410
+Import escalon
+
+00:11:06.410 --> 00:11:08.410
+I will exit it from python interpreter
+
+00:11:08.410 --> 00:11:10.410
+And if I want to uninstall it
+
+00:11:10.410 --> 00:11:12.410
+From virtual environment
+
+00:11:12.410 --> 00:11:14.410
+If I want to uninstall it
+
+00:11:14.410 --> 00:11:16.410
+Then I will simply write
+
+00:11:16.410 --> 00:11:18.410
+PIP uninstall
+
+00:11:18.410 --> 00:11:20.410
+It will uninstall escalon
+
+00:11:20.410 --> 00:11:22.410
+But I don't want to uninstall it
+
+00:11:22.410 --> 00:11:24.410
+I have installed it
+
+00:11:24.410 --> 00:11:26.410
+So I won't uninstall it
+
+00:11:26.410 --> 00:11:28.410
+I can deactivate this virtual environment
+
+00:11:28.410 --> 00:11:30.410
+And exit it from virtual environment
+
+00:11:30.410 --> 00:11:32.410
+Then you won't see this hair
+
+00:11:32.410 --> 00:11:34.410
+Now many people will feel this video
+
+00:11:34.410 --> 00:11:36.410
+Because in one video
+
+00:11:36.410 --> 00:11:38.410
+I tell a lot of things
+
+00:11:38.410 --> 00:11:40.410
+I want you to learn more
+
+00:11:40.410 --> 00:11:42.410
+From this video
+
+00:11:42.410 --> 00:11:44.410
+Now I am going to tell you
+
+00:11:44.410 --> 00:11:46.410
+A lot of important things
+
+00:11:46.410 --> 00:11:48.410
+So I want you to
+
+00:11:48.410 --> 00:11:50.410
+Make your ears stand
+
+00:11:50.410 --> 00:11:52.410
+Make your ears stand as long as you can
+
+00:11:52.410 --> 00:11:54.410
+Make your ears stand as long as you can
+
+00:11:54.410 --> 00:11:56.410
+Now I have activated virtual environment
+
+00:11:56.410 --> 00:11:58.410
+Now I will tell you
+
+00:11:58.410 --> 00:12:00.410
+About requirements.txt
+
+00:12:00.410 --> 00:12:02.410
+What did you say
+
+00:12:02.410 --> 00:12:04.410
+I will make virtual environment
+
+00:12:04.410 --> 00:12:06.410
+I want to make a website
+
+00:12:06.410 --> 00:12:08.410
+I have made a website
+
+00:12:08.410 --> 00:12:10.410
+I have installed 10 types of modules
+
+00:12:10.410 --> 00:12:12.410
+After working
+
+00:12:12.410 --> 00:12:14.410
+After working
+
+00:12:14.410 --> 00:12:16.410
+I am done
+
+00:12:16.410 --> 00:12:18.410
+Now I want to give a Rohan Das
+
+00:12:18.410 --> 00:12:20.410
+Or Anuj
+
+00:12:20.410 --> 00:12:22.410
+If I will give Anuj
+
+00:12:22.410 --> 00:12:24.410
+Till the time
+
+00:12:24.410 --> 00:12:26.410
+I will give Anuj after 30 years
+
+00:12:26.410 --> 00:12:28.410
+If Anuj will install
+
+00:12:28.410 --> 00:12:30.410
+Then it is possible that escalon
+
+00:12:30.410 --> 00:12:32.410
+He has stopped using that function
+
+00:12:32.410 --> 00:12:34.410
+Then I will go mad
+
+00:12:34.410 --> 00:12:36.410
+How is this a joke
+
+00:12:36.410 --> 00:12:38.410
+Why is this not working
+
+00:12:38.410 --> 00:12:40.410
+Things get improved
+
+00:12:40.410 --> 00:12:42.410
+It will not work after 30 years
+
+00:12:42.410 --> 00:12:44.410
+So I will give Anuj a
+
+00:12:44.410 --> 00:12:46.410
+Requirements.txt file
+
+00:12:46.410 --> 00:12:48.410
+What will be in the requirement.txt file
+
+00:12:48.410 --> 00:12:50.410
+All the packages will be named
+
+00:12:50.410 --> 00:12:52.410
+Which I have installed 30 years ago
+
+00:12:52.410 --> 00:12:54.410
+So after 30 years
+
+00:12:54.410 --> 00:12:56.410
+If I will give Anuj Requirements.txt
+
+00:12:56.410 --> 00:12:58.410
+Then Anuj will be able to replicate
+
+00:12:58.410 --> 00:13:00.410
+This is my entire website
+
+00:13:00.410 --> 00:13:02.410
+Now you all will say
+
+00:13:02.410 --> 00:13:04.410
+Requirements.txt
+
+00:13:04.410 --> 00:13:06.410
+There is a command
+
+00:13:06.410 --> 00:13:08.410
+It is called freeze
+
+00:13:08.410 --> 00:13:10.410
+If you write
+
+00:13:10.410 --> 00:13:12.410
+Requirements.txt
+
+00:13:12.410 --> 00:13:14.410
+Now I will run it
+
+00:13:14.410 --> 00:13:16.410
+I have run it in virtual environment
+
+00:13:16.410 --> 00:13:18.410
+You all see
+
+00:13:18.410 --> 00:13:20.410
+It has made a requirement.txt file
+
+00:13:20.410 --> 00:13:22.410
+If I run it after this virtual environment
+
+00:13:22.410 --> 00:13:24.410
+Then what will it do
+
+00:13:24.410 --> 00:13:26.410
+My main python interpreter
+
+00:13:26.410 --> 00:13:28.410
+Will give the requirements
+
+00:13:28.410 --> 00:13:30.410
+All the packages which I have installed
+
+00:13:30.410 --> 00:13:32.410
+Will give it
+
+00:13:32.410 --> 00:13:34.410
+Requirements.txt
+
+00:13:34.410 --> 00:13:36.410
+It has Nampa
+
+00:13:36.410 --> 00:13:38.410
+It has scikit-learn
+
+00:13:38.410 --> 00:13:40.410
+It has skypy
+
+00:13:40.410 --> 00:13:42.410
+Now what is here
+
+00:13:42.410 --> 00:13:44.410
+When I have installed sqln
+
+00:13:44.410 --> 00:13:46.410
+It has installed all the dependencies
+
+00:13:46.410 --> 00:13:48.410
+Now if you want to install
+
+00:13:48.410 --> 00:13:50.410
+Then what will it do
+
+00:13:50.410 --> 00:13:52.410
+I will not give
+
+00:13:52.410 --> 00:13:54.410
+Requirements.txt
+
+00:13:54.410 --> 00:13:56.410
+I will not copy the virtual environment
+folder
+
+00:13:56.410 --> 00:13:58.410
+Because there are so many files in it
+
+00:13:58.410 --> 00:14:00.410
+I will give the key to make it
+
+00:14:00.410 --> 00:14:02.410
+I will say python 3.7
+
+00:14:02.410 --> 00:14:04.410
+I am using and I will give
+
+00:14:04.410 --> 00:14:06.410
+After giving it
+
+00:14:06.410 --> 00:14:08.410
+As soon as I give it
+
+00:14:08.410 --> 00:14:10.410
+Then it will run it one by one
+
+00:14:10.410 --> 00:14:12.410
+With pip install
+
+00:14:12.410 --> 00:14:14.410
+You can also install a specific version
+
+00:14:14.410 --> 00:14:16.410
+If you do not know
+
+00:14:16.410 --> 00:14:18.410
+You can write like this
+
+00:14:18.410 --> 00:14:20.410
+PIP install
+
+00:14:20.410 --> 00:14:22.410
+After that paste it
+
+00:14:22.410 --> 00:14:24.410
+PIP install
+
+00:14:24.410 --> 00:14:26.410
+Equals to 1.15.4
+
+00:14:26.410 --> 00:14:28.410
+I need this specific version
+
+00:14:28.410 --> 00:14:30.410
+You will be satisfied with the
+requirements
+
+00:14:30.410 --> 00:14:32.410
+Because this is the requirement.txt
+
+00:14:32.410 --> 00:14:34.410
+But if you install it
+
+00:14:34.410 --> 00:14:36.410
+It will install the same version
+
+00:14:36.410 --> 00:14:38.410
+After 10 years
+
+00:14:38.410 --> 00:14:40.410
+If the version of numpy 2.2.1
+
+00:14:40.410 --> 00:14:42.410
+Will come
+
+00:14:42.410 --> 00:14:44.410
+Then it will install
+
+00:14:44.410 --> 00:14:46.410
+If you have written
+
+00:14:46.410 --> 00:14:48.410
+PIP install numpy equals to 1.15.4
+
+00:14:48.410 --> 00:14:50.410
+Now believe me
+
+00:14:50.410 --> 00:14:52.410
+In this requirement.txt
+
+00:14:52.410 --> 00:14:54.410
+There are 500 requirements
+
+00:14:54.410 --> 00:14:56.410
+Python projects can be very big
+
+00:14:56.410 --> 00:14:58.410
+For you
+
+00:14:58.410 --> 00:15:00.410
+Now if you believe that
+
+00:15:00.410 --> 00:15:02.410
+It gives such a big file
+
+00:15:02.410 --> 00:15:04.410
+Then what should you do
+
+00:15:04.410 --> 00:15:06.410
+Then how will you handle
+
+00:15:06.410 --> 00:15:08.410
+Then there is a command
+
+00:15:08.410 --> 00:15:10.410
+You should bring the requirement.txt
+
+00:15:10.410 --> 00:15:12.410
+Here in this folder
+
+00:15:12.410 --> 00:15:14.410
+And here you simply write
+
+00:15:14.410 --> 00:15:16.410
+PIP install
+
+00:15:16.410 --> 00:15:18.410
+Minus our requirements.txt
+
+00:15:18.410 --> 00:15:20.410
+I have written half of it
+
+00:15:20.410 --> 00:15:22.410
+I have done auto-complete
+
+00:15:22.410 --> 00:15:24.410
+In linux there are many other
+
+00:15:24.410 --> 00:15:26.410
+If I press R
+
+00:15:26.410 --> 00:15:28.410
+Then there will be a requirement.txt
+
+00:15:28.410 --> 00:15:30.410
+If I press R
+
+00:15:30.410 --> 00:15:32.410
+Then there will be a requirement.txt
+
+00:15:32.410 --> 00:15:34.410
+These shortcuts are very important for you
+
+00:15:34.410 --> 00:15:36.410
+If I enter
+
+00:15:36.410 --> 00:15:38.410
+Then all the commands will run
+
+00:15:38.410 --> 00:15:40.410
+PIP install this
+
+00:15:40.410 --> 00:15:42.410
+PIP install this
+
+00:15:42.410 --> 00:15:44.410
+PIP install this
+
+00:15:44.410 --> 00:15:46.410
+PIP install this
+
+00:15:46.410 --> 00:15:48.410
+And it will install everything
+
+00:15:48.410 --> 00:15:50.410
+So tell me
+
+00:15:50.410 --> 00:15:52.410
+That did you understand
+
+00:15:52.410 --> 00:15:54.410
+So tell me
+
+00:15:54.410 --> 00:15:56.410
+Do you understand
+
+00:15:56.410 --> 00:15:58.410
+Now some people
+
+00:15:58.410 --> 00:16:00.410
+They will have a problem
+
+00:16:00.410 --> 00:16:02.410
+Because we all
+
+00:16:02.410 --> 00:16:04.410
+At one time we were beginners
+
+00:16:04.410 --> 00:16:06.410
+So if you feel
+
+00:16:06.410 --> 00:16:08.410
+I am not able to do it
+
+00:16:08.410 --> 00:16:10.410
+Then watch a video repeatedly
+
+00:16:10.410 --> 00:16:12.410
+Now repeatedly
+
+00:16:12.410 --> 00:16:14.410
+What happens in virtual environment
+
+00:16:14.410 --> 00:16:16.410
+That you make a virtual environment
+
+00:16:16.410 --> 00:16:18.410
+Its name itself is explaining about it
+
+00:16:18.410 --> 00:16:20.410
+You isolated it separately
+
+00:16:20.410 --> 00:16:22.410
+I want to tell you about flag
+
+00:16:22.410 --> 00:16:24.410
+Now I will deactivate it
+
+00:16:24.410 --> 00:16:26.410
+I will deactivate it
+
+00:16:26.410 --> 00:16:28.410
+See it is not writing hard
+
+00:16:28.410 --> 00:16:30.410
+Now if I want to make a new virtual
+environment
+
+00:16:30.410 --> 00:16:32.410
+So I am going now
+
+00:16:32.410 --> 00:16:34.410
+I have written the program
+
+00:16:34.410 --> 00:16:36.410
+I want to make it with the name hell2
+
+00:16:36.410 --> 00:16:38.410
+And I want
+
+00:16:38.410 --> 00:16:40.410
+That there is not a new thing inside it
+
+00:16:40.410 --> 00:16:42.410
+In fact what should I do
+
+00:16:42.410 --> 00:16:44.410
+I should bring all the side packages
+
+00:16:44.410 --> 00:16:46.410
+I mean the packages from outside
+
+00:16:46.410 --> 00:16:48.410
+I should bring the side packages
+
+00:16:48.410 --> 00:16:50.410
+For that flag is
+
+00:16:50.410 --> 00:16:52.410
+Minus-system-side-packages
+
+00:16:52.410 --> 00:16:54.410
+What happens
+
+00:16:54.410 --> 00:16:56.410
+Minus-system-side-packages
+
+00:16:56.410 --> 00:16:58.410
+This happens
+
+00:16:58.410 --> 00:17:00.410
+Now if I run it
+
+00:17:00.410 --> 00:17:02.410
+It will take some time
+
+00:17:02.410 --> 00:17:04.410
+It will use base prefix
+
+00:17:04.410 --> 00:17:06.410
+It will use my base python interpreter
+
+00:17:06.410 --> 00:17:08.410
+Python 37
+
+00:17:08.410 --> 00:17:10.410
+And it will put all the packages
+
+00:17:10.410 --> 00:17:12.410
+Which are installed in my system
+interpreter
+
+00:17:12.410 --> 00:17:14.410
+It can take some time
+
+00:17:14.410 --> 00:17:16.410
+Because it will install
+
+00:17:16.410 --> 00:17:18.410
+All the packages which are installed
+
+00:17:18.410 --> 00:17:20.410
+So it can take some time
+
+00:17:20.410 --> 00:17:22.410
+But
+
+00:17:22.410 --> 00:17:24.410
+You should not take time
+
+00:17:24.410 --> 00:17:26.410
+If you want
+
+00:17:26.410 --> 00:17:28.410
+All the packages of your computer
+
+00:17:28.410 --> 00:17:30.410
+Which will come in
+
+00:17:30.410 --> 00:17:32.410
+So this was one thing
+
+00:17:32.410 --> 00:17:34.410
+So I would like to tell you
+
+00:17:34.410 --> 00:17:36.410
+That if you want to install a specific
+version
+
+00:17:36.410 --> 00:17:38.410
+As I have already told
+
+00:17:38.410 --> 00:17:40.410
+I am telling you this again
+
+00:17:40.410 --> 00:17:42.410
+You should write the name of the version
+
+00:17:42.410 --> 00:17:44.410
+What will happen to it
+
+00:17:44.410 --> 00:17:46.410
+Suppose you are installing 0.19
+
+00:17:46.410 --> 00:17:48.410
+Scale 1
+
+00:17:48.410 --> 00:17:50.410
+So you should do 0.19.1
+
+00:17:50.410 --> 00:17:52.410
+And you have to see the version of any
+module
+
+00:17:52.410 --> 00:17:54.410
+It is very simple
+
+00:17:54.410 --> 00:17:56.410
+You simply have to import the module
+
+00:17:56.410 --> 00:17:58.410
+And after that the name of the module is
+
+00:17:58.410 --> 00:18:00.410
+Dot-minus-forge
+
+00:18:00.410 --> 00:18:02.410
+Now I will show you one thing
+
+00:18:02.410 --> 00:18:04.410
+I activate the hard 2
+
+00:18:04.410 --> 00:18:06.410
+I have become too lazy here
+
+00:18:06.410 --> 00:18:08.410
+And I don't want to type
+
+00:18:08.410 --> 00:18:10.410
+I want to take a shortcut from arrow key
+
+00:18:10.410 --> 00:18:12.410
+Look at the name of Hair2
+
+00:18:12.410 --> 00:18:14.410
+Now if I write python
+
+00:18:14.410 --> 00:18:16.410
+And after that I will write
+
+00:18:16.410 --> 00:18:18.410
+Import flask
+
+00:18:18.410 --> 00:18:20.410
+So it will not throw an arrow at me
+
+00:18:20.410 --> 00:18:22.410
+Because flask is in the side package
+
+00:18:22.410 --> 00:18:24.410
+Of my system
+
+00:18:24.410 --> 00:18:26.410
+I was installing flask in my system
+
+00:18:26.410 --> 00:18:28.410
+And because it is not a Navjash
+
+00:18:28.410 --> 00:18:30.410
+Because I had used this flag
+
+00:18:30.410 --> 00:18:32.410
+Of the system side package
+
+00:18:32.410 --> 00:18:34.410
+So it has kept the flask
+
+00:18:34.410 --> 00:18:36.410
+From the interpreter of my system
+
+00:18:36.410 --> 00:18:38.410
+So this is very important for you
+
+00:18:38.410 --> 00:18:40.410
+So this was one thing
+
+00:18:40.410 --> 00:18:42.410
+And like I told you about the version
+
+00:18:42.410 --> 00:18:44.410
+That is important
+
+00:18:44.410 --> 00:18:46.410
+And I will do exit here
+
+00:18:46.410 --> 00:18:48.410
+Now I am not confused with the exit and
+deactivate
+
+00:18:48.410 --> 00:18:50.410
+When I am doing exit here
+
+00:18:50.410 --> 00:18:52.410
+I am coming out of this python interpreter
+
+00:18:52.410 --> 00:18:54.410
+And when I am deactivating
+
+00:18:54.410 --> 00:18:56.410
+Then what I am doing
+
+00:18:56.410 --> 00:18:58.410
+I am coming out of this virtual
+environment
+
+00:18:58.410 --> 00:19:00.410
+This virtual environment of Hair2
+
+00:19:00.410 --> 00:19:02.410
+Now I have come out of my basic
+
+00:19:02.410 --> 00:19:04.410
+Computer of python
+
+00:19:04.410 --> 00:19:06.410
+In the directory
+
+00:19:06.410 --> 00:19:08.410
+So I hope this video will be clear
+
+00:19:08.410 --> 00:19:10.410
+You must have understood this
+
+00:19:10.410 --> 00:19:12.410
+The people who are getting this error
+
+00:19:12.410 --> 00:19:14.410
+Search for the set execution policy
+
+00:19:14.410 --> 00:19:16.410
+Definitely your answer will be solved
+
+00:19:16.410 --> 00:19:18.410
+You will not have any problem
+
+00:19:18.410 --> 00:19:20.410
+If you are getting this error
+
+00:19:20.410 --> 00:19:22.410
+Run the set execution policy remote sign
+
+00:19:22.410 --> 00:19:24.410
+After running
+
+00:19:24.410 --> 00:19:26.410
+Take admin first
+
+00:19:26.410 --> 00:19:28.410
+Open command prompt from admin
+
+00:19:28.410 --> 00:19:30.410
+After admin access
+
+00:19:30.410 --> 00:19:32.410
+Now this virtual environment is very
+important
+
+00:19:32.410 --> 00:19:34.410
+When you do not have admin access
+
+00:19:34.410 --> 00:19:36.410
+So what you can do
+
+00:19:36.410 --> 00:19:38.410
+You can do it on your user account
+
+00:19:38.410 --> 00:19:40.410
+And you can do changes there
+
+00:19:40.410 --> 00:19:42.410
+Some of you may not understand this line
+
+00:19:42.410 --> 00:19:44.410
+Because you will not know
+
+00:19:44.410 --> 00:19:46.410
+If you are working with a non adibin user
+account
+
+00:19:46.410 --> 00:19:48.410
+But if you do not understand
+
+00:19:48.410 --> 00:19:50.410
+Then this is more important
+
+00:19:50.410 --> 00:19:52.410
+But if you have come
+
+00:19:52.410 --> 00:19:54.410
+If your experience comes then understand
+
+00:19:54.410 --> 00:19:56.410
+I want to give you a task
+
+00:19:56.410 --> 00:19:58.410
+You make a virtual environment
+
+00:19:58.410 --> 00:20:00.410
+After making a virtual environment
+
+00:20:00.410 --> 00:20:02.410
+You write a little code
+
+00:20:02.410 --> 00:20:04.410
+Which we have done
+
+00:20:04.410 --> 00:20:06.410
+In the programming playlist
+
+00:20:06.410 --> 00:20:08.410
+And after that
+
+00:20:08.410 --> 00:20:10.410
+All the requirements
+
+00:20:10.410 --> 00:20:12.410
+Export them
+
+00:20:12.410 --> 00:20:14.410
+I have told you the command to export
+
+00:20:14.410 --> 00:20:16.410
+I have told you the command to install
+
+00:20:16.410 --> 00:20:18.410
+Requirements.txt files
+
+00:20:18.410 --> 00:20:20.410
+Requirements.txt files
+
+00:20:20.410 --> 00:20:22.410
+Export them
+
+00:20:22.410 --> 00:20:24.410
+I want to show its content
+
+00:20:24.410 --> 00:20:26.410
+In the comment section
+
+00:20:26.410 --> 00:20:28.410
+And you have to write
+
+00:20:28.410 --> 00:20:30.410
+What you have done
+
+00:20:30.410 --> 00:20:32.410
+What you have made
+
+00:20:32.410 --> 00:20:34.410
+You can write comments
+
+00:20:34.410 --> 00:20:36.410
+That my program was number one
+
+00:20:36.410 --> 00:20:38.410
+Then you can post the program
+
+00:20:38.410 --> 00:20:40.410
+Then program number two
+
+00:20:40.410 --> 00:20:42.410
+Then you can post the program
+
+00:20:42.410 --> 00:20:44.410
+You will not write too much
+
+00:20:44.410 --> 00:20:46.410
+And what you can do
+
+00:20:46.410 --> 00:20:48.410
+You can not show the requirements
+
+00:20:48.410 --> 00:20:50.410
+You will get to know the seriousness of
+this task
+
+00:20:50.410 --> 00:20:52.410
+How serious you are about this course
+
+00:20:52.410 --> 00:20:54.410
+And I will evaluate
+
+00:20:54.410 --> 00:20:56.410
+I will definitely reply to all the
+comments
+
+00:20:56.410 --> 00:20:58.410
+If you send me in the window of 2-3 days
+
+00:20:58.410 --> 00:21:00.410
+And I will evaluate it
+
+00:21:00.410 --> 00:21:02.410
+So that's all for this video
+
+00:21:02.410 --> 00:21:04.410
+If you have not done this playlist
+
+00:21:04.410 --> 00:21:06.410
+Then I will tell you to play all
+
+00:21:06.410 --> 00:21:08.410
+And watch all the videos from this
+playlist
+
+00:21:08.410 --> 00:21:10.410
+So that the slaper will be on your side
+
+00:21:10.410 --> 00:21:12.410
+And as soon as it is added
+
+00:21:12.410 --> 00:21:14.410
+In this playlist
+
+00:21:14.410 --> 00:21:16.410
+You will get to know
+
+00:21:16.410 --> 00:21:18.410
+So that's all for this video
+
+00:21:18.410 --> 00:21:20.410
+Thank you so much for watching this video
+
+00:21:20.410 --> 00:21:22.410
+Do not forget to like this video
+
+00:21:22.410 --> 00:21:24.410
+And many people who do not like it
+
+00:21:24.410 --> 00:21:26.410
+But I know those who like it
+
+00:21:26.410 --> 00:21:28.410
+And those who support it
+
+00:21:28.410 --> 00:21:30.410
+Thank you so much for watching this video
+
+00:21:30.410 --> 00:21:32.410
+And I will see you next time

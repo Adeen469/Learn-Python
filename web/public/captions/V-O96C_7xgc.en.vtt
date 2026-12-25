@@ -1,0 +1,4542 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.080
+Please take care of yourself.
+
+00:00:04.080 --> 00:00:10.080
+But you will not be able to reach Vazhya
+Bar from this night.
+
+00:00:10.080 --> 00:00:13.080
+So go to Vazhya Bar.
+
+00:00:13.080 --> 00:00:17.080
+One, four, three, four, five.
+
+00:00:17.080 --> 00:00:19.080
+Intercity Express.
+
+00:00:19.080 --> 00:00:21.080
+There is no time.
+
+00:00:21.080 --> 00:00:24.764
+In this video, I will show you the
+announcement system of Indian Railway from
+
+00:00:24.764 --> 00:00:26.080
+the start to the end.
+
+00:00:26.080 --> 00:00:31.080
+In this project of Python, I will show you
+the announcement system of Indian Railway.
+
+00:00:31.080 --> 00:00:36.080
+And I will tell you all these things from
+end to end by programming.
+
+00:00:36.080 --> 00:00:39.080
+Guys, you guys liked my project videos a
+lot.
+
+00:00:39.080 --> 00:00:42.080
+So I am bringing you a new project related
+to Indian Railway.
+
+00:00:42.080 --> 00:00:45.845
+Guys, you guys know that the first train
+of Indian Railway was going from Mumbai to
+
+00:00:45.845 --> 00:00:46.245
+Thane.
+
+00:00:46.255 --> 00:00:49.080
+On 16th April, in 1953.
+
+00:00:49.080 --> 00:00:52.080
+Along with that, if all the Indian tracks
+are added to the earth,
+
+00:00:52.080 --> 00:00:56.080
+then it can be up to 1.5 times of Equator.
+
+00:00:56.080 --> 00:01:00.080
+I will tell you the facts in the comment
+section later.
+
+00:01:00.080 --> 00:01:03.080
+But right now, I would like to take you
+all to my computer screen.
+
+00:01:03.080 --> 00:01:06.080
+Where I will teach you how to make this
+software.
+
+00:01:06.080 --> 00:01:08.080
+We will see how we will make this
+announcement system.
+
+00:01:08.080 --> 00:01:10.080
+So let's go to my computer.
+
+00:01:10.080 --> 00:01:12.080
+And now we will do the coding.
+
+00:01:12.080 --> 00:01:14.080
+So guys, please like this video.
+
+00:01:14.080 --> 00:01:16.080
+My train is coming. So I am going to catch
+the train.
+
+00:01:16.080 --> 00:01:18.080
+And you guys enjoy this video.
+
+00:01:18.080 --> 00:01:21.080
+So guys, I have come to my computer
+screen.
+
+00:01:21.080 --> 00:01:25.080
+And I want to tell you that I have two
+files in my folder.
+
+00:01:25.080 --> 00:01:27.080
+One is Railway.mp3.
+
+00:01:27.080 --> 00:01:29.080
+And the other is Announce.hindi.mp3.
+
+00:01:29.080 --> 00:01:34.080
+But before these two, we will have to
+install some things in our system.
+
+00:01:34.080 --> 00:01:36.080
+So you guys open your command line.
+
+00:01:36.080 --> 00:01:38.080
+You guys come to Windows PowerShell.
+
+00:01:38.080 --> 00:01:42.080
+If you are in Linux, then open the
+terminal of Linux.
+
+00:01:42.080 --> 00:01:44.080
+Now I have opened Windows PowerShell here.
+
+00:01:44.080 --> 00:01:45.080
+I will write here.
+
+00:01:45.080 --> 00:01:47.080
+PIP install pyaudio.
+
+00:01:47.080 --> 00:01:49.080
+And my pyaudio is already installed.
+
+00:01:49.080 --> 00:01:52.080
+Now some people will come to install
+pyaudio.
+
+00:01:52.080 --> 00:01:55.080
+And I would like you to see my previous
+video.
+
+00:01:55.080 --> 00:01:57.080
+I have made a video on pyaudio's error.
+
+00:01:57.080 --> 00:02:00.080
+How to install pyaudio from the wheel
+file.
+
+00:02:00.080 --> 00:02:02.080
+I have told you that.
+
+00:02:02.080 --> 00:02:05.080
+Along with that, you can install pydub.
+
+00:02:05.080 --> 00:02:07.080
+We will install pydub's module.
+
+00:02:07.080 --> 00:02:12.080
+And after installing pydub, we will
+install ffmpeg.
+
+00:02:12.080 --> 00:02:16.080
+And I will also tell you the installation
+instructions.
+
+00:02:16.080 --> 00:02:19.080
+So first of all, we will install ffmpeg.
+
+00:02:19.080 --> 00:02:22.080
+After downloading, we will put it in the
+program files folder.
+
+00:02:22.080 --> 00:02:26.080
+After that, we will put its bin folder in
+the path.
+
+00:02:26.080 --> 00:02:29.080
+Let's do all these things.
+
+00:02:29.080 --> 00:02:34.080
+So first of all, what you have to do is to
+write ffmpeg download.
+
+00:02:34.080 --> 00:02:36.080
+And as soon as you write ffmpeg download
+here.
+
+00:02:36.080 --> 00:02:42.080
+You have to select this download
+ffmpeg.org link here.
+
+00:02:42.080 --> 00:02:45.080
+And simply if you are in Windows, then go
+to Windows build.
+
+00:02:45.080 --> 00:02:46.080
+You have to take your mouse here.
+
+00:02:46.080 --> 00:02:48.080
+And click on Windows builds.
+
+00:02:48.080 --> 00:02:51.080
+And after doing this, you will open this
+build file.
+
+00:02:51.080 --> 00:02:53.080
+Click on download build.
+
+00:02:53.080 --> 00:02:55.080
+You have to download it completely.
+
+00:02:55.080 --> 00:02:57.080
+I will wait for it to download.
+
+00:02:57.080 --> 00:02:59.080
+So guys, it has been downloaded.
+
+00:02:59.080 --> 00:03:01.080
+And I have also extracted it here.
+
+00:03:01.080 --> 00:03:04.080
+If you have not extracted it, right click
+and select extract here.
+
+00:03:04.080 --> 00:03:09.080
+After extracting this zip, you will get
+all these files.
+
+00:03:09.080 --> 00:03:13.080
+If you do not know how to extract it,
+right click and select extract here.
+
+00:03:13.080 --> 00:03:15.080
+And you will get extracted.
+
+00:03:15.080 --> 00:03:17.080
+You can search this zip file.
+
+00:03:17.080 --> 00:03:19.080
+If you do not know how to extract it.
+
+00:03:19.080 --> 00:03:21.080
+Now here I will open this folder.
+
+00:03:21.080 --> 00:03:23.080
+These are all the files in this folder.
+
+00:03:23.080 --> 00:03:25.080
+So I will copy all these files.
+
+00:03:25.080 --> 00:03:27.080
+I have copied these files from Control C.
+
+00:03:27.080 --> 00:03:29.080
+I will go to my my computer.
+
+00:03:29.080 --> 00:03:31.080
+That is, I will go to this PC.
+
+00:03:31.080 --> 00:03:33.080
+Then I will go to local disk C.
+
+00:03:33.080 --> 00:03:37.080
+Then I will go to program files.
+
+00:03:37.080 --> 00:03:41.080
+And I will right click here and make a new
+folder.
+
+00:03:41.080 --> 00:03:45.360
+And I will name that folder as ffmpeg.
+
+00:03:45.360 --> 00:03:48.360
+After making this folder, you have to open
+this folder.
+
+00:03:48.360 --> 00:03:51.360
+And the content that you have copied,
+
+00:03:51.360 --> 00:03:53.360
+You just have to paste them.
+
+00:03:53.360 --> 00:03:55.360
+Do this for all items.
+
+00:03:55.360 --> 00:03:57.360
+I want to give permission for all items to
+copy.
+
+00:03:57.360 --> 00:03:59.360
+All these items will be pasted.
+
+00:03:59.360 --> 00:04:01.360
+And as soon as you paste all these items,
+
+00:04:01.360 --> 00:04:04.360
+After that you have to come to this PC,
+right click here.
+
+00:04:04.360 --> 00:04:06.360
+After that come to properties.
+
+00:04:06.360 --> 00:04:09.360
+After coming to properties, you will say
+that it is a very long procedure.
+
+00:04:09.360 --> 00:04:11.360
+But again, you will have to do this.
+
+00:04:11.360 --> 00:04:13.360
+You just have to do it once.
+
+00:04:13.360 --> 00:04:15.360
+It is related to ffmpeg.
+
+00:04:15.360 --> 00:04:17.360
+You will have to do it in the future.
+
+00:04:17.360 --> 00:04:19.360
+You have to click on environment
+variables.
+
+00:04:19.360 --> 00:04:21.360
+You can control it and find this path.
+
+00:04:21.360 --> 00:04:23.360
+After that you click on edit here.
+
+00:04:23.360 --> 00:04:25.360
+And after clicking on edit, you click here
+on new.
+
+00:04:25.360 --> 00:04:27.360
+After clicking on new,
+
+00:04:27.360 --> 00:04:29.360
+I will tell you what you have to add here.
+
+00:04:29.360 --> 00:04:31.360
+You go to this folder.
+
+00:04:31.360 --> 00:04:33.360
+Open the path of bin.
+
+00:04:33.360 --> 00:04:35.360
+You have to copy it up here.
+
+00:04:35.360 --> 00:04:37.360
+After copying, you have to come back here.
+
+00:04:37.360 --> 00:04:40.360
+And here you have to click on new and
+paste it with control V.
+
+00:04:40.360 --> 00:04:43.360
+So your program file should be ffmpeg-bin
+here.
+
+00:04:43.360 --> 00:04:45.360
+And after that you have to do OK.
+
+00:04:45.360 --> 00:04:47.360
+Do this, do this, do this.
+
+00:04:48.360 --> 00:04:50.360
+And what you have just done is that
+
+00:04:50.360 --> 00:04:53.360
+you have added ffmpeg-bin folder in path.
+
+00:04:53.360 --> 00:04:57.360
+After this, don't forget to restart your
+visual studio code, terminal etc.
+
+00:04:57.360 --> 00:04:59.360
+Because these changes don't affect
+
+00:04:59.360 --> 00:05:01.360
+until you restart it.
+
+00:05:01.360 --> 00:05:04.360
+If you have any problem, you can restart
+the system too.
+
+00:05:04.360 --> 00:05:06.360
+So guys, you have done all this once.
+
+00:05:06.360 --> 00:05:09.360
+So your ffmpeg path is in path.
+
+00:05:09.360 --> 00:05:11.360
+So now what we will do is
+
+00:05:11.360 --> 00:05:13.360
+we will come here in our folder.
+
+00:05:13.360 --> 00:05:15.360
+I will right click on shift and
+
+00:05:15.360 --> 00:05:17.360
+I will open my partial window here.
+
+00:05:17.360 --> 00:05:19.360
+And here I will write code dot.
+
+00:05:19.360 --> 00:05:21.360
+I will write code dot and
+
+00:05:21.360 --> 00:05:23.360
+I will open this folder here.
+
+00:05:23.360 --> 00:05:25.360
+So in visual studio code,
+
+00:05:25.360 --> 00:05:27.360
+my folder will open and
+
+00:05:27.360 --> 00:05:29.360
+once my folder opens,
+
+00:05:29.360 --> 00:05:31.360
+what I will do is
+
+00:05:31.360 --> 00:05:33.360
+I will start writing my files here.
+
+00:05:33.360 --> 00:05:35.360
+So here I have two files.
+
+00:05:35.360 --> 00:05:37.360
+One is Announce Hindi
+
+00:05:37.360 --> 00:05:39.360
+and one is Railway.mp3.
+
+00:05:39.360 --> 00:05:41.360
+I will make a new file whose name
+
+00:05:41.360 --> 00:05:43.360
+I will keep as main.py
+
+00:05:43.360 --> 00:05:45.360
+This will be my main python code
+
+00:05:45.360 --> 00:05:47.360
+which will drive
+
+00:05:47.360 --> 00:05:49.360
+my entire project code.
+
+00:05:49.360 --> 00:05:51.360
+Now here if any of you
+
+00:05:51.360 --> 00:05:53.360
+is coming to PyAudio,
+
+00:05:53.360 --> 00:05:55.360
+do watch this video.
+
+00:05:55.360 --> 00:05:57.360
+I have told you in this video
+
+00:05:57.360 --> 00:05:59.360
+how you can solve the PyAudio
+
+00:05:59.360 --> 00:06:01.360
+error. Basically we have
+
+00:06:01.360 --> 00:06:03.360
+downloaded it from the wheel file.
+
+00:06:03.360 --> 00:06:05.360
+If you are coming to the error,
+
+00:06:05.360 --> 00:06:07.360
+along with that, I will come here
+
+00:06:07.360 --> 00:06:09.360
+in my visual studio code.
+
+00:06:09.360 --> 00:06:11.360
+And what we will do is
+
+00:06:11.360 --> 00:06:13.360
+we have installed all these modules.
+
+00:06:13.360 --> 00:06:15.360
+Now here I have installed some modules.
+
+00:06:15.360 --> 00:06:17.360
+Along with that,
+
+00:06:17.360 --> 00:06:19.360
+I want you to install
+
+00:06:19.360 --> 00:06:21.360
+PIP install GTSP.
+
+00:06:21.360 --> 00:06:23.360
+And as soon as you install GTSP
+
+00:06:23.360 --> 00:06:25.360
+your Google text-to-speech
+
+00:06:25.360 --> 00:06:27.360
+module will be installed.
+
+00:06:27.360 --> 00:06:29.360
+And after doing this,
+
+00:06:29.360 --> 00:06:31.360
+you have all the required modules.
+
+00:06:31.360 --> 00:06:33.360
+If you don't have pandas,
+
+00:06:33.360 --> 00:06:35.360
+you can install pandas as well.
+
+00:06:35.360 --> 00:06:37.360
+If I have pandas,
+
+00:06:37.360 --> 00:06:39.360
+then I won't have any problem
+
+00:06:39.360 --> 00:06:41.360
+with using pandas.
+
+00:06:41.360 --> 00:06:43.360
+If you already have pandas,
+
+00:06:43.360 --> 00:06:45.360
+then don't use PIP install pandas.
+
+00:06:45.360 --> 00:06:47.360
+But once you have installed all these
+modules,
+
+00:06:47.360 --> 00:06:49.360
+then you can do it.
+
+00:06:49.360 --> 00:06:51.360
+Now here we will start
+
+00:06:51.360 --> 00:06:53.360
+importing all the modules.
+
+00:06:53.360 --> 00:06:55.360
+So before importing,
+
+00:06:55.360 --> 00:06:57.360
+I will tell you the basic idea of this
+video.
+
+00:06:57.360 --> 00:06:59.360
+So I will show you this
+
+00:06:59.360 --> 00:07:01.360
+Railway.mp3.
+
+00:07:01.360 --> 00:07:03.360
+Railway.mp3 looks like this.
+
+00:07:03.360 --> 00:07:05.360
+This is our announcement,
+
+00:07:05.360 --> 00:07:07.360
+which I have recorded.
+
+00:07:07.360 --> 00:07:09.360
+When I was traveling,
+
+00:07:09.360 --> 00:07:11.360
+I recorded it.
+
+00:07:11.360 --> 00:07:13.360
+I took it from Indian Railway.
+
+00:07:13.360 --> 00:07:15.360
+Look here.
+
+00:07:15.360 --> 00:07:17.360
+Now here
+
+00:07:17.360 --> 00:07:19.360
+I have this entire
+
+00:07:19.360 --> 00:07:21.360
+announcement.
+
+00:07:21.360 --> 00:07:23.360
+And what will I do with this announcement?
+
+00:07:23.360 --> 00:07:25.360
+I will extract some chunks.
+
+00:07:25.360 --> 00:07:27.360
+And with the data of my CSV file,
+
+00:07:27.360 --> 00:07:29.360
+I will make a custom announcement.
+
+00:07:29.360 --> 00:07:31.360
+For example,
+
+00:07:31.360 --> 00:07:33.360
+I will show you this CSV file.
+
+00:07:33.360 --> 00:07:35.360
+Here you see,
+
+00:07:35.360 --> 00:07:37.360
+the train number is written here.
+
+00:07:37.360 --> 00:07:39.360
+The name of the train is written here.
+
+00:07:39.360 --> 00:07:41.360
+From is written here.
+
+00:07:41.360 --> 00:07:43.360
+Because it is not written in Hindi,
+
+00:07:43.360 --> 00:07:45.360
+but I will do it here.
+
+00:07:45.360 --> 00:07:47.360
+And here I will talk about Gazia.
+
+00:07:47.360 --> 00:07:49.360
+You can do whatever you want.
+
+00:07:49.360 --> 00:07:51.360
+You can put any speed.
+
+00:07:51.360 --> 00:07:53.360
+Oops, I have pressed the button.
+
+00:07:53.360 --> 00:07:57.310
+Yes, Gazia.
+
+00:07:57.310 --> 00:07:59.310
+I have written the platform number.
+
+00:07:59.310 --> 00:08:01.310
+And here I have written the platform
+number.
+
+00:08:01.310 --> 00:08:03.310
+And you can put all the trains here.
+
+00:08:03.310 --> 00:08:05.310
+But I am putting only two trains here.
+
+00:08:05.310 --> 00:08:07.310
+I want to do this for this purpose.
+
+00:08:07.310 --> 00:08:09.310
+Now what will we do?
+
+00:08:09.310 --> 00:08:11.310
+Now we will simply come to our visual
+studio code.
+
+00:08:11.310 --> 00:08:13.310
+I will control this and close it.
+
+00:08:13.310 --> 00:08:15.310
+After coming to our visual studio code,
+
+00:08:15.310 --> 00:08:17.310
+we will see how we will import the
+modules.
+
+00:08:17.310 --> 00:08:19.310
+And how we will
+
+00:08:19.310 --> 00:08:21.310
+take these pieces,
+
+00:08:21.310 --> 00:08:23.310
+the audio that I have brought in the
+audio,
+
+00:08:23.310 --> 00:08:25.310
+take the pieces from them.
+
+00:08:25.310 --> 00:08:27.310
+And using the Google text to speed
+
+00:08:27.310 --> 00:08:29.310
+API, we will
+
+00:08:29.310 --> 00:08:31.310
+make a custom announcement MP3
+
+00:08:31.310 --> 00:08:33.310
+and they can be played.
+
+00:08:33.310 --> 00:08:35.310
+Now you will ask why we will do this.
+
+00:08:35.310 --> 00:08:37.310
+So this is a problem statement.
+
+00:08:37.310 --> 00:08:39.310
+There can be a lot of files in
+
+00:08:39.310 --> 00:08:41.310
+AnnounceHinty.xlsx.
+
+00:08:41.310 --> 00:08:43.310
+There can be 1 lakh trains.
+
+00:08:43.310 --> 00:08:45.310
+How many trains you can put in a day.
+
+00:08:45.310 --> 00:08:47.310
+So once you come to
+
+00:08:47.310 --> 00:08:49.310
+the CSV list of all these trains,
+
+00:08:49.310 --> 00:08:51.310
+then you can run this program
+
+00:08:51.310 --> 00:08:53.310
+and then you can automate
+
+00:08:53.310 --> 00:08:55.310
+the announcement.
+
+00:08:55.310 --> 00:08:57.310
+That means the announcement will be saved.
+
+00:08:57.310 --> 00:08:59.310
+So someone will not have to say
+
+00:08:59.310 --> 00:09:01.310
+one announcement from the mouth.
+
+00:09:01.310 --> 00:09:03.310
+It will be automated.
+
+00:09:03.310 --> 00:09:05.310
+Simply we will see the file
+
+00:09:05.310 --> 00:09:07.310
+which is coming on the platform,
+
+00:09:07.310 --> 00:09:09.310
+which platform is coming from,
+
+00:09:09.310 --> 00:09:11.310
+where it is coming from.
+
+00:09:11.310 --> 00:09:13.310
+If we write all those things,
+
+00:09:13.310 --> 00:09:15.310
+then the announcement will be automatic.
+
+00:09:15.310 --> 00:09:17.310
+Now we will see how in Python
+
+00:09:17.310 --> 00:09:19.310
+programming, we will install all the
+modules
+
+00:09:19.310 --> 00:09:21.310
+and will do coding.
+
+00:09:21.310 --> 00:09:23.310
+So first of all, I will import OS,
+
+00:09:23.310 --> 00:09:25.310
+that is operating system module.
+
+00:09:25.310 --> 00:09:27.310
+This is built-in operating system module.
+
+00:09:27.310 --> 00:09:29.310
+You don't have to install it with pip.
+
+00:09:29.310 --> 00:09:31.310
+We will use import Pandas SPD.
+
+00:09:31.310 --> 00:09:33.310
+We will use Pandas.
+
+00:09:33.310 --> 00:09:35.310
+So you will see when we will use it.
+
+00:09:35.310 --> 00:09:37.310
+Along with that, I will write
+
+00:09:37.310 --> 00:09:39.310
+from pydub
+
+00:09:39.310 --> 00:09:41.310
+import audio segment.
+
+00:09:41.310 --> 00:09:43.310
+Now this audio segment is in the pydub
+module.
+
+00:09:43.310 --> 00:09:45.310
+So if I take you
+
+00:09:45.310 --> 00:09:47.310
+to the internet
+
+00:09:47.310 --> 00:09:49.310
+and write in pydub.
+
+00:09:49.310 --> 00:09:51.310
+After that I will write in pydub.
+
+00:09:51.310 --> 00:09:53.310
+I have given pretty much everything on the
+Github.
+
+00:09:53.310 --> 00:09:55.310
+How to use pydub.
+
+00:09:55.310 --> 00:09:57.310
+So here you can see
+
+00:09:57.310 --> 00:09:59.310
+that pydub lets you do stuff
+
+00:09:59.310 --> 00:10:01.310
+to audio in a way that isn't stupid.
+
+00:10:01.310 --> 00:10:03.310
+Everyone who has told me
+
+00:10:03.310 --> 00:10:05.310
+that api documentation is also given.
+
+00:10:05.310 --> 00:10:07.310
+I liked this module a lot.
+
+00:10:07.310 --> 00:10:09.310
+You can install any other module
+
+00:10:09.310 --> 00:10:11.310
+and use it.
+
+00:10:11.310 --> 00:10:13.310
+I am using pydub here
+
+00:10:13.310 --> 00:10:15.310
+because pydub was right.
+
+00:10:15.310 --> 00:10:17.310
+Pydub needs ffmpeg because
+
+00:10:17.310 --> 00:10:19.310
+we have already downloaded it.
+
+00:10:19.310 --> 00:10:21.310
+We downloaded its MP3 file
+
+00:10:21.310 --> 00:10:23.310
+and then put it in the program files
+folder
+
+00:10:23.310 --> 00:10:25.310
+and then added it in the path
+
+00:10:25.310 --> 00:10:27.310
+and that's it.
+
+00:10:27.310 --> 00:10:29.310
+Now what we will do is
+
+00:10:29.310 --> 00:10:31.310
+import pydub audio segment
+
+00:10:31.310 --> 00:10:33.310
+from gtts
+
+00:10:33.310 --> 00:10:35.310
+import gtts
+
+00:10:35.310 --> 00:10:37.310
+You can see its caps here.
+
+00:10:37.310 --> 00:10:39.310
+I will give you the code
+
+00:10:39.310 --> 00:10:41.310
+but you can see the case of it.
+
+00:10:41.310 --> 00:10:43.310
+The case is on the lower case.
+
+00:10:43.310 --> 00:10:45.310
+These are our required modules.
+
+00:10:45.310 --> 00:10:47.310
+I will write one more time.
+
+00:10:47.310 --> 00:10:49.310
+This is not a time waste.
+
+00:10:49.310 --> 00:10:51.310
+This is going to be useful.
+
+00:10:51.310 --> 00:10:53.310
+PIP install pydub
+
+00:10:53.310 --> 00:10:55.310
+You can copy and paste any module
+
+00:10:55.310 --> 00:10:57.310
+you want to install.
+
+00:10:57.310 --> 00:10:59.310
+If you want to do it
+
+00:10:59.310 --> 00:11:01.310
+you can write it in all lines.
+
+00:11:01.310 --> 00:11:03.310
+But I have written it in separate lines
+
+00:11:03.310 --> 00:11:05.310
+for you so that
+
+00:11:05.310 --> 00:11:07.310
+you don't need to type.
+
+00:11:07.310 --> 00:11:09.310
+I have done that for you too.
+
+00:11:09.310 --> 00:11:11.310
+We will write some functions here.
+
+00:11:11.310 --> 00:11:13.310
+I will tell you why we will write
+
+00:11:13.310 --> 00:11:15.310
+those functions.
+
+00:11:15.310 --> 00:11:17.310
+First of all I will tell you the name of
+those functions.
+
+00:11:17.310 --> 00:11:19.310
+We will make a pipeline.
+
+00:11:19.310 --> 00:11:21.310
+First of all I will write
+
+00:11:21.310 --> 00:11:23.310
+some name and function.
+
+00:11:23.310 --> 00:11:25.310
+I want this function
+
+00:11:25.310 --> 00:11:27.310
+to take text and file name.
+
+00:11:27.310 --> 00:11:29.310
+Suppose
+
+00:11:29.310 --> 00:11:31.310
+I have given text to it.
+
+00:11:31.310 --> 00:11:33.310
+Harry is a good boy.
+
+00:11:33.310 --> 00:11:35.310
+I have given it a file name.
+
+00:11:35.310 --> 00:11:37.310
+Harry.mp3
+
+00:11:37.310 --> 00:11:39.310
+It will speed out
+
+00:11:39.310 --> 00:11:41.310
+and it will say
+
+00:11:41.310 --> 00:11:43.310
+this text.
+
+00:11:43.310 --> 00:11:45.310
+Now we will
+
+00:11:45.310 --> 00:11:47.310
+write pass here.
+
+00:11:47.310 --> 00:11:49.310
+Because pass means
+
+00:11:49.310 --> 00:11:51.310
+we have passed it.
+
+00:11:51.310 --> 00:11:53.310
+If you write pass
+
+00:11:53.310 --> 00:11:55.310
+then error will not be thrown.
+
+00:11:55.310 --> 00:11:57.310
+If you leave it like this
+
+00:11:57.310 --> 00:11:59.310
+then error will be thrown.
+
+00:11:59.310 --> 00:12:01.310
+If I have written pass
+
+00:12:01.310 --> 00:12:03.310
+then let's talk about other functions.
+
+00:12:03.310 --> 00:12:05.310
+Merge mp3
+
+00:12:05.310 --> 00:12:07.310
+Merge mp3
+
+00:12:07.310 --> 00:12:09.310
+Merge audios
+
+00:12:09.310 --> 00:12:11.310
+After
+
+00:12:11.310 --> 00:12:13.310
+Merge audios
+
+00:12:13.310 --> 00:12:15.310
+I will write audios here.
+
+00:12:15.310 --> 00:12:17.310
+I will write this too.
+
+00:12:17.310 --> 00:12:19.310
+In this I will write
+
+00:12:19.310 --> 00:12:21.310
+some functions of pydub.
+
+00:12:21.310 --> 00:12:23.310
+We will write this too.
+
+00:12:23.310 --> 00:12:25.310
+What will it do?
+
+00:12:25.310 --> 00:12:27.310
+It will return our
+
+00:12:27.310 --> 00:12:29.310
+I will write it here.
+
+00:12:29.310 --> 00:12:31.310
+This function returns
+
+00:12:31.310 --> 00:12:33.310
+this function returns
+
+00:12:33.310 --> 00:12:35.310
+pydubs audio segment.
+
+00:12:35.310 --> 00:12:37.310
+So it will return.
+
+00:12:37.310 --> 00:12:39.310
+It will not spit out.
+
+00:12:39.310 --> 00:12:41.310
+Because I will spit out somewhere else.
+
+00:12:41.310 --> 00:12:43.310
+It will make it and return that object.
+
+00:12:43.310 --> 00:12:45.310
+Audio object.
+
+00:12:45.310 --> 00:12:47.310
+This function will write
+
+00:12:47.310 --> 00:12:49.310
+generate skeleton.
+
+00:12:49.310 --> 00:12:51.310
+What is that?
+
+00:12:51.310 --> 00:12:53.310
+Generate skeleton?
+
+00:12:53.310 --> 00:12:55.310
+Why?
+
+00:12:55.310 --> 00:12:57.310
+I will keep the casing
+
+00:12:57.310 --> 00:12:59.310
+here.
+
+00:12:59.310 --> 00:13:01.310
+What will generate skeleton do?
+
+00:13:01.310 --> 00:13:03.310
+I will make
+
+00:13:03.310 --> 00:13:05.310
+some pieces out of the
+
+00:13:05.310 --> 00:13:07.310
+railway and mp3.
+
+00:13:07.310 --> 00:13:09.310
+After making those pieces
+
+00:13:09.310 --> 00:13:11.310
+we will stitch those pieces.
+
+00:13:11.310 --> 00:13:13.310
+How will we stitch them?
+
+00:13:13.310 --> 00:13:15.310
+Generate
+
+00:13:15.310 --> 00:13:17.310
+Announcement
+
+00:13:17.310 --> 00:13:19.310
+Announcement
+
+00:13:19.310 --> 00:13:21.310
+What will generate announcement do?
+
+00:13:21.310 --> 00:13:23.310
+It will take the file name.
+
+00:13:23.310 --> 00:13:25.310
+Our Excel file
+
+00:13:25.310 --> 00:13:27.310
+will take that file.
+
+00:13:27.310 --> 00:13:29.310
+Guys this video
+
+00:13:29.310 --> 00:13:31.310
+can be a very good python project.
+
+00:13:31.310 --> 00:13:33.310
+So you can
+
+00:13:33.310 --> 00:13:35.310
+make some changes
+
+00:13:35.310 --> 00:13:37.310
+and make it better
+
+00:13:37.310 --> 00:13:39.310
+and show it as a project in your school
+college.
+
+00:13:39.310 --> 00:13:41.310
+Now I will
+
+00:13:41.310 --> 00:13:43.310
+write the meaning.
+
+00:13:43.310 --> 00:13:45.310
+I will put
+
+00:13:45.310 --> 00:13:47.310
+a print statement here.
+
+00:13:47.310 --> 00:13:49.310
+I will write
+
+00:13:49.310 --> 00:13:51.310
+I don't know
+
+00:13:51.310 --> 00:13:53.310
+why it doesn't work.
+
+00:13:53.310 --> 00:13:55.310
+Generating skeleton.
+
+00:13:55.310 --> 00:13:57.310
+So that I can know
+
+00:13:57.310 --> 00:13:59.310
+what is going on in the console.
+
+00:13:59.310 --> 00:14:01.310
+After that
+
+00:14:01.310 --> 00:14:03.310
+what will I do?
+
+00:14:03.310 --> 00:14:05.310
+Generate skeleton.
+
+00:14:05.310 --> 00:14:07.310
+Generate skeleton.
+
+00:14:07.310 --> 00:14:09.310
+I don't know why it doesn't work.
+
+00:14:09.310 --> 00:14:11.310
+Maybe because of
+
+00:14:11.310 --> 00:14:13.310
+video recorder
+
+00:14:13.310 --> 00:14:15.310
+my system is getting slow.
+
+00:14:15.310 --> 00:14:17.310
+Anyways
+
+00:14:17.310 --> 00:14:19.310
+most of the cases
+
+00:14:19.310 --> 00:14:21.310
+IntelliSense works.
+
+00:14:21.310 --> 00:14:23.310
+After that
+
+00:14:23.310 --> 00:14:25.310
+what you have to do is
+
+00:14:25.310 --> 00:14:27.310
+as soon as you run this
+
+00:14:27.310 --> 00:14:29.310
+this function will run.
+
+00:14:29.310 --> 00:14:31.310
+So I will run it.
+
+00:14:31.310 --> 00:14:33.310
+See I put it here.
+
+00:14:33.310 --> 00:14:35.310
+See the error came.
+
+00:14:35.310 --> 00:14:37.310
+That's why IntelliSense didn't work.
+
+00:14:37.310 --> 00:14:39.310
+And I will write
+
+00:14:39.310 --> 00:14:41.310
+IntelliSense started working.
+
+00:14:41.310 --> 00:14:43.310
+There is no error in this.
+
+00:14:43.310 --> 00:14:45.310
+I saved it.
+
+00:14:45.310 --> 00:14:47.310
+And I have run it.
+
+00:14:47.310 --> 00:14:49.310
+I haven't generated any error.
+
+00:14:49.310 --> 00:14:51.310
+So I haven't generated any error.
+
+00:14:51.310 --> 00:14:53.310
+Now what we will do?
+
+00:14:53.310 --> 00:14:55.310
+After generating skeleton
+
+00:14:55.310 --> 00:14:57.310
+we will write
+
+00:14:57.310 --> 00:14:59.310
+Print
+
+00:14:59.310 --> 00:15:01.310
+Now Generating
+
+00:15:01.310 --> 00:15:03.310
+Announcement.
+
+00:15:03.310 --> 00:15:05.310
+Now Generating Announcement.
+
+00:15:05.310 --> 00:15:07.310
+We are getting warnings.
+
+00:15:07.310 --> 00:15:09.310
+Let's see what it is saying.
+
+00:15:09.310 --> 00:15:11.310
+Generate Announcement.
+
+00:15:11.310 --> 00:15:13.310
+I will run it.
+
+00:15:13.310 --> 00:15:15.310
+And I will give it.
+
+00:15:15.310 --> 00:15:17.310
+Announce underscore hindi.xlsx
+
+00:15:17.310 --> 00:15:19.310
+With the help of pandas
+
+00:15:19.310 --> 00:15:21.310
+I will read this excel file.
+
+00:15:21.310 --> 00:15:23.310
+Now I will do it.
+
+00:15:23.310 --> 00:15:25.310
+See this terminal here.
+
+00:15:25.310 --> 00:15:27.310
+I will open a new terminal here.
+
+00:15:27.310 --> 00:15:29.310
+This Windows PowerShell terminal is open.
+
+00:15:29.310 --> 00:15:31.310
+Now I will write
+
+00:15:31.310 --> 00:15:33.310
+Python
+
+00:15:33.310 --> 00:15:35.310
+and main.py.
+
+00:15:35.310 --> 00:15:37.310
+Enter.
+
+00:15:37.310 --> 00:15:39.310
+And as soon as I enter
+
+00:15:39.310 --> 00:15:41.310
+this is my
+
+00:15:41.310 --> 00:15:43.310
+My Norayabi.
+
+00:15:43.310 --> 00:15:45.310
+It has warned me that
+
+00:15:45.310 --> 00:15:47.310
+I couldn't find ffmpeg
+
+00:15:47.310 --> 00:15:49.310
+or avcon defaulting to ffmpeg
+
+00:15:49.310 --> 00:15:51.310
+but may not work in current time.
+
+00:15:51.310 --> 00:15:53.310
+I didn't get ffmpeg here.
+
+00:15:53.310 --> 00:15:55.310
+If I write ffmpeg here
+
+00:15:55.310 --> 00:15:57.310
+I didn't get ffmpeg.
+
+00:15:57.310 --> 00:15:59.310
+So what I will do is
+
+00:15:59.310 --> 00:16:01.310
+I will close my Visual Studio Code
+
+00:16:01.310 --> 00:16:03.310
+and right click here
+
+00:16:03.310 --> 00:16:05.310
+and right click here
+
+00:16:05.310 --> 00:16:07.310
+I will run as administrator.
+
+00:16:07.310 --> 00:16:09.310
+So I will run as administrator here
+
+00:16:09.310 --> 00:16:11.310
+and as soon as I will run as administrator
+
+00:16:11.310 --> 00:16:13.310
+this will open in admin mode.
+
+00:16:13.310 --> 00:16:15.310
+And now if I run this program here
+
+00:16:15.310 --> 00:16:17.310
+In fact I should check ffmpeg
+
+00:16:17.310 --> 00:16:19.310
+whether it is working or not.
+
+00:16:19.310 --> 00:16:21.310
+In your terminal.
+
+00:16:21.310 --> 00:16:23.310
+As you write ffmpeg it should work.
+
+00:16:23.310 --> 00:16:25.310
+So if you write something here
+
+00:16:25.310 --> 00:16:27.310
+ffmpeg
+
+00:16:27.310 --> 00:16:29.310
+then you should give this.
+
+00:16:29.310 --> 00:16:31.310
+Now I won't get those warnings.
+
+00:16:31.310 --> 00:16:33.310
+So I will run it
+
+00:16:33.310 --> 00:16:35.310
+As you can see
+
+00:16:35.310 --> 00:16:37.310
+you won't get ffmpeg warning here.
+
+00:16:37.310 --> 00:16:39.310
+Now my program files folder
+
+00:16:39.310 --> 00:16:41.310
+is my admin
+
+00:16:41.310 --> 00:16:43.310
+means it is my admin access on that
+folder.
+
+00:16:43.310 --> 00:16:45.310
+So no other user can access that folder.
+
+00:16:45.310 --> 00:16:47.310
+That's why this error came.
+
+00:16:47.310 --> 00:16:49.310
+So now I will run it.
+
+00:16:49.310 --> 00:16:51.310
+So this should be successful.
+
+00:16:51.310 --> 00:16:53.310
+I am waiting for it to run.
+
+00:16:53.310 --> 00:16:55.310
+And in the beginning it takes some time.
+
+00:16:55.310 --> 00:16:57.310
+Now it didn't give me any warning.
+
+00:16:57.310 --> 00:16:59.310
+That means we are good to go.
+
+00:16:59.310 --> 00:17:01.310
+So what we will do first
+
+00:17:01.310 --> 00:17:03.310
+is to generate this skeleton.
+
+00:17:03.310 --> 00:17:05.310
+So I will come here.
+
+00:17:05.310 --> 00:17:07.310
+And I will come here on seriv.mp3.
+
+00:17:07.310 --> 00:17:09.310
+And I will see what I want first.
+
+00:17:09.310 --> 00:17:11.310
+First I need to generate
+
+00:17:11.310 --> 00:17:13.310
+skeleton.
+
+00:17:13.310 --> 00:17:15.310
+How does it start?
+
+00:17:15.310 --> 00:17:17.310
+So I will write
+
+00:17:17.310 --> 00:17:20.880
+Generate
+
+00:17:20.880 --> 00:17:26.210
+CrippiaDihan
+
+00:17:26.210 --> 00:17:28.210
+Give it.
+
+00:17:28.210 --> 00:17:30.210
+CrippiaDihan
+
+00:17:30.210 --> 00:17:32.210
+Give it to me.
+
+00:17:32.210 --> 00:17:34.210
+This is one of my mp3.
+
+00:17:34.210 --> 00:17:36.210
+So first I will read this mp3.
+
+00:17:36.210 --> 00:17:38.210
+So I will come here.
+
+00:17:38.210 --> 00:17:40.210
+And I will read this mp3.
+
+00:17:40.210 --> 00:17:42.210
+What I will have to do to read this mp3.
+
+00:17:42.210 --> 00:17:44.210
+I will say audio is equal to
+
+00:17:44.210 --> 00:17:46.210
+In fact I will write this in Generate
+skeleton function.
+
+00:17:46.210 --> 00:17:48.210
+I will write audio is equal to
+
+00:17:48.210 --> 00:17:50.210
+Audio segment
+
+00:17:50.210 --> 00:17:52.210
+Dot from mp3
+
+00:17:52.210 --> 00:17:54.210
+From mp3
+
+00:17:54.210 --> 00:17:56.210
+And I will do
+
+00:17:56.210 --> 00:17:58.210
+whatever song
+
+00:17:58.210 --> 00:18:00.210
+Whatever is my
+
+00:18:00.210 --> 00:18:02.210
+Railway.mp3
+
+00:18:02.210 --> 00:18:04.210
+This is not a song
+
+00:18:04.210 --> 00:18:06.210
+But
+
+00:18:06.210 --> 00:18:08.210
+This is my music.
+
+00:18:08.210 --> 00:18:10.210
+This is my
+
+00:18:10.210 --> 00:18:12.210
+announcement mp3.
+
+00:18:12.210 --> 00:18:14.210
+I have written Railway.mp3.
+
+00:18:14.210 --> 00:18:16.210
+I have put wrong project name.
+
+00:18:16.210 --> 00:18:18.210
+You can see it.
+
+00:18:18.210 --> 00:18:20.210
+So I will generate
+
+00:18:20.210 --> 00:18:22.210
+CrippiaDihan.
+
+00:18:22.210 --> 00:18:24.210
+So I will write three things.
+
+00:18:24.210 --> 00:18:26.210
+I will start
+
+00:18:26.210 --> 00:18:28.210
+And after that
+
+00:18:28.210 --> 00:18:30.210
+I will write an audio processed
+
+00:18:30.210 --> 00:18:32.210
+And I have taken all this
+
+00:18:32.210 --> 00:18:34.210
+From Pied up documentation.
+
+00:18:34.210 --> 00:18:36.210
+How to use all these functions.
+
+00:18:36.210 --> 00:18:38.210
+I have taken it from Pied up
+documentation.
+
+00:18:38.210 --> 00:18:40.210
+And I will make you understand.
+
+00:18:40.210 --> 00:18:42.210
+So it is not like I will not make you
+understand.
+
+00:18:42.210 --> 00:18:44.210
+And I will run away alone.
+
+00:18:44.210 --> 00:18:46.210
+It will not be like that.
+
+00:18:46.210 --> 00:18:48.210
+What I have done here.
+
+00:18:48.210 --> 00:18:50.210
+I will write audio processed.
+
+00:18:50.210 --> 00:18:52.210
+I have started here.
+
+00:18:52.210 --> 00:18:54.210
+To take a millisecond.
+
+00:18:54.210 --> 00:18:56.210
+After that I have read
+
+00:18:56.210 --> 00:18:58.210
+The audio.
+
+00:18:58.210 --> 00:19:00.210
+From start to finish.
+
+00:19:00.210 --> 00:19:02.210
+I have to slice it.
+
+00:19:02.210 --> 00:19:04.210
+Like in python.
+
+00:19:04.210 --> 00:19:06.210
+You can slice the audio
+
+00:19:06.210 --> 00:19:08.210
+With the help of Pied up.
+
+00:19:08.210 --> 00:19:10.210
+And as soon as you do this slicing.
+
+00:19:10.210 --> 00:19:12.210
+Then what will happen?
+
+00:19:12.210 --> 00:19:14.210
+After that you can export it.
+
+00:19:14.210 --> 00:19:16.210
+You can write
+
+00:19:16.210 --> 00:19:18.210
+Audio process.export
+
+00:19:18.210 --> 00:19:20.210
+And if I write export here.
+
+00:19:20.210 --> 00:19:22.210
+I will keep this name.
+
+00:19:22.210 --> 00:19:24.210
+This is 1 underscore hindi dot mp3.
+
+00:19:24.210 --> 00:19:26.210
+And you will ask why.
+
+00:19:26.210 --> 00:19:28.210
+I am doing this.
+
+00:19:28.210 --> 00:19:30.210
+Because this is my mp3.
+
+00:19:30.210 --> 00:19:32.210
+Format is equal to mp3.
+
+00:19:32.210 --> 00:19:34.210
+This is my first mp3.
+
+00:19:34.210 --> 00:19:36.210
+So I have done 1 underscore hindi dot mp3.
+
+00:19:36.210 --> 00:19:38.210
+If I make the announcement in English.
+
+00:19:38.210 --> 00:19:40.210
+Then I will do 1 underscore English dot
+mp3.
+
+00:19:40.210 --> 00:19:42.210
+So in this way.
+
+00:19:42.210 --> 00:19:44.210
+I will have to play this mp3.
+
+00:19:44.210 --> 00:19:46.210
+I will have to see.
+
+00:19:46.210 --> 00:19:48.210
+Pay attention to which start of finish is
+in millisecond.
+
+00:19:48.210 --> 00:19:50.210
+Let's play it.
+
+00:19:50.210 --> 00:19:52.210
+If I play here.
+
+00:19:52.210 --> 00:19:54.210
+Then you can see here.
+
+00:19:54.210 --> 00:19:59.150
+I will move it forward.
+
+00:19:59.150 --> 00:20:01.150
+I have to start from here.
+
+00:20:01.150 --> 00:20:03.150
+So I have to start something from 128.
+
+00:20:03.150 --> 00:20:05.150
+I have to start from 128.
+
+00:20:05.150 --> 00:20:07.150
+I have to start from 1 minute and 28
+seconds.
+
+00:20:07.150 --> 00:20:09.150
+I have to start from 1 minute and 60
+seconds.
+
+00:20:09.150 --> 00:20:11.150
+60 and 28 is our 88.
+
+00:20:11.150 --> 00:20:13.150
+And in Pied up.
+
+00:20:13.150 --> 00:20:15.150
+Everything goes in millisecond.
+
+00:20:15.150 --> 00:20:17.150
+So I have to start from 88 seconds.
+
+00:20:17.150 --> 00:20:19.150
+But here everything goes in millisecond.
+
+00:20:19.150 --> 00:20:21.150
+So I have to write 88000 here.
+
+00:20:21.150 --> 00:20:23.150
+So I have to write 88000.
+
+00:20:23.150 --> 00:20:26.430
+And how much do I have to take it?
+
+00:20:26.430 --> 00:20:28.430
+I have to pay attention to Kripyat.
+
+00:20:28.430 --> 00:20:30.430
+I mean I have to take 2 seconds.
+
+00:20:30.430 --> 00:20:32.430
+So I will do here.
+
+00:20:32.430 --> 00:20:34.430
+I will see once again.
+
+00:20:34.430 --> 00:20:38.030
+How much do I need?
+
+00:20:38.030 --> 00:20:40.030
+Pay attention to Kripyat.
+
+00:20:40.030 --> 00:20:42.030
+So I need a little more than 2 seconds.
+
+00:20:42.030 --> 00:20:44.030
+So I will work here.
+
+00:20:44.030 --> 00:20:46.030
+I will take it up to 90.
+
+00:20:46.030 --> 00:20:48.030
+I will take it up to 90.200.
+
+00:20:48.030 --> 00:20:50.030
+I mean up to 90.200.
+
+00:20:50.030 --> 00:20:52.030
+I mean up to 90.200 seconds.
+
+00:20:52.030 --> 00:20:54.030
+I have to write 88 seconds.
+
+00:20:54.030 --> 00:20:56.030
+But I have to slice it up to 90.200
+seconds.
+
+00:20:56.030 --> 00:20:58.030
+And I will just do this.
+
+00:20:58.030 --> 00:21:00.030
+And I will see how my MP3 is exported.
+
+00:21:00.030 --> 00:21:02.030
+So let's run the program.
+
+00:21:02.030 --> 00:21:04.030
+Till now we have made just one file.
+
+00:21:04.030 --> 00:21:06.030
+Which is our Kripyat.
+
+00:21:06.030 --> 00:21:08.030
+Pay attention to it.
+
+00:21:08.030 --> 00:21:10.030
+So I will put the number here.
+
+00:21:10.030 --> 00:21:12.030
+It is also necessary to put the number.
+
+00:21:12.030 --> 00:21:14.030
+So I will write number 1 here.
+
+00:21:14.030 --> 00:21:16.030
+And I will write number 1 here.
+
+00:21:16.030 --> 00:21:18.030
+I will dash it.
+
+00:21:18.030 --> 00:21:20.030
+Our audio has been generated.
+
+00:21:20.030 --> 00:21:22.030
+Listen to this.
+
+00:21:22.030 --> 00:21:27.680
+We just need this much.
+
+00:21:27.680 --> 00:21:29.680
+Pay attention to Kripyat.
+
+00:21:29.680 --> 00:21:31.680
+Now we will generate it.
+
+00:21:31.680 --> 00:21:33.680
+Now what we will do here?
+
+00:21:33.680 --> 00:21:35.680
+Whatever we have done.
+
+00:21:35.680 --> 00:21:37.680
+Pay attention to our Kripyat.
+
+00:21:37.680 --> 00:21:39.680
+We will do the same for the rest of our
+MP3s.
+
+00:21:39.680 --> 00:21:41.680
+So what is the announcement here?
+
+00:21:41.680 --> 00:21:43.680
+What will we do number 1?
+
+00:21:43.680 --> 00:21:45.680
+We will write Kripyat.
+
+00:21:45.680 --> 00:21:47.680
+Pay attention to it.
+
+00:21:47.680 --> 00:21:49.680
+Then there will be a city.
+
+00:21:49.680 --> 00:21:51.680
+So what will be number 2?
+
+00:21:51.680 --> 00:21:53.680
+I will have to generate 2 here.
+
+00:21:53.680 --> 00:21:55.680
+This is from city.
+
+00:21:55.680 --> 00:21:57.680
+Where is the train coming from?
+
+00:21:57.680 --> 00:21:59.680
+And what will be number 3?
+
+00:21:59.680 --> 00:22:01.680
+We will generate 3.
+
+00:22:01.680 --> 00:22:03.680
+So I will write something here.
+
+00:22:03.680 --> 00:22:05.680
+Generate.
+
+00:22:05.680 --> 00:22:07.680
+Generate.
+
+00:22:07.680 --> 00:22:09.680
+We will generate here.
+
+00:22:09.680 --> 00:22:11.680
+I will have to see where it is.
+
+00:22:11.680 --> 00:22:13.680
+Exactly the same code.
+
+00:22:13.680 --> 00:22:15.680
+But what I will have to do here?
+
+00:22:15.680 --> 00:22:17.680
+I will have to change the timestamps.
+
+00:22:17.680 --> 00:22:19.680
+I have already heard it.
+
+00:22:19.680 --> 00:22:21.680
+And I have found out what it is.
+
+00:22:21.680 --> 00:22:23.680
+According to my MP3.
+
+00:22:23.680 --> 00:22:25.680
+How to do it? I have done it one by one.
+
+00:22:25.680 --> 00:22:27.680
+Pay attention to Kripyat.
+
+00:22:27.680 --> 00:22:29.680
+I have done it for you.
+
+00:22:29.680 --> 00:22:31.680
+How to listen to it?
+
+00:22:31.680 --> 00:22:33.680
+Now I know where it is.
+
+00:22:33.680 --> 00:22:35.680
+I have to do it 922.
+
+00:22:35.680 --> 00:22:37.680
+And I have already pre-calculated it.
+
+00:22:37.680 --> 00:22:39.680
+I have given it a lot of time.
+
+00:22:39.680 --> 00:22:41.680
+After giving time.
+
+00:22:41.680 --> 00:22:43.680
+I have made it.
+
+00:22:43.680 --> 00:22:45.680
+I have taken out the start and finish.
+
+00:22:45.680 --> 00:22:47.680
+So this will generate here.
+
+00:22:47.680 --> 00:22:49.680
+After that we will have number 4.
+
+00:22:49.680 --> 00:22:51.680
+Our viacity.
+
+00:22:51.680 --> 00:22:53.680
+That means it will say Barely.
+
+00:22:53.680 --> 00:22:55.680
+On the way to Hapur.
+
+00:22:55.680 --> 00:22:57.680
+What is Hapur?
+
+00:22:57.680 --> 00:22:59.680
+Viacity.
+
+00:22:59.680 --> 00:23:01.680
+Where will the train go?
+
+00:23:01.680 --> 00:23:03.680
+And this is number 4.
+
+00:23:03.680 --> 00:23:05.680
+So 1, 2, 3, 4.
+
+00:23:05.680 --> 00:23:07.680
+We have to concatenate.
+
+00:23:07.680 --> 00:23:09.680
+And how will we do it?
+
+00:23:09.680 --> 00:23:11.680
+I will show it to you.
+
+00:23:11.680 --> 00:23:13.680
+4 is our viacity.
+
+00:23:13.680 --> 00:23:15.680
+You can do it like this.
+
+00:23:15.680 --> 00:23:17.680
+Now we have to generate.
+
+00:23:17.680 --> 00:23:19.680
+Hapur was K-Raz.
+
+00:23:19.680 --> 00:23:21.680
+Or Sechalkar.
+
+00:23:21.680 --> 00:23:23.680
+Sechalkar is Hapur.
+
+00:23:23.680 --> 00:23:25.680
+Sechalkar means via Hapur.
+
+00:23:25.680 --> 00:23:27.680
+So we have to generate Sechalkar.
+
+00:23:27.680 --> 00:23:29.680
+And it will be exactly the same code.
+
+00:23:29.680 --> 00:23:31.680
+And I will tell you the time stamp.
+
+00:23:31.680 --> 00:23:33.680
+Where is Sechalkar in my Railway.mp3.
+
+00:23:33.680 --> 00:23:35.680
+Sechalkar is 91,000.
+
+00:23:35.680 --> 00:23:37.680
+Sorry, Barely.
+
+00:23:37.680 --> 00:23:39.680
+Sechalkar is Hapur K-Raz.
+
+00:23:39.680 --> 00:23:41.680
+So we have to generate K-Raz.
+
+00:23:41.680 --> 00:23:43.680
+We have to generate K-Raz.
+
+00:23:43.680 --> 00:23:45.680
+Viacity.
+
+00:23:45.680 --> 00:23:47.680
+Sechalkar means from.
+
+00:23:47.680 --> 00:23:49.680
+My bad.
+
+00:23:49.680 --> 00:23:51.680
+K-Raz.
+
+00:23:51.680 --> 00:23:53.680
+I have written it here.
+
+00:23:53.680 --> 00:23:55.680
+So I am telling you.
+
+00:23:55.680 --> 00:23:57.680
+So we have the time stamp of K-Raz.
+
+00:23:57.680 --> 00:23:59.680
+And this is our fifth number audio.
+
+00:23:59.680 --> 00:24:01.680
+So what will we do here?
+
+00:24:01.680 --> 00:24:03.680
+2, I have written 1.
+
+00:24:03.680 --> 00:24:05.680
+Then I have written 2.
+
+00:24:05.680 --> 00:24:07.680
+So I will make it 3.
+
+00:24:07.680 --> 00:24:09.680
+And after that I have made it 3.
+
+00:24:09.680 --> 00:24:11.680
+And we will generate 4.
+
+00:24:11.680 --> 00:24:13.680
+This is my fifth mp3.
+
+00:24:13.680 --> 00:24:15.680
+Now we will see what is the sixth mp3.
+
+00:24:15.680 --> 00:24:17.680
+So if I play the announcement again.
+
+00:24:17.680 --> 00:24:19.680
+If you play it yourself.
+
+00:24:19.680 --> 00:24:21.680
+I have heard it many times.
+
+00:24:21.680 --> 00:24:23.680
+And I travel a lot in the Railway.
+
+00:24:23.680 --> 00:24:25.680
+Tell me in the comments if you travel in
+the Railway or not.
+
+00:24:25.680 --> 00:24:27.680
+So this is our 2 city.
+
+00:24:27.680 --> 00:24:29.680
+Here comes the new Delhi.
+
+00:24:29.680 --> 00:24:31.680
+The one to go.
+
+00:24:31.680 --> 00:24:33.680
+So 2 city.
+
+00:24:33.680 --> 00:24:35.680
+So our new Delhi will be here.
+
+00:24:35.680 --> 00:24:37.680
+6 is 2 city.
+
+00:24:37.680 --> 00:24:39.680
+We have to generate.
+
+00:24:39.680 --> 00:24:41.680
+The car that will go to generate.
+
+00:24:41.680 --> 00:24:43.680
+The car that will go to generate.
+
+00:24:43.680 --> 00:24:45.680
+The car that will go to generate.
+
+00:24:45.680 --> 00:24:47.680
+So here it will be.
+
+00:24:47.680 --> 00:24:49.680
+The road of Ghaziabad.
+
+00:24:49.680 --> 00:24:51.680
+The car that will go to New Delhi.
+
+00:24:51.680 --> 00:24:53.680
+So this is here.
+
+00:24:53.680 --> 00:24:55.680
+This is the piece that we have to take
+out.
+
+00:24:55.680 --> 00:24:57.680
+So how will I take out this piece.
+
+00:24:57.680 --> 00:24:59.680
+I should know where that piece is coming
+from.
+
+00:24:59.680 --> 00:25:01.680
+So first I will put the number.
+
+00:25:01.680 --> 00:25:03.680
+The number of mp3.
+
+00:25:03.680 --> 00:25:05.680
+Which number is mp3.
+
+00:25:05.680 --> 00:25:07.680
+This is mp3.
+
+00:25:07.680 --> 00:25:09.680
+This is the start and finish.
+
+00:25:09.680 --> 00:25:11.680
+What is the start.
+
+00:25:11.680 --> 00:25:13.680
+96,998
+
+00:25:13.680 --> 00:25:15.680
+I have taken out this.
+
+00:25:15.680 --> 00:25:17.680
+Precisely I have taken out my railway.
+
+00:25:17.680 --> 00:25:19.680
+mp3 which I have brought.
+
+00:25:19.680 --> 00:25:21.680
+I have brought this.
+
+00:25:21.680 --> 00:25:23.680
+By recording.
+
+00:25:23.680 --> 00:25:25.680
+You can record your mp3 and take out its
+seconds.
+
+00:25:25.680 --> 00:25:27.680
+So 6 is here.
+
+00:25:27.680 --> 00:25:29.680
+We have 7. Now 8.
+
+00:25:29.680 --> 00:25:31.680
+What will be 8 now.
+
+00:25:31.680 --> 00:25:33.680
+If you have heard the announcement.
+
+00:25:33.680 --> 00:25:35.680
+This is the car.
+
+00:25:35.680 --> 00:25:37.680
+1,4,3,1,5
+
+00:25:37.680 --> 00:25:39.680
+Intercity Express.
+
+00:25:39.680 --> 00:25:41.680
+Train number and name.
+
+00:25:41.680 --> 00:25:43.680
+Train number will also come.
+
+00:25:43.680 --> 00:25:45.680
+Name will also come.
+
+00:25:45.680 --> 00:25:47.680
+Then what will come after that.
+
+00:25:47.680 --> 00:25:49.680
+What will be the new mp3 after 8.
+
+00:25:49.680 --> 00:25:51.680
+In some time.
+
+00:25:51.680 --> 00:25:53.680
+Platform sign.
+
+00:25:53.680 --> 00:25:55.680
+So I will write 9 is.
+
+00:25:55.680 --> 00:25:57.680
+Number 9 is.
+
+00:25:57.680 --> 00:26:01.220
+I will write number 9.
+
+00:26:01.220 --> 00:26:03.220
+I did not write 7 here.
+
+00:26:03.220 --> 00:26:05.220
+I will write 9.
+
+00:26:05.220 --> 00:26:07.220
+In some time.
+
+00:26:07.220 --> 00:26:09.220
+Generate.
+
+00:26:09.220 --> 00:26:11.220
+Platform sign.
+
+00:26:11.220 --> 00:26:13.220
+After that we will give platform sign.
+
+00:26:15.220 --> 00:26:17.220
+I will copy this.
+
+00:26:17.220 --> 00:26:19.220
+I have heard this mp3.
+
+00:26:19.220 --> 00:26:21.220
+I am telling you again and again.
+
+00:26:21.220 --> 00:26:23.220
+I know where I am writing this number.
+
+00:26:23.220 --> 00:26:25.220
+I have heard this mp3.
+
+00:26:25.220 --> 00:26:27.220
+And I have taken out which second is
+coming.
+
+00:26:27.220 --> 00:26:29.220
+In some time.
+
+00:26:29.220 --> 00:26:31.220
+So this is coming.
+
+00:26:31.220 --> 00:26:33.220
+105.5 seconds.
+
+00:26:33.220 --> 00:26:35.220
+105.5 seconds.
+
+00:26:35.220 --> 00:26:37.220
+And talking about this.
+
+00:26:37.220 --> 00:26:39.220
+108.2 seconds.
+
+00:26:39.220 --> 00:26:41.220
+And here in Pire Dub.
+
+00:26:41.220 --> 00:26:43.220
+Everything goes in millisecond.
+
+00:26:43.220 --> 00:26:45.220
+I have already told you.
+
+00:26:45.220 --> 00:26:47.220
+And this will become our 9.mp3.
+
+00:26:47.220 --> 00:26:49.220
+8.mp3 is our train number and name.
+
+00:26:49.220 --> 00:26:51.220
+After that in some time.
+
+00:26:51.220 --> 00:26:53.220
+Platform sign.
+
+00:26:53.220 --> 00:26:55.220
+Then here platform number will come.
+
+00:26:55.220 --> 00:26:57.220
+3 is coming.
+
+00:26:57.220 --> 00:26:59.220
+So first of all.
+
+00:26:59.220 --> 00:27:01.220
+Number.
+
+00:27:01.220 --> 00:27:03.220
+And what will be 11?
+
+00:27:03.220 --> 00:27:05.220
+We will have to generate 11.
+
+00:27:05.220 --> 00:27:07.220
+But it is coming.
+
+00:27:07.220 --> 00:27:09.220
+Generate.
+
+00:27:09.220 --> 00:27:11.220
+But it is coming.
+
+00:27:11.220 --> 00:27:13.220
+We have to generate this.
+
+00:27:13.220 --> 00:27:15.220
+So exactly same strategy.
+
+00:27:15.220 --> 00:27:17.220
+And it is coming.
+
+00:27:17.220 --> 00:27:19.220
+That starting and ending milliseconds.
+
+00:27:19.220 --> 00:27:21.220
+Which I have taken out.
+
+00:27:21.220 --> 00:27:23.220
+It starts from 109 seconds.
+
+00:27:23.220 --> 00:27:25.220
+It says but it is coming.
+
+00:27:25.220 --> 00:27:27.220
+And after that.
+
+00:27:27.220 --> 00:27:29.220
+112.2 milliseconds.
+
+00:27:29.220 --> 00:27:31.220
+In fact I have tuned it very fine.
+
+00:27:31.220 --> 00:27:33.220
+So.
+
+00:27:33.220 --> 00:27:35.220
+I saw it on 112.25 seconds.
+
+00:27:35.220 --> 00:27:37.220
+It was the best.
+
+00:27:37.220 --> 00:27:39.220
+I have played it.
+
+00:27:39.220 --> 00:27:41.220
+Like I have done it for this.
+
+00:27:41.220 --> 00:27:43.220
+For the previous one.
+
+00:27:43.220 --> 00:27:45.220
+I didn't want to waste time for the rest.
+
+00:27:45.220 --> 00:27:47.220
+So I have not done it.
+
+00:27:47.220 --> 00:27:49.220
+So what will happen if you have done it.
+
+00:27:49.220 --> 00:27:51.220
+In fact I will get 11 files here.
+
+00:27:51.220 --> 00:27:53.220
+So this was number 11.
+
+00:27:53.220 --> 00:27:55.220
+Number 10.
+
+00:27:55.220 --> 00:27:57.220
+Number 1.
+
+00:27:57.220 --> 00:27:59.220
+We will generate 2.
+
+00:27:59.220 --> 00:28:01.220
+Number 3.
+
+00:28:01.220 --> 00:28:03.220
+Number 4.
+
+00:28:03.220 --> 00:28:05.220
+Number 5.
+
+00:28:05.220 --> 00:28:07.220
+Number 6.
+
+00:28:07.220 --> 00:28:09.220
+Number 8.
+
+00:28:09.220 --> 00:28:11.220
+Number 9.
+
+00:28:11.220 --> 00:28:13.220
+Number 10.
+
+00:28:13.220 --> 00:28:15.220
+Number 11.
+
+00:28:15.220 --> 00:28:17.220
+Number 11.
+
+00:28:17.220 --> 00:28:19.220
+Number 12.
+
+00:28:19.220 --> 00:28:21.220
+Number 13.
+
+00:28:21.220 --> 00:28:23.220
+Number 14.
+
+00:28:23.220 --> 00:28:25.220
+Number 19.
+
+00:28:25.220 --> 00:28:27.220
+You can see it.
+
+00:28:27.220 --> 00:28:29.220
+I'll zoom a little for you.
+
+00:28:29.220 --> 00:28:31.220
+All of these files came.
+
+00:28:31.220 --> 00:28:33.220
+3.
+
+00:28:33.220 --> 00:28:34.020
+Number 5.
+
+00:28:34.020 --> 00:28:34.900
+Number 7.
+
+00:28:34.900 --> 00:28:36.900
+Means the odd numbers.
+
+00:28:36.900 --> 00:28:39.220
+It tells me that all of these
+announcements will start.
+
+00:28:39.220 --> 00:28:41.220
+Then we will inform.
+
+00:28:41.220 --> 00:28:43.220
+the people.
+
+00:28:43.220 --> 00:28:45.220
+Hapur, Lucknow,
+
+00:28:45.220 --> 00:28:47.220
+Vishakhapatnam and
+
+00:28:47.220 --> 00:28:49.220
+Bangalore and
+
+00:28:49.220 --> 00:28:51.220
+Mumbai would do it this way.
+
+00:28:51.220 --> 00:28:54.220
+I will play this mp3, see if it is correct
+or not
+
+00:28:54.220 --> 00:28:58.520
+this is playing
+
+00:28:58.520 --> 00:29:00.520
+then pay attention to this
+
+00:29:00.520 --> 00:29:02.520
+then I have to add city name here
+
+00:29:02.520 --> 00:29:04.520
+Barely, go from here
+
+00:29:04.520 --> 00:29:06.520
+and then I have to stitch all those mp3
+
+00:29:06.520 --> 00:29:08.520
+so all these skeleton mp3 I have got here
+
+00:29:08.520 --> 00:29:10.520
+now what I have to do
+
+00:29:10.520 --> 00:29:12.520
+I have to generate announcement
+
+00:29:12.520 --> 00:29:14.520
+generate announcement function
+
+00:29:14.520 --> 00:29:16.520
+so let's remove the pass from here
+
+00:29:16.520 --> 00:29:18.520
+and the first thing I will do
+
+00:29:18.520 --> 00:29:20.520
+I will read this excel
+
+00:29:20.520 --> 00:29:22.520
+pd.read excel
+
+00:29:22.520 --> 00:29:24.520
+which excel I will read
+
+00:29:24.520 --> 00:29:27.520
+announce underscore hindi.xlsx
+
+00:29:27.520 --> 00:29:29.520
+sorry, I will file name it
+
+00:29:29.520 --> 00:29:31.520
+because I have made this function
+
+00:29:31.520 --> 00:29:33.520
+and I am passing this announce underscore
+hindi.xlsx
+
+00:29:33.520 --> 00:29:35.520
+so after doing this
+
+00:29:35.520 --> 00:29:37.520
+now what I will do
+
+00:29:37.520 --> 00:29:39.520
+I have written df is equal to pd.read
+excel
+
+00:29:39.520 --> 00:29:41.520
+file name
+
+00:29:41.520 --> 00:29:43.520
+now I will print it and see
+
+00:29:43.520 --> 00:29:45.520
+how is this df
+
+00:29:45.520 --> 00:29:47.520
+is it correct or not
+
+00:29:47.520 --> 00:29:49.520
+I will run it
+
+00:29:49.520 --> 00:29:51.520
+so all these mp3 will generate
+
+00:29:51.520 --> 00:29:53.520
+but it is ok
+
+00:29:53.520 --> 00:29:55.520
+let it happen
+
+00:29:55.520 --> 00:29:57.520
+as I will do
+
+00:29:57.520 --> 00:29:59.520
+you have to see here
+
+00:29:59.520 --> 00:30:01.520
+I am writing this skeleton
+
+00:30:01.520 --> 00:30:03.520
+then it will generate
+
+00:30:03.520 --> 00:30:05.520
+now it will do the generating announcement
+
+00:30:05.520 --> 00:30:07.520
+and see here my data frame is here
+
+00:30:07.520 --> 00:30:09.520
+so there are only 2 trains here
+
+00:30:09.520 --> 00:30:11.520
+you can atleast see 10-20 trains
+
+00:30:11.520 --> 00:30:13.520
+all these are generated or not
+
+00:30:13.520 --> 00:30:15.520
+and after doing this
+
+00:30:15.520 --> 00:30:17.520
+what you have to do
+
+00:30:17.520 --> 00:30:19.520
+is to iterate this df
+
+00:30:19.520 --> 00:30:21.520
+and to iterate this df
+
+00:30:21.520 --> 00:30:23.520
+what we will do
+
+00:30:23.520 --> 00:30:25.520
+we will use
+
+00:30:25.520 --> 00:30:27.520
+for index,item
+
+00:30:27.520 --> 00:30:29.520
+in df.iter rows
+
+00:30:29.520 --> 00:30:31.520
+and iter rows
+
+00:30:31.520 --> 00:30:33.520
+is a function of tanda's data frame
+
+00:30:33.520 --> 00:30:35.520
+which if you start with index
+
+00:30:35.520 --> 00:30:37.520
+i.e. it starts with 0
+
+00:30:37.520 --> 00:30:39.520
+and what is item
+
+00:30:39.520 --> 00:30:41.520
+it iterates rows
+
+00:30:41.520 --> 00:30:43.520
+basically it is 0,1,2,3 in index
+
+00:30:43.520 --> 00:30:45.520
+and in item it is complete rows
+
+00:30:45.520 --> 00:30:47.520
+from item you can do this
+
+00:30:47.520 --> 00:30:49.520
+item train number
+
+00:30:49.520 --> 00:30:51.520
+item train name
+
+00:30:51.520 --> 00:30:53.520
+item from
+
+00:30:53.520 --> 00:30:55.520
+item to
+
+00:30:55.520 --> 00:30:57.520
+so you get all these things
+
+00:30:57.520 --> 00:30:59.520
+here
+
+00:30:59.520 --> 00:31:01.520
+what we will do in this
+
+00:31:01.520 --> 00:31:03.520
+first we will generate
+
+00:31:03.520 --> 00:31:05.520
+generate to
+
+00:31:05.520 --> 00:31:07.520
+from city
+
+00:31:07.520 --> 00:31:09.520
+because from city we did not generate
+
+00:31:09.520 --> 00:31:11.520
+if I make a new file
+
+00:31:11.520 --> 00:31:13.520
+and in that new file
+
+00:31:13.520 --> 00:31:15.520
+which i have to generate
+
+00:31:15.520 --> 00:31:17.520
+So we generate
+
+00:31:17.520 --> 00:31:19.520
+from city
+
+00:31:19.520 --> 00:31:21.520
+number 4
+
+00:31:21.520 --> 00:31:23.520
+via city
+
+00:31:23.520 --> 00:31:25.520
+and after that we generate
+
+00:31:25.520 --> 00:31:27.520
+via city
+
+00:31:27.520 --> 00:31:29.520
+number 6
+
+00:31:29.520 --> 00:31:31.520
+number 6 to 2 city
+
+00:31:31.520 --> 00:31:33.520
+where train is going
+
+00:31:33.520 --> 00:31:35.520
+generate
+
+00:31:35.520 --> 00:31:37.520
+number 8
+
+00:31:37.520 --> 00:31:39.520
+and name of train
+
+00:31:39.520 --> 00:31:41.520
+number 10
+
+00:31:41.520 --> 00:31:43.520
+you have to generate a plan
+
+00:31:43.520 --> 00:31:45.520
+some work gets boring
+
+00:31:45.520 --> 00:31:47.520
+but when it becomes the final product
+
+00:31:47.520 --> 00:31:49.520
+I won't save it
+
+00:31:49.520 --> 00:31:51.520
+I will delete it
+
+00:31:51.520 --> 00:31:53.520
+I will save the main.py
+
+00:31:53.520 --> 00:31:55.520
+I will save it
+
+00:31:55.520 --> 00:31:57.520
+I will copy
+
+00:31:57.520 --> 00:31:59.520
+all these
+
+00:31:59.520 --> 00:32:01.520
+and in fact
+
+00:32:01.520 --> 00:32:03.520
+I will do one thing
+
+00:32:03.520 --> 00:32:05.520
+I will use the multi cursor functionality
+
+00:32:05.520 --> 00:32:07.520
+of Alt and Shift
+
+00:32:07.520 --> 00:32:09.520
+then I will use Alt
+
+00:32:09.520 --> 00:32:11.520
+I will delete it
+
+00:32:11.520 --> 00:32:13.520
+and I will write generate
+
+00:32:13.520 --> 00:32:15.520
+because this time we are generating
+
+00:32:15.520 --> 00:32:17.520
+and I will copy and paste
+
+00:32:17.520 --> 00:32:19.520
+all these
+
+00:32:19.520 --> 00:32:21.520
+sorry
+
+00:32:21.520 --> 00:32:23.520
+Ctrl V to paste
+
+00:32:23.520 --> 00:32:25.520
+in fact I copied it wrong
+
+00:32:25.520 --> 00:32:27.520
+so I will delete it and paste it
+
+00:32:27.520 --> 00:32:29.520
+you guys do a lot of good work
+
+00:32:29.520 --> 00:32:31.520
+of copy pasting
+
+00:32:31.520 --> 00:32:33.520
+I mean of running the computer
+
+00:32:33.520 --> 00:32:35.520
+number 2 is generate from city
+
+00:32:35.520 --> 00:32:37.520
+so we have to generate from city
+
+00:32:37.520 --> 00:32:39.520
+I will do text to speech function
+
+00:32:39.520 --> 00:32:41.520
+in that
+
+00:32:41.520 --> 00:32:43.520
+I will pass
+
+00:32:43.520 --> 00:32:45.520
+item from
+
+00:32:45.520 --> 00:32:47.520
+I will say pass from
+
+00:32:47.520 --> 00:32:49.520
+text to speech
+
+00:32:49.520 --> 00:32:51.520
+and name it
+
+00:32:51.520 --> 00:32:53.520
+2 underscore hindi dot mp3
+
+00:32:53.520 --> 00:32:55.520
+along with that
+
+00:32:55.520 --> 00:32:57.520
+same thing will happen in viacity
+
+00:32:57.520 --> 00:32:59.520
+we have not written text to speech
+function
+
+00:32:59.520 --> 00:33:01.520
+I will tell you
+
+00:33:01.520 --> 00:33:03.520
+the function of text to speech
+
+00:33:03.520 --> 00:33:05.520
+we are going to write
+
+00:33:05.520 --> 00:33:07.520
+the function of text to speech
+
+00:33:07.520 --> 00:33:09.520
+we will write
+
+00:33:09.520 --> 00:33:11.520
+text to speech function
+
+00:33:11.520 --> 00:33:13.520
+and number 2 from city
+
+00:33:13.520 --> 00:33:15.520
+it was viya so it is viya in data frame
+
+00:33:15.520 --> 00:33:17.520
+it is 2
+
+00:33:17.520 --> 00:33:19.520
+in data frame
+
+00:33:19.520 --> 00:33:21.520
+it is train number
+
+00:33:21.520 --> 00:33:23.520
+and we need the name of train
+
+00:33:23.520 --> 00:33:25.520
+so let's do one thing
+
+00:33:25.520 --> 00:33:27.520
+plus
+
+00:33:27.520 --> 00:33:29.520
+item
+
+00:33:29.520 --> 00:33:31.520
+train underscore name
+
+00:33:31.520 --> 00:33:33.520
+so we need train number
+
+00:33:33.520 --> 00:33:35.520
+we need name
+
+00:33:35.520 --> 00:33:37.520
+and space
+
+00:33:37.520 --> 00:33:39.520
+if train number and name doesn't have
+space
+
+00:33:39.520 --> 00:33:41.520
+then it will be connected
+
+00:33:41.520 --> 00:33:43.520
+so it can be problem in reading
+
+00:33:43.520 --> 00:33:45.520
+so I have written something here
+
+00:33:45.520 --> 00:33:47.520
+it is 2 dot mp3
+
+00:33:47.520 --> 00:33:49.520
+it is 4 dot mp3
+
+00:33:49.520 --> 00:33:51.520
+it is 6 dot mp3
+
+00:33:51.520 --> 00:33:53.520
+it is 8 dot mp3
+
+00:33:53.520 --> 00:33:55.520
+it is 8 underscore hindi dot mp3
+
+00:33:55.520 --> 00:33:57.520
+and it is obviously 10 underscore hindi
+dot mp3
+
+00:33:57.520 --> 00:33:59.520
+and platform
+
+00:33:59.520 --> 00:34:01.520
+so what will my function
+
+00:34:01.520 --> 00:34:03.520
+in this data frame
+
+00:34:03.520 --> 00:34:05.520
+in my excel sheet
+
+00:34:05.520 --> 00:34:07.520
+it will generate mp3 for all
+
+00:34:07.520 --> 00:34:09.520
+for all
+
+00:34:09.520 --> 00:34:11.520
+first it will do 2 underscore hindi
+
+00:34:11.520 --> 00:34:13.520
+4 underscore hindi
+
+00:34:13.520 --> 00:34:15.520
+6 underscore hindi
+
+00:34:15.520 --> 00:34:17.520
+8 underscore hindi
+
+00:34:17.520 --> 00:34:19.520
+10 underscore hindi
+
+00:34:19.520 --> 00:34:21.520
+and after that
+
+00:34:21.520 --> 00:34:23.520
+merge all these audio
+
+00:34:23.520 --> 00:34:25.520
+I will write audio is equal to
+
+00:34:25.520 --> 00:34:27.520
+I will write f string
+
+00:34:27.520 --> 00:34:29.520
+I am using short hands here
+
+00:34:29.520 --> 00:34:31.520
+on this channel
+
+00:34:31.520 --> 00:34:33.520
+if you have seen my course
+
+00:34:33.520 --> 00:34:35.520
+this is part of python 212 for absolute
+beginners
+
+00:34:35.520 --> 00:34:37.520
+if you don't know
+
+00:34:37.520 --> 00:34:39.520
+you can check out here
+
+00:34:39.520 --> 00:34:41.520
+I won't waste your time
+
+00:34:41.520 --> 00:34:43.520
+but some people use it
+
+00:34:43.520 --> 00:34:45.520
+so I am telling you
+
+00:34:45.520 --> 00:34:47.520
+you can access python 212 for absolute
+beginners
+
+00:34:47.520 --> 00:34:49.520
+in hindi playlist
+
+00:34:49.520 --> 00:34:51.520
+I have made this course
+
+00:34:51.520 --> 00:34:53.520
+you can access it
+
+00:34:53.520 --> 00:34:55.520
+back to visual studio
+
+00:34:55.520 --> 00:34:57.520
+I will write underscore
+
+00:34:57.520 --> 00:34:59.520
+what I did here
+
+00:34:59.520 --> 00:35:01.520
+I will do
+
+00:35:01.520 --> 00:35:03.520
+i underscore hindi dot mp3
+
+00:35:03.520 --> 00:35:05.520
+why did I do this
+
+00:35:05.520 --> 00:35:07.520
+I want to make a list
+
+00:35:07.520 --> 00:35:09.520
+1 underscore hindi dot mp3
+
+00:35:09.520 --> 00:35:11.520
+2 underscore hindi dot mp3
+
+00:35:11.520 --> 00:35:13.520
+3 underscore hindi dot mp3
+
+00:35:13.520 --> 00:35:15.520
+and I want to take it up to 11
+
+00:35:15.520 --> 00:35:17.520
+so I will write for i in range
+
+00:35:17.520 --> 00:35:19.520
+1 to 12
+
+00:35:19.520 --> 00:35:21.520
+so it will give me up to 11
+
+00:35:21.520 --> 00:35:23.520
+so what will be in my list
+
+00:35:23.520 --> 00:35:25.520
+1 underscore hindi dot mp3
+
+00:35:25.520 --> 00:35:27.520
+so I have used list comprehension
+
+00:35:27.520 --> 00:35:29.520
+which I have told you in this course
+
+00:35:29.520 --> 00:35:31.520
+so if you haven't seen this course
+
+00:35:31.520 --> 00:35:33.520
+then you can watch it completely later
+
+00:35:33.520 --> 00:35:35.520
+I will come back here
+
+00:35:35.520 --> 00:35:37.520
+I have written audios
+
+00:35:37.520 --> 00:35:39.520
+now I will write announcement
+
+00:35:39.520 --> 00:35:41.520
+is equal to merge audios
+
+00:35:41.520 --> 00:35:43.520
+what is merge audios
+
+00:35:43.520 --> 00:35:45.520
+merge audios takes a list of audios
+
+00:35:45.520 --> 00:35:47.520
+and gives us an object
+
+00:35:47.520 --> 00:35:49.520
+which we can export later
+
+00:35:49.520 --> 00:35:51.520
+so I will write announcement dot export
+
+00:35:51.520 --> 00:35:53.520
+and I will export this
+
+00:35:53.520 --> 00:35:55.520
+I will write an fstring
+
+00:35:55.520 --> 00:35:57.520
+I will keep its name
+
+00:35:57.520 --> 00:35:59.520
+announcement underscore
+
+00:35:59.520 --> 00:36:01.520
+I want to keep something like this
+
+00:36:01.520 --> 00:36:03.520
+announcement underscore 1
+
+00:36:03.520 --> 00:36:05.520
+announcement underscore 2 dot mp3
+
+00:36:05.520 --> 00:36:07.520
+announcement underscore 3 dot mp3
+
+00:36:07.520 --> 00:36:09.520
+so our index starts from 0
+
+00:36:09.520 --> 00:36:11.520
+so if I want to make this
+
+00:36:11.520 --> 00:36:13.520
+1 to 3 4
+
+00:36:13.520 --> 00:36:15.520
+then I will have to write 1 plus 1
+
+00:36:15.520 --> 00:36:17.520
+otherwise announcement underscore 0 dot
+mp3
+
+00:36:17.520 --> 00:36:19.520
+announcement underscore 1 dot mp3
+
+00:36:19.520 --> 00:36:21.520
+2 dot mp3
+
+00:36:21.520 --> 00:36:23.520
+that will become
+
+00:36:23.520 --> 00:36:25.520
+so I will write dot mp3
+
+00:36:25.520 --> 00:36:27.520
+and here I will have to give the second
+argument
+
+00:36:27.520 --> 00:36:29.520
+format is equal to mp3
+
+00:36:29.520 --> 00:36:31.520
+done
+
+00:36:31.520 --> 00:36:33.520
+now you are thinking that sometimes I am
+using single code
+
+00:36:33.520 --> 00:36:35.520
+now I am using double code
+
+00:36:35.520 --> 00:36:37.520
+yes you are absolutely right
+
+00:36:37.520 --> 00:36:39.520
+you should keep it consistent
+
+00:36:39.520 --> 00:36:41.520
+then your program looks good
+
+00:36:41.520 --> 00:36:43.520
+but again it works
+
+00:36:43.520 --> 00:36:45.520
+until then it works
+
+00:36:45.520 --> 00:36:47.520
+so what will you do
+
+00:36:47.520 --> 00:36:49.520
+all this 2,3,4,5,6,7
+
+00:36:49.520 --> 00:36:51.520
+announcement
+
+00:36:51.520 --> 00:36:53.520
+why is this error getting
+
+00:36:53.520 --> 00:36:55.520
+assigning result of a function
+
+00:36:55.520 --> 00:36:57.520
+so what will you do
+
+00:36:57.520 --> 00:36:59.520
+this 2,4,6,8 and 10 mp3
+
+00:36:59.520 --> 00:37:01.520
+will generate
+
+00:37:01.520 --> 00:37:03.520
+and after that it will concatenate
+
+00:37:03.520 --> 00:37:05.520
+and make an announcement
+
+00:37:05.520 --> 00:37:07.520
+then when our loop will go
+
+00:37:07.520 --> 00:37:09.520
+then it will update
+
+00:37:09.520 --> 00:37:11.520
+that means it will become a new
+announcement
+
+00:37:11.520 --> 00:37:13.520
+then it will be updated
+
+00:37:13.520 --> 00:37:15.520
+then finally all announcements
+
+00:37:15.520 --> 00:37:17.520
+will be made
+
+00:37:17.520 --> 00:37:19.520
+now you can do one more thing
+
+00:37:19.520 --> 00:37:21.520
+you can do an announcement
+
+00:37:21.520 --> 00:37:23.520
+and train number wise
+
+00:37:23.520 --> 00:37:25.520
+so you can write something like
+
+00:37:25.520 --> 00:37:27.520
+announcement underscore
+
+00:37:27.520 --> 00:37:29.520
+announcement underscore
+
+00:37:29.520 --> 00:37:31.520
+and you can do something like this
+
+00:37:31.520 --> 00:37:33.520
+you can add train number
+
+00:37:33.520 --> 00:37:35.520
+so what will happen is
+
+00:37:35.520 --> 00:37:37.520
+after announcement
+
+00:37:37.520 --> 00:37:39.520
+you have given train number
+
+00:37:39.520 --> 00:37:41.520
+then you will know which is the
+announcement
+
+00:37:41.520 --> 00:37:43.520
+now let's go to merge audio
+
+00:37:43.520 --> 00:37:45.520
+function
+
+00:37:45.520 --> 00:37:47.520
+because how can we write such a function
+
+00:37:47.520 --> 00:37:49.520
+which will do
+
+00:37:49.520 --> 00:37:51.520
+will take the list of audios
+
+00:37:51.520 --> 00:37:53.520
+and will merge us
+
+00:37:53.520 --> 00:37:55.520
+but we have to complete text to speech
+function
+
+00:37:55.520 --> 00:37:57.520
+so we will complete both
+
+00:37:57.520 --> 00:37:59.520
+so let's start from merge audio
+
+00:37:59.520 --> 00:38:01.520
+first of all I will say that the combined
+mp3
+
+00:38:01.520 --> 00:38:03.520
+is going to be our
+
+00:38:03.520 --> 00:38:05.520
+for now
+
+00:38:05.520 --> 00:38:07.520
+it is going to be an empty mp3
+
+00:38:07.520 --> 00:38:09.520
+so we have an empty function in audio
+segment
+
+00:38:09.520 --> 00:38:11.520
+which helps us
+
+00:38:11.520 --> 00:38:13.520
+to make an empty audio
+
+00:38:13.520 --> 00:38:15.520
+so I will write
+
+00:38:15.520 --> 00:38:17.520
+for
+
+00:38:17.520 --> 00:38:19.520
+audio
+
+00:38:19.520 --> 00:38:21.520
+in audios
+
+00:38:21.520 --> 00:38:23.520
+not audio
+
+00:38:23.520 --> 00:38:25.520
+let me remove it
+
+00:38:25.520 --> 00:38:27.520
+in audios
+
+00:38:27.520 --> 00:38:29.520
+I will write
+
+00:38:29.520 --> 00:38:31.520
+you can do plus
+
+00:38:31.520 --> 00:38:33.520
+audio segment
+
+00:38:33.520 --> 00:38:35.520
+dot from mp3
+
+00:38:35.520 --> 00:38:37.520
+mp3
+
+00:38:37.520 --> 00:38:39.520
+song
+
+00:38:39.520 --> 00:38:41.520
+in fact not song audio
+
+00:38:41.520 --> 00:38:43.520
+but audio
+
+00:38:43.520 --> 00:38:45.520
+so what will happen
+
+00:38:45.520 --> 00:38:47.520
+that in combined
+
+00:38:47.520 --> 00:38:49.520
+which was an empty audio
+
+00:38:49.520 --> 00:38:51.520
+in that your one dot mp3 will join
+
+00:38:51.520 --> 00:38:53.520
+so what will happen
+
+00:38:53.520 --> 00:38:55.520
+then in that two dot mp3 will join
+
+00:38:55.520 --> 00:38:57.520
+then three dot mp3 will join
+
+00:38:57.520 --> 00:38:59.520
+so it will stretch from all one
+
+00:38:59.520 --> 00:39:01.520
+to eleven dot mp3 files
+
+00:39:01.520 --> 00:39:03.520
+so we will complete an announcement
+
+00:39:03.520 --> 00:39:05.520
+of one train
+
+00:39:05.520 --> 00:39:07.520
+it has merged once
+
+00:39:07.520 --> 00:39:09.520
+so I will return it
+
+00:39:09.520 --> 00:39:11.520
+I will say return combined
+
+00:39:11.520 --> 00:39:13.520
+return the combined
+
+00:39:13.520 --> 00:39:15.520
+okay
+
+00:39:15.520 --> 00:39:17.520
+and here we will run it
+
+00:39:17.520 --> 00:39:19.520
+and test it
+
+00:39:19.520 --> 00:39:21.520
+but now I will do
+
+00:39:21.520 --> 00:39:23.520
+before testing
+
+00:39:23.520 --> 00:39:25.520
+I will complete text to speech function
+
+00:39:25.520 --> 00:39:27.520
+so I will write
+
+00:39:27.520 --> 00:39:29.520
+my text is equal to str text
+
+00:39:29.520 --> 00:39:31.520
+because our text
+
+00:39:31.520 --> 00:39:33.520
+can also be string
+
+00:39:33.520 --> 00:39:35.520
+so it has to be converted to string
+
+00:39:35.520 --> 00:39:37.520
+then here we have to give a language
+
+00:39:37.520 --> 00:39:39.520
+now if you want more features
+
+00:39:39.520 --> 00:39:41.520
+then search GTS
+
+00:39:41.520 --> 00:39:43.520
+on google
+
+00:39:43.520 --> 00:39:45.520
+after searching GTS
+
+00:39:45.520 --> 00:39:47.520
+you will get the documentation of GTS
+
+00:39:47.520 --> 00:39:49.520
+and in the documentation of GTS
+
+00:39:49.520 --> 00:39:51.520
+you can easily read it
+
+00:39:51.520 --> 00:39:53.520
+there are many things given in it
+
+00:39:53.520 --> 00:39:55.520
+how to use this model
+
+00:39:55.520 --> 00:39:57.520
+but again we will come back
+
+00:39:57.520 --> 00:39:59.520
+language is equal to Hindi
+
+00:39:59.520 --> 00:40:01.520
+and here myobj
+
+00:40:01.520 --> 00:40:03.520
+is equal to
+
+00:40:03.520 --> 00:40:05.520
+GTS
+
+00:40:05.520 --> 00:40:07.520
+I will give it my text
+
+00:40:07.520 --> 00:40:09.520
+I will give it language
+
+00:40:09.520 --> 00:40:11.520
+and along with it
+
+00:40:11.520 --> 00:40:13.520
+I will give it slow is equal to true
+
+00:40:13.520 --> 00:40:15.520
+it will speak slowly
+
+00:40:15.520 --> 00:40:17.520
+I want it to speak slowly
+
+00:40:17.520 --> 00:40:19.520
+but if you want it to speak fast
+
+00:40:19.520 --> 00:40:21.520
+then slow is equal to false
+
+00:40:21.520 --> 00:40:23.520
+okay so it will
+
+00:40:23.520 --> 00:40:25.520
+speak slowly
+
+00:40:25.520 --> 00:40:27.520
+slow is equal to false
+
+00:40:27.520 --> 00:40:29.520
+myobj.save
+
+00:40:29.520 --> 00:40:31.520
+and here
+
+00:40:31.520 --> 00:40:33.520
+file name
+
+00:40:33.520 --> 00:40:35.520
+okay
+
+00:40:35.520 --> 00:40:37.520
+now what we will do
+
+00:40:37.520 --> 00:40:39.520
+text to speech function
+
+00:40:39.520 --> 00:40:41.520
+we will take a review of the whole program
+
+00:40:41.520 --> 00:40:43.520
+we completed our program
+
+00:40:43.520 --> 00:40:45.520
+by the way
+
+00:40:45.520 --> 00:40:47.520
+I will give it a minute
+
+00:40:47.520 --> 00:40:49.520
+what we will do in that amount of time
+
+00:40:49.520 --> 00:40:51.520
+we will take a full overview of the
+program
+
+00:40:51.520 --> 00:40:53.520
+in visual studio code
+
+00:40:53.520 --> 00:40:55.520
+you can minimize
+
+00:40:55.520 --> 00:40:57.520
+functions like this
+
+00:40:57.520 --> 00:40:59.520
+what happens
+
+00:40:59.520 --> 00:41:01.520
+taking a full overview of the program
+
+00:41:01.520 --> 00:41:03.520
+you get a lot of support
+
+00:41:03.520 --> 00:41:05.520
+and you can make your spaces consistent
+
+00:41:05.520 --> 00:41:07.520
+it will be good
+
+00:41:07.520 --> 00:41:09.520
+and after that
+
+00:41:09.520 --> 00:41:11.520
+I have made a merge audio function
+
+00:41:11.520 --> 00:41:13.520
+generate skeleton function
+
+00:41:13.520 --> 00:41:15.520
+generate announcement function
+
+00:41:15.520 --> 00:41:17.520
+generate skeleton run
+
+00:41:17.520 --> 00:41:19.520
+generate skeleton function
+
+00:41:19.520 --> 00:41:21.520
+takes my railway.mp3
+
+00:41:21.520 --> 00:41:23.520
+after taking railway.mp3
+
+00:41:23.520 --> 00:41:25.520
+what it does
+
+00:41:25.520 --> 00:41:27.520
+all the pieces
+
+00:41:27.520 --> 00:41:29.520
+1,3,5
+
+00:41:29.520 --> 00:41:31.520
+these pieces are saved
+
+00:41:31.520 --> 00:41:33.520
+1,3
+
+00:41:33.520 --> 00:41:35.520
+3
+
+00:41:35.520 --> 00:41:37.520
+5
+
+00:41:37.520 --> 00:41:39.520
+11
+
+00:41:39.520 --> 00:41:41.520
+which is generated in a common segment
+
+00:41:41.520 --> 00:41:43.520
+that is why I have named it skeleton
+
+00:41:43.520 --> 00:41:45.520
+it is called dhacha
+
+00:41:45.520 --> 00:41:47.520
+then in dhacha we will explain how to
+generate
+
+00:41:47.520 --> 00:41:49.520
+announcement
+
+00:41:49.520 --> 00:41:51.520
+what it does
+
+00:41:51.520 --> 00:41:53.520
+it does something
+
+00:41:53.520 --> 00:41:55.520
+that it reads our excel file
+
+00:41:55.520 --> 00:41:57.520
+which excel file
+
+00:41:57.520 --> 00:41:59.520
+which excel file
+
+00:41:59.520 --> 00:42:01.520
+announcement.xlsx
+
+00:42:01.520 --> 00:42:03.520
+one excel file is created here
+
+00:42:03.520 --> 00:42:05.520
+it reads it
+
+00:42:05.520 --> 00:42:07.520
+after reading it
+
+00:42:07.520 --> 00:42:09.520
+what it does is
+
+00:42:09.520 --> 00:42:11.520
+in this my train number
+
+00:42:11.520 --> 00:42:13.520
+where it is called intercity
+
+00:42:13.520 --> 00:42:15.520
+where it is called braily
+
+00:42:15.520 --> 00:42:17.520
+where it is called gaziabad
+
+00:42:17.520 --> 00:42:19.520
+where it is called platform
+
+00:42:19.520 --> 00:42:21.520
+it makes mp3
+
+00:42:21.520 --> 00:42:23.520
+it makes mp3 here
+
+00:42:23.520 --> 00:42:25.520
+using this text
+
+00:42:25.520 --> 00:42:27.520
+it makes mp3
+
+00:42:27.520 --> 00:42:29.520
+what it does
+
+00:42:29.520 --> 00:42:31.520
+it is called deli text
+
+00:42:31.520 --> 00:42:33.520
+it saves it
+
+00:42:33.520 --> 00:42:35.520
+in the name of hindi.mp3
+
+00:42:35.520 --> 00:42:37.520
+it saves it
+
+00:42:37.520 --> 00:42:39.520
+in the name of hindi.mp3
+
+00:42:39.520 --> 00:42:41.520
+it will do
+
+00:42:41.520 --> 00:42:43.520
+announcement
+
+00:42:43.520 --> 00:42:45.520
+your mp3 files are generated
+
+00:42:45.520 --> 00:42:47.520
+announcement is not generated
+
+00:42:47.520 --> 00:42:49.520
+only mp3 files are generated
+
+00:42:49.520 --> 00:42:51.520
+then what you can do
+
+00:42:51.520 --> 00:42:53.520
+merge audio function
+
+00:42:53.520 --> 00:42:55.520
+we will run the range function
+
+00:42:55.520 --> 00:42:57.520
+from 1 to 11
+
+00:42:57.520 --> 00:42:59.520
+all the audio will merge
+
+00:42:59.520 --> 00:43:01.520
+and then you can export the announcement
+
+00:43:01.520 --> 00:43:03.520
+and you can do this for all rows
+
+00:43:03.520 --> 00:43:05.520
+in our data frame
+
+00:43:05.520 --> 00:43:07.520
+there were only 2 rows
+
+00:43:07.520 --> 00:43:09.520
+in our excel sheet there were only 2 rows
+
+00:43:09.520 --> 00:43:11.520
+there were 2, 1, 3, these 2
+
+00:43:11.520 --> 00:43:13.520
+and these were our headers
+
+00:43:13.520 --> 00:43:15.520
+so for these 2 rows there are 2
+announcements
+
+00:43:15.520 --> 00:43:17.520
+announcement 1 is generated
+
+00:43:17.520 --> 00:43:19.520
+so if I run it
+
+00:43:19.520 --> 00:43:21.520
+1, 2, 3, 1, 5
+
+00:43:21.520 --> 00:43:43.040
+so in this way we have generated
+
+00:43:43.040 --> 00:43:45.040
+this announcement
+
+00:43:45.040 --> 00:43:47.040
+now if I tell you the announcement 2
+
+00:43:47.040 --> 00:43:49.040
+then what will happen in it
+
+00:43:49.040 --> 00:43:51.040
+there will be details of my other train
+
+00:43:51.040 --> 00:43:53.040
+first it said
+
+00:43:53.040 --> 00:43:55.040
+come on
+
+00:43:55.040 --> 00:43:57.040
+Lucknow
+
+00:43:57.040 --> 00:43:59.040
+see the car sign
+
+00:43:59.040 --> 00:44:01.040
+1, 4, 3, 1, 6
+
+00:44:01.040 --> 00:44:03.040
+Amritsar Havla mail
+
+00:44:03.040 --> 00:44:05.040
+platform number 7 is coming
+
+00:44:05.040 --> 00:44:07.040
+so this type of system
+
+00:44:07.040 --> 00:44:09.040
+this type of system
+
+00:44:09.040 --> 00:44:11.040
+can be generated
+
+00:44:11.040 --> 00:44:13.040
+so this type of software
+
+00:44:13.040 --> 00:44:15.040
+can be quite useful
+
+00:44:15.040 --> 00:44:17.040
+through our Indian Railways
+
+00:44:17.040 --> 00:44:19.040
+here you can't see the announcement
+
+00:44:19.040 --> 00:44:21.040
+but I would like to tell you
+
+00:44:21.040 --> 00:44:23.040
+that here we have
+
+00:44:23.040 --> 00:44:25.040
+different voices
+
+00:44:25.040 --> 00:44:27.040
+first I brought the actual voice
+
+00:44:27.040 --> 00:44:29.040
+which is played in our rail
+
+00:44:29.040 --> 00:44:31.040
+and another audio
+
+00:44:31.040 --> 00:44:33.040
+we have generated from text to speech
+
+00:44:33.040 --> 00:44:35.040
+but if we record
+
+00:44:35.040 --> 00:44:37.040
+all the city names
+
+00:44:37.040 --> 00:44:39.040
+then we can
+
+00:44:39.040 --> 00:44:41.040
+fine tune the timestamps
+
+00:44:41.040 --> 00:44:43.040
+of this program
+
+00:44:43.040 --> 00:44:45.040
+so this program will be very successful
+
+00:44:45.040 --> 00:44:47.040
+and you can do
+
+00:44:47.040 --> 00:44:49.040
+lakh trains announcement
+
+00:44:49.040 --> 00:44:51.040
+not thousands
+
+00:44:51.040 --> 00:44:53.040
+you can do lakh trains announcement
+
+00:44:53.040 --> 00:44:55.040
+and you can do crores of trains
+
+00:44:55.040 --> 00:44:57.040
+now what I will do
+
+00:44:57.040 --> 00:44:59.040
+I will add a few more trains
+
+00:44:59.040 --> 00:45:01.040
+and I will make some more announcements
+
+00:45:01.040 --> 00:45:03.040
+now what will happen here
+
+00:45:03.040 --> 00:45:05.040
+announcements will run
+
+00:45:05.040 --> 00:45:07.040
+you can add more trains
+
+00:45:07.040 --> 00:45:09.040
+2,2,3,4,4
+
+00:45:09.040 --> 00:45:11.040
+and you can use any API
+
+00:45:11.040 --> 00:45:13.040
+one thing you have to see here
+
+00:45:13.040 --> 00:45:15.040
+here I have given space
+
+00:45:15.040 --> 00:45:17.040
+space is given
+
+00:45:17.040 --> 00:45:19.040
+because I want to call train number
+
+00:45:19.040 --> 00:45:21.040
+1,4,3,1,6
+
+00:45:21.040 --> 00:45:23.040
+not something like this
+
+00:45:23.040 --> 00:45:25.040
+14,300,16
+
+00:45:25.040 --> 00:45:27.040
+if you don't give space
+
+00:45:27.040 --> 00:45:29.040
+then it will say 14,300,16
+
+00:45:29.040 --> 00:45:31.040
+22,300,324
+
+00:45:31.040 --> 00:45:33.040
+so I have added spaces here
+
+00:45:33.040 --> 00:45:35.040
+so you can add spaces
+
+00:45:35.040 --> 00:45:37.040
+and you can do this
+
+00:45:37.040 --> 00:45:39.040
+there is nothing big in it
+
+00:45:39.040 --> 00:45:41.040
+you can read it and add
+
+00:45:41.040 --> 00:45:43.040
+spaces after a character
+
+00:45:43.040 --> 00:45:45.040
+you can write functions
+
+00:45:45.040 --> 00:45:47.040
+and you can customize this program
+
+00:45:47.040 --> 00:45:49.040
+I have a quiz for you
+
+00:45:49.040 --> 00:45:51.040
+and the quiz is
+
+00:45:51.040 --> 00:45:53.040
+that you have to
+
+00:45:53.040 --> 00:45:55.040
+generate this announcement in English
+
+00:45:55.040 --> 00:45:57.040
+and I want you to post it
+
+00:45:57.040 --> 00:45:59.040
+Railway.mp3 I will give
+
+00:45:59.040 --> 00:46:01.040
+what you have to do
+
+00:46:01.040 --> 00:46:03.040
+after listening
+
+00:46:03.040 --> 00:46:05.040
+Railway.mp3
+
+00:46:05.040 --> 00:46:07.040
+what you have to do is
+
+00:46:07.040 --> 00:46:09.040
+that the announcement in English
+
+00:46:09.040 --> 00:46:15.870
+may I have your attention please
+
+00:46:15.870 --> 00:46:19.280
+I am listening to it
+
+00:46:19.280 --> 00:46:21.280
+3 is coming
+
+00:46:21.280 --> 00:46:23.280
+then it will be said in English
+
+00:46:23.280 --> 00:46:26.780
+you have to complete the English
+
+00:46:26.780 --> 00:46:28.780
+something like this
+
+00:46:28.780 --> 00:46:30.780
+and when you will make English
+
+00:46:30.780 --> 00:46:32.780
+I will tell you few things
+
+00:46:32.780 --> 00:46:34.780
+text to speed
+
+00:46:34.780 --> 00:46:36.780
+language is equal to English
+
+00:46:36.780 --> 00:46:38.780
+second thing you can name
+
+00:46:38.780 --> 00:46:40.780
+file
+
+00:46:40.780 --> 00:46:42.780
+I have done underscore Hindi
+
+00:46:42.780 --> 00:46:44.780
+you can do one underscore English
+
+00:46:44.780 --> 00:46:46.780
+or you can do underscore Hindi
+
+00:46:46.780 --> 00:46:48.780
+after 1,2,3,4,5,6,7,11
+
+00:46:48.780 --> 00:46:50.780
+you can start running 12,13,14
+
+00:46:50.780 --> 00:46:52.780
+what will happen to that
+
+00:46:52.780 --> 00:46:54.780
+that you can stitch
+
+00:46:54.780 --> 00:46:56.780
+English and Hindi
+
+00:46:56.780 --> 00:46:58.780
+in Hindi
+
+00:46:58.780 --> 00:47:00.780
+because it is spoken in Hindi
+
+00:47:00.780 --> 00:47:02.780
+especially in North
+
+00:47:02.780 --> 00:47:04.780
+and after that
+
+00:47:04.780 --> 00:47:06.780
+it is said in English
+
+00:47:06.780 --> 00:47:08.780
+so you can do this
+
+00:47:08.780 --> 00:47:10.780
+and I want you to add
+
+00:47:10.780 --> 00:47:12.780
+more trains
+
+00:47:12.780 --> 00:47:14.780
+here I have added trains
+
+00:47:14.780 --> 00:47:16.780
+and here
+
+00:47:16.780 --> 00:47:18.780
+I used to go from train
+
+00:47:18.780 --> 00:47:20.780
+I still go to Delhi
+
+00:47:20.780 --> 00:47:22.780
+I take intercity express
+
+00:47:22.780 --> 00:47:24.780
+and after that if I had
+
+00:47:24.780 --> 00:47:26.780
+to go to IIT college
+
+00:47:26.780 --> 00:47:28.780
+then I would take this train
+
+00:47:28.780 --> 00:47:30.780
+and you can add
+
+00:47:30.780 --> 00:47:32.780
+different trains
+
+00:47:32.780 --> 00:47:34.780
+and once you have added all trains
+
+00:47:34.780 --> 00:47:36.780
+then you have to save this file
+
+00:47:36.780 --> 00:47:38.780
+and after that you have to run this
+program
+
+00:47:38.780 --> 00:47:40.780
+and what you can do in this
+
+00:47:40.780 --> 00:47:42.780
+you can make a Kintar GUI
+
+00:47:42.780 --> 00:47:44.780
+and you can give railway announcement
+system
+
+00:47:44.780 --> 00:47:46.780
+you can put some good image of train
+
+00:47:46.780 --> 00:47:48.780
+you can put heading of railway
+announcement system
+
+00:47:48.780 --> 00:47:50.780
+as I have shown you
+
+00:47:50.780 --> 00:47:52.780
+this DRS review system video
+
+00:47:52.780 --> 00:47:54.780
+in which I have shown you
+
+00:47:54.780 --> 00:47:56.780
+how we can make
+
+00:47:56.780 --> 00:47:58.780
+decision review system of cricket
+
+00:47:58.780 --> 00:48:00.780
+that was project number 3
+
+00:48:00.780 --> 00:48:02.780
+in which I have made
+
+00:48:02.780 --> 00:48:04.780
+very simple GUI
+
+00:48:04.780 --> 00:48:06.780
+only that much you have seen
+
+00:48:06.780 --> 00:48:08.780
+Kintar GUI
+
+00:48:08.780 --> 00:48:10.780
+so you can merge it
+
+00:48:10.780 --> 00:48:12.780
+and make a GUI of Indian Railways
+
+00:48:12.780 --> 00:48:14.780
+so you can do that too
+
+00:48:14.780 --> 00:48:16.780
+so the possibilities
+
+00:48:16.780 --> 00:48:18.780
+are endless here
+
+00:48:18.780 --> 00:48:20.780
+I will go to explore
+
+00:48:20.780 --> 00:48:22.780
+all these possibilities
+
+00:48:22.780 --> 00:48:24.780
+and tell me in comment section
+
+00:48:24.780 --> 00:48:26.780
+if you have any idea
+
+00:48:26.780 --> 00:48:28.780
+please tell me in comment
+
+00:48:28.780 --> 00:48:30.780
+if you like this video
+
+00:48:30.780 --> 00:48:32.780
+please tell me in comment
+
+00:48:32.780 --> 00:48:34.780
+if you have any idea
+
+00:48:34.780 --> 00:48:36.780
+please tell me
+
+00:48:36.780 --> 00:48:38.780
+about this project
+
+00:48:38.780 --> 00:48:40.780
+and also if
+
+00:48:40.780 --> 00:48:42.780
+there is any error
+
+00:48:42.780 --> 00:48:44.780
+I have already made
+
+00:48:44.780 --> 00:48:46.780
+an error playlist
+
+00:48:46.780 --> 00:48:48.780
+so first of all
+
+00:48:48.780 --> 00:48:50.780
+check the error playlist
+
+00:48:50.780 --> 00:48:52.780
+and after that if there is any error
+
+00:48:52.780 --> 00:48:54.780
+then ask me
+
+00:48:54.780 --> 00:48:56.780
+because if I have made video
+
+00:48:56.780 --> 00:48:58.780
+then it will be easy for you
+
+00:48:58.780 --> 00:49:00.780
+to see my video
+
+00:49:00.780 --> 00:49:02.780
+after watching the video
+
+00:49:02.780 --> 00:49:04.780
+see how I have solved this error
+
+00:49:04.780 --> 00:49:06.780
+it will be the easiest way
+
+00:49:06.780 --> 00:49:08.780
+to solve this error
+
+00:49:08.780 --> 00:49:10.780
+so if I talk about the error playlist
+
+00:49:10.780 --> 00:49:12.780
+then there was no general python error
+
+00:49:12.780 --> 00:49:14.780
+so I keep adding videos
+
+00:49:14.780 --> 00:49:16.780
+here I have solved an unable to install py
+audio
+
+00:49:16.780 --> 00:49:18.780
+and if there is any error
+
+00:49:18.780 --> 00:49:20.780
+then I will make a video
+
+00:49:20.780 --> 00:49:22.780
+because if I tell one person
+
+00:49:22.780 --> 00:49:24.780
+I will make a video
+
+00:49:24.780 --> 00:49:26.780
+and all people will get the solution
+
+00:49:26.780 --> 00:49:28.780
+of that error
+
+00:49:28.780 --> 00:49:30.780
+so now what we will do here
+
+00:49:30.780 --> 00:49:32.780
+here we will
+
+00:49:32.780 --> 00:49:34.780
+access this code
+
+00:49:34.780 --> 00:49:36.780
+I will put the link of this code
+
+00:49:36.780 --> 00:49:38.780
+on my website
+
+00:49:38.780 --> 00:49:40.780
+you can easily run this code
+
+00:49:40.780 --> 00:49:42.780
+and I will show you the English quiz
+
+00:49:42.780 --> 00:49:44.780
+I feel very happy
+
+00:49:44.780 --> 00:49:46.780
+when you solve this quiz
+
+00:49:46.780 --> 00:49:48.780
+and you will see this video
+
+00:49:48.780 --> 00:49:50.780
+after solving this quiz
+
+00:49:50.780 --> 00:49:52.780
+if you ask me about doubts
+
+00:49:52.780 --> 00:49:54.780
+I will delete this
+
+00:49:54.780 --> 00:49:56.780
+and
+
+00:49:56.780 --> 00:49:58.780
+I will save this
+
+00:49:58.780 --> 00:50:00.780
+and
+
+00:50:00.780 --> 00:50:02.780
+you will get this code
+
+00:50:02.780 --> 00:50:04.780
+share this video with your friends
+
+00:50:04.780 --> 00:50:06.780
+if you want to help me
+
+00:50:06.780 --> 00:50:08.780
+if you want to see more videos like this
+
+00:50:08.780 --> 00:50:10.780
+share this video with your friends
+
+00:50:10.780 --> 00:50:12.780
+so guys I hope
+
+00:50:12.780 --> 00:50:14.780
+you like this project
+
+00:50:14.780 --> 00:50:16.780
+and I will continue to bring more projects
+
+00:50:16.780 --> 00:50:18.780
+I don't know about you
+
+00:50:18.780 --> 00:50:20.780
+but I am a big fan of
+
+00:50:20.780 --> 00:50:22.780
+and I continue to travel
+
+00:50:22.780 --> 00:50:24.780
+from day to day
+
+00:50:24.780 --> 00:50:26.780
+so today I thought of making a
+
+00:50:26.780 --> 00:50:28.780
+python project
+
+00:50:28.780 --> 00:50:30.780
+so do subscribe this channel
+
+00:50:30.780 --> 00:50:32.780
+and I have made 3 other projects
+
+00:50:32.780 --> 00:50:34.780
+in my play list of python tutorial
+
+00:50:34.780 --> 00:50:36.780
+do access it if you haven't
+
+00:50:36.780 --> 00:50:44.830
+yet
+
+00:50:44.830 --> 00:50:46.830
+I will cut it
+
+00:50:46.830 --> 00:50:48.830
+it is coming
+
+00:50:48.830 --> 00:50:50.830
+so it is enough
+
+00:50:50.830 --> 00:50:52.830
+I think it was enough
+
+00:50:52.830 --> 00:50:54.830
+it will drop
+
+00:50:54.830 --> 00:50:56.830
+it will drop
+
+00:50:56.830 --> 00:50:58.830
+I will tell you today
+
+00:50:58.830 --> 00:51:00.830
+go Naya
+
+00:51:00.830 --> 00:51:02.830
+listen to me
+
+00:51:02.830 --> 00:51:04.830
+when you crop it
+
+00:51:04.830 --> 00:51:06.830
+it is coming from there
+
+00:51:06.830 --> 00:51:08.830
+it will not come
+
+00:51:08.830 --> 00:51:14.420
+stop
+
+00:51:14.420 --> 00:51:17.950
+stop
+
+00:51:17.950 --> 00:51:19.950
+stop
+
+00:51:19.950 --> 00:51:21.950
+so guys I want to tell you one more time
+
+00:51:21.950 --> 00:51:23.950
+that this video is part of
+
+00:51:23.950 --> 00:51:25.950
+python tutorial for absolute beginners
+course
+
+00:51:25.950 --> 00:51:27.950
+so take the course playlist
+
+00:51:27.950 --> 00:51:29.950
+you will be able to access other projects
+
+00:51:29.950 --> 00:51:31.950
+and if you don't know python
+
+00:51:31.950 --> 00:51:33.950
+then you can learn it step by step
+
+00:51:33.950 --> 00:51:35.950
+so guys I hope you enjoyed this video
+
+00:51:35.950 --> 00:51:37.950
+and did like this video
+
+00:51:37.950 --> 00:51:39.950
+thank you so much guys for watching this
+video
+
+00:51:39.950 --> 00:51:41.950
+and I will see you next time

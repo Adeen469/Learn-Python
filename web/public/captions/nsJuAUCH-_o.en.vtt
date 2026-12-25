@@ -1,0 +1,2339 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:04.460
+What's up everybody? It's time for us to
+guess the number of solutions.
+
+00:00:04.460 --> 00:00:09.525
+Many of you submitted the solution and
+yes, I know that it wasn't a very
+
+00:00:09.525 --> 00:00:10.200
+difficult problem.
+
+00:00:10.200 --> 00:00:13.520
+And many of our brothers solved it right
+but many of them solved it wrongly.
+
+00:00:13.520 --> 00:00:17.040
+Let's come to the first one to solve it.
+
+00:00:17.040 --> 00:00:21.480
+So, someone asked the question here, why
+not running this code? Please answer.
+
+00:00:21.480 --> 00:00:24.240
+I'll control it and I'll also control it
+here.
+
+00:00:24.240 --> 00:00:27.440
+Enter first number, input, operator,
+number two input.
+
+00:00:27.480 --> 00:00:31.050
+If there's an indentation here, I don't
+know, it could be because of copying but
+
+00:00:31.050 --> 00:00:32.240
+what will I do here?
+
+00:00:32.240 --> 00:00:34.840
+First of all, I'll run it and it will give
+an error.
+
+00:00:34.840 --> 00:00:37.360
+This is a wrong statement. I'll tell you
+what you did.
+
+00:00:37.360 --> 00:00:42.042
+You took number one, you took number two,
+you took it in input and didn't typecast
+
+00:00:42.042 --> 00:00:42.920
+it in integer.
+
+00:00:42.920 --> 00:00:47.155
+Now, if there's a number, it's necessary
+to typecast it in integer but you printed
+
+00:00:47.155 --> 00:00:47.720
+the sum.
+
+00:00:47.720 --> 00:00:50.760
+Whereas, I have to print the guess.
+
+00:00:50.760 --> 00:00:52.920
+So, this is absolutely wrong.
+
+00:00:52.920 --> 00:00:56.640
+But still, you did it because you tried so
+much so I'm going to give you a heart.
+
+00:00:56.640 --> 00:01:03.880
+And you listen to this video in this young
+status and see what we can do here.
+
+00:01:03.880 --> 00:01:06.520
+Shubham Roy is saying that I can use it
+randomly.
+
+00:01:06.520 --> 00:01:11.113
+So, after that, there was a lot of
+discussion here that I'm not going to read
+
+00:01:11.113 --> 00:01:11.513
+it.
+
+00:01:11.523 --> 00:01:16.720
+But look, you can't use it like this
+because I told you what to do.
+
+00:01:16.720 --> 00:01:19.240
+The input random is here, it's over there.
+
+00:01:19.240 --> 00:01:21.240
+But why are you using it randomly?
+
+00:01:21.240 --> 00:01:23.120
+Do you need to generate a random number?
+
+00:01:23.120 --> 00:01:24.600
+Keep that number in the program.
+
+00:01:24.600 --> 00:01:26.600
+It's not necessary that the code is going
+to look like this.
+
+00:01:26.600 --> 00:01:29.480
+Look, you solved it correctly after that.
+
+00:01:29.480 --> 00:01:33.920
+Techy Roy understood this later and he
+solved it correctly.
+
+00:01:33.920 --> 00:01:37.120
+So, maybe the person who solved it
+correctly will be Shubham Roy.
+
+00:01:37.120 --> 00:01:38.880
+But I can't say anything right now.
+
+00:01:38.880 --> 00:01:43.160
+Now, I'll backspace it here for a minute
+and then I'll run it.
+
+00:01:43.160 --> 00:01:46.760
+And here, I'm being asked that this is a
+number guessing game.
+
+00:01:46.760 --> 00:01:48.360
+Interview guess between one and two
+hundred.
+
+00:01:48.360 --> 00:01:49.280
+I mean, I did four.
+
+00:01:49.280 --> 00:01:50.440
+I didn't see the number.
+
+00:01:50.440 --> 00:01:52.440
+You guess two, guess again.
+
+00:01:52.440 --> 00:01:53.880
+So, I'll do two here.
+
+00:01:53.880 --> 00:01:54.760
+So, I'll increase it a little.
+
+00:01:54.760 --> 00:01:56.280
+I'll do fifty.
+
+00:01:56.280 --> 00:01:57.360
+I'll start from fifty.
+
+00:01:57.360 --> 00:01:58.240
+You guess too high.
+
+00:01:58.240 --> 00:01:59.800
+Now, I'll come straight to thirty.
+
+00:01:59.800 --> 00:02:03.200
+Then after that, I'll come to twenty
+again.
+
+00:02:03.200 --> 00:02:03.920
+And you win.
+
+00:02:03.920 --> 00:02:06.240
+And you guess the number in four times.
+
+00:02:06.240 --> 00:02:09.440
+So, I'll ignore the English a little bit
+here.
+
+00:02:09.440 --> 00:02:11.480
+And I'll ignore the English.
+
+00:02:11.480 --> 00:02:15.120
+And I want to announce the winner to
+Shubham Roy here.
+
+00:02:15.120 --> 00:02:16.760
+But I said one thing here.
+
+00:02:16.760 --> 00:02:19.800
+And that was that they used f-strings
+first.
+
+00:02:19.800 --> 00:02:20.680
+I don't know why they did it.
+
+00:02:20.680 --> 00:02:22.400
+I haven't told you the f-strings yet.
+
+00:02:22.400 --> 00:02:25.920
+But again, because we're going to discuss
+about f-strings in the coming time.
+
+00:02:25.920 --> 00:02:28.720
+Okay, now you can understand it as a
+simple print statement.
+
+00:02:28.720 --> 00:02:30.920
+But Shubham Roy did it right.
+
+00:02:30.920 --> 00:02:33.480
+And the number of guesses, like I see,
+what they took.
+
+00:02:33.480 --> 00:02:36.880
+And will they have a game over or not?
+
+00:02:36.880 --> 00:02:40.080
+So, here, they did a while not game over.
+
+00:02:40.080 --> 00:02:41.720
+And they didn't limit the number of
+guesses.
+
+00:02:41.720 --> 00:02:44.080
+Shubham Roy, you didn't limit the number
+of guesses.
+
+00:02:44.080 --> 00:02:45.800
+So, I can't announce the winner here.
+
+00:02:45.800 --> 00:02:47.000
+I'm so sorry.
+
+00:02:47.000 --> 00:02:50.000
+So, like I said, five or nine rounds.
+
+00:02:50.000 --> 00:02:51.120
+You have to keep the number of guesses.
+
+00:02:51.120 --> 00:02:53.000
+I know I'm going to guess it wrong.
+
+00:02:53.000 --> 00:02:54.520
+I know I'm going to guess it wrong.
+
+00:02:54.520 --> 00:02:56.880
+I'm going to guess it wrong.
+
+00:02:56.880 --> 00:02:58.480
+So, your program is never getting
+exaggerated.
+
+00:02:58.480 --> 00:02:59.680
+When it should have been exaggerated.
+
+00:02:59.680 --> 00:03:01.160
+You had to limit the number of guesses.
+
+00:03:01.160 --> 00:03:02.760
+You probably didn't read the question
+correctly.
+
+00:03:02.760 --> 00:03:05.520
+So, now I'll tell you how to solve it.
+
+00:03:05.520 --> 00:03:07.560
+But again, you deserve this, Dil.
+
+00:03:07.560 --> 00:03:08.880
+So, you take this Dil.
+
+00:03:08.880 --> 00:03:10.000
+We've already given it, Sanam.
+
+00:03:10.000 --> 00:03:11.000
+There are a lot of requests.
+
+00:03:11.000 --> 00:03:13.600
+Don't give this exercise on the 18th.
+
+00:03:13.600 --> 00:03:16.880
+But since when is the semester going to
+start?
+
+00:03:16.880 --> 00:03:18.000
+So, I won't be able to do it.
+
+00:03:18.000 --> 00:03:19.960
+I like this kind of programming.
+
+00:03:19.960 --> 00:03:21.480
+So, I can't miss it.
+
+00:03:21.480 --> 00:03:25.800
+Like you said, I haven't given exercise on
+the 18th.
+
+00:03:25.800 --> 00:03:27.680
+But, I'll give it even after the 18th.
+
+00:03:27.680 --> 00:03:30.240
+So, there's no tension that I have to do
+the exercise.
+
+00:03:30.240 --> 00:03:31.680
+You said this and it's a very good thing.
+
+00:03:31.680 --> 00:03:33.480
+It shows our determination.
+
+00:03:33.480 --> 00:03:35.960
+How determined you are about Python
+programming.
+
+00:03:35.960 --> 00:03:37.360
+So, I'll copy it.
+
+00:03:37.360 --> 00:03:38.360
+I'll take the name.
+
+00:03:38.360 --> 00:03:39.160
+I'll copy it straight away.
+
+00:03:39.160 --> 00:03:39.800
+ST Production.
+
+00:03:39.800 --> 00:03:41.520
+Do tell me your name.
+
+00:03:41.520 --> 00:03:42.480
+In between that.
+
+00:03:42.480 --> 00:03:45.040
+So, I'll overwrite Shubham Roy's program.
+
+00:03:45.040 --> 00:03:47.920
+But again, Shubham had solved it for a
+long time.
+
+00:03:47.960 --> 00:03:50.680
+Here, I don't know what kind of character
+it is.
+
+00:03:50.680 --> 00:03:51.880
+When I copy this.
+
+00:03:51.880 --> 00:03:52.600
+Gas your number.
+
+00:03:52.600 --> 00:03:53.120
+4.
+
+00:03:53.120 --> 00:03:54.280
+Your gas is very less than the number.
+
+00:03:54.280 --> 00:03:55.160
+Please get a big number.
+
+00:03:55.160 --> 00:03:56.920
+And their program got exited.
+
+00:03:56.920 --> 00:03:59.520
+So, this is not the right solution.
+
+00:03:59.520 --> 00:04:01.840
+So, now we'll come to the second solution.
+
+00:04:01.840 --> 00:04:04.280
+But again, ST Production deserves the
+heart.
+
+00:04:04.280 --> 00:04:05.640
+You know, I'm hard to say in English.
+
+00:04:05.640 --> 00:04:07.320
+But I want to go to Delhi.
+
+00:04:07.320 --> 00:04:09.640
+Today, Shikri got to know a lot.
+
+00:04:09.640 --> 00:04:11.400
+In the field of Python programming.
+
+00:04:11.400 --> 00:04:12.280
+Control V.
+
+00:04:12.280 --> 00:04:13.320
+And I'll do this.
+
+00:04:13.320 --> 00:04:14.880
+I'll right-click it and run it.
+
+00:04:14.880 --> 00:04:17.000
+And see, here it says, Gas the number.
+
+00:04:17.000 --> 00:04:18.440
+Guess the number.
+
+00:04:18.440 --> 00:04:19.160
+45.
+
+00:04:19.160 --> 00:04:21.440
+You enter the greater number.
+
+00:04:21.440 --> 00:04:23.000
+Please input a small number.
+
+00:04:23.000 --> 00:04:23.680
+20.
+
+00:04:23.680 --> 00:04:24.840
+You enter greater the number.
+
+00:04:24.840 --> 00:04:25.680
+Please enter smaller number.
+
+00:04:25.680 --> 00:04:26.680
+10.
+
+00:04:26.680 --> 00:04:27.480
+6.
+
+00:04:27.480 --> 00:04:29.080
+Now, their program is now working.
+
+00:04:29.080 --> 00:04:29.960
+You enter the smallest number.
+
+00:04:29.960 --> 00:04:31.800
+Please input a greater number.
+
+00:04:31.800 --> 00:04:32.560
+15.
+
+00:04:32.560 --> 00:04:34.240
+You enter the smallest number.
+
+00:04:34.240 --> 00:04:35.160
+Seven.
+
+00:04:35.160 --> 00:04:36.520
+Do you enter the smallest number?
+
+00:04:36.520 --> 00:04:38.120
+Please input a greater number.
+
+00:04:38.120 --> 00:04:40.080
+19.
+
+00:04:40.080 --> 00:04:41.040
+You enter a greater number.
+
+00:04:41.040 --> 00:04:42.000
+Please input a smaller number.
+
+00:04:42.000 --> 00:04:42.600
+18.
+
+00:04:42.600 --> 00:04:45.120
+I'll just right-click, because I have some
+gas here.
+
+00:04:45.120 --> 00:04:48.440
+So 7 number of guesses he took to finish.
+
+00:04:48.440 --> 00:04:49.940
+Hama Shigiri is the winner here.
+
+00:04:49.940 --> 00:04:53.380
+Hama Shigiri is the winner. I will test
+his program once more.
+
+00:04:53.380 --> 00:04:57.740
+I will keep adding 444444. I will see that
+the number of guesses will end.
+
+00:04:57.740 --> 00:04:59.420
+Yes, the number of guesses will end.
+
+00:04:59.420 --> 00:05:02.300
+And Hama Shigiri is clearly the winner.
+
+00:05:02.300 --> 00:05:04.840
+So let's discuss his solution first.
+
+00:05:04.840 --> 00:05:06.980
+After that we will read the rest of the
+programs.
+
+00:05:06.980 --> 00:05:09.020
+Because Hama Shigiri has given the first
+one.
+
+00:05:09.020 --> 00:05:13.640
+So I will comment on the winner first.
+
+00:05:13.640 --> 00:05:17.080
+And I have sorted it according to the
+time.
+
+00:05:17.080 --> 00:05:20.840
+So Hama Shigiri has solved it.
+
+00:05:20.840 --> 00:05:22.160
+So he is the winner.
+
+00:05:22.160 --> 00:05:23.640
+Exercise 3.
+
+00:05:23.640 --> 00:05:26.160
+He has already stored the number.
+
+00:05:26.160 --> 00:05:30.680
+Now some of you will say that you can see
+the number of guesses in the program.
+
+00:05:30.680 --> 00:05:33.480
+If I run it from the command line then it
+won't see the number.
+
+00:05:33.480 --> 00:05:36.080
+And if I convert it into EXC then it won't
+see the number.
+
+00:05:36.080 --> 00:05:37.800
+Now you can see it in IDE.
+
+00:05:37.800 --> 00:05:42.600
+Or if I expose it from API then it won't
+see the variable.
+
+00:05:42.640 --> 00:05:44.480
+No one can see your back end in the flask.
+
+00:05:44.480 --> 00:05:46.160
+Okay, N is equal to 18.
+
+00:05:46.160 --> 00:05:47.680
+I have written it on the top too.
+
+00:05:47.680 --> 00:05:49.480
+I will remove it. N is equal to 18.
+
+00:05:49.480 --> 00:05:53.160
+The number of guesses he has made is one
+variable.
+
+00:05:53.160 --> 00:05:56.600
+Now he has said that the print number of
+guesses is limited to only 9 times.
+
+00:05:56.600 --> 00:06:00.280
+He has also said that you will get 9
+chances.
+
+00:06:00.280 --> 00:06:02.800
+Then he has put a while loop which I have
+told you.
+
+00:06:02.800 --> 00:06:04.880
+And I hope it doesn't get disqualified.
+
+00:06:04.880 --> 00:06:06.200
+He hasn't used it like this.
+
+00:06:06.200 --> 00:06:07.640
+F strings or something like that.
+
+00:06:07.640 --> 00:06:09.680
+See, F strings which he will use will be
+disqualified.
+
+00:06:09.680 --> 00:06:10.320
+It's a simple thing.
+
+00:06:10.320 --> 00:06:11.280
+Because I haven't told you.
+
+00:06:11.320 --> 00:06:18.600
+And because the purpose of the video
+series is not that you solve the problem.
+
+00:06:18.600 --> 00:06:20.720
+It is also that you should understand the
+other side of the solution.
+
+00:06:20.720 --> 00:06:23.920
+Because I am announcing that your winner
+will also get your solution.
+
+00:06:23.920 --> 00:06:25.320
+Number of guesses is limited to 9 times
+only.
+
+00:06:25.320 --> 00:06:26.360
+10 times only.
+
+00:06:26.360 --> 00:06:29.360
+And after that he has put a while loop
+which will go on 9 times.
+
+00:06:29.360 --> 00:06:31.200
+Because he is incrementing it every time.
+
+00:06:31.200 --> 00:06:32.600
+There is a condition here.
+
+00:06:32.600 --> 00:06:34.200
+Now what is he doing in the while loop?
+
+00:06:34.200 --> 00:06:34.880
+Guess the number.
+
+00:06:34.880 --> 00:06:37.000
+He has taken your input number.
+
+00:06:37.000 --> 00:06:39.560
+He has said that if the number is small,
+
+00:06:39.560 --> 00:06:42.880
+then the number which is his number is
+printing that your number is small.
+
+00:06:42.880 --> 00:06:45.120
+If it is big, then he is saying that your
+number is big.
+
+00:06:45.120 --> 00:06:46.560
+Otherwise he is saying that you won.
+
+00:06:46.560 --> 00:06:48.960
+And along with that, what are you doing
+here?
+
+00:06:48.960 --> 00:06:51.400
+When you win, then you print it.
+
+00:06:51.400 --> 00:06:53.680
+How many guesses you have for finishing.
+
+00:06:53.680 --> 00:06:56.920
+But if by chance you have increased your
+guesses,
+
+00:06:56.920 --> 00:06:58.360
+then he is saying that you print more.
+
+00:06:58.360 --> 00:06:59.920
+He has made it absolutely right.
+
+00:06:59.920 --> 00:07:01.200
+This program is made perfectly.
+
+00:07:01.200 --> 00:07:04.320
+Because now I will explain to you what is
+the need of this if statement.
+
+00:07:04.320 --> 00:07:06.840
+If you assume that someone has to get out
+of this.
+
+00:07:06.920 --> 00:07:09.520
+If he has to get out of this, that means
+he has exceeded the number of guesses.
+
+00:07:09.520 --> 00:07:11.320
+Then he will get the game over to be
+printed.
+
+00:07:11.320 --> 00:07:13.000
+But if someone has to win and get out of
+this,
+
+00:07:13.000 --> 00:07:14.480
+then what will he get to see here?
+
+00:07:14.480 --> 00:07:15.640
+He will not get anything to see here.
+
+00:07:15.640 --> 00:07:17.440
+Because he has already printed it here.
+
+00:07:17.440 --> 00:07:19.040
+Clearly, Hama Shigri is the winner.
+
+00:07:19.040 --> 00:07:22.280
+And I hope that you have understood the
+solution of this problem.
+
+00:07:22.280 --> 00:07:24.320
+I will put the solution in the
+description.
+
+00:07:24.320 --> 00:07:29.035
+And I hope that you have accessed the
+playlist of Python programming for
+
+00:07:29.035 --> 00:07:29.760
+absolute beginners.
+
+00:07:29.760 --> 00:07:32.160
+So you will get the question, you will get
+the answer.
+
+00:07:32.160 --> 00:07:34.760
+By chance, if you are watching from the
+middle of the video.
+
+00:07:34.800 --> 00:07:38.480
+But what is here is that I will go up and
+I have given my heart to Hama Shigri.
+
+00:07:38.480 --> 00:07:40.080
+It is absolutely right and he is the
+winner.
+
+00:07:40.080 --> 00:07:42.160
+And we will also print his comment.
+
+00:07:42.160 --> 00:07:44.480
+It is necessary to print because he is the
+winner.
+
+00:07:44.480 --> 00:07:45.480
+It is a simple thing.
+
+00:07:45.480 --> 00:07:46.480
+Now what am I doing here?
+
+00:07:46.480 --> 00:07:47.800
+My community post is here.
+
+00:07:47.800 --> 00:07:49.680
+A lot of congratulations were made
+technically.
+
+00:07:49.680 --> 00:07:51.480
+But I too have a lot of comments.
+
+00:07:51.480 --> 00:07:52.360
+So I will read the answer.
+
+00:07:52.360 --> 00:07:54.000
+What has Anu Jagarwal done?
+
+00:07:54.000 --> 00:07:55.320
+I will not read the solution again.
+
+00:07:55.320 --> 00:07:56.160
+I will just test it.
+
+00:07:56.160 --> 00:07:58.120
+And I can see a little big program.
+
+00:07:58.120 --> 00:07:59.960
+And what has he done?
+
+00:07:59.960 --> 00:08:02.000
+And if I feel that he has done something.
+
+00:08:02.000 --> 00:08:05.080
+So I will make a new file here that is the
+program of Hama Shigri.
+
+00:08:05.080 --> 00:08:06.480
+I am going to give it to you.
+
+00:08:06.480 --> 00:08:10.000
+So I will give you exercise 3.
+
+00:08:10.000 --> 00:08:11.520
+Your comment.
+
+00:08:11.520 --> 00:08:13.920
+Although I should not give the name of
+such a file.
+
+00:08:13.920 --> 00:08:15.520
+But again no problem.
+
+00:08:15.520 --> 00:08:17.400
+What I will do here is I will run it.
+
+00:08:17.400 --> 00:08:20.160
+And if there is any exception, I will
+throw it.
+
+00:08:20.160 --> 00:08:21.160
+So I have charged it.
+
+00:08:21.160 --> 00:08:22.280
+So I will exit it.
+
+00:08:22.280 --> 00:08:24.400
+Enter number 3.
+
+00:08:24.400 --> 00:08:25.400
+Guest is left 4.
+
+00:08:25.400 --> 00:08:28.040
+First the guest is left 3 because the
+number is lesser.
+
+00:08:28.040 --> 00:08:29.480
+So I should increase the number.
+
+00:08:29.480 --> 00:08:30.520
+It is my fault.
+
+00:08:30.880 --> 00:08:32.400
+I should increase the number again.
+
+00:08:32.400 --> 00:08:33.920
+So I will do 30.
+
+00:08:33.920 --> 00:08:35.000
+The number is greater.
+
+00:08:35.000 --> 00:08:36.160
+Now I will do 15.
+
+00:08:36.160 --> 00:08:37.640
+Guess I have become a gamer.
+
+00:08:37.640 --> 00:08:38.560
+What should I do?
+
+00:08:38.560 --> 00:08:41.240
+But I think this program is also correct.
+
+00:08:41.240 --> 00:08:44.320
+But what was the need to make ABCD true?
+
+00:08:44.320 --> 00:08:45.200
+What has he done?
+
+00:08:45.200 --> 00:08:46.720
+I will try to understand it for a minute.
+
+00:08:46.720 --> 00:08:47.680
+And I will tell you.
+
+00:08:47.680 --> 00:08:48.960
+He made 4 variables.
+
+00:08:48.960 --> 00:08:50.880
+ABCD and he has made everything true.
+
+00:08:50.880 --> 00:08:54.440
+So what he has done is that he has
+enumerated all the possibilities.
+
+00:08:54.440 --> 00:08:55.600
+He has not used loop.
+
+00:08:55.600 --> 00:08:58.280
+He has not printed everything manually.
+
+00:08:58.280 --> 00:08:59.680
+Which is not a good way.
+
+00:08:59.680 --> 00:09:01.400
+But again, well tried brother.
+
+00:09:01.400 --> 00:09:02.800
+I will see your name.
+
+00:09:02.800 --> 00:09:03.880
+If I have seen it.
+
+00:09:03.880 --> 00:09:05.040
+Anu Jagarwal brother is very good.
+
+00:09:05.040 --> 00:09:06.320
+But as I told you about loops.
+
+00:09:06.320 --> 00:09:08.320
+He was on the whole exercise loop.
+
+00:09:08.320 --> 00:09:10.320
+So you should definitely see loops.
+
+00:09:10.320 --> 00:09:13.400
+After this, he has given his hack.
+
+00:09:13.400 --> 00:09:14.600
+This attempt.
+
+00:09:14.600 --> 00:09:15.720
+He has made a function.
+
+00:09:15.720 --> 00:09:16.600
+Which is very good.
+
+00:09:16.600 --> 00:09:18.680
+Because I have told you the function here.
+
+00:09:18.680 --> 00:09:20.240
+So I will not disqualify it.
+
+00:09:20.240 --> 00:09:22.120
+I will right click and run it.
+
+00:09:22.120 --> 00:09:24.520
+And as they said here your life 5.
+
+00:09:24.520 --> 00:09:25.120
+Life.
+
+00:09:25.120 --> 00:09:26.600
+Wow, what a variable name he has used.
+
+00:09:26.600 --> 00:09:27.760
+Number 1 to 15.
+
+00:09:27.760 --> 00:09:28.920
+I have started from 3.
+
+00:09:29.840 --> 00:09:31.600
+Now he has made a good program.
+
+00:09:31.600 --> 00:09:32.120
+I think.
+
+00:09:32.120 --> 00:09:32.720
+Now I will do it.
+
+00:09:32.720 --> 00:09:33.280
+I will go to 30.
+
+00:09:33.280 --> 00:09:34.480
+I will go to 40.
+
+00:09:34.480 --> 00:09:35.520
+So 2 high answer.
+
+00:09:35.520 --> 00:09:36.880
+I will go to 20.
+
+00:09:36.880 --> 00:09:38.200
+20 is also 2 high answer.
+
+00:09:38.200 --> 00:09:40.720
+This means around 15.
+
+00:09:40.720 --> 00:09:41.120
+15.
+
+00:09:41.120 --> 00:09:41.680
+2 low.
+
+00:09:41.680 --> 00:09:42.240
+17.
+
+00:09:42.240 --> 00:09:42.960
+You are a loser.
+
+00:09:42.960 --> 00:09:43.600
+You are a loser.
+
+00:09:43.600 --> 00:09:44.280
+You should have written brother.
+
+00:09:44.280 --> 00:09:44.920
+You are not a loser.
+
+00:09:44.920 --> 00:09:45.600
+No problem.
+
+00:09:45.600 --> 00:09:46.600
+But what was his number.
+
+00:09:46.600 --> 00:09:47.240
+Look.
+
+00:09:47.240 --> 00:09:49.080
+His number was 50.
+
+00:09:49.080 --> 00:09:51.400
+If your number was 50.
+
+00:09:51.400 --> 00:09:51.920
+One minute.
+
+00:09:51.920 --> 00:09:53.400
+You have said in the game level.
+
+00:09:53.400 --> 00:09:54.640
+So when I gave 40.
+
+00:09:54.640 --> 00:09:56.200
+Then why did you print 2 high answer.
+
+00:09:56.200 --> 00:09:57.760
+So your program is clearly wrong.
+
+00:09:57.760 --> 00:09:59.520
+Because when I gave you 40 input.
+
+00:09:59.520 --> 00:10:01.840
+Then you should have told me that the
+answer is 2 low.
+
+00:10:01.840 --> 00:10:02.880
+You printed it.
+
+00:10:02.880 --> 00:10:03.920
+2 high answer.
+
+00:10:03.920 --> 00:10:05.840
+So again there is no problem in this.
+
+00:10:05.840 --> 00:10:07.360
+But why did you use f-string.
+
+00:10:07.360 --> 00:10:08.440
+I will tell you in f-string.
+
+00:10:08.440 --> 00:10:11.480
+Why are you taking so much to use
+f-string.
+
+00:10:11.480 --> 00:10:12.240
+I will tell you in f-string.
+
+00:10:12.240 --> 00:10:13.480
+It is not a big thing.
+
+00:10:13.480 --> 00:10:14.480
+But I will tell you in the videos.
+
+00:10:14.480 --> 00:10:14.920
+Come on.
+
+00:10:14.920 --> 00:10:17.880
+I hope I have declared your program wrong.
+
+00:10:17.880 --> 00:10:19.080
+Because when I wrote 40.
+
+00:10:19.080 --> 00:10:20.480
+I should have told you the answer 2 low.
+
+00:10:20.480 --> 00:10:23.040
+Because your number was 50.
+
+00:10:23.040 --> 00:10:24.040
+What is 50 here.
+
+00:10:24.040 --> 00:10:25.320
+I am trying to understand.
+
+00:10:25.320 --> 00:10:26.720
+You have taken the level.
+
+00:10:26.760 --> 00:10:29.960
+You have guessed the number between 1 to
+level.
+
+00:10:29.960 --> 00:10:30.560
+Okay.
+
+00:10:30.560 --> 00:10:31.840
+When your number was 50.
+
+00:10:31.840 --> 00:10:33.000
+Maybe your number was 18.
+
+00:10:33.000 --> 00:10:34.080
+I did not understand the program.
+
+00:10:34.080 --> 00:10:36.000
+Because your program's UI is a little
+weird.
+
+00:10:36.000 --> 00:10:38.680
+But you said guess the number between 1 to
+level.
+
+00:10:38.680 --> 00:10:41.080
+And you said you win in Z attempts.
+
+00:10:41.080 --> 00:10:43.720
+So again clearly there is no clear program
+here.
+
+00:10:43.720 --> 00:10:46.880
+So I know you have made the program right.
+
+00:10:46.880 --> 00:10:48.520
+And the program that I said that I was
+wrong.
+
+00:10:48.520 --> 00:10:49.480
+Maybe I am wrong.
+
+00:10:49.480 --> 00:10:50.800
+But again it is not clear.
+
+00:10:50.800 --> 00:10:52.960
+So not a good one.
+
+00:10:52.960 --> 00:10:54.920
+But again your program is working.
+
+00:10:54.960 --> 00:10:56.080
+I will set the control once.
+
+00:10:56.080 --> 00:10:59.000
+I will see in 2-4 attempts.
+
+00:10:59.000 --> 00:11:00.280
+I will stop and rerun it.
+
+00:11:00.280 --> 00:11:01.440
+And I will run it.
+
+00:11:01.440 --> 00:11:02.480
+Sorry.
+
+00:11:02.480 --> 00:11:04.040
+I wrote the D wrong.
+
+00:11:04.040 --> 00:11:06.200
+I will give you 5-5 points.
+
+00:11:06.200 --> 00:11:08.760
+And you have printed thanks for playing.
+
+00:11:08.760 --> 00:11:10.080
+So the program is right.
+
+00:11:10.080 --> 00:11:11.080
+There is no problem.
+
+00:11:11.080 --> 00:11:13.680
+So if I am doing it like this.
+
+00:11:13.680 --> 00:11:15.640
+So after that I will print the team.
+
+00:11:15.640 --> 00:11:17.800
+So I won in 4 attempts.
+
+00:11:17.800 --> 00:11:18.600
+Do you want to play again?
+
+00:11:18.600 --> 00:11:19.760
+If I am doing yes.
+
+00:11:19.760 --> 00:11:20.800
+Then I can play again.
+
+00:11:20.800 --> 00:11:21.920
+So the program is absolutely right.
+
+00:11:21.920 --> 00:11:22.360
+Perfect.
+
+00:11:22.360 --> 00:11:23.400
+I have said it for a while.
+
+00:11:23.400 --> 00:11:24.400
+I will take it back.
+
+00:11:24.400 --> 00:11:25.720
+The wrong program is not wrong.
+
+00:11:25.720 --> 00:11:26.200
+It is absolutely right.
+
+00:11:26.200 --> 00:11:27.440
+But it is a little unclear.
+
+00:11:27.440 --> 00:11:29.640
+Now we will definitely see the program of
+March Chiri.
+
+00:11:29.640 --> 00:11:31.840
+And you will do very well ahead.
+
+00:11:31.840 --> 00:11:33.560
+These were our hacks.
+
+00:11:33.560 --> 00:11:34.760
+Very good hacks.
+
+00:11:34.760 --> 00:11:35.760
+Very good.
+
+00:11:35.760 --> 00:11:37.840
+Now after that we will see the program of
+Anand Raya.
+
+00:11:37.840 --> 00:11:39.720
+We will see the program of Anand Raya.
+
+00:11:39.720 --> 00:11:41.080
+This is also a good program.
+
+00:11:41.080 --> 00:11:43.720
+I guess this is also a crisp one.
+
+00:11:43.720 --> 00:11:44.880
+Let me run it.
+
+00:11:44.880 --> 00:11:46.120
+And guess the number.
+
+00:11:46.120 --> 00:11:46.560
+5.
+
+00:11:46.560 --> 00:11:48.280
+You guessed the wrong number.
+
+00:11:49.000 --> 00:11:49.440
+How much?
+
+00:11:49.440 --> 00:11:50.280
+Please increase the number.
+
+00:11:50.280 --> 00:11:50.960
+Okay.
+
+00:11:50.960 --> 00:11:51.720
+18.
+
+00:11:51.720 --> 00:11:52.440
+Wow.
+
+00:11:52.440 --> 00:11:53.280
+18.
+
+00:11:53.280 --> 00:11:54.760
+Okay. I did not give 18.
+
+00:11:54.760 --> 00:11:56.800
+I thought I guessed the right number.
+
+00:11:56.800 --> 00:11:57.200
+Okay.
+
+00:11:57.210 --> 00:11:57.880
+Their program is also good.
+
+00:11:57.880 --> 00:11:59.240
+But I will test their program now.
+
+00:11:59.240 --> 00:11:59.960
+For the wrong input.
+
+00:11:59.960 --> 00:12:01.480
+I will put 5555.
+
+00:12:01.480 --> 00:12:03.040
+And as soon as my gases will exceed.
+
+00:12:03.040 --> 00:12:03.960
+The game over is printed.
+
+00:12:03.960 --> 00:12:04.520
+Perfect.
+
+00:12:04.520 --> 00:12:05.400
+Perfect by perfect.
+
+00:12:05.400 --> 00:12:07.640
+They have used a very good logic.
+
+00:12:07.640 --> 00:12:08.480
+Great.
+
+00:12:08.480 --> 00:12:09.440
+Really appreciated.
+
+00:12:09.440 --> 00:12:11.640
+And if I forgot to give my heart to
+someone.
+
+00:12:11.640 --> 00:12:12.240
+Forgive me.
+
+00:12:12.240 --> 00:12:13.920
+I am giving my heart to everyone.
+
+00:12:13.920 --> 00:12:15.000
+But if I forget to give my heart to
+someone.
+
+00:12:15.000 --> 00:12:15.520
+Then forgive me.
+
+00:12:15.520 --> 00:12:16.360
+I will not forget.
+
+00:12:16.360 --> 00:12:17.840
+I am not that crazy.
+
+00:12:17.840 --> 00:12:18.760
+That I...
+
+00:12:18.760 --> 00:12:21.200
+Then here I...
+
+00:12:21.200 --> 00:12:22.640
+I copy it here.
+
+00:12:22.680 --> 00:12:25.480
+And I paste it like this.
+
+00:12:25.480 --> 00:12:27.720
+Now here they have commented.
+
+00:12:27.720 --> 00:12:30.480
+And they have said that yes.
+
+00:12:30.480 --> 00:12:31.600
+I take some numbers.
+
+00:12:31.600 --> 00:12:32.800
+I enter 4.
+
+00:12:32.800 --> 00:12:34.200
+After that I enter the number of gases.
+
+00:12:34.200 --> 00:12:35.680
+I do 34.
+
+00:12:35.680 --> 00:12:37.080
+After that I do 3.
+
+00:12:37.080 --> 00:12:38.200
+After that I do 6.
+
+00:12:38.200 --> 00:12:39.240
+I am wrong.
+
+00:12:39.240 --> 00:12:41.680
+I want the number of gases to be over.
+
+00:12:41.680 --> 00:12:42.560
+And my game over.
+
+00:12:42.560 --> 00:12:43.920
+So my game over.
+
+00:12:43.920 --> 00:12:45.120
+This is Ram Krishnan.
+
+00:12:45.120 --> 00:12:47.360
+So Ram Krishnan has written something in
+the end.
+
+00:12:47.360 --> 00:12:49.080
+I will read that note for sure.
+
+00:12:49.080 --> 00:12:52.560
+And here 3 and 34.
+
+00:12:52.560 --> 00:12:53.520
+I will give 18.
+
+00:12:53.520 --> 00:12:54.360
+Right guess.
+
+00:12:54.360 --> 00:12:56.600
+And he is saying that you have taken 3
+gases.
+
+00:12:56.600 --> 00:12:57.360
+Come on, that's good.
+
+00:12:57.360 --> 00:12:59.640
+Anyways, you made a very good program.
+
+00:12:59.640 --> 00:13:01.240
+Ram Krishnan brother.
+
+00:13:01.240 --> 00:13:05.840
+Now we come to the program of Dhanish
+Bombadistan.
+
+00:13:05.840 --> 00:13:07.280
+And we copy it.
+
+00:13:07.280 --> 00:13:10.400
+And here we control A.
+
+00:13:10.400 --> 00:13:11.560
+We control V.
+
+00:13:11.560 --> 00:13:14.320
+And here we right click.
+
+00:13:14.320 --> 00:13:17.960
+We run a few things in it.
+
+00:13:17.960 --> 00:13:20.640
+And here they have added valid syntax.
+
+00:13:20.640 --> 00:13:22.080
+There is some issue here.
+
+00:13:22.080 --> 00:13:23.520
+I don't know what it is.
+
+00:13:23.520 --> 00:13:25.840
+I will try to complete it.
+
+00:13:25.840 --> 00:13:27.880
+The small mistakes in their program.
+
+00:13:27.880 --> 00:13:32.680
+And enter the number 433333.
+
+00:13:32.680 --> 00:13:33.560
+The gases are over.
+
+00:13:33.560 --> 00:13:34.400
+Good.
+
+00:13:34.400 --> 00:13:38.000
+And after that, I will team it here.
+
+00:13:38.000 --> 00:13:41.000
+So he is saying that you have entered the
+correct number.
+
+00:13:41.000 --> 00:13:42.200
+Number of attempt 1.
+
+00:13:42.200 --> 00:13:43.040
+So it is very good.
+
+00:13:43.040 --> 00:13:43.800
+You made a very good program.
+
+00:13:43.800 --> 00:13:45.720
+I don't know why you used the pass.
+
+00:13:45.720 --> 00:13:46.480
+I don't understand.
+
+00:13:46.480 --> 00:13:48.680
+Why did you need to put the pass after the
+break?
+
+00:13:48.680 --> 00:13:50.560
+If you don't put the pass,
+
+00:13:50.640 --> 00:13:52.120
+then the work will be done.
+
+00:13:52.120 --> 00:13:54.360
+So don't use the pass in the fault.
+
+00:13:54.360 --> 00:13:54.960
+I will show you.
+
+00:13:54.960 --> 00:13:56.360
+Right click and I will run.
+
+00:13:56.360 --> 00:13:58.880
+And I will add 333333.
+
+00:13:58.880 --> 00:14:01.160
+So see, your program is doing the right
+thing.
+
+00:14:01.160 --> 00:14:03.040
+And you didn't print the game over.
+
+00:14:03.040 --> 00:14:05.800
+I will remove the pass statement from your
+program.
+
+00:14:05.800 --> 00:14:08.960
+If I say that you have entered the correct
+number.
+
+00:14:08.960 --> 00:14:10.440
+So I don't know why you didn't put the
+pass.
+
+00:14:10.440 --> 00:14:11.960
+I still don't understand.
+
+00:14:11.960 --> 00:14:13.160
+Now I will come.
+
+00:14:13.160 --> 00:14:14.960
+Then I will give you my heart.
+
+00:14:14.960 --> 00:14:17.920
+And Ram Krishnan, I will give you my
+heart.
+
+00:14:17.920 --> 00:14:21.600
+And your heart so that the break starts
+from here.
+
+00:14:21.600 --> 00:14:23.200
+It starts from here.
+
+00:14:23.200 --> 00:14:24.520
+And it has started from here.
+
+00:14:24.520 --> 00:14:26.880
+We will see whether it has a comment on it
+or not.
+
+00:14:26.880 --> 00:14:27.800
+Okay, no problem.
+
+00:14:27.800 --> 00:14:30.880
+This is the comment of Jay Shalke.
+
+00:14:30.880 --> 00:14:32.240
+I will copy it here.
+
+00:14:32.240 --> 00:14:34.880
+And after copying it, I will come here in
+the program.
+
+00:14:34.880 --> 00:14:38.480
+And along with that, I will try to run it
+here.
+
+00:14:38.480 --> 00:14:40.320
+The logic is very good.
+
+00:14:40.320 --> 00:14:42.400
+But I don't know how the user has used it.
+
+00:14:42.400 --> 00:14:44.200
+I will see whether it runs or not.
+
+00:14:44.200 --> 00:14:45.760
+I took 4.
+
+00:14:45.760 --> 00:14:49.040
+And I am taking 23 here.
+
+00:14:49.040 --> 00:14:50.520
+And it is saying higher value.
+
+00:14:50.520 --> 00:14:52.320
+I took 55.
+
+00:14:52.320 --> 00:14:54.120
+And it is saying higher value.
+
+00:14:54.120 --> 00:14:55.520
+And after that I did this.
+
+00:14:55.520 --> 00:14:56.800
+And then I did this.
+
+00:14:56.800 --> 00:14:58.640
+So the game over this year number was 14.
+
+00:14:58.640 --> 00:14:59.480
+This is a good game.
+
+00:14:59.480 --> 00:15:01.120
+They told me what was the number.
+
+00:15:01.120 --> 00:15:02.560
+And if the game over happens.
+
+00:15:02.560 --> 00:15:04.760
+And along with that, if I gas it here, the
+same number.
+
+00:15:04.760 --> 00:15:06.200
+Then their number runs.
+
+00:15:06.200 --> 00:15:08.360
+You have gas it in one number of a time.
+
+00:15:08.360 --> 00:15:09.480
+So it is good.
+
+00:15:09.480 --> 00:15:10.520
+It is absolutely good.
+
+00:15:10.520 --> 00:15:14.440
+But if the user has not equal to the
+second number.
+
+00:15:14.440 --> 00:15:16.760
+So this is why it is coming here.
+
+00:15:16.760 --> 00:15:18.520
+Because it is in the if.
+
+00:15:18.520 --> 00:15:21.640
+And it can go in the if or can't go in the
+user.
+
+00:15:21.640 --> 00:15:23.240
+So Picham does a warning issue.
+
+00:15:23.240 --> 00:15:24.960
+But their program is perfect.
+
+00:15:24.960 --> 00:15:26.960
+And they have used for loop.
+
+00:15:26.960 --> 00:15:28.680
+And they have used the range function.
+
+00:15:28.680 --> 00:15:29.480
+It is good.
+
+00:15:29.480 --> 00:15:31.000
+You have made a good program.
+
+00:15:31.000 --> 00:15:32.440
+And you get it for that.
+
+00:15:32.440 --> 00:15:33.400
+A heart.
+
+00:15:33.400 --> 00:15:34.520
+From my side.
+
+00:15:34.520 --> 00:15:36.920
+Because of this, Chinti Acharya has made a
+program.
+
+00:15:36.920 --> 00:15:39.200
+They copy the program.
+
+00:15:39.200 --> 00:15:42.720
+And they copy the program and paste it in
+Picham.
+
+00:15:42.720 --> 00:15:45.640
+And as you can see here, if I run it.
+
+00:15:45.640 --> 00:15:49.040
+Then it says that you can guess the number
+of lollipops I have.
+
+00:15:49.040 --> 00:15:50.880
+I know I have done 34 here.
+
+00:15:50.880 --> 00:15:52.480
+I have less lollipops.
+
+00:15:52.480 --> 00:15:54.160
+You are very close. Guess again.
+
+00:15:54.160 --> 00:15:55.160
+18 lollipops.
+
+00:15:55.160 --> 00:15:56.120
+Yeah, you were right.
+
+00:15:56.120 --> 00:15:57.360
+Number of guesses too.
+
+00:15:57.360 --> 00:15:58.160
+Come on, it is good.
+
+00:15:58.160 --> 00:15:59.720
+Chinti Acharya has also made a good
+program.
+
+00:15:59.720 --> 00:16:01.120
+And the logic is the same.
+
+00:16:01.120 --> 00:16:03.040
+Like winner Hamma Shigri.
+
+00:16:03.040 --> 00:16:05.720
+As you can see, they have used the same.
+
+00:16:05.720 --> 00:16:06.560
+They have used the same.
+
+00:16:06.560 --> 00:16:08.120
+And then they have used the same.
+
+00:16:08.120 --> 00:16:09.280
+So it is a good program.
+
+00:16:09.280 --> 00:16:12.480
+I want to give you a heart for Chinti
+Acharya.
+
+00:16:12.520 --> 00:16:15.760
+And after that, Jay Shailke has made
+another comment.
+
+00:16:15.760 --> 00:16:18.760
+And here, look, sorry, I made a minor
+mistake.
+
+00:16:18.760 --> 00:16:20.960
+They say, which library is used for
+Android development?
+
+00:16:20.960 --> 00:16:23.840
+Brother, a library is used for Android
+development.
+
+00:16:23.840 --> 00:16:25.720
+And I will make his video soon.
+
+00:16:25.720 --> 00:16:26.720
+Don't worry.
+
+00:16:26.720 --> 00:16:30.360
+Here Jay Shailke said that it was a minor
+mistake.
+
+00:16:30.360 --> 00:16:32.520
+Although I couldn't catch his minor
+mistake.
+
+00:16:32.520 --> 00:16:35.320
+But Jay Shailke, please tell me in the
+comments what was the minor mistake.
+
+00:16:35.320 --> 00:16:37.320
+Because your program was running properly.
+
+00:16:37.320 --> 00:16:39.720
+And the inputs I have run were run
+properly.
+
+00:16:39.720 --> 00:16:41.080
+So I don't know what was the minor
+mistake.
+
+00:16:41.160 --> 00:16:43.160
+Both the programs are similar.
+
+00:16:43.160 --> 00:16:44.760
+Although I want to add more comments.
+
+00:16:44.760 --> 00:16:45.400
+So I will go up.
+
+00:16:45.400 --> 00:16:46.920
+Monumor is in the comments.
+
+00:16:46.920 --> 00:16:48.680
+And I will copy it.
+
+00:16:48.680 --> 00:16:51.160
+And after that, I will paste it.
+
+00:16:51.160 --> 00:16:53.960
+And after pasting it, I will run it.
+
+00:16:53.960 --> 00:16:55.960
+And first of all, I will look at the
+logic.
+
+00:16:55.960 --> 00:16:57.320
+What is the right logic?
+
+00:16:57.320 --> 00:16:59.480
+Hamma Shigri's logic is 54.
+
+00:16:59.480 --> 00:17:00.800
+Suppose they have done 3.
+
+00:17:00.800 --> 00:17:02.480
+They say enter greater number.
+
+00:17:02.480 --> 00:17:03.880
+Now I suppose I do 55.
+
+00:17:03.880 --> 00:17:04.880
+They say enter lesser number.
+
+00:17:04.880 --> 00:17:05.680
+And I do 18.
+
+00:17:05.680 --> 00:17:06.880
+I won.
+
+00:17:06.880 --> 00:17:08.480
+Press any key to exit.
+
+00:17:08.480 --> 00:17:09.160
+Very good.
+
+00:17:09.160 --> 00:17:10.680
+Now I will run it rightly.
+
+00:17:10.800 --> 00:17:13.800
+If I exceed the number of gases.
+
+00:17:13.800 --> 00:17:15.080
+Then game over.
+
+00:17:15.080 --> 00:17:17.480
+So Hamma Shigri's logic is winner's logic.
+
+00:17:17.480 --> 00:17:19.960
+They have used short rate if else
+notation.
+
+00:17:19.960 --> 00:17:20.960
+Very good.
+
+00:17:20.960 --> 00:17:22.480
+You have to give one heart.
+
+00:17:22.480 --> 00:17:24.800
+After this, there is Neerajha's comment.
+
+00:17:24.800 --> 00:17:26.680
+And what did Neerajha do?
+
+00:17:26.680 --> 00:17:28.080
+He used the exact function.
+
+00:17:28.080 --> 00:17:29.280
+So I will not read it further.
+
+00:17:29.280 --> 00:17:30.560
+Because he used the exact function.
+
+00:17:30.560 --> 00:17:31.960
+And I haven't told the exact function yet.
+
+00:17:31.960 --> 00:17:32.960
+What happens in Python.
+
+00:17:32.960 --> 00:17:33.960
+And people will get confused.
+
+00:17:33.960 --> 00:17:36.480
+So let's run their program and see.
+
+00:17:36.480 --> 00:17:38.080
+Otherwise they will feel bad.
+
+00:17:38.080 --> 00:17:40.080
+And I don't think it is bad.
+
+00:17:40.080 --> 00:17:42.480
+Because we share only love here.
+
+00:17:42.480 --> 00:17:44.480
+And the thing about the name of the
+hateful.
+
+00:17:44.480 --> 00:17:45.680
+We have started talking more.
+
+00:17:45.680 --> 00:17:47.680
+Gas number is green 1,2,10.
+
+00:17:47.680 --> 00:17:49.680
+3,2,8.
+
+00:17:49.680 --> 00:17:50.680
+Very good.
+
+00:17:50.680 --> 00:17:53.080
+You don't need to exit the program here.
+
+00:17:53.080 --> 00:17:54.680
+And what did you do?
+
+00:17:54.680 --> 00:17:56.080
+I in range 0 to 5.
+
+00:17:56.080 --> 00:17:57.080
+What happens with the exit?
+
+00:17:57.080 --> 00:17:58.080
+The program gets exit.
+
+00:17:58.080 --> 00:17:59.680
+I will tell you through this comment.
+
+00:17:59.680 --> 00:18:01.880
+Now I will exit the number of gases.
+
+00:18:01.880 --> 00:18:02.880
+And look here.
+
+00:18:02.880 --> 00:18:04.480
+Left chance is equal to 0.
+
+00:18:04.480 --> 00:18:05.080
+Very good.
+
+00:18:05.080 --> 00:18:06.480
+They have also made good.
+
+00:18:06.480 --> 00:18:08.480
+And they also make a heart.
+
+00:18:08.680 --> 00:18:10.680
+But try not to use those things.
+
+00:18:10.680 --> 00:18:13.680
+Which I didn't know.
+
+00:18:13.680 --> 00:18:16.680
+Hindustan supporter Nikhil Rajpande.
+
+00:18:16.680 --> 00:18:18.680
+He is saying that he didn't give love like
+last time.
+
+00:18:18.680 --> 00:18:20.680
+I am very angry with you.
+
+00:18:20.680 --> 00:18:21.680
+But I also took the code.
+
+00:18:21.680 --> 00:18:23.680
+I am seeing that he should have such a big
+heart.
+
+00:18:23.680 --> 00:18:25.680
+I gave him love like as much as I had.
+
+00:18:25.680 --> 00:18:26.680
+Why did he say that?
+
+00:18:26.680 --> 00:18:27.680
+I don't know.
+
+00:18:27.680 --> 00:18:29.680
+But when he has such a big heart.
+
+00:18:29.680 --> 00:18:31.680
+So it is necessary to open his github.
+
+00:18:31.680 --> 00:18:33.680
+And it is also necessary to give him a
+star.
+
+00:18:33.680 --> 00:18:34.680
+Without seeing.
+
+00:18:34.680 --> 00:18:35.680
+Let's see.
+
+00:18:35.680 --> 00:18:36.680
+Then we will give a star.
+
+00:18:36.880 --> 00:18:38.880
+I will copy the comment.
+
+00:18:38.880 --> 00:18:40.880
+Think of it as a comment.
+
+00:18:40.880 --> 00:18:42.880
+I will run it like Ratlicker.
+
+00:18:42.880 --> 00:18:44.880
+He is saying that gas is number 5.
+
+00:18:44.880 --> 00:18:46.880
+He is saying that increase your number.
+
+00:18:46.880 --> 00:18:48.880
+15. Little increase your number.
+
+00:18:48.880 --> 00:18:50.880
+18. There you won the game in 3 chances.
+
+00:18:50.880 --> 00:18:52.880
+Now I will exit the number of chances.
+
+00:18:52.880 --> 00:18:54.880
+I made a mistake here.
+
+00:18:54.880 --> 00:18:55.880
+I gave something here.
+
+00:18:55.880 --> 00:18:57.880
+Which I shouldn't have given.
+
+00:18:57.880 --> 00:18:59.880
+I gave you something here.
+
+00:18:59.880 --> 00:19:01.880
+He is saying that he didn't over print the
+game.
+
+00:19:01.880 --> 00:19:03.880
+He is saying that he didn't over print the
+game.
+
+00:19:03.880 --> 00:19:05.880
+You should have over printed the game.
+
+00:19:06.080 --> 00:19:08.080
+So here you didn't over print the game.
+
+00:19:08.080 --> 00:19:10.080
+Like he comes out of the wild loop.
+
+00:19:10.080 --> 00:19:12.080
+If your number of chances are exceeded.
+
+00:19:12.080 --> 00:19:14.080
+Then you should have over printed the
+game.
+
+00:19:14.080 --> 00:19:16.080
+But because you made a very good program.
+
+00:19:16.080 --> 00:19:18.080
+You get a star on github.
+
+00:19:18.080 --> 00:19:20.080
+And along with that you get.
+
+00:19:20.080 --> 00:19:22.080
+A heart in our youtube.
+
+00:19:22.080 --> 00:19:24.080
+Which I have already given.
+
+00:19:24.080 --> 00:19:26.080
+If you are saying that you can watch my
+youtube channel.
+
+00:19:26.080 --> 00:19:28.080
+Click on my profile picture.
+
+00:19:28.080 --> 00:19:30.080
+I don't do your youtube channel review.
+
+00:19:30.080 --> 00:19:32.080
+But still I have opened your youtube
+channel.
+
+00:19:32.080 --> 00:19:34.080
+And I will definitely see when I will get
+time.
+
+00:19:34.080 --> 00:19:36.080
+I will definitely see when I will get
+time.
+
+00:19:36.080 --> 00:19:38.080
+I will bookmark your youtube channel.
+
+00:19:38.080 --> 00:19:40.080
+And I will definitely see your channel
+later.
+
+00:19:40.080 --> 00:19:42.080
+Because I am shooting this video.
+
+00:19:42.080 --> 00:19:44.080
+So now I will see your program.
+
+00:19:44.080 --> 00:19:46.080
+Along with that what I will do here.
+
+00:19:46.080 --> 00:19:48.080
+I will do control c.
+
+00:19:48.080 --> 00:19:50.080
+I will do control v.
+
+00:19:50.080 --> 00:19:52.080
+And after that I will do right click and
+run.
+
+00:19:52.080 --> 00:19:54.080
+Run and guess the number.
+
+00:19:54.080 --> 00:19:56.080
+34 too high. 55 too high.
+
+00:19:56.080 --> 00:19:58.080
+1 is too low.
+
+00:19:58.080 --> 00:20:00.080
+And 18 is the correct answer.
+
+00:20:00.080 --> 00:20:03.420
+Now I will put the wrong guesses.
+
+00:20:03.420 --> 00:20:05.420
+Their program is going on and on.
+
+00:20:05.420 --> 00:20:07.420
+It is going on and on.
+
+00:20:07.420 --> 00:20:09.420
+It is going on and on.
+
+00:20:09.420 --> 00:20:11.420
+Like a cello gel pen.
+
+00:20:11.420 --> 00:20:13.420
+When will you exit my friend.
+
+00:20:13.420 --> 00:20:15.420
+Game war is equal to false.
+
+00:20:15.420 --> 00:20:17.420
+Until you don't put the number.
+
+00:20:17.420 --> 00:20:19.420
+Their program will be going on and on.
+
+00:20:19.420 --> 00:20:21.420
+So it is not like that.
+
+00:20:21.420 --> 00:20:23.420
+You have to limit the number of guesses.
+
+00:20:23.420 --> 00:20:25.420
+So this is not the correct answer.
+
+00:20:25.420 --> 00:20:27.420
+But you see the comment of our creator.
+
+00:20:27.420 --> 00:20:29.420
+The description of the manager.
+
+00:20:29.420 --> 00:20:31.420
+So along with that.
+
+00:20:31.420 --> 00:20:33.420
+I will jump right away.
+
+00:20:33.420 --> 00:20:35.420
+On the comments where people have spoken.
+
+00:20:35.420 --> 00:20:37.420
+The answer of the question.
+
+00:20:37.420 --> 00:20:41.420
+And after that we will take the comment of
+Karan Chaudhary.
+
+00:20:41.420 --> 00:20:43.420
+From FATAC.
+
+00:20:43.420 --> 00:20:45.420
+And this video is already very long.
+
+00:20:45.420 --> 00:20:47.420
+And later I will reply to all the
+comments.
+
+00:20:47.420 --> 00:20:49.420
+Here enter a guess.
+
+00:20:49.420 --> 00:20:51.420
+4 3 enter greater number.
+
+00:20:51.420 --> 00:20:53.420
+244 enter lesser number.
+
+00:20:53.420 --> 00:20:55.420
+18.
+
+00:20:55.420 --> 00:20:57.420
+You will see how good I guessed.
+
+00:20:57.420 --> 00:20:59.420
+My guess is so good.
+
+00:20:59.420 --> 00:21:01.420
+I will exceed the number of guesses.
+
+00:21:01.420 --> 00:21:03.420
+And here say out of attempts.
+
+00:21:03.420 --> 00:21:05.420
+Very good.
+
+00:21:05.420 --> 00:21:07.420
+Aniketrivedi you get a card.
+
+00:21:07.420 --> 00:21:09.420
+Just like that Aniket.
+
+00:21:09.420 --> 00:21:11.420
+Put your comments.
+
+00:21:11.420 --> 00:21:13.420
+And in the coming time.
+
+00:21:13.420 --> 00:21:15.420
+We will keep on making positivity.
+
+00:21:15.420 --> 00:21:17.420
+Now here what Karan Chaudhary has written.
+
+00:21:17.420 --> 00:21:19.420
+Print welcome to number.
+
+00:21:19.420 --> 00:21:21.420
+Let's copy the comments.
+
+00:21:21.420 --> 00:21:23.420
+Copy and paste it.
+
+00:21:23.420 --> 00:21:25.420
+After that what I am doing here.
+
+00:21:25.420 --> 00:21:27.420
+I am running the comments.
+
+00:21:27.420 --> 00:21:29.420
+And here the guess number.
+
+00:21:29.420 --> 00:21:31.420
+First I will exceed the number of guesses.
+
+00:21:31.420 --> 00:21:33.420
+1 2 3 4 5 6 7 8 9 10.
+
+00:21:33.420 --> 00:21:35.420
+In 9 the time gets over.
+
+00:21:35.420 --> 00:21:37.420
+But if I put 4.
+
+00:21:37.420 --> 00:21:39.420
+Then it is said that the guess is low.
+
+00:21:39.420 --> 00:21:41.420
+If I put 3 3 3 then it is said that the
+guess is high.
+
+00:21:41.420 --> 00:21:43.420
+And if I put 18.
+
+00:21:43.420 --> 00:21:45.420
+Then it comes.
+
+00:21:45.420 --> 00:21:47.420
+What is this?
+
+00:21:47.420 --> 00:21:49.420
+I put 16.
+
+00:21:49.420 --> 00:21:51.420
+This was my mistake.
+
+00:21:51.420 --> 00:21:53.420
+I put 1 quarter after 16.
+
+00:21:53.420 --> 00:21:55.420
+Now I put 16.
+
+00:21:55.420 --> 00:21:57.420
+And it is said that you are right.
+
+00:21:57.420 --> 00:21:59.420
+You guess fourth time.
+
+00:21:59.420 --> 00:22:01.420
+Very good Karan Bhai.
+
+00:22:01.420 --> 00:22:03.420
+And with this we have this video.
+
+00:22:03.420 --> 00:22:05.420
+Rap. I have commented on the winner.
+
+00:22:05.420 --> 00:22:07.420
+And it is very good.
+
+00:22:07.420 --> 00:22:09.420
+If you support like this.
+
+00:22:09.420 --> 00:22:11.420
+What is here.
+
+00:22:11.420 --> 00:22:13.420
+If you go in the description of the video.
+
+00:22:13.420 --> 00:22:15.420
+Here you get a source code.
+
+00:22:15.420 --> 00:22:17.420
+I mean the source code link.
+
+00:22:17.420 --> 00:22:19.420
+With that you get my python programming.
+
+00:22:19.420 --> 00:22:21.420
+Playlist which you have to open and
+access.
+
+00:22:21.420 --> 00:22:23.420
+And after accessing.
+
+00:22:23.420 --> 00:22:25.420
+What you have to do.
+
+00:22:25.420 --> 00:22:27.420
+You have to click on play all.
+
+00:22:27.420 --> 00:22:29.420
+And watch videos from there.
+
+00:22:29.420 --> 00:22:31.420
+What will be the benefit.
+
+00:22:31.420 --> 00:22:33.420
+The benefit will be that you watch videos
+step by step.
+
+00:22:33.420 --> 00:22:35.420
+And you will be able to do good.
+
+00:22:35.420 --> 00:22:37.420
+So I hope that you like this video.
+
+00:22:37.420 --> 00:22:39.420
+Like it.
+
+00:22:39.420 --> 00:22:41.420
+And for the next exercise.
+
+00:22:41.420 --> 00:22:43.420
+Make your own body.
+
+00:22:43.420 --> 00:22:45.420
+Because there will be a lot of body in it.
+
+00:22:45.420 --> 00:22:47.420
+So thank you so much for watching this
+video.
+
+00:22:47.420 --> 00:22:49.420
+And I will see you next time.

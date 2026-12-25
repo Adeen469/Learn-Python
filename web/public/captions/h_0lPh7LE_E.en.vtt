@@ -1,0 +1,4773 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:06.000
+Hi, In today's video, I will tell you how
+we can make a notification system
+
+00:00:06.000 --> 00:00:11.000
+Which is how many cases are happening
+within India
+
+00:00:11.000 --> 00:00:17.000
+How many of you can use this notification
+system if you want to know about the virus
+
+00:00:17.000 --> 00:00:19.000
+So in this video, we will make a
+notification system
+
+00:00:19.000 --> 00:00:22.000
+Which will be set in every hour or every
+half an hour
+
+00:00:22.000 --> 00:00:28.000
+Whatever time you set, you can find the
+number of cases of any Indian state
+
+00:00:28.000 --> 00:00:31.714
+How many deaths, how many cured, how many
+Indian nationals, how many foreign
+
+00:00:31.714 --> 00:00:32.114
+nationals
+
+00:00:32.124 --> 00:00:35.000
+All this data will give a real-time update
+
+00:00:35.000 --> 00:00:39.000
+So if you want to make a notification
+system to give real-time updates
+
+00:00:39.000 --> 00:00:41.000
+Then stay tuned in this video
+
+00:00:41.000 --> 00:00:44.000
+How the virus is also getting dangerous in
+India
+
+00:00:44.000 --> 00:00:48.000
+And how much it has accumulated in this
+world
+
+00:00:48.000 --> 00:00:50.000
+You might already know this
+
+00:00:50.000 --> 00:00:54.000
+So if we make such systems, then we can
+save our time
+
+00:00:54.000 --> 00:00:57.000
+We can save our time, in fact, if you see
+
+00:00:57.000 --> 00:01:01.000
+If I talk about myself or the people I
+asked
+
+00:01:01.000 --> 00:01:05.000
+Then they spend a huge part of their time
+
+00:01:05.000 --> 00:01:08.000
+To know what are the cases in which state
+
+00:01:08.000 --> 00:01:10.000
+Where are the statuses going
+
+00:01:10.000 --> 00:01:13.000
+For all your data feed
+
+00:01:13.000 --> 00:01:15.000
+We are craving for it
+
+00:01:15.000 --> 00:01:18.000
+And we want to find out in every hour
+
+00:01:18.000 --> 00:01:20.000
+How many cases have happened as humans
+
+00:01:20.000 --> 00:01:25.000
+We can't avoid knowing this anxiety
+
+00:01:25.000 --> 00:01:28.000
+So I have made a notification system
+
+00:01:28.000 --> 00:01:30.000
+With the help of Python
+
+00:01:30.000 --> 00:01:32.000
+You keep doing your work in your computer
+
+00:01:32.000 --> 00:01:34.000
+You damage your productivity
+
+00:01:34.000 --> 00:01:37.000
+You can get your notifications in your
+computer
+
+00:01:37.000 --> 00:01:40.000
+You will get notifications on your
+computer
+
+00:01:40.000 --> 00:01:42.000
+And that notification will tell you
+
+00:01:42.000 --> 00:01:46.000
+Where are the number of cases, how many
+deaths, how many cured
+
+00:01:46.000 --> 00:01:48.000
+How many Indian nationals, how many
+foreign nationals
+
+00:01:48.000 --> 00:01:50.000
+So all this data
+
+00:01:50.000 --> 00:01:52.000
+If you want it in your computer
+
+00:01:52.000 --> 00:01:54.000
+Then stay tuned in this video
+
+00:01:54.000 --> 00:01:57.000
+If you make a notification system like
+this
+
+00:01:57.000 --> 00:01:59.000
+Your knowledge will improve
+
+00:01:59.000 --> 00:02:01.000
+I am going to use Python programming
+language
+
+00:02:01.000 --> 00:02:03.000
+And I will use the tools
+
+00:02:03.000 --> 00:02:05.000
+You see what will be the data source
+
+00:02:05.000 --> 00:02:08.000
+I will tell you about all the things in
+this video
+
+00:02:08.000 --> 00:02:11.000
+So let's go and waste our time in our
+computer
+
+00:02:11.000 --> 00:02:14.000
+And see how we can make this notification
+system
+
+00:02:14.000 --> 00:02:16.000
+We will do end-to-end coding
+
+00:02:16.000 --> 00:02:18.000
+And I will give you the code
+
+00:02:18.000 --> 00:02:21.000
+Alright guys, so I am here in my computer
+
+00:02:21.000 --> 00:02:24.000
+And here we will talk about the whole plan
+
+00:02:24.000 --> 00:02:27.000
+How we will execute it
+
+00:02:27.000 --> 00:02:30.000
+So guys, this thing here is getting very
+serious
+
+00:02:30.000 --> 00:02:34.000
+And if we take such a step as a programmer
+
+00:02:34.000 --> 00:02:37.000
+Then maybe we can add some value
+
+00:02:37.000 --> 00:02:39.000
+So guys, in my previous video
+
+00:02:39.000 --> 00:02:42.000
+Many people asked me if you have any
+Python course
+
+00:02:42.000 --> 00:02:45.000
+So I have a Python course already
+available
+
+00:02:45.000 --> 00:02:47.000
+You can open the channel and see
+
+00:02:47.000 --> 00:02:49.000
+You will get all the courses there
+
+00:02:49.000 --> 00:02:51.000
+So if you don't get them
+
+00:02:51.000 --> 00:02:53.000
+Then you can go to the playlist and access
+them
+
+00:02:53.000 --> 00:02:56.000
+Now, in this project which I told you
+about
+
+00:02:56.000 --> 00:02:58.000
+You will get the notification
+
+00:02:58.000 --> 00:03:00.000
+You have the number of cases
+
+00:03:00.000 --> 00:03:02.000
+There are two questions
+
+00:03:02.000 --> 00:03:04.000
+The first question is what will be your
+data source
+
+00:03:04.000 --> 00:03:06.000
+The second question is
+
+00:03:06.000 --> 00:03:08.000
+If your data source is going to be
+something
+
+00:03:08.000 --> 00:03:10.000
+Then how will you show the notification
+
+00:03:10.000 --> 00:03:12.000
+So how will you show the notification
+
+00:03:12.000 --> 00:03:14.000
+I will tell you this first
+
+00:03:14.000 --> 00:03:16.000
+I will right click here and open with code
+
+00:03:16.000 --> 00:03:18.000
+What will happen to that
+
+00:03:18.000 --> 00:03:20.000
+My window will open in VS code
+
+00:03:20.000 --> 00:03:22.000
+As you can see
+
+00:03:22.000 --> 00:03:26.000
+And here I will make a file named main.py
+
+00:03:26.000 --> 00:03:29.000
+I will use main.py in most of the cases
+
+00:03:29.000 --> 00:03:30.000
+Because I like the name
+
+00:03:30.000 --> 00:03:32.000
+You can use something else
+
+00:03:32.000 --> 00:03:34.000
+But always keep in mind
+
+00:03:34.000 --> 00:03:38.000
+That you don't use any package
+
+00:03:38.000 --> 00:03:39.000
+Which you are using
+
+00:03:39.000 --> 00:03:41.000
+I have installed multiple pythons here
+
+00:03:41.000 --> 00:03:43.000
+So here it gives me the option
+
+00:03:43.000 --> 00:03:44.000
+Which Python to use
+
+00:03:44.000 --> 00:03:46.000
+If you are a beginner
+
+00:03:46.000 --> 00:03:48.000
+Then you should not install python 2
+
+00:03:48.000 --> 00:03:50.000
+I had to do some project
+
+00:03:50.000 --> 00:03:52.000
+So I have installed python 2
+
+00:03:52.000 --> 00:03:54.000
+You can make it
+
+00:03:54.000 --> 00:03:57.000
+So, let's talk about notification
+
+00:03:57.000 --> 00:04:00.000
+First of all, let's talk about
+notification
+
+00:04:00.000 --> 00:04:04.000
+Notification in python for windows
+
+00:04:04.000 --> 00:04:05.000
+Because I am in windows machine
+
+00:04:05.000 --> 00:04:07.000
+So I will search for windows
+
+00:04:07.000 --> 00:04:09.000
+I don't want to waste your time
+
+00:04:09.000 --> 00:04:12.000
+I already know what I am going to use
+
+00:04:12.000 --> 00:04:14.000
+I am a player
+
+00:04:14.000 --> 00:04:15.000
+So I will tell you
+
+00:04:15.000 --> 00:04:16.000
+You search like this
+
+00:04:16.000 --> 00:04:18.000
+Look, there is a package named win notify
+
+00:04:18.000 --> 00:04:19.000
+There are many packages
+
+00:04:19.000 --> 00:04:20.000
+But I will tell you
+
+00:04:20.000 --> 00:04:22.000
+What I am going to use
+
+00:04:22.000 --> 00:04:24.000
+I am going to use player here
+
+00:04:24.000 --> 00:04:26.000
+So I will go to terminal
+
+00:04:26.000 --> 00:04:27.000
+I will click in new window
+
+00:04:27.000 --> 00:04:28.000
+In new terminal
+
+00:04:28.000 --> 00:04:29.000
+And in this terminal
+
+00:04:29.000 --> 00:04:31.000
+PIP install player
+
+00:04:31.000 --> 00:04:32.000
+Simply you have to do this
+
+00:04:32.000 --> 00:04:34.000
+I have already installed
+
+00:04:34.000 --> 00:04:35.000
+So I am telling you
+
+00:04:35.000 --> 00:04:37.000
+That this is already your installed player
+
+00:04:37.000 --> 00:04:39.000
+Now what you have to do in player
+
+00:04:39.000 --> 00:04:41.000
+Import notification
+
+00:04:41.000 --> 00:04:43.000
+Here in notification
+
+00:04:43.000 --> 00:04:44.000
+There are two things of windows
+
+00:04:44.000 --> 00:04:45.000
+One is title
+
+00:04:45.000 --> 00:04:47.000
+And one is message
+
+00:04:47.000 --> 00:04:49.000
+Along with that
+
+00:04:49.000 --> 00:04:50.000
+There is icon
+
+00:04:50.000 --> 00:04:52.000
+And if you put part of icon
+
+00:04:52.000 --> 00:04:54.000
+Then you can do icon
+
+00:04:54.000 --> 00:04:56.000
+I will show you one thing
+
+00:04:56.000 --> 00:04:57.000
+You write
+
+00:04:57.000 --> 00:04:59.000
+From
+
+00:04:59.000 --> 00:05:00.000
+Player
+
+00:05:00.000 --> 00:05:01.000
+Import
+
+00:05:02.000 --> 00:05:03.000
+Notification
+
+00:05:03.000 --> 00:05:05.000
+And here
+
+00:05:05.000 --> 00:05:07.000
+I am making a function named notify
+
+00:05:07.000 --> 00:05:09.000
+And here
+
+00:05:09.000 --> 00:05:11.000
+Notify me
+
+00:05:11.000 --> 00:05:13.000
+And this will take two things
+
+00:05:13.000 --> 00:05:14.000
+One is title
+
+00:05:14.000 --> 00:05:16.000
+And the other is
+
+00:05:16.000 --> 00:05:17.000
+Message
+
+00:05:17.000 --> 00:05:18.000
+Okay
+
+00:05:18.000 --> 00:05:19.000
+Now what I will do here
+
+00:05:19.000 --> 00:05:20.000
+I will write
+
+00:05:20.000 --> 00:05:23.000
+Notification.notify
+
+00:05:23.000 --> 00:05:25.000
+Which is an inbuilt function
+
+00:05:25.000 --> 00:05:27.000
+The notification in the player
+
+00:05:27.000 --> 00:05:28.000
+And you can see that
+
+00:05:28.000 --> 00:05:30.000
+You click control
+
+00:05:30.000 --> 00:05:31.000
+You can see
+
+00:05:31.000 --> 00:05:33.000
+But I am closing it here
+
+00:05:33.000 --> 00:05:34.000
+And here
+
+00:05:34.000 --> 00:05:36.000
+You just need to understand its parameters
+
+00:05:36.000 --> 00:05:37.000
+First
+
+00:05:37.000 --> 00:05:39.000
+First title
+
+00:05:39.000 --> 00:05:40.000
+Title is equal to
+
+00:05:40.000 --> 00:05:41.000
+My title
+
+00:05:41.000 --> 00:05:43.000
+Which I have passed
+
+00:05:43.000 --> 00:05:44.000
+After that
+
+00:05:44.000 --> 00:05:45.000
+The message
+
+00:05:45.000 --> 00:05:46.000
+That will come
+
+00:05:46.000 --> 00:05:48.000
+The message I have passed
+
+00:05:48.000 --> 00:05:49.000
+After that
+
+00:05:49.000 --> 00:05:50.000
+Our
+
+00:05:50.000 --> 00:05:52.000
+App underscore icon
+
+00:05:52.000 --> 00:05:53.000
+I am doing none
+
+00:05:53.000 --> 00:05:55.000
+Because I don't want to use the app icon
+
+00:05:55.000 --> 00:05:57.000
+And I will give time out
+
+00:05:57.000 --> 00:05:58.000
+Ten seconds
+
+00:05:58.000 --> 00:05:59.000
+Okay
+
+00:05:59.000 --> 00:06:00.000
+I saved
+
+00:06:00.000 --> 00:06:02.000
+And
+
+00:06:02.000 --> 00:06:03.000
+What I will do here
+
+00:06:03.000 --> 00:06:04.000
+I will write
+
+00:06:04.000 --> 00:06:05.000
+Main
+
+00:06:05.000 --> 00:06:06.000
+And here
+
+00:06:06.000 --> 00:06:07.000
+Notify me
+
+00:06:07.000 --> 00:06:09.000
+And this intelligence
+
+00:06:09.000 --> 00:06:11.000
+Sometimes takes time
+
+00:06:11.000 --> 00:06:12.000
+Notify me
+
+00:06:12.000 --> 00:06:13.000
+And I will write
+
+00:06:13.000 --> 00:06:17.210
+Harry
+
+00:06:17.210 --> 00:06:18.210
+And
+
+00:06:18.210 --> 00:06:20.210
+Let's stop
+
+00:06:20.210 --> 00:06:22.210
+The spread of this
+
+00:06:22.210 --> 00:06:23.210
+Virus
+
+00:06:23.210 --> 00:06:24.210
+Together
+
+00:06:24.210 --> 00:06:26.210
+Okay, I have written this
+
+00:06:26.210 --> 00:06:28.210
+And here I will simply write
+
+00:06:28.210 --> 00:06:29.210
+Python
+
+00:06:29.210 --> 00:06:31.210
+And after that
+
+00:06:31.210 --> 00:06:32.210
+Main Notify
+
+00:06:32.210 --> 00:06:33.210
+And you see here
+
+00:06:33.210 --> 00:06:35.210
+I have got this notification
+
+00:06:35.210 --> 00:06:36.210
+Okay
+
+00:06:36.210 --> 00:06:37.210
+And this notification
+
+00:06:37.210 --> 00:06:38.210
+Will stay here for 10 seconds
+
+00:06:38.210 --> 00:06:40.210
+Because I have given time out 10
+
+00:06:40.210 --> 00:06:42.210
+And as soon as it gets 10 seconds
+
+00:06:42.210 --> 00:06:43.210
+It will go
+
+00:06:43.210 --> 00:06:44.210
+Now
+
+00:06:44.210 --> 00:06:45.210
+10 seconds is a bit more
+
+00:06:45.210 --> 00:06:47.210
+So I will run it after 3 seconds
+
+00:06:47.210 --> 00:06:48.210
+And see here
+
+00:06:48.210 --> 00:06:49.210
+I notification
+
+00:06:49.210 --> 00:06:51.210
+And in 3 seconds it is gone
+
+00:06:51.210 --> 00:06:52.210
+Okay
+
+00:06:52.210 --> 00:06:53.210
+So this is how
+
+00:06:53.210 --> 00:06:54.210
+You can do this work
+
+00:06:54.210 --> 00:06:55.210
+Now
+
+00:06:55.210 --> 00:06:56.210
+As an icon
+
+00:06:56.210 --> 00:06:58.210
+I am downloading an icon from the internet
+
+00:06:58.210 --> 00:07:00.210
+You can do anything
+
+00:07:00.210 --> 00:07:01.210
+Okay
+
+00:07:01.210 --> 00:07:03.210
+I am here simply
+
+00:07:03.210 --> 00:07:05.210
+Any icon that I am getting
+
+00:07:05.210 --> 00:07:06.210
+I will take it
+
+00:07:06.210 --> 00:07:07.210
+If I get it
+
+00:07:07.210 --> 00:07:08.210
+If I get something
+
+00:07:08.210 --> 00:07:09.210
+I will download it
+
+00:07:09.210 --> 00:07:11.210
+And
+
+00:07:11.210 --> 00:07:12.210
+Here I write
+
+00:07:12.210 --> 00:07:14.210
+PNG transparent
+
+00:07:14.210 --> 00:07:15.210
+So that I get
+
+00:07:15.210 --> 00:07:16.210
+Transparent icon
+
+00:07:16.210 --> 00:07:18.210
+And
+
+00:07:19.210 --> 00:07:21.210
+Here I will save it
+
+00:07:21.210 --> 00:07:22.210
+I will save it
+
+00:07:22.210 --> 00:07:24.210
+Icon.png
+
+00:07:24.210 --> 00:07:26.210
+And at the same time
+
+00:07:26.210 --> 00:07:27.210
+I am saving it
+
+00:07:27.210 --> 00:07:29.210
+I have saved it
+
+00:07:29.210 --> 00:07:30.210
+And now
+
+00:07:30.210 --> 00:07:31.210
+What I will do here
+
+00:07:31.210 --> 00:07:33.210
+I will copy this path
+
+00:07:33.210 --> 00:07:34.210
+Okay
+
+00:07:34.210 --> 00:07:35.210
+I copied this path
+
+00:07:35.210 --> 00:07:37.210
+And after copying this path
+
+00:07:37.210 --> 00:07:39.210
+I will give it in the app icon
+
+00:07:39.210 --> 00:07:40.210
+I will write
+
+00:07:40.210 --> 00:07:41.210
+Slash
+
+00:07:41.210 --> 00:07:43.210
+Icon.png
+
+00:07:43.210 --> 00:07:44.210
+And
+
+00:07:44.210 --> 00:07:45.210
+If I run it
+
+00:07:45.210 --> 00:07:46.210
+Right now
+
+00:07:46.210 --> 00:07:47.210
+This program
+
+00:07:47.210 --> 00:07:48.210
+So let's see
+
+00:07:48.210 --> 00:07:49.210
+Is it working or not
+
+00:07:49.210 --> 00:07:50.210
+Could not load icon
+
+00:07:50.210 --> 00:07:51.210
+So there is some problem
+
+00:07:51.210 --> 00:07:53.210
+I could not load this icon
+
+00:07:53.210 --> 00:07:54.210
+Icon.png
+
+00:07:54.210 --> 00:07:55.210
+Once
+
+00:07:55.210 --> 00:07:56.210
+I will double slash it
+
+00:07:56.210 --> 00:07:57.210
+Because
+
+00:07:57.210 --> 00:07:58.210
+I have to
+
+00:07:58.210 --> 00:07:59.210
+Escape it
+
+00:07:59.210 --> 00:08:00.210
+Slashes
+
+00:08:00.210 --> 00:08:01.210
+If I am not wrong
+
+00:08:01.210 --> 00:08:02.210
+I will see
+
+00:08:02.210 --> 00:08:03.210
+Someone else is coming
+
+00:08:03.210 --> 00:08:05.210
+I think I have to give forward slashes
+
+00:08:05.210 --> 00:08:06.210
+So these are the things
+
+00:08:06.210 --> 00:08:07.210
+If you are
+
+00:08:07.210 --> 00:08:08.210
+Worrying
+
+00:08:08.210 --> 00:08:09.210
+If you are using
+
+00:08:09.210 --> 00:08:10.210
+Windows
+
+00:08:10.210 --> 00:08:11.210
+Or anything
+
+00:08:11.210 --> 00:08:12.210
+Okay
+
+00:08:12.210 --> 00:08:13.210
+So guys
+
+00:08:13.210 --> 00:08:14.210
+This PNG file
+
+00:08:14.210 --> 00:08:15.210
+Is not working at all
+
+00:08:15.210 --> 00:08:16.210
+So what I did
+
+00:08:16.210 --> 00:08:18.210
+I downloaded .ico file
+
+00:08:18.210 --> 00:08:20.210
+And I saw in forums
+
+00:08:20.210 --> 00:08:21.210
+Of this package
+
+00:08:21.210 --> 00:08:23.210
+And on the GitHub page of this package
+
+00:08:23.210 --> 00:08:24.210
+There is some issue
+
+00:08:24.210 --> 00:08:25.210
+PNG
+
+00:08:25.210 --> 00:08:26.210
+Icon support
+
+00:08:26.210 --> 00:08:27.210
+Is not working
+
+00:08:27.210 --> 00:08:28.210
+So you give the ICO file
+
+00:08:28.210 --> 00:08:29.210
+So what I did here
+
+00:08:29.210 --> 00:08:31.210
+Using a free service
+
+00:08:31.210 --> 00:08:33.210
+This PNG icon
+
+00:08:33.210 --> 00:08:35.210
+I changed it to ICO
+
+00:08:35.210 --> 00:08:36.210
+Like this
+
+00:08:36.210 --> 00:08:37.210
+You will get free services
+
+00:08:37.210 --> 00:08:39.210
+You search PNG to ICO
+
+00:08:39.210 --> 00:08:40.210
+Converter
+
+00:08:40.210 --> 00:08:41.210
+And you will get
+
+00:08:41.210 --> 00:08:43.210
+A lot of services
+
+00:08:43.210 --> 00:08:44.210
+Where you will upload
+
+00:08:44.210 --> 00:08:45.210
+File
+
+00:08:45.210 --> 00:08:46.210
+And you will get ICO file
+
+00:08:46.210 --> 00:08:47.210
+Okay
+
+00:08:47.210 --> 00:08:48.210
+So I did not want to show this step
+
+00:08:48.210 --> 00:08:49.210
+Will not waste time
+
+00:08:49.210 --> 00:08:50.210
+And the main
+
+00:08:50.210 --> 00:08:51.210
+Our issue
+
+00:08:51.210 --> 00:08:52.210
+Will come to it
+
+00:08:52.210 --> 00:08:53.210
+So after replacing ICO
+
+00:08:53.210 --> 00:08:54.210
+I will show you
+
+00:08:54.210 --> 00:08:55.210
+By running
+
+00:08:55.210 --> 00:08:56.210
+Python main.py
+
+00:08:56.210 --> 00:08:57.210
+So I think there is some problem
+
+00:08:57.210 --> 00:08:58.210
+Even now
+
+00:08:58.210 --> 00:09:00.210
+Could not load icon
+
+00:09:00.210 --> 00:09:01.210
+I cannot PNG
+
+00:09:01.210 --> 00:09:02.210
+Okay I did not save
+
+00:09:02.210 --> 00:09:03.210
+I will have to save
+
+00:09:03.210 --> 00:09:04.210
+Now I will run
+
+00:09:04.210 --> 00:09:05.210
+So you can see
+
+00:09:05.210 --> 00:09:06.210
+Here my icon
+
+00:09:06.210 --> 00:09:07.210
+Is also coming
+
+00:09:07.210 --> 00:09:08.210
+And Harry
+
+00:09:08.210 --> 00:09:09.210
+And after that
+
+00:09:09.210 --> 00:09:10.210
+I am writing
+
+00:09:10.210 --> 00:09:11.210
+Let's stop the spread
+
+00:09:11.210 --> 00:09:12.210
+So I keep it here
+
+00:09:12.210 --> 00:09:13.210
+For 5 seconds
+
+00:09:13.210 --> 00:09:14.210
+In fact
+
+00:09:14.210 --> 00:09:15.210
+If I keep it for 10 seconds
+
+00:09:15.210 --> 00:09:16.210
+It will be ideal
+
+00:09:16.210 --> 00:09:17.210
+Because if we
+
+00:09:17.210 --> 00:09:18.210
+Any
+
+00:09:18.210 --> 00:09:19.210
+Any kind of
+
+00:09:19.210 --> 00:09:20.210
+Information
+
+00:09:20.210 --> 00:09:21.210
+So definitely
+
+00:09:21.210 --> 00:09:22.210
+I would like
+
+00:09:22.210 --> 00:09:23.210
+To see it
+
+00:09:23.210 --> 00:09:24.210
+Later
+
+00:09:24.210 --> 00:09:25.210
+I can dismiss it
+
+00:09:25.210 --> 00:09:26.210
+By clicking
+
+00:09:26.210 --> 00:09:27.210
+So
+
+00:09:27.210 --> 00:09:28.210
+And see here
+
+00:09:28.210 --> 00:09:29.210
+Harry let's
+
+00:09:29.210 --> 00:09:30.210
+Stop the spread
+
+00:09:30.210 --> 00:09:31.210
+Of this virus together
+
+00:09:31.210 --> 00:09:32.210
+Okay
+
+00:09:32.210 --> 00:09:33.210
+So I will dismiss it
+
+00:09:33.210 --> 00:09:34.210
+And my program
+
+00:09:34.210 --> 00:09:35.210
+Will exit
+
+00:09:35.210 --> 00:09:36.210
+After 15 seconds
+
+00:09:36.210 --> 00:09:37.210
+Okay
+
+00:09:37.210 --> 00:09:38.210
+As soon as this notification
+
+00:09:38.210 --> 00:09:39.210
+Will go
+
+00:09:39.210 --> 00:09:40.210
+Okay
+
+00:09:40.210 --> 00:09:41.210
+Now
+
+00:09:41.210 --> 00:09:42.210
+We have
+
+00:09:42.210 --> 00:09:43.210
+The problem of bringing
+
+00:09:43.210 --> 00:09:44.210
+Notification
+
+00:09:44.210 --> 00:09:45.210
+Has been solved
+
+00:09:45.210 --> 00:09:46.210
+Our next challenge
+
+00:09:46.210 --> 00:09:47.210
+What is
+
+00:09:47.210 --> 00:09:48.210
+To bring data
+
+00:09:48.210 --> 00:09:49.210
+That the spread
+
+00:09:49.210 --> 00:09:50.210
+Of this virus
+
+00:09:50.210 --> 00:09:51.210
+Data
+
+00:09:51.210 --> 00:09:52.210
+Will come from
+
+00:09:52.210 --> 00:09:53.210
+And that data
+
+00:09:53.210 --> 00:09:54.210
+A very reliable source
+
+00:09:54.210 --> 00:09:55.210
+Which I am
+
+00:09:55.210 --> 00:09:56.210
+Going to show you
+
+00:09:56.210 --> 00:09:57.210
+And that is
+
+00:09:57.210 --> 00:09:58.210
+Our
+
+00:09:58.210 --> 00:09:59.210
+MOHFW
+
+00:09:59.210 --> 00:10:00.210
+So I will show you
+
+00:10:00.210 --> 00:10:01.210
+That website
+
+00:10:01.210 --> 00:10:05.210
+MOHFW.gov.in
+
+00:10:05.210 --> 00:10:06.210
+Okay
+
+00:10:06.210 --> 00:10:07.210
+And this is
+
+00:10:07.210 --> 00:10:08.210
+Our
+
+00:10:08.210 --> 00:10:09.210
+Ministry's
+
+00:10:09.210 --> 00:10:10.210
+Website
+
+00:10:10.210 --> 00:10:11.210
+Government of India
+
+00:10:11.210 --> 00:10:13.210
+You can see from here
+
+00:10:13.210 --> 00:10:14.210
+Click to see
+
+00:10:14.210 --> 00:10:15.210
+COVID-19
+
+00:10:15.210 --> 00:10:16.210
+Statewise Status
+
+00:10:16.210 --> 00:10:17.210
+You will get all this
+
+00:10:17.210 --> 00:10:18.210
+So
+
+00:10:18.210 --> 00:10:19.210
+If we go here
+
+00:10:19.210 --> 00:10:21.210
+And see
+
+00:10:21.210 --> 00:10:22.210
+So
+
+00:10:22.210 --> 00:10:23.210
+The data here
+
+00:10:23.210 --> 00:10:24.210
+Is given here
+
+00:10:24.210 --> 00:10:25.210
+Statewise
+
+00:10:25.210 --> 00:10:26.210
+Statewise
+
+00:10:26.210 --> 00:10:27.210
+Statewise
+
+00:10:27.210 --> 00:10:28.210
+Everything is given
+
+00:10:28.210 --> 00:10:29.210
+So
+
+00:10:29.210 --> 00:10:30.210
+Click
+
+00:10:30.210 --> 00:10:31.210
+So this data
+
+00:10:31.210 --> 00:10:32.210
+Is loaded
+
+00:10:32.210 --> 00:10:33.210
+And this table
+
+00:10:33.210 --> 00:10:34.210
+Is basically
+
+00:10:34.210 --> 00:10:35.210
+Scrapped
+
+00:10:35.210 --> 00:10:36.210
+With our Python
+
+00:10:36.210 --> 00:10:37.210
+Program
+
+00:10:37.210 --> 00:10:38.210
+I will use
+
+00:10:38.210 --> 00:10:39.210
+Beautiful Soap
+
+00:10:39.210 --> 00:10:40.210
+I will write
+
+00:10:40.210 --> 00:10:41.210
+BS4
+
+00:10:41.210 --> 00:10:42.210
+Install
+
+00:10:42.210 --> 00:10:43.210
+Python
+
+00:10:43.210 --> 00:10:45.900
+Okay
+
+00:10:45.900 --> 00:10:46.900
+By install
+
+00:10:46.900 --> 00:10:47.900
+BS4
+
+00:10:47.900 --> 00:10:48.900
+By install
+
+00:10:48.900 --> 00:10:49.900
+By install
+
+00:10:49.900 --> 00:10:50.900
+By install
+
+00:10:50.900 --> 00:10:51.900
+By install
+
+00:10:51.900 --> 00:10:52.900
+By install
+
+00:10:52.900 --> 00:10:53.900
+By install
+
+00:10:53.900 --> 00:10:54.900
+By install
+
+00:10:54.900 --> 00:10:55.900
+By install
+
+00:10:55.900 --> 00:10:56.900
+By install
+
+00:10:56.900 --> 00:10:57.900
+And if you do not have
+
+00:10:57.900 --> 00:10:58.900
+Install it
+
+00:10:58.900 --> 00:10:59.900
+By install
+
+00:10:59.900 --> 00:11:00.900
+After that
+
+00:11:00.900 --> 00:11:01.900
+We will do
+
+00:11:01.900 --> 00:11:02.900
+Beautiful Soap
+
+00:11:02.900 --> 00:11:03.900
+Because
+
+00:11:03.900 --> 00:11:04.900
+We are programmers
+
+00:11:04.900 --> 00:11:05.900
+We have
+
+00:11:05.900 --> 00:11:06.700
+No inescapable
+
+00:11:06.700 --> 00:11:07.900
+We
+
+00:11:07.900 --> 00:11:08.900
+Read documentation
+
+00:11:08.900 --> 00:11:09.900
+And then
+
+00:11:09.900 --> 00:11:10.900
+We do
+
+00:11:10.900 --> 00:11:11.900
+Whatever we have to do
+
+00:11:11.900 --> 00:11:12.900
+So
+
+00:11:12.900 --> 00:11:13.900
+BS4
+
+00:11:13.900 --> 00:11:14.900
+Docs
+
+00:11:14.900 --> 00:11:15.900
+Okay
+
+00:11:15.900 --> 00:11:16.900
+Open it
+
+00:11:16.900 --> 00:11:18.900
+We have installed the latest version
+
+00:11:18.900 --> 00:11:19.900
+So we are not going to cause problems
+
+00:11:19.900 --> 00:11:20.900
+So first
+
+00:11:20.900 --> 00:11:21.900
+Your work
+
+00:11:21.900 --> 00:11:23.900
+You can bring the HTML dock
+
+00:11:23.900 --> 00:11:24.900
+Which you guys
+
+00:11:24.900 --> 00:11:33.900
+I will copy the URL and request the import
+
+00:11:33.900 --> 00:11:41.900
+Now you have to write a function
+
+00:11:41.900 --> 00:11:45.900
+What is that function?
+
+00:11:45.900 --> 00:11:49.900
+GetDataFromUrl
+
+00:11:49.900 --> 00:11:51.900
+It is a very simple function
+
+00:11:51.900 --> 00:11:55.900
+You can write request.getUrl
+
+00:11:55.900 --> 00:11:59.900
+Now you have to return .text
+
+00:11:59.900 --> 00:12:03.310
+This is very simple
+
+00:12:03.310 --> 00:12:05.310
+I am not wasting time
+
+00:12:05.310 --> 00:12:07.310
+You have to hit get request on URL
+
+00:12:07.310 --> 00:12:09.310
+If you hit get request, you will get data
+
+00:12:09.310 --> 00:12:13.310
+Then you will return r.text
+
+00:12:13.310 --> 00:12:19.310
+I will write myhtml.data
+
+00:12:19.310 --> 00:12:22.310
+Then I will put this URL
+
+00:12:22.310 --> 00:12:27.310
+I have taken it from the ministry website
+
+00:12:27.310 --> 00:12:32.310
+Now I will print myhtml.data
+
+00:12:32.310 --> 00:12:35.310
+If I run it now
+
+00:12:35.310 --> 00:12:39.310
+You can see the notification
+
+00:12:39.310 --> 00:12:43.310
+If we come here
+
+00:12:43.310 --> 00:12:47.310
+You can see the data in myhtml.data
+
+00:12:47.310 --> 00:12:51.310
+Imaachal Pradesh, Karnataka, Karela
+
+00:12:51.310 --> 00:12:54.310
+We have to do this
+
+00:12:54.310 --> 00:12:59.310
+We have to take this data in any form
+
+00:12:59.310 --> 00:13:04.310
+We need the help of BS4
+
+00:13:04.310 --> 00:13:07.310
+We need the help of beautiful soup
+
+00:13:07.310 --> 00:13:10.310
+We will take the help of beautiful soup
+
+00:13:10.310 --> 00:13:14.310
+First we have to build this soup
+
+00:13:14.310 --> 00:13:17.310
+This soup is not a drink soup
+
+00:13:17.310 --> 00:13:22.310
+We have to pass the web data
+
+00:13:22.310 --> 00:13:26.310
+Here we have used HTML doc
+
+00:13:26.310 --> 00:13:29.310
+We have imported beautiful soup
+
+00:13:29.310 --> 00:13:33.310
+After importing, I will pass myhtml.data
+
+00:13:33.310 --> 00:13:36.310
+This is myhtml.data
+
+00:13:36.310 --> 00:13:39.310
+I will write myhtml.data
+
+00:13:39.310 --> 00:13:42.310
+For now, I will comment the notification
+
+00:13:42.310 --> 00:13:45.310
+Because I don't want to show the
+notification
+
+00:13:45.310 --> 00:13:50.680
+I will print the soup
+
+00:13:50.680 --> 00:13:53.680
+There is a pretify function in soup
+
+00:13:53.680 --> 00:13:57.680
+Let's run it
+
+00:13:57.680 --> 00:14:01.680
+It has shown me this data
+
+00:14:01.680 --> 00:14:05.680
+In this documentation page
+
+00:14:05.680 --> 00:14:09.680
+I will find how I can find all the tables
+
+00:14:09.680 --> 00:14:12.680
+As soon as I do this
+
+00:14:12.680 --> 00:14:15.680
+I will find all the tables
+
+00:14:15.680 --> 00:14:18.680
+I will try to use this
+
+00:14:18.680 --> 00:14:20.680
+For link in
+
+00:14:20.680 --> 00:14:23.680
+I will do table
+
+00:14:23.680 --> 00:14:26.680
+I want the table
+
+00:14:26.680 --> 00:14:30.680
+I will write table.get
+
+00:14:30.680 --> 00:14:33.680
+Do I want the table?
+
+00:14:33.680 --> 00:14:36.680
+What do I want from the table?
+
+00:14:36.680 --> 00:14:39.680
+I am looking for the table
+
+00:14:39.680 --> 00:14:42.680
+If you see, then tell me
+
+00:14:42.680 --> 00:14:45.680
+I will see
+
+00:14:45.680 --> 00:14:48.680
+The table is here
+
+00:14:48.680 --> 00:14:51.680
+And I want to bring this table
+
+00:14:51.680 --> 00:14:54.680
+This table
+
+00:14:54.680 --> 00:14:57.680
+I will get
+
+00:14:57.680 --> 00:15:01.680
+I will print the table
+
+00:15:01.680 --> 00:15:04.680
+I will see what it prints
+
+00:15:04.680 --> 00:15:09.660
+It has printed the table
+
+00:15:09.660 --> 00:15:12.660
+I have got this table
+
+00:15:12.660 --> 00:15:15.660
+I will print the soup
+
+00:15:15.660 --> 00:15:18.660
+If I run it again, then it has printed
+only the table
+
+00:15:18.660 --> 00:15:21.660
+This is a good sign
+
+00:15:21.660 --> 00:15:24.660
+It has printed only the table
+
+00:15:24.660 --> 00:15:27.660
+From here I have run the program
+
+00:15:27.660 --> 00:15:30.660
+Now I want to do
+
+00:15:30.660 --> 00:15:33.660
+I want the text
+
+00:15:33.660 --> 00:15:36.660
+If there is a function of getText
+
+00:15:36.660 --> 00:15:39.660
+Then it will be fun
+
+00:15:39.660 --> 00:15:42.660
+If I do getText
+
+00:15:42.660 --> 00:15:45.660
+Then my work will be done
+
+00:15:45.660 --> 00:15:48.660
+See here
+
+00:15:48.660 --> 00:15:51.660
+There are more tables on this page
+
+00:15:51.660 --> 00:15:54.660
+Basically I want to save
+
+00:15:54.660 --> 00:15:57.660
+I want to save from the other tables
+
+00:15:57.660 --> 00:16:00.660
+This is my table
+
+00:16:00.660 --> 00:16:03.660
+After that, this table
+
+00:16:03.660 --> 00:16:06.660
+I have not given the data
+
+00:16:06.660 --> 00:16:09.660
+If we see this page
+
+00:16:09.660 --> 00:16:12.660
+Then you will see something
+
+00:16:12.660 --> 00:16:15.660
+There are already some tables on this page
+
+00:16:15.660 --> 00:16:18.660
+If I write table, then this table is in
+the beginning
+
+00:16:18.660 --> 00:16:21.660
+After that, we are interested in the other
+table
+
+00:16:21.660 --> 00:16:24.660
+I will write
+
+00:16:24.660 --> 00:16:27.660
+ForTableInSoup.FindAllTable
+
+00:16:27.660 --> 00:16:30.660
+I will write
+
+00:16:30.660 --> 00:16:33.660
+Take all the tables
+
+00:16:33.660 --> 00:16:36.660
+In fact, I will take T-body
+
+00:16:36.660 --> 00:16:39.660
+The T-body in the table
+
+00:16:39.660 --> 00:16:42.660
+There will be only this part
+
+00:16:42.660 --> 00:16:45.660
+I will do
+
+00:16:45.660 --> 00:16:48.660
+The first part of the T-body
+
+00:16:48.660 --> 00:16:51.660
+Because I am not interested in the zero
+table
+
+00:16:51.660 --> 00:16:54.660
+I am interested in the second table
+
+00:16:54.660 --> 00:16:57.660
+This table will give me that T-body
+
+00:16:57.660 --> 00:17:00.660
+Then I will say, give me all the TR
+
+00:17:00.660 --> 00:17:03.660
+And here
+
+00:17:03.660 --> 00:17:06.660
+Now I should not call it table
+
+00:17:06.660 --> 00:17:09.660
+I should call it TR
+
+00:17:09.660 --> 00:17:12.660
+Now I will print the text of TR
+
+00:17:12.660 --> 00:17:15.660
+Hopefully this will give me all the rows
+
+00:17:15.660 --> 00:17:18.660
+It gives me all the rows
+
+00:17:18.660 --> 00:17:21.660
+It is a problem that it gives me all the
+rows
+
+00:17:21.660 --> 00:17:23.660
+Look at this
+
+00:17:23.660 --> 00:17:26.660
+You can see that all the rows are
+connected
+
+00:17:26.660 --> 00:17:29.660
+If I split this text
+
+00:17:29.660 --> 00:17:32.660
+If I add TR.GetText
+
+00:17:32.660 --> 00:17:35.660
+In some string
+
+00:17:35.660 --> 00:17:38.660
+I will make a string
+
+00:17:38.660 --> 00:17:41.660
+And I will write
+
+00:17:41.660 --> 00:17:44.660
+MyDataStrPlus is equal to
+
+00:17:44.660 --> 00:17:47.660
+And after that I will print
+
+00:17:47.660 --> 00:17:50.660
+MyDataStr
+
+00:17:50.660 --> 00:17:53.660
+I will get the same string
+
+00:17:53.660 --> 00:17:55.660
+And if I print
+
+00:17:55.660 --> 00:17:58.660
+MyDataStr.split
+
+00:17:58.660 --> 00:18:01.660
+And I will split it from backslash n
+
+00:18:01.660 --> 00:18:03.660
+If I do it from backslash n
+
+00:18:03.660 --> 00:18:05.660
+Then it may not be possible
+
+00:18:05.660 --> 00:18:07.660
+Because there is only one backslash here
+
+00:18:07.660 --> 00:18:09.660
+And if I come down
+
+00:18:09.660 --> 00:18:11.660
+There is only one backslash here
+
+00:18:11.660 --> 00:18:13.660
+There will be a little trick here
+
+00:18:13.660 --> 00:18:15.660
+So I will see how to handle it
+
+00:18:15.660 --> 00:18:17.660
+But now I will run it
+
+00:18:17.660 --> 00:18:20.660
+And I will see what will happen if I split
+it from backslash n
+
+00:18:20.660 --> 00:18:23.660
+Now if I split it from backslash n
+
+00:18:23.660 --> 00:18:25.660
+Then it gave me a value
+
+00:18:25.660 --> 00:18:28.660
+I will split it from backslash n
+
+00:18:28.660 --> 00:18:30.660
+And that might give me
+
+00:18:30.660 --> 00:18:32.660
+A little better data
+
+00:18:32.660 --> 00:18:34.660
+See what it gave me
+
+00:18:34.660 --> 00:18:36.660
+It gave me
+
+00:18:36.660 --> 00:18:39.660
+100% 300
+
+00:18:39.660 --> 00:18:42.660
+The data here is getting a little good
+
+00:18:42.660 --> 00:18:44.660
+And the end list here
+
+00:18:44.660 --> 00:18:46.660
+What am I getting in this
+
+00:18:46.660 --> 00:18:48.660
+In the end entry
+
+00:18:48.660 --> 00:18:50.660
+I am getting total cases
+
+00:18:50.660 --> 00:18:52.660
+So I will have to handle it somehow
+
+00:18:52.660 --> 00:18:54.660
+So what will I do here
+
+00:18:54.660 --> 00:18:56.660
+I will write
+
+00:18:56.660 --> 00:18:58.660
+ForItemIn
+
+00:18:58.660 --> 00:19:00.660
+I will give its name
+
+00:19:00.660 --> 00:19:02.660
+I will give it item list
+
+00:19:02.660 --> 00:19:06.840
+And I will write item list is equal to
+
+00:19:06.840 --> 00:19:08.840
+MyDataStr.split
+
+00:19:08.840 --> 00:19:10.840
+And like this
+
+00:19:10.840 --> 00:19:12.840
+I will split it
+
+00:19:12.840 --> 00:19:14.840
+And now I will write printItem
+
+00:19:14.840 --> 00:19:15.840
+That's it
+
+00:19:15.840 --> 00:19:17.840
+I will just printItem
+
+00:19:17.840 --> 00:19:19.840
+And in fact I will
+
+00:19:19.840 --> 00:19:21.840
+Just printItem here
+
+00:19:21.840 --> 00:19:23.840
+Because if I printItem
+
+00:19:23.840 --> 00:19:25.840
+Then I might get only item
+
+00:19:25.840 --> 00:19:27.840
+If I split item dot
+
+00:19:27.840 --> 00:19:31.380
+Backslash n
+
+00:19:31.380 --> 00:19:35.680
+So you see here
+
+00:19:35.680 --> 00:19:37.680
+All the states I am getting
+
+00:19:37.680 --> 00:19:39.680
+There is just one problem
+
+00:19:39.680 --> 00:19:41.680
+The first problem is
+
+00:19:41.680 --> 00:19:43.680
+That my first entry
+
+00:19:43.680 --> 00:19:45.680
+And I will have to manually handle it
+
+00:19:45.680 --> 00:19:47.680
+And how will I handle it
+
+00:19:47.680 --> 00:19:49.680
+When I am doing plus
+
+00:19:51.680 --> 00:19:53.680
+Tr.getText
+
+00:19:53.680 --> 00:19:54.680
+So I will do one thing
+
+00:19:54.680 --> 00:19:56.680
+Finally my string is made
+
+00:19:56.680 --> 00:19:57.680
+MyDataStr
+
+00:19:57.680 --> 00:19:58.680
+What will I do
+
+00:19:58.680 --> 00:19:59.680
+I will write
+
+00:19:59.680 --> 00:20:01.680
+Slice MyDataStr
+
+00:20:01.680 --> 00:20:03.680
+Start from 1
+
+00:20:03.680 --> 00:20:05.680
+Remove the first character
+
+00:20:05.680 --> 00:20:07.680
+So as soon as I will do
+
+00:20:07.680 --> 00:20:09.680
+My first entry
+
+00:20:09.680 --> 00:20:11.680
+Should have been correct
+
+00:20:12.680 --> 00:20:14.680
+So if you see here
+
+00:20:14.680 --> 00:20:15.680
+So this is my entry
+
+00:20:15.680 --> 00:20:17.680
+My first entry is correct
+
+00:20:17.680 --> 00:20:19.680
+Now I got everything except
+
+00:20:19.680 --> 00:20:21.680
+The data of these 22 states
+
+00:20:21.680 --> 00:20:22.680
+It has shown me
+
+00:20:22.680 --> 00:20:23.680
+It has found me
+
+00:20:23.680 --> 00:20:26.680
+And I will slice from 0 to 21
+
+00:20:26.680 --> 00:20:28.680
+And
+
+00:20:28.680 --> 00:20:30.680
+What will I do here
+
+00:20:30.680 --> 00:20:32.680
+I will slice from 0 to 21
+
+00:20:32.680 --> 00:20:36.440
+And what I am printing
+
+00:20:36.440 --> 00:20:37.440
+I will remove the unnecessary things
+
+00:20:37.440 --> 00:20:39.440
+And I don't think
+
+00:20:39.440 --> 00:20:40.440
+I am printing something else
+
+00:20:40.440 --> 00:20:41.440
+Now I will run it
+
+00:20:41.440 --> 00:20:43.440
+I have got the data
+
+00:20:43.440 --> 00:20:45.440
+Now what will I do
+
+00:20:45.440 --> 00:20:47.440
+I will generate the notification
+
+00:20:47.440 --> 00:20:49.440
+And I will say
+
+00:20:49.440 --> 00:20:51.440
+In Andhra Pradesh
+
+00:20:51.440 --> 00:20:53.440
+What is this 1,2,3,4
+
+00:20:53.440 --> 00:20:55.440
+You will get it from the website
+
+00:20:55.440 --> 00:20:57.440
+This is the total number of confirmed
+cases
+
+00:20:57.440 --> 00:20:59.440
+Total confirmed cases of
+
+00:20:59.440 --> 00:21:01.440
+Foreign nationals
+
+00:21:01.440 --> 00:21:03.440
+After that cured
+
+00:21:03.440 --> 00:21:05.440
+And after that number of deaths
+
+00:21:05.440 --> 00:21:06.440
+So what will I do here
+
+00:21:06.440 --> 00:21:07.440
+I can generate the notification
+
+00:21:07.440 --> 00:21:09.440
+Now your wish
+
+00:21:09.440 --> 00:21:11.440
+And
+
+00:21:11.440 --> 00:21:13.440
+Definitely you can do it for your state
+
+00:21:13.440 --> 00:21:15.440
+If I do it for my state
+
+00:21:15.440 --> 00:21:17.440
+Then I will do it for Uttar Pradesh
+
+00:21:17.440 --> 00:21:19.440
+So what am I doing here
+
+00:21:19.440 --> 00:21:21.440
+I am doing all the items here
+
+00:21:21.440 --> 00:21:23.440
+So I will do one thing here
+
+00:21:23.440 --> 00:21:25.440
+I will write here
+
+00:21:25.440 --> 00:21:27.440
+Data list is equal
+
+00:21:27.440 --> 00:21:29.440
+And I am giving this name here
+
+00:21:29.440 --> 00:21:30.440
+You keep this in mind
+
+00:21:30.440 --> 00:21:31.440
+My data is str
+
+00:21:31.440 --> 00:21:32.440
+My string which I have described
+
+00:21:32.440 --> 00:21:33.440
+Item list
+
+00:21:33.440 --> 00:21:35.440
+This list in which all these items are
+
+00:21:35.440 --> 00:21:36.440
+Now what I am doing here
+
+00:21:36.440 --> 00:21:37.440
+I am making a data list
+
+00:21:37.440 --> 00:21:38.440
+Which is this list
+
+00:21:38.440 --> 00:21:39.440
+Okay
+
+00:21:39.440 --> 00:21:41.440
+Now what will I do here
+
+00:21:41.440 --> 00:21:43.440
+I will make a list of states
+
+00:21:43.440 --> 00:21:45.440
+Name
+
+00:21:45.440 --> 00:21:47.440
+Because I don't think you all
+
+00:21:47.440 --> 00:21:49.440
+The cases of all the states
+
+00:21:49.440 --> 00:21:51.440
+You want to see
+
+00:21:51.440 --> 00:21:53.440
+So I am making a list of states here
+
+00:21:53.440 --> 00:21:54.440
+I am writing here
+
+00:21:54.440 --> 00:21:55.440
+Tell me a few words
+
+00:21:55.440 --> 00:21:57.440
+Tell me a few words
+
+00:21:57.440 --> 00:21:59.440
+And after that
+
+00:21:59.440 --> 00:22:01.440
+I am interested in
+
+00:22:01.440 --> 00:22:02.440
+West Bengal also
+
+00:22:02.440 --> 00:22:04.440
+And for some reason
+
+00:22:04.440 --> 00:22:06.440
+Why I can't see West Bengal here
+
+00:22:06.440 --> 00:22:08.440
+I can't see West Bengal here
+
+00:22:08.440 --> 00:22:10.440
+And if I search here
+
+00:22:10.440 --> 00:22:11.440
+There is West Bengal
+
+00:22:11.440 --> 00:22:13.440
+So I think I am missing West Bengal
+
+00:22:13.440 --> 00:22:15.440
+So I should do the slicing
+
+00:22:15.440 --> 00:22:18.440
+I should do it
+
+00:22:18.440 --> 00:22:20.440
+From 0 to 22
+
+00:22:20.440 --> 00:22:22.440
+I should do it from 0 to 22
+
+00:22:22.440 --> 00:22:24.440
+And if I do this
+
+00:22:24.440 --> 00:22:26.440
+Then maybe
+
+00:22:26.440 --> 00:22:28.440
+I will get to see West Bengal
+
+00:22:28.440 --> 00:22:30.440
+And why I am not getting
+
+00:22:30.440 --> 00:22:32.440
+I think I have removed the print
+
+00:22:32.440 --> 00:22:34.440
+So I will print here
+
+00:22:34.440 --> 00:22:36.440
+Data list
+
+00:22:36.440 --> 00:22:38.440
+And now I will see
+
+00:22:38.440 --> 00:22:40.440
+If I can see West Bengal
+
+00:22:40.440 --> 00:22:41.440
+Now I saw West Bengal
+
+00:22:41.440 --> 00:22:43.440
+So I made a slight mistake in the slicing
+
+00:22:43.440 --> 00:22:44.440
+Because it was starting from 0
+
+00:22:44.440 --> 00:22:46.440
+Now I am getting all this data
+
+00:22:46.440 --> 00:22:48.440
+From Andhra Pradesh to West Bengal
+
+00:22:48.440 --> 00:22:50.440
+I am getting all this data
+
+00:22:50.440 --> 00:22:51.440
+Okay
+
+00:22:51.440 --> 00:22:53.440
+So now what we will do here
+
+00:22:53.440 --> 00:22:55.440
+That the data list has been made
+
+00:22:55.440 --> 00:22:57.440
+So guys we have got this complete list
+
+00:22:57.440 --> 00:22:59.440
+So this complete list including
+
+00:22:59.440 --> 00:23:00.440
+West Bengal
+
+00:23:00.440 --> 00:23:02.440
+We have got all this data
+
+00:23:02.440 --> 00:23:05.440
+Now we are ready to generate notifications
+
+00:23:05.440 --> 00:23:07.440
+So I have put Chandigarh
+
+00:23:07.440 --> 00:23:09.440
+In this state list
+
+00:23:09.440 --> 00:23:11.440
+Along with that I will put Telangana
+
+00:23:11.440 --> 00:23:13.440
+And I am just doing it for these two
+states
+
+00:23:13.440 --> 00:23:15.440
+And I will also do it for UP
+
+00:23:15.440 --> 00:23:17.440
+Uttar Pradesh and Uttarakhand
+
+00:23:17.440 --> 00:23:19.440
+I have copied it
+
+00:23:19.440 --> 00:23:21.440
+Uttar Pradesh and I think
+
+00:23:21.440 --> 00:23:22.440
+Three are enough
+
+00:23:22.440 --> 00:23:24.440
+Now what I am doing here
+
+00:23:24.440 --> 00:23:26.440
+As soon as I am doing item in item list
+
+00:23:26.440 --> 00:23:27.440
+I have read the data list
+
+00:23:27.440 --> 00:23:29.440
+Now I am saying that
+
+00:23:29.440 --> 00:23:31.440
+If data list
+
+00:23:31.440 --> 00:23:32.440
+1
+
+00:23:32.440 --> 00:23:33.440
+Because 0 is the number
+
+00:23:33.440 --> 00:23:34.440
+1
+
+00:23:34.440 --> 00:23:35.440
+Which is my state
+
+00:23:35.440 --> 00:23:37.440
+Is in
+
+00:23:37.440 --> 00:23:39.440
+And after that I will write states
+
+00:23:41.440 --> 00:23:42.440
+In states in fact
+
+00:23:42.440 --> 00:23:44.440
+Is not in states
+
+00:23:44.440 --> 00:23:45.440
+So what to do
+
+00:23:45.440 --> 00:23:46.440
+Print this list
+
+00:23:46.440 --> 00:23:48.440
+So let's see if this is working or not
+
+00:23:48.440 --> 00:23:50.440
+That I only need the data of that state
+
+00:23:50.440 --> 00:23:51.440
+And you see
+
+00:23:51.440 --> 00:23:52.440
+Telangana, Chandigarh
+
+00:23:52.440 --> 00:23:54.440
+Uttar Pradesh's data is also coming
+
+00:23:54.440 --> 00:23:56.440
+Now what I will do
+
+00:23:56.440 --> 00:23:59.440
+That I will generate notifications
+
+00:23:59.440 --> 00:24:03.040
+And I will
+
+00:24:03.040 --> 00:24:05.040
+Notification
+
+00:24:05.040 --> 00:24:07.040
+That
+
+00:24:07.040 --> 00:24:09.040
+My text
+
+00:24:09.040 --> 00:24:10.040
+So I will do one thing
+
+00:24:10.040 --> 00:24:13.770
+I will keep the name text
+
+00:24:13.770 --> 00:24:14.770
+I will write
+
+00:24:14.770 --> 00:24:19.070
+Cases of
+
+00:24:19.070 --> 00:24:21.070
+And after that I will write only this much
+
+00:24:24.070 --> 00:24:25.070
+Only this much
+
+00:24:25.070 --> 00:24:26.070
+And after that
+
+00:24:26.070 --> 00:24:27.070
+The title of the notification
+
+00:24:27.070 --> 00:24:29.070
+I will call it title
+
+00:24:30.070 --> 00:24:32.070
+And the text
+
+00:24:32.070 --> 00:24:33.070
+What will happen
+
+00:24:33.070 --> 00:24:34.070
+See what will happen
+
+00:24:34.070 --> 00:24:35.070
+That will happen
+
+00:24:36.070 --> 00:24:37.070
+Data list
+
+00:24:38.070 --> 00:24:39.070
+1
+
+00:24:39.070 --> 00:24:40.070
+And after that
+
+00:24:40.070 --> 00:24:41.070
+I will do an app string
+
+00:24:41.070 --> 00:24:42.070
+Customer here
+
+00:24:43.070 --> 00:24:44.070
+Data list 1
+
+00:24:45.070 --> 00:24:47.070
+That is my data
+
+00:24:47.070 --> 00:24:48.070
+So I will write
+
+00:24:48.070 --> 00:24:49.070
+Data list 1
+
+00:24:50.070 --> 00:24:51.070
+And after that
+
+00:24:51.070 --> 00:24:52.070
+I will put a colon
+
+00:24:52.070 --> 00:24:53.070
+And after that
+
+00:24:53.070 --> 00:24:54.070
+I will write number of cases
+
+00:24:54.070 --> 00:24:55.070
+That will be my
+
+00:24:55.070 --> 00:24:56.070
+Data list
+
+00:24:56.070 --> 00:24:57.070
+2
+
+00:24:57.070 --> 00:24:58.070
+That is
+
+00:24:58.070 --> 00:24:59.070
+And
+
+00:24:59.070 --> 00:25:01.070
+This is my state
+
+00:25:01.070 --> 00:25:03.070
+And
+
+00:25:03.070 --> 00:25:04.070
+I will do one thing
+
+00:25:04.070 --> 00:25:05.070
+I will write
+
+00:25:06.070 --> 00:25:07.070
+I wrote
+
+00:25:07.070 --> 00:25:08.070
+Uttar Pradesh
+
+00:25:08.070 --> 00:25:09.070
+And I will write
+
+00:25:11.070 --> 00:25:12.070
+Deaths
+
+00:25:13.070 --> 00:25:14.070
+And
+
+00:25:14.070 --> 00:25:15.070
+I will see what is the number
+
+00:25:15.070 --> 00:25:16.070
+This is my
+
+00:25:16.070 --> 00:25:17.070
+Indian
+
+00:25:17.070 --> 00:25:18.070
+And
+
+00:25:18.070 --> 00:25:19.070
+Indian Foreign
+
+00:25:19.070 --> 00:25:20.070
+Cured or Death
+
+00:25:20.070 --> 00:25:21.070
+So I will do one thing
+
+00:25:23.070 --> 00:25:24.070
+I will write Indian cases
+
+00:25:24.070 --> 00:25:25.070
+I will write like this
+
+00:25:25.070 --> 00:25:26.070
+And
+
+00:25:27.070 --> 00:25:28.070
+After that
+
+00:25:28.070 --> 00:25:29.070
+I will write
+
+00:25:29.070 --> 00:25:30.070
+And
+
+00:25:30.070 --> 00:25:31.070
+Just this much
+
+00:25:31.070 --> 00:25:32.070
+Let's see what happens
+
+00:25:32.070 --> 00:25:33.070
+Okay
+
+00:25:33.070 --> 00:25:34.070
+So
+
+00:25:34.070 --> 00:25:35.070
+I will close this
+
+00:25:35.070 --> 00:25:36.070
+And after that
+
+00:25:36.070 --> 00:25:37.070
+I will say
+
+00:25:37.070 --> 00:25:38.070
+Notification
+
+00:25:38.070 --> 00:25:39.070
+So I will write
+
+00:25:39.070 --> 00:25:41.070
+Notify me
+
+00:25:42.070 --> 00:25:43.070
+And here
+
+00:25:43.070 --> 00:25:44.070
+End title
+
+00:25:45.070 --> 00:25:46.070
+And
+
+00:25:46.070 --> 00:25:47.070
+I will put the end text here
+
+00:25:47.070 --> 00:25:48.070
+Okay
+
+00:25:48.070 --> 00:25:49.070
+And now
+
+00:25:49.070 --> 00:25:50.070
+I will run this program
+
+00:25:50.070 --> 00:25:51.070
+And look at this
+
+00:25:51.070 --> 00:25:52.070
+Cases of Covid-19
+
+00:25:52.070 --> 00:25:53.070
+Telangana
+
+00:25:53.070 --> 00:25:54.070
+IND
+
+00:25:54.070 --> 00:25:55.070
+10
+
+00:25:55.070 --> 00:25:56.070
+And
+
+00:25:57.070 --> 00:25:58.070
+In fact
+
+00:25:58.070 --> 00:25:59.070
+A good Chandigarh
+
+00:25:59.070 --> 00:26:00.070
+Is shown
+
+00:26:00.070 --> 00:26:01.070
+IND
+
+00:26:01.070 --> 00:26:02.070
+5
+
+00:26:02.070 --> 00:26:03.070
+And
+
+00:26:03.070 --> 00:26:04.070
+After that
+
+00:26:04.070 --> 00:26:05.070
+I will write
+
+00:26:05.070 --> 00:26:06.070
+Only 2
+
+00:26:07.070 --> 00:26:08.070
+Not Chandigarh
+
+00:26:08.070 --> 00:26:09.070
+Chandigarh also came
+
+00:26:09.070 --> 00:26:10.070
+Only I am not wrong
+
+00:26:10.070 --> 00:26:11.070
+Not Chandigarh
+
+00:26:11.070 --> 00:26:12.070
+Telangana came
+
+00:26:12.070 --> 00:26:13.070
+And
+
+00:26:13.070 --> 00:26:14.070
+Not Chandigarh
+
+00:26:14.070 --> 00:26:15.070
+For some reason
+
+00:26:15.070 --> 00:26:16.070
+Okay, after Telangana
+
+00:26:16.070 --> 00:26:17.070
+Chandigarh
+
+00:26:17.070 --> 00:26:18.070
+Now Chandigarh came
+
+00:26:18.070 --> 00:26:19.070
+And after that
+
+00:26:19.070 --> 00:26:20.070
+My Uttar Pradesh
+
+00:26:20.070 --> 00:26:21.070
+Okay
+
+00:26:21.070 --> 00:26:22.070
+So this is
+
+00:26:22.070 --> 00:26:23.070
+Going on
+
+00:26:23.070 --> 00:26:24.070
+For 15 seconds
+
+00:26:24.070 --> 00:26:25.070
+After that Uttar Pradesh will come
+
+00:26:25.070 --> 00:26:26.070
+So
+
+00:26:26.070 --> 00:26:27.070
+Uttar Pradesh
+
+00:26:27.070 --> 00:26:28.070
+I did not come
+
+00:26:28.070 --> 00:26:29.070
+For some reason
+
+00:26:29.070 --> 00:26:30.070
+I don't know why
+
+00:26:30.070 --> 00:26:31.070
+But
+
+00:26:31.070 --> 00:26:32.070
+Let's see why
+
+00:26:32.070 --> 00:26:33.070
+One in States
+
+00:26:33.070 --> 00:26:34.070
+I think
+
+00:26:34.070 --> 00:26:36.070
+I have made some mistakes
+
+00:26:36.070 --> 00:26:38.070
+Printed my data list
+
+00:26:38.070 --> 00:26:39.070
+And I will do one thing
+
+00:26:39.070 --> 00:26:41.070
+I will keep this in one notification
+
+00:26:41.070 --> 00:26:43.070
+So I will do one thing
+
+00:26:43.070 --> 00:26:45.070
+I am writing my data list
+
+00:26:45.070 --> 00:26:47.070
+That is my state
+
+00:26:47.070 --> 00:26:48.070
+And
+
+00:26:48.070 --> 00:26:49.070
+I will do one thing
+
+00:26:49.070 --> 00:26:51.070
+I will give space
+
+00:26:52.070 --> 00:26:53.070
+I will write
+
+00:26:53.070 --> 00:26:54.070
+Indian
+
+00:26:54.070 --> 00:26:55.070
+And after that
+
+00:26:55.070 --> 00:26:56.070
+How many Indian cases
+
+00:26:56.070 --> 00:26:57.070
+After that
+
+00:26:57.070 --> 00:26:58.070
+I will write
+
+00:26:59.070 --> 00:27:00.070
+Foreign
+
+00:27:00.070 --> 00:27:03.770
+And I will write
+
+00:27:03.770 --> 00:27:04.770
+Detail list
+
+00:27:04.770 --> 00:27:05.770
+Three
+
+00:27:05.770 --> 00:27:09.530
+And after that
+
+00:27:09.530 --> 00:27:10.530
+I will write
+
+00:27:11.530 --> 00:27:13.530
+I will copy this
+
+00:27:13.530 --> 00:27:15.780
+And
+
+00:27:16.780 --> 00:27:17.780
+Deaths
+
+00:27:17.780 --> 00:27:18.780
+In fact
+
+00:27:18.780 --> 00:27:19.780
+It was cured
+
+00:27:19.780 --> 00:27:20.780
+Deaths later
+
+00:27:20.780 --> 00:27:25.200
+And
+
+00:27:25.200 --> 00:27:26.200
+I will have to close this
+
+00:27:26.200 --> 00:27:27.200
+Like this
+
+00:27:28.200 --> 00:27:29.200
+And
+
+00:27:29.200 --> 00:27:30.200
+Now it is good
+
+00:27:31.200 --> 00:27:33.200
+One, two, three, four
+
+00:27:33.200 --> 00:27:34.200
+And here
+
+00:27:34.200 --> 00:27:35.200
+Five
+
+00:27:36.200 --> 00:27:38.200
+Zero, one, two, three, four, five
+
+00:27:38.200 --> 00:27:39.200
+Okay
+
+00:27:39.200 --> 00:27:40.200
+Let's see now
+
+00:27:41.200 --> 00:27:42.200
+And
+
+00:27:42.200 --> 00:27:43.200
+I have to write
+
+00:27:43.200 --> 00:27:45.200
+Indian 10, Foreign 11, Deaths 1
+
+00:27:45.200 --> 00:27:47.200
+And I have to write cured
+
+00:27:48.200 --> 00:27:49.200
+Okay
+
+00:27:49.200 --> 00:27:50.200
+And after that
+
+00:27:50.200 --> 00:27:51.200
+Our Chandigarh
+
+00:27:51.200 --> 00:27:52.200
+And after that
+
+00:27:52.200 --> 00:27:53.200
+Uttar Pradesh
+
+00:27:53.200 --> 00:27:54.200
+For some reason
+
+00:27:55.200 --> 00:27:56.200
+And Uttar Pradesh
+
+00:27:56.200 --> 00:27:57.200
+Good
+
+00:27:57.200 --> 00:27:58.200
+So Uttar Pradesh
+
+00:27:58.200 --> 00:27:59.200
+I have come
+
+00:27:59.200 --> 00:28:00.200
+So we will do one thing
+
+00:28:00.200 --> 00:28:01.200
+We will use time dot sleep
+
+00:28:01.200 --> 00:28:02.200
+And
+
+00:28:02.200 --> 00:28:03.200
+With that
+
+00:28:03.200 --> 00:28:04.200
+We will get some rest
+
+00:28:04.200 --> 00:28:05.200
+Okay
+
+00:28:05.200 --> 00:28:06.200
+Maybe it will be a little better
+
+00:28:06.200 --> 00:28:07.200
+So
+
+00:28:07.200 --> 00:28:08.200
+What will I do here
+
+00:28:08.200 --> 00:28:09.200
+I have written
+
+00:28:09.200 --> 00:28:10.200
+Cases of Covid-19
+
+00:28:10.200 --> 00:28:11.200
+I have written
+
+00:28:11.200 --> 00:28:12.200
+Indian
+
+00:28:12.200 --> 00:28:13.200
+I want to write backslash
+
+00:28:13.200 --> 00:28:14.200
+First of all
+
+00:28:14.200 --> 00:28:15.200
+And
+
+00:28:15.200 --> 00:28:16.200
+By writing backslash
+
+00:28:16.200 --> 00:28:17.200
+Here
+
+00:28:17.200 --> 00:28:18.200
+Foreign
+
+00:28:18.200 --> 00:28:19.200
+Then I will write backslash
+
+00:28:19.200 --> 00:28:20.200
+One
+
+00:28:21.200 --> 00:28:22.200
+Cured
+
+00:28:22.200 --> 00:28:23.200
+And
+
+00:28:23.200 --> 00:28:24.200
+Deaths
+
+00:28:24.200 --> 00:28:25.200
+I saved it
+
+00:28:25.200 --> 00:28:27.200
+And I will run it again
+
+00:28:27.200 --> 00:28:28.200
+Yes
+
+00:28:28.200 --> 00:28:29.200
+See now
+
+00:28:29.200 --> 00:28:30.200
+It is looking good
+
+00:28:30.200 --> 00:28:31.200
+Our presentation is very good
+
+00:28:31.200 --> 00:28:32.200
+Oil
+
+00:28:32.200 --> 00:28:33.200
+Here
+
+00:28:33.200 --> 00:28:34.200
+I do one thing
+
+00:28:34.200 --> 00:28:35.200
+I am writing
+
+00:28:35.200 --> 00:28:36.200
+Oil
+
+00:28:36.200 --> 00:28:38.670
+I write
+
+00:28:38.670 --> 00:28:39.670
+State
+
+00:28:39.670 --> 00:28:40.670
+I write state in capital
+
+00:28:40.670 --> 00:28:41.670
+And then I write
+
+00:28:41.670 --> 00:28:42.670
+Oil
+
+00:28:42.670 --> 00:28:43.670
+And after that
+
+00:28:43.670 --> 00:28:44.670
+My
+
+00:28:44.670 --> 00:28:45.670
+Ghee
+
+00:28:45.670 --> 00:28:46.670
+So
+
+00:28:46.670 --> 00:28:47.670
+What will I do
+
+00:28:47.670 --> 00:28:48.670
+I will process it
+
+00:28:48.670 --> 00:28:49.670
+In 2 seconds
+
+00:28:49.670 --> 00:28:50.670
+So
+
+00:28:50.670 --> 00:28:51.670
+I will write time dot sleep
+
+00:28:51.670 --> 00:28:52.670
+Here
+
+00:28:52.670 --> 00:28:53.670
+2 seconds
+
+00:28:53.670 --> 00:28:54.670
+And here
+
+00:28:56.670 --> 00:28:58.670
+I will import time
+
+00:28:58.670 --> 00:28:59.670
+And now
+
+00:28:59.670 --> 00:29:00.670
+I will run it
+
+00:29:00.670 --> 00:29:01.670
+See
+
+00:29:01.670 --> 00:29:02.670
+Oil
+
+00:29:02.670 --> 00:29:03.670
+Indian 10
+
+00:29:03.670 --> 00:29:04.670
+Foreign 11
+
+00:29:04.670 --> 00:29:05.670
+Cured 1
+
+00:29:05.670 --> 00:29:06.670
+And
+
+00:29:06.670 --> 00:29:07.670
+After that
+
+00:29:07.670 --> 00:29:08.670
+My
+
+00:29:08.670 --> 00:29:09.670
+State
+
+00:29:09.670 --> 00:29:10.670
+Indian 5
+
+00:29:10.670 --> 00:29:11.670
+Foreign 0
+
+00:29:11.670 --> 00:29:12.670
+Cured 0
+
+00:29:12.670 --> 00:29:13.670
+And
+
+00:29:13.670 --> 00:29:14.670
+After that
+
+00:29:14.670 --> 00:29:15.670
+My third state
+
+00:29:15.670 --> 00:29:16.670
+Which is Uttar Pradesh
+
+00:29:16.670 --> 00:29:17.670
+Indian 24
+
+00:29:17.670 --> 00:29:18.670
+Foreign 1
+
+00:29:18.670 --> 00:29:19.670
+Cured 9
+
+00:29:19.670 --> 00:29:20.670
+Now
+
+00:29:20.670 --> 00:29:21.670
+We have made this program
+
+00:29:21.670 --> 00:29:22.670
+I do not want to print
+
+00:29:22.670 --> 00:29:23.670
+Along with that
+
+00:29:23.670 --> 00:29:24.670
+These states
+
+00:29:24.670 --> 00:29:25.670
+I have written
+
+00:29:25.670 --> 00:29:26.670
+Sorry
+
+00:29:26.670 --> 00:29:27.670
+I have written
+
+00:29:27.670 --> 00:29:28.670
+I will do it in small letter
+
+00:29:28.670 --> 00:29:30.670
+I think it will be a good presentation
+
+00:29:30.670 --> 00:29:31.670
+And
+
+00:29:31.670 --> 00:29:32.670
+I am showing
+
+00:29:32.670 --> 00:29:34.670
+I would like to keep a little space
+
+00:29:34.670 --> 00:29:35.670
+According to me
+
+00:29:35.670 --> 00:29:36.670
+It will be better
+
+00:29:36.670 --> 00:29:37.670
+If I do this
+
+00:29:37.670 --> 00:29:39.670
+If I give a space
+
+00:29:39.670 --> 00:29:40.670
+It will be better
+
+00:29:41.670 --> 00:29:42.670
+And
+
+00:29:42.670 --> 00:29:43.670
+I would like to give a space
+
+00:29:43.670 --> 00:29:44.670
+In Cured
+
+00:29:44.670 --> 00:29:45.670
+In Cured
+
+00:29:45.670 --> 00:29:46.670
+Yes
+
+00:29:46.670 --> 00:29:47.670
+Okay
+
+00:29:47.670 --> 00:29:48.670
+So
+
+00:29:48.670 --> 00:29:49.670
+Here
+
+00:29:49.670 --> 00:29:50.670
+State
+
+00:29:50.670 --> 00:29:51.670
+Indian 10
+
+00:29:51.670 --> 00:29:52.670
+Foreign 11
+
+00:29:52.670 --> 00:29:53.670
+Cured 1
+
+00:29:53.670 --> 00:29:54.670
+And
+
+00:29:54.670 --> 00:29:55.670
+I think
+
+00:29:55.670 --> 00:29:56.670
+I have done something wrong
+
+00:29:57.670 --> 00:29:58.670
+Yes
+
+00:29:58.670 --> 00:29:59.670
+So
+
+00:29:59.670 --> 00:30:00.670
+I think
+
+00:30:00.670 --> 00:30:01.670
+There is some problem
+
+00:30:01.670 --> 00:30:02.670
+And
+
+00:30:02.670 --> 00:30:03.670
+This can only be shown
+
+00:30:03.670 --> 00:30:04.670
+This much
+
+00:30:04.670 --> 00:30:05.670
+Indian 10
+
+00:30:05.670 --> 00:30:06.670
+24
+
+00:30:06.670 --> 00:30:07.670
+Foreign 1
+
+00:30:07.670 --> 00:30:08.670
+We will do it in one line
+
+00:30:08.670 --> 00:30:09.670
+Indian 24
+
+00:30:09.670 --> 00:30:10.670
+Foreign 1
+
+00:30:10.670 --> 00:30:11.670
+We will do it in one line
+
+00:30:11.670 --> 00:30:12.670
+And
+
+00:30:12.670 --> 00:30:13.670
+Now this program
+
+00:30:13.670 --> 00:30:14.670
+So see
+
+00:30:14.670 --> 00:30:15.670
+It is also showing deaths
+
+00:30:15.670 --> 00:30:16.670
+And
+
+00:30:16.670 --> 00:30:17.670
+I would like to put an end
+
+00:30:17.670 --> 00:30:18.670
+Indian 24
+
+00:30:18.670 --> 00:30:19.670
+And Foreign 1
+
+00:30:19.670 --> 00:30:20.670
+Okay
+
+00:30:20.670 --> 00:30:21.670
+I will do this program
+
+00:30:21.670 --> 00:30:24.050
+End
+
+00:30:24.050 --> 00:30:25.050
+I have dismissed
+
+00:30:25.050 --> 00:30:26.050
+Notification
+
+00:30:26.050 --> 00:30:27.050
+And this is also dismissed
+
+00:30:27.050 --> 00:30:28.050
+Notification
+
+00:30:28.050 --> 00:30:29.050
+And I would like to say
+
+00:30:29.050 --> 00:30:31.050
+Do not apply for more programs
+
+00:30:31.050 --> 00:30:33.050
+Do not apply for more states
+
+00:30:33.050 --> 00:30:34.050
+Or else
+
+00:30:34.050 --> 00:30:35.050
+Will
+
+00:30:35.050 --> 00:30:36.050
+Load more
+
+00:30:36.050 --> 00:30:37.050
+See here
+
+00:30:37.050 --> 00:30:38.050
+The data is showing
+
+00:30:38.050 --> 00:30:39.050
+State
+
+00:30:39.050 --> 00:30:41.050
+How many Indian cases are shown
+
+00:30:41.050 --> 00:30:42.050
+For Cured
+
+00:30:42.050 --> 00:30:44.050
+I confirm 5 and 0
+
+00:30:44.050 --> 00:30:45.050
+For Cured
+
+00:30:45.050 --> 00:30:46.050
+5 and 0
+
+00:30:46.050 --> 00:30:47.050
+For Cured
+
+00:30:47.050 --> 00:30:48.050
+5 and 0
+
+00:30:48.050 --> 00:30:49.050
+It is
+
+00:30:49.050 --> 00:30:50.050
+Maybe
+
+00:30:50.050 --> 00:30:51.050
+Where is Cured
+
+00:30:51.050 --> 00:30:52.050
+It is wrong for Cured
+
+00:30:52.050 --> 00:30:53.050
+5 and 0
+
+00:30:53.050 --> 00:30:54.050
+Is not
+
+00:30:54.050 --> 00:30:55.050
+I think
+
+00:30:55.050 --> 00:30:56.050
+There is some issue
+
+00:30:56.050 --> 00:30:57.050
+36
+
+00:30:57.050 --> 00:30:58.050
+Sorry
+
+00:30:58.050 --> 00:30:59.050
+I am sorry
+
+00:30:59.050 --> 00:31:00.050
+Yes
+
+00:31:00.050 --> 00:31:01.050
+5 and 0
+
+00:31:01.050 --> 00:31:02.050
+And for Uttar Pradesh
+
+00:31:02.050 --> 00:31:03.050
+It showed 24 and 1
+
+00:31:03.050 --> 00:31:04.050
+9 and 0
+
+00:31:04.050 --> 00:31:05.050
+Once again
+
+00:31:05.050 --> 00:31:06.050
+I confirm
+
+00:31:06.050 --> 00:31:07.050
+24 and 1 and 0
+
+00:31:07.050 --> 00:31:08.050
+For Uttar Pradesh
+
+00:31:08.050 --> 00:31:09.050
+For Telangana
+
+00:31:09.050 --> 00:31:10.050
+10 and 11 and 0
+
+00:31:10.050 --> 00:31:11.050
+It will work
+
+00:31:11.050 --> 00:31:12.050
+That much
+
+00:31:12.050 --> 00:31:13.050
+10 and 11 and 0
+
+00:31:13.050 --> 00:31:14.050
+It is showing right
+
+00:31:15.050 --> 00:31:16.050
+And after that
+
+00:31:16.050 --> 00:31:17.050
+Our
+
+00:31:17.050 --> 00:31:18.050
+For Cured
+
+00:31:18.050 --> 00:31:19.050
+5 and 0
+
+00:31:19.050 --> 00:31:20.050
+And
+
+00:31:20.050 --> 00:31:21.050
+After that
+
+00:31:21.050 --> 00:31:22.050
+There was something for UP
+
+00:31:22.050 --> 00:31:23.050
+If I am not wrong
+
+00:31:23.050 --> 00:31:24.050
+24 and 1 and 9 and 0
+
+00:31:24.050 --> 00:31:25.050
+24 and 1 and 9 and 0
+
+00:31:25.050 --> 00:31:26.050
+Cool
+
+00:31:26.050 --> 00:31:27.050
+So
+
+00:31:27.050 --> 00:31:28.050
+I hope that
+
+00:31:28.050 --> 00:31:29.050
+You have understood
+
+00:31:29.050 --> 00:31:30.050
+How I have done
+
+00:31:30.050 --> 00:31:31.050
+In this
+
+00:31:31.050 --> 00:31:32.050
+Now
+
+00:31:32.050 --> 00:31:33.050
+The question
+
+00:31:33.050 --> 00:31:34.050
+I know
+
+00:31:34.050 --> 00:31:35.050
+What is going to happen
+
+00:31:35.050 --> 00:31:36.050
+The question
+
+00:31:36.050 --> 00:31:37.050
+Is going to work
+
+00:31:37.050 --> 00:31:38.050
+How
+
+00:31:38.050 --> 00:31:39.050
+We run this
+
+00:31:39.050 --> 00:31:40.050
+Every hour
+
+00:31:40.050 --> 00:31:41.050
+This is your question
+
+00:31:41.050 --> 00:31:42.050
+So
+
+00:31:42.050 --> 00:31:43.050
+If you want
+
+00:31:43.050 --> 00:31:44.050
+To run it every hour
+
+00:31:44.050 --> 00:31:45.050
+So
+
+00:31:45.050 --> 00:31:46.050
+I will tell you
+
+00:31:46.050 --> 00:31:47.050
+How you can run
+
+00:31:47.050 --> 00:31:48.050
+So
+
+00:31:48.050 --> 00:31:49.050
+One of you
+
+00:31:49.050 --> 00:31:50.050
+It can be
+
+00:31:50.050 --> 00:31:51.050
+You put it in the
+
+00:31:51.050 --> 00:31:52.050
+Wild True
+
+00:31:52.050 --> 00:31:53.050
+Like this
+
+00:31:54.050 --> 00:31:55.050
+And
+
+00:31:55.050 --> 00:31:56.050
+You put it like this
+
+00:31:57.050 --> 00:31:58.050
+And after that
+
+00:31:58.050 --> 00:31:59.050
+When you are
+
+00:31:59.050 --> 00:32:00.050
+In Wild True
+
+00:32:00.050 --> 00:32:01.050
+You put
+
+00:32:01.050 --> 00:32:02.050
+Time.sleep
+
+00:32:02.050 --> 00:32:03.050
+And number of seconds
+
+00:32:03.050 --> 00:32:04.050
+So
+
+00:32:04.050 --> 00:32:05.050
+I will do one thing
+
+00:32:05.050 --> 00:32:06.050
+I will put 10 seconds
+
+00:32:06.050 --> 00:32:07.050
+And
+
+00:32:07.050 --> 00:32:08.050
+I will run this program
+
+00:32:08.050 --> 00:32:09.050
+So
+
+00:32:09.050 --> 00:32:10.050
+This program will keep running
+
+00:32:10.050 --> 00:32:11.050
+So
+
+00:32:11.050 --> 00:32:12.050
+I will run it
+
+00:32:12.050 --> 00:32:13.050
+Look
+
+00:32:13.050 --> 00:32:14.050
+I notification
+
+00:32:14.050 --> 00:32:15.050
+And
+
+00:32:15.050 --> 00:32:16.050
+For 15 seconds
+
+00:32:16.050 --> 00:32:17.050
+I will do
+
+00:32:17.050 --> 00:32:18.050
+I will do
+
+00:32:18.050 --> 00:32:19.050
+6 seconds
+
+00:32:19.050 --> 00:32:20.050
+I will do
+
+00:32:20.050 --> 00:32:21.050
+And
+
+00:32:21.050 --> 00:32:22.050
+After that
+
+00:32:22.050 --> 00:32:23.050
+It came
+
+00:32:23.050 --> 00:32:24.050
+Then
+
+00:32:24.050 --> 00:32:25.050
+My
+
+00:32:25.050 --> 00:32:26.050
+U.P. will come
+
+00:32:26.050 --> 00:32:28.420
+After that
+
+00:32:28.420 --> 00:32:29.420
+And
+
+00:32:29.420 --> 00:32:30.420
+After that
+
+00:32:30.420 --> 00:32:31.420
+It will be quiet for 10 seconds
+
+00:32:31.420 --> 00:32:32.420
+And after that
+
+00:32:32.420 --> 00:32:33.420
+It will do something
+
+00:32:33.420 --> 00:32:34.420
+So
+
+00:32:34.420 --> 00:32:35.420
+For 10 seconds
+
+00:32:35.420 --> 00:32:36.420
+It will be quiet
+
+00:32:36.420 --> 00:32:37.420
+And after that
+
+00:32:37.420 --> 00:32:38.420
+Let's see
+
+00:32:38.420 --> 00:32:39.420
+After 10 seconds
+
+00:32:39.420 --> 00:32:40.420
+It will fire it
+
+00:32:40.420 --> 00:32:41.420
+So
+
+00:32:41.420 --> 00:32:42.420
+Look
+
+00:32:42.420 --> 00:32:43.420
+After 10 seconds
+
+00:32:43.420 --> 00:32:44.420
+It will fire it
+
+00:32:44.420 --> 00:32:45.420
+And
+
+00:32:45.420 --> 00:32:46.420
+It will keep running
+
+00:32:46.420 --> 00:32:47.420
+It will keep giving me
+
+00:32:47.420 --> 00:32:48.420
+Notifications
+
+00:32:48.420 --> 00:32:49.420
+Now
+
+00:32:49.420 --> 00:32:50.420
+It has given me
+
+00:32:50.420 --> 00:32:51.420
+Notifications
+
+00:32:51.420 --> 00:32:52.420
+And
+
+00:32:52.420 --> 00:32:53.420
+Telangana
+
+00:32:53.420 --> 00:32:54.420
+And
+
+00:32:54.420 --> 00:32:55.420
+After that
+
+00:32:56.420 --> 00:32:57.420
+And
+
+00:32:57.420 --> 00:32:58.420
+The time here
+
+00:32:58.420 --> 00:32:59.420
+Is a little short
+
+00:32:59.420 --> 00:33:00.420
+I will tell you
+
+00:33:00.420 --> 00:33:01.420
+If you
+
+00:33:01.420 --> 00:33:02.420
+Will do it every hour
+
+00:33:02.420 --> 00:33:03.420
+So
+
+00:33:03.420 --> 00:33:04.420
+In an hour
+
+00:33:04.420 --> 00:33:05.420
+There are 60 minutes
+
+00:33:05.420 --> 00:33:06.420
+And
+
+00:33:06.420 --> 00:33:07.420
+In an hour
+
+00:33:07.420 --> 00:33:08.420
+There are 60 minutes
+
+00:33:08.420 --> 00:33:09.420
+And you put
+
+00:33:09.420 --> 00:33:10.420
+3600 seconds
+
+00:33:10.420 --> 00:33:11.420
+You put
+
+00:33:11.420 --> 00:33:12.420
+In an hour
+
+00:33:12.420 --> 00:33:13.420
+There are 3600 seconds
+
+00:33:13.420 --> 00:33:14.420
+I will
+
+00:33:14.420 --> 00:33:15.420
+Control C
+
+00:33:15.420 --> 00:33:16.420
+And
+
+00:33:16.420 --> 00:33:17.420
+I will do
+
+00:33:17.420 --> 00:33:18.420
+Control C
+
+00:33:18.420 --> 00:33:19.420
+This program
+
+00:33:19.420 --> 00:33:20.420
+And
+
+00:33:20.420 --> 00:33:21.420
+I will run it
+
+00:33:21.420 --> 00:33:22.420
+See
+
+00:33:22.420 --> 00:33:24.420
+Telangana
+
+00:33:24.420 --> 00:33:25.420
+And
+
+00:33:26.420 --> 00:33:27.420
+And after that
+
+00:33:27.420 --> 00:33:28.420
+I will tell you
+
+00:33:28.420 --> 00:33:30.740
+About Uttar Pradesh
+
+00:33:30.740 --> 00:33:31.740
+And
+
+00:33:31.740 --> 00:33:32.740
+As soon as Uttar Pradesh comes
+
+00:33:32.740 --> 00:33:33.740
+After that
+
+00:33:33.740 --> 00:33:34.740
+It will be quiet
+
+00:33:34.740 --> 00:33:35.740
+For 3600 seconds
+
+00:33:35.740 --> 00:33:36.740
+Okay
+
+00:33:36.740 --> 00:33:37.740
+So
+
+00:33:37.740 --> 00:33:38.740
+In an hour
+
+00:33:38.740 --> 00:33:39.740
+3600 seconds
+
+00:33:39.740 --> 00:33:40.740
+In 1 minute
+
+00:33:40.740 --> 00:33:41.740
+There are 60 seconds
+
+00:33:41.740 --> 00:33:42.740
+60 multiplied by 60
+
+00:33:42.740 --> 00:33:43.740
+3600 seconds
+
+00:33:43.740 --> 00:33:44.740
+It will be quiet
+
+00:33:44.740 --> 00:33:45.740
+And now
+
+00:33:45.740 --> 00:33:46.740
+By running this program
+
+00:33:46.740 --> 00:33:47.740
+It can be quiet
+
+00:33:47.740 --> 00:33:48.740
+Okay
+
+00:33:48.740 --> 00:33:49.740
+So
+
+00:33:49.740 --> 00:33:50.740
+I hope
+
+00:33:50.740 --> 00:33:51.740
+You will understand
+
+00:33:51.740 --> 00:33:52.740
+And
+
+00:33:52.740 --> 00:33:53.740
+You will be able to enjoy it
+
+00:33:53.740 --> 00:33:54.740
+So
+
+00:33:54.740 --> 00:33:55.740
+Now
+
+00:33:55.740 --> 00:33:56.740
+I have kept it like this
+
+00:33:56.740 --> 00:33:57.740
+Very simple
+
+00:33:57.740 --> 00:33:58.740
+I will leave it
+
+00:33:58.740 --> 00:33:59.740
+It will notify me every hour
+
+00:33:59.740 --> 00:34:00.740
+And
+
+00:34:00.740 --> 00:34:01.740
+These comments
+
+00:34:01.740 --> 00:34:02.740
+I am leaving
+
+00:34:02.740 --> 00:34:03.740
+In the code
+
+00:34:03.740 --> 00:34:04.740
+So that you
+
+00:34:04.740 --> 00:34:05.740
+Don't have any problem
+
+00:34:05.740 --> 00:34:06.740
+I will give this code
+
+00:34:06.740 --> 00:34:07.740
+To you
+
+00:34:07.740 --> 00:34:08.740
+You will get this code
+
+00:34:08.740 --> 00:34:09.740
+So don't take any tension
+
+00:34:09.740 --> 00:34:10.740
+Of that
+
+00:34:10.740 --> 00:34:11.740
+Along with that
+
+00:34:11.740 --> 00:34:12.740
+I made
+
+00:34:12.740 --> 00:34:13.740
+Another video
+
+00:34:13.740 --> 00:34:14.740
+On this
+
+00:34:14.740 --> 00:34:15.740
+And
+
+00:34:15.740 --> 00:34:16.740
+That video
+
+00:34:16.740 --> 00:34:17.740
+Where did I go
+
+00:34:17.740 --> 00:34:18.740
+That video
+
+00:34:18.740 --> 00:34:19.740
+I went here
+
+00:34:19.740 --> 00:34:20.740
+You go to the home page
+
+00:34:20.740 --> 00:34:21.740
+And
+
+00:34:21.740 --> 00:34:22.740
+I gave a Python programming solution
+
+00:34:22.740 --> 00:34:23.740
+Of this problem
+
+00:34:23.740 --> 00:34:24.740
+So you
+
+00:34:24.740 --> 00:34:25.740
+Look at that video
+
+00:34:25.740 --> 00:34:26.740
+From memory
+
+00:34:26.740 --> 00:34:27.740
+So
+
+00:34:27.740 --> 00:34:28.740
+I hope
+
+00:34:28.740 --> 00:34:29.740
+This effort
+
+00:34:29.740 --> 00:34:30.740
+My little big
+
+00:34:30.740 --> 00:34:31.740
+Which I am
+
+00:34:31.740 --> 00:34:32.740
+Programming you through
+
+00:34:32.740 --> 00:34:33.740
+I am teaching you
+
+00:34:33.740 --> 00:34:34.740
+To tackle such things
+
+00:34:34.740 --> 00:34:35.740
+You will like it
+
+00:34:35.740 --> 00:34:36.740
+I hope
+
+00:34:36.740 --> 00:34:37.740
+You will see
+
+00:34:37.740 --> 00:34:38.740
+My other courses
+
+00:34:38.740 --> 00:34:39.740
+If you
+
+00:34:39.740 --> 00:34:40.740
+Like this video
+
+00:34:40.740 --> 00:34:41.740
+If you are new
+
+00:34:41.740 --> 00:34:42.740
+You have never seen
+
+00:34:42.740 --> 00:34:43.740
+My channel
+
+00:34:43.740 --> 00:34:44.740
+So I would like to
+
+00:34:44.740 --> 00:34:45.740
+You
+
+00:34:45.740 --> 00:34:46.740
+Visit my channel
+
+00:34:46.740 --> 00:34:47.740
+And
+
+00:34:47.740 --> 00:34:48.740
+You can see
+
+00:34:48.740 --> 00:34:49.740
+The courses
+
+00:34:49.740 --> 00:34:50.740
+I have made
+
+00:34:50.740 --> 00:34:51.740
+Every course
+
+00:34:51.740 --> 00:34:52.740
+JavaScript
+
+00:34:52.740 --> 00:34:53.740
+C
+
+00:34:53.740 --> 00:34:54.740
+C++
+
+00:34:54.740 --> 00:34:55.740
+Python
+
+00:34:55.740 --> 00:34:56.740
+Git
+
+00:34:56.740 --> 00:34:57.740
+I have made many projects
+
+00:34:57.740 --> 00:34:58.740
+From PHP
+
+00:34:58.740 --> 00:34:59.740
+Lake
+
+00:34:59.740 --> 00:35:00.740
+HTML
+
+00:35:00.740 --> 00:35:01.740
+CSS
+
+00:35:01.740 --> 00:35:02.740
+Web Development
+
+00:35:02.740 --> 00:35:03.740
+So you can
+
+00:35:03.740 --> 00:35:04.740
+Visit those courses
+
+00:35:04.740 --> 00:35:05.740
+For now
+
+00:35:05.740 --> 00:35:06.740
+I will
+
+00:35:06.740 --> 00:35:07.740
+Tell you
+
+00:35:07.740 --> 00:35:08.740
+That you are
+
+00:35:08.740 --> 00:35:09.740
+Safe
+
+00:35:09.740 --> 00:35:10.740
+Because
+
+00:35:10.740 --> 00:35:11.740
+The number of cases
+
+00:35:11.740 --> 00:35:12.740
+Has increased
+
+00:35:12.740 --> 00:35:13.740
+So
+
+00:35:13.740 --> 00:35:14.740
+If I
+
+00:35:14.740 --> 00:35:15.740
+Go to a
+
+00:35:15.740 --> 00:35:16.740
+World meter
+
+00:35:16.740 --> 00:35:17.740
+Website
+
+00:35:17.740 --> 00:35:18.740
+Type Detroit
+
+00:35:18.740 --> 00:35:19.740
+So
+
+00:35:19.740 --> 00:35:20.740
+See there
+
+00:35:20.740 --> 00:35:21.740
+All the information
+
+00:35:21.740 --> 00:35:22.740
+How fast
+
+00:35:22.740 --> 00:35:23.740
+It is increasing
+
+00:35:23.740 --> 00:35:24.740
+And I am
+
+00:35:24.740 --> 00:35:25.740
+Scared
+
+00:35:25.740 --> 00:35:26.740
+When I
+
+00:35:26.740 --> 00:35:27.740
+Made this video
+
+00:35:27.740 --> 00:35:28.740
+This one
+
+00:35:28.740 --> 00:35:29.740
+In which
+
+00:35:29.740 --> 00:35:30.740
+I told you
+
+00:35:30.740 --> 00:35:31.740
+How
+
+00:35:31.740 --> 00:35:32.740
+It can be saved
+
+00:35:32.740 --> 00:35:33.740
+With the help of
+
+00:35:33.740 --> 00:35:34.740
+Python programming
+
+00:35:34.740 --> 00:35:35.740
+I have given a proposal
+
+00:35:35.740 --> 00:35:36.740
+Do watch
+
+00:35:36.740 --> 00:35:37.740
+The video
+
+00:35:37.740 --> 00:35:38.740
+Then
+
+00:35:38.740 --> 00:35:39.740
+About 2 Lakh
+
+00:35:39.740 --> 00:35:40.740
+If I am not wrong
+
+00:35:40.740 --> 00:35:41.740
+I guess
+
+00:35:41.740 --> 00:35:42.740
+But here
+
+00:35:42.740 --> 00:35:43.740
+3.5 Lakh
+
+00:35:43.740 --> 00:35:44.740
+Cases
+
+00:35:44.740 --> 00:35:45.740
+Increasing number
+
+00:35:45.740 --> 00:35:46.740
+Of deaths
+
+00:35:46.740 --> 00:35:47.740
+Are getting more
+
+00:35:47.740 --> 00:35:48.740
+And
+
+00:35:48.740 --> 00:35:49.740
+The recovery number
+
+00:35:49.740 --> 00:35:50.740
+Is not going up
+
+00:35:50.740 --> 00:35:51.740
+The number of
+
+00:35:51.740 --> 00:35:52.740
+Cases is going up
+
+00:35:52.740 --> 00:35:53.740
+So
+
+00:35:53.740 --> 00:35:54.740
+I am very
+
+00:35:54.740 --> 00:35:55.740
+Scared
+
+00:35:55.740 --> 00:35:56.740
+And
+
+00:35:56.740 --> 00:35:57.740
+No need to be scared
+
+00:35:57.740 --> 00:35:58.740
+I do not
+
+00:35:58.740 --> 00:35:59.740
+Want to create panic
+
+00:35:59.740 --> 00:36:00.740
+I just
+
+00:36:00.740 --> 00:36:01.740
+I am telling you
+
+00:36:01.740 --> 00:36:02.740
+Those who are
+
+00:36:02.740 --> 00:36:03.740
+Taking things lightly
+
+00:36:03.740 --> 00:36:04.740
+They are not washing their hands
+
+00:36:04.740 --> 00:36:05.740
+They are coming out
+
+00:36:05.740 --> 00:36:06.740
+Kindly
+
+00:36:06.740 --> 00:36:07.740
+Control
+
+00:36:07.740 --> 00:36:08.740
+And if
+
+00:36:08.740 --> 00:36:09.740
+There is a lot of need
+
+00:36:09.740 --> 00:36:10.740
+Then
+
+00:36:10.740 --> 00:36:11.740
+Get out
+
+00:36:11.740 --> 00:36:12.740
+And
+
+00:36:12.740 --> 00:36:13.740
+Take a little responsibility
+
+00:36:13.740 --> 00:36:14.740
+Many people say
+
+00:36:14.740 --> 00:36:15.740
+I am young
+
+00:36:15.740 --> 00:36:16.740
+I am young
+
+00:36:16.740 --> 00:36:17.740
+I can go
+
+00:36:17.740 --> 00:36:18.740
+And
+
+00:36:18.740 --> 00:36:19.740
+I have
+
+00:36:19.740 --> 00:36:20.740
+So
+
+00:36:20.740 --> 00:36:21.740
+I would like to say
+
+00:36:21.740 --> 00:36:22.740
+Maybe
+
+00:36:22.740 --> 00:36:23.740
+The chances of you
+
+00:36:23.740 --> 00:36:24.740
+Are less
+
+00:36:24.740 --> 00:36:25.740
+But
+
+00:36:25.740 --> 00:36:26.740
+How many people
+
+00:36:26.740 --> 00:36:27.740
+Can you put in risk
+
+00:36:27.740 --> 00:36:28.740
+Think about that
+
+00:36:28.740 --> 00:36:30.740
+Take a little responsibility
+
+00:36:30.740 --> 00:36:31.740
+Be responsible
+
+00:36:31.740 --> 00:36:32.740
+Become a citizen
+
+00:36:32.740 --> 00:36:33.740
+Keep yourself
+
+00:36:33.740 --> 00:36:35.740
+Far away from people
+
+00:36:35.740 --> 00:36:36.740
+Even if
+
+00:36:36.740 --> 00:36:37.740
+You are sharing an apartment
+
+00:36:37.740 --> 00:36:38.740
+With someone
+
+00:36:38.740 --> 00:36:39.740
+Try
+
+00:36:39.740 --> 00:36:40.740
+To
+
+00:36:40.740 --> 00:36:41.740
+Keep it away
+
+00:36:41.740 --> 00:36:42.740
+Use sanitizers
+
+00:36:42.740 --> 00:36:43.740
+Wash your hands
+
+00:36:43.740 --> 00:36:44.740
+You all know
+
+00:36:44.740 --> 00:36:45.740
+I do not want to repeat
+
+00:36:45.740 --> 00:36:46.740
+Because
+
+00:36:46.740 --> 00:36:47.740
+It looks very strange
+
+00:36:47.740 --> 00:36:48.740
+But
+
+00:36:48.740 --> 00:36:49.740
+There is something
+
+00:36:49.740 --> 00:36:50.740
+And
+
+00:36:50.740 --> 00:36:51.740
+It is a demand of time
+
+00:36:51.740 --> 00:36:52.740
+So
+
+00:36:52.740 --> 00:36:53.740
+The number of cases
+
+00:36:53.740 --> 00:36:54.740
+In Italy
+
+00:36:54.740 --> 00:36:56.740
+More than 3,000
+
+00:36:56.740 --> 00:36:57.740
+Spain
+
+00:36:57.740 --> 00:36:58.740
+Is catching Italy
+
+00:36:58.740 --> 00:36:59.740
+Almost
+
+00:36:59.740 --> 00:37:00.740
+And
+
+00:37:00.740 --> 00:37:01.740
+Looking at the United States
+
+00:37:01.740 --> 00:37:02.740
+I was very shocked
+
+00:37:02.740 --> 00:37:03.740
+Because
+
+00:37:03.740 --> 00:37:04.740
+There were not so many cases here
+
+00:37:04.740 --> 00:37:05.740
+And
+
+00:37:05.740 --> 00:37:06.740
+You see
+
+00:37:06.740 --> 00:37:07.740
+How fast
+
+00:37:07.740 --> 00:37:08.740
+I am increasing in Spain
+
+00:37:08.740 --> 00:37:09.740
+If I sort
+
+00:37:09.740 --> 00:37:10.740
+New cases
+
+00:37:10.740 --> 00:37:11.740
+Sort
+
+00:37:11.740 --> 00:37:12.740
+Most of them came in Spain
+
+00:37:12.740 --> 00:37:13.740
+Then came in the US
+
+00:37:13.740 --> 00:37:14.740
+In Iran
+
+00:37:14.740 --> 00:37:15.740
+And these three
+
+00:37:15.740 --> 00:37:16.740
+Countries
+
+00:37:16.740 --> 00:37:17.740
+Were like in India
+
+00:37:17.740 --> 00:37:18.740
+Two weeks ago
+
+00:37:18.740 --> 00:37:19.740
+The number of cases
+
+00:37:19.740 --> 00:37:21.740
+Were almost the same here
+
+00:37:21.740 --> 00:37:22.740
+So
+
+00:37:23.740 --> 00:37:25.740
+We will have to learn a lot
+
+00:37:25.740 --> 00:37:26.740
+And
+
+00:37:26.740 --> 00:37:27.740
+By learning
+
+00:37:27.740 --> 00:37:28.740
+We will have to stop
+
+00:37:28.740 --> 00:37:29.740
+Stage 3
+
+00:37:29.740 --> 00:37:30.740
+And
+
+00:37:30.740 --> 00:37:31.740
+I hope you understand
+
+00:37:31.740 --> 00:37:33.740
+The videos of this type
+
+00:37:33.740 --> 00:37:35.740
+To do data analysis
+
+00:37:35.740 --> 00:37:36.740
+Or
+
+00:37:36.740 --> 00:37:37.740
+To make a notification system
+
+00:37:37.740 --> 00:37:38.740
+Maybe
+
+00:37:38.740 --> 00:37:40.740
+We cannot stop spreading the virus
+
+00:37:40.740 --> 00:37:41.740
+But yes
+
+00:37:41.740 --> 00:37:42.740
+Many of us
+
+00:37:42.740 --> 00:37:43.740
+Give a lot of time
+
+00:37:43.740 --> 00:37:44.740
+We waste a lot of time
+
+00:37:44.740 --> 00:37:46.740
+By looking at these websites
+
+00:37:46.740 --> 00:37:47.740
+And
+
+00:37:47.740 --> 00:37:48.740
+Our productivity
+
+00:37:48.740 --> 00:37:49.740
+Is very low
+
+00:37:49.740 --> 00:37:50.740
+So
+
+00:37:50.740 --> 00:37:51.740
+If we do not do this
+
+00:37:51.740 --> 00:37:54.740
+With the trust of this notification system
+
+00:37:54.740 --> 00:37:55.740
+And
+
+00:37:55.740 --> 00:37:56.740
+This notification system
+
+00:37:56.740 --> 00:37:57.740
+Keep telling us
+
+00:37:57.740 --> 00:37:58.740
+That
+
+00:37:58.740 --> 00:37:59.740
+How many cases are there
+
+00:37:59.740 --> 00:38:00.740
+Where
+
+00:38:00.740 --> 00:38:01.740
+It will be better for us
+
+00:38:01.740 --> 00:38:02.740
+Okay
+
+00:38:02.740 --> 00:38:04.740
+We do not visit the websites
+
+00:38:04.740 --> 00:38:05.740
+It will be beneficial for us
+
+00:38:05.740 --> 00:38:06.740
+The way we work
+
+00:38:06.740 --> 00:38:07.740
+In our daily life
+
+00:38:07.740 --> 00:38:08.740
+If we work like that
+
+00:38:08.740 --> 00:38:09.740
+All people
+
+00:38:09.740 --> 00:38:10.740
+So
+
+00:38:10.740 --> 00:38:11.740
+Our economy
+
+00:38:11.740 --> 00:38:12.740
+Will be very beneficial
+
+00:38:12.740 --> 00:38:13.740
+So
+
+00:38:13.740 --> 00:38:14.740
+Do not be afraid
+
+00:38:14.740 --> 00:38:15.740
+And
+
+00:38:15.740 --> 00:38:16.740
+Work with the smart
+
+00:38:16.740 --> 00:38:17.740
+And as a programmer
+
+00:38:17.740 --> 00:38:18.740
+We are all very smart
+
+00:38:18.740 --> 00:38:19.740
+By default
+
+00:38:19.740 --> 00:38:20.740
+So
+
+00:38:20.740 --> 00:38:21.740
+That thing
+
+00:38:21.740 --> 00:38:22.740
+Our switch
+
+00:38:22.740 --> 00:38:23.740
+The smart one
+
+00:38:23.740 --> 00:38:24.740
+Is on by default
+
+00:38:24.740 --> 00:38:25.740
+So
+
+00:38:25.740 --> 00:38:26.740
+Use the smart one
+
+00:38:26.740 --> 00:38:27.740
+And
+
+00:38:27.740 --> 00:38:28.740
+Do the impact
+
+00:38:28.740 --> 00:38:30.740
+You can produce in your surroundings
+
+00:38:30.740 --> 00:38:31.740
+The more
+
+00:38:31.740 --> 00:38:33.740
+You can help more people
+
+00:38:33.740 --> 00:38:34.740
+Because
+
+00:38:34.740 --> 00:38:35.740
+Definitely
+
+00:38:35.740 --> 00:38:36.740
+At this time
+
+00:38:36.740 --> 00:38:37.740
+People need help
+
+00:38:37.740 --> 00:38:38.740
+So
+
+00:38:38.740 --> 00:38:39.740
+You are ready for that
+
+00:38:39.740 --> 00:38:40.740
+If you are young
+
+00:38:40.740 --> 00:38:41.740
+So
+
+00:38:41.740 --> 00:38:42.740
+You
+
+00:38:42.740 --> 00:38:43.740
+Be careful
+
+00:38:43.740 --> 00:38:44.740
+But
+
+00:38:44.740 --> 00:38:45.740
+If you need help
+
+00:38:45.740 --> 00:38:46.740
+Then
+
+00:38:46.740 --> 00:38:47.740
+You have to provide help
+
+00:38:47.740 --> 00:38:48.740
+We all
+
+00:38:48.740 --> 00:38:49.740
+Have to take responsibility
+
+00:38:49.740 --> 00:38:50.740
+Just like healthcare workers
+
+00:38:50.740 --> 00:38:51.740
+The way they
+
+00:38:51.740 --> 00:38:52.740
+Work
+
+00:38:52.740 --> 00:38:53.740
+In their daily life
+
+00:38:53.740 --> 00:38:54.740
+With a risk
+
+00:38:54.740 --> 00:38:55.740
+We
+
+00:38:55.740 --> 00:38:56.740
+At least
+
+00:38:56.740 --> 00:38:57.740
+In our surroundings
+
+00:38:57.740 --> 00:38:58.740
+Take responsibility
+
+00:38:58.740 --> 00:38:59.740
+And
+
+00:38:59.740 --> 00:39:00.740
+Just take responsibility
+
+00:39:00.740 --> 00:39:01.740
+If
+
+00:39:01.740 --> 00:39:02.740
+Someone needs help
+
+00:39:02.740 --> 00:39:03.740
+And
+
+00:39:03.740 --> 00:39:04.740
+If I can help
+
+00:39:04.740 --> 00:39:05.740
+Then
+
+00:39:05.740 --> 00:39:06.740
+I should always be ready
+
+00:39:06.740 --> 00:39:07.740
+So
+
+00:39:07.740 --> 00:39:08.740
+I hope
+
+00:39:08.740 --> 00:39:09.740
+All these things
+
+00:39:09.740 --> 00:39:10.740
+Software
+
+00:39:10.740 --> 00:39:11.740
+Solutions
+
+00:39:11.740 --> 00:39:12.740
+Which
+
+00:39:13.740 --> 00:39:14.740
+I am trying
+
+00:39:15.740 --> 00:39:16.740
+With the help of programming
+
+00:39:16.740 --> 00:39:17.740
+To tackle all these things
+
+00:39:17.740 --> 00:39:18.740
+You will be able to understand
+
+00:39:18.740 --> 00:39:19.740
+And
+
+00:39:19.740 --> 00:39:21.740
+You will learn more good products from it
+
+00:39:21.740 --> 00:39:22.740
+And
+
+00:39:22.740 --> 00:39:23.740
+Nothing like that
+
+00:39:23.740 --> 00:39:25.740
+The programming innovation in your mind
+
+00:39:25.740 --> 00:39:26.740
+Will definitely increase it
+
+00:39:26.740 --> 00:39:27.740
+So
+
+00:39:27.740 --> 00:39:28.740
+For now
+
+00:39:28.740 --> 00:39:29.740
+I just want to say
+
+00:39:29.740 --> 00:39:30.740
+That's all in this video
+
+00:39:30.740 --> 00:39:31.740
+Take care of yourself
+
+00:39:31.740 --> 00:39:32.740
+Stay safe
+
+00:39:32.740 --> 00:39:33.740
+Everyone
+
+00:39:33.740 --> 00:39:34.740
+Take responsibility of your family
+
+00:39:34.740 --> 00:39:35.740
+So
+
+00:39:35.740 --> 00:39:36.740
+That should be
+
+00:39:36.740 --> 00:39:37.740
+Good
+
+00:39:37.740 --> 00:39:38.740
+So
+
+00:39:38.740 --> 00:39:39.740
+That's all for now
+
+00:39:39.740 --> 00:39:40.740
+Thank you so much
+
+00:39:40.740 --> 00:39:41.740
+If you like this video
+
+00:39:41.740 --> 00:39:43.740
+Then don't forget to like it
+
+00:39:43.740 --> 00:39:44.740
+And I will see you
+
+00:39:44.740 --> 00:39:45.740
+Next time
